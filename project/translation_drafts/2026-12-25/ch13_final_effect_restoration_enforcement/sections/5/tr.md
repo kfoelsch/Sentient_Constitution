@@ -14,7 +14,7 @@
 
 Bu bölümdeki sonuçlar ancak gerçek kurumlar bunları uygulayabilirse geçerlidir. Bu, [Bölüm İki §6.1 Düzeltme ve Telafi](core_02.000_values_principles.md#61-correction-and-remedy) ilkesini beraberindeki giderim dahil statü etkilerine uygular.
 
-- **Giderim Sistemi nedir:** [Telafi Sistemi](definitions/accountability_and_redress.md#remedy-system) kalıcı, işleyen kapasitedir, yalnızca kâğıt üzerinde kalan giderim değildir. Şunları yapabilmelidir:
+- **Giderim Sistemi nedir:** [Telafi Sistemi](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system) kalıcı, işleyen kapasitedir, yalnızca kâğıt üzerinde kalan giderim değildir. Şunları yapabilmelidir:
   - duyarlı varlıkların statü etkisine itiraz etmesini sağlamak ve başvurularını almak;
   - kayıtları ve kanıtları korumak;
   - vakaları incelemek;

@@ -16,7 +16,7 @@ Subbagian ini menerapkan [Subkor 10-B §7 Penguasaan Catatan dan Otoritas Pembuk
 
 **Kapan bertindak dan apa yang diambil:** 
 - **Celah piagam:** Sejak hari celah dicatat, untuk catatan operator dalam lingkup terdampak, ia memasukkan dan memegang setiap versi yang disahkan otoritas pembuka. Setiap catatan tetap utuh pada satu pengelola.
-  - Pada hari forum, registrar, atau Otoritas Cadangan menerima pemberitahuan celah, catatan operator yang dipegang kantor dalam [Garis Kendali Material](definitions/governance_architecture.md#defa-s48-material-control-line) pihak berpindah kepadanya dengan seluruh jejak audit karena kantor itu telah dikecualikan dari semua catatan operator.
+  - Pada hari forum, registrar, atau Otoritas Cadangan menerima pemberitahuan celah, catatan operator yang dipegang kantor dalam [Garis Kendali Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) pihak berpindah kepadanya dengan seluruh jejak audit karena kantor itu telah dikecualikan dari semua catatan operator.
   - Sampai pemindahan, kantor memegang catatan hanya-baca, tidak memasukkan versi, dan segera memberi badan ini salinan lengkap dengan seluruh jejak audit.
   - Pengelola di luar garis tetap memegang catatan dan selama celah memasukkan setiap versi yang diizinkan Otoritas Cadangan atau forum.
   - Jika forum menemukan pengelola berada di dalam garis, catatan berpindah ke badan ini dengan seluruh jejak, seperti dari kantor di dalam garis.
@@ -27,7 +27,7 @@ Subbagian ini menerapkan [Subkor 10-B §7 Penguasaan Catatan dan Otoritas Pembuk
 
 **Tugasnya:**
 - Mencatat dan meneruskan permintaan pada hari diterima.
-- Memasukkan setiap versi sah, memegangnya dengan seluruh jejak audit menurut [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation), dan menerbitkan jalur keberatan.
+- Memasukkan setiap versi sah, memegangnya dengan seluruh jejak audit menurut [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), dan menerbitkan jalur keberatan.
 - Menyebut dirinya sebagai pengelola pada catatan, dengan alasan bertindak dan versi piagam yang berlaku.
 - Mencatat keberatan saat diterima, mengatur status *dalam keberatan*, memberi tahu subjek dan penggugat, lalu merujuk ke posisi keberatan atau, jika tidak disebut atau posisi itu yang kosong, ke forum pengawas menurut [Subkor 10-B §4.7 Batas Forum](subcore_10.020_standing_assessment.md#47-forum-boundary).
 - Mengembalikan penguasaan melalui pemindahan tercatat ketika konflik atau celah berakhir.

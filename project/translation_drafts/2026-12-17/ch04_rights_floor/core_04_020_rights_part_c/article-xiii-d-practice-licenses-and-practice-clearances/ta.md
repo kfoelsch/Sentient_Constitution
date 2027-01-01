@@ -27,10 +27,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [உணர்திறன் விலக்காமை](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [அவசியம்](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [விகிதாசாரம்](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [வணிக இணக்கம்](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/collective_choice_and_association.md#commercial-compliance-c)
+- [உணர்திறன் விலக்காமை](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [அவசியம்](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [விகிதாசாரம்](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [வணிக இணக்கம்](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-c)
 
 </details>
 
@@ -44,9 +44,9 @@
 
 **அவை என்ன:**
 
-- குறிப்பிட்ட உணர்வுள்ளவர் பிறருக்காகக் குறிப்பிட்ட செயலைச் செய்ய முன் திறன் அனுமதி கோரப்படலாம். [திறன் அனுமதி](definitions/standing.md#defa33-competency-clearance)
+- குறிப்பிட்ட உணர்வுள்ளவர் பிறருக்காகக் குறிப்பிட்ட செயலைச் செய்ய முன் திறன் அனுமதி கோரப்படலாம். [திறன் அனுமதி](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance)
 - உயர் நடைமுறை நிலை உரிமம், கீழ்நிலை அனுமதி.
-- இரண்டும் வணிக இணக்கத்தின் வகைகள். [வணிக இணக்கம்](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)
+- இரண்டும் வணிக இணக்கத்தின் வகைகள். [வணிக இணக்கம்](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance)
 - யாருக்குப் பொருந்தும்: தரப்பின் வகை எதுவாயினும் செயலைச் செய்பவருக்கே பொருந்தும். தரப்பை உருவாக்குதல், நடத்துதல், சேருதல், சேவை பெறுதல் அல்லது அதன் செயல்பாட்டைத் தடுக்காது.
 
 **இந்த எல்லா நிபந்தனைகளும் நிறைவேறினால் மட்டுமே கோரலாம்:**

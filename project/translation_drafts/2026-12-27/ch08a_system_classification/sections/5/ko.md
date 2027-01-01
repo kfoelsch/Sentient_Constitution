@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*지속성: 점진적 저하와 고장 양상 무결성 용어*),
       - **CJS-3.130 §21** (*지속성: 대립적 견고성과 남용 저항 용어*).
   - [CS-19.305 §11 통합 위험 거버넌스(A/B등급)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*중대한 분류 기록의 정직성*).
-  - [존립 위험](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [연쇄 고장](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 여기서의 “시스템적”](#cs-local-systemic-classification-language).
+  - [존립 위험](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [연쇄 고장](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 여기서의 “시스템적”](#cs-local-systemic-classification-language).
 
 </details>
 

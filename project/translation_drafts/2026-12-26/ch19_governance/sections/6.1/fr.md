@@ -14,7 +14,7 @@
 - Références en aval : participation à la gouvernance et statut dans
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status), mécanismes du choix constitutionnel fondateur et des parties prenantes dans
-  - [Chapter Three — Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) et les entrées connexes de
+  - [Chapter Three — Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) et les entrées connexes de
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) comme voies du texte opératoire.
   - **Chapitre quatorze** (*Faute anticonstitutionnelle*) pour la **désignation finale de faute anticonstitutionnelle (ACMD)** sur la base de constatations admissibles des **positions 7, 8 ou 9 de l’axe des violations** et des garanties procédurales liées à la clause de **faute anticonstitutionnelle, condition préalable de restitution** de cette sous-section.
 - À lire avec :

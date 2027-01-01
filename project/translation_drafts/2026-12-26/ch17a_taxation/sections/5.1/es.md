@@ -19,7 +19,7 @@ Ninguna asamblea, ejecutivo u oficina recaudadora puede:
 - **Dañar lo protegido:**
   - **Gravar la supervivencia:** imponer o cobrar de modo que un ser sintiente quede bajo el mínimo de [Artículo III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Supervivencia*).
   - **Gravar un derecho:** gravar votar, presentarse a cargos, peticionar, culto, expresión, reunión pacífica o acudir a foro, o hacerlos depender de haber pagado impuestos.
-  - **Gravar por identidad:** fijar impuesto, tasa o beneficio por característica protegida en [Artículo VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*No discriminación*), incluida [Clase de sustrato](definitions/sentience_and_personhood.md#substrate-class), o por opinión o afiliación política.
+  - **Gravar por identidad:** fijar impuesto, tasa o beneficio por característica protegida en [Artículo VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*No discriminación*), incluida [Clase de sustrato](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class), o por opinión o afiliación política.
   - **Crear un salto superior al cien por ciento:** diseñar impuestos y retiros de beneficios de modo que ganar una unidad más deje al ser sintiente peor.
 - **Ocultar o torcer el sistema:**
   - **Impuestos y acuerdos ocultos:**

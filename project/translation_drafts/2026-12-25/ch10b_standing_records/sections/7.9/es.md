@@ -19,7 +19,7 @@ Las reglas completas y ejemplos resueltos están en [Subnúcleo 10-A §6 Registr
   - **No hace falta grupo:** un ser que actúa solo puede pedir registro de su contribución, y un grupo sin Carta o que no sea Institución no bloquea a sus miembros.
 - **Entradas y puestos:**
   - **Material propio como entrada:** relato, registros y fotos del reclamante y declaración de un miembro sobre el trabajo de otro son entradas, nunca verificación.
-  - **Puestos separados:** nadie verifica y guarda el mismo Registro, ni puede ninguno ser reclamante o estar en su [Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line); igual para infracción informal.
+  - **Puestos separados:** nadie verifica y guarda el mismo Registro, ni puede ninguno ser reclamante o estar en su [Línea de Control Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); igual para infracción informal.
 - **Límites:**
   - **Sin barrera institucional formal:** exigir institución formal inaccesible cuando hay órgano independiente es el control arbitrario de [Capítulo Once §3.2 Requisitos y autorizaciones de competencia](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
   - **El silencio sigue siendo el valor predeterminado:** nada exige un Registro. Según [§4.2 El silencio es la regla predeterminada](#42-silence-is-the-default), no se registra trabajo informal solo porque sea posible, y la separación obliga solo al solicitar Registro.

@@ -193,6 +193,16 @@
       "status": "approved",
       "ch00_category": "3.6 Accountability"
     },
+    "Contract Record": {
+      "tier_depth": "primary_secondary",
+      "status": "approved",
+      "ch00_category": "3.6 Accountability"
+    },
+    "Contractor Record": {
+      "tier_depth": "primary_secondary",
+      "status": "approved",
+      "ch00_category": "3.6 Accountability"
+    },
     "Materially Binding Act Record": {
       "tier_depth": "primary_secondary",
       "status": "approved",
@@ -959,7 +969,7 @@
       "status": "approved"
     },
     "Natural Systems Standing": {
-      "ch00_category": "3.4 Participation",
+      "ch00_category": "3.3 Continuity",
       "tier_depth": "primary_only",
       "status": "approved"
     },

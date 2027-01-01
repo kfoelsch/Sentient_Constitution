@@ -12,7 +12,7 @@
 
 > Файл входит в Конституцию чувствующих существ и обязателен только вместе с остальным основным текстом при чтении как единого целого. Глава шесть содержит сквозное требование функциональной независимости и разделения обязанностей. Она следует за главой пять об уставе с опубликованной картой мест и предшествует процессам, начинающимся с сертификации согласованности системы. [Хартия системы или Институциональная хартия](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [S8-B — сертификация согласованности системы](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 >
-> - Конституционная принадлежность: разделение обязанностей в материально обязательных актах по разным местам, минимум содержания записи, независимость от деятеля и его линии материального контроля, опубликованное размещение, маршруты конфликтов, вакансий, замен и неверных мест, соразмерное совместное размещение, атрибутируемые передачи и минимальная независимость последующих процессов. Требования к названным независимым органам перенесены в главу семь 2026-11-20. [записи о действии, имеющем обязательную силу](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [линии существенного контроля](definitions/governance_architecture.md#defa-s48-material-control-line)
+> - Конституционная принадлежность: разделение обязанностей в материально обязательных актах по разным местам, минимум содержания записи, независимость от деятеля и его линии материального контроля, опубликованное размещение, маршруты конфликтов, вакансий, замен и неверных мест, соразмерное совместное размещение, атрибутируемые передачи и минимальная независимость последующих процессов. Требования к названным независимым органам перенесены в главу семь 2026-11-20. [записи о действии, имеющем обязательную силу](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [линии существенного контроля](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 > - Источник принципов требует сохранять функциональную независимость и направляет к архитектуре мест здесь. [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - Он определяет размещение институциональных мест на карте ролей устава, минимальный штат, девять типов мест, состав делегированных органов и разделение расследований. [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - Тексты реализации размещают места и определяют их работу. Они могут быть строже и добавлять ограниченные типы особых полномочий, но не сужать главу. [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
@@ -48,11 +48,11 @@
   - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - Читайте вместе:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
-  - [Атрибутируемое действие](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [Целостность атрибуции](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [Аудируемость](definitions/transparency_and_audit.md#defo11-auditability);
-  - [Оспоримость](definitions/accountability_and_redress.md#defa-s17-contestability);
-  - [Соразмерность](definitions/harm_and_proportionality.md#defa-i7-proportionality);
+  - [Атрибутируемое действие](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [Целостность атрибуции](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [Аудируемость](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability);
+  - [Оспоримость](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
+  - [Соразмерность](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality);
 </details>
 
 <br>

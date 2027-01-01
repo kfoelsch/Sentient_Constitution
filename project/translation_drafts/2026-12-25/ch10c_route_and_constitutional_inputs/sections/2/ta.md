@@ -25,8 +25,8 @@
 
 - முன்னுரை:
 [அரசியலமைப்பு நான்மை](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு உள்ளடக்கும் கூறுகள்:
-[பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): ஒவ்வொரு அளவீடும் வழியையும் அது சார்ந்த மூலங்களையும் பெயரிடுகிறது;
-[மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): ஆய்வாளர்கள் எங்கும் அதே அட்டவணைகளைக் கொண்டு அளவீட்டைச் சரிபார்க்கலாம்;
+[பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): ஒவ்வொரு அளவீடும் வழியையும் அது சார்ந்த மூலங்களையும் பெயரிடுகிறது;
+[மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): ஆய்வாளர்கள் எங்கும் அதே அட்டவணைகளைக் கொண்டு அளவீட்டைச் சரிபார்க்கலாம்;
 [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு சேவை செய்யும் இரு நோக்கங்களும்:
 [செழிப்பு](core_00.000_preamble.md#flourishing): பராமரிப்பு, பழுதுபார்ப்பு, கற்பித்தல் மற்றும் செயலுரிமை நன்மை வழிகளாகப் பெயரிடப்படுகின்றன;
 [தொடர்ச்சி](core_00.000_preamble.md#continuity): சூழலியலும் விடாமுயற்சியும் இரு அச்சுகளிலும் தனிக் களமாக உள்ளன;

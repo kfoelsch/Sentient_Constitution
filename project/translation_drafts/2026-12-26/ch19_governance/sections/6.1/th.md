@@ -14,7 +14,7 @@
 - ปลายทาง การมีส่วนร่วมในการกำกับดูแลและสถานะใน
   - [มาตรา X-B การมีส่วนร่วมในการกำกับดูแลและสิทธิลงคะแนน](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)
   - [มาตรา XXVIII สถานะและการมีส่วนร่วม](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) การเลือกรัฐธรรมนูญพื้นฐานและกลไกผู้มีส่วนได้เสียใน
-  - [บทที่สาม การเลือกรัฐธรรมนูญพื้นฐาน](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) และที่เกี่ยวข้อง
+  - [บทที่สาม การเลือกรัฐธรรมนูญพื้นฐาน](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) และที่เกี่ยวข้อง
   - รายการ [บทที่สาม](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) เป็นเส้นทางข้อความที่ใช้บังคับ
   - **บทที่สิบสี่** (*การประพฤติมิชอบต้านรัฐธรรมนูญ*) ว่าด้วย **การกำหนดขั้นสุดท้าย (ACMD)** สำหรับข้อค้นพบ **ช่องแกนการละเมิด 7, 8 หรือ 9** ที่เข้าเกณฑ์ และการคุ้มครองกระบวนการที่ชอบตามข้อ **การประพฤติมิชอบต้านรัฐธรรมนูญ — เงื่อนไขก่อนการชดใช้** ในหัวข้อนี้
 - อ่านร่วมกับ

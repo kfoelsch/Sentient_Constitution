@@ -39,8 +39,8 @@
 
 <a id="442-adoption-transition-exception-misaligned-rewards"></a>
 - **採用移行の例外：****第XXXIII条**（*採用移行の統治、継続、基準再設定*）の承認済み段階では、[副編8-B — システム整合認証](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)と合わせ、共有システムが未認証または未完全整合であることのみを理由とする報酬に、報告義務と没収・保持規則は**適用しない**。ただし次を条件とする。
-  - 運用が**文書化された採用移行計画**と**第XXXIII条**の公表済み[採用移行の関門基準](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)の範囲内にあること。
-  - システムが公表された日程で[システム整合認証](definitions/system_certification.md#defc-s81-system-alignment-certification)に向かい、第8章が許す**条件付き**または**延期認証**を含むこと。
+  - 運用が**文書化された採用移行計画**と**第XXXIII条**の公表済み[採用移行の関門基準](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)の範囲内にあること。
+  - システムが公表された日程で[システム整合認証](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)に向かい、第8章が許す**条件付き**または**延期認証**を含むこと。
   - 運営者と受益者が不整合を**故意に隠蔽**せず、承認範囲外で運用せず、採用移行の地位を認証、是正、保護された報告の回避に用いないこと。
 
   次のいずれかがあれば例外を**適用しない**。

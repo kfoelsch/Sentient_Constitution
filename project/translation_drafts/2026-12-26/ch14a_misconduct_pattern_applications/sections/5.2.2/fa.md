@@ -14,17 +14,17 @@
   - اعتبار قاعده، عمل یا تغییر ذیل این قانون اساسی؛
   - کارکرد عملی فرایندهای قانون اساسی مانند بازبینی، انتشار و نظارت؛
 - **کف‌ها و اعتراض:**
-  - کف حقوق **فصل چهارم** یا دیگر [قیود قانون اساسی](definitions/corpus_and_authority.md#defi12-constitutional-constraint)؛
-  - [اعتراض‌پذیری](definitions/accountability_and_redress.md#defa-s17-contestability)؛
+  - کف حقوق **فصل چهارم** یا دیگر [قیود قانون اساسی](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint)؛
+  - [اعتراض‌پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)؛
 - **جبران، سوابق و زور:**
-  - دسترسی به جبران ([سامانه جبران](definitions/accountability_and_redress.md#remedy-system))؛
-  - [یکپارچگی سابقه](definitions/accountability_and_redress.md#defa-s118-record-integrity) یا [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation)؛ یا
-  - [کاربرد زور](definitions/force_and_coercion.md#defa45-use-of-force) یا [اجبار و دست‌کاری](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) با هدف اقتدار قانون اساسی.
+  - دسترسی به جبران ([سامانه جبران](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system))؛
+  - [یکپارچگی سابقه](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) یا [حفظ شواهد](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)؛ یا
+  - [کاربرد زور](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) یا [اجبار و دست‌کاری](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) با هدف اقتدار قانون اساسی.
 
 در این صورت همه موارد زیر اعمال می‌شوند:
 
 - موضوع برای بازبینی سوءرفتار ضد قانون اساسی ارجاع می‌شود.
-- وظایف [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation) اعمال می‌شوند.
+- وظایف [حفظ شواهد](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) اعمال می‌شوند.
 - تضمین‌های گزارش‌دهی حفاظت‌شده اعمال می‌شوند.
 - مهار موقت در صورت ضرورت برای جلوگیری از آسیب ادامه‌دار برقرار می‌شود.
 

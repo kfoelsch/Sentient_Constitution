@@ -11,6 +11,6 @@
 
 | **Deskriptor rute bahaya** | **Hal yang diukur dalam Pertanyaan 2** |
 | --- | --- |
-| **Pelanggaran Ekologis** | Kerugian LEQU diberi bobot berdasarkan hilangnya [Kapasitas Pemulihan Ekologis](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity) (kemampuan ekosistem untuk pulih setelah bahaya). Dapat ditumpuk dengan rute kekerasan (Perilaku Kekerasan). |
+| **Pelanggaran Ekologis** | Kerugian LEQU diberi bobot berdasarkan hilangnya [Kapasitas Pemulihan Ekologis](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity) (kemampuan ekosistem untuk pulih setelah bahaya). Dapat ditumpuk dengan rute kekerasan (Perilaku Kekerasan). |
 | **Pelanggaran karena Kelalaian** | Kewajiban, keterdugaan, dan ketercegahan dicatat terpisah dari slot dampak. |
 

@@ -14,7 +14,7 @@
 - পূর্বসূত্র:
   - [দ্বিতীয় অধ্যায় §17.9 বেসরকারি প্রধান ভূমিকা](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [দ্বিতীয় অধ্যায় §17.7 প্রকাশ ও নিজেকে প্রত্যাহার](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7).
-- সঙ্গে পড়ুন: [দ্বিতীয় অধ্যায় §11.1 বাজার কেন্দ্রীভবনের সীমা ব্যবস্থা (গ্রহণকারী কর্তৃক সমন্বয়যোগ্য)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [প্রধান ভূমিকা](definitions/governance_architecture.md#defa-s35-primary-role); [বাস্তব নিয়ন্ত্রণের সীমারেখা](definitions/governance_architecture.md#defa-s48-material-control-line).
+- সঙ্গে পড়ুন: [দ্বিতীয় অধ্যায় §11.1 বাজার কেন্দ্রীভবনের সীমা ব্যবস্থা (গ্রহণকারী কর্তৃক সমন্বয়যোগ্য)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [প্রধান ভূমিকা](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role); [বাস্তব নিয়ন্ত্রণের সীমারেখা](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
 </details>
 
 <br>

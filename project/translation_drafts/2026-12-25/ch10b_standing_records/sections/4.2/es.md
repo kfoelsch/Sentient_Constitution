@@ -28,5 +28,5 @@ No tener Registro es el estado ordinario de un ser consciente, institución o si
     - El guardián de una vía puede preguntar al custodio si un efecto se aplica a esa vía. Solo recibe respuesta sobre ella y no puede transmitirla.
     - Contratar o nombrar para una función que no sea vía restringida no da derecho a respuesta.
 - **Aviso:**
-  - Al abrir un Registro sobre un sujeto se le debe avisar según la **sección 6**. Solo una necesidad documentada de [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation) o Seguridad justifica demora, y solo por un período limitado y fijado. El aviso permite impugnar: quien desconoce el Registro no puede cuestionarlo o corregirlo.
+  - Al abrir un Registro sobre un sujeto se le debe avisar según la **sección 6**. Solo una necesidad documentada de [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) o Seguridad justifica demora, y solo por un período limitado y fijado. El aviso permite impugnar: quien desconoce el Registro no puede cuestionarlo o corregirlo.
 

@@ -22,9 +22,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ఆచూకీ</span></strong></summary>
 
-- ఎగువ: [§3](#3-four-seat-constitutional-requirement); [పదార్థం వాటా](core_00.000_preamble.md#material-stake); [అవశ్యకత](definitions/harm_and_proportionality.md#defa-i6-necessity); [అనుపాతత](definitions/harm_and_proportionality.md#defa-i7-proportionality).
+- ఎగువ: [§3](#3-four-seat-constitutional-requirement); [పదార్థం వాటా](core_00.000_preamble.md#material-stake); [అవశ్యకత](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity); [అనుపాతత](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality).
 - దిగువ: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-23.110 §4](corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md#cjs-23110-4-class-scaled-seat-staffing-and-competency-redundancy) (*తరగతి ప్రకారం స్థాన సిబ్బంది మరియు నైపుణ్య పునరావృతం*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*కార్యాత్మక విభజన మరియు స్థాన నియామకం*).
-- కలిపి చదవండి: [తప్పించుకోదగిన భారం](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*తగ్గింపు నిరోధక ప్రక్రియ*).
+- కలిపి చదవండి: [తప్పించుకోదగిన భారం](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*తగ్గింపు నిరోధక ప్రక్రియ*).
 
 </details>
 

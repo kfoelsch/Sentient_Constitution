@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">语料位置（非操作性）：文件结构与阅读规则</span></strong></summary>
 
-> 本文件是**Sentient Constitution的一部分**：作为[子核心](definitions/corpus_and_authority.md#subcore)文件附于[第七章 独立机构](core_07.000_independent_bodies.md#chapter-seven-independent-bodies)，与该章具有同等效力，只有与核心及其余子核心作为整体阅读时才具有约束力。它是**子核心7-F**。于2026-12-05添加。
+> 本文件是**Sentient Constitution的一部分**：作为[子核心](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)文件附于[第七章 独立机构](core_07.000_independent_bodies.md#chapter-seven-independent-bodies)，与该章具有同等效力，只有与核心及其余子核心作为整体阅读时才具有约束力。它是**子核心7-F**。于2026-12-05添加。
 >
 > **上游：** [第七章 §7.3 各办公室](core_07.000_independent_bodies.md#73-the-offices)（7.000 §7.3）（*公共安全办公室*）；[第二章 §4.1 应对风险](core_02.000_values_principles.md#41-engaging-risk)（2.000 §4.1）。
 > **参照阅读：** [子核心7-E 公共风险办公室](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)、[子核心7-D 公共信息办公室](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)和[子核心11-A — §4.5 实践许可与实践审定](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)。

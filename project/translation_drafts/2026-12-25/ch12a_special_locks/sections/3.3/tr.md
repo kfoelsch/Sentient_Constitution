@@ -32,7 +32,7 @@
       - kuruluş kontrolünü veya sertifikasyonu geçmek;
   - bildirim veya ret o kurum ya da işletmeyle ilgiliyse korunan bildirimciye veya hukuka ya da anayasaya aykırı talimatı reddeden varlığa herhangi bir yolla misilleme yapmak.
 - **Bastırma ve ödüller:**
-  - kurum veya işletme üzerinden yapılan [Korunan Bildirim](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) bildirimini, içeriden birinin [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) sınırının aşılmasına ilişkin bildirimi dahil, bastırmak, gömmek veya almayı reddetmek; ya
+  - kurum veya işletme üzerinden yapılan [Korunan Bildirim](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) bildirimini, içeriden birinin [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) sınırının aşılmasına ilişkin bildirimi dahil, bastırmak, gömmek veya almayı reddetmek; ya
   - [Bölüm On İki §4.4.2 Uyumsuz Ödüller](core_12.000_violation_consequences.md#442-misaligned-rewards) uyarınca bildirimden sonra kurum veya işletme yoluyla alınan uyumsuz ödülü bilerek tutmak.
 
 **Kilidin kapattığı yollar:**
@@ -47,7 +47,7 @@
 - **Tek başına kısıtlamadıkları:**
   - **Diğer kurumlar ve paydaşlık:**
     - kısıtlanan yol dışında kurum veya işletme kurmak ya da yönetmek;
-    - yönetme, kontrol veya sahiplik yetkisi taşımayan bir rolde, ilgili olan dahil herhangi bir kurum ya da işletmeye katılmak, orada çalışmak, hizmet almak veya [Paydaş](definitions/collective_choice_and_association.md#defp-s61-stakeholder) olmak;
+    - yönetme, kontrol veya sahiplik yetkisi taşımayan bir rolde, ilgili olan dahil herhangi bir kurum ya da işletmeye katılmak, orada çalışmak, hizmet almak veya [Paydaş](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) olmak;
   - **Kurum, varlıklar ve tabanlar:**
     - başka bir meşru yetkilinin yönetebileceği kurum veya işletmenin varlığı ya da faaliyeti;
     - kontrol, oy ve atamalarda söz hakkı taşımayan pasif varlıklar, bunlardan borçlu olunan giderimin tahsili mümkün kalmak üzere; ya da

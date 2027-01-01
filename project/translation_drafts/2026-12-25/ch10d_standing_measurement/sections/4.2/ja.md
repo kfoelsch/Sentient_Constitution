@@ -22,7 +22,7 @@
 | **見るもの** | **作用** | **規定箇所** |
 | --- | --- | --- |
 | **全体の大きさ（LEQU）** | スロットを決める主尺度。貢献では検証済みの善の総量、違反では検証済み憲法上の損失の総量をLEQUで数える。十四章の不正行為指定は別に決める。 | [§8 Unified proportional LEQU scale](#8-unified-proportional-lequ-scale--contribution-and-violation-axes) |
-| **誰に及ぶか（数、深さ、脆弱性）** | LEQU推計と利益または害の重要性を調整する。 | [§6.2 共通の影響尺度規則](#62-shared-impact-scaling-rules)、[Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) |
+| **誰に及ぶか（数、深さ、脆弱性）** | LEQU推計と利益または害の重要性を調整する。 | [§6.2 共通の影響尺度規則](#62-shared-impact-scaling-rules)、[Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) |
 | **持続期間（利益の耐久性、害の不可逆性）** | LEQU推計を調整する。持続的管理、世代を超える利益、機関の永続的修復は貢献の高いスロットを示す。永続的な心的外傷、回復不能な損失、自ら行動する能力の永続的損傷は違反の総損失推計を増す。 | [§6.2 共通の影響尺度規則](#62-shared-impact-scaling-rules) |
 | **及ぶ範囲（地域や機関を横断）** | LEQU推計を調整する。共同体、機関、文明規模の利益は貢献に、共同体、機関、文明に広がる害は違反の総損失推計を増し得る。 | [§6.2 共通の影響尺度規則](#62-shared-impact-scaling-rules) |
 

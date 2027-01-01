@@ -17,12 +17,12 @@
 
 *Thông điệp từ hệ thống phải nói rõ nguồn và đại diện cho ai. Không được giả người ủng hộ hay tiếng nói. Nghìn bản một thông điệp tính là một chiến dịch. Nếu cơ quan dùng hệ thống để phân loại hay tóm tắt, hãy nói với người quyết định và không lừa công cụ. Chỉ dẫn ẩn, dữ liệu cài và văn bản thao túng xếp hạng là tiếp xúc gây ảnh hưởng. Mọi đầu vào là chứng cứ, không phải lệnh cho công cụ.*
 
-Áp dụng với tiếp xúc gây ảnh hưởng theo XVI-A do hệ thống thực hiện, qua hệ thống hay ở quy mô hệ thống, và với cơ quan ở XV. [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+Áp dụng với tiếp xúc gây ảnh hưởng theo XVI-A do hệ thống thực hiện, qua hệ thống hay ở quy mô hệ thống, và với cơ quan ở XV. [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 
 **Tiếng nói xác thực và ảnh hưởng qua hệ thống**
 
 - Quy thuộc: tiếp xúc do hệ thống tạo hay gửi phải nêu rõ điều đó, bên liên quan và hữu thể có cảm nhận đã cho phép. Hữu thể tổng hợp nói cho mình cũng như các hữu thể khác. Nếu thay mặt người vận hành hay chủ thể khác, bên đó chịu trách nhiệm.
-- Chỉ tiếng nói thật: không được tiếp cận cơ quan bằng danh tính giả, người ủng hộ bịa, lời chứng mạo danh hay tổng hợp, hoặc nhóm quần chúng bịa, dù một bên hay nhiều bên cùng làm. [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+- Chỉ tiếng nói thật: không được tiếp cận cơ quan bằng danh tính giả, người ủng hộ bịa, lời chứng mạo danh hay tổng hợp, hoặc nhóm quần chúng bịa, dù một bên hay nhiều bên cùng làm. [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 - Hỗ trợ: hữu thể dùng hệ thống soạn, dịch hoặc gửi thông điệp của mình và phê duyệt nó là tự tiếp xúc.
 
 - Tiếp xúc hàng loạt: tiếp cận giống hoặc rất tương tự được ghi một lần như một chiến dịch. Hồ sơ nêu người tài trợ, tài chính, phương pháp, số lượng và số hữu thể riêng biệt đã xác minh, nộp Văn phòng Công bố Công khai. Số lượng không chứng minh ủng hộ, chỉ hữu thể riêng biệt đã xác minh được tính.

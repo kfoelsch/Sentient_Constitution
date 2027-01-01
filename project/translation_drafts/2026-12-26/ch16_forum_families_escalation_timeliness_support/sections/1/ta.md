@@ -15,7 +15,7 @@
 **பங்கு:** இவ்வத்தியாயத்தின் இடம்:
 - இது [அத்தியாயம் 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) உடன் இயங்குகிறது. அது மன்றங்களை மேற்பார்வையிட்டு, இயல்புநிலை இடத்தை நிர்ணயித்து, மன்ற வழக்குகளைத் தொடங்கி, மன்றங்களிடையே பொருள்களை மாற்றுகிறது. இரு அத்தியாயங்களையும் ஒன்றாக வாசிக்க வேண்டும்.
 - [§5 சரியான நேரத்தில் தீர்வு, முக்கியத்துவப் படிநிலைகள் மற்றும் தாமதத் தடுப்பு ஒழுங்கு](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) இல் உள்ள காலவரம்புகளே மற்ற அத்தியாயங்கள் சுட்டும் ஒரே கால அட்டவணை.
-- [பிணைப்பான உத்தரவுகள்](definitions/accountability_and_redress.md#defa-s14-binding-order) எவ்வாறு செயல்படுத்தப்படுகின்றன என்பது [அத்தியாயம் பதினெட்டு அமலாக்கம்](core_17.000_enforcement.md#chapter-eighteen-enforcement) இல் உள்ளது.
+- [பிணைப்பான உத்தரவுகள்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) எவ்வாறு செயல்படுத்தப்படுகின்றன என்பது [அத்தியாயம் பதினெட்டு அமலாக்கம்](core_17.000_enforcement.md#chapter-eighteen-enforcement) இல் உள்ளது.
 
 **அத்தியாய வரம்பு:** இவ்வத்தியாயம் உள்ளடக்குவது:
 

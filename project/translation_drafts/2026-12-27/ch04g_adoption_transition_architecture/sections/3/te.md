@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">సంబంధాలు</span></strong></summary>
 
 - పైస్థాయి: [ఆర్టికల్ XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*స్వీకరణ మార్పు పాలన, కొనసాగింపు, పునఃప్రామాణీకరణ*) మరియు [ఆర్టికల్ XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*గుర్తింపు పొందిన సచేతన జీవులు, భూభాగేతర భాగస్వామ్యం*).
-- చదవవలసినది: [స్వీకరణ మార్పు దశ](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- చదవవలసినది: [స్వీకరణ మార్పు దశ](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

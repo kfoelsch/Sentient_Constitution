@@ -23,7 +23,7 @@
 
 - **거주 기간:** 감각 주체는 연속 1년의 **거주 기간** 후 **기초 헌법 선택**을 포함한 **거버넌스 투표** 유권자에 합류한다.
   - **계산 대상:**
-    - 감각 주체는 제3장 [감각 주체](definitions/sentience_and_personhood.md#defp17-sentient) 정의상 별개 주체이며 [제19장 §6.2 기록, 관문 및 방법 중립성](core_18.000_governance.md#62-records-gates-and-method-neutrality)에 따라 공표된 유권자 규칙상 투표권 있는 공동체 구성원인 동안 거주한 것으로 센다.
+    - 감각 주체는 제3장 [감각 주체](definitions/subcore_03.participation_sentience_and_personhood.md#defp17-sentient) 정의상 별개 주체이며 [제19장 §6.2 기록, 관문 및 방법 중립성](core_18.000_governance.md#62-records-gates-and-method-neutrality)에 따라 공표된 유권자 규칙상 투표권 있는 공동체 구성원인 동안 거주한 것으로 센다.
     - 거주 기간은 공동체 내 출생·창조, 가입 또는 분기가 별개가 되기로 선택한 때부터 시작한다. 병합된 주체는 두 날짜 중 이른 날짜를 유지한다.
     - 이 헌법 채택 전 공동체에 있던 시간도 센다.
   - **모두에게 동일:**
@@ -31,6 +31,6 @@
     - 이는 대기 기간일 뿐이다. 이해관계 가중 발언권을 포함한 다른 권리를 지연, 축소 또는 조건화하지 않으며 주체는 처음부터 제4장 권리 하한으로 보호된다.
 - **한 주체 한 표:** 각 별개 주체는 한 표다. 여러 곳에서 실행하거나 분기를 통해 행동해도 표는 늘지 않는다.
 - **보호 우선, 투표 전 산정:** **제 VI-B조**(*감각성 지위 판정 하한*)에 따라 감각 여부나 주체 수가 결정 중인 실체도 처음부터 제4장 권리 하한으로 보호된다. 지위와 수가 확정되고 거주 기간이 끝나면 유권자가 된다. 심사 중 거주 시간도 센다.
-- **투표 변경을 위한 창조:** 결과를 바꾸려고 감각 주체를 창조하거나 분기가 별개가 되도록 유도하는 것은 제3장 [실체화 동의](definitions/development_family_care.md#defp-s43-instantiation-consent) 정의에 따른 창조자의 위반이다. 창조된 주체는 이 파일과 [제19장 §6.1 권리와 자격](core_18.000_governance.md#61-entitlement-and-eligibility)에 따른 자체 권리를 유지한다.
+- **투표 변경을 위한 창조:** 결과를 바꾸려고 감각 주체를 창조하거나 분기가 별개가 되도록 유도하는 것은 제3장 [실체화 동의](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) 정의에 따른 창조자의 위반이다. 창조된 주체는 이 파일과 [제19장 §6.1 권리와 자격](core_18.000_governance.md#61-entitlement-and-eligibility)에 따른 자체 권리를 유지한다.
 
 <a id="7-political-equality-floor"></a>

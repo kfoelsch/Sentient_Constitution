@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Первоисточник: [Статья XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Управление, непрерывность и пересмотр исходной базы перехода при принятии*).
-- Читать вместе с: [Переход при принятии](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- Читать вместе с: [Переход при принятии](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@
 **Основания:**
 
 - Преамбула:
-  - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims) — [Процветание](definitions/apex_flourishing_aim.md#flourishing-constitutional) и [Непрерывность](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims) — [Процветание](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) и [Непрерывность](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad) — Участие, надзор, подотчетность и своевременность;
 - Принципы главы два:
   - [§3 Основная цель: благополучие](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); и

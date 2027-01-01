@@ -29,9 +29,9 @@ La misma lógica se aplica a la falla. Cuando un tipo de orden queda repetidamen
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los pilares que sostiene este archivo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): congelar, decomisar o usar fuerza solo bajo reglas estrictas y revisables;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): estas medidas se vigilan estrechamente por su intensidad;
-    - [Oportunidad](definitions/apex_timeliness_leg.md#timeliness): se usan solo durante el tiempo necesario;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): congelar, decomisar o usar fuerza solo bajo reglas estrictas y revisables;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): estas medidas se vigilan estrechamente por su intensidad;
+    - [Oportunidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness): se usan solo durante el tiempo necesario;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este archivo:
     - [Florecimiento](core_00.000_preamble.md#flourishing): se protege a los sintientes de quien sigue siendo peligroso;
     - [Continuidad](core_00.000_preamble.md#continuity): recuperar lo debido permite reparar el daño;

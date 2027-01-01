@@ -9,7 +9,7 @@
 
 #### 5.5 الطعون في سجلات المكانة
 
-الطعن في سجل المكانة [قضية مراجعة](definitions/forums_and_routing.md#defa215-review-case). ترد القواعد الكاملة في [المتن الفرعي 15-B §6 الطعون في سجلات المكانة](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests). وضماناتها:
+الطعن في سجل المكانة [قضية مراجعة](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). ترد القواعد الكاملة في [المتن الفرعي 15-B §6 الطعون في سجلات المكانة](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests). وضماناتها:
 
 - **في أي وقت، من الاستلام:** يجوز الطعن في سجل المكانة قبل أي إيداع أو بعده. يسجل الطعن ويوسم السجل بأنه *مطعون فيه* وتبدأ مهل الفئات من الاستلام.
 - **لا عودة إلى مؤلفه:** يذهب الطعن في سجل مكانة فتحته سلطة سجل احتياطية إلى منتدى ذي اختصاص ولا يعود إليها قط.

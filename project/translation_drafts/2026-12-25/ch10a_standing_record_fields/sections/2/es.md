@@ -25,9 +25,9 @@ Los Registros de Posición circulan entre adoptantes, foros y sistemas, y sus ef
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad): los componentes que abarca este archivo:
-    - [Responsabilidad](definitions/apex_accountability_leg.md#accountability): cada Registro de Posición identifica quién lo verificó y quién lo custodia, y nadie custodia el suyo;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): cada Registro enumera los materiales que permiten revisarlo y cómo impugnarlo;
-    - [Participación](definitions/apex_participation_leg.md#participation): el trabajo no remunerado e informal puede reconocerse sin grupo, Carta de Sistema o Institucional ni institución formal;
+    - [Responsabilidad](definitions/subcore_03.apex_accountability_leg.md#accountability): cada Registro de Posición identifica quién lo verificó y quién lo custodia, y nadie custodia el suyo;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): cada Registro enumera los materiales que permiten revisarlo y cómo impugnarlo;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): el trabajo no remunerado e informal puede reconocerse sin grupo, Carta de Sistema o Institucional ni institución formal;
   - [Dos Objetivos Constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos objetivos a los que sirve este archivo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): el cuidado, la enseñanza, la reparación y la ayuda mutua se reconocen con criterios iguales;
     - [Continuidad](core_00.000_preamble.md#continuity): la ayuda y el daño ecológicos y de infraestructura figuran entre los tipos de eventos;

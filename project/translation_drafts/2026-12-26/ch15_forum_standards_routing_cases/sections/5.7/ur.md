@@ -13,7 +13,7 @@
 
 فورم مقدمے کے ریکارڈ وہاں رکھے جاتے ہیں جہاں ضرورت مند ذی حس مخلوق پہنچ سکے اور ایک خرابی انہیں مٹا نہ سکے۔
 
-- فورم مقدمے کے ریکارڈ کا عوامی حصہ [آئینی کتب خانہ](definitions/forums_and_routing.md#defa22-constitutional-library) میں رکھا جاتا ہے۔ محدود حصہ مکمل [آئینی محفوظات](definitions/forums_and_routing.md#defa21-constitutional-archive) میں رہتا ہے اور ہر مہر بند شے کتب خانے میں نشان چھوڑتی ہے۔
+- فورم مقدمے کے ریکارڈ کا عوامی حصہ [آئینی کتب خانہ](definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library) میں رکھا جاتا ہے۔ محدود حصہ مکمل [آئینی محفوظات](definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive) میں رہتا ہے اور ہر مہر بند شے کتب خانے میں نشان چھوڑتی ہے۔
 - اندراج کرنے والے فورم سے آزاد نگہبان کتب خانہ اور محفوظ خانہ رکھتا ہے۔
 - معاملہ بند ہونے پر ہر غیر معمولی اندراج کو فورم کے اپنے نظاموں سے الگ، آف لائن جسمانی نقل ملتی ہے۔ معمول کے اندراج کو اس کی ضرورت نہیں اور شک کی صورت میں غیر معمولی سمجھا جاتا ہے۔
-- [ضروری ریکارڈ](definitions/forums_and_routing.md#defa24-essential-record) اپنی جسمانی نقل مختلف علاقوں کے کم از کم تین الگ مقامات پر رکھتا ہے۔ مقام 5 اور اوپر کے ریکارڈِ حیثیت لازمی ریکارڈ ہیں ([ذیلی متن 10-B §8.5 طبعی بیک اپ اور مصدقہ نقول](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies))۔
+- [ضروری ریکارڈ](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) اپنی جسمانی نقل مختلف علاقوں کے کم از کم تین الگ مقامات پر رکھتا ہے۔ مقام 5 اور اوپر کے ریکارڈِ حیثیت لازمی ریکارڈ ہیں ([ذیلی متن 10-B §8.5 طبعی بیک اپ اور مصدقہ نقول](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies))۔

@@ -25,9 +25,9 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): أركانها التي يحملها هذا الملف:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): تتبع القيود المتحقق منها والجبر الفاعل المسؤول عبر الحدود؛
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): تنشر قرارات الثقة ويخضع الخروج عن المشورة التقنية لتدقيق مشدد؛
-    - [الوقتية](definitions/apex_timeliness_leg.md#timeliness): تزود أنظمة الجبر بالموظفين والتمويل للوفاء بمهل مستوياتها؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): تتبع القيود المتحقق منها والجبر الفاعل المسؤول عبر الحدود؛
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): تنشر قرارات الثقة ويخضع الخروج عن المشورة التقنية لتدقيق مشدد؛
+    - [الوقتية](definitions/subcore_03.apex_timeliness_leg.md#timeliness): تزود أنظمة الجبر بالموظفين والتمويل للوفاء بمهل مستوياتها؛
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): الهدفان اللذان يخدمهما هذا الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): يصلح الضرر ولا يكتفى بمعاقبته وتبقى البيانات الخاصة خاصة؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): تدوم قدرة الجبر وتستطيع الجهات التعاون والاندماج لاحقًا؛

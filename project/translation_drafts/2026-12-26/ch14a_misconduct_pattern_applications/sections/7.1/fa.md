@@ -20,7 +20,7 @@
   - **فصل چهاردهم:**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*مجموعه معیارها*).
 - پایین‌دست: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*تعیین جایگاه ۷–۹ محور نقض*).
-- همراه بخوانید: [آستانه تمرکز بازار](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) در **فصل سوم** برای مبنای تعریفی مورد اشاره **§15.1**.
+- همراه بخوانید: [آستانه تمرکز بازار](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold) در **فصل سوم** برای مبنای تعریفی مورد اشاره **§15.1**.
 
 </details>
 

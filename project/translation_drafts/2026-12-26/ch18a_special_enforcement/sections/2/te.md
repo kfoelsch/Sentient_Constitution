@@ -29,9 +29,9 @@
 
 - ప్రస్తావన:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ పాఠం మోసే భాగాలు
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): నిలుపుదల, స్వాధీనం లేదా బలం కఠినమైన, సమీక్షించగల నియమాల కిందే ఉపయోగించాలి;
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): ఈ చర్యలు శక్తివంతమైనవి కనుక నిశితంగా పర్యవేక్షించాలి;
-    - [సకాలత్వం](definitions/apex_timeliness_leg.md#timeliness): అవసరమైనంత కాలమే ఉపయోగించాలి;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): నిలుపుదల, స్వాధీనం లేదా బలం కఠినమైన, సమీక్షించగల నియమాల కిందే ఉపయోగించాలి;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): ఈ చర్యలు శక్తివంతమైనవి కనుక నిశితంగా పర్యవేక్షించాలి;
+    - [సకాలత్వం](definitions/subcore_03.apex_timeliness_leg.md#timeliness): అవసరమైనంత కాలమే ఉపయోగించాలి;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ పాఠం సేవ చేసే రెండు లక్ష్యాలు
     - [వికాసం](core_00.000_preamble.md#flourishing): ఇంకా ప్రమాదకరంగా ఉన్నవారి నుండి చైతన్యజీవులను కాపాడాలి;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): రావలసినది తిరిగి పొందడం హానిని సరిచేయడానికి వీలు కల్పిస్తుంది;

@@ -12,8 +12,8 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - En amont: [Article XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity); [Article XXXIII-E](../../../../core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization).
 - Responsable canonique: Critères de la porte de transition d’adoption.
 - À lire avec:
-  - [Porte de transition d’adoption](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), [Auditabilité](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [Contestabilité](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
-  - [Gouvernance adaptée à la classification](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [Réversibilité](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [Porte de transition d’adoption](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate), [Auditabilité](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), [Contestabilité](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
+  - [Gouvernance adaptée à la classification](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [Réversibilité](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -32,7 +32,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 
 - **Ce que c’est**
   - **Dans le champ:**
-    - **Couvre:** Conditions mesurables du passage ou de l’élargissement, publiées avant la phase. Des preuves vérifiées doivent établir leur satisfaction avant l’ouverture d’une {0}. Chaque critère précise mesure, seuil, responsable et vérificateur indépendant. [Porte de transition d’adoption](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+    - **Couvre:** Conditions mesurables du passage ou de l’élargissement, publiées avant la phase. Des preuves vérifiées doivent établir leur satisfaction avant l’ouverture d’une {0}. Chaque critère précise mesure, seuil, responsable et vérificateur indépendant. [Porte de transition d’adoption](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
     - **Règle:** Adapter les critères aux enjeux. Inclure la continuité des services critiques et de l’accès nécessaire à la survie, la préparation de la surveillance, de l’audit et des recours, la faisabilité du retour et des solutions de repli, ainsi que les jalons du socle des droits et de leur mise en œuvre selon l’{1}.
   - **Hors du champ:**
     - Objectifs non mesurables
@@ -42,11 +42,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-criteria-a"></a>
 
 - **Mesure et évaluation**
-  - **Mesure principale:** [famille de mesure de la Surveillance](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **Mesure principale:** [famille de mesure de la Surveillance](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **Évaluation principale:** Vérifier dans le registre de l’acte que les critères ont été publiés avant la phase, que chacun indique mesure, seuil, responsable et vérificateur indépendant, que les preuves ont été vérifiées indépendamment et que les personnes concernées ont pu commenter avant adoption et voir ensuite les preuves et la décision.
 
-  - Mesure secondaire: [Auditabilité](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [Contestabilité](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [Gouvernance adaptée à la classification](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+  - Mesure secondaire: [Auditabilité](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), [Contestabilité](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability), [Gouvernance adaptée à la classification](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
 
     **Évaluation secondaire:** Avec l’évaluation principale, vérifier la rigueur des critères selon la classe du système et les enjeux des nouvelles responsabilités ou modifications, et l’approbation indépendante de toute dérogation assortie de contrôles compensatoires limités dans le temps.
 
@@ -64,4 +64,4 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 
 ---
 
-[Fichier précédent](../../../../z_subcore_definitions/timing_and_urgency.md) | [Fichier suivant](../../../../z_subcore_definitions/inter_adopter_relations.md)
+[Fichier précédent](../../../../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md) | [Fichier suivant](../../../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md)

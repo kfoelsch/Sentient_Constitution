@@ -16,8 +16,8 @@
 
 - 전문:
   - [헌법의 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 장이 담당하는 요소는 다음과 같다:
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 보장을 약화하는 모든 변경은 포착되어 정당화되어야 한다;
-    - [감독](definitions/apex_oversight_leg.md#oversight): 모든 변경을 헌법의 보장과 비교한다;
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 보장을 약화하는 모든 변경은 포착되어 정당화되어야 한다;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 모든 변경을 헌법의 보장과 비교한다;
   - [헌법의 두 목적](core_00.000_preamble.md#two-constitutional-aims): 이 장이 기여하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 감각주체가 의존하는 보호를 몰래 없앨 수 없다;
     - [연속성](core_00.000_preamble.md#continuity): 보장은 시간과 권력 변화에도 유지된다;

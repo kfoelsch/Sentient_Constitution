@@ -25,9 +25,9 @@
 
 - دیباچه:
   - [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌های این پرونده:
-    - [پاسخ‌گویی](definitions/apex_accountability_leg.md#accountability): نهاد به کرسی‌هایی پاسخ می‌دهد که کنترل نمی‌کند؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): مجامع مستقل هر بخش بررسی را راهبری و راستی‌آزمایی می‌کنند؛
-    - [مشارکت](definitions/apex_participation_leg.md#participation): اعضا، کارکنان، کاربران و جوامع متأثر شواهد می‌دهند، در صورت نیاز بی‌نام؛
+    - [پاسخ‌گویی](definitions/subcore_03.apex_accountability_leg.md#accountability): نهاد به کرسی‌هایی پاسخ می‌دهد که کنترل نمی‌کند؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): مجامع مستقل هر بخش بررسی را راهبری و راستی‌آزمایی می‌کنند؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): اعضا، کارکنان، کاربران و جوامع متأثر شواهد می‌دهند، در صورت نیاز بی‌نام؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این پرونده به آن‌ها خدمت می‌کند:
     - [شکوفایی](core_00.000_preamble.md#flourishing): موجودات آگاه می‌توانند به وضعیت گواهی‌شده نهاد تکیه کنند؛
     - [تداوم](core_00.000_preamble.md#continuity): کاستی‌ها پیش از گسترش به سامانه‌های نهاد پیدا و اصلاح می‌شوند؛

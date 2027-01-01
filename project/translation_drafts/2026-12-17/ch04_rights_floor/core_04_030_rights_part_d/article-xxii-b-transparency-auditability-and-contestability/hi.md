@@ -15,9 +15,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ (O · M · A · C)</span></strong></summary>
 
-- [पारदर्शिता](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [लेखापरीक्षण-योग्यता](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [चुनौती-योग्यता](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [पारदर्शिता](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [लेखापरीक्षण-योग्यता](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [चुनौती-योग्यता](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 </details>
 
 <br>
@@ -26,7 +26,7 @@
 
 सभी संवेदनशील प्राणियों को साझा जानकारी की वैकल्पिक व्याख्याओं की तुलना करने का अधिकार है। महत्वपूर्ण ज्ञान अवसंरचनाओं को व्याख्यात्मक विविधता बनाए रखनी चाहिए, ताकि अनेक मॉडल, रूपरेखाएँ और विश्लेषणात्मक विधियाँ सार्थक रूप से उपलब्ध रहें।
 
-- **पारदर्शिता और स्रोत-इतिहास:** [महत्वपूर्ण प्रभाव](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) वाले वितरण या संस्थागत निर्भरता से पहले निम्नलिखित दर्ज किए जाने चाहिए:
+- **पारदर्शिता और स्रोत-इतिहास:** [महत्वपूर्ण प्रभाव](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) वाले वितरण या संस्थागत निर्भरता से पहले निम्नलिखित दर्ज किए जाने चाहिए:
   - महत्वपूर्ण स्रोत;
   - विधियाँ;
   - दायरा;

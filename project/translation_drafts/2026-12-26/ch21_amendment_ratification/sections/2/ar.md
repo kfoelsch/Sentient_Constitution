@@ -16,9 +16,9 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الركائز التي يحملها هذا الفصل:
-    - [المشاركة](definitions/apex_participation_leg.md#participation): ينشر كل تغيير ويكون متاحًا للطعن قبل نفاذه;
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): يمكن تتبع كل تغيير إلى من اقترحه وأقره;
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): تراجع التغييرات علنًا ولا تصنع في الخفاء;
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): ينشر كل تغيير ويكون متاحًا للطعن قبل نفاذه;
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يمكن تتبع كل تغيير إلى من اقترحه وأقره;
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): تراجع التغييرات علنًا ولا تصنع في الخفاء;
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): كلا الهدفين اللذين يخدمهما الفصل:
     - [الازدهار](core_00.000_preamble.md#flourishing): يمكن تحسين الدستور للكائنات الواعية دون فقد ثقتها;
     - [الاستمرارية](core_00.000_preamble.md#continuity): يبقي التغيير العادل النص حيًا دون الإخلال به;

@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
-- [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/governance_architecture.md#materially-binding-act-record-a) · [A](definitions/governance_architecture.md#materially-binding-act-record-a) · [C](definitions/governance_architecture.md#materially-binding-act-record-c)
-- [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) · [O](definitions/forums_and_routing.md#defa24-essential-record) · [M](definitions/forums_and_routing.md#essential-record-a) · [A](definitions/forums_and_routing.md#essential-record-a) · [C](definitions/forums_and_routing.md#essential-record-c)
-- [قابلية التدقيق](definitions/transparency_and_audit.md#defo11-auditability) · [قابلية التدقيق](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-c)
+- [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [M](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-c)
+- [قابلية التدقيق](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [قابلية التدقيق](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *كل استخدام للأمن أو الاستخبارات أو مكافحة التجسس أو القوة أو الإكراه المستقل يترك سجل عمل رسميًا يبين ما جرى ومن وافق وكيف يُطعن فيه ومتى ينتهي. كل سجل أساسي وله نسخ احتياطية في مناطق متعددة كي لا تمحوه كارثة أو مصادرة أو استحواذ. تغير الطوارئ الترتيب ويحد السر من الاطلاع، ولا تحل سجلات الفاعل محل السجل.*
 
-كل قرار بالموافقة على استخدام السلطات الاستثنائية في المادتين XXVI وXXVII أو تنفيذه أو تمديده أو إنهائه عمل ملزم جوهريًا. يشمل أوامر المراقبة أو الجمع السري، وفتح تحقيق مكافحة التجسس أو تمديده، والنشر أو استخدام القوة، وإدخال نظام فتاك مستقل أو أداة إكراه في الاستخدام. لكل منها سجل عمل يستوفي على الأقل الحد في الفصل السادس §9. ويجب أن يبين: [سجل العمل](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
+كل قرار بالموافقة على استخدام السلطات الاستثنائية في المادتين XXVI وXXVII أو تنفيذه أو تمديده أو إنهائه عمل ملزم جوهريًا. يشمل أوامر المراقبة أو الجمع السري، وفتح تحقيق مكافحة التجسس أو تمديده، والنشر أو استخدام القوة، وإدخال نظام فتاك مستقل أو أداة إكراه في الاستخدام. لكل منها سجل عمل يستوفي على الأقل الحد في الفصل السادس §9. ويجب أن يبين: [سجل العمل](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 
 - ما جرى ومداه والسلطة التي أجازته؛
 - من طلبه ومن وافق عليه مستقلًا وعلى أي أساس ومن يحفظ السجل؛
@@ -35,7 +35,7 @@
 
 يجوز لسجل رسمي قائم أن يؤدي هذا الغرض إذا احتوى كل ذلك، ولا يلزم تكرار منفصل.
 
-صفة السجل الأساسي: كل سجل مطلوب هنا سجل أساسي، وله نسخ مادية في مناطق منفصلة لدى أمناء مستقلين كي لا تمحوه كارثة واحدة أو مصادرة أو أمر قانوني أو استحواذ، مع صون حدود السرية والوصول. [سجل أساسي](definitions/forums_and_routing.md#defa24-essential-record)
+صفة السجل الأساسي: كل سجل مطلوب هنا سجل أساسي، وله نسخ مادية في مناطق منفصلة لدى أمناء مستقلين كي لا تمحوه كارثة واحدة أو مصادرة أو أمر قانوني أو استحواذ، مع صون حدود السرية والوصول. [سجل أساسي](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)
 
 الطوارئ تغير الترتيب: عند الفعل قبل الموافقة بموجب الفصل السادس §8 والفصل السادس عشر §5.1 يسجل السبب والنطاق والبدء والانتهاء فورًا أو حالما يمكن ماديًا. استمرار الفعل يتطلب موافقة مستقلة تسجل أيضًا. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 

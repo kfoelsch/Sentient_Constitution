@@ -12,17 +12,17 @@
 
 - ต้นทาง: [§1](#1-purpose-role-and-scope) *วัตถุประสงค์*
 - ปลายทาง: [§3.2](#32-proposal-hearing-and-comment-window) ข้อเสนอ การรับฟัง และช่วงแสดงความคิดเห็น
-- อ่านร่วมกับ: [บทที่ 3 *ประมวล*](definitions/corpus_and_authority.md#defi13-corpus) และ [*แกนย่อย*](definitions/corpus_and_authority.md#subcore)
+- อ่านร่วมกับ: [บทที่ 3 *ประมวล*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) และ [*แกนย่อย*](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)
 </details>
 
 <br>
 
 *กล่าวอย่างง่าย กระบวนการเดียวแก้ไขแกนหลัก แกนย่อย และข้อความการนำไปใช้ การแก้ไขข้อความแกนหลักโดยแทรกในการแก้เอกสารนำไปใช้ทำไม่ได้*
 
-กระบวนการนี้แก้ไขรัฐธรรมนูญทุกชั้นและ [ประมวล](definitions/corpus_and_authority.md#defi13-corpus) ของรัฐธรรมนูญ:
+กระบวนการนี้แก้ไขรัฐธรรมนูญทุกชั้นและ [ประมวล](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) ของรัฐธรรมนูญ:
 
 - **ไฟล์แกนหลัก:** การเปลี่ยนแกนหลักเป็นการแก้ไขรัฐธรรมนูญนี้
-- **ไฟล์แกนย่อย:** การเปลี่ยนไฟล์ [แกนย่อย](definitions/corpus_and_authority.md#subcore) เป็นการแก้ไขรัฐธรรมนูญนี้
+- **ไฟล์แกนย่อย:** การเปลี่ยนไฟล์ [แกนย่อย](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) เป็นการแก้ไขรัฐธรรมนูญนี้
 - **ข้อความการนำไปใช้:** ไฟล์ที่ระบุในประมวลแก้ไขด้วยกระบวนการเดียวกัน
 
 ทุกการเปลี่ยนแปลงต้องทำตามบทนี้ทั้งหมด รวมถึงการทบทวนเข้มงวดตาม**ส่วนที่ 4** หากกระทบสิทธิ ห้ามเปลี่ยนข้อความแกนหลักหรือแกนย่อยในลักษณะแก้ข้อความการนำไปใช้

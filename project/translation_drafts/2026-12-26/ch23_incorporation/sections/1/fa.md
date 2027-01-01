@@ -11,19 +11,19 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - ارجاعات بالادست:
-  - [**پیکره**](definitions/corpus_and_authority.md#defi13-corpus) (*فهرست متن اجرایی و چارچوب نگهداری*);
-  - [**اهمیت مادی**](definitions/materiality_and_scrutiny.md#defo-s16-materiality) و
-  - [**اثر مادی**](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) in
+  - [**پیکره**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*فهرست متن اجرایی و چارچوب نگهداری*);
+  - [**اهمیت مادی**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) و
+  - [**اثر مادی**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) in
   - [فصل سوم](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*ارجاع‌شده در §3*);
   - [فصل دوم](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (
-  - [**ایمنی (قید قانون اساسی)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [**حقیقت (قید قانون اساسی)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), تناسب، ضرورت، ارزیابی سیستمی).
+  - [**ایمنی (قید قانون اساسی)**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [**حقیقت (قید قانون اساسی)**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), تناسب، ضرورت، ارزیابی سیستمی).
 - ارجاعات پایین‌دست: [§3 نگهداری، نسخه‌ها و اثر اجرایی](#3-custody-editions-and-operative-effect) (*چه اجرا می‌شود، کدام نسخه تثبیت است و چه کسی نگه می‌دارد*); [§4 تضمین‌ها](#4-safeguards) (*قواعد منع تغییر خاموش و دور زدن*); [§5 چارچوب پذیرش و دامنه اختیار](#5-adoption-framing-and-scope-of-authority) (*چگونگی توصیف پذیرش و صلاحیت*).
 - همراه با:
   - [فصل چهارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*مرزهای تفسیر حداقل حقوق*);
-  - [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [اعتماد](definitions/stewardship_and_trust.md#defc41-trust), و
-  - [اعتمادپذیری](definitions/stewardship_and_trust.md#defc43-trustworthiness) in
+  - [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [اعتماد](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust), و
+  - [اعتمادپذیری](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) in
   - [فصل سوم](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000);
   - [فصل دوم §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*رویه تعارض — اینجا تکرار نمی‌شود*);
   - [زیربخش 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) و
@@ -42,11 +42,11 @@
 
 **نقش:** این فصل اعتبار فایل‌های اجرایی را تعیین می‌کند. در صورت پذیرش معتبر:
 
-- فایل‌های تعیین‌شده **متن اجرایی** در مدخل [**پیکره**](definitions/corpus_and_authority.md#defi13-corpus) در [فصل سوم](core_03.000_definitions_home.md#chapter-three-foundational-definitions) به عنوان **متن اجرایی معتبر** برای تعهدات مربوط الزام‌آورند.
+- فایل‌های تعیین‌شده **متن اجرایی** در مدخل [**پیکره**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) در [فصل سوم](core_03.000_definitions_home.md#chapter-three-foundational-definitions) به عنوان **متن اجرایی معتبر** برای تعهدات مربوط الزام‌آورند.
 - آن فایل‌ها جزئیات اجرای قانون اساسی را فراهم می‌کنند. طبق **فصل دوم** خوانده می‌شوند و جایگزین قانون اساسی نیستند.
 - گردآوردن فایل‌ها در یک سند برای بسته‌بندی، تا وقتی در آن فهرست‌اند، وضعیتشان را **تغییر نمی‌دهد**.
 - ارجاع به **فصل بیست و سوم** یا فایل ادغام‌شده در هر جای این مجلدها تعهدات **پذیرفته‌شده** متناظر را فرا می‌خواند، اما فقط **در موارد قابل اعمال** و **در محدوده اعلام‌شده پذیرش**.
-- [زیربخش هسته](definitions/corpus_and_authority.md#subcore) **متن اجرایی نیست**. بخشی از قانون اساسی است، بدون ادغام جداگانه همه پذیرندگان را ملزم می‌کند و نسخه همان فصل‌هایی که به آن‌ها تعلق دارد آن را تثبیت می‌کند.
+- [زیربخش هسته](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) **متن اجرایی نیست**. بخشی از قانون اساسی است، بدون ادغام جداگانه همه پذیرندگان را ملزم می‌کند و نسخه همان فصل‌هایی که به آن‌ها تعلق دارد آن را تثبیت می‌کند.
 
 **دامنه فصل:** این فصل شامل موارد زیر است:
 

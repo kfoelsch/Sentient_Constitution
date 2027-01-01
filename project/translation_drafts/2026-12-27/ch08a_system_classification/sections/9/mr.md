@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- पूर्वसंदर्भ: [क्षेत्रविशिष्ट महत्त्व](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [प्रकरण पाच §3 प्रणाली आणि संस्थात्मक सनदा कधी आवश्यक आहेत](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- पूर्वसंदर्भ: [क्षेत्रविशिष्ट महत्त्व](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [प्रकरण पाच §3 प्रणाली आणि संस्थात्मक सनदा कधी आवश्यक आहेत](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - यासोबत वाचा: [CS-8.305 §7.4 प्रणाली वर्गीकरण नोंदीला आव्हान](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record); [उपप्रकरण 9-F §5 प्रमाणनाला आव्हान](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
 
 </details>

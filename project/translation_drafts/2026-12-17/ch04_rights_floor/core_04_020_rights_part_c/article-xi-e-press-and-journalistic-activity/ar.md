@@ -16,10 +16,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الصحافة والعمل الصحفي](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [O](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [M](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [A](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [C](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-c)
-- [التدقيق المعزز](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
-- [الضرورة](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [التناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [الصحافة والعمل الصحفي](definitions/subcore_03.continuity_privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [M](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-c)
+- [التدقيق المعزز](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-c)
+- [الضرورة](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [التناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -28,7 +28,7 @@
 
 تقرر هذه المادة حماية مشددة للنشاط الصحفي وأرضية التغطية النقدية:
 
-- **الصحافة والنشاط الصحفي (التدقيق المشدد):** تخضع إجراءات الدولة والمشغّلين التي تستهدف النشاط الصحفي — جمع الأخبار وحماية المصادر والتحقيق والنشر الذي يؤدي وظيفة الصحافة — لـ[التدقيق المشدد](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny).
+- **الصحافة والنشاط الصحفي (التدقيق المشدد):** تخضع إجراءات الدولة والمشغّلين التي تستهدف النشاط الصحفي — جمع الأخبار وحماية المصادر والتحقيق والنشر الذي يؤدي وظيفة الصحافة — لـ[التدقيق المشدد](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny).
   - لا ينشئ هذا الحكم أرضية حقوق مستقلة للكائنات الواعية التي تُعرّف بصفتها صحفيين.
   - عندما تكون وظيفة الإجراء إعاقة النشاط الصحفي:
     - يكون التدقيق في **الضرورة** و**التناسب** مشددًا؛

@@ -25,8 +25,8 @@ Los Registros de Posición circulan entre adoptantes y de ellos se extraen efect
 
 - Preámbulo:
 - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad): los componentes que abarca este archivo:
-  - [Responsabilidad](definitions/apex_accountability_leg.md#accountability): toda medición identifica la vía y las fuentes en que se basa;
-  - [Supervisión](definitions/apex_oversight_leg.md#oversight): los revisores pueden comprobar una medición con las mismas tablas en todas partes;
+  - [Responsabilidad](definitions/subcore_03.apex_accountability_leg.md#accountability): toda medición identifica la vía y las fuentes en que se basa;
+  - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): los revisores pueden comprobar una medición con las mismas tablas en todas partes;
 - [Dos Objetivos Constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos objetivos a los que sirve este archivo:
   - [Prosperidad](core_00.000_preamble.md#flourishing): el cuidado, la reparación, la enseñanza y la autonomía se nombran como vías de beneficio;
   - [Continuidad](core_00.000_preamble.md#continuity): ecología y diligencia son un ámbito propio en ambos ejes;

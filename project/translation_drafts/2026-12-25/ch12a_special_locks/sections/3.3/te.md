@@ -32,7 +32,7 @@
       - ఏర్పాటు తనిఖీ లేదా ధృవీకరణలో ఉత్తీర్ణత పొందడం;
   - నివేదిక లేదా నిరాకరణ ఆ సంస్థ లేదా వ్యాపార సంస్థకు సంబంధించినప్పుడు రక్షిత నివేదకునిపై లేదా చట్టవిరుద్ధమైన, రాజ్యాంగ విరుద్ధమైన ఆదేశాన్ని తిరస్కరించిన వ్యక్తిపై ఏ విధంగానైనా ప్రతీకారం తీర్చుకోవడం;
 - **అణచివేత మరియు బహుమతులు:**
-  - సంస్థ లేదా వ్యాపార సంస్థ ద్వారా చేసిన [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) నివేదికను అణచివేయడం, పాతిపెట్టడం లేదా స్వీకరించకపోవడం, [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) రేఖ దాటినట్లు అంతర్గత వ్యక్తి నివేదికతో సహా; లేదా
+  - సంస్థ లేదా వ్యాపార సంస్థ ద్వారా చేసిన [Protected Reporting (Whistleblowing)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) నివేదికను అణచివేయడం, పాతిపెట్టడం లేదా స్వీకరించకపోవడం, [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) రేఖ దాటినట్లు అంతర్గత వ్యక్తి నివేదికతో సహా; లేదా
   - [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) కింద నోటీసు తర్వాత సంస్థ లేదా వ్యాపార సంస్థ ద్వారా పొందిన అసమలేఖిత బహుమతిని తెలిసి ఉంచుకోవడం.
 
 **నిరోధం మూసివేసేవి**
@@ -47,7 +47,7 @@
 - **దీనివల్ల మాత్రమే పరిమితం కానివి:**
   - **ఇతర సంస్థలు మరియు వాటాలు:**
     - నిరోధిత మార్గం వెలుపల సంస్థను లేదా వ్యాపార సంస్థను స్థాపించడం లేదా నడిపించడం;
-    - సంబంధిత సంస్థతో సహా ఏ సంస్థలోనైనా చేరడం, పనిచేయడం, సేవలు పొందడం లేదా పాలన, నియంత్రణ, యాజమాన్య అధికారం లేని పాత్రలో [భాగస్వామి](definitions/collective_choice_and_association.md#defp-s61-stakeholder) కావడం;
+    - సంబంధిత సంస్థతో సహా ఏ సంస్థలోనైనా చేరడం, పనిచేయడం, సేవలు పొందడం లేదా పాలన, నియంత్రణ, యాజమాన్య అధికారం లేని పాత్రలో [భాగస్వామి](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) కావడం;
   - **సంస్థ, కలిగిన వాటాలు, కనీసాలు:**
     - మరొక చట్టబద్ధ అధికారి నడిపించగల సంస్థ లేదా వ్యాపార సంస్థ ఉనికి లేదా నిర్వహణ;
     - నియంత్రణ, ఓటు, నియామకాలపై మాటలేని నిష్క్రియ వాటాలు, వాటి నుండి చెల్లించాల్సిన పరిహారం వసూలు చేయవచ్చు; లేదా

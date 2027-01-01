@@ -141,10 +141,10 @@ A right that cannot be brought before someone independent is only a hope. Disput
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): all four legs meet in a forum:
-    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): the sentient affected must be heard;
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): someone must answer for the decision;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): an independent institution checks what was done;
-    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): relief that comes too late is no relief;
+    - [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): the sentient affected must be heard;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): someone must answer for the decision;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): an independent institution checks what was done;
+    - [Timeliness](z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness): relief that comes too late is no relief;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), since disputes left open wear down the shared systems sentients depend on;
 - Chapter Two (*Values and Principles*) principles:
   - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness): above all, a forum must be fair, or none of this holds;
@@ -211,7 +211,7 @@ It does **not** specify docket rules, staffing, budgets, granular procedure, or 
      - [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), with component roles set in [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles).
    - A certification does **not** replace standing measurement ([Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)).
 
-2. **Standing pipeline** (Chapters Ten–Fourteen, applying Chapters Two through Four and designated [corpus](z_subcore_definitions/corpus_and_authority.md#defi13-corpus) implementation norms in disputes)
+2. **Standing pipeline** (Chapters Ten–Fourteen, applying Chapters Two through Four and designated [corpus](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) implementation norms in disputes)
    - Primary-stakes routing, merits review where assigned, transfer, consolidation, certification coordination, and remedy sequencing for standing-related disputes.
    - Standing Records, effects, and anti-constitutional-misconduct designation (ACMD) stay under Chapters Ten and Fourteen. A filed case is not standing by itself, and forum narrative must not substitute for Chapter Ten (*Standing Assessment*) standing measurement ([Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 
@@ -334,7 +334,7 @@ Two limits keep that work in its place:
 <a id="dispute-sequencing"></a>
 Inside a system, institution, or decision area that is already authorized, an ordinary dispute goes in two steps:
 
-- It first uses the published [Stakeholder System Participation](z_subcore_definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) path for challenges and due process.
+- It first uses the published [Stakeholder System Participation](z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) path for challenges and due process.
 - This chapter sends the matter to the forum that fits its primary stake, under **section 4**, when that path:
   - leaves the result still contested;
   - does not exist;
@@ -494,12 +494,12 @@ Three asymmetry rules keep routing available where the table assigns the stake:
 
 #### 5.1 Intakes
 
-A case reaches a forum in one of four ways: as a **direct case** (a [Direct Case](z_subcore_definitions/forums_and_routing.md#defa23-direct-case)), or as a [Review Case](z_subcore_definitions/forums_and_routing.md#defa215-review-case) that contests a Certification Record, a Standing Record, or an Adoption Transition Record. The intake triage body records the intake kind on the [Forum Case Record](z_subcore_definitions/forums_and_routing.md#defa25-forum-case-record) at filing. What arrives, the first step, and how each kind is routed are in [Subcore 15-B §3 Intake Table](subcore_15.020_forum_case_seats_contest_routing.md#3-intake-table). Where delay would materially endanger rights, evidence, independence, or practical restoration, a review case has direct access to a forum.
+A case reaches a forum in one of four ways: as a **direct case** (a [Direct Case](z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa23-direct-case)), or as a [Review Case](z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case) that contests a Certification Record, a Standing Record, or an Adoption Transition Record. The intake triage body records the intake kind on the [Forum Case Record](z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) at filing. What arrives, the first step, and how each kind is routed are in [Subcore 15-B §3 Intake Table](subcore_15.020_forum_case_seats_contest_routing.md#3-intake-table). Where delay would materially endanger rights, evidence, independence, or practical restoration, a review case has direct access to a forum.
 
 These rules apply to every intake:
 
 - A claim is routed by what it contests in substance, not by how it is filed. A claim that in substance contests a Certification Record, a Standing Record, or an Adoption Transition Record is a review case.
-- A transfer, consolidation, or referral between forums continues the same case. The case keeps its intake kind and its [Forum Case Record](z_subcore_definitions/forums_and_routing.md#defa25-forum-case-record), and only the lead changes (**section 6**). A move that changes the lead is one automated step that updates the docket portal and sends alerts ([CF-15.415 §12 Transfer Procedure](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-12-transfer-procedure)).
+- A transfer, consolidation, or referral between forums continues the same case. The case keeps its intake kind and its [Forum Case Record](z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record), and only the lead changes (**section 6**). A move that changes the lead is one automated step that updates the docket portal and sends alerts ([CF-15.415 §12 Transfer Procedure](z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-12-transfer-procedure)).
 - A direct case may end in a verified violation finding that opens or corrects a Standing Record. The forum then acts as record-opening authority on the terms in [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), and a contest of that Standing Record is a new review case heard by a forum that did not make the finding.
 
 <a id="52-seats-in-a-forum-case"></a>
@@ -520,7 +520,7 @@ The full seat table and the rules for each kind of party are in [Subcore 15-B §
 
 A forum works with four kinds of record, and none of them by itself changes anyone's standing:
 
-- A [**forum case record**](z_subcore_definitions/forums_and_routing.md#defa25-forum-case-record) is the forum's file on the dispute before it. That Forum Case Record tracks:
+- A [**forum case record**](z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) is the forum's file on the dispute before it. That Forum Case Record tracks:
   - the claims;
   - evidence;
   - routing choices;
@@ -528,7 +528,7 @@ A forum works with four kinds of record, and none of them by itself changes anyo
   - questions for ruling; and
   - final findings in that case.
 - A **System or Institutional Certification Record** states a certification outcome and its limits on reliance. It is kept under [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) and [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
-- A **Standing Record** is a Chapter Ten (*Standing Assessment*) **contribution Standing Record** or **violation Standing Record**, as required by [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (see [Standing Record](z_subcore_definitions/standing.md#defa312-standing-record)).
+- A **Standing Record** is a Chapter Ten (*Standing Assessment*) **contribution Standing Record** or **violation Standing Record**, as required by [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (see [Standing Record](z_subcore_definitions/subcore_03.accountability_standing.md#defa312-standing-record)).
 - An **Adoption Transition Record** is an adopter's published, running record of its Adoption Transition: its phase gates, Rights-Floor ledger, and interim authority. The adopter keeps it under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*). A forum reviews it only on a contest under **section 5.6**; the forum does not keep it.
 
 These two rules keep the kinds of record apart:
@@ -563,7 +563,7 @@ These rules cover how forum work reaches Standing Records:
 
 #### 5.4 Contests of Certification Records
 
-A certification contest is a [Review Case](z_subcore_definitions/forums_and_routing.md#defa215-review-case). The paths and who takes each are in full in [Subcore 15-B §5 Certification Contest Paths](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths). Their guarantees are:
+A certification contest is a [Review Case](z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). The paths and who takes each are in full in [Subcore 15-B §5 Certification Contest Paths](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths). Their guarantees are:
 
 - **Four paths into the forums:** the published record challenge path, the component forum path, the lead-integrity path, and the escalation path, which are routes into the forums and not a new forum. Internal operator review, vendor attestation, or technical sign-off is not the published path.
 - **The clock runs from receipt:** a challenge is logged on the Certification Record, and the tier windows under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) run from its receipt.
@@ -574,7 +574,7 @@ A certification contest is a [Review Case](z_subcore_definitions/forums_and_rout
 
 #### 5.5 Contests of Standing Records
 
-A Standing-Record contest is a [Review Case](z_subcore_definitions/forums_and_routing.md#defa215-review-case). The full rules are in [Subcore 15-B §6 Standing-Record Contests](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests). Their guarantees are:
+A Standing-Record contest is a [Review Case](z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). The full rules are in [Subcore 15-B §6 Standing-Record Contests](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests). Their guarantees are:
 
 - **Any time, from receipt:** a Standing Record may be contested before or after any filing; the challenge is logged and the Standing Record set *under challenge*, and the tier windows run from receipt.
 - **Never back to its author:** a contest of a Standing Record opened by a Backup Record Authority goes to a forum with jurisdiction, never back to that authority.
@@ -587,7 +587,7 @@ A Standing-Record contest is a [Review Case](z_subcore_definitions/forums_and_ro
 
 #### 5.6 Contests of Adoption Transition Records
 
-A contest of an [Adoption Transition Record](z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) is a [Review Case](z_subcore_definitions/forums_and_routing.md#defa215-review-case). The full rules are in [Subcore 15-B §7 Adoption Transition Record Contests](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Their guarantees are:
+A contest of an [Adoption Transition Record](z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) is a [Review Case](z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). The full rules are in [Subcore 15-B §7 Adoption Transition Record Contests](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Their guarantees are:
 
 - **What may be contested:** an affected sentient, institution, community, or oversight body may contest a phase-gate decision, an enforcement-readiness declaration, an unverifiable ledger entry, interim authority beyond its limits, or a provisional entry presented as settled.
 - **Independent hearing:** no office in the adopter's own line, no ledger owner, no Adoption Transition authority, and no party that made the contested decision holds a seat on the review.
@@ -603,10 +603,10 @@ A contest of an [Adoption Transition Record](z_subcore_definitions/adoption_and_
 
 Forum Case Records are kept where the sentients who need them can reach them and where no single failure can erase them.
 
-- The public part of a Forum Case Record is kept in the [Constitutional Library](z_subcore_definitions/forums_and_routing.md#defa22-constitutional-library). The restricted part is kept whole in the [Constitutional Archive](z_subcore_definitions/forums_and_routing.md#defa21-constitutional-archive), and every sealed item leaves a marker in the Library.
+- The public part of a Forum Case Record is kept in the [Constitutional Library](z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library). The restricted part is kept whole in the [Constitutional Archive](z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive), and every sealed item leaves a marker in the Library.
 - A custodian independent of the forum that made the entries keeps the Library and the Archive.
 - When a matter closes, each non-routine entry gets a physical backup, held offline and apart from the forum's own systems. Routine entries do not need one, and doubt resolves as non-routine.
-- An [Essential Record](z_subcore_definitions/forums_and_routing.md#defa24-essential-record) keeps its physical backup in at least three separate places in different regions. Standing Records at slot 5 and above are Essential Records ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).
+- An [Essential Record](z_subcore_definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) keeps its physical backup in at least three separate places in different regions. Standing Records at slot 5 and above are Essential Records ([Subcore 10-B §8.5 Physical Backup and Certified Copies](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)).
 
 <a id="58-review-submissions"></a>
 
@@ -617,15 +617,15 @@ System and institutional certification reviews, civic panels, and special inquir
 **Receiving and answering submissions**
 
 - **Where to send them:** Provide accessible ways to send comments, objections, concerns, and evidence to the record seat holder or any assigned forum. A panel, inspector, or investigator conducting the review also accepts submissions.
-- **Forwarding:** Anyone receiving a submission for the record seat holder must pass it on within the [matching intake target](z_subcore_definitions/timing_and_urgency.md#defc-i41-tier-window) under [Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
+- **Forwarding:** Anyone receiving a submission for the record seat holder must pass it on within the [matching intake target](z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i41-tier-window) under [Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds).
 - **One entry for each submission:** The record seat holder logs the date, source, and forum or reviewer concerned, acknowledges receipt to the submitter, forwards the submission to that forum or reviewer, and records how it was handled.
 - **No screening:** The record seat holder may not judge relevance or weight, refuse a submission, drop it, or delay it.
 
 **Protecting submitters and publishing the log**
 
 - **Anonymous or confidential submissions:** A submitter may request anonymity or confidentiality. The lead forum decides the request. Until it decides, withhold the submitter's identity and any identifying details from everyone, including the institution or operator under review.
-- **Decision:** If protection is warranted under [Protected Reporting (Whistleblowing)](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), keep the identity confidential while logging and forwarding the submission. Otherwise the forum must notify the submitter before disclosure and give them the opportunity to withdraw it.
-- **Retaliation:** Retaliating against a submitter or interfering with a submission is [Protected Reporting Retaliation and Access Interference](z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+- **Decision:** If protection is warranted under [Protected Reporting (Whistleblowing)](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), keep the identity confidential while logging and forwarding the submission. Otherwise the forum must notify the submitter before disclosure and give them the opportunity to withdraw it.
+- **Retaliation:** Retaliating against a submitter or interfering with a submission is [Protected Reporting Retaliation and Access Interference](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 - **Public access:** Publish the log with the System Certification Record, Institutional Certification Record, panel report, or inquiry report, as applicable. Anyone may read it, subject to the protections above and the disclosure rules for that review.
 
 <a id="6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture"></a>

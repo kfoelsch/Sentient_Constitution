@@ -57,8 +57,8 @@
 
 চূড়ান্ত ACMD-এর জন্য প্রয়োজন।
 
-- [সর্বোচ্চ যাচাই](definitions/materiality_and_scrutiny.md#highest-scrutiny) অনুসারে পর্যালোচনা;
-- [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- [সর্বোচ্চ যাচাই](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny) অনুসারে পর্যালোচনা;
+- [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - প্রকাশিত প্রতিকার নিয়ন্ত্রণ;
 - নিশ্চিত হলে আনুপাতিক নিষেধাজ্ঞা বা মেরামত; এবং
 - দশম অধ্যায়ের সংশ্লিষ্ট অবস্থানগত পরিণতি।

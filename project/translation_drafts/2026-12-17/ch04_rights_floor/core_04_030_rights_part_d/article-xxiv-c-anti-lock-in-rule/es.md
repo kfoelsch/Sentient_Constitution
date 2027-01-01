@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definiciones (O · M · A · C)</span></strong></summary>
 
-- [Bloqueo sistémico](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [Dependencia](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [Agencia significativa](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [Bloqueo sistémico](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-c)
+- [Dependencia](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [Agencia significativa](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -37,4 +37,4 @@ Las barreras artificiales cuyo efecto principal sea impedir el ejercicio de los 
 - la retención de información materialmente necesaria para una transición práctica;
 - la dependencia de formatos, interfaces o protocolos cerrados cuando una alternativa abierta satisface los requisitos y otras personas dependen del sistema, sin justificación conforme al **Artículo XXIV-D** (*Formatos y estándares abiertos*).
 
-La regla se aplica más allá de los costos de transacción proporcionales y también cuando esté implicado el [Bloqueo sistémico](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) (**Capítulo Tres**).
+La regla se aplica más allá de los costos de transacción proporcionales y también cuando esté implicado el [Bloqueo sistémico](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) (**Capítulo Tres**).

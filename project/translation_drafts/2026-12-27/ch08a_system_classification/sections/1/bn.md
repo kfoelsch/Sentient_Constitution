@@ -13,9 +13,9 @@
 
 - মূল সূত্র: [অষ্টম অধ্যায় ব্যবস্থা সামঞ্জস্য প্রত্যয়ন](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [উপমূল 8-B ব্যবস্থা সামঞ্জস্য প্রত্যয়ন মূল্যায়ন](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - সঙ্গে পড়ুন:
-  - [ঝুঁকি](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [গুরুত্বপূর্ণ প্রভাব](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [নির্ভরতা](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); এবং
+  - [ঝুঁকি](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [গুরুত্বপূর্ণ প্রভাব](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [নির্ভরতা](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency); এবং
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*ব্যবস্থা শ্রেণিবিন্যাসের প্রক্রিয়া*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [অষ্টম অধ্যায় ব্যবস্থা সামঞ্জস্য প্রত্যয়ন](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) এবং [উপমূল 8-B — ব্যবস্থা সামঞ্জস্য প্রত্যয়ন — মূল্যায়ন](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) ব্যবস্থা শ্রেণিবিন্যাসকে প্রত্যয়ন ও পর্যালোচনায় প্রয়োগ করে।
 - [তৃতীয় অধ্যায় ভিত্তিমূলক সংজ্ঞা](core_03.000_definitions_home.md#chapter-three-foundational-definitions) প্রামাণ্য সংজ্ঞাগুলো নির্ধারণ করে *ঝুঁকি*, *গুরুত্বপূর্ণ প্রভাব*, এবং *নির্ভরতা*; এই উপমূল সেই অর্থ ব্যবহার করে ব্যবস্থা কীভাবে শ্রেণিবদ্ধ হয় তা নির্ধারণ করে।
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*ব্যবস্থা শ্রেণিবিন্যাসের প্রক্রিয়া*) শ্রেণিবিন্যাস নথিভুক্ত, প্রকাশ, নিরীক্ষা ও চ্যালেঞ্জ করার পদ্ধতি নির্ধারণ করে। §9 (*সরল শ্রেণিবিন্যাস চ্যালেঞ্জ পদ্ধতি*) এ বিষয়ে চ্যালেঞ্জ কীভাবে [ক্ষেত্রবিশেষের গুরুত্ব](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) সেই পথে চলে তা নির্ধারণ করে।
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*ব্যবস্থা শ্রেণিবিন্যাসের প্রক্রিয়া*) শ্রেণিবিন্যাস নথিভুক্ত, প্রকাশ, নিরীক্ষা ও চ্যালেঞ্জ করার পদ্ধতি নির্ধারণ করে। §9 (*সরল শ্রেণিবিন্যাস চ্যালেঞ্জ পদ্ধতি*) এ বিষয়ে চ্যালেঞ্জ কীভাবে [ক্ষেত্রবিশেষের গুরুত্ব](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) সেই পথে চলে তা নির্ধারণ করে।
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*অত্যাবশ্যক ব্যবস্থার অভিভাবকত্ব*) অভিভাবকের বাধ্যবাধকতা নির্ধারণ করে। [উপমূল 9-A §6 অভিভাবক হিসেবে শ্রেণিবিন্যাস](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) কে অভিভাবক তা নির্ধারণ করে।
 
 **উপমূলের পরিসর:** এই উপমূল অন্তর্ভুক্ত করে:

@@ -9,7 +9,7 @@
 
 #### 5.6 采纳过渡记录质疑
 
-质疑[采纳过渡记录](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)属于[复审案件](definitions/forums_and_routing.md#defa215-review-case)。完整规则见[子核心15-B §7 采纳过渡记录质疑](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests)。保障如下。
+质疑[采纳过渡记录](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record)属于[复审案件](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)。完整规则见[子核心15-B §7 采纳过渡记录质疑](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests)。保障如下。
 
 - **可质疑事项：**受影响的有感知主体、机构、社群或监督机构可质疑关口决定、执行就绪声明、无法核实的账目、越界临时权限或被当作已定的暂定条目。
 - **独立审理：**采纳方自身体系内办公室、账簿所有者、采纳过渡机关及作出被质疑决定的当事方均不得占复审席。

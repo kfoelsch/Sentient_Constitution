@@ -15,7 +15,7 @@
 
 ---
 
-Subcore 18-F is the constitutional owner of **[Exceptional Powers Oversight](z_subcore_definitions/force_and_coercion.md#defa47-exceptional-powers-oversight)**. It sets the one standard of civilian command, assembly oversight, prior authorization, independent review, expiring secrecy, protected reporting, and remedy that applies to every organized body that holds force or covert power.
+Subcore 18-F is the constitutional owner of **[Exceptional Powers Oversight](z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa47-exceptional-powers-oversight)**. It sets the one standard of civilian command, assembly oversight, prior authorization, independent review, expiring secrecy, protected reporting, and remedy that applies to every organized body that holds force or covert power.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
@@ -209,7 +209,7 @@ The panel's access is complete:
 
 The panel watches and reports; it does not command:
 
-- **Public reports:** it reports in public at least once each [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) on each covered body, withholding only details that §8 (*Act Records and Expiring Secrecy*) allows to be withheld;
+- **Public reports:** it reports in public at least once each [funding cycle](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) on each covered body, withholding only details that §8 (*Act Records and Expiring Secrecy*) allows to be withheld;
 - **Referral:** it refers suspected misconduct to the Exceptional Powers Review Office and to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), and suspected unlawful operations to the forum that authorized them;
 - **Minority reports:** any member may publish a dissent, subject to the same limits on details; and
 - **No command:** it directs no operation and approves no measure, so that it never oversees its own decisions.
@@ -242,7 +242,7 @@ The Defense Office, the [Defense Readiness Office](z_subcore_offices/subcore_07.
 Intrusive steps are approved on these terms:
 
 - **Who approves:** a covert or intrusive measure, a detention beyond the first hours, and any planned rather than immediate use of force must be authorized in advance by a forum. The covered body or its commanding authority never authorizes them;
-  - **Searches and seizures:** entering a home, or searching or taking what belongs to a sentient, also meets [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*). The forum's approval for it is a [warrant](z_subcore_definitions/privacy_and_information.md#defo-i9-warrant);
+  - **Searches and seizures:** entering a home, or searching or taking what belongs to a sentient, also meets [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*). The forum's approval for it is a [warrant](z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defo-i9-warrant);
 - **What the request shows:** each request shows the facts, the authority, why less intrusive means will not do, how long the measure lasts, and who it reaches;
 - **Emergencies:** Where delay would defeat the purpose, the covered body may act first only as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-E (*Safeguards on Covert Measures*) allows. The measure ends unless a forum confirms it within the prompt-review window.
 

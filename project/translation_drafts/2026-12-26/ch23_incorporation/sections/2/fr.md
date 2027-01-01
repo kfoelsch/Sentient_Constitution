@@ -16,9 +16,9 @@ Le texte de mise en œuvre continue de s’améliorer et les adoptants l’adopt
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers portés par ce chapitre :
-    - [Participation](definitions/apex_participation_leg.md#participation) : chacun peut savoir par quel texte l’adoptant est lié ;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : l’adoptant répond du texte exact qu’il a adopté ;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : le texte adopté est publié et peut être comparé à celui-ci ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : chacun peut savoir par quel texte l’adoptant est lié ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : l’adoptant répond du texte exact qu’il a adopté ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : le texte adopté est publié et peut être comparé à celui-ci ;
   - [Deux fins constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux fins servies par ce chapitre :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les êtres sensibles connaissent les protections qui leur sont applicables ;
     - [Continuité](core_00.000_preamble.md#continuity) : un dossier d’adoption clair stabilise le texte dans le temps ;

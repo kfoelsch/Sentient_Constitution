@@ -16,7 +16,7 @@
   - [Tiểu lõi 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) và [Chương Mười bốn](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) là chủ thể chuẩn.
 - Hạ nguồn: văn bản thực thi về cách tiến hành rà soát.
 - Đọc cùng:
-  - [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [Chương Một — sổ chủ thể phụ trách Hiến pháp](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000);
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) về lộ trình thay đổi và hợp nhất;
   - [Chương Hai mươi mốt](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) về phép thử thủ tục không trùng phân loại ô.

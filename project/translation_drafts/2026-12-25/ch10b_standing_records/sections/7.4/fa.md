@@ -13,7 +13,7 @@
 
 - موضوع سابقهٔ جایگاه؛
 - طرفی که مدعیِ مشارکت است یا نقضِ مورد نظرِ سابقهٔ جایگاه را ادعا می‌کند؛ و
-- هر دفتری در [خط کنترل مادی](definitions/governance_architecture.md#defa-s48-material-control-line) که آن طرف‌ها را به‌طور مادی کنترل می‌کند یا به‌طور مادی تحت کنترل آن‌هاست.
+- هر دفتری در [خط کنترل مادی](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) که آن طرف‌ها را به‌طور مادی کنترل می‌کند یا به‌طور مادی تحت کنترل آن‌هاست.
 
 علاوه بر این استثنا:
 

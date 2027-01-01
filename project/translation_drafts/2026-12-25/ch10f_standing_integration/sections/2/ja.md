@@ -26,8 +26,8 @@
 
 - 前文：
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)：本ファイルが担う柱：
-    - [Accountability](definitions/apex_accountability_leg.md#accountability)：測定から続く結果は公正で順序立ち、測定まで追跡できる。
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness)：結果は無期限に遅れず定まった順序で続く。
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability)：測定から続く結果は公正で順序立ち、測定まで追跡できる。
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：結果は無期限に遅れず定まった順序で続く。
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが担う二つの目的：
     - [Flourishing](core_00.000_preamble.md#flourishing)：助けと害を分離し、貢献を盾に害を隠せないようにする。
     - [Continuity](core_00.000_preamble.md#continuity)：予測可能な順序は地位が時とともにずれるのを防ぐ。

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">출처</span></strong></summary>
 
 - 상위: [제XXXIII-D조](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception)(*기존 구현, 보존 및 보상 불일치 예외*)와 [제XXXIII-G조](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives)(*비준수 재산과 시스템, 자발적 이관 유인*).
-- 함께 읽기: [자산 시정](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- 함께 읽기: [자산 시정](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

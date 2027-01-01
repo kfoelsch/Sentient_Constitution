@@ -29,14 +29,14 @@
   - 关于与总体**阻碍问责**标准的相互作用，参见[§8](#8-obstruction-of-accountability-criteria-interaction)。
 - 参照：
   - **问责与审计：**
-    - [问责](definitions/apex_accountability_leg.md#accountability),
-    - [可审计性](definitions/transparency_and_audit.md#defo11-auditability),
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [可审计性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **激励与报告：**
-    - [激励协调](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [受保护报告遭报复与准入干扰](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference),
+    - [激励协调](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [受保护报告遭报复与准入干扰](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference),
   - **俘获与真相：**
-    - [系统俘获](definitions/capture_and_resistance.md#defc-s102-system-capture),
-    - [真相（宪法约束）](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint);
+    - [系统俘获](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture),
+    - [真相（宪法约束）](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint);
   - **失调奖励：**
     - [第十二章§4.4.2 失调奖励](core_12.000_violation_consequences.md#442-misaligned-rewards)（12.000 §4.4.2），受以下规定约束
     - [第XXXIII-A条](core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out)（*分阶段采纳与权利底线连续性*）在采纳过渡期间的激励协调例外。
@@ -46,12 +46,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 (O · M · A · C)</span></strong></summary>
 
-- [问责](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [可审计性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [激励协调](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [受保护报告遭报复与准入干扰](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [O](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [M](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
-- [系统俘获](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
-- [真相（宪法约束）](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [问责](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [可审计性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [激励协调](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [受保护报告遭报复与准入干扰](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
+- [系统俘获](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
+- [真相（宪法约束）](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

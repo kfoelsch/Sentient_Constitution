@@ -12,5 +12,5 @@
 
 - तात्पुरत्या नोंदी आणि मंजुऱ्या निश्चित किंवा बदलल्या जातात;
 - अंतरिम अधिकार संपतात;
-- [स्वीकार सनद](definitions/adoption_and_transition.md#defc-i1-adoption-charter) प्रकाशित होते; आणि
-- [स्वीकार संक्रमणाची नोंद](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) संपूर्ण इतिहासासह संग्रहित होते.
+- [स्वीकार सनद](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) प्रकाशित होते; आणि
+- [स्वीकार संक्रमणाची नोंद](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) संपूर्ण इतिहासासह संग्रहित होते.

@@ -25,7 +25,7 @@
 **ఆధారం:**
 
 - పీఠిక:
-  - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) మరియు [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight), బంధించే బాహ్య హామీలు బహిరంగంగా, తనిఖీ చేయగలిగేలా ఉంటాయి కాబట్టి;
+  - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability) మరియు [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight), బంధించే బాహ్య హామీలు బహిరంగంగా, తనిఖీ చేయగలిగేలా ఉంటాయి కాబట్టి;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): [సమృద్ధి](core_00.000_preamble.md#flourishing) మరియు [కొనసాగింపు](core_00.000_preamble.md#continuity), సరిహద్దులు, ప్రభుత్వ మార్పుల ఆవల కూడా సంవేదనగల జీవుల రక్షణ, సంచార హక్కులు నిలుస్తాయి కాబట్టి;
 - రెండవ అధ్యాయ సూత్రాలు:
   - [విధుల విభజన](core_02.050_governance_incentive_application.md#173-separation-of-duties);

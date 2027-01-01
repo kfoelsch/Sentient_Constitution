@@ -9,7 +9,7 @@
 
 #### 5.4 تصدیقی ریکارڈ پر اعتراضات
 
-تصدیق پر اعتراض ایک [نظرثانی کا مقدمہ](definitions/forums_and_routing.md#defa215-review-case) ہے۔ راستے اور ہر ایک کا فورم [ذیلی متن 15-B §5 تصدیق پر اعتراض کے راستے](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths) میں تفصیل سے ہیں۔ ان کی ضمانتیں یہ ہیں:
+تصدیق پر اعتراض ایک [نظرثانی کا مقدمہ](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case) ہے۔ راستے اور ہر ایک کا فورم [ذیلی متن 15-B §5 تصدیق پر اعتراض کے راستے](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths) میں تفصیل سے ہیں۔ ان کی ضمانتیں یہ ہیں:
 
 - **فورموں تک چار راستے:** شائع شدہ ریکارڈ اعتراض، جزو فورم، مرکزی سالمیت اور اوپر بھیجنے کے راستے فورموں تک جاتے ہیں، نیا فورم نہیں۔ داخلی آپریٹر جائزہ، فروخت کنندہ کی تصدیق یا فنی منظوری شائع شدہ راستہ نہیں۔
 - **وقت وصولی سے چلتا ہے:** اعتراض تصدیقی ریکارڈ میں درج ہوتا ہے اور [باب شانزدہم §5 بروقت حل، اہمیت کے درجے اور تاخیر مخالف نظم](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) کے تحت درجوں کی مدتیں وصولی سے چلتی ہیں۔

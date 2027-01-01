@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">উৎসের সূত্র</span></strong></summary>
 
 - মূল উৎস: [অনুচ্ছেদ XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*তথ্যপরিসরের অখণ্ডতা*).
-- সঙ্গে পড়ুন: [জনতদারকির ভিত্তি প্রকাশ](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- সঙ্গে পড়ুন: [জনতদারকির ভিত্তি প্রকাশ](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলে প্রযোজ্য অংশগুলো:
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): পর্যালোচক ও জনসাধারণ ব্যবস্থার পরিচালনা যাচাই করতে পারেন;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): উন্মুক্ত তথ্য আটকে রাখার যুক্তি দিতে হয় এবং তা চ্যালেঞ্জ করা যায়;
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): অংশ নিতে সংবেদনশীল সত্তারা প্রয়োজনীয় তথ্যে পৌঁছাতে পারেন;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): পর্যালোচক ও জনসাধারণ ব্যবস্থার পরিচালনা যাচাই করতে পারেন;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): উন্মুক্ত তথ্য আটকে রাখার যুক্তি দিতে হয় এবং তা চ্যালেঞ্জ করা যায়;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): অংশ নিতে সংবেদনশীল সত্তারা প্রয়োজনীয় তথ্যে পৌঁছাতে পারেন;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইল উভয় লক্ষ্য পূরণে কাজ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সংবেদনশীল সত্তারা সময়মতো নিরাপত্তার জন্য জরুরি তথ্য পান;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): জরুরি অবস্থায় সমন্বয় অনুমতির অপেক্ষা করে না;

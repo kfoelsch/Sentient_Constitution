@@ -15,8 +15,8 @@ L등급 시스템은 보통 소규모 지역 상품, 건설 작업, 서비스, �
 **L등급 — 기준**(어느 한 경로로 최소 L등급)
 - **위험 경로:** 위험에 노출된 연간 LEQU가 [§4.1 위험선](#41-risk-line)의 L등급 범위에 도달함
 - **외부 효과 경로**(모두 성립해야 함):
-  - 외부 효과가 단일 사적 단위를 넘어가며([영역별 중대성](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit)의 정의에 따름) 중대하다. 즉 다음 중 하나다:
-    - 운영 당사자 자체 활동이 [영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 기준선을 넘음(예를 들어 타인을 구속하는 [실질적 구속 행위](definitions/governance_architecture.md#defa-s33-materially-binding-act)을 할 수 있음). 또는
+  - 외부 효과가 단일 사적 단위를 넘어가며([영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#domain-specific-materiality-private-unit)의 정의에 따름) 중대하다. 즉 다음 중 하나다:
+    - 운영 당사자 자체 활동이 [영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 기준선을 넘음(예를 들어 타인을 구속하는 [실질적 구속 행위](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)을 할 수 있음). 또는
     - 그 효과가 피해, 위험, 의존 또는 헌법적 부담을 중대하게 외부화함. 모든 기준선 아래인 일반 공동체 활동은 P등급에 남음
   - 효과가 지역적이고 제한적이며 비시스템적이고 합리적으로 억제 가능함
   - 대규모 인구, 핵심 기능 또는 기반 시스템에 높은 의존이 없음
@@ -24,7 +24,7 @@ L등급 시스템은 보통 소규모 지역 상품, 건설 작업, 서비스, �
 **L등급에 포함되는** 시스템:
 
 - **포함 범위:**
-  - 단일 감각 주체, 가구 또는 여러 참여자로 이루어진 엄격히 제한된 사적 단위를 **넘어 운영되며**, [영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 모든 기준선 아래인 일반 공동체 활동은 아님
+  - 단일 감각 주체, 가구 또는 여러 참여자로 이루어진 엄격히 제한된 사적 단위를 **넘어 운영되며**, [영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 모든 기준선 아래인 일반 공동체 활동은 아님
   - 범위, 규모, 심각도, 누적 영향이 **제한된** 외부 효과를 만듦
 - **해당하지 않는 것:**
   - 중요 기반시설, 필수 서비스, 대규모 조정 또는 사회 안정의 **운영상 전제 조건이 아님**
@@ -43,4 +43,4 @@ L등급 시스템은 보통 소규모 지역 상품, 건설 작업, 서비스, �
 - 제한적이고 대체 가능한 맥락을 넘어 조정을 중대하게 형성하거나, 중대한 영향이 여러 공동체에 미치거나, 더 큰 인구 집단·조직·시스템이 광범위하고 지속적이며 대체하기 어렵게 의존함 → **C** 이상
 - 중요 기반시설, 필수 서비스 또는 기반 시스템의 접근을 통제하거나 고장·오용이 이를 중대하게 방해할 수 있음 → **C** 이상. 단순 연결이나 이용만으로는 충분하지 않음
 - 대규모 공공 조정, 거버넌스 과정 또는 필수 자원 접근에 중대한 영향을 미침 → **C** 이상
-- 위험 결과가 L등급 미만이고 효과가 사적 단위 안에 머물거나 [영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 모든 기준선 아래인 일반 공동체 활동으로만 타인에게 미침 → **P**
+- 위험 결과가 L등급 미만이고 효과가 사적 단위 안에 머물거나 [영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 모든 기준선 아래인 일반 공동체 활동으로만 타인에게 미침 → **P**

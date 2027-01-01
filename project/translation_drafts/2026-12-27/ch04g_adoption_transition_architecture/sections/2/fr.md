@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Source: [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Gouvernance, continuité et redéfinition de la référence de transition d’adoption*).
-- À lire avec: [Transition d’adoption](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- À lire avec: [Transition d’adoption](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@ Traiter la transition d’adoption comme une liste linéaire échoue en pratique
 **Fondements:**
 
 - Préambule:
-  - [Deux objectifs constitutionnels](core_00.000_preamble.md#two-constitutional-aims) — [Épanouissement](definitions/apex_flourishing_aim.md#flourishing-constitutional) et [Continuité](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [Deux objectifs constitutionnels](core_00.000_preamble.md#two-constitutional-aims) — [Épanouissement](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) et [Continuité](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) — Participation, supervision, responsabilité et respect des délais;
 - Principes du chapitre deux:
   - [§3 Objectif fondamental : bien-être](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); et

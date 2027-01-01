@@ -25,9 +25,9 @@
 
 - 전문:
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad):
-    - [적시성](definitions/apex_timeliness_leg.md#timeliness): 소관 기구가 수행할 수 없을 때도 기능은 계속된다.
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 업무 소관 기관이 인계 비용과 책임을 진다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 어느 당사자도 수령자를 고르지 않으며 수령자는 지시를 받지 않는다.
+    - [적시성](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 소관 기구가 수행할 수 없을 때도 기능은 계속된다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 업무 소관 기관이 인계 비용과 책임을 진다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 어느 당사자도 수령자를 고르지 않으며 수령자는 지시를 받지 않는다.
   - [두 헌법적 목적](core_00.000_preamble.md#two-constitutional-aims): [연속성](core_00.000_preamble.md#continuity). 소관 기구가 실패해도 공적 기능은 존속한다.
 - 제2장 원칙:
   - [§15.7 기한 경과 시 상향 이관](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate).

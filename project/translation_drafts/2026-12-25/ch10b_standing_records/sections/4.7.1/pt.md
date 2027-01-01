@@ -9,5 +9,5 @@
 
 ##### 4.7.1 Registro de caso de fórum
 
-O arquivo do fórum sobre disputa aberta é o [**registro de caso de fórum**](definitions/forums_and_routing.md#defa25-forum-case-record), definido em [Capítulo Quinze §5 Casos de fórum: entradas, assentos, registros e contestações](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). **Não** é Registro de Status.
+O arquivo do fórum sobre disputa aberta é o [**registro de caso de fórum**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record), definido em [Capítulo Quinze §5 Casos de fórum: entradas, assentos, registros e contestações](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). **Não** é Registro de Status.
 

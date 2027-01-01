@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [తనిఖీ చేయగలగడం](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [పారదర్శకత](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [తనిఖీ చేయగలగడం](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [పారదర్శకత](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 

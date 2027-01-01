@@ -28,5 +28,5 @@ Ne pas avoir de Registre est l’état ordinaire d’un être conscient, d’une
     - Le gardien peut demander au dépositaire si un effet s’applique à cette voie. Il reçoit une réponse sur cette seule voie et ne peut la transmettre.
     - Recruter ou nommer à un rôle hors voie conditionnelle ne donne aucun droit de réponse.
 - **Notification :**
-  - À l’ouverture d’un Registre le concernant, le sujet doit être informé selon la **section 6**. Seul un besoin documenté de [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) ou de Sécurité justifie un délai limité et fixé. La notification rend la contestation possible : sans connaître le Registre, le sujet ne peut le contester ou le corriger.
+  - À l’ouverture d’un Registre le concernant, le sujet doit être informé selon la **section 6**. Seul un besoin documenté de [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ou de Sécurité justifie un délai limité et fixé. La notification rend la contestation possible : sans connaître le Registre, le sujet ne peut le contester ou le corriger.
 

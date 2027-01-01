@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - En amont : [Chapitre Sept §3 Ce qui rend un organisme indépendant](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- À lire avec : [Règle des statistiques à sens unique](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- À lire avec : [Règle des statistiques à sens unique](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 
@@ -20,6 +20,6 @@
 
 *En termes simples, toutes les garanties de confidentialité et de statistiques à sens unique des organismes indépendants s’appliquent au recensement comme au reste du travail du bureau, et les réponses au recensement ne servent jamais à modifier l’inscription de quiconque sur la liste électorale.*
 
-Le [Chapitre Sept §6.1 Traitement de l’information et vie privée](core_07.000_independent_bodies.md#61-information-handling-and-privacy) (y compris les [Sous-core 4-A Types de données](subcore_04.010_data_types.md#subcore-4-a-data-types) et la [Règle des statistiques à sens unique](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)) s’applique intégralement au recensement comme au reste du travail du bureau. En outre :
+Le [Chapitre Sept §6.1 Traitement de l’information et vie privée](core_07.000_independent_bodies.md#61-information-handling-and-privacy) (y compris les [Sous-core 4-A Types de données](subcore_04.010_data_types.md#subcore-4-a-data-types) et la [Règle des statistiques à sens unique](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule)) s’applique intégralement au recensement comme au reste du travail du bureau. En outre :
 
 - **Ce n’est pas la liste électorale :** le recensement n’est pas la liste électorale et ses réponses ne servent pas à créer ou modifier une inscription.

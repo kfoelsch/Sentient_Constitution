@@ -51,7 +51,7 @@
 - **Bütünlük** forumu, birincil paya göre yönlendirme, kendi işini yargılama yasağı güvencesi veya belgelendirme bir bileşen sorusunu başka yere vermedikçe Sistem ya da Kurum Belgelendirme Kaydının resmî lider forumu olarak kalır.
 - Sistemin maddi ekolojik maruziyeti, çevresel önkoşullara bağımlılığı, yaşam döngüsü yükü, onarım görevi ya da makul biçimde öngörülebilir ekolojik riski varsa nihai belgelendirme, doğrulama, yeniden belgelendirme veya çevresel koşullardan maddi muafiyet öncesinde **Çevre** forum ailesinin çevresel hizalama bileşen kararı (onay veya itiraz) gerekir. Lider **Bütünlük** eşgüdümü, zamanında Çevre Forumu itirazı, giderim koşulu veya karar için çevresel soru çözümlenmemişken bu kararları ya da maddi muafiyeti kesinleştiremez.
 - Belgelendirme ve doğrulama, **3-A ile 3-C Alt Çekirdekleri**, **Onuncu Bölüm**, **Dördüncü Bölüm** ve **[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*Sistem hizalama belgelendirme çalışma çizelgesi*) uyarınca kanıta dayalı, itiraz edilebilir ve izlenebilir olmalıdır.
-- Sonuçlar ve [bağlayıcı emirler](definitions/accountability_and_redress.md#defa-s14-binding-order) şunları içerebilir:
+- Sonuçlar ve [bağlayıcı emirler](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) şunları içerebilir:
   - tanıma;
   - koşullu tanıma;
   - onarım;

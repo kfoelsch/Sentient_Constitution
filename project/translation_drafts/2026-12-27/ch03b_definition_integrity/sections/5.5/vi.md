@@ -10,7 +10,7 @@
 
 *Nói đơn giản, hồ sơ kết luận là nhãn tùy chọn để chuyển tuyến và kiểm toán. Nó không quyết định định nghĩa có được đáp ứng, có vi phạm hay không, mức độ nghiêm trọng hay hệ quả.*
 
-Kết luận không tuân thủ đáng kể có thể kèm [Hồ sơ kết luận không tuân thủ](definitions/forums_and_routing.md#defa213-non-compliance-finding-profile). Hồ sơ chỉ là siêu dữ liệu định hướng và chuyển tuyến.
+Kết luận không tuân thủ đáng kể có thể kèm [Hồ sơ kết luận không tuân thủ](definitions/subcore_03.accountability_forums_and_routing.md#defa213-non-compliance-finding-profile). Hồ sơ chỉ là siêu dữ liệu định hướng và chuyển tuyến.
 
 - Có thể nêu yếu tố của [Bốn yếu tố hiến định](core_00.000_preamble.md#constitutional-tetrad) và hướng của [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims) mô tả đúng nhất thất bại, chẳng hạn Giám sát, Tham gia hoặc Trách nhiệm giải trình kết hợp với Phát triển thịnh vượng hoặc Tính liên tục.
 - Không thay đổi việc định nghĩa cơ sở có được đáp ứng và không tạo nhãn phán quyết thứ hai.

@@ -19,7 +19,7 @@
   - **集団不要：** 単独で行動する知覚主体は自身の貢献記録を求められる。憲章のない集団や制度でない集団は構成員を妨げない。
 - **入力と席：**
   - **自己資料は入力：** 請求者の説明、ログ、写真、他の構成員の分担に関する構成員の陳述は入力であり、検証ではない。
-  - **席を分離：** 同一記録を検証し保管することはできず、両席とも請求者やその[Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)内に置けない。非公式な違反記録にも同じことが当てはまる。
+  - **席を分離：** 同一記録を検証し保管することはできず、両席とも請求者やその[Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)内に置けない。非公式な違反記録にも同じことが当てはまる。
 - **限界：**
   - **形式機関の障壁なし：** 独立依拠機関があるのに非公式集団が到達できない正式制度の検証を求めることは、[Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)の恣意的な門番行為である。
   - **記録なしが原則：** 記録の存在を要求しない。[§4.2 記録がないことが原則](#42-silence-is-the-default)により、記録できるからと非公式作業を記録せず、職務分離は記録が求められたときのみ拘束する。

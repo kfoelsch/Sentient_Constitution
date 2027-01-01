@@ -19,7 +19,7 @@
 
 *กล่าวง่าย ๆ มีสี่ทางคัดค้านการรับรองและเวทีผู้รับผิดชอบแต่ละทาง*
 
-การคัดค้านการรับรองเป็น [คดีทบทวน](definitions/forums_and_routing.md#defa215-review-case) บันทึกรับรองระบบหรือสถาบันระบุสี่ทาง ([ซับคอร์ 8-F ส่วนที่ 5.2 เส้นทางโต้แย้ง](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths); [ซับคอร์ 9-F ส่วนที่ 5.2 เส้นทางโต้แย้ง](subcore_09.060_institutional_alignment_certification_records_recertification.md#52-contestability-paths)) ใช้ [การจัดลำดับข้อพิพาท](core_15.000_forum.md#dispute-sequencing) ตาม **บทที่สิบห้าส่วนที่ 4** เป็นทางเข้าเวที ไม่ใช่เวทีใหม่ และบทที่สิบห้ากำหนดผู้รับแต่ละทาง
+การคัดค้านการรับรองเป็น [คดีทบทวน](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case) บันทึกรับรองระบบหรือสถาบันระบุสี่ทาง ([ซับคอร์ 8-F ส่วนที่ 5.2 เส้นทางโต้แย้ง](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths); [ซับคอร์ 9-F ส่วนที่ 5.2 เส้นทางโต้แย้ง](subcore_09.060_institutional_alignment_certification_records_recertification.md#52-contestability-paths)) ใช้ [การจัดลำดับข้อพิพาท](core_15.000_forum.md#dispute-sequencing) ตาม **บทที่สิบห้าส่วนที่ 4** เป็นทางเข้าเวที ไม่ใช่เวทีใหม่ และบทที่สิบห้ากำหนดผู้รับแต่ละทาง
 
 - **ทางคัดค้านบันทึกที่เผยแพร่** เป็นขั้นแรกปกติของข้อพิพาทบันทึกรับรอง คำคัดค้านลงบันทึกรับรองและกรอบเวลาตาม **บทที่สิบหกส่วนที่ 5** (*การแก้ไขทันเวลา ระดับสาระสำคัญ และหลักต้านความล่าช้า*) เริ่มเมื่อรับ การทบทวนผู้ดำเนินการภายใน คำรับรองผู้ขาย หรือการลงนามเทคนิคไม่ใช่ทางนี้
 - **ทางเวทีองค์ประกอบ** ส่งคำคัดค้านข้อวินิจฉัยรับรองหนึ่งไปกลุ่มที่มีเขตอำนาจตามตารางปกติใน [ซับคอร์ 15-A — §5 ตารางเวทีปกติ](subcore_15.010_forum_intake_default_venue.md#5-default-venue-table)

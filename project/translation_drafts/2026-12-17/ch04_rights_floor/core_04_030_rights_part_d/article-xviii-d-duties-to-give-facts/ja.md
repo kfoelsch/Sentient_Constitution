@@ -18,11 +18,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義（O・M・A・C）</span></strong></summary>
 
-- [強制証言](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [O](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [M](definitions/truth_and_publication.md#compelled-testimony-a) · [A](definitions/truth_and_publication.md#compelled-testimony-a) · [C](definitions/truth_and_publication.md#compelled-testimony-c)
-- [商業的コンプライアンス](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/collective_choice_and_association.md#commercial-compliance-c)
-- [運営当事者](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
-- [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [強制証言](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [M](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-c)
+- [商業的コンプライアンス](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-c)
+- [運営当事者](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
+- [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -34,19 +34,19 @@
 
 **義務の範囲：**
 
-- **強制証言：** フォーラムの事件、調査、監査、認証における[強制証言](definitions/truth_and_publication.md#defa-i1-compelled-testimony)、または公的行為について説明責任を負う公職者への要求は、[**第XI-D条**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence)（*沈黙の権利*）が認める範囲に限られる。
+- **強制証言：** フォーラムの事件、調査、監査、認証における[強制証言](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony)、または公的行為について説明責任を負う公職者への要求は、[**第XI-D条**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence)（*沈黙の権利*）が認める範囲に限られる。
 - **記録は証言ではない：** 沈黙の権利が対象とするのは、sentientが今ここで言うよう強いられる内容である。すでに保存された記録、[第六章§9 行為記録と帰属可能な引継ぎ](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)に基づく行為記録、本人の言葉とは別に存在するその他の証拠は、それぞれ固有の規則に従い取得できる。
-- **必要な開示と回答：** 本憲法が求める開示（[商業的コンプライアンス](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)が求める事実や認証文など）および、[サブコア7-E 公共リスク局](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)の警告への回答など必要な応答は、行わなければならない。
+- **必要な開示と回答：** 本憲法が求める開示（[商業的コンプライアンス](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance)が求める事実や認証文など）および、[サブコア7-E 公共リスク局](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)の警告への回答など必要な応答は、行わなければならない。
 - **事実としての所属：** sentientの所属に関する質問が事実の質問となるのは、その所属自体が判断対象の一部である場合に限る。
 
 **強制的言論に当たらない理由：**
 
 - **メッセージでなく事実：** [**第XI-D条**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence)（*沈黙の権利*）の*強制的言論*の規則上、適法な事実提供義務（強制証言を含む）は強制的言論ではない。各義務には固有の規則と本サブ条項が適用される。
-- **商業的コンプライアンス：** [商業的コンプライアンス](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)の条件は強制的言論ではない。その条件は：
+- **商業的コンプライアンス：** [商業的コンプライアンス](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance)の条件は強制的言論ではない。その条件は：
   - 他者に何かを提供する行為に付随すること。
   - それについて検証可能な事実だけを求めること。
   - 提供物に、容易に判断または回避できない受領者に身体的または同程度に重大な害をもたらす信頼できる経路があるとの公表済み認定に基づくこと。
-  - 第三章の[*商業的コンプライアンス*](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)の定義にある四つの問いすべてに「はい」と答えられること。最初の三つ（提供、事実、リスク）は上記を扱う。第四（より軽い手段）は、次を問う。
+  - 第三章の[*商業的コンプライアンス*](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance)の定義にある四つの問いすべてに「はい」と答えられること。最初の三つ（提供、事実、リスク）は上記を扱う。第四（より軽い手段）は、次を問う。
     - より軽い措置では受領者を保護できないこと。
     - 同種の提供を行うすべての当事者に同じ規則を適用すること。
     - 条件に異議を申し立てて再審査を受けられ、その立証責任は条件を課す側にあること。
@@ -55,7 +55,7 @@
 
 **機関とシステムに特権なし：**
 
-- **運用記録は取得できる：** 機関、[運営当事者](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)、システムはこれらの義務に対する特権を持たない。運用記録、ログ、必要な開示は取得可能なままである。機関等で働くsentient本人は、[**第XI-D条**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence)（*沈黙の権利*）に基づき、自分自身についての回答を拒める。
+- **運用記録は取得できる：** 機関、[運営当事者](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)、システムはこれらの義務に対する特権を持たない。運用記録、ログ、必要な開示は取得可能なままである。機関等で働くsentient本人は、[**第XI-D条**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence)（*沈黙の権利*）に基づき、自分自身についての回答を拒める。
 
 **すべての義務に対する制限：**
 

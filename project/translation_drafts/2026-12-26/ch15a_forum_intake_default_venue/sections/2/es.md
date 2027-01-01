@@ -24,10 +24,10 @@ El foro inicial de un caso condiciona su desenlace, qué expertos son oídos, qu
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los cuatro componentes dependen de un foro predeterminado fijo:
-    - [Participación](definitions/apex_participation_leg.md#participation): un ser sintiente puede encontrar el foro sin un mapa de abogado;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): se conoce de antemano el foro principal;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): la mesa que encamina un caso no puede decidirlo;
-    - [Oportunidad](definitions/apex_timeliness_leg.md#timeliness): el caso no se detiene mientras las partes discuten dónde corresponde;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): un ser sintiente puede encontrar el foro sin un mapa de abogado;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): se conoce de antemano el foro principal;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): la mesa que encamina un caso no puede decidirlo;
+    - [Oportunidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness): el caso no se detiene mientras las partes discuten dónde corresponde;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): [Continuidad](core_00.000_preamble.md#continuity), pues las controversias que llegan pronto al foro adecuado causan menos daño duradero;
 - Principios del Capítulo Dos:
   - [§3.1 Equidad](core_02.000_values_principles.md#31-fairness): un foro predeterminado fijo es ante todo cuestión de equidad;

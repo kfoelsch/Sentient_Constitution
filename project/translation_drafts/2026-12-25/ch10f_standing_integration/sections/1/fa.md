@@ -23,7 +23,7 @@
 
 **هدف:** زیربخش 10-F به پرسش ۳ مسیر جایگاه پاسخ می‌دهد، یعنی چه چیزی از سوابق جایگاه راستی‌آزمایی‌شده در پی می‌آید. [زیربخش 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) آنچه رخ داده را برقرار می‌کند (پرسش ۱). [زیربخش 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) خوب یا بد بودن آن را اندازه می‌گیرد (پرسش ۲). این پرونده هر دو را ثابت می‌گیرد و با اعمال [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad) و [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims) سوابق راستی‌آزمایی‌شده را به پیامدها تبدیل می‌کند.
 
-**[مسیر مشروط](definitions/standing.md#defa35-gated-pathway)** نقش، امتیاز یا نوع مشخصی از دسترسی است که اثر جایگاه می‌تواند آن را باز، محدود یا بسته کند، مانند رأی در حکمرانی، داشتن اختیار در نهاد یا خدمت در مجمع. [فصل دوازدهم §3.2 پیشگیری — قفل‌های عمومی جایگاه](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) انواع آن را فهرست می‌کند.
+**[مسیر مشروط](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)** نقش، امتیاز یا نوع مشخصی از دسترسی است که اثر جایگاه می‌تواند آن را باز، محدود یا بسته کند، مانند رأی در حکمرانی، داشتن اختیار در نهاد یا خدمت در مجمع. [فصل دوازدهم §3.2 پیشگیری — قفل‌های عمومی جایگاه](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) انواع آن را فهرست می‌کند.
 
 **نقش:** جایگاه این پرونده:
 

@@ -5,15 +5,15 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 
 ## Summary
 
-- **Signed off:** 1/68 files (1.5%), 130/10,721 lines (1.2%)
-- **Pending review:** 67/68 files (98.5%), 10,591/10,721 lines (98.8%)
+- **Signed off:** 1/68 files (1.5%), 130/10,722 lines (1.2%)
+- **Pending review:** 67/68 files (98.5%), 10,592/10,722 lines (98.8%)
 
 | Category | Signed Files | Total Files | Total Lines |
 | :--- | ---: | ---: | ---: |
 | Front Doors | 0 | 5 | 768 |
 | Guides and Overviews | 1 | 5 | 1,973 |
 | Manifestos | 0 | 0 | 0 |
-| Adoption Kits | 0 | 10 | 2,931 |
+| Adoption Kits | 0 | 10 | 2,932 |
 | Easy-Entry Guides | 0 | 27 | 2,324 |
 | Implementation Guides and References | 0 | 17 | 2,349 |
 | AI Corpus Guides | 0 | 4 | 376 |
@@ -47,7 +47,7 @@ Non-binding reader-facing documents tracked under the **Support** layer of the c
 
 | Status | Document | Title | Lines |
 | :---: | :--- | :--- | ---: |
-| Pending | [implementation/adoption/ANNOUNCEMENT.md](../../implementation/adoption/ANNOUNCEMENT.md) | Public discovery and announcement (not adoption) | 310 |
+| Pending | [implementation/adoption/ANNOUNCEMENT.md](../../implementation/adoption/ANNOUNCEMENT.md) | Public discovery and announcement (not adoption) | 311 |
 | Pending | [implementation/adoption/COOPERATION_SCALING_KIT.md](../../implementation/adoption/COOPERATION_SCALING_KIT.md) | Cooperation scaling kit | 267 |
 | Pending | [implementation/adoption/FIRST_ADOPTER_KIT.md](../../implementation/adoption/FIRST_ADOPTER_KIT.md) | First-adopter and two-party cooperation kit | 301 |
 | Pending | [implementation/adoption/FIT_SITUATIONS.md](../../implementation/adoption/FIT_SITUATIONS.md) | Practical fit situations (not a founding kit) | 257 |

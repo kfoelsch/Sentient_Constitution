@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · جائزہ · تعمیل</span></strong></summary>
 
-- [باشعور وجود کا عدم اخراج](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [ضرورت](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [باشعور وجود کا عدم اخراج](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [ضرورت](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -31,7 +31,7 @@ XIII-B کے مطابق ہر باشعور وجود کو ادارے اور کار�
 - مقفل راستے پر اختیار لینا یا استعمال کرنا ممنوع ہے۔ خود یا دوسروں کے ذریعے جانشین بنانا، بشمول مالی مدد، ڈیزائن یا ہدایت، اختیار لینا ہے۔
 - لاک اٹھنے یا محدود ہونے پر ختم ہوتا ہے اور اس سے آگے نہیں جاتا۔
 
-- عارضی روک: بااختیار فورم باب 16 §4 کے تحت نامزد وجود پر لگاتا ہے اگر بیان کردہ مقصد یا آئینی حدود سے عدم مطابقت یا تشکیل اور چلانے میں دھوکے یا نقصان کا ارادہ زیادہ ممکن ہو۔ [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
+- عارضی روک: بااختیار فورم باب 16 §4 کے تحت نامزد وجود پر لگاتا ہے اگر بیان کردہ مقصد یا آئینی حدود سے عدم مطابقت یا تشکیل اور چلانے میں دھوکے یا نقصان کا ارادہ زیادہ ممکن ہو۔ [Interim Hold](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
 - نامزد ادارے میں نامزد اختیار لینے یا نئے میں منتقل کرنے سے روکتا ہے، عام تشکیل سے نہیں۔
 - اسی دفعہ کے مطابق ختم ہوتی ہے۔ یہ خلاف ورزی کا فیصلہ، لاک، حیثیت کا ریکارڈ یا اثر نہیں۔
 

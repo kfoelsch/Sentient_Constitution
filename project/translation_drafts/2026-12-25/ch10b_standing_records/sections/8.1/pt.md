@@ -20,7 +20,7 @@ A fala posterior de um registrador anterior é ponderada assim.
 
 **Como ponderar uma declaração:**
 
-- **Boa-fé e exatidão:** A autoridade lê a declaração sob [Boa-fé](definitions/truth_and_publication.md#defa-i4-good-faith) salvo indicação contrária, mas boa-fé diz respeito à sinceridade, não à exatidão, estabelecida por corroboração sob [Subnúcleo 3-C §7 Padrão de evidência de conformidade](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
+- **Boa-fé e exatidão:** A autoridade lê a declaração sob [Boa-fé](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) salvo indicação contrária, mas boa-fé diz respeito à sinceridade, não à exatidão, estabelecida por corroboração sob [Subnúcleo 3-C §7 Padrão de evidência de conformidade](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 - **Declarações corroboradas:** Uma declaração concordante com logs contemporâneos, versões anteriores, auditorias ou validação independente tem o peso desses materiais.
 - **Declarações isoladas:** Uma declaração isolada é atestação e não satisfaz por si só o ônus. A de reclamante, sujeito, contestante ou órgão em sua linha de controle é autoatestação para esse fim.
 - **Declarações que explicam omissão:** Se explica *por que* o Registro ficou assim, por exemplo por falta de verificação de um item, prova seu estado e o que não estava verificado então. Não decide se o fato omitido foi depois verificado, questão do posto de verificação com materiais atuais.

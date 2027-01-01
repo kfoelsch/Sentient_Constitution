@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 규정 준수</span></strong></summary>
 
-- [감시](definitions/apex_oversight_leg.md#oversight-constitutional) · [영형](definitions/apex_oversight_leg.md#oversight-constitutional) · [중](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [에이](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [기음](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [경쟁 가능성](definitions/accountability_and_redress.md#defa-s17-contestability) · [영형](definitions/accountability_and_redress.md#defa-s17-contestability) · [중](definitions/accountability_and_redress.md#contestability-a) · [에이](definitions/accountability_and_redress.md#contestability-a) · [기음](definitions/accountability_and_redress.md#contestability-c)
-- [시스템 캡처](definitions/capture_and_resistance.md#defc-s102-system-capture) · [영형](definitions/capture_and_resistance.md#defc-s102-system-capture) · [중](definitions/capture_and_resistance.md#system-capture-a) · [에이](definitions/capture_and_resistance.md#system-capture-a) · [기음](definitions/capture_and_resistance.md#system-capture-c)
+- [감시](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [영형](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [중](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [에이](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [기음](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [경쟁 가능성](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [영형](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [중](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [에이](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [기음](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [시스템 캡처](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [영형](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [중](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [에이](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [기음](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

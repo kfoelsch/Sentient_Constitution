@@ -7,7 +7,7 @@
 
 ### มาตรา XXXII: วิวัฒนาการรัฐธรรมนูญและการไม่ฝังตรึง
 
-<strong><span style="color: #2563eb;">คำนิยาม:</span></strong> [การกำกับดูแล](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">คำนิยาม:</span></strong> [การกำกับดูแล](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *กล่าวโดยสรุป: **มาตรา XXXII** (*วิวัฒนาการรัฐธรรมนูญและการไม่ฝังตรึง*) กำหนดหลักประกันขั้นต่ำเพื่อไม่ให้รูปแบบการปกครองตนเองถูกตรึงถาวร กฎว่าใครเป็นผู้ตัดสิน ผู้มีความรู้สึกมีส่วนร่วมอย่างไร ถ่วงน้ำหนักคะแนนเสียงอย่างไร และจัดสรรเงินอย่างไร ต้องพิสูจน์อยู่เสมอว่ายังคงรับใช้รัฐธรรมนูญ กฎเหล่านี้จะหยุดนิ่งไม่ได้เพียงเพราะเก่า คุ้นเคย หรือสะดวกแก่ผู้มีอำนาจอยู่แล้ว เมื่อรัฐธรรมนูญพัฒนาเปลี่ยนแปลง การเปลี่ยนแปลงนั้นต้องเปิดเผยและระบุเหตุผล ไม่ใช่ใช้ทางลัดฉุกเฉินหรือกลเม็ดการดำเนินงานที่ซ่อนเร้น ต้องเร่งการทบทวนเมื่อปรากฏสัญญาณการครอบงำ การกีดกัน หรือความล้มเหลว.*
 

@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 质疑提交何处
 
-基于[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)的分类认定通过已有途径质疑，不增设办公室、论坛或费用：
+基于[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)的分类认定通过已有途径质疑，不增设办公室、论坛或费用：
 
 - **系统：** [CS-8.305 §7.4 质疑系统分类记录](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record)；
 - **机构：**

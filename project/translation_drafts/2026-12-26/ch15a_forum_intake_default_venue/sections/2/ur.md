@@ -24,10 +24,10 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): چاروں ستون مقررہ طے شدہ مقام پر منحصر ہیں:
-    - [شرکت](definitions/apex_participation_leg.md#participation): احساس رکھنے والا وکیل کے نقشے کے بغیر فورم ڈھونڈ سکتا ہے؛
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): مرکزی فورم پہلے سے معلوم ہے؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): مقدمہ بھیجنے والا دفتر اس کا فیصلہ نہیں کر سکتا؛
-    - [بروقت ہونا](definitions/apex_timeliness_leg.md#timeliness): مقام پر فریقوں کے جھگڑنے سے مقدمہ نہیں اٹکتا؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): احساس رکھنے والا وکیل کے نقشے کے بغیر فورم ڈھونڈ سکتا ہے؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): مرکزی فورم پہلے سے معلوم ہے؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): مقدمہ بھیجنے والا دفتر اس کا فیصلہ نہیں کر سکتا؛
+    - [بروقت ہونا](definitions/subcore_03.apex_timeliness_leg.md#timeliness): مقام پر فریقوں کے جھگڑنے سے مقدمہ نہیں اٹکتا؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): [تسلسل](core_00.000_preamble.md#continuity)، کیونکہ درست فورم تک جلد پہنچنے والے تنازعات کم دیرپا نقصان کرتے ہیں؛
 - باب دو کے اصول:
   - [§3.1 انصاف](core_02.000_values_principles.md#31-fairness): مقررہ طے شدہ مقام سب سے پہلے انصاف کا معاملہ ہے؛

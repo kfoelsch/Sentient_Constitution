@@ -29,7 +29,7 @@ Um bloqueio se vincula da seguinte forma:
   - recorrência;
   - negligência;
   - dever;
-  - [dever de resistir](definitions/capture_and_resistance.md#defa-i2-duty-to-resist); ou
+  - [dever de resistir](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist); ou
   - evasão.
 - **O que o caráter pode fazer:**
   - Pode moldar escopo, escrutínio, salvaguardas e revisão, mas apenas quando verificado separadamente.

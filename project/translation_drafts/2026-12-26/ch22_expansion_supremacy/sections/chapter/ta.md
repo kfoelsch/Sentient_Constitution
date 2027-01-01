@@ -30,9 +30,9 @@
 
 - முந்தைய மேற்கோள்கள்:
   - [அத்தியாயம் இருபது](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) பின்னடைவு தவிர்ப்பும் சாரமான சோதனை 1 உம்;
-  - [அதிகார அடுக்கும் உள் படிநிலையும்](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [அதிகார அடுக்கும் உள் படிநிலையும்](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), தொடர்புடைய
-  - [உரைத் தொகுப்பு](definitions/corpus_and_authority.md#defi13-corpus) வரம்புக் கருத்துகள்.
+  - [அதிகார அடுக்கும் உள் படிநிலையும்](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [அதிகார அடுக்கும் உள் படிநிலையும்](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), தொடர்புடைய
+  - [உரைத் தொகுப்பு](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) வரம்புக் கருத்துகள்.
 - துணைப்பிரிவுகள்:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - இவற்றுடன் படிக்கவும்:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*நீதிப் பாதுகாப்புகள், மீட்டளிப்பு, மறுவாழ்வு*) அதிகார எல்லைகளுக்கிடையே முடிவுகளைச் செயல்படுத்த இவ்வத்தியாய விதிகள் அவற்றைக் குறிப்பிடுமிடம்;
   - [பதின்மூன்றாம் அத்தியாயம் §5 — *செயலாக்க யதார்த்தம்*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) பதினைந்தாம் அத்தியாயம் §4.3 இல் குறிப்பிடுமிடம்;
-  - [உரைத் தொகுப்பும் அதிகார அடுக்கும்](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** தொகுதி, உடன் படிக்கவும்
-  - [உரைத் தொகுப்பு](definitions/corpus_and_authority.md#defi13-corpus) காவல் மற்றும் ஏற்புக்காக).
+  - [உரைத் தொகுப்பும் அதிகார அடுக்கும்](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** தொகுதி, உடன் படிக்கவும்
+  - [உரைத் தொகுப்பு](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) காவல் மற்றும் ஏற்புக்காக).
 </details>
 
 <br>

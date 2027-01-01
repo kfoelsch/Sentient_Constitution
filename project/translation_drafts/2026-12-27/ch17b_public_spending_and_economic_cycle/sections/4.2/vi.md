@@ -12,4 +12,4 @@ Các nhóm được phân công công khai
 
 - **Thể hiện trong ngân sách:** mỗi ngân sách nêu nhóm của từng khoản và lý do cho mỗi khoản được gọi là thiết yếu hoặc công việc ổn định. Khoản không có lý do là khoản có thể điều chỉnh.
 - **Xét theo tác động:** phân loại theo điều sẽ xảy ra nếu trì hoãn, không theo tên hoặc người nhận.
-- **Kiểm tra:** [Văn phòng Kiểm toán Công 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) kiểm tra phân loại một lần mỗi [chu kỳ tài trợ](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) và công bố mọi khoản sai nhóm. Hội đồng chuyển khoản đó hoặc trả lời công khai.
+- **Kiểm tra:** [Văn phòng Kiểm toán Công 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) kiểm tra phân loại một lần mỗi [chu kỳ tài trợ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) và công bố mọi khoản sai nhóm. Hội đồng chuyển khoản đó hoặc trả lời công khai.

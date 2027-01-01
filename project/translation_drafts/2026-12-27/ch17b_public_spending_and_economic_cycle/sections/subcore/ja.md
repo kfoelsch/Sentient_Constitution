@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">コーパス内の位置（非規範的）：ファイル構造と読解規則</span></strong></summary>
 
-> このファイルは感受性ある存在の憲法の一部です。[第十七章 議会](core_17.000_assemblies.md#chapter-seventeen-assemblies)に付属する[サブコア](definitions/corpus_and_authority.md#subcore)であり、同章と同じ効力を持ちます。コアおよびサブコアの残りと一つの文書として読まれた場合にのみ拘束力を持ちます。17-Aに続くサブコア17-Bで、2026年12月27日に追加されました。
+> このファイルは感受性ある存在の憲法の一部です。[第十七章 議会](core_17.000_assemblies.md#chapter-seventeen-assemblies)に付属する[サブコア](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)であり、同章と同じ効力を持ちます。コアおよびサブコアの残りと一つの文書として読まれた場合にのみ拘束力を持ちます。17-Aに続くサブコア17-Bで、2026年12月27日に追加されました。
 >
 > **上流:** [第十七章 §3 議会が決定する事項](core_17.000_assemblies.md#3-what-assemblies-decide) (*予算を採択する*); [第III-A条](core_04.000_rights_part_a.md#article-iii-a-survival) (*生存*).
 >

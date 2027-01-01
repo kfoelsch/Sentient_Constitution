@@ -12,7 +12,7 @@
 
 **Conteúdo da ordem:** uma ordem de contração:
 
-1. lista cada área de [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) que a Parte cruza e a atividade, ativo ou autoridade por trás;
+1. lista cada área de [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) que a Parte cruza e a atividade, ativo ou autoridade por trás;
 2. diz para cada uma: **parar**, **transferir** a receptor independente nomeado, **reduzir** ao limite indicado ou **converter** em forma que não alcance outros;
 3. fixa prazo para cada uma, conforme dependentes, com maior margem para sobrevivência, custódia, dependência e saída;
 4. nomeia receptor ou substituto para cada serviço de que outros dependem e não permite parada antes de estar pronto;
@@ -23,14 +23,14 @@
 
 **Conclusão e verificação:**
 
-- A Parte Constituída apresenta declaração escrita breve e fundamentada de estar abaixo de todas as linhas, segundo avaliação primária de [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). A declaração é demonstração e carrega o ônus ali previsto.
+- A Parte Constituída apresenta declaração escrita breve e fundamentada de estar abaixo de todas as linhas, segundo avaliação primária de [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). A declaração é demonstração e carrega o ônus ali previsto.
 - Autoridade verificadora independente fora da linha de controle da Parte compara a declaração ao que ela faz, decide, possui e afeta de fato e verifica secundariamente divisão, controle comum e carga de sistemas compartilhados. O fórum principal aceita, rejeita ou devolve o resultado.
 - Parte Operadora aprovada é registrada como Classe P para as atividades da ordem. Segurança, Verdade e Piso de Direitos vinculam-na integralmente.
 
 **Contra evasão:**
 
-- A ordem segue a atividade e não a forma jurídica. Vincula a Parte Constituída, sucessoras e Partes Operadoras que são uma operação com ela sob teste de controle comum de [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), com exame indireto sob [Capítulo Treze §5.4 Autoridade contra evasão e de exame do controle](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). Nova Parte Operadora do mesmo centro de poder que assume a atividade assume a ordem.
-- Parte não está abaixo da linha por dividir atividade entre Partes, movê-la a fachada ou interposta pessoa ou pô-la em sistema compartilhado ainda controlado. É jogo de limites sob [Restrição de integridade da materialidade](definitions/materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) e fato novo sob [§3 Abertura de processo de consequências](#3-opening-a-consequence-matter) item 1.
+- A ordem segue a atividade e não a forma jurídica. Vincula a Parte Constituída, sucessoras e Partes Operadoras que são uma operação com ela sob teste de controle comum de [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), com exame indireto sob [Capítulo Treze §5.4 Autoridade contra evasão e de exame do controle](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). Nova Parte Operadora do mesmo centro de poder que assume a atividade assume a ordem.
+- Parte não está abaixo da linha por dividir atividade entre Partes, movê-la a fachada ou interposta pessoa ou pô-la em sistema compartilhado ainda controlado. É jogo de limites sob [Restrição de integridade da materialidade](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) e fato novo sob [§3 Abertura de processo de consequências](#3-opening-a-consequence-matter) item 1.
 - Partes que apenas compartilham financiamento, instalações, fornecedores ou membros não são uma operação e a ordem não as atinge.
 
 **Prazo, revisão e reexpansão:**

@@ -12,7 +12,7 @@
 
 - முந்தைய மேற்கோள்கள்: [§12.2](#122-adoption-document) ஏற்பு ஆவணம்.
 - [உறுப்புரை XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*படிப்படியான ஏற்பும் உரிமைக் குறைந்தபட்சங்களின் தொடர்ச்சியும்*) (ஏற்பு மாற்றப் பதிவின் உள்ளடக்கமும் இறுதி வாயிலும்); [அத்தியாயம் பதின்மூன்று §3.4 ஏற்பவர்கள் மற்றும் நம்பிக்கை நிலைகளுக்கிடையேயான வாயிற்காப்புச் சோதனைகள்](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
-- இவற்றுடன் படிக்கவும்: [ஏற்பு மாற்றப் பதிவு](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) மற்றும் [ஏற்புச் சாசனம்](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- இவற்றுடன் படிக்கவும்: [ஏற்பு மாற்றப் பதிவு](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) மற்றும் [ஏற்புச் சாசனம்](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 </details>
 
 <br>

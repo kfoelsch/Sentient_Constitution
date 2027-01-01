@@ -25,8 +25,8 @@
 
 - 전문
   - [헌법 사원(四元)](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 다루는 기둥
-    - [책무](definitions/apex_accountability_leg.md#accountability): 모든 측정은 경로와 그 근거 출처를 명시한다.
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): 심사자는 어디서나 같은 표로 측정을 확인할 수 있다.
+    - [책무](definitions/subcore_03.apex_accountability_leg.md#accountability): 모든 측정은 경로와 그 근거 출처를 명시한다.
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): 심사자는 어디서나 같은 표로 측정을 확인할 수 있다.
   - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목적
     - [Flourishing](core_00.000_preamble.md#flourishing): 돌봄, 수리, 교육, 주체성을 이익 경로로 명명한다.
     - [Continuity](core_00.000_preamble.md#continuity): 생태와 성실성은 양 축에서 독자 영역이다.

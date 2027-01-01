@@ -31,4 +31,4 @@
 
 <br>
 
-**Wewenang memerintah** adalah kekuasaan membuat atau menegakkan keputusan yang secara material memengaruhi pihak berkesadaran menurut Konstitusi ini. Wewenang itu harus bertumpu pada [**mekanisme legitimasi terdokumentasi**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) yang dipilih dan diumumkan pengadopsi.
+**Wewenang memerintah** adalah kekuasaan membuat atau menegakkan keputusan yang secara material memengaruhi pihak berkesadaran menurut Konstitusi ini. Wewenang itu harus bertumpu pada [**mekanisme legitimasi terdokumentasi**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) yang dipilih dan diumumkan pengadopsi.

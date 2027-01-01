@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
-- Référence en amont : [Échelle d’autorité et hiérarchie interne](definitions/corpus_and_authority.md#owner-non-relocation).
+- Référence en amont : [Échelle d’autorité et hiérarchie interne](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 - À lire avec : [Chapitre Un — registre des responsables constitutionnels](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 </details>
@@ -19,7 +19,7 @@
 
 *En termes simples : le chapitre vingt ne classe pas les infractions, ne note pas les positions et ne fixe pas les sanctions. La mesure numérique relève de l’échelle unifiée du sous-cœur 10-D §8. Le chapitre quatorze ajoute seulement la désignation correspondante de conduite anticonstitutionnelle aux cases 7–9 admissibles de l’axe Violation.*
 
-Selon [Échelle d’autorité et hiérarchie interne](definitions/corpus_and_authority.md#owner-non-relocation), le chapitre vingt et ce fichier ne doivent pas absorber, répéter ou déplacer les obligations d’un autre niveau constitutionnel, dont :
+Selon [Échelle d’autorité et hiérarchie interne](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation), le chapitre vingt et ce fichier ne doivent pas absorber, répéter ou déplacer les obligations d’un autre niveau constitutionnel, dont :
 
 - **Classement et sanctions :**
   - **Classement final des infractions :**
@@ -41,7 +41,7 @@ La dérive entre niveaux est **non conforme** à cette section :
   - guide de lecture élevé au rang opératoire ; ou
   - inférence tirée du langage déclenchant une révision.
 
-Tout ajout futur touchant aux infractions, sanctions ou classements doit pointer explicitement vers le responsable canonique sans déplacement, dans le [Chapitre Un — registre des responsables constitutionnels](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), à lire avec [Échelle d’autorité et hiérarchie interne](definitions/corpus_and_authority.md#owner-non-relocation).
+Tout ajout futur touchant aux infractions, sanctions ou classements doit pointer explicitement vers le responsable canonique sans déplacement, dans le [Chapitre Un — registre des responsables constitutionnels](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), à lire avec [Échelle d’autorité et hiérarchie interne](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Guide de lecture (sans effet opératoire) : index des niveaux du chapitre vingt</span></strong></summary>

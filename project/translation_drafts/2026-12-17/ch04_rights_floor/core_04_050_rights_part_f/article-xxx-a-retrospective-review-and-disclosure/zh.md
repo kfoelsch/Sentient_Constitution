@@ -9,9 +9,9 @@
 </details>
 <details>
 <summary>定义（O · M · A · C）</summary>
-- [可审计性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [问责](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [真相（宪法约束）](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [可审计性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [问责](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [真相（宪法约束）](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 </details>
 <br>
 *简单来说：紧急情况结束后，要诚实回顾并公开调查结果；保密只能范围狭窄且有期限。*

@@ -15,9 +15,9 @@
 - 상위 근거: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [제16장 §5.1 — 긴급 조치와 지속의 입증 부담](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [기본 임시 입장](core_02.020_interaction_interpretation.md#default-interim-posture).
 - 하위 규정: 지정된 이행 문서의 사고, 억제, 공개, 지속 및 사후 검토 절차.
 - 함께 읽기:
-  - [적시성](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [임시 연속성 권한](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [적시성](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [임시 연속성 권한](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — 통치 기관이 침해된 경우의 통치 연속성](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*광범위한 침해와 최후 수단의 관리인*);
   - [S6-A §6 — 좌석 목록 — 절차 역할 유형과 운영 경계](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

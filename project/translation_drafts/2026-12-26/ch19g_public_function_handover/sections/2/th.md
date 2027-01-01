@@ -25,9 +25,9 @@
 
 - อารัมภบท
   - [องค์ประกอบสี่ประการของรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad)
-    - [ความทันท่วงที](definitions/apex_timeliness_leg.md#timeliness) หน้าที่ดำเนินต่อเมื่อองค์กรเจ้าของทำไม่ได้
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) สถาบันเจ้าของงานจ่ายและรับผิดชอบการส่งมอบ
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight) ไม่มีฝ่ายใดเลือกผู้รับ และผู้รับไม่รับคำสั่ง
+    - [ความทันท่วงที](definitions/subcore_03.apex_timeliness_leg.md#timeliness) หน้าที่ดำเนินต่อเมื่อองค์กรเจ้าของทำไม่ได้
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) สถาบันเจ้าของงานจ่ายและรับผิดชอบการส่งมอบ
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight) ไม่มีฝ่ายใดเลือกผู้รับ และผู้รับไม่รับคำสั่ง
   - [จุดมุ่งหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): [ความต่อเนื่อง](core_00.000_preamble.md#continuity) เพราะหน้าที่สาธารณะคงอยู่เมื่อองค์กรเจ้าของล้มเหลว
 - หลักการบทที่สอง
   - [§15.7 การยกระดับเมื่อพลาดกรอบเวลา](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)

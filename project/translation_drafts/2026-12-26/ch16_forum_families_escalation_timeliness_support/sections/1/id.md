@@ -15,7 +15,7 @@
 **Peran:** Letak bab ini:
 - Bab ini bekerja bersama [Bab 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), yang mengawasi forum, menetapkan tempat bawaan, membuka perkara forum, dan memindahkan perkara antarf­orum. Kedua bab dibaca bersama.
 - Batas waktu dalam [§5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Antipenundaan](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) adalah satu-satunya tabel waktu yang dirujuk bab lain.
-- Cara melaksanakan [putusan mengikat](definitions/accountability_and_redress.md#defa-s14-binding-order) terdapat dalam [Bab Delapan belas Penegakan](core_17.000_enforcement.md#chapter-eighteen-enforcement).
+- Cara melaksanakan [putusan mengikat](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) terdapat dalam [Bab Delapan belas Penegakan](core_17.000_enforcement.md#chapter-eighteen-enforcement).
 
 **Cakupan bab:** Bab ini mencakup:
 

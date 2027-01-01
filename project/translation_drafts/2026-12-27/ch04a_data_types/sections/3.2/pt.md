@@ -8,7 +8,7 @@
 <a id="32-when-it-is-unclear"></a>
 #### 3.2 Quando não estiver claro
 
-Se mais de um tipo couber, prevalecem as proteções aplicáveis **mais fortes**. Use o tipo mais protetor que ainda se aplique, proporcional ao [Impacto material](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) e à [Proporcionalidade](definitions/harm_and_proportionality.md#defa-i7-proportionality).
+Se mais de um tipo couber, prevalecem as proteções aplicáveis **mais fortes**. Use o tipo mais protetor que ainda se aplique, proporcional ao [Impacto material](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) e à [Proporcionalidade](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality).
 
 Proteção mais fraca só é permitida com **exceção justificada e documentada** sob **CJS-3.125 §12** (*termos de ônus de justificação e restrição*). Sistemas **não** devem aplicar seletivamente classificações menos restritivas para permitir acesso, processamento ou divulgação que de outro modo seriam proibidos.
 

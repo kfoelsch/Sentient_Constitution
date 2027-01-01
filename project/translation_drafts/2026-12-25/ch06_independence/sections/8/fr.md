@@ -15,9 +15,9 @@
 - Amont: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Chapitre 16 §5.1 — Mesures d’urgence et charge de la prolongation](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [posture intérimaire par défaut](core_02.020_interaction_interpretation.md#default-interim-posture).
 - En aval : processus d'incident, de confinement, de libération, de continuation et d'examen post-événement dans le texte de mise en œuvre désigné.
 - À lire avec:
-  - [Opportunité](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [Autorité de continuité temporaire](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [Opportunité](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [Autorité de continuité temporaire](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — Continuité de la gouvernance lorsque ses organes sont compromis](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*compromission à grande échelle et gardien de dernier recours*);
   - [S6-A §6 — Catalogue des sièges — archétypes de rôles de processus et limites opérationnelles](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

@@ -14,7 +14,7 @@ Bu kural bağlama alanlarını şöyle doldurur:
 
 **Kısıtlamanın neyi ve ne zaman kapattığı:**
 
-- **Denetimli yol:** iki biçimden biriyle kapatılan [Etki Yolu](definitions/standing.md#defa36-influence-pathway):
+- **Denetimli yol:** iki biçimden biriyle kapatılan [Etki Yolu](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway):
   - **Yalnız kayıtlı temas kısıtlaması**, varsayılan biçim: davanın açık Forum Dava Kaydı ve [XVI-A Maddesi](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) uyarınca kaydedilip açıklanan temas dışında her yolu kapatır (*Etki Teması ve Lobici Sınırları*). Özel kanalları, erişim koltuklarını, yarar alışverişini, yapay desteği ve baskıyı engeller.
   - **Temassızlık kısıtlaması:** adı geçen organlar, makam sahipleri veya sistemlerle kayıtlı teması da kapatır. Varlık davanın açık forum kaydına hâlâ başvurabilir ve [§4.1.4 Kısıtlamanın tek başına kısıtlamadığı şeyler](#414-what-a-lock-does-not-itself-restrict) korumaları sürer.
 - **Tespit:** etki yolu kullanımının ihlalin parçası olduğu doğrulanmış ihlal tespiti.

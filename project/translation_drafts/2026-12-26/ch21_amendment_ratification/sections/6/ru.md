@@ -12,14 +12,14 @@
 
 - Предшествующие положения: [§1](#validity-floor) правило минимальных условий действительности; [§5](#5-burden-of-justification-and-public-traceability) содержание обоснования.
 - Последующие положения: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) хранение по Процедурному тесту 3; [§3.2](#32-proposal-hearing-and-comment-window) срок предложения и комментариев.
-- Читать вместе с: [Целостность публикации предложения](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*общий тест, применяемый в этом разделе*); [Подкорпус 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) требования бремени и прослеживаемости в действующем тексте.
+- Читать вместе с: [Целостность публикации предложения](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*общий тест, применяемый в этом разделе*); [Подкорпус 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) требования бремени и прослеживаемости в действующем тексте.
 </details>
 
 <br>
 
 *Проще говоря, проверка 2 спрашивает, опубликовано ли настоящее предложение с достаточными подробностями и временем для ответа затронутых сторон. Тайные черновики и непроверяемые правки в последний момент ее не проходят.*
 
-Предложенная поправка недействительна, если ее публикация не отвечает [Целостность публикации предложения](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity). Для поправки:
+Предложенная поправка недействительна, если ее публикация не отвечает [Целостность публикации предложения](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity). Для поправки:
 
 - **Элементы:** публикация включает точный текст, объем поправки, затронутые положения, ожидаемые последствия, обоснование по **разделу 5** и пути оспаривания.
 - **Срок ответа:** это срок комментариев по **разделу 3.2**; изменение текста запускает его заново согласно подразделу.

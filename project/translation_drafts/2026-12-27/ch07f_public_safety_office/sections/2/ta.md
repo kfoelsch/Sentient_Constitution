@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
 
 - மூல விதி: [அத்தியாயம் இரண்டு §4.1 இடரை எதிர்கொள்ளுதல்](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- இணைந்து படிக்கவும்: [ஒருவழிப் புள்ளிவிவர விதி](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- இணைந்து படிக்கவும்: [ஒருவழிப் புள்ளிவிவர விதி](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

@@ -24,10 +24,10 @@ Diễn đàn khởi đầu định hình kết quả vụ việc, chuyên gia n�
 
 - Lời mở đầu:
   - [Bộ Bốn Hiến định](core_00.000_preamble.md#constitutional-tetrad): cả bốn nhánh phụ thuộc địa điểm mặc định cố định:
-    - [Tham gia](definitions/apex_participation_leg.md#participation): một thực thể có cảm giác có thể tìm diễn đàn mà không cần bản đồ của luật sư;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): diễn đàn chủ trì được biết trước;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): bàn định tuyến vụ việc không thể quyết định vụ việc;
-    - [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness): vụ việc không bị đình lại khi các bên tranh luận nơi xử lý;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): một thực thể có cảm giác có thể tìm diễn đàn mà không cần bản đồ của luật sư;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): diễn đàn chủ trì được biết trước;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): bàn định tuyến vụ việc không thể quyết định vụ việc;
+    - [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): vụ việc không bị đình lại khi các bên tranh luận nơi xử lý;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): [Tính liên tục](core_00.000_preamble.md#continuity), vì tranh chấp đến đúng diễn đàn sớm gây ít tổn hại lâu dài hơn;
 - Nguyên tắc Chương Hai:
   - [§3.1 Công bằng](core_02.000_values_principles.md#31-fairness): địa điểm mặc định cố định trước hết là vấn đề công bằng;

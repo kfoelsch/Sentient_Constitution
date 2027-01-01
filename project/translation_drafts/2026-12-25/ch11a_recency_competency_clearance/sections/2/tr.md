@@ -25,9 +25,9 @@ Katkının ağırlığının ne hızla azaldığı ve eşiğin nasıl belirlendi
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): dosyanın taşıdığı bileşenler:
-    - [Katılım](definitions/apex_participation_leg.md#participation): gayriresmî ve ücretsiz çalışma eşikleri resmî belgelerle aynı ölçütte karşılar;
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): her ağırlık ve onay sonucu dayanağını ve kimin itiraz edebileceğini gösterir;
-    - [Zamanlılık](definitions/apex_timeliness_leg.md#timeliness): ağırlıklar elle onay beklemeden otomatik hesaplanır;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): gayriresmî ve ücretsiz çalışma eşikleri resmî belgelerle aynı ölçütte karşılar;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): her ağırlık ve onay sonucu dayanağını ve kimin itiraz edebileceğini gösterir;
+    - [Zamanlılık](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ağırlıklar elle onay beklemeden otomatik hesaplanır;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): duyarlı varlıklar hazır oldukları rollere gereksiz engeller olmadan ulaşır;
     - [Süreklilik](core_00.000_preamble.md#continuity): başkalarının dayandığı rolleri bunlara hazır duyarlı varlıklar üstlenir;

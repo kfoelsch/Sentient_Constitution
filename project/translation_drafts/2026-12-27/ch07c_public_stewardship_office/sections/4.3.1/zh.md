@@ -25,4 +25,4 @@
     - 能源、食品、住房、关键材料和劳动力等必需项目的成本趋势；
     - 经济周期：当前所处位置以及经济下行的可能风险、深度和时间；
     - 工作和就业的变化，包括被自动化接管的工作；以及
-    - [生产能力](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)的状况，包括基础设施老化与更新；
+    - [生产能力](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity)的状况，包括基础设施老化与更新；

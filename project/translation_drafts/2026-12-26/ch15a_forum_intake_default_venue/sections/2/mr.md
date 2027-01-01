@@ -24,10 +24,10 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): चारही घटक निश्चित पूर्वनिर्धारित स्थळावर अवलंबून आहेत:
-    - [सहभाग](definitions/apex_participation_leg.md#participation): संवेदनक्षम जीवाला वकिलाच्या नकाशाशिवाय मंच सापडतो;
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): प्रमुख मंच आधीच माहीत असतो;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): प्रकरण पाठवणारा कक्ष त्याचा निर्णय घेऊ शकत नाही;
-    - [समयोचितता](definitions/apex_timeliness_leg.md#timeliness): स्थळावर पक्ष वाद घालत असताना प्रकरण अडकत नाही;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): संवेदनक्षम जीवाला वकिलाच्या नकाशाशिवाय मंच सापडतो;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रमुख मंच आधीच माहीत असतो;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): प्रकरण पाठवणारा कक्ष त्याचा निर्णय घेऊ शकत नाही;
+    - [समयोचितता](definitions/subcore_03.apex_timeliness_leg.md#timeliness): स्थळावर पक्ष वाद घालत असताना प्रकरण अडकत नाही;
   - [दोन संवैधानिक ध्येये](core_00.000_preamble.md#two-constitutional-aims): [सातत्य](core_00.000_preamble.md#continuity), कारण योग्य मंचावर लवकर पोहोचलेले वाद कमी दीर्घकालीन हानी करतात;
 - अध्याय दोनची तत्त्वे:
   - [§3.1 न्याय्यता](core_02.000_values_principles.md#31-fairness): निश्चित पूर्वनिर्धारित स्थळ हा प्रथम न्याय्यतेचा प्रश्न आहे;

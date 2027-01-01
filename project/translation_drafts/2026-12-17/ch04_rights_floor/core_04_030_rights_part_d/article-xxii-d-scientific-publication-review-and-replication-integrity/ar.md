@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الحقيقة (القيد الدستوري)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [النزاهة المعرفية](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [قابلية التدقيق](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [الحقيقة (القيد الدستوري)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [النزاهة المعرفية](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [قابلية التدقيق](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 </details>
 
 <br>
@@ -42,7 +42,7 @@
   - الموثوقية التفسيرية أو التنبؤية طويلة الأمد.
   ويجب ألا يستند إلى اسم المجلة أو مؤشر بديل لمعامل التأثير أو الوضع التحريري المغلق.
   - تزداد المصداقية مع الانضباط. كلما استوفى الأفراد والمؤسسات معايير النشر والأدلة والتكرار والتصحيح بقدر أكبر، ازدادت المصداقية والوزن الدستوريان لنتائجهم في القرارات العامة والسلامة والحوكمة. يحافظ مكتب المعلومات العامة على سلم الثقة ذي الدرجات التسع، ويطبقه مكتب تقييم البحوث العامة على الادعاءات العلمية الخارجية، ويكلف بإجراء تكرارات مستقلة، ويحفظ السجل العام للتكرارات والنتائج الصفرية والتصحيحات. [7-D §5](subcore_07.040_public_information_office.md#5-the-confidence-ladder) · [7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)
-  - ينبغي أن تخضع الادعاءات ذات [الأثر المادي](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) والمرتبطة بالسياسات أو السلامة أو الاعتماد لافتراض قوي بضرورة التكرار المستقل أو المراجعة الخصومية أو كليهما قبل منحها اعتمادًا مؤسسيًا مستدامًا.
+  - ينبغي أن تخضع الادعاءات ذات [الأثر المادي](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) والمرتبطة بالسياسات أو السلامة أو الاعتماد لافتراض قوي بضرورة التكرار المستقل أو المراجعة الخصومية أو كليهما قبل منحها اعتمادًا مؤسسيًا مستدامًا.
   - ويجب أن يظل نشر الأعمال التي تتناول التكرار والنتائج الصفرية والتصحيح والاستشهاد بها ممكنًا بشروط لا تعتمد على إشارات المكانة.
 - **التصحيح وقابلية الطعن:** يجب أن يظل التصحيح والتعديل والاستبدال بحسن نية أسهل من الإخفاء.
   - ويجب أن تظل أنظمة المراجعة والتحرير قابلة للطعن وخاضعة للتدقيق ومنضبطة في تضارب المصالح ومسببة في قرارات القبول والتصحيح والسحب الرئيسية.

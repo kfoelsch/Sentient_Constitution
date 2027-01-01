@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">অনুসন্ধানসূত্র</span></strong></summary>
 
 - পূর্বসূত্র: [§11.1](#111-effect-of-an-invalidity-finding) সিদ্ধান্তের প্রভাব.
-- পরবর্তী সূত্র: [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation); [চ্যালেঞ্জযোগ্যতা](definitions/accountability_and_redress.md#defa-s17-contestability) প্রতিকারের পথ.
+- পরবর্তী সূত্র: [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); [চ্যালেঞ্জযোগ্যতা](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) প্রতিকারের পথ.
 </details>
 
 <br>
@@ -20,5 +20,5 @@
 
 অবৈধতা নির্ধারিত হলে গ্রহণকারীরা সময়সীমাবদ্ধ প্রতিকার পরিকল্পনা প্রকাশ করেন যা:
 - আগের নিয়ন্ত্রণকারী সুরক্ষা বা অধিক কঠোর আইনসম্মত সুরক্ষা ফিরিয়ে আনে
-- [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation) অনুযায়ী প্রমাণ ও নিরীক্ষার চিহ্ন সংরক্ষণ করে
+- [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) অনুযায়ী প্রমাণ ও নিরীক্ষার চিহ্ন সংরক্ষণ করে
 - প্রভাব ও নির্ভরতার আনুপাতিক আপত্তিযোগ্য প্রতিকারের পথ দেয়

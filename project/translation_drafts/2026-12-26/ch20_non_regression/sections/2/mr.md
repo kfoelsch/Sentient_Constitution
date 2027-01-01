@@ -16,8 +16,8 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या प्रकरणाने जपलेले पैलू:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): हमी कमकुवत करणारा प्रत्येक बदल ओळखून त्याचे समर्थन करावे लागते;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): प्रत्येक बदलाची संविधानाच्या हमींशी तुलना होते;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): हमी कमकुवत करणारा प्रत्येक बदल ओळखून त्याचे समर्थन करावे लागते;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): प्रत्येक बदलाची संविधानाच्या हमींशी तुलना होते;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): या प्रकरणाची दोन्ही उद्दिष्टे:
     - [भरभराट](core_00.000_preamble.md#flourishing): संवेदनक्षम जीव अवलंबून असलेली संरक्षणे गुपचूप काढता येत नाहीत;
     - [सातत्य](core_00.000_preamble.md#continuity): हमी काळ आणि सत्ताबदलांत टिकतात;

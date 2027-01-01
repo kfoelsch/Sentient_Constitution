@@ -26,8 +26,8 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल में शामिल अंग:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): प्रस्थिति तय तथ्यों पर निर्भर है ताकि श्रेय और दोष सही पक्ष को मिलें;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): किसी के निर्भर होने से पहले तथ्य सत्यापित और लिखे जाते हैं;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रस्थिति तय तथ्यों पर निर्भर है ताकि श्रेय और दोष सही पक्ष को मिलें;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): किसी के निर्भर होने से पहले तथ्य सत्यापित और लिखे जाते हैं;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य जिनकी यह फ़ाइल सेवा करती है:
     - [Flourishing](core_00.000_preamble.md#flourishing): किसी प्राणी का निर्णय अफ़वाह या लोकप्रियता से नहीं होता;
     - [Continuity](core_00.000_preamble.md#continuity): विश्वसनीय अभिलेख समय के साथ प्रस्थिति प्रणाली को भरोसेमंद रखते हैं;

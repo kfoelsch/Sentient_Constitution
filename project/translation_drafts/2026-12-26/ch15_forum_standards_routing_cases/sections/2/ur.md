@@ -16,10 +16,10 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): چاروں ستون ایک فورم میں ملتے ہیں:
-    - [شرکت](definitions/apex_participation_leg.md#participation): متاثرہ احساس رکھنے والے کی بات سنی جائے؛
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): فیصلے کا کوئی جواب دہ ہو؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): آزاد ادارہ کیے گئے کام کو جانچتا ہے؛
-    - [بروقت ہونا](definitions/apex_timeliness_leg.md#timeliness): بہت دیر سے ملنے والی تلافی تلافی نہیں؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): متاثرہ احساس رکھنے والے کی بات سنی جائے؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): فیصلے کا کوئی جواب دہ ہو؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): آزاد ادارہ کیے گئے کام کو جانچتا ہے؛
+    - [بروقت ہونا](definitions/subcore_03.apex_timeliness_leg.md#timeliness): بہت دیر سے ملنے والی تلافی تلافی نہیں؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): [تسلسل](core_00.000_preamble.md#continuity)، کیونکہ کھلے تنازعات ان مشترک نظاموں کو کمزور کرتے ہیں جن پر احساس رکھنے والے انحصار کرتے ہیں؛
 - باب دو کے اصول:
   - [§3.1 انصاف](core_02.000_values_principles.md#31-fairness): سب سے بڑھ کر فورم منصفانہ ہو، ورنہ یہ سب قائم نہیں رہتا؛

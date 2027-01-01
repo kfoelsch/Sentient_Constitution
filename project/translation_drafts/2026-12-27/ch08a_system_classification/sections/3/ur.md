@@ -13,10 +13,10 @@
 
 - سابقہ حوالہ: [ذیلی باب 8-B نظام کی مطابقت کی تصدیق کا جائزہ](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - اس کے ساتھ پڑھیں:
-  - [خطرہ](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [مسلسل پھیلنے والی ناکامی](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-  - [مادی اثر](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)؛ اور
-  - [انحصار](definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
+  - [خطرہ](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [مسلسل پھیلنے والی ناکامی](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [مادی اثر](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)؛ اور
+  - [انحصار](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency).
 
 </details>
 

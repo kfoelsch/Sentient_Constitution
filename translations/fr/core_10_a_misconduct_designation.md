@@ -156,7 +156,7 @@ Seul **ce chapitre** peut émettre une désignation finale d’**inconduite anti
 
 </details>
 
-<strong><span style="color: #2563eb;">Définition :</span></strong> [Nécessité](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+<strong><span style="color: #2563eb;">Définition :</span></strong> [Nécessité](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
 
 *En termes simples : les évaluateurs acceptent d’abord le créneau d’impact du Chapitre huit, puis construisent un tableau cohérent de ce qui s’est passé : un épisode, une campagne soutenue, ou un autre incident unifié. Ils utilisent six contrôles — intention, registres, recul, blocage dans le monde réel, prise de contrôle par la force, et nullification pratique des recours — pour décider si la désignation anticonstitutionnelle s’applique. Une véritable erreur de rédaction promptement corrigée peut faire échec à la désignation dans certains cas de changement ou de registre, mais elle n’excuse pas une véritable voie de coup. Ils ne doivent pas fractionner un seul schéma pour jouer la désignation.*
 
@@ -251,7 +251,7 @@ Une fois qu’elle s’attache :
 Une désignation finale exige :
 
 - un examen renforcé ;
-- la [Préservation de la preuve](definitions/transparency_and_audit.md#evidence-preservation) ;
+- la [Préservation de la preuve](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation) ;
 - des contrôles de remédiation publiés ;
 - des sanctions ou une réparation proportionnées là où c’est confirmé ; et
 - les conséquences de trajectoire correspondantes du Chapitre neuf.
@@ -304,10 +304,10 @@ Après désignation finale sous la **section 3** avec ces sauvegardes remplies, 
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions · Évaluation · Conformité</span></strong></summary>
 
-- [Réparation et remédiation](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [Justice restaurative](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [O](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [M](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-c)
-- [Reddition de comptes](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Proportionnalité](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
+- [Réparation et remédiation](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Justice restaurative](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice) · [O](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice) · [M](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [A](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [C](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-c)
+- [Reddition de comptes](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Proportionnalité](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 

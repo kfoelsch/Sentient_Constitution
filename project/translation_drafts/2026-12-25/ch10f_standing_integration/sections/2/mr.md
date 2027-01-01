@@ -26,8 +26,8 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्क](core_00.000_preamble.md#constitutional-tetrad): या फाइलने सांभाळलेले आधार:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): मोजमापाचे परिणाम न्याय्य, क्रमबद्ध व त्यांच्याशी जोडता येण्याजोगे असतात;
-    - [वेळेवरपणा](definitions/apex_timeliness_leg.md#timeliness): परिणाम निश्चित क्रमाने अनिश्चित विलंबाशिवाय येतात;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): मोजमापाचे परिणाम न्याय्य, क्रमबद्ध व त्यांच्याशी जोडता येण्याजोगे असतात;
+    - [वेळेवरपणा](definitions/subcore_03.apex_timeliness_leg.md#timeliness): परिणाम निश्चित क्रमाने अनिश्चित विलंबाशिवाय येतात;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांना सेवा देते:
     - [समृद्धी](core_00.000_preamble.md#flourishing): मदत व हानी वेगळी राहतात, म्हणून श्रेयामागे हानी लपवता येत नाही;
     - [सातत्य](core_00.000_preamble.md#continuity): अंदाज करता येणारा क्रम स्थान काळानुसार भरकटू देत नाही;

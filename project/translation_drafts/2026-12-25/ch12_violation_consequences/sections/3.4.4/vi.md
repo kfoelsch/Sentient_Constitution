@@ -10,9 +10,9 @@
 
 *Nói đơn giản, khoảng cách ngày càng lớn giữa hạn chế đã ban hành và khắc phục đã cung cấp là dấu hiệu cảnh báo.*
 
-Tỷ lệ hạn chế đã ban hành so với khắc phục đã bắt đầu và khôi phục đã quyết định là chỉ báo hiệu năng hiến pháp theo họ đo lường [họ đo lường Hiệu năng Hiến pháp](definitions/apex_constitutional_performance.md#measuring-constitutional-performance). Tỷ lệ tăng qua các kỳ liên tiếp là bằng chứng về
+Tỷ lệ hạn chế đã ban hành so với khắc phục đã bắt đầu và khôi phục đã quyết định là chỉ báo hiệu năng hiến pháp theo họ đo lường [họ đo lường Hiệu năng Hiến pháp](definitions/subcore_03.apex_constitutional_performance.md#measuring-constitutional-performance). Tỷ lệ tăng qua các kỳ liên tiếp là bằng chứng về
 
-- [Gánh nặng có thể tránh](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) phía vi phạm; và
+- [Gánh nặng có thể tránh](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) phía vi phạm; và
 - lối chỉ tồn tại trên giấy bị thất bại tại [§5 Tính thực tế của thực thi và hệ thống khắc phục](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) phía khắc phục.
 
 Tỷ lệ này không phải thước đo vận hành trung tính.

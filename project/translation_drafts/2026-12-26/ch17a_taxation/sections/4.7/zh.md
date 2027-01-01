@@ -25,7 +25,7 @@
 - **逐年减少：** 许可数量绝不超过限额，每年减少，直至总量处于生命系统可恢复的范围内，此后保持在该范围内。
 - **许可并非财产：** 许可在规定期限结束时失效。证据要求时，议会可加快削减数量，且无须补偿持有人。
 - **无规避途径：** 付费让别处减排（抵消）绝不能替代许可，也不得借用以后年度的许可。
-- **不得产生的效果：** 许可绝不使宪法或议会规则禁止的损害合法化，也不减少持有人依 [子核心 2-A §3.3 环境压力](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress) 计算的 [环境压力份额](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) 或由此确定的系统类别。
+- **不得产生的效果：** 许可绝不使宪法或议会规则禁止的损害合法化，也不减少持有人依 [子核心 2-A §3.3 环境压力](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress) 计算的 [环境压力份额](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share) 或由此确定的系统类别。
 
 **公平出售和使用：**
 

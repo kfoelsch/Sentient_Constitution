@@ -10,7 +10,7 @@
 
 Các kiểm tra tối thiểu thể chế dân chủ trong [§3.2.3 Tuyển chọn Cạnh tranh, Bảo vệ Đối lập và Kế nhiệm Hòa bình](#323-contested-selection-opposition-protection-and-peaceful-succession) áp dụng cho mọi việc trao quyền và thiết kế:
 
-- Các kiểm tra này áp dụng cho [**Lựa chọn Hiến định Nền tảng**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (Chương Ba (Định nghĩa Nền tảng)) và mọi hành động trao quyền khác trong phạm vi cơ chế.
+- Các kiểm tra này áp dụng cho [**Lựa chọn Hiến định Nền tảng**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (Chương Ba (Định nghĩa Nền tảng)) và mọi hành động trao quyền khác trong phạm vi cơ chế.
 - Các kiểm tra **trung lập về cơ chế**: không bắt buộc một loại chính thể và áp dụng cho thiết kế đại diện, bốc thăm, phê chuẩn liên hiệp, **điều ước, thỏa ước hoặc Hiến chương Hiến định**, và thiết kế lai.
 - Bất đồng hay phản đối ôn hòa người cầm quyền, được **Điều XII-A** (*Hội họp, Bất đồng và Biểu tình Hòa bình*) bảo vệ ([*Mức sàn Bất đồng và Biểu tình Hòa bình*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)), không bao giờ được khiến ai mất phần tham gia quản trị. Không được:
     - giảm quyền bỏ phiếu quản trị, ứng cử, giữ chức, phục vụ tại diễn đàn hay tham gia bãi nhiệm; hoặc

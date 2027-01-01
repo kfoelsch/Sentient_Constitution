@@ -39,7 +39,7 @@
 
 **共享资源系统认证:**
 
-- 当具有实质影响的系统从其他系统或感知者所依赖的共享基础设施或基础依赖中分配、路由、融资或提取时，[系统对齐认证](definitions/system_certification.md#defc-s81-system-alignment-certification)在[子核 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)下适用。
+- 当具有实质影响的系统从其他系统或感知者所依赖的共享基础设施或基础依赖中分配、路由、融资或提取时，[系统对齐认证](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)在[子核 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)下适用。
   - **类别决定审查深度：**审查深度取决于[子核 8-B — 系统类别](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)。类别由实际功能、他人依赖程度及风险确定，运营者的称谓不能决定类别。
   - **类别越高，证据越强：**类别越高，越须有力证明系统[子核 8-B — 回馈公平份额](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation)，并更频繁复查。
   - **增长意味着重新分类：**其他系统依赖加深时，须按更高类别重新分类并再次认证。

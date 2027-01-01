@@ -20,7 +20,7 @@
 **Việc minh họa.** Họ này gồm tranh về:
 - ủy nhiệm thể chế, hành động phép, hoặc chức năng được giao;
 - ranh giới phạm vi giám sát và phân loại theo tài liệu đã tiếp nhận;
-- phạm vi [Hiến chương Thể chế](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), thẩm quyền sửa đổi, sự lệch giữa Hiến chương Thể chế và hành vi, hoặc hoạt động ngoài phạm vi hiến chương;
+- phạm vi [Hiến chương Thể chế](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), thẩm quyền sửa đổi, sự lệch giữa Hiến chương Thể chế và hành vi, hoặc hoạt động ngoài phạm vi hiến chương;
 - tuân thủ và thực hiện nghĩa vụ thể chế theo **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*Thiết kế thể chế, phân quyền và lưu giữ thẩm quyền*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*Nghĩa vụ thể chế gắn với phân loại*) và các tầng liên quan;
 - cưỡng địa phương chuẩn xuyên thẩm quyền hoặc xuyên thể chế dùng chung;
 - mức tin cậy một bên tiếp nhận dành cho bên khác, do chủ thể cảm thụ thuộc thẩm quyền của bên thứ nhất phản đối chứ không phải bên kia ([Chương Mười ba §3.4 Kiểm tra giữa các bên tiếp nhận và mức tin cậy](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));

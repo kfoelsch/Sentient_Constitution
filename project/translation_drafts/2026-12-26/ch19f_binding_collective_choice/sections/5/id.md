@@ -29,9 +29,9 @@
 
 Piagam Sistem atau Piagam Institusi yang mengatur menunjuk aturan [§4 Persyaratan Penyelesaian Keputusan untuk Pilihan Pemangku Kepentingan yang Mengikat](#4-decision-resolution-requirements-for-binding-stakeholder-choice) tanpa mengulanginya:
 
-- **Yang dinyatakan:** [Piagam Sistem](definitions/systems_institutions_charters.md#defc-s911-system-charter) atau [Piagam Institusi](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) yang mengatur menyatakan lingkup yang dijalankan.
+- **Yang dinyatakan:** [Piagam Sistem](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) atau [Piagam Institusi](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) yang mengatur menyatakan lingkup yang dijalankan.
 - **Yang ditunjuk:** jika lingkup penerimaan Def.P2 berlaku, piagam harus **menunjuk** aturan proses terbit yang memenuhi [§4 Persyaratan Penyelesaian Keputusan untuk Pilihan Pemangku Kepentingan yang Mengikat](#4-decision-resolution-requirements-for-binding-stakeholder-choice) ([Bab Lima §5 Hal yang Harus Dinyatakan Piagam Sistem dan Institusi](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state), butir 8).
 - **Yang tetap di sini:** Piagam Sistem atau Piagam Institusi tidak memuat urutan keputusan, model pembobotan, atau catatan konflik hak; semuanya tetap dalam berkas ini dan definisi Bab Tiga yang disebutnya.
-- **Bidang penunjuk:** [Penunjuk Piagam](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) diwajibkan oleh bidang 9 [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*Isi, Peninjauan, dan Templat Pembentukan Piagam Sistem dan Institusi*).
+- **Bidang penunjuk:** [Penunjuk Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) diwajibkan oleh bidang 9 [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*Isi, Peninjauan, dan Templat Pembentukan Piagam Sistem dan Institusi*).
 
 <a id="6-related-rules-elsewhere"></a>

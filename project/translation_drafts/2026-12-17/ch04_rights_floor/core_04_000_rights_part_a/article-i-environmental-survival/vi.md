@@ -13,7 +13,7 @@
 - Nguồn: Nguyên tắc, Chương 2 · [§3 Mục tiêu nền tảng: phúc lợi](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) · [§4 An toàn](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 Sự thật](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12 Giải quyết Xung đột Hiến định](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) · [§17 Quản trị theo Kỷ luật Quản thác](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
 </details>
 
-<strong><span style="color: #2563eb;">Định nghĩa:</span></strong> [Tiền điều kiện Môi trường](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+<strong><span style="color: #2563eb;">Định nghĩa:</span></strong> [Tiền điều kiện Môi trường](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 
 *Điều I là Mức sàn Quyền ưu tiên hành tinh. Các hệ thống duy trì sự sống của Trái Đất phải được giữ vững để sự Phồn thịnh và Tính liên tục vẫn khả thi cho mọi thực thể có cảm nhận.*
 
@@ -29,4 +29,4 @@ Cuộc theo đuổi chính danh chạy qua [Tứ diện Hiến pháp](core_00.00
 - **Trách nhiệm giải trình:** những ai chịu trách nhiệm về hại môi trường phải trả lời cho tổn hại vật chất và nỗ lực lẩn tránh khắc phục.
 - **Kịp thời:** trong phát hiện và khắc phục.
 
-Chương Ba định nghĩa những điều kiện này trong [Tiền điều kiện Môi trường](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions). Khi định nghĩa liên quan đến tình huống, các tiểu lõi 3-A đến 3-C cũng áp dụng cho hồ sơ truy nguyên được, xác minh độc lập, định nghĩa ổn định và ngăn lách luật.
+Chương Ba định nghĩa những điều kiện này trong [Tiền điều kiện Môi trường](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions). Khi định nghĩa liên quan đến tình huống, các tiểu lõi 3-A đến 3-C cũng áp dụng cho hồ sơ truy nguyên được, xác minh độc lập, định nghĩa ổn định và ngăn lách luật.

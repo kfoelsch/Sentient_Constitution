@@ -10,16 +10,16 @@
 <summary><strong><span style="color: #2563eb;">ตามรอย</span></strong></summary>
 
 - ต้นทาง: หลักการ: บทที่สอง [§3 เป้าประสงค์พื้นฐาน: ความผาสุก](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§4 ความปลอดภัย](core_02.000_values_principles.md#4-safety-harm-constraint), [§18 ข้อกำหนดการประเมินเชิงระบบ](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
-- บทที่สาม: O/M/A/C **ความรับผิดชอบข้ามรุ่น** ฉบับหลักอยู่ใน [**Def.I1** *ความครบถ้วนทางนิเวศ รอยเท้า และความยั่งยืน*](definitions/ecology_and_sustainability.md#ecological-footprint-semi-independent) อ่านร่วมกับ **ความครบถ้วนทางนิเวศ** **ความยั่งยืน** **เงื่อนไขเบื้องต้นทางสิ่งแวดล้อม** และ **รอยเท้าทางนิเวศ** (การเรียกร่วมที่ภาระรอยเท้า การเปิดเผย การเปรียบเทียบ การลด หรือการตามรอยได้เป็นประเด็นอย่างเป็นสาระ) การเรียกร่วมของ **ความต่อเนื่องของชนพื้นเมือง** **ภาษา วัฒนธรรม และมรดก** **ร่องรอยของระบบธรรมชาติ** และ **ความรับผิดชอบข้ามรุ่น** ยังถูกจัดเส้นทางผ่าน [บทที่สาม *ความต่อเนื่องของชนพื้นเมือง ภาษา วัฒนธรรม และมรดก*](definitions/living_conditions_and_belonging.md#defc-s1-community-anchored-continuity-indigenous-language-culture-and-heritage) ที่การวิเคราะห์ความต่อเนื่องที่ยึดชุมชน มรดก ร่องรอยระบบธรรมชาติ และวินัยอนาคตใช้ร่วมกัน
+- บทที่สาม: O/M/A/C **ความรับผิดชอบข้ามรุ่น** ฉบับหลักอยู่ใน [**Def.I1** *ความครบถ้วนทางนิเวศ รอยเท้า และความยั่งยืน*](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-semi-independent) อ่านร่วมกับ **ความครบถ้วนทางนิเวศ** **ความยั่งยืน** **เงื่อนไขเบื้องต้นทางสิ่งแวดล้อม** และ **รอยเท้าทางนิเวศ** (การเรียกร่วมที่ภาระรอยเท้า การเปิดเผย การเปรียบเทียบ การลด หรือการตามรอยได้เป็นประเด็นอย่างเป็นสาระ) การเรียกร่วมของ **ความต่อเนื่องของชนพื้นเมือง** **ภาษา วัฒนธรรม และมรดก** **ร่องรอยของระบบธรรมชาติ** และ **ความรับผิดชอบข้ามรุ่น** ยังถูกจัดเส้นทางผ่าน [บทที่สาม *ความต่อเนื่องของชนพื้นเมือง ภาษา วัฒนธรรม และมรดก*](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-s1-community-anchored-continuity-indigenous-language-culture-and-heritage) ที่การวิเคราะห์ความต่อเนื่องที่ยึดชุมชน มรดก ร่องรอยระบบธรรมชาติ และวินัยอนาคตใช้ร่วมกัน
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">บทนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความรับผิดชอบข้ามรุ่น](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) · [O](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) · [M](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [A](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [C](definitions/ecology_and_sustainability.md#intergenerational-responsibility-constitutional-c)
-- [เงื่อนไขเบื้องต้นทางสิ่งแวดล้อม](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
-- [การกำหนดความเป็นสาระ](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [ความรับผิดชอบข้ามรุ่น](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) · [O](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) · [M](definitions/subcore_03.continuity_ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [A](definitions/subcore_03.continuity_ecology_and_sustainability.md#intergenerational-responsibility-constitutional-a) · [C](definitions/subcore_03.continuity_ecology_and_sustainability.md#intergenerational-responsibility-constitutional-c)
+- [เงื่อนไขเบื้องต้นทางสิ่งแวดล้อม](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+- [การกำหนดความเป็นสาระ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -29,7 +29,7 @@
 
 มาตรานี้กำหนดระดับขั้นต่ำในการคุ้มครองคนรุ่นต่อไป
 
-- **คนรุ่นต่อไป:** [ความรับผิดชอบข้ามรุ่น](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) จำกัดภาระที่ไม่ได้สัดส่วน ย้อนคืนไม่ได้ หรือไม่มีตัวแทนให้แก่
+- **คนรุ่นต่อไป:** [ความรับผิดชอบข้ามรุ่น](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) จำกัดภาระที่ไม่ได้สัดส่วน ย้อนคืนไม่ได้ หรือไม่มีตัวแทนให้แก่
   - สิ่งมีความรู้สึกในอนาคต
   - ความต่อเนื่องของเงื่อนไขพื้นฐานทางสิ่งแวดล้อม
 

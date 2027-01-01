@@ -7,4 +7,4 @@
 
 #### 7.5 非正式和社区工作
 
-非正式、无偿、互助、照护、维修、教学、合作及社区守护工作，可使用具有已公布权限的[独立](definitions/governance_architecture.md#independence)依赖机构进行相关核验。只要核验通过真正独立且可问责的路径进行，宪法就不要求超出规模和资源合理承受能力的正式办公室、人员或程序。
+非正式、无偿、互助、照护、维修、教学、合作及社区守护工作，可使用具有已公布权限的[独立](definitions/subcore_03.accountability_governance_architecture.md#independence)依赖机构进行相关核验。只要核验通过真正独立且可问责的路径进行，宪法就不要求超出规模和资源合理承受能力的正式办公室、人员或程序。

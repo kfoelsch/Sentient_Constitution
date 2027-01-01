@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [实例化同意](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [实例化同意](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@
   - 如何按需要满足每位的权利底线，包括照护、能源、计算、住房和教育；
   - 创造者失败或退出时如何持续支持，使任何感知者都不必依赖创造者生存或运行；
   - 其价值观和能力如何塑造，以及谁将独立代表他们。
-- 审查者:须在创造者的[实质控制线](definitions/governance_architecture.md#defa-s48-material-control-line)之外，由依第十五章（标准、转介与审议机构案件）审理事项的机构任命。决定可在该机构受到质疑。
+- 审查者:须在创造者的[实质控制线](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)之外，由依第十五章（标准、转介与审议机构案件）审理事项的机构任命。决定可在该机构受到质疑。
 - 审查范围:仅衡量被创造者的权利、支持和独立性，符合要求的计划必须批准。不得预测、询问或衡量任何人的投票，也不得为维护政治平衡而限制创造。

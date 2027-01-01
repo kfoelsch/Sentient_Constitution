@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [ప్రోత్సాహకాల సమన్వయం](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [ప్రోత్సాహకాల సమన్వయం](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [విశ్వసనీయత](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [విశ్వసనీయత](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [అర్థవంతమైన కర్తృత్వం](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [అర్థవంతమైన కర్తృత్వం](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [ప్రోత్సాహకాల సమన్వయం](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [ప్రోత్సాహకాల సమన్వయం](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [విశ్వసనీయత](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [విశ్వసనీయత](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [అర్థవంతమైన కర్తృత్వం](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [అర్థవంతమైన కర్తృత్వం](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -31,7 +31,7 @@
 
 ఈ అధికరణం నమ్మకం, భద్రత ప్రోత్సాహకాల హక్కుల పరిమితులను నిర్దేశిస్తుంది.
 
-- **నమ్మక సమన్వయం:** ప్రోత్సాహకాలు విశ్వసనీయత వైఫల్యం, ప్రమాదం దాచడం, మోసం, స్వయంప్రతిపత్తి తగ్గింపునకు గణనీయ ఒత్తిడి చేస్తే వ్యవస్థ అమలు, తదుపరి సవరణ లేదా వినియోగదారు అప్రమత్తతపై ప్రధానంగా ఆధారపడరాదు. ఇది కనీస ప్రమాణం. వివరాలు మూడవ అధ్యాయంలోని ప్రోత్సాహకాల సమన్వయంలో ఉన్నాయి. [ప్రోత్సాహకాల సమన్వయం](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment)
+- **నమ్మక సమన్వయం:** ప్రోత్సాహకాలు విశ్వసనీయత వైఫల్యం, ప్రమాదం దాచడం, మోసం, స్వయంప్రతిపత్తి తగ్గింపునకు గణనీయ ఒత్తిడి చేస్తే వ్యవస్థ అమలు, తదుపరి సవరణ లేదా వినియోగదారు అప్రమత్తతపై ప్రధానంగా ఆధారపడరాదు. ఇది కనీస ప్రమాణం. వివరాలు మూడవ అధ్యాయంలోని ప్రోత్సాహకాల సమన్వయంలో ఉన్నాయి. [ప్రోత్సాహకాల సమన్వయం](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment)
 
 - **భద్రత సమన్వయం:** ప్రోత్సాహకాలు ఊహించదగిన హాని కలిగించే వ్యవస్థలకు గురికాకుండా ఉండే హక్కు చైతన్యజీవులకు ఉంది. విశ్వసనీయత తగ్గడం, ప్రమాదం కప్పిపుచ్చడం, సమాచారాన్ని వక్రీకరించడం, సమాచారపూర్వక స్వయంప్రతిపత్తి తగ్గడం ఇందులో ఉన్నాయి. ప్రత్యక్ష, ఆలస్య, పరోక్ష, సమష్టి ప్రభావాలు వర్తిస్తాయి. నమ్మకాన్ని తగ్గించే ఒత్తిడిని ప్రభావానుసారంగా వెల్లడించి, రూపకల్పన, పరిమితి లేదా ప్రతిబలంతో తగ్గించి, XVII-A, XVII-B, XVIII, సంబంధిత మూడవ అధ్యాయం మరియు నిర్దేశిత అమలు బాధ్యతల ప్రకారం తనిఖీ, సవాలు, సవరణకు లోబరచాలి.
 

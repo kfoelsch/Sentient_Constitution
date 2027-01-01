@@ -14,7 +14,7 @@
 
 Hệ quả theo chương này chỉ có giá trị nếu thể chế thực sự có thể thực hiện. Điều này áp dụng [Chương Hai §6.1 Sửa chữa và Khắc phục](core_02.000_values_principles.md#61-correction-and-remedy) cho hiệu ứng vị thế, gồm cả việc khắc phục đi kèm.
 
-- **Hệ thống Khắc phục là gì:** [Hệ thống khắc phục](definitions/accountability_and_redress.md#remedy-system) là năng lực hoạt động lâu dài, không phải việc khắc phục chỉ tồn tại trên giấy. Hệ thống phải có thể:
+- **Hệ thống Khắc phục là gì:** [Hệ thống khắc phục](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system) là năng lực hoạt động lâu dài, không phải việc khắc phục chỉ tồn tại trên giấy. Hệ thống phải có thể:
   - cho phép hữu thể có cảm nhận khiếu nại hiệu ứng vị thế và tiếp nhận vụ việc của họ;
   - bảo toàn hồ sơ và chứng cứ;
   - xem xét vụ việc;

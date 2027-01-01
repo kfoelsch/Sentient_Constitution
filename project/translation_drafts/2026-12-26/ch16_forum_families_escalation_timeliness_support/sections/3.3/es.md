@@ -20,7 +20,7 @@
 **Asuntos ilustrativos.** Esta familia incluye controversias sobre:
 - mandato institucional, acción permitida o función encargada;
 - límites del alcance supervisado y clasificación conforme a los documentos adoptados;
-- alcance de la [Carta Institucional](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), autoridad para enmendarla, desajuste entre la Carta Institucional y la conducta, u operación fuera del alcance autorizado;
+- alcance de la [Carta Institucional](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), autoridad para enmendarla, desajuste entre la Carta Institucional y la conducta, u operación fuera del alcance autorizado;
 - cumplimiento y desempeño de deberes institucionales conforme a **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*Diseño institucional, separación de poderes y custodia de autoridad*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*Obligaciones institucionales vinculadas a la clasificación*) y las capas afines;
 - ejecución local de estándares transjurisdiccionales o transinstitucionales compartidos;
 - el nivel de confianza que un adoptante extiende a otro, impugnado por un sentiente bajo la autoridad del primero y no por el otro adoptante ([Capítulo Trece §3.4 Comprobaciones de acceso entre adoptantes y niveles de confianza](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));

@@ -20,7 +20,7 @@
 **Örnek meseleler.** Bu aile şunlar üzerindeki itirazları içerir:
 - kurumsal yetki, izinli eylem ya da görevlendirilmiş işlev;
 - denetlenen kapsam sınırları ve benimsenmiş belgelere göre sınıflandırma;
-- [Kurumsal Şart](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) kapsamı, değiştirme yetkisi, Kurumsal Şart ile davranış arasındaki uyumsuzluk ya da şart kapsamı dışında faaliyet;
+- [Kurumsal Şart](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) kapsamı, değiştirme yetkisi, Kurumsal Şart ile davranış arasındaki uyumsuzluk ya da şart kapsamı dışında faaliyet;
 - **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*Kurumsal tasarım, güçler ayrılığı ve yetki muhafazası*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*Sınıflandırmaya bağlı kurumsal yükümlülükler*) ve ilgili katmanlar uyarınca kurumsal görev uyumu ve performansı;
 - paylaşılan yargı-yetkisi-ötesi ya da kurum-ötesi standartların yerel yaptırımı;
 - bir benimseyenin diğerine tanıdığı, diğerinin değil onun yetkisi altındaki duyarlı bir varlığın itiraz ettiği güven düzeyi ([On Üçüncü Bölüm §3.4 Benimseyenler ve Güven Düzeyleri Arasında Geçit Denetimleri](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));

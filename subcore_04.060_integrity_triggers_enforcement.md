@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-F**. Until 2026-12-18 it was Subcore 4-B, in `subcore_04.080_integrity_triggers_enforcement.md`. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 3 of CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*), and §6 (then §4) was its section 4. Until 2026-12-06 it was titled *Integrity Triggers, Gifts, and Funding*; §§4–5 were added then and the later sections renumbered.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-F**. Until 2026-12-18 it was Subcore 4-B, in `subcore_04.080_integrity_triggers_enforcement.md`. Until 2026-11-20 its text was implementation text in the institutions corpus: §3 was section 3 of CI-6.210 (*Conflict integrity, anti-capture, and anti-corruption*), and §6 (then §4) was its section 4. Until 2026-12-06 it was titled *Integrity Triggers, Gifts, and Funding*; §§4–5 were added then and the later sections renumbered.
 >
 > **Upstream:** [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to: [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*), [Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*), [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), and [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*), and the enforcement floors of [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*) and [Article XVI-D](core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Authentic Voices and System-Mediated Influence*).
 > **Downstream:** [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md) (*disclosure audits*); [Public Disclosure Office](z_subcore_offices/subcore_07.records_disclosure.md) (*filing and reconciliation*); [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*: each institution's named role holders, local records, and escalation routes); [CJS-3.110 §6](z_corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) (*Integrity assurance and resilience operations*).
@@ -34,7 +34,7 @@ Subcore 4-F is the constitutional owner of:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and [Article XVI](core_04.020_rights_part_c.md#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
-- Read with: [Integrity Trigger](z_subcore_definitions/governance_architecture.md#defa-s45-integrity-trigger).
+- Read with: [Integrity Trigger](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s45-integrity-trigger).
 
 </details>
 
@@ -46,7 +46,7 @@ Subcore 4-F is the constitutional owner of:
 
 **Role:** **Subcore 4-F** carries out the integrity floors of [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights). Each institution's named role holders, local records, and escalation routes stay in the institutions corpus. Standing Records, measurement, Question 3 consequences, and the separate misconduct designation keep their own owners; this file only routes to them.
 
-**Subcore scope:** Every [covered body](z_subcore_definitions/governance_architecture.md#defa-s41-covered-body), its members, panelists, officers, and staff; those who fund it or seek to influence it; and any other institution or matter where this Constitution names an act as an integrity trigger.
+**Subcore scope:** Every [covered body](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body), its members, panelists, officers, and staff; those who fund it or seek to influence it; and any other institution or matter where this Constitution names an act as an integrity trigger.
 
 ### 2. Why Integrity Rules Are the Same Everywhere
 
@@ -54,7 +54,7 @@ Subcore 4-F is the constitutional owner of:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) (2.050 §19).
-- Read with: [Anti-Capture](z_subcore_definitions/capture_and_resistance.md#defc-s101-anti-capture).
+- Read with: [Anti-Capture](z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture).
 
 </details>
 
@@ -68,8 +68,8 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): offers, conflicts, and funding changes are recorded against named sentients and institutions, and a verified trigger has consequences;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): public registers and logs let anyone see whether influence was bought;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): offers, conflicts, and funding changes are recorded against named sentients and institutions, and a verified trigger has consequences;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): public registers and logs let anyone see whether influence was bought;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): decisions about sentients are made on the merits, not for the giver;
     - [Continuity](core_00.000_preamble.md#continuity): institutions resist slow capture over time;
@@ -94,8 +94,8 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with:
-  - [Integrity Trigger](z_subcore_definitions/governance_architecture.md#defa-s45-integrity-trigger); and
-  - [Interested Party](z_subcore_definitions/governance_architecture.md#defa-s46-interested-party).
+  - [Integrity Trigger](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s45-integrity-trigger); and
+  - [Interested Party](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party).
 - Downstream:
   - [Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds) (5.000 §5.3);
   - [Public Audit Office §4.1 Figures It Verifies](z_subcore_offices/subcore_07.oversight_audit.md#41-figures-it-verifies); and
@@ -114,7 +114,7 @@ Capture rarely announces itself. It arrives as a gift, a funding cut after an un
 
 *In plain terms: institutions use a common set of trigger labels — corruption, fraud, self-dealing, capture, hidden conflicts, offers of benefit, threats, faked voices, and the rest — so training, control maps, and routing stay consistent. Each label says which rule it protects.*
 
-An [integrity trigger](z_subcore_definitions/governance_architecture.md#defa-s45-integrity-trigger) is a report or sign, stating its basis, that one of these has occurred:
+An [integrity trigger](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s45-integrity-trigger) is a report or sign, stating its basis, that one of these has occurred:
 
 - one of the categories below, in or around a covered body; or
 - an act that another provision of this Constitution expressly names as an integrity trigger, whatever body it concerns.
@@ -163,8 +163,8 @@ These categories cover how an institution buys, checks, runs, and staffs its wor
 
 These categories cover the evidence and reports that let others see a failure:
 
-- **Fraud** ([Record Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s118-record-integrity)): falsifying an Act Record, a register entry, a filing, a count, or a result; and
-- **Reporting suppression** ([Protected Reporting (Whistleblowing)](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) and [Protected Reporting Retaliation and Access Interference](z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference)): blocking, delaying, or punishing a report of any trigger.
+- **Fraud** ([Record Integrity](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity)): falsifying an Act Record, a register entry, a filing, a count, or a result; and
+- **Reporting suppression** ([Protected Reporting (Whistleblowing)](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) and [Protected Reporting Retaliation and Access Interference](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference)): blocking, delaying, or punishing a report of any trigger.
 
 <a id="32-influence-on-a-body"></a>
 
@@ -222,7 +222,7 @@ Every institution of Class L or higher, and every covered body of any class, kee
 
 - **Risk:** the activities where the category could occur, such as approvals, procurement, payments, licensing, investigations, or audits, or the reason it could not occur there;
 - **Safeguards:** what prevents or detects it, and the role that answers for each safeguard, never the role the safeguard checks;
-- **Reporting:** how anyone can report it, with the protections of [Protected Reporting (Whistleblowing)](z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing); and
+- **Reporting:** how anyone can report it, with the protections of [Protected Reporting (Whistleblowing)](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing); and
 - **Investigation:** the integrity seat that investigates under [§4 What a Trigger Sets Off](#4-what-a-trigger-sets-off), and where the matter goes when that seat is not independent.
 
 The Institutional Charter points to the current map ([Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds)), so a missing or dead pointer is a missing item of that Institutional Charter. A covered body with no Institutional Charter of its own publishes its map itself.
@@ -326,7 +326,7 @@ These floors apply to every integrity trigger, whoever reports it and whichever 
 
 A trigger is investigated by one of these:
 
-- **Independent seat by default:** The integrity seat of the covered body concerned investigates. That seat is outside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of every sentient and institution the trigger concerns and kept apart under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
+- **Independent seat by default:** The integrity seat of the covered body concerned investigates. That seat is outside the [Material Control Line](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) of every sentient and institution the trigger concerns and kept apart under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
 - **Integrity Forum:** The matter goes to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) instead where anyone involved contests the seat's handling or result, or where the covered body has no seat independent of those the trigger concerns. Where the trigger concerns an Integrity Forum or its panelist, the backup routing of [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing) applies instead.
 
 <a id="42-urgent-notice"></a>
@@ -335,7 +335,7 @@ A trigger is investigated by one of these:
 
 *In plain terms: if the danger is urgent, those who need to know are told in time, without calling anyone guilty.*
 
-Where a trigger meets a [Notification Urgency](z_subcore_definitions/timing_and_urgency.md#defc-i29-notification-urgency) (**NU**) band, the investigating seat assigns the band and gives the notice it requires, inside its windows, without waiting for routine attestation. These rules apply to the notice:
+Where a trigger meets a [Notification Urgency](z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i29-notification-urgency) (**NU**) band, the investigating seat assigns the band and gives the notice it requires, inside its windows, without waiting for routine attestation. These rules apply to the notice:
 
 - **Who is told:** those the band names. A public declaration is required only for **NU-1**.
 - **Not a finding:** a notice given before a verified finding says that nothing has been proven.

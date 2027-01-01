@@ -14,6 +14,6 @@ Sans limitation, cette section couvre :
 - [corpus_institutions.md](corpus_institutions.md) (*Institutions constitutionnelles*)
 - [corpus_forum.md](corpus_forum.md) (*Systèmes judiciaires constitutionnels*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*Structure conjointe constitutionnelle*)
-- tout autre fichier de **texte de mise en œuvre** énuméré dans l’entrée [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) de [Chapitre Trois — Définitions fondamentales](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
+- tout autre fichier de **texte de mise en œuvre** énuméré dans l’entrée [**Corpus**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) de [Chapitre Trois — Définitions fondamentales](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
 
 Chaque fichier incorporé ne lie que **tel qu’adopté** par une chaîne d’adoption consignée selon le **Chapitre vingt et un** (*Modification et ratification*) et ce chapitre.

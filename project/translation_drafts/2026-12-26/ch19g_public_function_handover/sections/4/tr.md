@@ -24,7 +24,7 @@
 **Devrin başlaması:** kurum aşağıdaki durumlardaysa devir kuralla kendiliğinden başlar:
 
 - **Süreyi kaçırır:** [İkinci Bölüm §15.7 Kaçırılan Sürelerin Yükseltilmesi](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) uyarınca süre iş bitmeden geçer;
-- **Kapasiteyi aşar:** yayımlanan [kapasite eşiği](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) aşılır ve ne kendi yedeği ne de aşağıdaki *Önce Yedek Ofis yardımı* kapsamında verilen personel kapasiteyi zamanında düzeltebilir;
+- **Kapasiteyi aşar:** yayımlanan [kapasite eşiği](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) aşılır ve ne kendi yedeği ne de aşağıdaki *Önce Yedek Ofis yardımı* kapsamında verilen personel kapasiteyi zamanında düzeltebilir;
 - **Adil davranamaz:** çekilme, çatışma veya inandırıcı ele geçirilme iddiası kurumda konuda hareket edebilecek kimse bırakmaz veya
 - **Durur:** iş bitmeden dağıtılır, askıya alınır veya çekilme ya da federasyondan çıkma yoluyla benimseyenini kaybeder.
 

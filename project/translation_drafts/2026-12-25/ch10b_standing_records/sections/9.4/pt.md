@@ -16,7 +16,7 @@ Esta subseção implementa sem restringir [Subnúcleo 10-B §7 Custódia e autor
 
 **Quando atua e o que recebe:**
 - **Lacuna na Carta:** Desde o registro da lacuna, para Registros de operador no escopo afetado, insere e guarda cada versão autorizada por autoridade de abertura de Registro que guarda. Cada Registro fica inteiro com um custodiante.
-  - No dia do aviso ao fórum, registrador ou Autoridade de Reserva, qualquer Registro de operador em órgão dentro da [Linha de Controle Material](definitions/governance_architecture.md#defa-s48-material-control-line) da Parte passa a este órgão com toda a trilha de auditoria. Esses órgãos já estão excluídos de todo Registro de operador.
+  - No dia do aviso ao fórum, registrador ou Autoridade de Reserva, qualquer Registro de operador em órgão dentro da [Linha de Controle Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) da Parte passa a este órgão com toda a trilha de auditoria. Esses órgãos já estão excluídos de todo Registro de operador.
   - Até a transferência, o órgão só lê, não insere versões e dá de imediato cópia completa com toda a trilha.
   - Custodiante fora da linha mantém o Registro e durante a lacuna insere cada versão autorizada pela Autoridade de Reserva ou fórum.
   - Se fórum conclui que custodiante está na linha, o Registro passa a este órgão com toda a trilha, como para órgão interno.
@@ -27,7 +27,7 @@ Esta subseção implementa sem restringir [Subnúcleo 10-B §7 Custódia e autor
 
 **O que faz:**
 - Registra o pedido e encaminha no dia da chegada.
-- Insere cada versão autorizada, guarda com toda a trilha sob [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation) e publica a via de contestação.
+- Insere cada versão autorizada, guarda com toda a trilha sob [Preservação de provas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) e publica a via de contestação.
 - Nomeia-se custodiante no Registro com razão de atuação e versão vigente da Carta.
 - Registra contestação ao receber, marca *sob contestação*, avisa sujeito e reclamante e remete à posição de contestação ou ao fórum supervisor sob [Subnúcleo 10-B §4.7 Limite do fórum](subcore_10.020_standing_assessment.md#47-forum-boundary) se a posição não é nomeada ou está vaga.
 - Devolve custódia por transferência registrada quando termina conflito ou lacuna.

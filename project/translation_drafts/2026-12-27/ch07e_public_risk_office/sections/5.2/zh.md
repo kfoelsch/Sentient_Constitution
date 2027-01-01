@@ -8,7 +8,7 @@
 <a id="52-warnings-and-naming"></a>
 #### 5.2 警告与指名
 
-办公室发现对他人存在可信且重大的风险而尚未加以应对时，发布**警告**。如果有可信依据认为风险属于[不可逆伤害](definitions/harm_and_proportionality.md#defa16-irreversible-harm)或[生存风险](definitions/safety_resilience_emergency.md#defc-s63-existential-risk)，且可能在常规审查采取行动之前发生，则发布**紧急警告**。每项警告均须
+办公室发现对他人存在可信且重大的风险而尚未加以应对时，发布**警告**。如果有可信依据认为风险属于[不可逆伤害](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)或[生存风险](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk)，且可能在常规审查采取行动之前发生，则发布**紧急警告**。每项警告均须
 
 - **陈述认定：**
   - **风险与因素：** 风险、其根本原因和相互依赖的因素，以及经审查后认定为重大或非重大的因素和理由；

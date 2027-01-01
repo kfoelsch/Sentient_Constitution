@@ -5,14 +5,14 @@
 <details><summary><strong>حوالہ</strong></summary>
 
 - حقوق کی بنیادی ضمانت: [Article XXV-E](../core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*تسلیم شدہ باشعور وجود اور غیر علاقائی شرکت*)۔
-- موضوعاتی گروہ: نقل مکانی، پناہ اور بے وطنی سے تحفظ (دیکھیں [تسلیم بمقابلہ میزبانی](../../../../z_subcore_definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting))۔
-- ساتھ پڑھیں: [بے وطنی سے تحفظ](../../../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness)، [باشعور وجود کو خارج نہ کرنا](../../../../z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)، اور [Article XXVIII](../../../../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)۔
+- موضوعاتی گروہ: نقل مکانی، پناہ اور بے وطنی سے تحفظ (دیکھیں [تسلیم بمقابلہ میزبانی](../../../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting))۔
+- ساتھ پڑھیں: [بے وطنی سے تحفظ](../../../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness)، [باشعور وجود کو خارج نہ کرنا](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)، اور [Article XXVIII](../../../../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)۔
 </details>
 
 *سادہ الفاظ میں: کوئی علاقائی، مجازی یا وفاقی اختیار دینے والی برادری کسی باشعور وجود کو بنیادی آئینی حقوق، قانونی حیثیت اور ازالے کا حق دیتی ہے، تاکہ وہ اپنی جسمانی رہائش کی جگہ سے قطع نظر حصہ لے اور تعاون کرے۔*
 
 - **مفہوم**
-  - **دائرۂ کار:** اس میں ہر وہ باشعور وجود شامل ہے جسے اختیار دینے والا نظام بنیادی Rights Floor تحفظ، Article XXVIII کے تحت قانونی حیثیت کا فیصلہ، [ازالہ اور تدارک](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s117-redress-and-remediation) کے راستے، اور Article XXV-E کے تحت جغرافیے سے آزاد شرکت و تعاون کا حق دیتا ہے۔
+  - **دائرۂ کار:** اس میں ہر وہ باشعور وجود شامل ہے جسے اختیار دینے والا نظام بنیادی Rights Floor تحفظ، Article XXVIII کے تحت قانونی حیثیت کا فیصلہ، [ازالہ اور تدارک](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-redress-and-remediation) کے راستے، اور Article XXV-E کے تحت جغرافیے سے آزاد شرکت و تعاون کا حق دیتا ہے۔
   - **قاعدہ:** نظام کی طرف سے تسلیم کیا جانا یہاں بیان کردہ بنیادی Rights Floor، قانونی حیثیت کے فیصلے اور ازالے کو شامل کرتا ہے۔
   - **دفاع نہیں:** صرف جغرافیہ یا جسمانی و مجازی بنیاد تسلیم یا شرکت سے محروم کرنے کا جواز نہیں۔
   - **انحصار:** باشعور وجود کو خارج نہ کرنا اور بے وطنی سے تحفظ۔ تسلیم مختلف بنیادوں پر لاگو ہوتا ہے اور اس کے لیے جسمانی علاقہ، جسمانی میزبانی یا مقامی شہریت لازم نہیں۔

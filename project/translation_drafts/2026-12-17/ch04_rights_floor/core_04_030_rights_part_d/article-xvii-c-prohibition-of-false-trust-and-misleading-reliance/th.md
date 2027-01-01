@@ -7,15 +7,15 @@
 <summary><strong><span style="color: #2563eb;">ที่มาและการเชื่อมโยง</span></strong></summary>
 
 - หลักการต้นทาง: บทที่สอง [§5 ความจริง](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 ความไว้วางใจและความน่าเชื่อถือ](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity) และ [§12.2 ข้อจำกัดในการเปิดเผยข้อมูลเชิงญาณวิทยา](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints)
-- อ่านประกอบกับบทที่สาม: [ความไว้วางใจ](definitions/stewardship_and_trust.md#defc41-trust) และ [ความน่าเชื่อถือ](definitions/stewardship_and_trust.md#defc43-trustworthiness) ซึ่งอธิบายว่าสิ่งใดนับเป็นความไว้วางใจที่ไม่มีเหตุอันควร และประเมินความน่าเชื่อถืออย่างไร
+- อ่านประกอบกับบทที่สาม: [ความไว้วางใจ](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) และ [ความน่าเชื่อถือ](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) ซึ่งอธิบายว่าสิ่งใดนับเป็นความไว้วางใจที่ไม่มีเหตุอันควร และประเมินความน่าเชื่อถืออย่างไร
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม (O · M · A · C)</span></strong></summary>
 
-- [ความไว้วางใจ](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [ความน่าเชื่อถือ](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [ความไว้วางใจ](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [ความน่าเชื่อถือ](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

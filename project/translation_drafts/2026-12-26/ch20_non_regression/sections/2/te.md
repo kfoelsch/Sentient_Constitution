@@ -16,8 +16,8 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ అధ్యాయం మోసే స్తంభాలు:
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): హామీని బలహీనపరిచే మార్పును గుర్తించి సమర్థించాలి;
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): ప్రతి మార్పును రాజ్యాంగ హామీలతో పోల్చాలి;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): హామీని బలహీనపరిచే మార్పును గుర్తించి సమర్థించాలి;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): ప్రతి మార్పును రాజ్యాంగ హామీలతో పోల్చాలి;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ అధ్యాయం సేవ చేసే రెండు లక్ష్యాలు:
     - [వికాసం](core_00.000_preamble.md#flourishing): జీవులు ఆధారపడే రక్షణలను మౌనంగా తొలగించరాదు;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): కాలం, అధికార మార్పుల అంతటా హామీలు నిలుస్తాయి;

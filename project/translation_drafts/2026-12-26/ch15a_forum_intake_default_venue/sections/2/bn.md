@@ -24,10 +24,10 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): চার স্তম্ভই স্থির ডিফল্ট বিচারস্থানের ওপর নির্ভর করে:
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): আইনজীবীর মানচিত্র ছাড়াই সচেতন সত্তা ফোরাম খুঁজে পায়;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রধান ফোরাম আগেই জানা থাকে;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): যে দপ্তর মামলা পাঠায় সে তা বিচার করতে পারে না;
-    - [সময়োপযোগিতা](definitions/apex_timeliness_leg.md#timeliness): কোথায় মামলা যাবে তা নিয়ে পক্ষের তর্কে মামলা আটকে থাকে না;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): আইনজীবীর মানচিত্র ছাড়াই সচেতন সত্তা ফোরাম খুঁজে পায়;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রধান ফোরাম আগেই জানা থাকে;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): যে দপ্তর মামলা পাঠায় সে তা বিচার করতে পারে না;
+    - [সময়োপযোগিতা](definitions/subcore_03.apex_timeliness_leg.md#timeliness): কোথায় মামলা যাবে তা নিয়ে পক্ষের তর্কে মামলা আটকে থাকে না;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): [ধারাবাহিকতা](core_00.000_preamble.md#continuity), সঠিক ফোরামে আগে পৌঁছানো বিরোধের স্থায়ী ক্ষতি কম;
 - দ্বিতীয় অধ্যায়ের নীতি:
   - [§3.1 ন্যায্যতা](core_02.000_values_principles.md#31-fairness): স্থির ডিফল্ট বিচারস্থান প্রথমত ন্যায্যতার বিষয়;

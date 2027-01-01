@@ -26,8 +26,8 @@ Alt öz 10-B ve 10-D ne olduğunu ve ne kadar önemli olduğunu belirler. Ardın
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın taşıdığı bileşenler:
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): ölçümün sonuçları adil, sıralı ve ölçüme kadar izlenebilirdir;
-    - [Zamanlılık](definitions/apex_timeliness_leg.md#timeliness): sonuçlar belirsiz gecikme olmadan belirli sırayla gelir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): ölçümün sonuçları adil, sıralı ve ölçüme kadar izlenebilirdir;
+    - [Zamanlılık](definitions/subcore_03.apex_timeliness_leg.md#timeliness): sonuçlar belirsiz gecikme olmadan belirli sırayla gelir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): dosyanın hizmet ettiği iki amaç:
     - [Gelişip Serpilme](core_00.000_preamble.md#flourishing): kimsenin zararı krediyle gizlememesi için yardım ve zarar ayrı kalır;
     - [Süreklilik](core_00.000_preamble.md#continuity): öngörülebilir sıra statünün zamanla kaymasını önler;

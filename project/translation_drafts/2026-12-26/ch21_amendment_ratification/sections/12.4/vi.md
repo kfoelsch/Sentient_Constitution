@@ -12,7 +12,7 @@
 
 - Trước đó: [§12.2](#122-adoption-document) văn kiện thông qua.
 - Tiếp theo: [Điều XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Thông qua theo Giai đoạn và Duy trì Sàn Quyền*) (nội dung Hồ sơ Chuyển tiếp và cửa kiểm tra cuối); [Chương Mười ba §3.4 Kiểm tra Cổng giữa các Bên Thông qua và Mức Tin cậy](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
-- Đọc cùng: [Hồ sơ Chuyển tiếp Thông qua](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) và [Hiến chương Thông qua](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- Đọc cùng: [Hồ sơ Chuyển tiếp Thông qua](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) và [Hiến chương Thông qua](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 </details>
 
 <br>

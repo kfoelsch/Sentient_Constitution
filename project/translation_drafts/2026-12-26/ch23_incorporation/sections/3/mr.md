@@ -13,7 +13,7 @@
 - आधीचे संदर्भ:
   - [§1](#1-purpose-role-and-scope) (*दुव्याची भूमिका आणि स्वीकार व्याप्तीतील निर्देश*);
   - [प्रकरण एकवीस](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000)(*नोंदलेली स्वीकार साखळी*);
-  - [**पाठसंग्रह**](definitions/corpus_and_authority.md#defi13-corpus) (*अंमलबजावणी मजकुराची यादी आणि कार्यकारी पाठसंग्रहाची ओळख*) in
+  - [**पाठसंग्रह**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*अंमलबजावणी मजकुराची यादी आणि कार्यकारी पाठसंग्रहाची ओळख*) in
   - [प्रकरण तीन](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 - पुढील संदर्भ: [§4 संरक्षण उपाय](#4-safeguards) (*मूक बदल व चुकवेगिरीविरोधी नियम*); [§5 स्वीकाराची चौकट आणि अधिकाराची व्याप्ती](#5-adoption-framing-and-scope-of-authority) (*स्वीकार कधी प्रभावी होतो व कसा वर्णिला जातो*); निश्चित आवृत्त्यांतील नेमलेल्या **अंमलबजावणी मजकूर** फाइल्स; [evidence/](evidence) मधील §3.4 चे निर्देश.
 - सोबत वाचा: [उपखंड 3-A ते 3-C](subcore_03.010_definition_structure.md) (*अभिरक्षा शिस्तीस आधार देणाऱ्या मागोवा व पडताळणी अपेक्षा*); [doc_architecture.md](doc_architecture.md) (*स्वीकाराशिवाय बंधनकारक नसलेले नकाशे व आवृत्ती मेटाडेटा*).

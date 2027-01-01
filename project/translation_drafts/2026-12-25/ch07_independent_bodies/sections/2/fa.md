@@ -15,8 +15,8 @@
 
 - مقدمه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad) — جنبه‌های مورد توجه این فصل:
-    - [پاسخ‌گویی](definitions/apex_accountability_leg.md#accountability): مسئولان نهاد مستقل همچنان پاسخگوی استفاده از مقام خود هستند;
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): نهادهای مصون از فشار می‌توانند صاحبان قدرت را بررسی کنند;
+    - [پاسخ‌گویی](definitions/subcore_03.apex_accountability_leg.md#accountability): مسئولان نهاد مستقل همچنان پاسخگوی استفاده از مقام خود هستند;
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): نهادهای مصون از فشار می‌توانند صاحبان قدرت را بررسی کنند;
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims) — هر دو هدفی که این فصل به آن‌ها خدمت می‌کند:
     - [شکوفایی](core_00.000_preamble.md#flourishing): موجودات حساس یافته‌های درست و پول سالم قابل اتکا دریافت می‌کنند;
     - [تداوم](core_00.000_preamble.md#continuity): استقلال با تغییر قدرت کارکردهای عمومی را حفظ می‌کند;

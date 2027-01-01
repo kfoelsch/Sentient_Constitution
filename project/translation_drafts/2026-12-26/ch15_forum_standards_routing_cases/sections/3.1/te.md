@@ -22,7 +22,7 @@
    - షరతులతో కూడిన ధృవీకరణ నుంచి పునర్ధృవీకరణ, ఉపసంహరణ వరకు వ్యవస్థ, సంస్థ అమరిక ధృవీకరణ ఫలితాలు [ఉపమూలం 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes), [ఉపమూలం 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing), [ఉపమూలం 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) పరిధిలో ఉంటాయి. భాగాల పాత్రలు [ఉపమూలం 8-D §3.1 వేదిక పర్యవేక్షణ, భాగాల పాత్రలు](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)లో ఉన్నాయి.
    - ధృవీకరణ శాశ్వత కొలత స్థానాన్ని **తీసుకోదు** ([సబ్‌కోర్ 8-F §6 శాశ్వత రికార్డుతో సంబంధం](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)).
 
-2. **శాశ్వత రికార్డు ప్రక్రియ** (10–14 అధ్యాయాలు, వివాదాల్లో 2–4 అధ్యాయాలు, నిర్దిష్ట [సంకలనం](definitions/corpus_and_authority.md#defi13-corpus) అమలు ప్రమాణాల వర్తింపు)
+2. **శాశ్వత రికార్డు ప్రక్రియ** (10–14 అధ్యాయాలు, వివాదాల్లో 2–4 అధ్యాయాలు, నిర్దిష్ట [సంకలనం](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) అమలు ప్రమాణాల వర్తింపు)
    - శాశ్వత రికార్డు వివాదాల్లో ప్రధాన అంశం ప్రకారం మార్గం, నిర్దేశిత గుణదోష సమీక్ష, బదిలీ, ఏకీకరణ, ధృవీకరణ సమన్వయం, పరిహార క్రమం.
    - శాశ్వత రికార్డులు, ప్రభావాలు, రాజ్యాంగ వ్యతిరేక దుష్ప్రవర్తన నిర్దేశం (ACMD) 10, 14 అధ్యాయాల పరిధిలో ఉంటాయి. కేసు దాఖలు మాత్రమే శాశ్వత స్థితి కాదు; వేదిక వివరణ 10వ అధ్యాయ కొలతను భర్తీ చేయకూడదు ([సబ్‌కోర్ 10-B §4.7 వేదిక హద్దు](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 

@@ -16,9 +16,9 @@ Teks implementasi terus berkembang dan pengadopsi mengadopsinya pada waktu berbe
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa bab ini:
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): semua orang dapat mengetahui teks yang mengikat pengadopsi;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): pengadopsi bertanggung jawab tepat atas teks yang diadopsinya;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): teks yang diadopsi diterbitkan dan dapat dibandingkan dengan teks ini;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): semua orang dapat mengetahui teks yang mengikat pengadopsi;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): pengadopsi bertanggung jawab tepat atas teks yang diadopsinya;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): teks yang diadopsi diterbitkan dan dapat dibandingkan dengan teks ini;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani bab ini:
     - [Kesejahteraan](core_00.000_preamble.md#flourishing): sentien mengetahui perlindungan yang berlaku bagi mereka;
     - [Kesinambungan](core_00.000_preamble.md#continuity): catatan adopsi yang jelas menjaga kestabilan teks dari waktu ke waktu;

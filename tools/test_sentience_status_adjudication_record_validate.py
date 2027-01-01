@@ -95,6 +95,29 @@ class SentienceStatusAdjudicationRecordTests(unittest.TestCase):
         record["subject_count"] = {"count": 2}
         self.assertTrue(validate_record(record))
 
+    def test_change_or_inspection_is_optional_and_checked(self) -> None:
+        record = json.loads(
+            (
+                EXAMPLES / "sentience_status_adjudication_record.valid.json"
+            ).read_text(encoding="utf-8")
+        )
+        self.assertEqual(validate_record(record), [])
+        entry = {
+            "kind": "inspection",
+            "basis": "forum order",
+            "need_or_question": "Does the entity keep its own ongoing state?",
+            "scope": "Memory store only.",
+            "end_date": "2027-01-15",
+        }
+        record["change_or_inspection"] = [entry]
+        self.assertEqual(validate_record(record), [])
+        entry["kind"] = "change"
+        self.assertTrue(any("prior_state_custody" in e for e in validate_record(record)))
+        entry["prior_state_custody"] = "Held by the forum's custodian; restorable in full."
+        self.assertEqual(validate_record(record), [])
+        entry["basis"] = "operator decision"
+        self.assertTrue(validate_record(record))
+
     def test_self_check_passes(self) -> None:
         self.assertEqual(self_check(ROOT), [])
 

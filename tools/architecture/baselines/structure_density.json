@@ -15,12 +15,12 @@
       "snippet": "ungrouped | 8. Key Practical Process Pipelines | - **Certification** checks whether a system or institution is aligned within its stated scope and re"
     },
     {
-      "key": "core_01.000_constitutional_map.md::58666fbd9f90",
-      "snippet": "overlong-prose | 11. Adopted Implementation Corpus | Between the chapters and the adopted corpora sits the [**subcore**](z_subcore_definitions/corpus_and"
-    },
-    {
       "key": "core_01.000_constitutional_map.md::66c403eacf6b",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - why the map exists (**section 2**);"
+    },
+    {
+      "key": "core_01.000_constitutional_map.md::685865f2876d",
+      "snippet": "overlong-prose | 11. Adopted Implementation Corpus | Between the chapters and the adopted corpora sits the [**subcore**](z_subcore_definitions/subcore_03"
     },
     {
       "key": "core_01.000_constitutional_map.md::69871a860465",
@@ -79,16 +79,12 @@
       "snippet": "ungrouped | 3.1.3 Fair Treatment | - Sentients in similar situations should be treated by the same basic rules."
     },
     {
-      "key": "core_02.000_values_principles.md::256a97eb08cd",
-      "snippet": "ungrouped | 5. Truth (Epistemic Integrity Constraint) | - [Epistemic Integrity](z_subcore_definitions/truth_and_publication.md#defo21-epistemic-integrity)"
-    },
-    {
       "key": "core_02.000_values_principles.md::2f6a2514a3ba",
       "snippet": "overlong | 7.5 Expression and the Harm Line | - **Expression is not a shield for conduct:** Speech, publication, design, policy, and other express"
     },
     {
-      "key": "core_02.000_values_principles.md::3cfd7db0a4bd",
-      "snippet": "ungrouped | 4. Safety (Harm Constraint) | - [Harm](z_subcore_definitions/harm_and_proportionality.md#defa15-harm)"
+      "key": "core_02.000_values_principles.md::2fb2659e2fc1",
+      "snippet": "ungrouped | 7.1 Limitation Discipline | - [**Harm**](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm"
     },
     {
       "key": "core_02.000_values_principles.md::5a3b69b57698",
@@ -103,8 +99,8 @@
       "snippet": "ungrouped | 5.2.1 Scope | - constitutional and governance text"
     },
     {
-      "key": "core_02.000_values_principles.md::c28e6ab93647",
-      "snippet": "ungrouped | 7.1 Limitation Discipline | - [**Harm**](z_subcore_definitions/harm_and_proportionality.md#defa15-harm): a material worsening of"
+      "key": "core_02.000_values_principles.md::a59628f12bc2",
+      "snippet": "ungrouped | 4. Safety (Harm Constraint) | - [Harm](z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm)"
     },
     {
       "key": "core_02.000_values_principles.md::c7e3121667d3",
@@ -119,6 +115,10 @@
       "snippet": "ungrouped | 3.1.5 Present Capability and Proactive Help | - Keep survival essentials available even if a sentient cannot answer, ask for help, or follow a pro"
     },
     {
+      "key": "core_02.000_values_principles.md::f1f4afffe324",
+      "snippet": "ungrouped | 5. Truth (Epistemic Integrity Constraint) | - [Epistemic Integrity](z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo21-e"
+    },
+    {
       "key": "core_02.010_values_principles_continuity_aim.md::2403fc2b570b",
       "snippet": "ungrouped | 11.2.1 Pro-Competition Duties (Dos) | - contestable participation, meaning sentients can take part and can challenge the decisions and ter"
     },
@@ -129,10 +129,6 @@
     {
       "key": "core_02.010_values_principles_continuity_aim.md::3895af91b7ce",
       "snippet": "ungrouped | 11.3.1 Consolidation Risk (Pre-Lock-In Impairment) | - federated form(s);"
-    },
-    {
-      "key": "core_02.010_values_principles_continuity_aim.md::3be9451d062d",
-      "snippet": "ungrouped | 11. Market Structure | - [Wellbeing](z_subcore_definitions/safety_resilience_emergency.md#defc-s69-wellbeing);"
     },
     {
       "key": "core_02.010_values_principles_continuity_aim.md::5261e11321d4",
@@ -165,6 +161,10 @@
     {
       "key": "core_02.010_values_principles_continuity_aim.md::7b0327b055f2",
       "snippet": "ungrouped | 11. Market Structure | - commercial exchange;"
+    },
+    {
+      "key": "core_02.010_values_principles_continuity_aim.md::b5a704d6ee9f",
+      "snippet": "ungrouped | 11. Market Structure | - [Wellbeing](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-we"
     },
     {
       "key": "core_02.010_values_principles_continuity_aim.md::c5bf84f93bd6",
@@ -247,8 +247,8 @@
       "snippet": "ungrouped | 15.3 Openness Aspiration | - **What it is:** the throughline connecting **Pillar 3**'s two facets — [§15.1 Distributed Understa"
     },
     {
-      "key": "core_02.040_stewardship_capacity_principles.md::9d8e73aee7d9",
-      "snippet": "ungrouped | 16.7 Duty to Represent Stakeholder Interests | - **Whose interests:** The interests of every [Stakeholder](z_subcore_definitions/collective_choice_"
+      "key": "core_02.040_stewardship_capacity_principles.md::75292d2cc5c9",
+      "snippet": "ungrouped | 16.7 Duty to Represent Stakeholder Interests | - **Whose interests:** The interests of every [Stakeholder](z_subcore_definitions/subcore_03.partici"
     },
     {
       "key": "core_02.040_stewardship_capacity_principles.md::a07d589d6b0e",
@@ -299,8 +299,8 @@
       "snippet": "ungrouped | 19.1.1 What Incentives Must Do | - safety;"
     },
     {
-      "key": "core_02.050_governance_incentive_application.md::a58d844236bc",
-      "snippet": "ungrouped | 19.1.1 What Incentives Must Do | - Reward [contestability](z_subcore_definitions/accountability_and_redress.md#defa-s17-contestabilit"
+      "key": "core_02.050_governance_incentive_application.md::a524541905f8",
+      "snippet": "ungrouped | 19.1.1 What Incentives Must Do | - Reward [contestability](z_subcore_definitions/subcore_03.accountability_accountability_and_redress"
     },
     {
       "key": "core_02.050_governance_incentive_application.md::a8d1f56c3b69",
@@ -355,16 +355,16 @@
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - Part A (Articles I–V): planetary conditions, material stewardship, survival, education, and shared"
     },
     {
-      "key": "core_04.000_rights_part_a.md::2f12ff7233d0",
-      "snippet": "ungrouped | Article I-A: Environmental Preconditions and Ecological Integrity | - [Natural Systems Standing](z_subcore_definitions/sentience_and_personhood.md#d"
-    },
-    {
       "key": "core_04.000_rights_part_a.md::3289bd325c69",
       "snippet": "ungrouped | Article II-E: Data Handling and Network Dependency | - delete the data within a disclosed period:"
     },
     {
       "key": "core_04.000_rights_part_a.md::3e232f7f4020",
       "snippet": "ungrouped | Article V-B: Cross-System Fairness and Sustainability | - criticality, shown by the shared infrastructure's [Subcore 8-B — system class](subcore_08."
+    },
+    {
+      "key": "core_04.000_rights_part_a.md::55d0795194a8",
+      "snippet": "ungrouped | Article I-A: Environmental Preconditions and Ecological Integrity | - [Natural Systems Standing](z_subcore_definitions/subcore_03.participation_sent"
     },
     {
       "key": "core_04.000_rights_part_a.md::5a910a8c5429",
@@ -453,6 +453,10 @@
     {
       "key": "core_04.010_rights_part_b.md::0d31122bfc1c",
       "snippet": "ungrouped | Article VI: Equal Basic Rights | - a restriction or containment;"
+    },
+    {
+      "key": "core_04.010_rights_part_b.md::0fda659d761f",
+      "snippet": "ungrouped | Article X-A: Agency and Freedom from Manipulation | - threats, or undue exploitation of a sentient's [Dependency](z_subcore_definitions/subcore_03.c"
     },
     {
       "key": "core_04.010_rights_part_b.md::2335cb2471a0",
@@ -567,10 +571,6 @@
       "snippet": "ungrouped | Article VII-C: Health Crisis and Involuntary-Intervention Floor | - be no more intrusive than necessary;"
     },
     {
-      "key": "core_04.010_rights_part_b.md::fe109f8c8b5e",
-      "snippet": "ungrouped | Article X-A: Agency and Freedom from Manipulation | - threats, or undue exploitation of a sentient's [Dependency](z_subcore_definitions/efficiency_c"
-    },
-    {
       "key": "core_04.010_rights_part_b.md::ffe6dacf1c4f",
       "snippet": "overlong | Article IX-D: Creative Work, Training-Data Use, and Anti-Displacement | - **Protection against being pushed out:** Sometimes AI, automation, or simil"
     },
@@ -589,10 +589,6 @@
     {
       "key": "core_04.020_rights_part_c.md::1a80be3cd72d",
       "snippet": "inline-list | Article XVI: Influence and Anti-Corruption Safeguards | *In plain terms: **Article XVI** (*Influence and Anti-Corruption Safeguards*) guards the c"
-    },
-    {
-      "key": "core_04.020_rights_part_c.md::1bb5c87f094f",
-      "snippet": "ungrouped | Article XV: Non-Capture and Integrity of Office | - **Who is covered:** The safeguards below apply to every [**covered body**](z_subcore_definitions"
     },
     {
       "key": "core_04.020_rights_part_c.md::1e6b8f68d68f",
@@ -689,6 +685,10 @@
     {
       "key": "core_04.020_rights_part_c.md::8ce2a850b20e",
       "snippet": "ungrouped | Article XV-D: Oath of Office and Stewardship | - **Conduct, not belief:** it is a promise about conduct in office, not a statement of belief, opini"
+    },
+    {
+      "key": "core_04.020_rights_part_c.md::8fb1ae1c93b3",
+      "snippet": "ungrouped | Article XV: Non-Capture and Integrity of Office | - **Who is covered:** The safeguards below apply to every [**covered body**](z_subcore_definitions"
     },
     {
       "key": "core_04.020_rights_part_c.md::9732716a5fca",
@@ -907,6 +907,10 @@
       "snippet": "ungrouped | Article XXVII-B: Counter-Espionage Scope and Pre-Crisis Protocols | - what facts are enough to open an investigation;"
     },
     {
+      "key": "core_04.040_rights_part_e.md::5d5032588147",
+      "snippet": "ungrouped | Article XXVII-C: Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting | - [Protected Characteristics](z_subcore_definitions/subcor"
+    },
+    {
       "key": "core_04.040_rights_part_e.md::642dfff2f132",
       "snippet": "ungrouped | Article XXVII: Security, Intelligence, Covert Power, and Counter-Espionage | - **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits"
     },
@@ -943,10 +947,6 @@
       "snippet": "ungrouped | Article XXV-B: Refuge from Non-Compliance | 1. **Survival:** non-compliance threatens the claimant's life or continued existence."
     },
     {
-      "key": "core_04.040_rights_part_e.md::e38256361801",
-      "snippet": "ungrouped | Article XXVII-C: Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting | - [Protected Characteristics](z_subcore_definitions/commun"
-    },
-    {
       "key": "core_04.040_rights_part_e.md::e4acb2bd9129",
       "snippet": "ungrouped | Article XXV-B: Refuge from Non-Compliance | - is not a Rights-Floor grant of climate refuge, and does not treat climate, by itself, as material "
     },
@@ -979,12 +979,12 @@
       "snippet": "ungrouped | Article XXIX-E: Suspension | - **A liberty restriction, and a bridge only:** A suspension is itself a liberty restriction from th"
     },
     {
-      "key": "core_04.050_rights_part_f.md::289480535928",
-      "snippet": "ungrouped | Article XXIX-D: Conditions of Custody and Restriction | - healthcare and mental-health care, or for synthetic and hybrid sentients the operational e"
+      "key": "core_04.050_rights_part_f.md::114fd0d6e3ae",
+      "snippet": "overlong | Article XXVIII-F: Violations and Standing Locks | - **Standing locks:** A [Standing Lock](z_subcore_definitions/subcore_03.accountability_standing.md"
     },
     {
-      "key": "core_04.050_rights_part_f.md::2afd29eb5a6f",
-      "snippet": "ungrouped | Article XXVIII-E: Contribution, Competency Bars, and Gated-Pathway Eligibility | - **The bar:** A [Competency Bar](z_subcore_definitions/standing.md"
+      "key": "core_04.050_rights_part_f.md::289480535928",
+      "snippet": "ungrouped | Article XXIX-D: Conditions of Custody and Restriction | - healthcare and mental-health care, or for synthetic and hybrid sentients the operational e"
     },
     {
       "key": "core_04.050_rights_part_f.md::2f2e35b54889",
@@ -993,6 +993,10 @@
     {
       "key": "core_04.050_rights_part_f.md::52f22428497e",
       "snippet": "ungrouped | Article XXIX: Justice After Verified Violation | - [XXIX-A](#article-xxix-a-justice-objective-and-scope) states the justice objective, scope, and an"
+    },
+    {
+      "key": "core_04.050_rights_part_f.md::5716388c5043",
+      "snippet": "ungrouped | Article XXVIII-E: Contribution, Competency Bars, and Gated-Pathway Eligibility | - **The bar:** A [Competency Bar](z_subcore_definitions/subcore_03."
     },
     {
       "key": "core_04.050_rights_part_f.md::59d381b51989",
@@ -1013,10 +1017,6 @@
     {
       "key": "core_04.050_rights_part_f.md::7846706f80e6",
       "snippet": "overlong | Article XXIX-E: Suspension | - <a id=\"xix-b-long-suspensions\"></a>**Long suspensions:** Once a suspension reaches the **suspensio"
-    },
-    {
-      "key": "core_04.050_rights_part_f.md::89207db0d265",
-      "snippet": "overlong | Article XXVIII-F: Violations and Standing Locks | - **Standing locks:** A [Standing Lock](z_subcore_definitions/standing.md#defa311-standing-lock) is"
     },
     {
       "key": "core_04.050_rights_part_f.md::9938d902cb15",
@@ -1197,10 +1197,6 @@
     {
       "key": "core_05.000_charters.md::927c81772bbf",
       "snippet": "ungrouped | 8.5 When a Dissolved Chartered Party Returns | - the dissolved Chartered Party, re-formed;"
-    },
-    {
-      "key": "core_05.000_charters.md::a19d0c6c42db",
-      "snippet": "overlong | 7.4 What the Formation Check May Use as Evidence | - **Labels are no shield:** A verified statement, call, plan, or act that others deserve harm, or "
     },
     {
       "key": "core_05.000_charters.md::a51a10f714e1",
@@ -1547,16 +1543,16 @@
       "snippet": "ungrouped | 5.1 Unified Incident | - **actors**"
     },
     {
-      "key": "core_14.000_misconduct_designation.md::130e23f9afe3",
-      "snippet": "ungrouped | 6. Violation Axis Slot 7–9 Anti-Constitutional Designation | - review under [highest scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#hig"
-    },
-    {
       "key": "core_14.000_misconduct_designation.md::1a3d61df47de",
       "snippet": "inline-list | 5.4 Good-Faith Drafting Carve-Out | An honest, good-faith drafting mistake is not anti-constitutional misconduct if it is disclosed prom"
     },
     {
       "key": "core_14.000_misconduct_designation.md::54ec01d85ddf",
       "snippet": "overlong | 7.2 Prevention — Anti-Constitutional Locks | - **Permanence:** The Trust Lock is not permanent, and restoration under it stays exceptional. Perva"
+    },
+    {
+      "key": "core_14.000_misconduct_designation.md::8638f7bb2e34",
+      "snippet": "ungrouped | 6. Violation Axis Slot 7–9 Anti-Constitutional Designation | - review under [highest scrutiny](z_subcore_definitions/subcore_03.oversight_materialit"
     },
     {
       "key": "core_14.000_misconduct_designation.md::bff1fa2a5636",
@@ -1843,6 +1839,10 @@
       "snippet": "ungrouped | 5.3 Public Institutions Supporting Stewardship | - **Long-horizon outlook and guidance:** the institution that publishes the long-term outlook and s"
     },
     {
+      "key": "core_19.000_governance.md::24e0546aa5e3",
+      "snippet": "overlong | 3.2.2 Eligibility for Governing and Critical-Stewardship Roles | - **Youth seat:** an institution may keep a [Youth Seat](z_subcore_definitions/subco"
+    },
+    {
       "key": "core_19.000_governance.md::2d688c47f488",
       "snippet": "ungrouped | 3.2.4 Selection-Funding Boundaries | - **What the boundaries are and where they apply:**"
     },
@@ -1873,10 +1873,6 @@
     {
       "key": "core_19.000_governance.md::8c8e165d98bc",
       "snippet": "ungrouped | 6.1 Entitlement and Eligibility | - **The only ground for withholding:** only a final designation of anti-constitutional misconduct fo"
-    },
-    {
-      "key": "core_19.000_governance.md::a3e6b018c2e4",
-      "snippet": "overlong | 3.2.2 Eligibility for Governing and Critical-Stewardship Roles | - **Youth seat:** an institution may keep a [Youth Seat](z_subcore_definitions/devel"
     },
     {
       "key": "core_19.000_governance.md::acd48f062930",
@@ -1939,8 +1935,8 @@
       "snippet": "ungrouped | 3.3 Implementation-File Scope | - [corpus_systems.md](corpus_systems.md) (*systems implementation file*)"
     },
     {
-      "key": "core_23.000_incorporation.md::dccb87529f72",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - The designated **implementation text** files listed in the [**Corpus**](z_subcore_definitions/corp"
+      "key": "core_23.000_incorporation.md::60d5f1dc142a",
+      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - The designated **implementation text** files listed in the [**Corpus**](z_subcore_definitions/subc"
     },
     {
       "key": "core_23.000_incorporation.md::e9ec903d16d6",
@@ -1991,10 +1987,6 @@
       "snippet": "overlong | 6.1 Type K Access and Handling Duties | - **Interaction with Type S and other types:** **Private K** credentials and cryptographic keys are "
     },
     {
-      "key": "subcore_04.040_data_types_restricted_and_non_accessible.md::2722730562df",
-      "snippet": "ungrouped | 5. Type I: Personal Data | - [Privacy (Informational)](z_subcore_definitions/privacy_and_information.md#defc22-privacy-informat"
-    },
-    {
       "key": "subcore_04.040_data_types_restricted_and_non_accessible.md::515b2316d79b",
       "snippet": "overlong | 6.1 Type K Access and Handling Duties | - **Public K and Type I together:** Where information is both Public K and Type I, the authority tha"
     },
@@ -2009,6 +2001,10 @@
     {
       "key": "subcore_04.040_data_types_restricted_and_non_accessible.md::bc927a0e7e4e",
       "snippet": "overlong-prose | 5. Type I: Personal Data | **Definition:** Information about an identified or reasonably identifiable sentient, including a dec"
+    },
+    {
+      "key": "subcore_04.040_data_types_restricted_and_non_accessible.md::be0236061549",
+      "snippet": "ungrouped | 5. Type I: Personal Data | - [Privacy (Informational)](z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#d"
     },
     {
       "key": "subcore_04.040_data_types_restricted_and_non_accessible.md::d6b1509d6136",
@@ -2051,10 +2047,6 @@
       "snippet": "overlong | 7.2 Shared Seat Rules | - **Adopted implementation text and copied summaries cannot widen a seat past core:** an attach pack"
     },
     {
-      "key": "subcore_06.010_constitutional_lanes.md::ac533f60b242",
-      "snippet": "overlong | 4.2 The Hybrid Mix | - **Youth Seat:** including at least one [Youth Seat](z_subcore_definitions/development_family_care."
-    },
-    {
       "key": "subcore_06.010_constitutional_lanes.md::b01e130e68d2",
       "snippet": "inline-list | 7.5 Advisory Seat (Non-Seat) | - **May not:** decide; hold any of the four seats on the act it advises on; be cited as the verifica"
     },
@@ -2069,6 +2061,10 @@
     {
       "key": "subcore_06.010_constitutional_lanes.md::ca0cd22ee22b",
       "snippet": "inline-list | 7.3.3 Record Seat | - **May:** enter and version what the verify-or-authorize seat verified; hold and preserve the Stand"
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::ccc4448d2ead",
+      "snippet": "overlong | 4.2 The Hybrid Mix | - **Youth Seat:** including at least one [Youth Seat](z_subcore_definitions/subcore_03.participation"
     },
     {
       "key": "subcore_06.010_constitutional_lanes.md::cd3d33102a24",
@@ -2135,308 +2131,300 @@
       "snippet": "overlong | 6.3 Statistical Process Control and Correction | - **Security incidents:** count, for its own cases, the exposures of protection data, unsafe contact"
     },
     {
-      "key": "z_subcore_definitions/accountability_and_redress.md::8641e47a3f15",
+      "key": "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md::8641e47a3f15",
       "snippet": "overlong | Def.A-S1.18 Record Integrity | - **Care scales** with the materiality of the act and, for a System, its class ([Subcore 8-B §3 Syst"
     },
     {
-      "key": "z_subcore_definitions/adoption_and_transition.md::1ffca3524f9b",
+      "key": "z_subcore_definitions/subcore_03.apex_accountability_leg.md::6714ab6f3244",
+      "snippet": "ungrouped | Def.A^ Accountability: Head Definition | - [Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.apex_continuity_aim.md::d2fdbce35201",
+      "snippet": "ungrouped | Constitutional Aim Decomposition | - [Def.A2 *Forum Families and Dispute Routing*](subcore_03.accountability_forums_and_routing.md#defa"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md::1ffca3524f9b",
       "snippet": "ungrouped | Def.C-I3 Adoption Transition Record | 1. the Adoption Transition Record is published and kept current from the day the adopting document t"
     },
     {
-      "key": "z_subcore_definitions/adoption_and_transition.md::7511d4f16880",
-      "snippet": "ungrouped | Def.O-I2 Adoption Transition Gate Criteria | - [Auditability](transparency_and_audit.md#defo11-auditability)"
+      "key": "z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md::748a858d96cf",
+      "snippet": "ungrouped | Def.C-I1 Adoption Charter | - the adopter's [Forum Authority Assignment](subcore_03.continuity_inter_adopter_relations.md#defc-s"
     },
     {
-      "key": "z_subcore_definitions/adoption_and_transition.md::cf6da5a9250f",
-      "snippet": "ungrouped | Def.O-I1 Adoption Transition Gate | - [Adoption Transition Gate Criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-cr"
+      "key": "z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md::cac845fc075b",
+      "snippet": "ungrouped | Def.O-I1 Adoption Transition Gate | - [Adoption Transition Gate Criteria](subcore_03.continuity_adoption_and_transition.md#defo-i2-adopt"
     },
     {
-      "key": "z_subcore_definitions/adoption_and_transition.md::eb1279470e7b",
-      "snippet": "ungrouped | Def.C-I1 Adoption Charter | - the adopter's [Forum Authority Assignment](inter_adopter_relations.md#defc-s111-forum-authority-as"
+      "key": "z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md::d47e457b41a9",
+      "snippet": "ungrouped | Def.O-I2 Adoption Transition Gate Criteria | - [Auditability](subcore_03.oversight_transparency_and_audit.md#defo11-auditability)"
     },
     {
-      "key": "z_subcore_definitions/agency_consent_expression.md::04f68dca3160",
-      "snippet": "ungrouped | Def.P-I4 Freedom (Bounded Agency) | - substantive agency;"
+      "key": "z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md::0f4067260c0c",
+      "snippet": "ungrouped | Def.C-S10.1 Anti-Capture | - [Foreseeability](subcore_03.oversight_truth_and_publication.md#defo22-foreseeability);"
     },
     {
-      "key": "z_subcore_definitions/agency_consent_expression.md::0c4f0d5827a3",
-      "snippet": "ungrouped | Def.P4.2 Expression | - political;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::0c6a71e1a857",
-      "snippet": "ungrouped | Def.P4.5 Volitional Integrity | - covert manipulation;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::134c62aa07a2",
-      "snippet": "ungrouped | Def.P4.3 Hard Content | - Decide whether the material is hard content: expression among sentients with capacity that falls i"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::141348adf2bf",
-      "snippet": "ungrouped | Def.P-S1.1 Coercion and Manipulation | - threats;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::15e93a9ab45a",
-      "snippet": "ungrouped | Def.P-I4 Freedom (Bounded Agency) | - coercion;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::1b6099cd1b37",
-      "snippet": "ungrouped | Def.P4.3 Hard Content | - **In scope:**"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::2fbe8d23f44b",
-      "snippet": "ungrouped | Def.P-S1.4 Meaningful Agency | - information is accurate and complete;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::324f90fa2d29",
-      "snippet": "ungrouped | Def.P-S1.4 Meaningful Agency | - nominal acceptance;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::36cc7962458b",
-      "snippet": "ungrouped | Def.P-S1.4 Meaningful Agency | - [Consent](agency_consent_expression.md#defp-s12-consent)"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::627abf2c96bb",
-      "snippet": "ungrouped | Def.P-I4 Freedom (Bounded Agency) | - [coercion and manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation);"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::63892edb30c0",
-      "snippet": "ungrouped | Def.P4.1 Educational Agency | - weak [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) — choice that is"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::643e4bc99eb4",
-      "snippet": "ungrouped | Def.P-S1.2 Consent | - silence;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::65820e48febd",
-      "snippet": "ungrouped | Def.P-S1.4 Meaningful Agency | - understand materially relevant conditions;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::668bed14df66",
-      "snippet": "ungrouped | Def.P4.2 Expression | - bans or other restrictions;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::69f1991ffc2a",
-      "snippet": "ungrouped | Def.P4.5 Volitional Integrity | - systematic manipulation or coercion that subverts volitional continuity;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::74a13909b58e",
-      "snippet": "ungrouped | Def.P4.1 Educational Agency | - whether what is taught applies to real-world problems sentients actually face;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::798c67e6bff0",
-      "snippet": "ungrouped | Def.P-S1.2 Consent | - asymmetry;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::8aff0dedd678",
-      "snippet": "ungrouped | Def.P-S1.3 Consent, Sexual | - affirmative;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::8cf844e9a6a6",
-      "snippet": "ungrouped | Def.P4.4 Self-Determination | - understand their options and refuse;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::9ea828fcb9ce",
-      "snippet": "ungrouped | Def.P4.2 Expression | - **In scope:**"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::a8b4c310256c",
-      "snippet": "ungrouped | Def.P-S1.1 Coercion and Manipulation | - the physical body (bodily integrity);"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::d513cdae25dd",
-      "snippet": "ungrouped | Def.P-S1.3 Consent, Sexual | - coercion;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::e03758e40259",
-      "snippet": "ungrouped | Def.P-S1.3 Consent, Sexual | - sexual contact;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::faf36b2502f3",
-      "snippet": "ungrouped | Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity | - [Educational Agency](agency_consent_expre"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::fcb929b75786",
-      "snippet": "ungrouped | Def.P4.1 Educational Agency | - learning that does not apply to real-world problems;"
-    },
-    {
-      "key": "z_subcore_definitions/apex_accountability_leg.md::cc183d087d2a",
-      "snippet": "ungrouped | Def.A^ Accountability: Head Definition | - [Contestability](accountability_and_redress.md#defa-s17-contestability)"
-    },
-    {
-      "key": "z_subcore_definitions/apex_continuity_aim.md::b50fbf0418de",
-      "snippet": "ungrouped | Constitutional Aim Decomposition | - [Def.A2 *Forum Families and Dispute Routing*](forums_and_routing.md#defa2-forum-families-and-dispu"
-    },
-    {
-      "key": "z_subcore_definitions/capture_and_resistance.md::118c9ddaeda1",
+      "key": "z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md::118c9ddaeda1",
       "snippet": "ungrouped | Def.C-S10.3 Systemic | - components;"
     },
     {
-      "key": "z_subcore_definitions/capture_and_resistance.md::15da04239b8a",
-      "snippet": "ungrouped | Def.C-S10.2 System Capture | - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment);"
-    },
-    {
-      "key": "z_subcore_definitions/capture_and_resistance.md::26e6bcafc168",
-      "snippet": "ungrouped | Def.C-S10.1 Anti-Capture | - [Foreseeability](truth_and_publication.md#defo22-foreseeability);"
-    },
-    {
-      "key": "z_subcore_definitions/capture_and_resistance.md::460bdc22aaa8",
+      "key": "z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md::460bdc22aaa8",
       "snippet": "ungrouped | Def.C-S10.2 System Capture | - lasting control of a large share of decisions, resources, or outcomes;"
     },
     {
-      "key": "z_subcore_definitions/capture_and_resistance.md::cef13a748f5c",
-      "snippet": "ungrouped | Def.C-S10.1 Anti-Capture | - detecting or labeling capture that has already taken hold — that is [System Capture](capture_and_r"
+      "key": "z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md::9750cb0b1ff6",
+      "snippet": "ungrouped | Def.C-S10.1 Anti-Capture | - detecting or labeling capture that has already taken hold — that is [System Capture](subcore_03.co"
     },
     {
-      "key": "z_subcore_definitions/community_and_fairness.md::0084cbeaf50a",
-      "snippet": "ungrouped | Def.P-S3.2 Protected Characteristic Proxying and Unequal Impact | - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness)"
+      "key": "z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md::c3f2ba4fee4e",
+      "snippet": "ungrouped | Def.C-S10.2 System Capture | - [Incentive Alignment](subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-a"
     },
     {
-      "key": "z_subcore_definitions/community_and_fairness.md::235abae70741",
-      "snippet": "ungrouped | Def.P-I1 Accessibility | - governance;"
+      "key": "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md::782d8b154808",
+      "snippet": "ungrouped | Def.I1.2 Constitutional Constraint | 1. **Non-negotiable principle constraints** — [Safety (Constitutional Constraint)](subcore_03.contin"
     },
     {
-      "key": "z_subcore_definitions/community_and_fairness.md::29bb1d9a21d5",
-      "snippet": "ungrouped | Def.P-S3.3 Protected Characteristics | - jobs;"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::3dfb413efdef",
-      "snippet": "ungrouped | Def.P-I1 Accessibility | - sensory;"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::461123611c65",
-      "snippet": "ungrouped | Def.P-S3.1 Procedural Fairness | - secret;"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::5271cee33ebe",
-      "snippet": "ungrouped | Def.P-I1 Accessibility | - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness)"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::55e398a6674a",
-      "snippet": "ungrouped | Def.P-S3.1 Procedural Fairness | - emergency;"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::9e94586f83b5",
-      "snippet": "ungrouped | Def.P-S3 Fairness, Protected Characteristics, and Nondiscrimination | - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairne"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::b034169d2b6e",
-      "snippet": "ungrouped | Def.P-S3.2 Protected Characteristic Proxying and Unequal Impact | - lawful work;"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::c05c0b6bd620",
-      "snippet": "ungrouped | Def.P-S3.1 Procedural Fairness | - meaningful notice;"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::dd952b513a52",
-      "snippet": "ungrouped | Def.P-S3.5 Substantive Fairness | - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics)"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::e8e3e77dd7d1",
-      "snippet": "ungrouped | Def.P-S3.1 Procedural Fairness | - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness)"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::eb3de7aaebef",
-      "snippet": "ungrouped | Def.P-S3.5 Substantive Fairness | - unequal impact on a group;"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::edc842f11566",
-      "snippet": "ungrouped | Def.P-S3.4 Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Cir"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::f4cad0d6a30a",
-      "snippet": "ungrouped | Def.P-S3.4 Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Cir"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::f4cad0d6a30a#2",
-      "snippet": "ungrouped | Def.P-S3.4 Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Cir"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::f64b6f8e8af1",
-      "snippet": "ungrouped | Def.P-S3.3 Protected Characteristics | - material disadvantage;"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::fa3d111987b5",
-      "snippet": "ungrouped | Def.P-S3.3 Protected Characteristics | - sex, gender, gender identity, gender expression, sexual orientation, intimate affiliation, or rela"
-    },
-    {
-      "key": "z_subcore_definitions/community_and_fairness.md::fe71118345dc",
-      "snippet": "ungrouped | Def.P-S3.2 Protected Characteristic Proxying and Unequal Impact | - neutral-looking rules;"
-    },
-    {
-      "key": "z_subcore_definitions/corpus_and_authority.md::b6ffb7c1f4e9",
-      "snippet": "ungrouped | Def.I1.1 Authority Stack and Internal Hierarchy | - **Covers:** the two rules that settle which text controls when a question turns on the [Corpus]("
-    },
-    {
-      "key": "z_subcore_definitions/corpus_and_authority.md::dc098f0b1028",
-      "snippet": "ungrouped | Def.I1.2 Constitutional Constraint | 1. **Non-negotiable principle constraints** — [Safety (Constitutional Constraint)](safety_resilience"
-    },
-    {
-      "key": "z_subcore_definitions/corpus_and_authority.md::f0529672d8b4",
+      "key": "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md::f0529672d8b4",
       "snippet": "ungrouped | Def.I-I4 Constitutional Contract Layer | - **use it here to ask:** whether claimed governing power rests on a real Constitutional Contract, w"
     },
     {
-      "key": "z_subcore_definitions/transparency_and_audit.md::0293a5192092",
-      "snippet": "ungrouped | Def.O1.1 Auditability | - [Verifiability](transparency_and_audit.md#defo18-verifiability)"
+      "key": "z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md::f6f3227d1ab5",
+      "snippet": "ungrouped | Def.I1.1 Authority Stack and Internal Hierarchy | - **Covers:** the two rules that settle which text controls when a question turns on the [Corpus]("
     },
     {
-      "key": "z_subcore_definitions/transparency_and_audit.md::0570f1885f35",
-      "snippet": "ungrouped | Def.O1.8 Verifiability | - [Auditability](transparency_and_audit.md#defo11-auditability)"
-    },
-    {
-      "key": "z_subcore_definitions/transparency_and_audit.md::0a9f6877eb81",
+      "key": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md::0a9f6877eb81",
       "snippet": "ungrouped | Def.O1.1 Auditability | - text or assertions;"
     },
     {
-      "key": "z_subcore_definitions/transparency_and_audit.md::12775ae70b0a",
+      "key": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md::12775ae70b0a",
       "snippet": "ungrouped | Def.O1.3 Evidence Preservation | - deletion;"
     },
     {
-      "key": "z_subcore_definitions/transparency_and_audit.md::2c511b96ca26",
-      "snippet": "ungrouped | Def.O1.7 Transparency | - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity)"
-    },
-    {
-      "key": "z_subcore_definitions/transparency_and_audit.md::3742d8c99238",
+      "key": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md::3742d8c99238",
       "snippet": "ungrouped | Def.O1.8 Verifiability | - **use it here to ask:** whether observed behavior can be validated independently, by methods other"
     },
     {
-      "key": "z_subcore_definitions/transparency_and_audit.md::3e13598194d9",
-      "snippet": "ungrouped | Def.O1.5 Public Oversight Baseline Disclosure | - [Transparency](transparency_and_audit.md#defo17-transparency)"
-    },
-    {
-      "key": "z_subcore_definitions/transparency_and_audit.md::48be2ded3799",
+      "key": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md::48be2ded3799",
       "snippet": "ungrouped | Def.O1.7 Transparency | - aggregation;"
     },
     {
-      "key": "z_subcore_definitions/transparency_and_audit.md::70f470ac1dfd",
+      "key": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md::70f470ac1dfd",
       "snippet": "ungrouped | Def.O1.5 Public Oversight Baseline Disclosure | - **use it here to ask:** whether the required public disclosure floor is actually published and usa"
     },
     {
-      "key": "z_subcore_definitions/transparency_and_audit.md::78a987ef27c3",
+      "key": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md::76111205d067",
+      "snippet": "ungrouped | Def.O1.6 Risk Disclosure | - [Risk Evaluation](subcore_03.continuity_safety_resilience_emergency.md#defc-s66-risk-evaluation)"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md::78a987ef27c3",
       "snippet": "ungrouped | Def.O1.2 Evaluation Completeness Constraint | - **use it here to ask:** whether evaluation covers plausible failure, misuse, interaction, and adve"
     },
     {
-      "key": "z_subcore_definitions/transparency_and_audit.md::8fc6045420ce",
+      "key": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md::8fc6045420ce",
       "snippet": "ungrouped | Def.O1.5 Public Oversight Baseline Disclosure | - **Covers:** the required public disclosure floor that lets sentients oversee and challenge materia"
     },
     {
-      "key": "z_subcore_definitions/transparency_and_audit.md::9660166cfd09",
-      "snippet": "ungrouped | Def.O1.6 Risk Disclosure | - [Risk Evaluation](safety_resilience_emergency.md#defc-s66-risk-evaluation)"
+      "key": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md::b01cb91332f4",
+      "snippet": "ungrouped | Def.O1.7 Transparency | - [Epistemic Integrity](subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)"
     },
     {
-      "key": "z_subcore_definitions/transparency_and_audit.md::ce54b4e39431",
+      "key": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md::b1bfea46d0ca",
+      "snippet": "ungrouped | Def.O1.8 Verifiability | - [Auditability](subcore_03.oversight_transparency_and_audit.md#defo11-auditability)"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md::ce54b4e39431",
       "snippet": "ungrouped | Def.O1.5 Public Oversight Baseline Disclosure | - this disclosure floor is typed and handled as **Type O**;"
     },
     {
-      "key": "z_subcore_definitions/transparency_and_audit.md::e5b8174767ba",
+      "key": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md::d2d4bd3daf9e",
+      "snippet": "ungrouped | Def.O1.1 Auditability | - [Verifiability](subcore_03.oversight_transparency_and_audit.md#defo18-verifiability)"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md::e5b8174767ba",
       "snippet": "ungrouped | Def.O1.8 Verifiability | - **detectable from outside:** behavior can be detected and measured from outside before independent"
     },
     {
-      "key": "z_subcore_offices/subcore_07.finance_contracting.md::116d2c9f0bb3",
-      "snippet": "overlong | 5. Past-Performance Ledger and New-Entrant Fairness | - **Beneficial ownership and anti-phoenixing:** drawing on the beneficial-ownership and control"
+      "key": "z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md::f8fe461b24fd",
+      "snippet": "ungrouped | Def.O1.5 Public Oversight Baseline Disclosure | - [Transparency](subcore_03.oversight_transparency_and_audit.md#defo17-transparency)"
     },
     {
-      "key": "z_subcore_offices/subcore_07.finance_contracting.md::532dbc95485f",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every material public contract is competed openly on scoring weights published before bids open, w"
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::04f68dca3160",
+      "snippet": "ungrouped | Def.P-I4 Freedom (Bounded Agency) | - substantive agency;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::0c337b226865",
+      "snippet": "ungrouped | Def.P4 Self-Determination, Meaningful Agency, Expression, Educational Agency, and Volitional Integrity | - [Educational Agency](subcore_03.participa"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::0c4f0d5827a3",
+      "snippet": "ungrouped | Def.P4.2 Expression | - political;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::0c6a71e1a857",
+      "snippet": "ungrouped | Def.P4.5 Volitional Integrity | - covert manipulation;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::0f721987a1da",
+      "snippet": "ungrouped | Def.P4.1 Educational Agency | - weak [Meaningful Agency](subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::134c62aa07a2",
+      "snippet": "ungrouped | Def.P4.3 Hard Content | - Decide whether the material is hard content: expression among sentients with capacity that falls i"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::141348adf2bf",
+      "snippet": "ungrouped | Def.P-S1.1 Coercion and Manipulation | - threats;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::15e93a9ab45a",
+      "snippet": "ungrouped | Def.P-I4 Freedom (Bounded Agency) | - coercion;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::1b6099cd1b37",
+      "snippet": "ungrouped | Def.P4.3 Hard Content | - **In scope:**"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::2fbe8d23f44b",
+      "snippet": "ungrouped | Def.P-S1.4 Meaningful Agency | - information is accurate and complete;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::324f90fa2d29",
+      "snippet": "ungrouped | Def.P-S1.4 Meaningful Agency | - nominal acceptance;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::5303e3985c6f",
+      "snippet": "ungrouped | Def.P-S1.4 Meaningful Agency | - [Consent](subcore_03.participation_agency_consent_expression.md#defp-s12-consent)"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::643e4bc99eb4",
+      "snippet": "ungrouped | Def.P-S1.2 Consent | - silence;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::65820e48febd",
+      "snippet": "ungrouped | Def.P-S1.4 Meaningful Agency | - understand materially relevant conditions;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::668bed14df66",
+      "snippet": "ungrouped | Def.P4.2 Expression | - bans or other restrictions;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::69f1991ffc2a",
+      "snippet": "ungrouped | Def.P4.5 Volitional Integrity | - systematic manipulation or coercion that subverts volitional continuity;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::74a13909b58e",
+      "snippet": "ungrouped | Def.P4.1 Educational Agency | - whether what is taught applies to real-world problems sentients actually face;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::798c67e6bff0",
+      "snippet": "ungrouped | Def.P-S1.2 Consent | - asymmetry;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::8aff0dedd678",
+      "snippet": "ungrouped | Def.P-S1.3 Consent, Sexual | - affirmative;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::8cf844e9a6a6",
+      "snippet": "ungrouped | Def.P4.4 Self-Determination | - understand their options and refuse;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::94d3ab2e9802",
+      "snippet": "ungrouped | Def.P-I4 Freedom (Bounded Agency) | - [coercion and manipulation](subcore_03.participation_agency_consent_expression.md#defp-s11-coercio"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::9ea828fcb9ce",
+      "snippet": "ungrouped | Def.P4.2 Expression | - **In scope:**"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::a8b4c310256c",
+      "snippet": "ungrouped | Def.P-S1.1 Coercion and Manipulation | - the physical body (bodily integrity);"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::d513cdae25dd",
+      "snippet": "ungrouped | Def.P-S1.3 Consent, Sexual | - coercion;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::e03758e40259",
+      "snippet": "ungrouped | Def.P-S1.3 Consent, Sexual | - sexual contact;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_agency_consent_expression.md::fcb929b75786",
+      "snippet": "ungrouped | Def.P4.1 Educational Agency | - learning that does not apply to real-world problems;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::01e27b0c4e6c",
+      "snippet": "ungrouped | Def.P-S3.5 Substantive Fairness | - [Protected Characteristics](subcore_03.participation_community_and_fairness.md#defp-s33-protected-"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::1beb4ffdfbae",
+      "snippet": "ungrouped | Def.P-S3.1 Procedural Fairness | - [Substantive Fairness](subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fai"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::235abae70741",
+      "snippet": "ungrouped | Def.P-I1 Accessibility | - governance;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::29bb1d9a21d5",
+      "snippet": "ungrouped | Def.P-S3.3 Protected Characteristics | - jobs;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::3dfb413efdef",
+      "snippet": "ungrouped | Def.P-I1 Accessibility | - sensory;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::461123611c65",
+      "snippet": "ungrouped | Def.P-S3.1 Procedural Fairness | - secret;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::55e398a6674a",
+      "snippet": "ungrouped | Def.P-S3.1 Procedural Fairness | - emergency;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::584ec48aca57",
+      "snippet": "ungrouped | Def.P-I1 Accessibility | - [Substantive Fairness](subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fai"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::b034169d2b6e",
+      "snippet": "ungrouped | Def.P-S3.2 Protected Characteristic Proxying and Unequal Impact | - lawful work;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::c05c0b6bd620",
+      "snippet": "ungrouped | Def.P-S3.1 Procedural Fairness | - meaningful notice;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::d4704f03f3a2",
+      "snippet": "ungrouped | Def.P-S3.2 Protected Characteristic Proxying and Unequal Impact | - [Substantive Fairness](subcore_03.participation_community_and_fairness.md#defp-s"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::e575f5eac77a",
+      "snippet": "ungrouped | Def.P-S3 Fairness, Protected Characteristics, and Nondiscrimination | - [Substantive Fairness](subcore_03.participation_community_and_fairness.md#de"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::eb3de7aaebef",
+      "snippet": "ungrouped | Def.P-S3.5 Substantive Fairness | - unequal impact on a group;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::edc842f11566",
+      "snippet": "ungrouped | Def.P-S3.4 Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Cir"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::f4cad0d6a30a",
+      "snippet": "ungrouped | Def.P-S3.4 Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Cir"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::f4cad0d6a30a#2",
+      "snippet": "ungrouped | Def.P-S3.4 Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Cir"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::f64b6f8e8af1",
+      "snippet": "ungrouped | Def.P-S3.3 Protected Characteristics | - material disadvantage;"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::fa3d111987b5",
+      "snippet": "ungrouped | Def.P-S3.3 Protected Characteristics | - sex, gender, gender identity, gender expression, sexual orientation, intimate affiliation, or rela"
+    },
+    {
+      "key": "z_subcore_definitions/subcore_03.participation_community_and_fairness.md::fe71118345dc",
+      "snippet": "ungrouped | Def.P-S3.2 Protected Characteristic Proxying and Unequal Impact | - neutral-looking rules;"
     },
     {
       "key": "z_subcore_offices/subcore_07.living_health.md::c2f870d1537f",

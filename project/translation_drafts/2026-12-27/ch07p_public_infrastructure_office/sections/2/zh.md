@@ -25,7 +25,7 @@
 **依据:**
 
 - 序言:
-  - [宪法四元组](core_00.000_preamble.md#constitutional-tetrad): [问责](definitions/apex_accountability_leg.md#accountability) and [监督](definitions/apex_oversight_leg.md#oversight), 因为资产状况、项目成本和储备提取均公布并受审计;
+  - [宪法四元组](core_00.000_preamble.md#constitutional-tetrad): [问责](definitions/subcore_03.apex_accountability_leg.md#accountability) and [监督](definitions/subcore_03.apex_oversight_leg.md#oversight), 因为资产状况、项目成本和储备提取均公布并受审计;
   - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims): [延续](core_00.000_preamble.md#continuity) and [繁荣](core_00.000_preamble.md#flourishing), 因为共享设施得到维护，低迷期形成持久生产能力;
 - 第二章:
   - [第二章 §9.1 生产能力](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

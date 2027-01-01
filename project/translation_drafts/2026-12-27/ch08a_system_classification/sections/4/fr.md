@@ -19,13 +19,13 @@
   - **Ce qui découle d’une classe de système :** [§7 Devoirs de chaque classe de système](#7-duties-for-each-system-class); [§8 Reclassification](#8-reclassification).
 - **À lire avec :**
   - **Définitions :**
-    - [Impact matériel](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [Matérialité](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [Gouvernance proportionnée à la classification](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [Impact matériel](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [Matérialité](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [Gouvernance proportionnée à la classification](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **Termes de mise en œuvre :**
-      - [Risque](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [Dépendance](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [Défaillance en cascade](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [Risque existentiel](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [Systémique](definitions/capture_and_resistance.md#defc-s103-systemic); [Matérialité systémique](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [Registre de classification du système](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [Risque](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [Dépendance](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [Défaillance en cascade](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [Risque existentiel](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [Systémique](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [Matérialité systémique](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [Registre de classification du système](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **Sections connexes :**
     - [Chapitre Seize §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*niveaux de matérialité du forum A/B/C/L/P — correspondance alphabétique seulement*).
     - [Sous-corpus 9-A §6 Classification comme intendant](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS suit la classe d’impact et Dep-A / Dep-B ; la classe C est soumise à condition).

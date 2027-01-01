@@ -16,8 +16,8 @@ Las protecciones suelen perderse por pequeños pasos: una definición más estre
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los pilares que sostiene este capítulo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): todo cambio que debilita una garantía se detecta y debe justificarse;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): cada cambio se compara con las garantías constitucionales;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): todo cambio que debilita una garantía se detecta y debe justificarse;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): cada cambio se compara con las garantías constitucionales;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este capítulo:
     - [Florecimiento](core_00.000_preamble.md#flourishing): las protecciones necesarias para los seres sintientes no pueden retirarse en silencio;
     - [Continuidad](core_00.000_preamble.md#continuity): las garantías se mantienen a través del tiempo y los cambios de poder;

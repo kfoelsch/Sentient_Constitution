@@ -8,7 +8,7 @@
 <a id="52-warnings-and-naming"></a>
 #### 5.2 Uyarılar ve ad verme
 
-Ofis, başkaları için inandırıcı ve maddi bir risk saptadığında ve bu risk ele alınmadığında bir **uyarı** yayımlar. Riskin inandırıcı biçimde [geri döndürülemez zarar](definitions/harm_and_proportionality.md#defa16-irreversible-harm) veya [varoluşsal risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) niteliğinde olduğu ve olağan inceleme harekete geçmeden ortaya çıkabileceği durumda bir **acil uyarı** yayımlar. Her uyarı
+Ofis, başkaları için inandırıcı ve maddi bir risk saptadığında ve bu risk ele alınmadığında bir **uyarı** yayımlar. Riskin inandırıcı biçimde [geri döndürülemez zarar](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) veya [varoluşsal risk](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) niteliğinde olduğu ve olağan inceleme harekete geçmeden ortaya çıkabileceği durumda bir **acil uyarı** yayımlar. Her uyarı
 
 - **Bulguyu belirtir**
   - **Risk ve etkenler** Riski, temel nedenlerini ve birbirine bağlı etkenleri, incelenen etkenlerden hangilerinin maddi bulunup bulunmadığını ve gerekçelerini belirtir.

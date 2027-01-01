@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">参照</span></strong></summary>
 
-- 上流： [権限の積層と内部階層](definitions/corpus_and_authority.md#owner-non-relocation).
+- 上流： [権限の積層と内部階層](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 - 併読： [第1章 — 憲法上の所管登録簿](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 </details>
@@ -19,7 +19,7 @@
 
 *第20章は違反を分類せず、地位を採点せず、制裁を定めない。地位の数値測定はサブコア10-D第8節の統一比例LEQU尺度に属し、第14章は該当する違反軸7～9枠に対応する反憲法的非行指定のみを加える。*
 
-[権限の積層と内部階層](definitions/corpus_and_authority.md#owner-non-relocation)の下で、第20章と本ファイルは他の憲法上の所管層の義務を取り込み、言い換え、移転してはならない。これには次を含む。
+[権限の積層と内部階層](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation)の下で、第20章と本ファイルは他の憲法上の所管層の義務を取り込み、言い換え、移転してはならない。これには次を含む。
 
 - **分類と制裁：**
   - **最終的な違反分類：**
@@ -41,7 +41,7 @@
   - 規範的効力を与えられた読者案内、または
   - 審査の契機に関する表現からの推論。
 
-今後、違反、制裁、分類に関わる追加には、[第1章 — 憲法上の所管登録簿](core_01.000_constitutional_map.md#6-principles-definitions-and-rights)にある正規所管への明示的な移転禁止参照を含め、[権限の積層と内部階層](definitions/corpus_and_authority.md#owner-non-relocation)と併読する。
+今後、違反、制裁、分類に関わる追加には、[第1章 — 憲法上の所管登録簿](core_01.000_constitutional_map.md#6-principles-definitions-and-rights)にある正規所管への明示的な移転禁止参照を含め、[権限の積層と内部階層](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation)と併読する。
 
 <details>
 <summary><strong><span style="color: #2563eb;">読者案内（非規範的）：第20章の所管振分け索引</span></strong></summary>

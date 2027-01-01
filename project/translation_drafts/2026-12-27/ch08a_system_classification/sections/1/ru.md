@@ -13,9 +13,9 @@
 
 - Источник: [Глава Восемь Сертификация согласованности систем](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [Оценка сертификации согласованности системы Подъядра 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - Читать вместе с:
-  - [Риск](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [Существенное воздействие](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [Зависимость](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); и
+  - [Риск](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [Существенное воздействие](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [Зависимость](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency); и
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Механизм классификации систем*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [Глава Восемь Сертификация согласованности систем](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) и [Подъядро 8-B — Сертификация согласованности системы — Оценка](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) применяют классификацию систем к сертификации и проверке.
 - [Глава Три Основополагающие определения](core_03.000_definitions_home.md#chapter-three-foundational-definitions) содержит канонические определения *Риск*, *Существенное воздействие*, и *Зависимость*; это Подъядро определяет, как системы классифицируются с использованием этих значений.
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Механизм классификации систем*) определяет процедуры записи, раскрытия, аудита и оспаривания классификации. §9 (*Упрощенная процедура оспаривания классификации*) определяет, как оспаривание по поводу [Предметная существенность](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) рассматривается по этому пути.
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Механизм классификации систем*) определяет процедуры записи, раскрытия, аудита и оспаривания классификации. §9 (*Упрощенная процедура оспаривания классификации*) определяет, как оспаривание по поводу [Предметная существенность](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) рассматривается по этому пути.
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Ответственное управление критическими системами*) определяет обязанности ответственного управляющего. [Подъядро 9-A §6 Классификация как управляющего](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) определяет, кто является управляющим.
 
 **Область Подъядра:** Это Подъядро охватывает:

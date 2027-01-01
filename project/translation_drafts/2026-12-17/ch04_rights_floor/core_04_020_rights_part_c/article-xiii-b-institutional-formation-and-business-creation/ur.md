@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - اس کے ساتھ پڑھیں: باب تین
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [حدود](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [حدود](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [آرٹیکل III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [آرٹیکل XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [آرٹیکل XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [آرٹیکل XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [آرٹیکل XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- آگے: [آرٹیکل X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [آرٹیکل XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- آگے: [آرٹیکل X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [آرٹیکل XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · جائزہ · تعمیل</span></strong></summary>
 
-- [نظام کی تشکیل](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [کاروبار کا قیام](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [احساس کا عدم اخراج](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [ضرورت](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [نظام کی تشکیل](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [کاروبار کا قیام](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [احساس کا عدم اخراج](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [ضرورت](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@
 
 **حق اور اس کی شرط:**
 
-- **ادارے اور کاروبار قائم کرنے کا حق:** ہر سنجینٹ کو [احساس کا عدم اخراج](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) کے تحت نئے ادارے اور کاروبار بنانے، قائم کرنے، چلانے اور ترقی دینے کا حق ہے۔ اس میں شامل ہیں:
+- **ادارے اور کاروبار قائم کرنے کا حق:** ہر سنجینٹ کو [احساس کا عدم اخراج](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) کے تحت نئے ادارے اور کاروبار بنانے، قائم کرنے، چلانے اور ترقی دینے کا حق ہے۔ اس میں شامل ہیں:
 
-  - غیر تجارتی ادارے — تعلیمی، ثقافتی، سائنسی، باہمی امداد، برادری، مشترکہ وسائل کی حکمرانی اور مماثل شکلیں — جیسا کہ [نظام کی تشکیل](definitions/collective_choice_and_association.md#defp-s25-system-creation) میں بیان ہیں؛ اور
+  - غیر تجارتی ادارے — تعلیمی، ثقافتی، سائنسی، باہمی امداد، برادری، مشترکہ وسائل کی حکمرانی اور مماثل شکلیں — جیسا کہ [نظام کی تشکیل](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) میں بیان ہیں؛ اور
 
-  - تجارتی کاروبار — واحد ملکیت، شراکت داری، کارپوریشن، تجارتی کوآپریٹو، پلیٹ فارم پر مبنی کاروبار اور مماثل شکلیں — جیسا کہ [کاروبار کا قیام](definitions/collective_choice_and_association.md#defp-s22-business-creation) میں بیان ہیں، بشمول انہیں قائم اور چلانے کے لیے درکار سرمایہ تک رسائی، منڈی میں داخلے اور لائسنس کے راستے۔
+  - تجارتی کاروبار — واحد ملکیت، شراکت داری، کارپوریشن، تجارتی کوآپریٹو، پلیٹ فارم پر مبنی کاروبار اور مماثل شکلیں — جیسا کہ [کاروبار کا قیام](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) میں بیان ہیں، بشمول انہیں قائم اور چلانے کے لیے درکار سرمایہ تک رسائی، منڈی میں داخلے اور لائسنس کے راستے۔
 
   یہ حق نئے اداروں کو وجود میں لانے کا ہے، صرف پہلے سے قائم اداروں میں حصہ لینے کا نہیں۔
 
@@ -78,7 +78,7 @@
 
   - ارادہ بانی یا اختیار رکھنے والے کے قابل تصدیق طرز عمل، چلانے والے فریق کی ساخت اور کنٹرول، انعامات اور ذی احساس ہستی کے بیانات سے طے ہوتا ہے۔ دوسروں کو نقصان یا ممنوع امتیاز کا مستحق قرار دینے والا تصدیق شدہ بیان، پکار یا منصوبہ باب دو §7.5 کے تحت نقصان کے ارادے کا ثبوت ہے۔ مذہبی، سیاسی یا نظریاتی نام سے قطع نظر دیکھا جاتا ہے کہ بیان کیا کہتا، مانگتا یا کرتا ہے۔ محض عقیدہ یا رکنیت خلاف نہیں جاتی اور صرف نیک نیتی کا دعویٰ حق میں نہیں جاتا۔ بیانات کی ضمانتیں باب پانچ §7 میں ہیں۔ [آرٹیکل VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **حدود:** تشکیل کے حق کی حدود ان اداروں یا کاروباروں کو خارج کرتی ہیں جو آئینی پابندی توڑنے، نقصان یا مقصد، کنٹرول اور مفاد کے بارے میں دھوکے سے سلامتی یا سچائی کو کمزور کرنے، یا باب دو §11 کی منڈی کی ساخت کے خلاف طاقت مرتکز کرنے کے لیے بنائے گئے ہوں۔ [حدود](definitions/collective_choice_and_association.md#creation-rights-limits) · [حدود](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **حدود:** تشکیل کے حق کی حدود ان اداروں یا کاروباروں کو خارج کرتی ہیں جو آئینی پابندی توڑنے، نقصان یا مقصد، کنٹرول اور مفاد کے بارے میں دھوکے سے سلامتی یا سچائی کو کمزور کرنے، یا باب دو §11 کی منڈی کی ساخت کے خلاف طاقت مرتکز کرنے کے لیے بنائے گئے ہوں۔ [حدود](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [حدود](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **پسِ پردہ انکار ممنوع:** اس حق کو درج ذیل طریقوں سے ناکام نہیں کیا جا سکتا:
 
@@ -110,13 +110,13 @@ XIII-A کی رکاوٹیں دوسروں کو ایسے چلانے والے فری
 
   - اجتماع اور انجمن کا حق **آرٹیکل XII-A** میں شامل ہے؛
 
-  - موجودہ پیداواری نظاموں میں کارکنوں کی تنظیم **آرٹیکل III-C** کے تحت [اجتماعی تنظیم](definitions/collective_choice_and_association.md#defp-s23-collective-organization) میں شامل ہے؛ اور
+  - موجودہ پیداواری نظاموں میں کارکنوں کی تنظیم **آرٹیکل III-C** کے تحت [اجتماعی تنظیم](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization) میں شامل ہے؛ اور
 
-  - جب قائم شدہ ادارہ یا کاروبار مادی طور پر دوسروں کو متاثر کرے تو **آرٹیکل X-C** اور **XIV** کے اسٹیک ہولڈر حقوق اس پر لاگو ہوتے ہیں۔ [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - جب قائم شدہ ادارہ یا کاروبار مادی طور پر دوسروں کو متاثر کرے تو **آرٹیکل X-C** اور **XIV** کے اسٹیک ہولڈر حقوق اس پر لاگو ہوتے ہیں۔ [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 آرٹیکل X-C · XIV
 
-**نفاذ:** اندراج، نظام یا ادارہ جاتی منشور اپنانا، مالی سلوک، ذمہ داری، سیکیورٹیز کا ضابطہ اور تحلیل کا راستہ باب تیئیس کے شمولیتی اصولوں کے تحت نفاذی متن پر چھوڑے جاتے ہیں۔ یہ XIII-A کی تین رکاوٹوں، تیاری کے انتظار، XIII-C کی دوبارہ تصدیق اور XIII-D کے لائسنس اور اجازت سے آگے حق محدود نہیں کر سکتے۔ [نظام کا منشور](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [ادارہ جاتی منشور](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**نفاذ:** اندراج، نظام یا ادارہ جاتی منشور اپنانا، مالی سلوک، ذمہ داری، سیکیورٹیز کا ضابطہ اور تحلیل کا راستہ باب تیئیس کے شمولیتی اصولوں کے تحت نفاذی متن پر چھوڑے جاتے ہیں۔ یہ XIII-A کی تین رکاوٹوں، تیاری کے انتظار، XIII-C کی دوبارہ تصدیق اور XIII-D کے لائسنس اور اجازت سے آگے حق محدود نہیں کر سکتے۔ [نظام کا منشور](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [ادارہ جاتی منشور](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - آرٹیکل XIII-A · XIII-C · XIII-D
 

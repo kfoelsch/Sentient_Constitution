@@ -23,7 +23,7 @@
 
 - การตรวจเข้ม;
 - การระงับชั่วคราวเมื่อจำเป็นอย่างมีสาระ;
-- [การเก็บรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation) และ
+- [การเก็บรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) และ
 - การเผยแพร่การแก้ไข
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

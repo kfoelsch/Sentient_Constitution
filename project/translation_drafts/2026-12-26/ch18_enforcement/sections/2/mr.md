@@ -16,8 +16,8 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): या अध्यायाने पाळलेले आधारस्तंभ:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): आवश्यक कृती किंवा संयम प्रत्यक्ष घडल्यावरच आदेश राबवला असे मानले जाते;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): आदेशित उपाय अमर्याद विलंबाशिवाय दिले जातात;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): आवश्यक कृती किंवा संयम प्रत्यक्ष घडल्यावरच आदेश राबवला असे मानले जाते;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): आदेशित उपाय अमर्याद विलंबाशिवाय दिले जातात;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): हा अध्याय ज्या दोन्ही ध्येयांना हातभार लावतो:
     - [Flourishing](core_00.000_preamble.md#flourishing): संवेदनशील जीवांना त्यांचे देय उपाय मिळतात;
     - [Continuity](core_00.000_preamble.md#continuity): हानीत फायदा उरत नाही आणि सामायिक प्रणालींचे रक्षण होते;

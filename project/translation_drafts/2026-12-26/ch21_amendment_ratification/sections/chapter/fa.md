@@ -34,8 +34,8 @@
   - [فصل نوزدهم](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) زمینه مشروعیت تغییر جمعی.
 - زیربخش‌ها: [§§ 3–12](#3-amendment-procedure-requirements) آیین اصلاح، مجموعه اعتبار آیین و نگهداری (آزمون‌های ۲–۴) و تصویب.
 - ارجاعات پایین‌دست:
-  - اسناد پذیرش و نگهداری ویرایش به تعریف فصل سوم از [*پیکره*](definitions/corpus_and_authority.md#defi13-corpus).
-  - این [مجموعه پیکره و مراتب اختیار](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) خوشه اختیار مربوط (Def.I1) را تعریف می‌کند.
+  - اسناد پذیرش و نگهداری ویرایش به تعریف فصل سوم از [*پیکره*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
+  - این [مجموعه پیکره و مراتب اختیار](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) خوشه اختیار مربوط (Def.I1) را تعریف می‌کند.
   - جبران بی‌اعتباری با لایه‌های اجرای مسئول ارتباط دارد.
 - همراه با: [زیربخش‌های 3-A تا 3-C](subcore_03.010_definition_structure.md) الزامات انتشار، بار توجیه و ردیابی در آزمون آیینی ۲ و بخش ۳.
 </details>

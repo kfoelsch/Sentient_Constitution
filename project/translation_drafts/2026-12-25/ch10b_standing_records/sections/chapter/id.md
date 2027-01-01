@@ -53,7 +53,7 @@
       - [Pasal XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*batasan keadilan*);
       - [Pasal XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*penyelesaian tepat waktu*).
 - Panduan baca:
-  - Baca bersama: [*Keadaan Status, Kontribusi, dan Pelanggaran*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*rujukan definisi kanonis*).
+  - Baca bersama: [*Keadaan Status, Kontribusi, dan Pelanggaran*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*rujukan definisi kanonis*).
   - Baca bersama: [README.md](README.md) (*urutan baca*); [doc_architecture.md](doc_architecture.md) (*peta editorial tidak mengikat kecuali diadopsi*).
   - *Contoh yang dikerjakan (tidak menambah aturan):* setiap contoh lengkap dalam [Contoh penerapan CJS-14.105](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) dimulai pada Pertanyaan 1, misalnya
     - [CJS-14.105 §1 Pengabaian Anak / Kegagalan Tugas Perawatan (Tingkat A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

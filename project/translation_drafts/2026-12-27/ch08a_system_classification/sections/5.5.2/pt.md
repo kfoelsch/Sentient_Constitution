@@ -21,9 +21,9 @@ A Classe P tem dois padrões típicos: unidade privada e atividade comunitária 
       - o uso permanece comum e não disruptivo
       - não introduz risco, ônus ou dependência externos não triviais
       - não ultrapassa materialmente os limites privados
-- **Padrão comunitário comum:** um grupo que dá, cria, ensina, cuida, acolhe ou compartilha, em que ninguém precisa aceitar, que não controla o acesso de ninguém a algo necessário e cuja atividade fica abaixo de toda linha de [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (um círculo que doa colchas a refugiados recém-chegados)
+- **Padrão comunitário comum:** um grupo que dá, cria, ensina, cuida, acolhe ou compartilha, em que ninguém precisa aceitar, que não controla o acesso de ninguém a algo necessário e cuja atividade fica abaixo de toda linha de [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (um círculo que doa colchas a refugiados recém-chegados)
 
 O alcance da contenção depende do padrão:
 
 - **Unidade privada:** a contenção inclui dimensões informacionais e comportamentais para que resultados, dados ou efeitos não se propaguem indiretamente a sistemas mais amplos
-- **Atividade comunitária comum:** atividade abaixo de toda linha de [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) não está sujeita a esse teste de contenção
+- **Atividade comunitária comum:** atividade abaixo de toda linha de [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) não está sujeita a esse teste de contenção

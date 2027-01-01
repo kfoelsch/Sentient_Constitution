@@ -12,8 +12,8 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - 상위 근거: [제XXXIII-A조](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity); [제XXXIII-E조](../../../../core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization).
 - 정본 근거: 채택 전환 관문 기준.
 - 함께 읽기:
-  - [채택 전환 관문](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), [감사 가능성](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [이의제기 가능성](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
-  - [분류에 따른 거버넌스](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [가역성](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [채택 전환 관문](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate), [감사 가능성](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), [이의제기 가능성](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
+  - [분류에 따른 거버넌스](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [가역성](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -32,7 +32,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 
 - **정의**
   - **범위 안:**
-    - **포함:** 다음 단계나 채택 확대를 위한 측정 가능한 조건을 단계 전에 공표한다. {0}을 열기 전 검증된 증거로 충족을 보여야 한다. 각 기준은 측정, 문턱, 책임자, 독립 검증자를 명시한다. [채택 전환 관문](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+    - **포함:** 다음 단계나 채택 확대를 위한 측정 가능한 조건을 단계 전에 공표한다. {0}을 열기 전 검증된 증거로 충족을 보여야 한다. 각 기준은 측정, 문턱, 책임자, 독립 검증자를 명시한다. [채택 전환 관문](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
     - **규칙:** 중대성에 맞춰 기준을 조정한다. 핵심 서비스와 생존 접근의 연속성, 감독·감사·이의제기 경로의 준비, 복구와 대안의 실행 가능성, {1}에 따른 권리 하한 달성과 집행 준비 이정표를 포함한다.
   - **범위 밖:**
     - 측정 불가능한 목표나 희망
@@ -42,11 +42,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-criteria-a"></a>
 
 - **측정과 평가**
-  - **주요 측정:** [감독 측정 계열](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **주요 측정:** [감독 측정 계열](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **주요 평가:** 행위 기록에서 단계 전 공표, 각 기준의 측정·문턱·책임자·독립 검증자, 증거의 독립 검증, 영향받는 자의 채택 전 의견 제시와 이후 증거 및 결정 열람을 확인한다.
 
-  - 보조 측정: [감사 가능성](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [이의제기 가능성](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [분류에 따른 거버넌스](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+  - 보조 측정: [감사 가능성](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), [이의제기 가능성](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability), [분류에 따른 거버넌스](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
 
     **보조 평가:** 주요 평가와 함께 시스템 등급과 새 책임이나 변경의 중대성에 기준이 충분히 엄격한지, 모든 면제가 독립 승인과 기한 있는 보완 통제를 갖췄는지 확인한다.
 
@@ -64,4 +64,4 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 
 ---
 
-[이전 파일](../../../../z_subcore_definitions/timing_and_urgency.md) | [다음 파일](../../../../z_subcore_definitions/inter_adopter_relations.md)
+[이전 파일](../../../../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md) | [다음 파일](../../../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md)

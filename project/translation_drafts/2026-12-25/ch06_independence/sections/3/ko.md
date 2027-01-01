@@ -78,10 +78,10 @@ flowchart TB
 
 모든 실질적으로 구속력 있는 행위에는 기능적으로 구분된 네 좌석이 있습니다. 제3장은 각 좌석의 정본적 의미를 제시하며, 이 절은 절차 전반에 걸친 배치 및 양립 불가 규칙을 정합니다.
 
-1. **[개시 좌석](definitions/governance_architecture.md#defa-s32-initiating-seat)** — 행위를 요청·제안·운영·주장하거나 그 밖의 방식으로 시작합니다.
-2. **[검증 또는 승인 좌석](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — 적용 기준에 따라 증거와 권한을 확인하고, 행위를 검증·승인·거부하거나 조건을 부과합니다.
-3. **[기록 좌석](definitions/governance_architecture.md#defa-s37-record-seat)** — 검증 또는 승인 좌석이 결정한 사항에 관한 [행위 기록](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)을 입력하고, 버전 관리·보유·보존·공개합니다.
-4. **[이의 좌석](definitions/governance_architecture.md#defa-s31-contest-seat)** — 이의를 접수하고 검토하며, 권한이 있는 경우 수정 또는 제한을 명하고, 권한 밖의 사안은 전달합니다.
+1. **[개시 좌석](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — 행위를 요청·제안·운영·주장하거나 그 밖의 방식으로 시작합니다.
+2. **[검증 또는 승인 좌석](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — 적용 기준에 따라 증거와 권한을 확인하고, 행위를 검증·승인·거부하거나 조건을 부과합니다.
+3. **[기록 좌석](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — 검증 또는 승인 좌석이 결정한 사항에 관한 [행위 기록](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record)을 입력하고, 버전 관리·보유·보존·공개합니다.
+4. **[이의 좌석](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — 이의를 접수하고 검토하며, 권한이 있는 경우 수정 또는 제한을 명하고, 권한 밖의 사안은 전달합니다.
 
 이 좌석은 인간과 AI 보호자 모두에게 똑같이 적용됩니다. 시스템이 행위를 수행하고 승인한 다음 자기 로그를 증거로 사용하면, 개시·검증·기록 좌석을 동시에 차지하고 있는 것입니다. 절차를 자동화한다고 검증이 독립적으로 바뀌지는 않습니다.
 

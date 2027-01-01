@@ -22,31 +22,31 @@
 - 審理の場と調査の接点は、廉潔性関連の振り分け、自己審判防止の予備措置、移送、認証について[第15章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)（15.000）を参照し、**[CF-15.435](corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface)**（*独立調査機関と訴追の接点*）にも関わる。
 - 併読：
   - **説明責任と監査：**
-    - [説明責任](definitions/apex_accountability_leg.md#accountability),
-    - [監査可能性](definitions/transparency_and_audit.md#defo11-auditability),
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [監査可能性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **異議と監督：**
-    - [異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [監督](definitions/apex_oversight_leg.md#oversight-constitutional),
+    - [異議申立て可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional),
   - **公正と報告：**
-    - [手続的公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness),
-    - [保護された通報（内部告発）](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
-    - [保護対象の報告への報復とアクセス妨害](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference);
+    - [手続的公正](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness),
+    - [保護された通報（内部告発）](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
+    - [保護対象の報告への報復とアクセス妨害](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference);
   - **取り込み：**
-    - [制度の取り込み](definitions/capture_and_resistance.md#defc-s102-system-capture).
+    - [制度の取り込み](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義 (O · M · A · C)</span></strong></summary>
 
-- [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [監査可能性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [監督](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [手続的公正](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [保護された通報（内部告発）](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
-- [保護対象の報告への報復とアクセス妨害](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [O](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [M](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
-- [制度の取り込み](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [監査可能性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [異議申立て可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [監督](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [手続的公正](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [保護された通報（内部告発）](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [保護対象の報告への報復とアクセス妨害](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
+- [制度の取り込み](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

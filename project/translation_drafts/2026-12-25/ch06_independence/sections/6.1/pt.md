@@ -7,7 +7,7 @@
 
 #### 6.1 O que o mapa deve dizer
 
-Todo adotante de Classe L ou superior que pratique atos materialmente vinculantes deve manter um [Mapa de funções da Carta](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) publicado, auditável e contestável que identifique:
+Todo adotante de Classe L ou superior que pratique atos materialmente vinculantes deve manter um [Mapa de funções da Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) publicado, auditável e contestável que identifique:
 
 - qual escritório, função ou processo hospeda cada assento
 - os atos e o escopo aos quais essa alocação se aplica;

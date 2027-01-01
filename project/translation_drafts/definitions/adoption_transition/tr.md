@@ -13,10 +13,10 @@
 - Küme bileşeni: yok. Bu kayıt Süreklilik bandında bağımsızdır.
 - Aşağı akış kaynakları: [Madde XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (Aşamalı Benimseme ve Hak Tabanlarının Sürekliliği); [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (Benimseme Geçişi Anayasası ve Göç Yönetişimi); [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (Benimseme Geçişi Yönetişimi ve Kurumsal Evrim).
 - Birlikte okuyun:
-  - [İşletime Alma](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live),
-  - [Benimseme Geçişi Kontrol Kapısı](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [Benimseme Geçişi Kontrol Kapısı Ölçütleri](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) ve
-  - [Geri Döndürülebilirlik](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [İşletime Alma](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live),
+  - [Benimseme Geçişi Kontrol Kapısı](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate),
+  - [Benimseme Geçişi Kontrol Kapısı Ölçütleri](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) ve
+  - [Geri Döndürülebilirlik](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -38,20 +38,20 @@ Yalın ifadeyle **Benimseme Geçişi**, bir topluluğun eski düzenlemelerinden 
       - **Yetki ve düzeltici eylem:**
         - geçici yetki, sınırları ve yeniden yetkilendirilmesi;
         - başarısızlıkta çıkış yolları ve temelin yeniden belirlenmesi ve
-        - Benimseme Geçişiyle sınırlı [Varlık Düzeltimi](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation).
+        - Benimseme Geçişiyle sınırlı [Varlık Düzeltimi](../../../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
     - **Kural:** [Madde XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (Benimseme Geçişinin Yönetişimi, Sürekliliği ve Temelin Yeniden Belirlenmesi) uyarınca belge yürürlüğe girdiği tarihten itibaren eski işleyişten anayasal işleyişe geçişi izleyin.
     - **Savunma değildir:** olağan operasyon değişikliği Benimseme Geçişi oluşturmaz.
   - **Kapsam dışında:**
     - sistemin daha yüksek etkili sınıfa çıkması Madde XXIII-C (Daha Yüksek Yükümlülük Rejimlerine Geçiş) ile yönetilir;
-    - yeni sistemin işletime alınması veya önemli genişleme [İşletime Alma](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live) ile yönetilir;
+    - yeni sistemin işletime alınması veya önemli genişleme [İşletime Alma](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live) ile yönetilir;
     - süreklilik işlemlerinde kip veya durum değişiklikleri, sağlayıcılar veya biçimler arasında olağan geçiş ve işletmeciler arasında yetki değişimi ve
     - emeğin yerinden edilmesi ve bireysel kariyer değişikliği —
     kendi hükümlerine tabidir.
-  - **Dayanağı:** [Benimseme Geçişi Kontrol Kapısı Ölçütleri](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+  - **Dayanağı:** [Benimseme Geçişi Kontrol Kapısı Ölçütleri](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
   - İşletim kuralları [Madde XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (Benimseme Geçişinin Yönetişimi, Sürekliliği ve Temelin Yeniden Belirlenmesi) ve alt maddelerinde belirtilir. Bu kayıt yalnızca Üçüncü Bölümün (Temel Tanımlar) anlamını verir. Metinde tek başına “geçiş” olağan anlamındadır ve tanımlı terim daima Benimseme Geçişi olarak yazılır.
 <a id="adoption-transition-a"></a>
 - **Nasıl ölçülür ve değerlendirilir**
-  - **Birincil ölçüm:** [Süreklilik ölçüm ailesi](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — Duyarlı varlıklar ve sistemler ekolojik olarak, güvenilir biçimde ve başarısızlıklara rağmen sürebilir mi?
+  - **Birincil ölçüm:** [Süreklilik ölçüm ailesi](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — Duyarlı varlıklar ve sistemler ekolojik olarak, güvenilir biçimde ve başarısızlıklara rağmen sürebilir mi?
 
     **Birincil değerlendirme:** Şunları değerlendirin.
     1. geçiş yayımlanmış aşamalı plana göre ilerliyor ve kapılar geçen süre, kolaylık veya baskıyla değil, doğrulanmış kanıtlarla yayımlanmış ölçütler karşılandığında mı açılıyor;

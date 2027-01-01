@@ -17,9 +17,9 @@ status: AI-assisted draft; requires human review
 +<details>
 +<summary><strong><span style="color: #2563eb;">定义（O · M · A · C）</span></strong></summary>
 +
-+- [可审计性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-+- [残酷行为](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-+- [补救与修复](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
++- [可审计性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
++- [残酷行为](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
++- [补救与修复](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
 +
 +</details>
 +
@@ -54,7 +54,7 @@ status: AI-assisted draft; requires human review
 +  - 修复。
 +
 +  已证明存在重大宪法违规时，不得利用保密来挫败补救。
-+- **对可能残酷行为的强制报告：**任何成员、官员、承包商、操作人员或监督审查者，只要在秘密、情报或安全行动中目睹[残酷行为](definitions/harm_and_proportionality.md#defa13-cruelty)、酷刑或强制性虐待，或有可信理由怀疑发生此类行为，就必须立即将其作为潜在违规报告给行动指挥链之外的独立监督机构或论坛。分类或保密命令绝不能成为不提交此类报告的理由；报告的有感知者受[受保护报告（举报）](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)保护。
++- **对可能残酷行为的强制报告：**任何成员、官员、承包商、操作人员或监督审查者，只要在秘密、情报或安全行动中目睹[残酷行为](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty)、酷刑或强制性虐待，或有可信理由怀疑发生此类行为，就必须立即将其作为潜在违规报告给行动指挥链之外的独立监督机构或论坛。分类或保密命令绝不能成为不提交此类报告的理由；报告的有感知者受[受保护报告（举报）](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)保护。
 +
 +---
 +

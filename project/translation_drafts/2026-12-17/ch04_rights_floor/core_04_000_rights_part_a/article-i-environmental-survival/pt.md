@@ -13,7 +13,7 @@
 - Fontes: Princípios, Capítulo 2 · [§3 Objetivo fundamental: bem-estar](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) · [§4 Segurança](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 Verdade](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12 Resolução de Colisões Constitucionais](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) · [§17 Governança sob Disciplina de Custódia](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
 </details>
 
-<strong><span style="color: #2563eb;">Definições:</span></strong> [Pré-condições Ambientais](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+<strong><span style="color: #2563eb;">Definições:</span></strong> [Pré-condições Ambientais](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 
 *O artigo I é o patamar de direitos que prioriza o planeta. Os sistemas terrestres de suporte à vida devem se manter para que o florescimento e a continuidade permaneçam possíveis para todo ser senciente.*
 
@@ -29,4 +29,4 @@ A persecução legítima corre através da [Tétrade Constitucional](core_00.000
 - **Prestação de contas:** quem é responsável pelo dano ambiental deve responder pelo dano material e pelos esforços de evadir o remédio.
 - **Atuação em tempo:** na detecção e no remédio.
 
-O capítulo Três define essas condições em [Pré-condições Ambientais](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions). Quando a definição for relevante, os subnúcleos 3-A a 3-C também se aplicam a registros rastreáveis, verificação independente, definições estáveis e bloqueio da evasão.
+O capítulo Três define essas condições em [Pré-condições Ambientais](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions). Quando a definição for relevante, os subnúcleos 3-A a 3-C também se aplicam a registros rastreáveis, verificação independente, definições estáveis e bloqueio da evasão.

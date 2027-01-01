@@ -26,9 +26,9 @@
 
 - المقدمة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): أضلاع هذا الملف:
-    - [المشاركة](definitions/apex_participation_leg.md#participation): تقر الضرائب علناً مجالس يختارها المجتمع، ويستطيع كل مكلف فهم المطلوب منه والطعن فيه؛
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): تسن كل ضريبة وإعفاء وتسجل وتحسب تكلفتها ويسأل عنها المسؤولون؛
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): تدقق الجباية ويراجع الإنفاذ وتقاس النتائج وتنشر؛
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): تقر الضرائب علناً مجالس يختارها المجتمع، ويستطيع كل مكلف فهم المطلوب منه والطعن فيه؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): تسن كل ضريبة وإعفاء وتسجل وتحسب تكلفتها ويسأل عنها المسؤولون؛
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): تدقق الجباية ويراجع الإنفاذ وتقاس النتائج وتنشر؛
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): يخدم الملف الغايتين:
     - [الازدهار](core_00.000_preamble.md#flourishing): لا تمس الضرائب ما تحتاج إليه الكائنات الحساسة للبقاء وتخفض تكلفة الامتثال؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): تبقي الإيرادات المستقرة والكافية والواسعة المشاركة المؤسسات العامة عاملة؛

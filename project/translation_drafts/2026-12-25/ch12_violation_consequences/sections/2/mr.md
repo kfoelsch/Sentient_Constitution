@@ -16,8 +16,8 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): हे प्रकरण सांभाळत असलेले घटक:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): सत्यापित हानी करणाऱ्याने ती दुरुस्त केली पाहिजे;
-    - [समयोचितता](definitions/apex_timeliness_leg.md#timeliness): हानी पसरण्यापूर्वी दुरुस्ती व प्रतिबंध प्रथम;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): सत्यापित हानी करणाऱ्याने ती दुरुस्त केली पाहिजे;
+    - [समयोचितता](definitions/subcore_03.apex_timeliness_leg.md#timeliness): हानी पसरण्यापूर्वी दुरुस्ती व प्रतिबंध प्रथम;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): हे प्रकरण सेवा देत असलेली दोन्ही उद्दिष्टे:
     - [भरभराट](core_00.000_preamble.md#flourishing): शक्य तेथे हानीग्रस्तांना भरपाई दिली जाते;
     - [सातत्य](core_00.000_preamble.md#continuity): हानीची पुनरावृत्ती रोखल्याने सामायिक प्रणालींचे संरक्षण होते;

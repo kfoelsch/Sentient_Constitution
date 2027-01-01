@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ردپا</span></strong></summary>
 
 - منبع بالادست: [ماده XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*حکمرانی گذار پذیرش، تداوم و تعیین دوباره خط مبنا*) and [ماده XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*موجودات دارای احساس به رسمیت شناخته‌شده و مشارکت غیرسرزمینی*).
-- همراه بخوانید: [دروازه گذار پذیرش](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- همراه بخوانید: [دروازه گذار پذیرش](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

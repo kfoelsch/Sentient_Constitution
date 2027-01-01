@@ -25,7 +25,7 @@ El bloqueo es obligatorio al cumplirse su activación y se aplica igual a todo s
 - **Vía restringida:**
   - autoridad de cuidado, tutela, custodia o sistema parental sobre un sintiente en desarrollo o dependiente según **Artículo VIII-A** (*Relaciones familiares y de cuidado*), **Artículo VIII-E** (*Sintientes derivados y relación con el sistema parental*) y **Artículo VIII-F** (*Sintientes en desarrollo, interés superior y capacidad gradual*);
   - funciones con acceso sin supervisión a sintientes en desarrollo o dependientes; y
-  - consentir en nombre de un nuevo sintiente según la definición del Capítulo Tres de [*Consentimiento de instanciación*](definitions/development_family_care.md#defp-s43-instantiation-consent).
+  - consentir en nombre de un nuevo sintiente según la definición del Capítulo Tres de [*Consentimiento de instanciación*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent).
 - **Por sí solo no restringe:**
   - contacto supervisado que el foro revisor considere seguro y de interés superior del dependiente;
   - reproducción corporal según **Artículo VIII-B** (*Autonomía reproductiva y de linaje*) u otra creación de sintientes, que solo el Bloqueo de Creación de [Capítulo Doce §4.4.7 Bloqueos de capacidad](core_12.000_violation_consequences.md#447-capacity-locks) puede alcanzar según su propio registro de integración; ni
@@ -34,7 +34,7 @@ El bloqueo es obligatorio al cumplirse su activación y se aplica igual a todo s
 **Límites del bloqueo:**
 
 - **Sintiente nacido o derivado después:** si nace un hijo del sujeto o se deriva de él un sintiente mientras rige el bloqueo, este se aplica desde el inicio a la autoridad de cuidado sobre ese sintiente.
-- **Separación:** si el bloqueo separa una relación de cuidado protegida, se aplican **Artículo VIII-G** (*No separación*) y [Capítulo Doce §4.1.5 Límites de separación](core_12.000_violation_consequences.md#415-separation-limits), y la definición del Capítulo Tres de [*Criterio del interés superior*](definitions/development_family_care.md#defp31-best-interest-standard) rige para el dependiente.
+- **Separación:** si el bloqueo separa una relación de cuidado protegida, se aplican **Artículo VIII-G** (*No separación*) y [Capítulo Doce §4.1.5 Límites de separación](core_12.000_violation_consequences.md#415-separation-limits), y la definición del Capítulo Tres de [*Criterio del interés superior*](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) rige para el dependiente.
 - **Límite de cuerpo y mente:** el [límite de cuerpo y mente](core_12.000_violation_consequences.md#body-and-mind-limit) del Capítulo Doce §4.4.7 Bloqueos de capacidad se aplica a este bloqueo.
 
 **Riesgo e intereses protegidos:**
@@ -49,5 +49,5 @@ El bloqueo es obligatorio al cumplirse su activación y se aplica igual a todo s
   - se completa y verifica independientemente la corrección ofrecida en términos justos;
   - un revisor independiente encuentra que restaurar la autoridad es seguro y sirve al interés superior de cada dependiente; y
   - la restauración procede por etapas, comenzando con contacto supervisado.
-- **Vía de revisión:** revisión independiente del foro competente. El dependiente tiene representante independiente y sus propias preferencias se oyen según la definición del Capítulo Tres de [*Capacidad gradual*](definitions/development_family_care.md#defp33-graduated-capability).
+- **Vía de revisión:** revisión independiente del foro competente. El dependiente tiene representante independiente y sus propias preferencias se oyen según la definición del Capítulo Tres de [*Capacidad gradual*](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability).
 - **Punto de reevaluación:** en los intervalos del registro de integración y ante nuevas pruebas verificadas. El tiempo por sí solo no levanta el bloqueo.

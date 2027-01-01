@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definiciones (O · M · A · C)</span></strong></summary>
 
-- [Prohibición de la apatridia](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Prohibición de la apatridia](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 <br>
@@ -36,10 +36,10 @@ Los derechos solo funcionan si hay un gobierno o comunidad obligados a respetarl
 - **La garantía:** ningún ser sintiente puede quedar sin un régimen que:
   - reconozca su umbral básico de derechos;
   - resuelva su estatus conforme al **Artículo XXVIII** (*Estatus y participación*); y
-  - ofrezca vías de [Reparación y remediación](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
+  - ofrezca vías de [Reparación y remediación](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation).
 
-  Cada función debe ser real y no meramente formal: accesible para el ser sintiente mediante un foro que lo escuche. Es un **umbral de reconocimiento que impide la ausencia total de régimen**, aplicable conforme a [No exclusión de seres sintientes](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
-- **Reconocimiento no es alojamiento ni ciudadanía:** reconocer significa que un régimen responde por las tres funciones anteriores. Por sí solo, no concede al ser sintiente el derecho a residir en ese régimen, ser alojado por él o tener plenos derechos políticos territoriales, de conformidad con la definición del Capítulo Tres sobre [reconocimiento frente a alojamiento](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting). El **Artículo XXV-E** (*Seres sintientes reconocidos y participación no territorial*) establece qué garantiza el reconocimiento para participar y contribuir con independencia de la geografía.
+  Cada función debe ser real y no meramente formal: accesible para el ser sintiente mediante un foro que lo escuche. Es un **umbral de reconocimiento que impide la ausencia total de régimen**, aplicable conforme a [No exclusión de seres sintientes](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- **Reconocimiento no es alojamiento ni ciudadanía:** reconocer significa que un régimen responde por las tres funciones anteriores. Por sí solo, no concede al ser sintiente el derecho a residir en ese régimen, ser alojado por él o tener plenos derechos políticos territoriales, de conformidad con la definición del Capítulo Tres sobre [reconocimiento frente a alojamiento](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting). El **Artículo XXV-E** (*Seres sintientes reconocidos y participación no territorial*) establece qué garantiza el reconocimiento para participar y contribuir con independencia de la geografía.
 
 **Qué queda fuera:**
 

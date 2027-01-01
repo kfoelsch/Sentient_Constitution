@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*ন্যূনতম বিষয়বস্তু ও পর্যালোচনার অবস্থা*);
     - [§6.4](#64-versioning) (*সংস্করণ ব্যবস্থাপনা*);
   - **প্রমাণ:**
-    - [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*প্রমাণের হেফাজতধারা*)।
+    - [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*প্রমাণের হেফাজতধারা*)।
 - স্তম্ভগুলো **জবাবদিহি** (প্রতিটি এন্ট্রির জন্য নির্দিষ্ট কর্তা জবাব দেন) ও **তদারকি** (কেউ নিজের দাবি যাচাই করেন না)। প্রধান লক্ষ্য **সমৃদ্ধি** ও **ধারাবাহিকতা**।
 - সঙ্গে পড়ুন:
   - **প্রমাণ ও সৎ বিশ্বাস:**
     - [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*নথিকারক ও পক্ষের বক্তব্যে যাচাই আসনের প্রয়োগ করা প্রমাণের মান*);
-    - [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) (*অকপটতার অনুমান, নির্ভুলতার নয়*);
+    - [Good Faith](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*অকপটতার অনুমান, নির্ভুলতার নয়*);
   - **চ্যালেঞ্জ:**
-    - [চ্যালেঞ্জযোগ্যতা](definitions/accountability_and_redress.md#defa-s17-contestability) ও
+    - [চ্যালেঞ্জযোগ্যতা](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) ও
     - [অনুচ্ছেদ XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*নথিতে উত্থাপিত চ্যালেঞ্জ দাখিলের আগেই লগ ও প্রেরণ হয়*);
     - [Chapter Fifteen §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*ফোরামে পৌঁছানোর পর নথির চ্যালেঞ্জ*);
   - **সময় ও অনুলিপি:**

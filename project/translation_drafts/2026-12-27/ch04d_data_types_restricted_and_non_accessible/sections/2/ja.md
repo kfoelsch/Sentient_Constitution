@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">参照経路</span></strong></summary>
 
 - 上位文書。 [第VII-B条](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*精神の自己所有*).
-- 併読文書。 [**Def.C2**（*プライバシー（情報）* — 同位の定義群の中心）](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- 併読文書。 [**Def.C2**（*プライバシー（情報）* — 同位の定義群の中心）](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -26,9 +26,9 @@
 
 - 前文。
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad): 本書が担う要素。
-    - [参加](definitions/apex_participation_leg.md#participation): sentients decide who reaches data about them;
-    - [説明責任](definitions/apex_accountability_leg.md#accountability): every override is justified, recorded, and open to challenge;
-    - [監督](definitions/apex_oversight_leg.md#oversight): restrictions are time-bound and auditable;
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation): sentients decide who reaches data about them;
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability): every override is justified, recorded, and open to challenge;
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight): restrictions are time-bound and auditable;
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims): 本書が担う二つの目的。
     - [繁栄](core_00.000_preamble.md#flourishing): sentients are protected from exposure and manipulation;
     - [継続性](core_00.000_preamble.md#continuity): security-sensitive material does not expose systems to attack;

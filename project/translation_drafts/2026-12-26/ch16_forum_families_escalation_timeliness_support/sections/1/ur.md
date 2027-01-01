@@ -15,7 +15,7 @@
 **کردار:** اس باب کی جگہ:
 - یہ [باب 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) کے ساتھ کام کرتا ہے جو فورموں کی نگرانی کرتا، طے شدہ مقام مقرر کرتا، فورم مقدمات کھولتا اور معاملات فورموں کے درمیان منتقل کرتا ہے۔ دونوں ابواب ساتھ پڑھے جاتے ہیں۔
 - [§5 بروقت تصفیہ، اہمیت کے درجے اور تاخیر روکنے کا نظم](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) میں مدتوں کا واحد جدول ہے جس کی طرف دوسرے ابواب رجوع کرتے ہیں۔
-- [پابند احکامات](definitions/accountability_and_redress.md#defa-s14-binding-order) پر عمل درآمد کا طریقہ [باب نوزدہم نفاذ](core_17.000_enforcement.md#chapter-eighteen-enforcement) میں ہے۔
+- [پابند احکامات](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) پر عمل درآمد کا طریقہ [باب نوزدہم نفاذ](core_17.000_enforcement.md#chapter-eighteen-enforcement) میں ہے۔
 
 **باب کا دائرہ:** اس میں شامل ہیں:
 

@@ -27,20 +27,20 @@
   - [§7 उच्चतर प्रेषण शृंखला, क्षमता और आपात उत्तराधिकार](#7-escalation-chain-capacity-and-emergency-succession) (*चूकी समयसीमा निर्णय तक जिस क्रम से चलती है*).
 - चतुष्टय अंग: **समयबद्धता** (व्यापक प्रवर्तन); **भागीदारी** और **निगरानी** (सुलभ प्रवेश और प्रकाशित पड़ाव)। मुख्य लक्ष्य: **समृद्धि** और **निरंतरता**।
 - साथ पढ़ें: समयबद्धता मापन परिवार (*समय पर समाधान और विलंब तथा समाधान-मार्ग अनुशासन*);
-  - [महत्व](definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-  - [समय पर समाधान](definitions/accountability_and_redress.md#defa-s123-timely-resolution);
-  - [समाधान मार्गों पर कब्ज़ा](definitions/capture_and_resistance.md#capture-of-resolution-pathways);
-  - [संवैधानिक दक्षता](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
+  - [महत्व](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality);
+  - [समय पर समाधान](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution);
+  - [समाधान मार्गों पर कब्ज़ा](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways);
+  - [संवैधानिक दक्षता](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
 - संरक्षक द्वार (गैर-प्रवर्तनकारी): अगला कदम कार्ड: [विलंब](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ (O · M · A · C)</span></strong></summary>
 
-- [समय पर समाधान](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [महत्व](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [समाधान मार्गों पर कब्ज़ा](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [संवैधानिक दक्षता](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-c)
+- [समय पर समाधान](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
+- [महत्व](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [समाधान मार्गों पर कब्ज़ा](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [संवैधानिक दक्षता](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-c)
 
 </details>
 

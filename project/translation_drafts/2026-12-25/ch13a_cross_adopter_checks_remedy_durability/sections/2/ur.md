@@ -25,9 +25,9 @@
 
 - تمہید:
   - [آئینی چار اصول](core_00.000_preamble.md#constitutional-tetrad): یہ فائل درج ذیل پہلو سنبھالتی ہے۔
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): تصدیق شدہ لاک اور تلافی ذمہ دار عامل کے ساتھ حدود پار کرتے ہیں؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): اعتماد کے فیصلے شائع ہوتے ہیں اور تکنیکی مشورے سے انحراف کی سخت جانچ ہوتی ہے؛
-    - [بروقتی](definitions/apex_timeliness_leg.md#timeliness): تلافی کے نظام میں عملہ اور مالی وسائل ان کی سطح وار مدت پوری کرنے کے لیے فراہم کیے جاتے ہیں؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): تصدیق شدہ لاک اور تلافی ذمہ دار عامل کے ساتھ حدود پار کرتے ہیں؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): اعتماد کے فیصلے شائع ہوتے ہیں اور تکنیکی مشورے سے انحراف کی سخت جانچ ہوتی ہے؛
+    - [بروقتی](definitions/subcore_03.apex_timeliness_leg.md#timeliness): تلافی کے نظام میں عملہ اور مالی وسائل ان کی سطح وار مدت پوری کرنے کے لیے فراہم کیے جاتے ہیں؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے؛
     - [پھلنا پھولنا](core_00.000_preamble.md#flourishing): نقصان کی تلافی بھی ہوتی ہے اور صرف سزا نہیں دی جاتی، جبکہ نجی معلومات نجی رہتی ہیں؛
     - [تسلسل](core_00.000_preamble.md#continuity): تلافی کی صلاحیت برقرار رہتی ہے اور اختیار کرنے والے تعاون اور بعد میں انضمام کر سکتے ہیں؛

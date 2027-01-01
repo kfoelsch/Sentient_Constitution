@@ -16,9 +16,9 @@ Değişemeyen anayasa başarısız olur, sessizce değiştirilebilen anayasa ise
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu bölümün taşıdığı ayaklar:
-    - [Katılım](definitions/apex_participation_leg.md#participation): her değişiklik yürürlüğe girmeden yayımlanır ve itiraza açılır;
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): her değişikliğin önereni ve onaylayanı izlenebilir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): değişiklikler gizlice yapılmadan açıkça incelenir;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): her değişiklik yürürlüğe girmeden yayımlanır ve itiraza açılır;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): her değişikliğin önereni ve onaylayanı izlenebilir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): değişiklikler gizlice yapılmadan açıkça incelenir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu bölümün hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): Anayasa varlıkların güvenini kaybetmeden onlar için gelişebilir;
     - [Süreklilik](core_00.000_preamble.md#continuity): adil bir değişiklik yolu metni bozmadan canlı tutar;

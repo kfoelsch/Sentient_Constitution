@@ -10,8 +10,8 @@
 
 प्रत्येक माप अर्थव्यवस्था सामान्य स्थितीपासून किती दूर आहे हे सतत मोजते.
 
-- **राष्ट्रीय:** [राष्ट्रीय आर्थिक माप](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) संपूर्ण स्वीकारणाऱ्या घटकाला मोजते, तो स्वतःला राष्ट्र म्हणो वा न म्हणो.
-- **प्रादेशिक:** [प्रादेशिक आर्थिक माप](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) एका प्रदेशाची त्याच्या स्वतःच्या सामान्य स्थितीशी तुलना करते. प्रदेश असलेला प्रत्येक घटक प्रत्येक प्रदेशासाठी एक माप ठेवतो.
+- **राष्ट्रीय:** [राष्ट्रीय आर्थिक माप](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) संपूर्ण स्वीकारणाऱ्या घटकाला मोजते, तो स्वतःला राष्ट्र म्हणो वा न म्हणो.
+- **प्रादेशिक:** [प्रादेशिक आर्थिक माप](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) एका प्रदेशाची त्याच्या स्वतःच्या सामान्य स्थितीशी तुलना करते. प्रदेश असलेला प्रत्येक घटक प्रत्येक प्रदेशासाठी एक माप ठेवतो.
 
 प्रत्येक मापाच्या पट्टीवर त्याच तीन खुणा असतात.
 

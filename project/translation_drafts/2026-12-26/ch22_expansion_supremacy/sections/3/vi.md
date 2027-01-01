@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Truy xuất</span></strong></summary>
 
 - Phần trước: [Chương Hai mươi hai](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) khung chương, [Chương Hai mươi](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) không thụt lùi (mở rộng không được vi phạm Phép kiểm tra Nội dung 1).
-- Phần tiếp: [Chương Hai Mươi Một mục 10.1 Tính liên tục của tính tối cao và quyền phản đối khi sửa đổi](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) sự liên tục khi thay đổi, [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*gồm kiểm tra nhất quán với Chương Hai và Ba trong văn bản có hiệu lực*).
+- Phần tiếp: [Chương Hai Mươi Một mục 10.1 Tính liên tục của tính tối cao và quyền phản đối khi sửa đổi](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) sự liên tục khi thay đổi, [Cơ cấu thẩm quyền và thứ bậc nội bộ](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*gồm kiểm tra nhất quán với Chương Hai và Ba trong văn bản có hiệu lực*).
 - Đọc cùng: [Chương Bốn](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) khi bổ sung liên quan quyền hoặc nhóm mới.
 </details>
 

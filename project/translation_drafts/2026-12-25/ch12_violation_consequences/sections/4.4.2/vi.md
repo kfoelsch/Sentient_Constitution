@@ -39,8 +39,8 @@ Quy tắc điền các trường gắn kèm như sau
 
 <a id="442-adoption-transition-exception-misaligned-rewards"></a>
 - **Ngoại lệ Chuyển tiếp Áp dụng:** trong các giai đoạn được phê duyệt theo **Điều XXXIII** (*Quản trị, Liên tục và Xác lập lại Mốc Chuyển tiếp Áp dụng*), đọc cùng [Tiểu lõi 8-B — Chứng nhận Phù hợp Hệ thống](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), nghĩa vụ báo cáo và quy tắc tịch thu, giữ lại phần thưởng không phù hợp **không** áp dụng cho phần thưởng qua hệ thống chung chỉ vì hệ thống **chưa được chứng nhận phù hợp** hoặc **chưa hoàn toàn phù hợp**, với điều kiện
-  - hoạt động nằm trong **kế hoạch Chuyển tiếp Áp dụng đã lập thành văn bản** và tiêu chí [tiêu chí cổng Chuyển tiếp Áp dụng](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) đã công bố theo **Điều XXXIII** (*Quản trị, Liên tục và Xác lập lại Mốc Chuyển tiếp Áp dụng*);
-  - hệ thống tiến tới [Chứng nhận Phù hợp Hệ thống](definitions/system_certification.md#defc-s81-system-alignment-certification) theo lịch công bố, gồm chứng nhận **có điều kiện** hoặc **hoãn** khi Chương Tám cho phép; và
+  - hoạt động nằm trong **kế hoạch Chuyển tiếp Áp dụng đã lập thành văn bản** và tiêu chí [tiêu chí cổng Chuyển tiếp Áp dụng](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) đã công bố theo **Điều XXXIII** (*Quản trị, Liên tục và Xác lập lại Mốc Chuyển tiếp Áp dụng*);
+  - hệ thống tiến tới [Chứng nhận Phù hợp Hệ thống](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) theo lịch công bố, gồm chứng nhận **có điều kiện** hoặc **hoãn** khi Chương Tám cho phép; và
   - bên vận hành và bên thụ hưởng không **cố ý che giấu** sự không phù hợp, hoạt động ngoài phạm vi Chuyển tiếp Áp dụng đã duyệt, hay dùng tư cách đó để né chứng nhận, sửa chữa hoặc báo cáo được bảo vệ.
 
   Ngoại lệ **không** áp dụng khi có bất kỳ điều nào sau

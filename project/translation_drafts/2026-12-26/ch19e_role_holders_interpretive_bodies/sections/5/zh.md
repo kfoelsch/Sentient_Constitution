@@ -14,7 +14,7 @@
 - 上游：
   - [第二章第17.9节 私人主要角色](core_02.050_governance_incentive_application.md#179-private-primary-roles)（2.050第17.9节）；
   - [第二章第17.7节 披露与回避](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal)（2.050第17.7节）。
-- 参阅：[第二章第11.1节 市场集中门槛机制（采纳者可调整）](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable)（2.010第11.1节）、[主要角色](definitions/governance_architecture.md#defa-s35-primary-role)、[重大控制线](definitions/governance_architecture.md#defa-s48-material-control-line)。
+- 参阅：[第二章第11.1节 市场集中门槛机制（采纳者可调整）](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable)（2.010第11.1节）、[主要角色](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role)、[重大控制线](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)。
 </details>
 
 <br>

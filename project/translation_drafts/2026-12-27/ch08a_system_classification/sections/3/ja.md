@@ -13,10 +13,10 @@
 
 - 上流: [サブコア8-B システム整合認証評価](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - 併読:
-  - [リスク](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [連鎖故障](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-  - [重大な影響](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); および
-  - [依存](definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
+  - [リスク](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [連鎖故障](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [重大な影響](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); および
+  - [依存](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency).
 
 </details>
 

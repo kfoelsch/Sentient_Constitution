@@ -14,7 +14,7 @@
 - ต้นทาง
   - [บทที่สอง §17.9 บทบาทหลักเอกชน](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9)
   - [บทที่สอง §17.7 เปิดเผยและถอนตัว](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7)
-- อ่านร่วมกับ [บทที่สอง §11.1 กลไกเกณฑ์การกระจุกตัวตลาด (ปรับได้)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1) [บทบาทหลัก](definitions/governance_architecture.md#defa-s35-primary-role) [เส้นควบคุมสำคัญ](definitions/governance_architecture.md#defa-s48-material-control-line)
+- อ่านร่วมกับ [บทที่สอง §11.1 กลไกเกณฑ์การกระจุกตัวตลาด (ปรับได้)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1) [บทบาทหลัก](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) [เส้นควบคุมสำคัญ](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 </details>
 
 <br>

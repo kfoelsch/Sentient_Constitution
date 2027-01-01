@@ -9,7 +9,7 @@
 
 #### 5.6 Contestations des registres de transition d’adoption
 
-La contestation d’un [Registre de transition d’adoption](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) est une [Affaire en réexamen](definitions/forums_and_routing.md#defa215-review-case). Les règles complètes figurent au [Sous-noyau 15-B §7 Contestations des registres de transition d’adoption](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Les garanties sont :
+La contestation d’un [Registre de transition d’adoption](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) est une [Affaire en réexamen](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Les règles complètes figurent au [Sous-noyau 15-B §7 Contestations des registres de transition d’adoption](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Les garanties sont :
 
 - **Ce qui peut être contesté :** un être sensible, une institution, une communauté ou un organe de supervision concerné peut contester une décision de seuil, une déclaration de préparation à l’exécution, une entrée invérifiable, une autorité provisoire hors limites ou une entrée provisoire présentée comme définitive.
 - **Audience indépendante :** aucun bureau de la ligne de l’adoptant, propriétaire du registre, autorité de transition d’adoption ni partie ayant pris la décision contestée ne siège à l’examen.

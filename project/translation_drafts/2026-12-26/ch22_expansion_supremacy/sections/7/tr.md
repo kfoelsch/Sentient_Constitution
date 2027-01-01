@@ -17,7 +17,7 @@
   - [Yirmi Üçüncü Bölüm §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*model anayasa, kimlerin kabul edebileceği, kabul etmemenin icra için anlamı*).
 - Alt bölümler: [§7.1](#71-non-displacement-and-limited-binding-effect); [§7.2](#72-alignment-when-used-within-external-legal-frameworks).
 - Sonraki başvurular: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) yalnızca burada belirtilen sınırlı bağlayıcılık içinde uygulanır; [Yirmi Birinci Bölüm §12](core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12) tek kabul usulü olarak kalır.
-- Birlikte okuyun: [Yetki Yapısı ve İç Hiyerarşi](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*geçerli kaynak, kabul ve yönetişim katmanı kapsamında üstünlük*); [Yirmi Üçüncü Bölüm §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*kısmi kabul kuruluşun mevcut toprak, danışma veya FPIC görevlerini azaltmamalıdır*).
+- Birlikte okuyun: [Yetki Yapısı ve İç Hiyerarşi](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*geçerli kaynak, kabul ve yönetişim katmanı kapsamında üstünlük*); [Yirmi Üçüncü Bölüm §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*kısmi kabul kuruluşun mevcut toprak, danışma veya FPIC görevlerini azaltmamalıdır*).
 </details>
 
 <br>

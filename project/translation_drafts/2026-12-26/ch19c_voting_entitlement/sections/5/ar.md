@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
 - المنبع: [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*المشاركة في الحكم واستحقاق التصويت*).
-- يُقرأ مع: [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- يُقرأ مع: [Sentience Non-Exclusion](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 </details>
 
@@ -23,5 +23,5 @@
 
 - **لا حظر سني:** لا يجوز أن يكون **العمر الزمني أو مرحلة الحياة وحدهما** سببًا للاستبعاد.
 - **الإقامة ليست قاعدة سنية:** مدة الإقامة في [§6 Joining the Electorate](#6-joining-the-electorate) ليست قاعدة عمرية، فهي تسري على كل كائن واعٍ بالتساوي.
-- **متطلبات الكفاءة:** يجب أن تستوفي متطلبات الكفاءة أو القدرة أو ملاءمة الدور **الفصل الثالث بما فيه قسمه الفرعي** ([**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness) و[**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) و[**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity)) وألا تعمل **تمييزًا عمريًا مقنعًا**.
+- **متطلبات الكفاءة:** يجب أن تستوفي متطلبات الكفاءة أو القدرة أو ملاءمة الدور **الفصل الثالث بما فيه قسمه الفرعي** ([**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) و[**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) و[**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)) وألا تعمل **تمييزًا عمريًا مقنعًا**.
 - **التعليق والاستعادة:** يتبع تعليق هذه المشاركة واستعادتها **ربط قيد الصفة المنطبق ورفعه** وفق المعايير الدستورية والمدمجة نفسها.

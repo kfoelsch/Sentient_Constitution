@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">অনুসরণ ও উৎস</span></strong></summary>
 
-- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture) · [6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · CI-6.210
+- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [System Capture](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [Anti-Capture](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · CI-6.210
 </details>
 
 <br>
@@ -35,7 +35,7 @@
 - জবাবদিহি: দখল, প্রক্রিয়ার কারসাজি ও অজুহাতে অপসারণের জন্য সদস্য ও নিয়োগকারী দায়ী।
 - সময়ানুবর্তিতা: সিদ্ধান্তের আগে প্রকাশ ও প্রত্যাহার এবং আপত্তিতে প্রতিকার।
 
-- পরিসর: অন্যের ওপর সিদ্ধান্ত, বিচার বা ব্যাখ্যার ক্ষমতাসম্পন্ন সব সংস্থা, অধ্যায় XVI-এর ফোরাম, XIV-এর অংশীজন সংস্থা এবং তাদের গঠন ও নিয়ন্ত্রণকারী নিয়োগকারী ও গ্রহণকারী প্রতিষ্ঠান। [covered body](definitions/governance_architecture.md#defa-s41-covered-body) · [XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process)
+- পরিসর: অন্যের ওপর সিদ্ধান্ত, বিচার বা ব্যাখ্যার ক্ষমতাসম্পন্ন সব সংস্থা, অধ্যায় XVI-এর ফোরাম, XIV-এর অংশীজন সংস্থা এবং তাদের গঠন ও নিয়ন্ত্রণকারী নিয়োগকারী ও গ্রহণকারী প্রতিষ্ঠান। [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body) · [XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process)
 - XVI বাইরের চাপ থেকে একই সংস্থাকে রক্ষা করে। XV-D বেসরকারি প্রতিষ্ঠান ও ব্যবস্থাসহ সব জনপদধারী, প্রয়োগকারী ও উল্লিখিত তত্ত্বাবধায়কের ক্ষেত্রেও প্রযোজ্য। [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [XV-D](#article-xv-d-oath-of-office-and-stewardship)
 - চাহিদা বস্তুগত স্বার্থ ও নির্ভরতা অনুযায়ী বদলায়। প্রকাশ, প্রত্যাহার, কারসাজি ও অজুহাতে অপসারণের ন্যূনতম সুরক্ষা সবার জন্য। সাংবিধানিক ফোরামে XXXI-C ও XXXI-D অনুযায়ী কঠোরতম সুরক্ষা। [material stake](core_00.000_preamble.md#material-stake) · [XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) · [XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment)
 

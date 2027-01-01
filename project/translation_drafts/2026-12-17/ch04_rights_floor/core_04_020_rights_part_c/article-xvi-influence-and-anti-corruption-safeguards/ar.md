@@ -16,14 +16,14 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
-- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17.7](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [XV](#article-xv-non-capture-and-integrity-of-office) · [الاستحواذ على النظام](definitions/capture_and_resistance.md#defc-s102-system-capture) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · CI-6.210
+- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17.7](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [XV](#article-xv-non-capture-and-integrity-of-office) · [الاستحواذ على النظام](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [14-A §5.1](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) · CI-6.210
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الطرف المعني](definitions/governance_architecture.md#defa-s46-interested-party) · [O](definitions/governance_architecture.md#defa-s46-interested-party) · [M](definitions/governance_architecture.md#interested-party-a) · [A](definitions/governance_architecture.md#interested-party-a) · [C](definitions/governance_architecture.md#interested-party-c)
-- [الاستحواذ على النظام](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [الطرف المعني](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party) · [M](definitions/subcore_03.accountability_governance_architecture.md#interested-party-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#interested-party-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#interested-party-c)
+- [الاستحواذ على النظام](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 </details>
 
 <br>

@@ -16,9 +16,9 @@
 <details>
 <summary><strong>অনুসরণ</strong></summary>
 
-- [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/governance_architecture.md#materially-binding-act-record-a) · [A](definitions/governance_architecture.md#materially-binding-act-record-a) · [C](definitions/governance_architecture.md#materially-binding-act-record-c)
-- [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) · [O](definitions/forums_and_routing.md#defa24-essential-record) · [M](definitions/forums_and_routing.md#essential-record-a) · [A](definitions/forums_and_routing.md#essential-record-a) · [C](definitions/forums_and_routing.md#essential-record-c)
-- [নিরীক্ষাযোগ্যতা](definitions/transparency_and_audit.md#defo11-auditability) · [নিরীক্ষাযোগ্যতা](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-c)
+- [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [M](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-c)
+- [নিরীক্ষাযোগ্যতা](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [নিরীক্ষাযোগ্যতা](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *নিরাপত্তা, গোয়েন্দা, পাল্টা গুপ্তচরবৃত্তি, বলপ্রয়োগ বা স্বায়ত্তশাসিত জবরদস্তির প্রতিটি ব্যবহার সরকারি কার্যবিবরণীতে থাকে, যাতে কাজ, অনুমোদন, আপত্তির পথ ও মেয়াদ দেখা যায়। প্রতিটি অপরিহার্য নথির বহু অঞ্চলে ব্যাকআপ থাকে। জরুরি অবস্থা ক্রম বদলায়, গোপনীয়তা প্রবেশ সীমিত করে, আর কর্তার নিজস্ব লগ নথির বিকল্প নয়।*
 
-XXVI ও XXVII অনুচ্ছেদের ব্যতিক্রমী ক্ষমতা অনুমোদন, প্রয়োগ, বাড়ানো বা শেষ করার প্রতিটি সিদ্ধান্ত গুরুত্বপূর্ণ বাধ্যতামূলক কাজ। নজরদারি বা গোপন সংগ্রহের আদেশ, পাল্টা গুপ্তচরবৃত্তির তদন্ত খোলা বা বাড়ানো, মোতায়েন বা বলপ্রয়োগ, স্বায়ত্তশাসিত প্রাণঘাতী ব্যবস্থা বা জবরদস্তির সরঞ্জাম ব্যবহার এতে অন্তর্ভুক্ত। প্রত্যেকটির কার্যবিবরণী অধ্যায় ছয় §9 এর ন্যূনতম মান পূরণ করবে। এতে থাকবে: [কার্যবিবরণী](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
+XXVI ও XXVII অনুচ্ছেদের ব্যতিক্রমী ক্ষমতা অনুমোদন, প্রয়োগ, বাড়ানো বা শেষ করার প্রতিটি সিদ্ধান্ত গুরুত্বপূর্ণ বাধ্যতামূলক কাজ। নজরদারি বা গোপন সংগ্রহের আদেশ, পাল্টা গুপ্তচরবৃত্তির তদন্ত খোলা বা বাড়ানো, মোতায়েন বা বলপ্রয়োগ, স্বায়ত্তশাসিত প্রাণঘাতী ব্যবস্থা বা জবরদস্তির সরঞ্জাম ব্যবহার এতে অন্তর্ভুক্ত। প্রত্যেকটির কার্যবিবরণী অধ্যায় ছয় §9 এর ন্যূনতম মান পূরণ করবে। এতে থাকবে: [কার্যবিবরণী](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 
 - কী করা হয়েছে, কত দূর এবং কোন কর্তৃত্বে;
 - কে চেয়েছে, কে স্বাধীনভাবে কোন ভিত্তিতে অনুমোদন দিয়েছে এবং কে নথি রাখে;
@@ -35,7 +35,7 @@ XXVI ও XXVII অনুচ্ছেদের ব্যতিক্রমী ক
 
 বিদ্যমান সরকারি নথিতে সব থাকলে সেটিই চলবে, আলাদা অনুলিপি দরকার নেই।
 
-অপরিহার্য নথি: প্রতিটি কার্যবিবরণীর পৃথক অঞ্চলে স্বাধীন রক্ষকের কাছে ভৌত ব্যাকআপ থাকবে, যাতে এক দুর্যোগ, বাজেয়াপ্তি, আইনি আদেশ বা দখলে তা না মুছে যায়। গোপনীয়তা ও প্রবেশের সীমা বজায় থাকবে। [অপরিহার্য নথি](definitions/forums_and_routing.md#defa24-essential-record)
+অপরিহার্য নথি: প্রতিটি কার্যবিবরণীর পৃথক অঞ্চলে স্বাধীন রক্ষকের কাছে ভৌত ব্যাকআপ থাকবে, যাতে এক দুর্যোগ, বাজেয়াপ্তি, আইনি আদেশ বা দখলে তা না মুছে যায়। গোপনীয়তা ও প্রবেশের সীমা বজায় থাকবে। [অপরিহার্য নথি](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)
 
 জরুরি ক্রম: অধ্যায় ছয় §8 ও অধ্যায় ষোলো §5.1 অনুসারে অনুমোদনের আগে কাজ হলে কারণ, পরিসর, শুরু ও মেয়াদ অবিলম্বে বা শারীরিকভাবে সম্ভব হলেই লিখতে হবে। চালিয়ে যেতে স্বাধীন অনুমোদন দরকার এবং সেটিও লিখতে হবে। [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 

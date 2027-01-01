@@ -10,12 +10,12 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <summary><strong><span style="color: #2563eb;">İzlenebilirlik</span></strong></summary>
 
 - Önceki dayanaklar: [Madde XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity).
-- Asıl kaynak: Benimseme Geçiş Kapısı. [Benimseme Geçiş Kapısı Ölçütleri](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- Asıl kaynak: Benimseme Geçiş Kapısı. [Benimseme Geçiş Kapısı Ölçütleri](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 - Birlikte okuyun:
-  - [Benimseme Geçiş Kapısı Ölçütleri](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
-  - [Denetlenebilirlik](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [İtiraz Edilebilirlik](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Geri Döndürülebilirlik](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [Benimseme Geçiş Kapısı Ölçütleri](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
+  - [Denetlenebilirlik](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [İtiraz Edilebilirlik](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [Geri Döndürülebilirlik](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -33,7 +33,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - **Tanım**
   - **Kapsam içinde:**
     - **Kapsar:** Madde XXXIII-A kapsamındaki planın iki aşaması arasındaki veya benimseme kapsamı genişletilmeden önceki noktayı kapsar. Aynı kurumun farklı aşamaları için ayrı kapılar olabilir.
-    - **Kural:** Plan her kapıda yalnızca o adımın [Benimseme Geçiş Kapısı Ölçütleri](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) karşılanırsa ilerler. Aksi halde duraklar.
+    - **Kural:** Plan her kapıda yalnızca o adımın [Benimseme Geçiş Kapısı Ölçütleri](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) karşılanırsa ilerler. Aksi halde duraklar.
   - **Kapsam dışında:**
     - Anayasal işleyişi açmayan veya genişletmeyen olağan dönüm noktaları
     - yayımlanmış ölçütü olmayan takdiri onaylar
@@ -44,11 +44,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-a"></a>
 
 - **Ölçme ve değerlendirme**
-  - **Ana ölçü:** [Gözetim ölçüm ailesi](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **Ana ölçü:** [Gözetim ölçüm ailesi](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **Ana değerlendirme:** Eylem Kaydından planın yayımlanan ölçütlere göre kaydedilmiş karar olmadan ilerleyemediğini ve kararın, kanıtların, tarihin etkilenenlerce görülebildiğini doğrulayın.
 
-  - **İkincil ölçü:** [Benimseme Geçiş Kapısı Ölçütleri](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [Denetlenebilirlik](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [İtiraz Edilebilirlik](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - **İkincil ölçü:** [Benimseme Geçiş Kapısı Ölçütleri](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [Denetlenebilirlik](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), [İtiraz Edilebilirlik](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
 
     **İkincil değerlendirme:** Birincil değerlendirmeyle birlikte etkilenenlerin karara itiraz edip edemediğini ve kapıdan geçmeden benimsemenin genişletilip genişletilmediğini sınayın.
 

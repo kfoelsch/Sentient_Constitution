@@ -19,9 +19,9 @@
   - vote pondéré ;
   - participation au choix contraignant des parties prenantes ;
   - autorité de représentation des parties prenantes ; et
-  - voies comparables de participation au sein du système, de l’institution ou du domaine décisionnel touché selon [Poids de la partie prenante](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) et [Choix contraignant des parties prenantes](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+  - voies comparables de participation au sein du système, de l’institution ou du domaine décisionnel touché selon [Poids de la partie prenante](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) et [Choix contraignant des parties prenantes](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 - **Ne restreint pas à lui seul :**
-  - le statut de [Partie prenante](definitions/collective_choice_and_association.md#defp-s61-stakeholder) ni la reconnaissance que le sentient est matériellement touché ;
+  - le statut de [Partie prenante](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) ni la reconnaissance que le sentient est matériellement touché ;
   - la voie de **vote de gouvernance**, le **Choix constitutionnel fondateur** ou choix collectif contraignant comparable par mécanisme de légitimité selon [Chapitre Dix-Neuf §6.1 Droit et admissibilité](core_18.000_governance.md#61-entitlement-and-eligibility) ;
   - les minimums du socle des droits, l’accès vital ni les voies constitutionnellement requises d’audit, de contestation et de réparation.
 

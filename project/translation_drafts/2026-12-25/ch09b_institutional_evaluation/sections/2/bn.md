@@ -55,9 +55,9 @@ flowchart TB
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলে প্রযোজ্য স্তম্ভগুলো:
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): প্রতিষ্ঠান যাদের প্রভাবিত করে তারা মূল্যায়নে উদ্বেগ তুলতে পারে;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিষ্ঠান যা বাস্তবে সিদ্ধান্ত নেয় ও ধরে রাখে তার ভিত্তিতে বিচার হয়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): শ্রেণি যত উচ্চ, পর্যালোচনা তত স্বাধীন;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): প্রতিষ্ঠান যাদের প্রভাবিত করে তারা মূল্যায়নে উদ্বেগ তুলতে পারে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিষ্ঠান যা বাস্তবে সিদ্ধান্ত নেয় ও ধরে রাখে তার ভিত্তিতে বিচার হয়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): শ্রেণি যত উচ্চ, পর্যালোচনা তত স্বাধীন;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইল উভয় লক্ষ্য পূরণে কাজ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): যেসব প্রতিষ্ঠানের সিদ্ধান্ত প্রভাবিত সচেতন সত্তাদের সেবা করে কেবল তারাই প্রত্যয়ন পায়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): যৌথ সিস্টেমকে হুমকি দেওয়ার আগেই মূল্যায়ন দুর্বলতা খুঁজে পায়;

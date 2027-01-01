@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
 - 上游：[第XXXIII-D条](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception)（*既有实例、保全与奖励失配例外*）和[第XXXIII-G条](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives)（*不合规财产与系统、自愿移交激励*）。
-- 参照阅读：[资产补救](definitions/reopening_and_review.md#defc-i4-asset-remediation)。
+- 参照阅读：[资产补救](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation)。
 
 </details>
 

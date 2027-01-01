@@ -12,7 +12,7 @@
 
 - Предшествующие ссылки: [§6](#6-disputes-involving-external-legal-orders) рамки внешнего спора.
 - Последующие ссылки: [§6.2](#62-preserved-internal-review-pathways) если внешний процесс медленный или недостаточный.
-- Читайте вместе с: требованиями Истины и проверяемости в [Подкорпуса 3-A–3-C](subcore_03.010_definition_structure.md), [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation) и [Глава четвёртая](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), применимыми к сохранению записей.
+- Читайте вместе с: требованиями Истины и проверяемости в [Подкорпуса 3-A–3-C](subcore_03.010_definition_structure.md), [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) и [Глава четвёртая](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), применимыми к сохранению записей.
 </details>
 
 <br>

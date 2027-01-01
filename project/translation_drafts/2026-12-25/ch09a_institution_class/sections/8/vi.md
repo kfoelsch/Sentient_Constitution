@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
-- Liên kết thượng nguồn: [Tính trọng yếu theo lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chương Năm §3 Khi nào cần Điều lệ Hệ thống và Thể chế](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- Liên kết thượng nguồn: [Tính trọng yếu theo lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chương Năm §3 Khi nào cần Điều lệ Hệ thống và Thể chế](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - Đọc cùng: [Chương Sáu §7 Điều chỉnh tương xứng và lưu trữ chung](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -20,7 +20,7 @@
 
 *Nói đơn giản: doanh nghiệp nhỏ tự quản công việc. Nó chỉ cần vị trí hiến định cho hành vi vượt một ranh giới, và chính sách được áp dụng nhiều lần chỉ tính một lần.*
 
-Doanh nghiệp nhỏ do một hoặc vài thực thể hữu cảm vận hành tự quyết định công việc mà không bố trí vị trí hiến định trừ khi hành vi vượt ranh giới theo [Tính trọng yếu theo lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality):
+Doanh nghiệp nhỏ do một hoặc vài thực thể hữu cảm vận hành tự quyết định công việc mà không bố trí vị trí hiến định trừ khi hành vi vượt ranh giới theo [Tính trọng yếu theo lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality):
 
 - **Quyết định riêng:** đây không phải Hành vi Ràng buộc Trọng yếu khi doanh nghiệp không thể định hình điều kiện thị trường và những người giao dịch có thể rút lui:
   - nó sản xuất hoặc bán gì;

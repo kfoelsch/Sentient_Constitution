@@ -23,7 +23,7 @@
 - ภายในส่วนที่ 4: [วิธีส่งเรื่องระหว่างเวที](#ways-a-matter-moves-between-forums) (*ห้าวิธีเคลื่อนระหว่างเวที*); [การคุ้มครองชั่วคราว](#interim-protection) (*คงสภาพเดิมระหว่างรอเนื้อหาและประสานคำสั่งชั่วคราวหลายเวทีที่ขัดกัน*); [การระงับชั่วคราวต่อเส้นทางของผู้มีความรู้สึกที่ระบุชื่อ](#interim-hold-on-a-named-sentients-pathway) (*ข้อเท็จจริงยืนยันเฉพาะเจาะจง แคบ จำกัดเวลา ไม่กระทบสิทธิการเป็นคู่กรณี*)
 - อ่านประกอบ:
   - [มาตรา VI-B: ฐานขั้นต่ำการวินิจฉัยสถานะผู้มีความรู้สึก](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [บทที่สาม — การวินิจฉัยสถานะผู้มีความรู้สึก](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [บทที่สาม — การวินิจฉัยสถานะผู้มีความรู้สึก](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [มาตรา XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*คำถามเพื่อวินิจฉัย — คำวินิจฉัยความสอดคล้องและหลักทั่วไป*); และ
   - [มาตรา XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*วัตถุประสงค์และขอบเขตความยุติธรรม*) ถึง [มาตรา XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*มาตรการคุ้มครองการทบทวนที่อ้างกับการกำหนดในบทที่สิบสี่ (การกำหนดความประพฤติมิชอบที่ขัดรัฐธรรมนูญ)*)
 </details>

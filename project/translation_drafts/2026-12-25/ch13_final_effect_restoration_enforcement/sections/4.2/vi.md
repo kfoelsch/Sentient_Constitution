@@ -13,7 +13,7 @@
 Khóa chỉ vĩnh viễn khi diễn đàn đặt khóa ghi vào hồ sơ khóa, dựa trên kết luận vi phạm đã xác minh, một trong hai căn cứ sau.
 
 - **Hành vi phản hiến pháp lan khắp:** việc xác định cuối cùng theo [Chương Mười bốn](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), với kết luận hành vi thấm vào sự kiểm soát, vận hành hoặc mục đích của chủ thể, khiến không phần nào có thể tách ra và được tin cậy; hoặc
-- **Tổn hại không thể đảo ngược chưa khắc phục:** [Tổn hại Không thể đảo ngược](definitions/harm_and_proportionality.md#defa16-irreversible-harm) đã xác minh mà việc khắc phục phải thực hiện chưa được cung cấp và không thể cung cấp qua hoàn trả hay khôi phục thay thế hợp pháp. Việc chủ thể mất khả năng thanh toán tự nó không có nghĩa là không thể khắc phục. Căn cứ này được ghi hoặc xác nhận khi quyết toán cuối cùng, lúc biết kết quả thanh lý, và không phải lúc ra lệnh.
+- **Tổn hại không thể đảo ngược chưa khắc phục:** [Tổn hại Không thể đảo ngược](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) đã xác minh mà việc khắc phục phải thực hiện chưa được cung cấp và không thể cung cấp qua hoàn trả hay khôi phục thay thế hợp pháp. Việc chủ thể mất khả năng thanh toán tự nó không có nghĩa là không thể khắc phục. Căn cứ này được ghi hoặc xác nhận khi quyết toán cuối cùng, lúc biết kết quả thanh lý, và không phải lúc ra lệnh.
 
 - **Khóa nào có thể vĩnh viễn:**
   - Ở đây chỉ Khóa Cải tổ do Giải thể được xác định là có thể vĩnh viễn.

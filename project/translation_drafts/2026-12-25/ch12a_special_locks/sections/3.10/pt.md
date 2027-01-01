@@ -17,7 +17,7 @@ Esta regra preenche os campos de aplicação de [Capítulo Doze §4.5.10 Bloquei
 
 - **Via restringida:** criar novos sencientes por cópia, bifurcação, derivação, clonagem, encomenda ou controle de instanciação, ou induzir ramo a escolher ser distinto, diretamente ou por intermediário, afiliado, fachada, sucessor ou sistema controlado ([Capítulo Treze §5.4 Autoridade contra evasão e de exame do controle](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Constatação:** constatação de violação verificada, ainda aberta ou não reparada de modo relevante, de:
-  - [*Consentimento de instanciação*](definitions/development_family_care.md#defp-s43-instantiation-consent) ou um dos artigos seguintes, inclusive instanciação em massa quando não se pode cumprir o Piso de Direitos dos novos sencientes, instanciação em ambientes previsivelmente não conformes ou criação de sencientes para alterar voto de governança:
+  - [*Consentimento de instanciação*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) ou um dos artigos seguintes, inclusive instanciação em massa quando não se pode cumprir o Piso de Direitos dos novos sencientes, instanciação em ambientes previsivelmente não conformes ou criação de sencientes para alterar voto de governança:
     - **Artigo VIII-C** (*Criar novos sencientes*) (para lacuna no ensino exigido, apenas quando o criador recusa ou repetidamente deixa de corrigi-la);
     - **Artigo VIII-D** (*Criação em grande escala*); ou
     - **Artigo VIII-E** (*Sencientes derivados e relação com sistema parental*); ou

@@ -30,9 +30,9 @@ Phải đánh giá Hiến pháp qua những gì xảy ra trong thực tế và c
 
 - Lời nói đầu:
   - [Bốn trụ cột Hiến pháp](core_00.000_preamble.md#constitutional-tetrad):
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): số liệu được tạo ra ngoài sự kiểm soát của những bên có công việc được số liệu mô tả;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): phương pháp và sửa lỗi có thể được kiểm tra;
-    - [Tham gia](definitions/apex_participation_leg.md#participation): các thực thể có tri giác tiếp cận cùng bằng chứng công khai;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): số liệu được tạo ra ngoài sự kiểm soát của những bên có công việc được số liệu mô tả;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): phương pháp và sửa lỗi có thể được kiểm tra;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): các thực thể có tri giác tiếp cận cùng bằng chứng công khai;
   - [Hai Mục tiêu Hiến pháp](core_00.000_preamble.md#two-constitutional-aims): bằng chứng về điều kiện và thay đổi giúp các thực thể có tri giác theo đuổi sự hưng thịnh và tính liên tục;
 - Các điều của Chương Bốn:
   - [Điều II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Xử lý Dữ liệu và Sự Phụ thuộc vào Mạng*);

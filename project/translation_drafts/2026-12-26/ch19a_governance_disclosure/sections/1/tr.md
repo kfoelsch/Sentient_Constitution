@@ -13,7 +13,7 @@
 
 - Önceki hüküm: [On dokuzuncu Bölüm Anayasal Sözleşme, Meşruiyet, Yetkilendirme ve Gözetim](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship).
 - Birlikte okuyun:
-  - [Kamu gözetimi temel açıklaması](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
+  - [Kamu gözetimi temel açıklaması](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [4-B Alt Çekirdek §6 A/B/C Sınıfı Sistemler ve Kurumlar için O Türü Tabanı](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions); ve
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Şeffaflık, katılım ve erişilebilir itiraz ve hizmet yolları*).
 

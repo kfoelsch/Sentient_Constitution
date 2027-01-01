@@ -27,10 +27,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [సంవేదనను మినహాయించకపోవడం](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [అవసరం](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [అనుపాతం](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [వాణిజ్య అనుపాలన](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/collective_choice_and_association.md#commercial-compliance-c)
+- [సంవేదనను మినహాయించకపోవడం](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [అవసరం](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [అనుపాతం](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [వాణిజ్య అనుపాలన](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-c)
 
 </details>
 
@@ -44,9 +44,9 @@
 
 **అవి ఏమిటి:**
 
-- నిర్దిష్ట సంవేదనశీలికి ఇతరుల కోసం నిర్దిష్ట చర్యకు ముందు సామర్థ్య అనుమతి కోరవచ్చు. [సామర్థ్య అనుమతి](definitions/standing.md#defa33-competency-clearance)
+- నిర్దిష్ట సంవేదనశీలికి ఇతరుల కోసం నిర్దిష్ట చర్యకు ముందు సామర్థ్య అనుమతి కోరవచ్చు. [సామర్థ్య అనుమతి](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance)
 - ఎగువ స్థాయి ఆచరణ లైసెన్స్, దిగువ స్థాయి ఆచరణ అనుమతి.
-- రెండూ వాణిజ్య అనుపాలన ఉదాహరణలు. [వాణిజ్య అనుపాలన](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)
+- రెండూ వాణిజ్య అనుపాలన ఉదాహరణలు. [వాణిజ్య అనుపాలన](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance)
 - ఎవరికి వర్తిస్తుంది: నిర్వహణ పక్షం వర్గంతో సంబంధం లేకుండా చర్య చేసే వ్యక్తికి వర్తిస్తుంది. పక్షాన్ని స్థాపించడం, నడపడం, చేరడం, సేవలు పొందడం లేదా పక్షం పనిచేయడాన్ని అడ్డుకోదు.
 
 **ఈ షరతులన్నీ నెరవేరితేనే వాటిని కోరవచ్చు:**

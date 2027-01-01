@@ -37,4 +37,4 @@
 
 <br>
 
-子核心18-A在宪法上主管**特别执行**，即执行[有约束力的命令](definitions/accountability_and_redress.md#defa-s14-binding-order)涉及冻结或扣押金钱、资产，使用或可能使用力量，以及执行反复以同一方式失败时适用的附加保障。
+子核心18-A在宪法上主管**特别执行**，即执行[有约束力的命令](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)涉及冻结或扣押金钱、资产，使用或可能使用力量，以及执行反复以同一方式失败时适用的附加保障。

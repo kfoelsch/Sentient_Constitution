@@ -25,7 +25,7 @@
 **根拠:**
 
 - 前文:
-  - [憲法四要素](core_00.000_preamble.md#constitutional-tetrad): [説明責任](definitions/apex_accountability_leg.md#accountability) and [監督](definitions/apex_oversight_leg.md#oversight), 生態系の基準と修復結果が公開測定され監査されるため;
+  - [憲法四要素](core_00.000_preamble.md#constitutional-tetrad): [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability) and [監督](definitions/subcore_03.apex_oversight_leg.md#oversight), 生態系の基準と修復結果が公開測定され監査されるため;
   - [二つの憲法目的](core_00.000_preamble.md#two-constitutional-aims): [継続性](core_00.000_preamble.md#continuity) and [繁栄](core_00.000_preamble.md#flourishing), 生命系が回復し低迷期に有感存在が尊厳ある仕事を得るため;
 - 第2章:
   - [§4 安全](core_02.000_values_principles.md#4-safety-harm-constraint);

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">출처</span></strong></summary>
 
 - 상위: [하위 핵심 8-B 시스템 정합 인증 평가](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- 함께 읽기: [시스템 분류 기록](definitions/system_certification.md#defc-s83-system-classification-record).
+- 함께 읽기: [시스템 분류 기록](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@
 다음과 같이 의존 유형을 찾아 기록한다:
 
 - **가장 강한 의존 사용:** 정상, 저하, 대립적 조건을 본다. 의존 사슬, 시스템 공동 작용, 다수 시스템의 누적에 따른 의존도 포함한다.
-- **시스템 등급 옆에 기록:** [시스템 분류 기록](definitions/system_certification.md#defc-s83-system-classification-record) 에는 둘 다 명시한다. 문자는 흔히 같지만 한 결과가 다른 것을 대신하지 않는다. 예를 들어 대형 제조업체는 위험만으로 A등급이면서 구매자의 의존은 Dep-L일 수 있다.
+- **시스템 등급 옆에 기록:** [시스템 분류 기록](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) 에는 둘 다 명시한다. 문자는 흔히 같지만 한 결과가 다른 것을 대신하지 않는다. 예를 들어 대형 제조업체는 위험만으로 A등급이면서 구매자의 의존은 Dep-L일 수 있다.
 - **사용처:** 의존 유형은 중요 시스템 관리자를 정하는 데 도움이 된다 ([하위 핵심 9-A §6 관리자로서 분류](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) 및 구성요소에 더 가벼운 의무를 부과할 수 있는지 ([CS-8.305 §7 분류 거버넌스, 공개 및 이의](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).

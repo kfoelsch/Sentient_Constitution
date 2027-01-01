@@ -31,7 +31,7 @@ Görev ayrımı, [Alt öz 10-B §7.9 Gayriresmî ve Küçük Kapsamlı Kayıtlar
 Böyle bir Statü Kaydında:
 
 - **Kim isteyebilir:**
-  - tek başına hareket eden duyarlı varlık kendi katkısını kaydettirmek için grup, kurum, [Sistem Şartı](definitions/systems_institutions_charters.md#defc-s911-system-charter) veya [Kurum Şartı](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) istemez. Bu durumda:
+  - tek başına hareket eden duyarlı varlık kendi katkısını kaydettirmek için grup, kurum, [Sistem Şartı](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) veya [Kurum Şartı](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) istemez. Bu durumda:
     - **Koltuklar:**
       - **Kim ister:** Kendi isteğinde özne ve talep sahibi olarak başlatma koltuğunu tutar.
       - **Kendi malzemeleri:** Kendi anlatımı, günlükleri ve fotoğrafları girdidir, doğrulama değildir.
@@ -54,12 +54,12 @@ Böyle bir Statü Kaydında:
     - **Katılmayanlar:** Yararlanıcılar, komşular ve diğerleri [Alt öz 10-B §6.1 Asgari Kayıt İçeriği](subcore_10.020_standing_assessment.md#61-minimum-record-contents) uyarınca doğrulama malzemesi olarak beyan verir.
     - **Grubun kendi günlüğü:** Onu tutan duyarlı varlık [Alt öz 10-B §8.1 Kayıtçı Beyanları Girdidir](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs) uyarınca kayıtçı ve tanıktır.
   - kayda dayanan kuruluşun muhafızı ayrı doğrulama makamının doğruladığını girip tutar:
-    - **Kim ikisini de tutamaz:** Muhafız ve doğrulama makamı talep sahibi olamaz veya talep sahibinin [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line) içinde bulunamaz.
+    - **Kim ikisini de tutamaz:** Muhafız ve doğrulama makamı talep sahibi olamaz veya talep sahibinin [Maddi Kontrol Hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) içinde bulunamaz.
     - **Bir kuruluş, iki koltuk:** Aynı kuruluş denetlenebilir ve itiraz edilebilir bağımsızlık güvenceleri olan yayımlanmış Şart Rol Haritasıyla ikisini barındırabilir.
     - **Asla aynı kişi:** Hiçbir makam, muhafız veya duyarlı varlık aynı Kayıtta iki görevi yapamaz.
 - **Gruplar ve ihlaller:**
   - grubun statüsü üyenin talebini koşullamaz:
-    - **Gayriresmî gruplar:** [Sistem Şartı](definitions/systems_institutions_charters.md#defc-s911-system-charter) veya [Kurum Şartı](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) olmayan ya da hiç Kurum olmayan grup üyelerini engellemez.
+    - **Gayriresmî gruplar:** [Sistem Şartı](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) veya [Kurum Şartı](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) olmayan ya da hiç Kurum olmayan grup üyelerini engellemez.
     - **Her katılımcı:** Grup içinde veya dışında iş için bireysel talep sahibi olarak tanınma isteyebilir.
     - **Kayıt neyi kapsar:** Katılımcının katkısını ilgilendirir, grubun statüsünü değil.
     - **Örnek, yorgan dikme grubu:** Yeni gelen mültecilere yorgan veren grup örnektir. Her kişi, yorganları alan ajans gibi bağımsız dayanan kuruluşça doğrulanan Kayıt isteyebilir. Gruba Sistem veya Kurum Şartı gerekmez.
@@ -70,7 +70,7 @@ Böyle bir Statü Kaydında:
         - **Video girdidir:** Çeken varlık tanıktır. Görüntü girdidir, kendi başına doğrulama değildir ve varlığı tek başına hiçbir şey açmaz ([Alt öz 10-B §4.2 Varsayılan Sessizliktir](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
         - **Videodaki varlık:** Öznedir. Kayıt açılınca bildirilir ve hiçbir koltuğu tutamaz ([Alt öz 10-B §7.4 Kendi Kaydını Tutmama](subcore_10.020_standing_assessment.md#74-no-self-custody)).
       - **Koltuklar:**
-        - **Doğrulama koltuğu:** Kayda dayanmak için yayımlanmış yetkisi olan bağımsız kuruluş, örneğin yerel ruhsat veya güvenlik kuruluşu ya da [Alt öz 10-B §4.7 Forum Sınırı](subcore_10.020_standing_assessment.md#47-forum-boundary) uyarınca forum. Çeken ve bar sahibi talep sahibiyse veya bir talep sahibinin [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line) içinde ise dışlanır.
+        - **Doğrulama koltuğu:** Kayda dayanmak için yayımlanmış yetkisi olan bağımsız kuruluş, örneğin yerel ruhsat veya güvenlik kuruluşu ya da [Alt öz 10-B §4.7 Forum Sınırı](subcore_10.020_standing_assessment.md#47-forum-boundary) uyarınca forum. Çeken ve bar sahibi talep sahibiyse veya bir talep sahibinin [Maddi Kontrol Hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) içinde ise dışlanır.
         - **Giriş, muhafaza ve itiraz:** Ayrı kayıt muhafızı Kaydı girer ve tutar, itiraz [Alt öz 10-B §4.7 Forum Sınırı](subcore_10.020_standing_assessment.md#47-forum-boundary) uyarınca İtiraz Koltuğuna veya foruma gider, doğrulayan kuruluşa dönmez.
 - **Keyfî engel:**
   - Bağımsız dayanabilecek kuruluş varken gayriresmî grubun erişemediği resmî kurumca doğrulama istemek, görev ayrımı değil [Bölüm On Bir §3.2 Yetkinlik Eşikleri ve Onaylar](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) içindeki keyfî engel örüntüsüdür.

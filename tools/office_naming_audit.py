@@ -6,7 +6,7 @@ import argparse
 import re
 from pathlib import Path
 
-from corpus_paths import OFFICES_DIR, discover_corpus_paths
+from corpus_paths import DEFINITIONS_DIR, OFFICES_DIR, discover_corpus_paths
 
 CATEGORIES = frozenset({
     "finance", "living", "markets", "oversight", "planning", "records",
@@ -24,6 +24,23 @@ EXTRA_FILES = (
     "tools/architecture/regression_scenarios.json",
     "tools/time_reference_registry.json",
 )
+
+
+DEFINITION_CATEGORIES = frozenset({
+    "apex", "accountability", "continuity", "integrative", "oversight",
+    "participation",
+})
+DEFINITION_FILENAME = re.compile(r"subcore_03\.([a-z]+)_[a-z]+(?:_[a-z]+)*\.md\Z")
+
+
+def definition_name_findings(root: Path) -> list[str]:
+    """Every definition file is named subcore_03.<category>_<topic>.md (TIER-PLACE-01)."""
+    errors = []
+    for path in sorted((root / DEFINITIONS_DIR).glob("*.md")):
+        match = DEFINITION_FILENAME.fullmatch(path.name)
+        if not match or match.group(1) not in DEFINITION_CATEGORIES:
+            errors.append(f"{path.relative_to(root)}: invalid definition category filename")
+    return errors
 
 
 def findings(root: Path) -> list[str]:
@@ -52,7 +69,7 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", type=Path, default=Path("."))
     args = parser.parse_args()
-    errors = findings(args.root)
+    errors = findings(args.root) + definition_name_findings(args.root)
     for error in errors:
         print(error)
     print(f"office naming audit: {len(errors)} finding(s)")

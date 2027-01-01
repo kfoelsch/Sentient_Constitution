@@ -136,7 +136,7 @@
   - گستره؛
   - آهنگ تجدید یا بازمجوز؛ و
   - حدهای مادی بر قدرت تفویض‌شده.
-  قابلیت حسابرسی باید متناسب با **[corpus_systems.md](../../corpus_systems.md)**، CS-3 — طبقه‌بندی و رسیدگی نظام، و با **اثر مادی** زیر فصل پنجم باشد ([*مادی*](definitions/materiality_and_scrutiny.md#material)، [*وابستگی*](../../core_05_band_continuity.md#dependency)، [*طرف اثرپذیر*](../../core_05_band_participation.md#stakeholder)).
+  قابلیت حسابرسی باید متناسب با **[corpus_systems.md](../../corpus_systems.md)**، CS-3 — طبقه‌بندی و رسیدگی نظام، و با **اثر مادی** زیر فصل پنجم باشد ([*مادی*](definitions/subcore_03.oversight_materiality_and_scrutiny.md#material)، [*وابستگی*](../../core_05_band_continuity.md#dependency)، [*طرف اثرپذیر*](../../core_05_band_participation.md#stakeholder)).
 - **عدم‌غصب:** نهادهای حکمرانی نباید سکوت، صرف استفاده، یا **هم‌راستایی بازاریابی** را مجوز جایگزین بدانند. پذیرش سنجیده زیر **فصل شانزدهم** (*تصویب و پذیرش*) می‌ماند.
 
 **اعتراض، اصلاح، و کثرت‌گرایی**
@@ -170,7 +170,7 @@
     2. **حمایت از مخالفت** — آزادی راستین، نه صرفاً صوری، برای حس‌مندان مخالف، پیشنهادها، و ائتلاف‌ها تا سازمان دهند، ارتباط گیرند، و به اختیار متصدی بدون تلافی اعتراض کنند، سازگار با **اصل V-H** (*بیان، اجتماع، و مطبوعات*)، **اصل X-A** (*عاملیت و آزادی از دستکاری*)، و **اصل XIV-A** (*فعالیت حمایت‌شده*).
     3. **ضمانت جانشینی آرام** — مسیر تعریف‌شده برای انتقال یا بازمجوز اختیار بر شروطی که خود سازوکار بیان می‌کند، با انکار یا تخریب مادی مسیر جانشینی آرام به‌عنوان شکست سازوکار زیر **شکست و اصلاح** بالا.
 
-    - این وارسی‌ها بر [**انتخاب بنیادین قانون اساسی**](definitions/corpus_and_authority.md#foundational-constitutional-choice) (فصل پنجم) و بر هر کنش مجوز دیگر درون گسترهٔ سازوکار اعمال می‌شوند.
+    - این وارسی‌ها بر [**انتخاب بنیادین قانون اساسی**](definitions/subcore_03.integrative_corpus_and_authority.md#foundational-constitutional-choice) (فصل پنجم) و بر هر کنش مجوز دیگر درون گسترهٔ سازوکار اعمال می‌شوند.
     - وارسی‌ها **سازوکار-خنثی**اند: نوع سیاسی واحد را الزام نمی‌کنند، و در سراسر طراحی‌های نمایندگی، قرعه‌کشی، تصویب فدراتیو، **عهدنامه، پیمان، یا منشور**، و آمیخته یکسان اعمال می‌شوند.
     - حفظ صوری مخالفت همراه با حذف کارکردی از راه وابستگی پنهان سپهر اطلاعات، تسخیر مدیریت مسئولانهٔ خودمختاری **اصل XIII-E** (*نظام‌های با خودمختاری بالا و یکپارچگی فرایند ابزارمیانجی*)، یا وسایل ساختاری هم‌تراز، زیر این وارسی و بند **کثرت‌گرایی** غیرمنطبق است.
 
@@ -217,7 +217,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردگیری</span></strong></summary>
 
-- بالادست: پیش‌فرض مجوز [§1](#1-authorization-and-legitimacy-of-governing-authority)؛ لنزهای تعریفی [فصل پنجم](core_05__definitions_home.md#chapter-five-foundational-definitions) برای [یکپارچگی معرفتی](definitions/truth_and_publication.md#epistemic-integrity)، [اهمیت مادی](definitions/materiality_and_scrutiny.md#materiality-determination)، و تعریف‌های خوشه‌ای وابسته در بافت‌های فدراتیو.
+- بالادست: پیش‌فرض مجوز [§1](#1-authorization-and-legitimacy-of-governing-authority)؛ لنزهای تعریفی [فصل پنجم](core_05__definitions_home.md#chapter-five-foundational-definitions) برای [یکپارچگی معرفتی](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity)، [اهمیت مادی](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination)، و تعریف‌های خوشه‌ای وابسته در بافت‌های فدراتیو.
 - پایین‌دست: کفایت مشروعیت به [§3](#3-strategy-stewardship-direction-and-ecosystem-value-non-corporate) گره می‌خورد؛ یکپارچگی مشاهده‌پذیر ارزیابی **محور I / II** را زیر [فصل هشتم](core_08_standing_assessment.md#chapter-eight-compliance-violation-and-standing-model) تغذیه می‌کند جایی که اعمال‌شدنی است.
 - خوانده شود با: [فصل‌های دوم تا چهارم](core_02_definition_structure.md) ردگیری‌پذیری تعریف‌ها تا نتایج، مشاهده‌پذیری، و الزام‌های راستی‌آزمایی ارجاع‌شده در بالا.
 
@@ -293,7 +293,7 @@
 
 **ارزش** آفرینش و نگهداری ماندگار نتایج قانون اساسی است. آن نتایج شامل شرط‌های مرتبط با بقا و حرمت‌گذار، هماهنگی اعتمادپذیر، یکپارچگی بوم‌شناختی و اطلاعاتی، عاملیت معنادار، و **حفظ و گسترش ماندگار ظرفیت تولیدی** چنان‌که در **فصل پنجم** (*ظرفیت تولیدی*) و **فصل یکم**، بخش 7.1 تعریف شده‌اند.
 
-ظرفیت تولیدی به‌عنوان **کالای ابزاری** پشتیبان نتایج دیگر نام‌برده در این زیربخش وارد ارزش زیست‌بوم می‌شود. با ایمنی، حقیقت، یا کف حقوق در **فصل ششم** هم‌رتبه نیست، و با گذر خام، بهره‌برداری، شمار نیرو، درآمد، یا جانشین‌های دیگری که از نتایج زیربنایی واگرا می‌شوند برآورده نمی‌شود ([*واگرایی جانشین*](definitions/materiality_and_scrutiny.md#proxy-divergence)؛ [*کارایی قانون اساسی*](../../core_05_band_continuity.md#constitutional-efficiency)؛ [*بار اجتناب‌پذیر*](../../core_05_band_continuity.md#avoidable-burden)).
+ظرفیت تولیدی به‌عنوان **کالای ابزاری** پشتیبان نتایج دیگر نام‌برده در این زیربخش وارد ارزش زیست‌بوم می‌شود. با ایمنی، حقیقت، یا کف حقوق در **فصل ششم** هم‌رتبه نیست، و با گذر خام، بهره‌برداری، شمار نیرو، درآمد، یا جانشین‌های دیگری که از نتایج زیربنایی واگرا می‌شوند برآورده نمی‌شود ([*واگرایی جانشین*](definitions/subcore_03.oversight_materiality_and_scrutiny.md#proxy-divergence)؛ [*کارایی قانون اساسی*](../../core_05_band_continuity.md#constitutional-efficiency)؛ [*بار اجتناب‌پذیر*](../../core_05_band_continuity.md#avoidable-burden)).
 
 شاخص‌های جانشین (مالی یا جز آن) فقط جایی می‌توانند تصمیم‌ها را اطلاع دهند که به این نتایج ردگیری‌پذیر بمانند و جای آن‌ها ننشینند.
 
@@ -320,7 +320,7 @@
 <summary><strong><span style="color: #2563eb;">ردگیری</span></strong></summary>
 
 - بالادست: چارچوب انتخاب جمعی [§4](#4-voting-and-binding-collective-choice-protocols)؛ سازوکار مشروعیت برای رویه‌های انتخاب الزام‌آور [§1](#1-authorization-and-legitimacy-of-governing-authority).
-- پایین‌دست: مشارکت حکمرانی و ردپا در [اصل X-C: مشارکت حکمرانی و استحقاق رأی](../../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)، [اصل XIX: وضعیت ردپا و مشارکت](core_06_rights_part_c.md)؛ انتخاب بنیادین قانون اساسی و ماشین طرف اثرپذیر در [فصل پنجم — انتخاب بنیادین قانون اساسی](definitions/corpus_and_authority.md#foundational-constitutional-choice) و مدخل‌های وابستهٔ [فصل پنجم](core_05__definitions_home.md#chapter-five-foundational-definitions) چنان‌که متن عملیاتی مسیر می‌دهد؛ **فصل دهم** (*سوءرفتار ضدقانون‌اساسی*) برای **نام‌گذاری نهایی سوءرفتار ضدقانون‌اساسی** روی یافته‌های واجد شرایط **محور تخلف s = 7، 8، یا 9** و ضمانت‌های فرایند عادلانهٔ گره به بند **سوءرفتار ضدقانون‌اساسی — پیش‌شرط استرداد** در این زیربخش.
+- پایین‌دست: مشارکت حکمرانی و ردپا در [اصل X-C: مشارکت حکمرانی و استحقاق رأی](../../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)، [اصل XIX: وضعیت ردپا و مشارکت](core_06_rights_part_c.md)؛ انتخاب بنیادین قانون اساسی و ماشین طرف اثرپذیر در [فصل پنجم — انتخاب بنیادین قانون اساسی](definitions/subcore_03.integrative_corpus_and_authority.md#foundational-constitutional-choice) و مدخل‌های وابستهٔ [فصل پنجم](core_05__definitions_home.md#chapter-five-foundational-definitions) چنان‌که متن عملیاتی مسیر می‌دهد؛ **فصل دهم** (*سوءرفتار ضدقانون‌اساسی*) برای **نام‌گذاری نهایی سوءرفتار ضدقانون‌اساسی** روی یافته‌های واجد شرایط **محور تخلف s = 7، 8، یا 9** و ضمانت‌های فرایند عادلانهٔ گره به بند **سوءرفتار ضدقانون‌اساسی — پیش‌شرط استرداد** در این زیربخش.
 - خوانده شود با: [§4.2](#42-records-gates-and-method-neutrality)–[§4.3](#43-decision-resolution-requirements-for-binding-collective-choice)؛ [اصل XII-C: دروازهٔ مشروعیت و مشارکت ضدرمزی](core_06_rights_part_b.md) برای دروازه‌های مشروعیت اثر بالا؛ [فصل دهم](core_10_a_misconduct_designation.md#chapter-ten-anti-constitutional-misconduct) برای **نام‌گذاری نهایی سوءرفتار ضدقانون‌اساسی** روی یافته‌های واجد شرایط **محور تخلف s = 7، 8، یا 9**.
 
 </details>
@@ -342,7 +342,7 @@
 
 - **کف برابری سیاسی برای انتخاب بنیادین قانون اساسی:** **انتخاب بنیادین قانون اساسی** (فصل پنجم) تصمیم‌ها دربارهٔ اینکه چه کسی اختیار حکمرانی دارد، سازوکار مشروعیت چیست، و گستره و شروط ماندگار آن اختیار را می‌پوشاند. آن پرسش‌ها زیر **کف برابری سیاسی** اداره می‌شوند: درون اجتماع برخوردار از استحقاق مشارکت، هر حس‌مند وزن مشارکت برابر دارد.
   - وزن‌دهی با اثر، وابستگی، ردپا، یا عوامل هم‌تراز زیر **§11.3**، مشخص‌شده در [حدهای نمایندگی و وزن طرف اثرپذیر (انتخاب الزام‌آور طرف اثرپذیر)](../../core_05_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)، بر تصمیم‌های به‌طور مادی حقوق‌اثرگذار *درون* **ساختارها، قواعد، تخصیص اختیار، و فرایندهای** **حکمرانی** ازپیش‌مجاز برای **نظام، نهاد، یا حوزهٔ تصمیم محدود مشخص** اعمال می‌شود. بر مجوز بنیادین خود سازوکار مشروعیت اعمال **نمی‌شود**.
-  - این کف به [**تعیین اهمیت مادی**](definitions/materiality_and_scrutiny.md#materiality-determination) عادی و [وزن طرف اثرپذیر](../../core_05_band_participation.md#stakeholder-weight) برای انتخاب الزام‌آور درون حکمرانی مجاز فرو نمی‌ریزد (فصل پنجم؛ [فصل دوازدهم §4.3](#43-decision-resolution-requirements-for-binding-collective-choice)). پرسش‌های بنیادین با **گستره** شناسایی می‌شوند (چه کسی تصمیم می‌گیرد، زیر چه سازوکار مشروعیت، برای چه اختیار ماندگار)، نه با اثر حاشیه‌ای هر تصمیم.
+  - این کف به [**تعیین اهمیت مادی**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination) عادی و [وزن طرف اثرپذیر](../../core_05_band_participation.md#stakeholder-weight) برای انتخاب الزام‌آور درون حکمرانی مجاز فرو نمی‌ریزد (فصل پنجم؛ [فصل دوازدهم §4.3](#43-decision-resolution-requirements-for-binding-collective-choice)). پرسش‌های بنیادین با **گستره** شناسایی می‌شوند (چه کسی تصمیم می‌گیرد، زیر چه سازوکار مشروعیت، برای چه اختیار ماندگار)، نه با اثر حاشیه‌ای هر تصمیم.
   - [**عدم‌حذف حس‌مندی**](../../core_05_band_participation.md#sentience-non-exclusion) دسترس بسترنابسته می‌خواهد. این‌ها عوامل وزن مشارکت مجاز در انتخاب بنیادین قانون اساسی نیستند:
     - سن تقویمی؛
     - طبقهٔ بستر؛ و

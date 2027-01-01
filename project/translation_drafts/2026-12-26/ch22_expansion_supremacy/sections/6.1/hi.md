@@ -12,7 +12,7 @@
 
 - पूर्व संदर्भ: [§6](#6-disputes-involving-external-legal-orders) बाहरी विवाद का ढाँचा।
 - आगामी: [§6.2](#62-preserved-internal-review-pathways) जब बाहरी प्रक्रिया धीमी या अपर्याप्त हो।
-- साथ पढ़ें: सत्य और लेखापरीक्षण-योग्यता के कर्तव्य [उपखंड 3-A से 3-C](subcore_03.010_definition_structure.md), [साक्ष्य का संरक्षण](definitions/transparency_and_audit.md#defo13-evidence-preservation) और [अध्याय चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) में, जहाँ अभिलेख संरक्षण पर लागू हों।
+- साथ पढ़ें: सत्य और लेखापरीक्षण-योग्यता के कर्तव्य [उपखंड 3-A से 3-C](subcore_03.010_definition_structure.md), [साक्ष्य का संरक्षण](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) और [अध्याय चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) में, जहाँ अभिलेख संरक्षण पर लागू हों।
 </details>
 
 <br>

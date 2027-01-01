@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">根拠の追跡</span></strong></summary>
 
 - 上位規定: [第7章§3 機関を独立させるもの](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3)。
-- 併読: [一方向統計規則](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)。
+- 併読: [一方向統計規則](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule)。
 
 </details>
 
@@ -20,6 +20,6 @@
 
 *簡単に言えば、独立機関のプライバシーと一方向統計のすべての保障は国勢調査にも他の業務にも適用され、調査回答で選挙人名簿の登録を変えることはない。*
 
-[第7章§6.1 情報の取扱いとプライバシー](core_07.000_independent_bodies.md#61-information-handling-and-privacy)（[下位規定4-A データの種類](subcore_04.010_data_types.md#subcore-4-a-data-types)と[一方向統計規則](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)を含む）は、国勢調査にも局の他の業務にも全面的に適用される。さらに、
+[第7章§6.1 情報の取扱いとプライバシー](core_07.000_independent_bodies.md#61-information-handling-and-privacy)（[下位規定4-A データの種類](subcore_04.010_data_types.md#subcore-4-a-data-types)と[一方向統計規則](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule)を含む）は、国勢調査にも局の他の業務にも全面的に適用される。さらに、
 
 - **選挙人名簿ではない:** 国勢調査は選挙人名簿ではなく、その回答は名簿登録の作成や変更に使わない。

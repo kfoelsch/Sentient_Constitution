@@ -12,7 +12,7 @@
 [§6.2 प्रवर्तन से इनकार, दमन या अभियोजन न करने का आचरण](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) के तहत अभियोजन या प्रवर्तन न करने का विवादित निर्णय संवैधानिक रूप से निम्न में से किसी को बंद नहीं कर सकता।
 - **जाँच और साक्ष्य:**
   - स्वतंत्र जाँच;
-  - [साक्ष्य संरक्षण](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [साक्ष्य संरक्षण](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - संरक्षित रिपोर्टिंग;
 - **लेखापरीक्षा और वैधानिक पात्रता:**
   - लेखापरीक्षा;

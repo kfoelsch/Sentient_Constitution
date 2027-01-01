@@ -17,9 +17,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Определения (O · M · A · C)</span></strong></summary>
 
-- [Признанный Sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-- [Запрет безгражданства](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-- [Недопущение исключения Sentience](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
+- [Признанный Sentient](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-c)
+- [Запрет безгражданства](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Недопущение исключения Sentience](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-c)
 
 </details>
 
@@ -27,7 +27,7 @@
 
 *Проще говоря, сообществу не нужно контролировать землю, чтобы принять эту Конституцию и признавать sentient. Где бы вы физически ни жили и на каком бы субстрате ни работали, у вас должен быть реальный путь к признанию, участию, вкладу, формированию статуса и справедливому возмещению, которому география не препятствует.*
 
-[Признанный Sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) — это любой sentient, которого принявший режим — территориальный, виртуальный или федеративный — признает обладателем базовой защиты Минимума прав, рассмотрения статуса и путей возмещения по этой Конституции, независимо от физического местонахождения или субстрата.
+[Признанный Sentient](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) — это любой sentient, которого принявший режим — территориальный, виртуальный или федеративный — признает обладателем базовой защиты Минимума прав, рассмотрения статуса и путей возмещения по этой Конституции, независимо от физического местонахождения или субстрата.
 
 **Виртуальное и независимое от географии участие:**
 
@@ -35,7 +35,7 @@
 - **Участие и вклад из любого места:** У каждого признанного sentient есть реальный путь, не зависящий от географии, чтобы:
   - участвовать в нетерриториальной жизни сообщества, обсуждениях и добровольных объединениях;
   - вносить труд, исследования, управление и экспертные знания, получая статус вклада и подтверждение компетентности по **Статье XXVIII** (*Статус положения и участия*); и
-  - обращаться в независимые форумы и к [Возмещению и исправлению](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
+  - обращаться в независимые форумы и к [Возмещению и исправлению](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation).
 
   Физические границы, гражданство другого государства, отсутствие физического проживания или субстрат не могут служить основанием для отказа sentient в признании, участии или вкладе в виртуальном либо нетерриториальном сообществе.
 - **Нетерриториальное участие и местные территориальные избирательные права:** Признание гарантирует статус в рамках Минимума прав, пути вклада и нетерриториальное участие в сообществе. Если режим также управляет физической территорией (землей, местной инфраструктурой или физическим проживанием), он может привязать чисто местное голосование или физический прием к местной заинтересованности или проживанию по **Статье X-B** (*Участие в управлении и право голоса*) и [Подядру 19-C Право голоса](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement), но не может сокращать основные права признанного sentient, учет его вклада или нетерриториальное участие.

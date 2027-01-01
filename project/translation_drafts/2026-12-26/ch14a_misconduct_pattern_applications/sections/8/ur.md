@@ -34,28 +34,28 @@
 - موضوع کی سمت بندی (ساتھ پڑھنا لازم): [باب دوازدہم §4.5 خصوصی تالے](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*اسی حقائق کے زمرے کے لیے سوال 3 کے محدود راستے کے تالے کی سمت بندی — عمومی تالے؛ فورم کی سالمیت کی شرط پر ہی فورم سروس*); [ذیلی بنیادی حصہ 10-F §4.4 کارروائی کی ترتیب](subcore_10.060_standing_integration.md#44-processing-order) (S10-F §4.4) (*آئین مخالف بدعملی کے جائزے کا دروازہ*).
 - ساتھ پڑھیں:
   - **جواب دہی اور اعتراض:**
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability),
-    - [اعتراض پذیری](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [رکاوٹ](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [اعتراض پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [رکاوٹ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **قبضہ اور آڈٹ:**
-    - [حل کے راستوں پر قبضہ](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [آڈٹ پذیری](definitions/transparency_and_audit.md#defo11-auditability),
+    - [حل کے راستوں پر قبضہ](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [آڈٹ پذیری](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **شواہد اور بروقت ہونا:**
-    - [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation), اور
-    - [بروقت حل](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), اور
+    - [بروقت حل](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں (O · M · A · C)</span></strong></summary>
 
-- [جواب دہی](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [رکاوٹ](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [اعتراض پذیری](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [حل کے راستوں پر قبضہ](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [آڈٹ پذیری](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [بروقت حل](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [رکاوٹ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [اعتراض پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [حل کے راستوں پر قبضہ](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [آڈٹ پذیری](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [بروقت حل](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *سادہ الفاظ میں، جواب دہی کو حقیقی بنانے والے ذرائع، یعنی شواہد، تصدیق، فورم، ریکارڈِ حیثیت، تلافی کی مدت یا اعتراض کے راستوں پر حملہ ساتواں تعینی معیار نہیں۔ تصدیق شدہ اثر پہلے ہی اعلیٰ مقام پر ہو تو وہی چھ جانچیں ہوتی ہیں۔ ان مقامات سے نیچے معمول کی رکاوٹ معمول کے حیثیت کے عمل میں رہتی ہے۔*
 
-**جواب دہی میں رکاوٹ** الگ ACMD معیار نہیں۔ یہ تصدیق شدہ **طرز عمل** کا نام ہے جو جواب دہی کے ذرائع، یعنی شواہد کی سالمیت، تصدیق، فورم کا عمل، ریکارڈِ حیثیت، تلافی کی مدت یا اعتراض و داد رسی کے راستوں کو ناکارہ بناتا ہے۔ اسے [حل کے راستوں پر قبضہ](definitions/capture_and_resistance.md#capture-of-resolution-pathways) سے الگ سمجھیں جو اکثر ساختی حالت کا نام ہے۔ یہ دفعہ اس ناکارہ پن کو پیدا کرنے، برقرار رکھنے یا استعمال کرنے والے طرز عمل کا جائزہ لیتی ہے۔
+**جواب دہی میں رکاوٹ** الگ ACMD معیار نہیں۔ یہ تصدیق شدہ **طرز عمل** کا نام ہے جو جواب دہی کے ذرائع، یعنی شواہد کی سالمیت، تصدیق، فورم کا عمل، ریکارڈِ حیثیت، تلافی کی مدت یا اعتراض و داد رسی کے راستوں کو ناکارہ بناتا ہے۔ اسے [حل کے راستوں پر قبضہ](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) سے الگ سمجھیں جو اکثر ساختی حالت کا نام ہے۔ یہ دفعہ اس ناکارہ پن کو پیدا کرنے، برقرار رکھنے یا استعمال کرنے والے طرز عمل کا جائزہ لیتی ہے۔
 
 **خاموشی رکاوٹ نہیں:** [**آرٹیکل XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*خاموشی کا حق*) کے تحت ذی حس فرد کا خاموشی کا حق استعمال کرنا کبھی جواب دہی میں رکاوٹ نہیں۔ ریکارڈ اور شواہد تباہ کرنا، چھپانا یا ان میں جعل سازی کرنا رکاوٹ ہے۔
 

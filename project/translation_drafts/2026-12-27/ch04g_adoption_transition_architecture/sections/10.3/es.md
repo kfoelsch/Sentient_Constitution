@@ -12,5 +12,5 @@ La transición de adopción concluye solo en el último hito verificado, cuando:
 
 - las entradas y acreditaciones provisionales se resuelven o sustituyen;
 - los poderes transitorios expiran;
-- se publica la [Carta de Adopción](definitions/adoption_and_transition.md#defc-i1-adoption-charter); y
-- se archiva el [Registro de transición de adopción](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) con su historial completo intacto.
+- se publica la [Carta de Adopción](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter); y
+- se archiva el [Registro de transición de adopción](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) con su historial completo intacto.

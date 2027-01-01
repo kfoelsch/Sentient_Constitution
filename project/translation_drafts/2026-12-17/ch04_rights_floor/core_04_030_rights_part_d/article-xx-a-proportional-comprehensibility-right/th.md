@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม (O · M · A · C)</span></strong></summary>
 
-- [ความโปร่งใส](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [ผลกระทบที่มีสาระสำคัญ](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) · [O](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) · [M](definitions/materiality_and_scrutiny.md#material-impact-a) · [A](definitions/materiality_and_scrutiny.md#material-impact-a) · [C](definitions/materiality_and_scrutiny.md#material-impact-c)
-- [ความเป็นไปได้](definitions/harm_and_proportionality.md#defa-i3-feasibility) · [O](definitions/harm_and_proportionality.md#defa-i3-feasibility) · [M](definitions/harm_and_proportionality.md#feasibility-a) · [A](definitions/harm_and_proportionality.md#feasibility-a) · [C](definitions/harm_and_proportionality.md#feasibility-c)
+- [ความโปร่งใส](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [ผลกระทบที่มีสาระสำคัญ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#material-impact-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#material-impact-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#material-impact-c)
+- [ความเป็นไปได้](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i3-feasibility) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i3-feasibility) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#feasibility-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#feasibility-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#feasibility-c)
 </details>
 
 <br>

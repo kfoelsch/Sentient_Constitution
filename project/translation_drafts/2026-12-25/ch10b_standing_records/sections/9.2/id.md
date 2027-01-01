@@ -23,7 +23,7 @@ Subbagian ini menerapkan [Bab Enam belas §3.5 Forum Integritas](core_15.000_for
 - Hanya memeriksa kelengkapan semua unsur dan apakah pengaju adalah auditor, pihak yang diaudit, atau forum atau pemberi sertifikasi yang memegang hasil.
 - Memberi tanda terima bertanggal yang menyatakan lengkap atau mencantumkan kekurangan.
 - Memberi kelas akses pada setiap catatan resmi menurut [Subkor 16-D §3 Kelas Akses](subcore_16.040_forum_record_retention_custody.md#3-access-classes) dan memelihara register. Hasil pada dasarnya publik. Pembatasan harus dijustifikasi menurut bagian itu dan membuka jalur tinjauan berikutnya.
-- Meneruskan temuan yang menunjukkan kemungkinan melampaui garis [Materialitas Spesifik Domain](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), dana atau sumber daya dialihkan atau disembunyikan, konflik tak diungkap, atau penghargaan tidak selaras kepada badan triase menurut **CF-15.415 §4** (*Badan Triase Penerimaan*) tanpa mengadili.
+- Meneruskan temuan yang menunjukkan kemungkinan melampaui garis [Materialitas Spesifik Domain](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), dana atau sumber daya dialihkan atau disembunyikan, konflik tak diungkap, atau penghargaan tidak selaras kepada badan triase menurut **CF-15.415 §4** (*Badan Triase Penerimaan*) tanpa mengadili.
 - Memberi tahu forum **Integritas** yang menangani sertifikasi, validasi, atau sertifikasi ulang pihak bahwa hasil telah diajukan agar Catatan Sertifikasi Sistem atau Institusi dapat merujuknya.
 
 **Yang tidak dilakukan registrar Integritas:**
@@ -39,7 +39,7 @@ Subbagian ini menerapkan [Bab Enam belas §3.5 Forum Integritas](core_15.000_for
 
 **Pengamanan:**
 - **Tanda terima bukan dukungan:** Pemeriksaan administratif tidak mengikat forum.
-- **Tanpa pengendapan:** Hasil dimasukkan dalam register dalam tujuh hari. Registrar tidak boleh menahan, menunda, atau menguburnya. Laporan auditor tentang penolakan akses atau penghalangan audit adalah [Pelaporan Terlindungi (Pelaporan Pelanggaran)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+- **Tanpa pengendapan:** Hasil dimasukkan dalam register dalam tujuh hari. Registrar tidak boleh menahan, menunda, atau menguburnya. Laporan auditor tentang penolakan akses atau penghalangan audit adalah [Pelaporan Terlindungi (Pelaporan Pelanggaran)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 - **Tanpa gerbang:** Penundaan, kesalahan, atau penolakan tidak menghentikan operasi pihak. Audit hilang atau terlambat merupakan cacat yang dicatat dan diperbaiki. Pihak atau auditor dapat menggugat melalui **CF-15.415 §4** (*Badan Triase Penerimaan*).
 - **Tanpa pengarahan:** Registrar tidak boleh memakai dana, biaya, atau pemilahan untuk mendorong pihak ke auditor atau forum pilihan.
 - **Tanpa mengadili sendiri:** Staf registrar penerima hasil tidak duduk dalam panel pokok sengketa keuangan atau sumber daya pihak (**CF-15.425** (*Pengamanan Integritas, Operasi Antipengambilalihan, dan Dukungan Antarmengadili Sendiri*)).

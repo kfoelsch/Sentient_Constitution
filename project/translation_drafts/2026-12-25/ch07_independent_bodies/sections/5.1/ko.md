@@ -13,7 +13,7 @@
 
 - **공개 대상**
   - **역량 수치:** 들어오는 업무, 진행 중인 업무, 인력, 기한에 대비해 걸린 시간은 업무 기록이 바뀔 때 자동으로 공개된다. 공개 결정은 필요 없으며 수치는 그대로 통계적 공정 관리에 사용된다.
-  - **역량 임계값:** [역량 임계값](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold)은 그 이상에서 기관이 기한과 기준에 맞게 업무를 수행할 수 없는 수치 수준이다.
+  - **역량 임계값:** [역량 임계값](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold)은 그 이상에서 기관이 기한과 기준에 맞게 업무를 수행할 수 없는 수치 수준이다.
   - **하위 경보 임계값:** 작은 변화로 급증 대응이나 인계가 시작과 종료를 반복하지 않도록 역량 임계값보다 충분히 낮은 수준을 정한다.
 - **설정 방법**
   - **공개된 방법:** [하위 기본법 2-A — 절차 감시와 통계적 공정 관리](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control)의 방법을 사용하여 기관 자체 수치에서 공개된 방법으로 두 임계값을 정한다.

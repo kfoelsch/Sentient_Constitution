@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*ফোরাম গঠন, ফোরাম কাঠামোর মানচিত্র ও কক্ষের কাঠামো*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*সততার সুরক্ষা, দখল রোধের কার্যক্রম ও আত্মবিচার রোধের সহায়তা*) সামঞ্জস্যের সিদ্ধান্ত;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*প্রাতিষ্ঠানিক নকশা, ক্ষমতার পৃথকীকরণ ও কর্তৃত্বের হেফাজত*) প্রতিষ্ঠানের দায়িত্ব ও প্রাতিষ্ঠানিক পরিবারে প্রতিফলিত তত্ত্বাবধানে থাকা পরিসরের ভাষার জন্য;
-  - [তৃতীয় অধ্যায় — মূলপাঠসমষ্টি](definitions/corpus_and_authority.md#defi13-corpus) (*অন্তর্ভুক্ত প্রাতিষ্ঠানিক বিধির বাস্তবায়ন ফাইলের নামকরণ ও হেফাজতের শর্ত*).
+  - [তৃতীয় অধ্যায় — মূলপাঠসমষ্টি](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*অন্তর্ভুক্ত প্রাতিষ্ঠানিক বিধির বাস্তবায়ন ফাইলের নামকরণ ও হেফাজতের শর্ত*).
 - §3-এর মধ্যে:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

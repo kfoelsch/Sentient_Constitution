@@ -28,11 +28,11 @@
   - **누구나 확인하는 추첨:** 선거청은 [하위 코어 7-A §8 공개 추첨](subcore_07.010_electoral_office.md#8-public-draws)에 따라 공개 무작위성 출처로 추첨한다. 누구나 결과를 재현하도록 방법과 입력을 사전에 공표한다.
 - **책무와 대표:**
   - **임기 책임:** 추첨 구성원은 광역 기구 재선거를 거치지 않으므로 기제는 다음을 모두 제공한다.
-    - 모든 [실질적으로 구속력 있는 행위](definitions/governance_architecture.md#defa-s33-materially-binding-act)에 대한 각 구성원의 표를 행위 기록에 남긴다.
+    - 모든 [실질적으로 구속력 있는 행위](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)에 대한 각 구성원의 표를 행위 기록에 남긴다.
     - 각 구성원의 행위는 임기 말 광역 기구와 독립된 자리가 검토하고 검토를 공개한다.
     - [하위 코어 19-E §3 역할 기준, 임명 표준 및 해임 경로](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)에 따라 사유에 의한 해임이 가능하다.
   - **영향받는 계층:** 추첨이 중대하게 영향받는 계층에 고영향 결정을 위한 [제 XIV-A조](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation)(*이해관계자 시스템 참여와 대표*)의 대표 경로를 남기지 못하면 추가 층, 지정석 또는 다른 공표 경로로 보완한다.
-  - **상설 회의의 접촉:** 광역 기구가 상설 회의로 앉을 때 [§4 공표할 무결성 규칙](#4-published-integrity-rules)의 사적 접촉 금지는 [이해관계자](definitions/governance_architecture.md#defa-s46-interested-party)의 접촉에 적용된다. 권한 부여 공동체 구성원은 개인 자격으로 추첨자에게 접촉할 수 있으며 공개 안내 기록에 남긴다. [제 XVI-A조](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries)(*영향 접촉 및 로비 한계*)의 다른 모든 하한은 가장 엄격히 적용된다.
+  - **상설 회의의 접촉:** 광역 기구가 상설 회의로 앉을 때 [§4 공표할 무결성 규칙](#4-published-integrity-rules)의 사적 접촉 금지는 [이해관계자](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)의 접촉에 적용된다. 권한 부여 공동체 구성원은 개인 자격으로 추첨자에게 접촉할 수 있으며 공개 안내 기록에 남긴다. [제 XVI-A조](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries)(*영향 접촉 및 로비 한계*)의 다른 모든 하한은 가장 엄격히 적용된다.
 
 ---
 

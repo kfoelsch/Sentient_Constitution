@@ -16,7 +16,7 @@
 - uma constatação de violação foi verificada;
 - a constatação permanece aberta ou o dano não foi reparado de modo relevante;
 - a constatação mostra conduta consciente ou intencional de um dos tipos seguintes; e
-- a conduta foi material conforme definição de [Materialidade](definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+- a conduta foi material conforme definição de [Materialidade](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality).
 
 **Tipos de conduta considerados:**
 

@@ -26,8 +26,8 @@
 
 - 전문:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 다루는 기둥:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): 측정의 결과는 공정하고 질서 있으며 측정까지 추적 가능하다.
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): 결과는 무기한 지연 없이 정해진 순서로 따른다.
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): 측정의 결과는 공정하고 질서 있으며 측정까지 추적 가능하다.
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 결과는 무기한 지연 없이 정해진 순서로 따른다.
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 수행하는 두 목표:
     - [Flourishing](core_00.000_preamble.md#flourishing): 도움과 피해를 분리해 공적으로 피해를 숨길 수 없게 한다.
     - [Continuity](core_00.000_preamble.md#continuity): 예측 가능한 순서는 시간이 지나며 지위가 표류하지 않게 한다.

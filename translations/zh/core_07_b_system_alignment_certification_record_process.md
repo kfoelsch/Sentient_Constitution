@@ -9,7 +9,7 @@
 >
 > 本文件包含**第七章，B 部分** — 认证**记录**内容、透明与可质疑性、评议所组件角色、监督顺序、轨迹桥接，以及重开（**§11–§16**，接续 A 部分 §1–§10）。**A 部分** — 评价要求 — 在 [`core_07_a_system_alignment_certification_evaluation.md`](core_07_a_system_alignment_certification_evaluation.md)。
 >
-> - **宪法主责者（与 A 部分共同）：** 评议所监督的**系统对齐认证及相关记录**。在四元的**监督**腿下，SAC 是诸多审计过程中一项特别大型、高利害的；审计底线仍在 **Article XVI** 与第五章 [可审计性](definitions/transparency_and_audit.md#auditability)。
+> - **宪法主责者（与 A 部分共同）：** 评议所监督的**系统对齐认证及相关记录**。在四元的**监督**腿下，SAC 是诸多审计过程中一项特别大型、高利害的；审计底线仍在 **Article XVI** 与第五章 [可审计性](definitions/subcore_03.oversight_transparency_and_audit.md#auditability)。
 > - **评价输入：** [A 部分 §2](core_07_a_system_alignment_certification_evaluation.md#2-system-class-evaluation) 至 [§10](core_07_a_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation) 提供反映在认证记录上的评价输出。
 > - **反挪位规则：** B 部分不重述 A 部分的评价机制、第五章典范定义、第八章轨迹测量，或第九章轨迹效果。**§15** 明示轨迹桥接边界。B 部分也不把审计主责从 **Article XVI** / **Def.O1** / **CJS-3.3**–**CJS-3.5** 挪走。
 >
@@ -67,7 +67,7 @@
 该记录至少必须标明：
 
 - **系统身份、范围与状态：** 系统、版本、运营者或尽责管理者、范围、统管 [章程](../../core_03.000_definitions_home.md#continuity-band) 或等效已公布范围文书（或在不具实质性时经说明的缺席）、受影响共同体、依赖，以及审查状态 — 包括在存在章程时，认证范围是否与章程所陈述范围相符；
-- **整系统评价发现：** [§3](core_07_a_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) 下的实质性发现，包括在被牵涉时的系统性范围、可及性、隐私联合援引、退出、集会、时间一致性、治理、激励与可质疑性发现 — 以及，当系统性风险在 [§3.1](core_07_a_system_alignment_certification_evaluation.md#31-systemic-scope-and-risk-factors) 下属于范围时，[风险评价](../../core_05.040_band_continuity.md#risk-evaluation) 发现连同 [风险披露](definitions/transparency_and_audit.md#risk-disclosure) 姿态（受众或路由、时机、扣留与替代，以及未解决缺陷或条件），写在本记录上，而不是作为一份单独具名的风险披露记录；
+- **整系统评价发现：** [§3](core_07_a_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) 下的实质性发现，包括在被牵涉时的系统性范围、可及性、隐私联合援引、退出、集会、时间一致性、治理、激励与可质疑性发现 — 以及，当系统性风险在 [§3.1](core_07_a_system_alignment_certification_evaluation.md#31-systemic-scope-and-risk-factors) 下属于范围时，[风险评价](../../core_05.040_band_continuity.md#risk-evaluation) 发现连同 [风险披露](definitions/subcore_03.oversight_transparency_and_audit.md#risk-disclosure) 姿态（受众或路由、时机、扣留与替代，以及未解决缺陷或条件），写在本记录上，而不是作为一份单独具名的风险披露记录；
 - **系统分类记录：** [系统分类记录](../../core_05.040_band_continuity.md#system-classification-record-constitutional) — 或其在 CS-3 下的必要内容 — 按 [§2](core_07_a_system_alignment_certification_evaluation.md#2-system-class-evaluation) 所要求，包括：
   - 系统类指派；
   - 依赖类型；
@@ -76,8 +76,8 @@
 - **系统数据类型记录：** [系统数据类型记录](../../core_05.040_band_continuity.md#system-data-types-record-constitutional) — 或其在 CS-2 下的必要内容 — 按 [§4](core_07_a_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) 所要求，包括：
   - 实质范围内的数据类型，以及所依赖的处理、分离、生命周期与基础设施保证假定；
   - 最近一次定期数据类型再评价（日期或周期标识、按类与影响缩放的节奏，以及任何实质性再分型）在 **[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** 与 **[CS-2 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)** 下；
-  - 足以支撑 [可归因行动](../../z_subcore_definitions/accountability_and_redress.md#attributable-action-constitutional) 与 [归因完整性](../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity-constitutional) 的归因能力；以及
-  - 凡 **Type O** 基线适用之处，[公共监督基线披露](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) 如何覆盖认证范围（所依赖的章程字段、边界发现，以及任何覆盖缺口或条件）；
+  - 足以支撑 [可归因行动](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#attributable-action-constitutional) 与 [归因完整性](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#attribution-integrity-constitutional) 的归因能力；以及
+  - 凡 **Type O** 基线适用之处，[公共监督基线披露](definitions/subcore_03.oversight_transparency_and_audit.md#public-oversight-baseline-disclosure) 如何覆盖认证范围（所依赖的章程字段、边界发现，以及任何覆盖缺口或条件）；
 - **生态足迹评价：** 可归因环境负担、生命周期与依赖归因假定、披露姿态，以及 [§5](core_07_a_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation) 所要求的足迹组件发现；
 - **跨系统资源尽责管理评价：** 依赖系统图与资源流发现、[相称跨系统贡献](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) 充分性发现，以及在 **Article IV**（《资源分配、依赖与生态系统资金》）实质性触发适用时，[§6](core_07_a_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation) 所要求的跨系统公平组件发现；
 - **不歧视评价：** 负担与收益模式发现、受保护特征与代理歧视发现，以及在 **Article V-B**（《不歧视》）实质性触发适用时，[§7](core_07_a_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation) 所要求的实质公平组件发现；
@@ -158,18 +158,18 @@
 <details>
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
-- 上游：[§11](#11-certification-record)（*记录内容*）；[§2](core_07_a_system_alignment_certification_evaluation.md#2-system-class-evaluation)、[§4](core_07_a_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation)、[§5](core_07_a_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation)、[§6](core_07_a_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation)、[§7](core_07_a_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation)、[§8](core_07_a_system_alignment_certification_evaluation.md#55-accessibility-evaluation)、[§9](core_07_a_system_alignment_certification_evaluation.md#52-educational-capability-and-learning-system-integrity-evaluation) 与 [§10](core_07_a_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation)（*类、数据、足迹、跨系统支持、不歧视、可及性、教育能力与可信评价输入*）；监督测量族（*作为宪法测量的真理与认识完整性*）；及时性测量族（*及时解决与反拖延纪律*）；第二至四章（*负担、追溯、核验与证据保全*）；[宪法四元](core_00_preamble.md#constitutional-tetrad) — **监督**、**问责**、**参与**与**及时性**；[**Def.O1** *透明、可审计性与核验*](definitions/transparency_and_audit.md#transparency-auditability-and-verification-cluster)；[可质疑性](../../z_subcore_definitions/accountability_and_redress.md#contestability)。
+- 上游：[§11](#11-certification-record)（*记录内容*）；[§2](core_07_a_system_alignment_certification_evaluation.md#2-system-class-evaluation)、[§4](core_07_a_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation)、[§5](core_07_a_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation)、[§6](core_07_a_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation)、[§7](core_07_a_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation)、[§8](core_07_a_system_alignment_certification_evaluation.md#55-accessibility-evaluation)、[§9](core_07_a_system_alignment_certification_evaluation.md#52-educational-capability-and-learning-system-integrity-evaluation) 与 [§10](core_07_a_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation)（*类、数据、足迹、跨系统支持、不歧视、可及性、教育能力与可信评价输入*）；监督测量族（*作为宪法测量的真理与认识完整性*）；及时性测量族（*及时解决与反拖延纪律*）；第二至四章（*负担、追溯、核验与证据保全*）；[宪法四元](core_00_preamble.md#constitutional-tetrad) — **监督**、**问责**、**参与**与**及时性**；[**Def.O1** *透明、可审计性与核验*](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-auditability-and-verification-cluster)；[可质疑性](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability)。
 - 下游：[§14](#14-supervisory-sequence-and-contestability-chain)（*监督顺序与可质疑性链*）；[§15](#15-relationship-to-standing)（*经核实输入门*）；[第十一章 §2.3](core_11_forum.md#23-forum-records-standing-records-and-contests)（*评议所案件记录、轨迹记录质疑*）；[第十一章 §5](core_11_forum.md#5-escalation-and-certification)（*升级与认证细节*）。
-- 一并阅读：[Article XVI：审计、透明与独立核验](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)；[Article XIII-B：质疑、审查与救济权](core_06_rights_part_c.md)；[证据保全](definitions/transparency_and_audit.md#evidence-preservation)；[corpus_systems.md](../../corpus_systems.md)，**CS-2 — Information types and handling** 与 **CS-3 — System classification and handling**；**CJS-3.4**（*分层透明与审计通路条款*）。
+- 一并阅读：[Article XVI：审计、透明与独立核验](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)；[Article XIII-B：质疑、审查与救济权](core_06_rights_part_c.md)；[证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation)；[corpus_systems.md](../../corpus_systems.md)，**CS-2 — Information types and handling** 与 **CS-3 — System classification and handling**；**CJS-3.4**（*分层透明与审计通路条款*）。
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 遵从</span></strong></summary>
 
-- [透明](definitions/transparency_and_audit.md#transparency) · [O](definitions/transparency_and_audit.md#transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [可审计性](definitions/transparency_and_audit.md#auditability) · [O](definitions/transparency_and_audit.md#auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [可质疑性](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [O](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [M](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#contestability-c)
+- [透明](definitions/subcore_03.oversight_transparency_and_audit.md#transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [可审计性](definitions/subcore_03.oversight_transparency_and_audit.md#auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [可质疑性](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability) · [O](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability) · [M](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -177,7 +177,7 @@
 
 *用直白的话说：认证记录只有在感知者能够读到它、核验它，并在它出错时加以反驳时才起作用。本节把这三项要求 — 透明、可审计性与可质疑性 — 直接放在记录本身上，而不是当作抽象理想。在**监督**四元腿下，监督要求审计；系统对齐认证是一项特别大型的审计过程，必须在此满足那些底线 — 它不拥有、也不取代 **Article XVI** 或并列审计模式。*
 
-本节把 [透明](definitions/transparency_and_audit.md#transparency)、[可审计性](definitions/transparency_and_audit.md#auditability) 与 [可质疑性](../../z_subcore_definitions/accountability_and_redress.md#contestability) 适用于系统对齐认证记录。典范用语家园与主责边界在 [序言 — 宪法主责登记](core_00_preamble.md#4-principles-definitions-and-rights) 与 [权威栈与内部层级](definitions/corpus_and_authority.md#owner-non-relocation) 下。在 [宪法四元](core_00_preamble.md#constitutional-tetrad) 下：
+本节把 [透明](definitions/subcore_03.oversight_transparency_and_audit.md#transparency)、[可审计性](definitions/subcore_03.oversight_transparency_and_audit.md#auditability) 与 [可质疑性](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability) 适用于系统对齐认证记录。典范用语家园与主责边界在 [序言 — 宪法主责登记](core_00_preamble.md#4-principles-definitions-and-rights) 与 [权威栈与内部层级](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) 下。在 [宪法四元](core_00_preamble.md#constitutional-tetrad) 下：
 
 - **透明**与**可审计性**实施**监督**；
 - **可质疑性**实施**问责**，并在质疑路径中保全**参与**；
@@ -193,13 +193,13 @@
   - 条件；
   - 结果；以及
   - 依赖限度；
-- 仅在与 [认识完整性](definitions/truth_and_publication.md#epistemic-integrity) 及第一章披露约束相一致时，才允许以安全与安保为由的限度；
+- 仅在与 [认识完整性](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity) 及第一章披露约束相一致时，才允许以安全与安保为由的限度；
 - 不得用篇幅、格式或技术晦涩顶替与决定相关的清晰度；
-- 在线公布基线、对 [公共监督基线披露](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) 的付费墙禁止，以及最大可行的公共替代纪律，由 [透明](definitions/transparency_and_audit.md#transparency) 与 [公共监督基线披露](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) 统管，并作为 **[corpus_systems.md](../../corpus_systems.md), CS-2 — Information types and handling** 下的 **Type O** 数据实施，与 **CJS-3.4**（*分层透明与审计通路条款*）一并阅读。
+- 在线公布基线、对 [公共监督基线披露](definitions/subcore_03.oversight_transparency_and_audit.md#public-oversight-baseline-disclosure) 的付费墙禁止，以及最大可行的公共替代纪律，由 [透明](definitions/subcore_03.oversight_transparency_and_audit.md#transparency) 与 [公共监督基线披露](definitions/subcore_03.oversight_transparency_and_audit.md#public-oversight-baseline-disclosure) 统管，并作为 **[corpus_systems.md](../../corpus_systems.md), CS-2 — Information types and handling** 下的 **Type O** 数据实施，与 **CJS-3.4**（*分层透明与审计通路条款*）一并阅读。
 
 **可审计性** — 感知者必须能够重建并核对该记录：
 
-- 认证记录必须在第二至四章与 [证据保全](definitions/transparency_and_audit.md#evidence-preservation) 下可归因、可重建，并可由独立方审查；
+- 认证记录必须在第二至四章与 [证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation) 下可归因、可重建，并可由独立方审查；
 - 它必须标明：
   - 谁签发、采纳、移送、认证、[中止](../../core_05.035_band_accountability.md#stay) 或审查了每一实质性组件；
   - 实质依赖了哪些证据；
@@ -313,7 +313,7 @@
 - **撤回**；
 - **不承认**。
 
-本节陈述认证记录的宪法**监督顺序**与**可质疑性链**。评议所过程细节仍属**评议所与管辖**主责层（[第十一章](core_11_forum.md#chapter-eleven-forums-and-jurisdiction)）；操作性细节按 [序言 — 宪法主责登记](core_00_preamble.md#4-principles-definitions-and-rights) 与 [权威栈与内部层级](definitions/corpus_and_authority.md#owner-non-relocation) 路由到 [corpus_systems.md](../../corpus_systems.md)。在 [宪法四元](core_00_preamble.md#constitutional-tetrad) 下：
+本节陈述认证记录的宪法**监督顺序**与**可质疑性链**。评议所过程细节仍属**评议所与管辖**主责层（[第十一章](core_11_forum.md#chapter-eleven-forums-and-jurisdiction)）；操作性细节按 [序言 — 宪法主责登记](core_00_preamble.md#4-principles-definitions-and-rights) 与 [权威栈与内部层级](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) 路由到 [corpus_systems.md](../../corpus_systems.md)。在 [宪法四元](core_00_preamble.md#constitutional-tetrad) 下：
 
 - 监督顺序跨评议所族系实施**监督**与**问责**；
 - 可质疑性链实施**参与**与**及时性**，使受影响感知者能在对设门生存必需、教育或安全的系统形成不可逆依赖之前质疑认证。
@@ -352,7 +352,7 @@
 <a id="142-contestability-paths"></a>
 **可质疑性路径。** 一份系统认证记录必须点名这些质疑路径。它们为认证记录实施争议顺序。它们不是一个评议所族系，也不取代第十一章路由。
 
-- **已公布记录质疑路径** — 关于认证记录的普通争议的通常第一步。记录点名 [受影响方的系统参与](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) 质疑席位：
+- **已公布记录质疑路径** — 关于认证记录的普通争议的通常第一步。记录点名 [受影响方的系统参与](../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-status-and-weight-cluster) 质疑席位：
   - 谁接收质疑；
   - 如何提交；以及
   - **Article XXV-C**（《及时解决与反拖延底线》）下的时钟自收讫起算。
@@ -447,7 +447,7 @@
 **边界** — 认证不是轨迹：
 
 - 认证记录**不**适用轨迹效果；
-- 本章仅主责**系统对齐认证及相关记录** — 见 [序言 — 宪法主责登记](core_00_preamble.md#4-principles-definitions-and-rights)，与 [权威栈与内部层级](definitions/corpus_and_authority.md#authority-stack) 一并阅读；
+- 本章仅主责**系统对齐认证及相关记录** — 见 [序言 — 宪法主责登记](core_00_preamble.md#4-principles-definitions-and-rights)，与 [权威栈与内部层级](definitions/subcore_03.integrative_corpus_and_authority.md#authority-stack) 一并阅读；
 - [第八章](../../core_10_standing_assessment.md#chapter-ten-compliance-violation-and-standing-model) 主责轨迹记录与轴纯测量；
 - [第九章](../../core_11_standing_integration.md#chapter-eleven-standing-effects-and-integration) 主责轨迹整合与效果；
 - 本章仅可通过上方的门提供经核实输入；

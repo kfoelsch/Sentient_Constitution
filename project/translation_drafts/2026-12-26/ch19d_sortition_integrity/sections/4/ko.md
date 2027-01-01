@@ -41,6 +41,6 @@
     - 포획. 또는
     - 절차 왜곡.
 
-**헌법 숙의 청년석:** 헌법 개정안이나 [기초 헌법 선택](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)을 숙의하도록 추첨된 기구는 헌법 변경이 청년을 가장 오래 구속하므로 최소 한 [청년석](definitions/development_family_care.md#defp34-youth-seat)을 유지한다. 나머지 추첨과 같은 공표 규칙에 따라 적격 감각 주체 중 별도로 추첨해 채운다.
+**헌법 숙의 청년석:** 헌법 개정안이나 [기초 헌법 선택](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)을 숙의하도록 추첨된 기구는 헌법 변경이 청년을 가장 오래 구속하므로 최소 한 [청년석](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat)을 유지한다. 나머지 추첨과 같은 공표 규칙에 따라 적격 감각 주체 중 별도로 추첨해 채운다.
 
 <a id="5-operational-safeguards"></a>

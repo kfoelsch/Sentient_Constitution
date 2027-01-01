@@ -17,10 +17,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [誠実性](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [真実（憲法上の制約）](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [プライバシー（情報）](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [認識上の完全性](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [誠実性](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [真実（憲法上の制約）](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [プライバシー（情報）](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [認識上の完全性](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -31,12 +31,12 @@
 本条は、誠実に公開する自由とその限界を定めます。
 
 - **公開の自由（誠実性）：** 感覚ある存在は、合理的に真実だと信じる情報を公開し、伝達できます。
-  - 公開は[第3章](definitions/truth_and_publication.md#defa-i4-good-faith)の*誠実性*を満たさなければなりません。
+  - 公開は[第3章](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)の*誠実性*を満たさなければなりません。
   - 本人と識別できる**肖像**（声、および本人に信頼できる形で帰属させた合成描写を含む）は、引き続き**第IX-A条**（*肖像および評判に対する自己所有権*）の原則と、同条の**事実報道**の例外に従います。
   - この自由の行使では、確実性の程度、限界、文脈を正確に表現するなど、認識上の完全性を保たなければなりません。
   - [第23章](core_22.000_incorporation.md)を通じて組み込まれた、採択済み実施文書の透明性および完全性に関する期待にも沿う必要があります。
   - 感覚ある存在は、推論された内的状態を事実として示さずに、観察、証拠、誠実な解釈を共有できます。
-- **制限（複合）：** この自由の範囲外の出版は次の制約を受ける [出版と重大な影響を伴う通信](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · 真実と認識上の完全性).
+- **制限（複合）：** この自由の範囲外の出版は次の制約を受ける [出版と重大な影響を伴う通信](definitions/subcore_03.oversight_truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · 真実と認識上の完全性).
   - 真実性および無謀さ
   - 保護対象データおよび内的状態の限界
   - 肖像インターフェース

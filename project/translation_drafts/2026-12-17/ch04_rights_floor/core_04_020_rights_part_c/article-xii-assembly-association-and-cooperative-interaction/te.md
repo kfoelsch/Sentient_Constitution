@@ -14,7 +14,7 @@
 - సంస్థలు, వ్యాపారాలను ఏర్పాటు చేసి నడిపే హక్కు, దాన్ని పరిమితం చేయగల అనుమతులు, నిరీక్షణలు, లైసెన్సులు XIII లో ఉన్నాయి.
 - సహకార విధానాలు VI నుండి X వరకు హద్దులను గౌరవిస్తాయి.
 - VII-E స్వీయ యాజమాన్యానికి సంబంధించిన అంశంగా పెద్దల సమ్మతితో వాణిజ్య లైంగిక సేవలు, లైంగిక దోపిడీని చర్చిస్తుంది.
-- [రాజ్యాంగ సముదాయం](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [బలవంతపు విధింపు నిషేధం (సహకార పరస్పర చర్య)](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [పునరుద్ధరణాత్మక న్యాయం](definitions/accountability_and_redress.md#defa-s122-restorative-justice)
+- [రాజ్యాంగ సముదాయం](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [బలవంతపు విధింపు నిషేధం (సహకార పరస్పర చర్య)](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [పునరుద్ధరణాత్మక న్యాయం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice)
 </details>
 
 <details>
@@ -27,9 +27,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [రాజ్యాంగ సముదాయం](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [O](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [M](definitions/community_and_fairness.md#constitutional-community-a) · [A](definitions/community_and_fairness.md#constitutional-community-a) · [C](definitions/community_and_fairness.md#constitutional-community-c)
-- [బలవంతపు విధింపు నిషేధం (సహకార పరస్పర చర్య)](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [O](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [M](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [A](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [C](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-c)
-- [పునరుద్ధరణాత్మక న్యాయం](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
+- [రాజ్యాంగ సముదాయం](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [M](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-c)
+- [బలవంతపు విధింపు నిషేధం (సహకార పరస్పర చర్య)](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [M](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-c)
+- [పునరుద్ధరణాత్మక న్యాయం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-c)
 </details>
 
 <br>

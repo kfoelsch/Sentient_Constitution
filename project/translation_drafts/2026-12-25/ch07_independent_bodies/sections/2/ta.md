@@ -15,8 +15,8 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பு நான்கிணை](core_00.000_preamble.md#constitutional-tetrad) — இவ்வத்தியாயம் கையாளும் கூறுகள்:
-    - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): சுயாதீன அமைப்பின் அதிகாரிகளும் பதவிப் பயன்பாட்டுக்கு பொறுப்பேற்கிறார்கள்;
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): அழுத்தமற்ற அமைப்புகள் அதிகாரமுள்ளவர்களைச் சரிபார்க்கலாம்;
+    - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): சுயாதீன அமைப்பின் அதிகாரிகளும் பதவிப் பயன்பாட்டுக்கு பொறுப்பேற்கிறார்கள்;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): அழுத்தமற்ற அமைப்புகள் அதிகாரமுள்ளவர்களைச் சரிபார்க்கலாம்;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims) — இவ்வத்தியாயம் உதவும் இரு நோக்கங்கள்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): உயிர்களுக்கு நம்பத்தகுந்த நேர்மையான முடிவுகளும் உறுதியான பணமும் கிடைக்கும்;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): அதிகாரம் மாறினாலும் சுதந்திரம் பொதுப் பணிகளைத் தொடரச் செய்கிறது;

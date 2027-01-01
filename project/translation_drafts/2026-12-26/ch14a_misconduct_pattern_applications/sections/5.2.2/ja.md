@@ -14,17 +14,17 @@
   - 本憲法上、規則、行為、変更が有効か。
   - 審査、公表、監督などの憲法手続が実際にどう機能するか。
 - **最低基準と異議：**
-  - **第4章**の権利最低基準または他の[憲法上の制約](definitions/corpus_and_authority.md#defi12-constitutional-constraint)。
-  - [異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability)。
+  - **第4章**の権利最低基準または他の[憲法上の制約](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint)。
+  - [異議申立て可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)。
 - **救済、記録、武力：**
-  - 救済へのアクセス（[救済制度](definitions/accountability_and_redress.md#remedy-system)）。
-  - [記録完全性](definitions/accountability_and_redress.md#defa-s118-record-integrity)または[証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)。あるいは
-  - 憲法上の権威を狙う[武力行使](definitions/force_and_coercion.md#defa45-use-of-force)または[強制と操作](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)。
+  - 救済へのアクセス（[救済制度](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system)）。
+  - [記録完全性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity)または[証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)。あるいは
+  - 憲法上の権威を狙う[武力行使](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force)または[強制と操作](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation)。
 
 その場合、次のすべてを適用する。
 
 - 案件を反憲法的不正行為の審査に送る。
-- [証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)の義務が適用される。
+- [証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)の義務が適用される。
 - 保護された通報の保障が適用される。
 - 継続する害を防ぐため必要な場合、暫定的な封じ込めを行う。
 

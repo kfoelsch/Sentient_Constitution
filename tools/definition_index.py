@@ -48,11 +48,11 @@ CLUSTER_HEADING_RE = re.compile(
     r"^##\s+(CJS-3\.(?:110|115|120|125|130|135)\s+§\d+)\s+(.+)$"
 )
 CH5_LINK_RE = re.compile(
-    rf"(?:(?:{re.escape(DEFINITIONS_DIR)}/[a-z_]+|core_05[a-z_\-]+)\.md|Chapter Three|chapter five)",
+    rf"(?:(?:{re.escape(DEFINITIONS_DIR)}/[a-z0-9_.]+|core_05[a-z_\-]+)\.md|Chapter Three|chapter five)",
     re.I,
 )
 CH5_TERM_LINK_RE = re.compile(
-    rf"\[([^\]]+)\]\((?:\.\./)?((?:{re.escape(DEFINITIONS_DIR)}/[a-z_]+|core_05[a-z_\-]+)\.md)(?:#[^)]*)?\)"
+    rf"\[([^\]]+)\]\((?:\.\./)?((?:{re.escape(DEFINITIONS_DIR)}/[a-z0-9_.]+|core_05[a-z_\-]+)\.md)(?:#[^)]*)?\)"
 )
 DEF_CLUSTER_RE = re.compile(r"\bDef\.([OPACI]\d+)\b")
 PRINCIPLE_HEADING_RE = re.compile(r"^(#{3,4})\s+(\d+(?:\.\d+)*)(?:\.)?\s+(.+)$")
@@ -445,15 +445,15 @@ def ch5_term_lookup(entries: list[Ch5Entry]) -> dict[str, Ch5Entry]:
 # Tetrad leg heads live in apex files as letter-form O/M/A/C without #### titles,
 # so collect_ch5_entries does not index them. Surface them for creep / anti-redefinition checks.
 TETRAD_APEX_HEADS: tuple[tuple[str, str, str], ...] = (
-    ("Participation", f"{DEFINITIONS_DIR}/apex_participation_leg.md", "#participation-constitutional"),
-    ("Oversight", f"{DEFINITIONS_DIR}/apex_oversight_leg.md", "#oversight-constitutional"),
-    ("Accountability", f"{DEFINITIONS_DIR}/apex_accountability_leg.md", "#accountability"),
-    ("Timeliness", f"{DEFINITIONS_DIR}/apex_timeliness_leg.md", "#timeliness-constitutional"),
+    ("Participation", f"{DEFINITIONS_DIR}/subcore_03.apex_participation_leg.md", "#participation-constitutional"),
+    ("Oversight", f"{DEFINITIONS_DIR}/subcore_03.apex_oversight_leg.md", "#oversight-constitutional"),
+    ("Accountability", f"{DEFINITIONS_DIR}/subcore_03.apex_accountability_leg.md", "#accountability"),
+    ("Timeliness", f"{DEFINITIONS_DIR}/subcore_03.apex_timeliness_leg.md", "#timeliness-constitutional"),
 )
 AIM_APEX_HEADS: tuple[tuple[str, str, str], ...] = (
-    ("Flourishing", f"{DEFINITIONS_DIR}/apex_flourishing_aim.md", "#flourishing-constitutional"),
-    ("Continuity", f"{DEFINITIONS_DIR}/apex_continuity_aim.md", "#continuity-aim-constitutional"),
-    ("Continuity (Constitutional Aim)", f"{DEFINITIONS_DIR}/apex_continuity_aim.md", "#continuity-aim-constitutional"),
+    ("Flourishing", f"{DEFINITIONS_DIR}/subcore_03.apex_flourishing_aim.md", "#flourishing-constitutional"),
+    ("Continuity", f"{DEFINITIONS_DIR}/subcore_03.apex_continuity_aim.md", "#continuity-aim-constitutional"),
+    ("Continuity (Constitutional Aim)", f"{DEFINITIONS_DIR}/subcore_03.apex_continuity_aim.md", "#continuity-aim-constitutional"),
 )
 
 

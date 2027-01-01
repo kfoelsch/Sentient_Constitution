@@ -25,9 +25,9 @@ Le titulaire d’un rôle décide de l’usage du pouvoir. Si critères, voies d
 
 - Préambule :
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) : éléments portés par ce fichier :
-    - [Accountability](definitions/apex_accountability_leg.md#accountability) : les titulaires peuvent être révoqués par une voie publiée avec procédure régulière,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight) : aucun bloc ne contrôle un organisme d’interprétation sur des cycles consécutifs,
-    - [Participation](definitions/apex_participation_leg.md#participation) : chacun peut voir les exigences du rôle et s’il les satisfait,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability) : les titulaires peuvent être révoqués par une voie publiée avec procédure régulière,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight) : aucun bloc ne contrôle un organisme d’interprétation sur des cycles consécutifs,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : chacun peut voir les exigences du rôle et s’il les satisfait,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) : les deux objectifs :
     - [Flourishing](core_00.000_preamble.md#flourishing) : les rôles sont attribués au mérite publié, sans patronage,
     - [Continuity](core_00.000_preamble.md#continuity) : succession et rotation maintiennent les institutions actives et libres de captation,

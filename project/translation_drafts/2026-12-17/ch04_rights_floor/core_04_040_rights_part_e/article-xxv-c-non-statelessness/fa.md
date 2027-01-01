@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
 
-- [منع بی‌تابعیتی](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [منع بی‌تابعیتی](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 </details>
 <br>
 
@@ -35,10 +35,10 @@
 - **تضمین:** هیچ موجود حساسی نباید بدون نظامی بماند که:
   - حداقل حقوق او را به رسمیت بشناسد؛
   - طبق **ماده XXVIII** (*وضعیت و مشارکت*) درباره وضعیت او دادرسی کند؛ و
-  - مسیرهای [جبران و اصلاح](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) فراهم سازد.
+  - مسیرهای [جبران و اصلاح](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) فراهم سازد.
 
-  هر کارکرد باید واقعی باشد، نه صرفاً صوری: موجود حساس بتواند از راه مرجعی که حرفش را می‌شنود به آن دسترسی یابد. این یک **حداقل شناساییِ مانع نبود کامل نظام** است و طبق [عدم محروم‌سازی موجودات حساس](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) اعمال می‌شود.
-- **شناسایی نه میزبانی است و نه شهروندی:** شناسایی یعنی یک نظام پاسخ‌گوی سه کارکرد بالاست. این امر به‌تنهایی حق اقامت در آن نظام، میزبانی‌شدن از سوی آن یا برخورداری کامل از حق مشارکت سیاسی سرزمینی را نمی‌دهد؛ مطابق تعریف فصل سوم درباره [شناسایی در برابر میزبانی](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting). **ماده XXV-E** (*موجودات حساس شناسایی‌شده و مشارکت غیرسرزمینی*) تضمین شناسایی برای مشارکت و همکاری مستقل از جغرافیا را مشخص می‌کند.
+  هر کارکرد باید واقعی باشد، نه صرفاً صوری: موجود حساس بتواند از راه مرجعی که حرفش را می‌شنود به آن دسترسی یابد. این یک **حداقل شناساییِ مانع نبود کامل نظام** است و طبق [عدم محروم‌سازی موجودات حساس](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) اعمال می‌شود.
+- **شناسایی نه میزبانی است و نه شهروندی:** شناسایی یعنی یک نظام پاسخ‌گوی سه کارکرد بالاست. این امر به‌تنهایی حق اقامت در آن نظام، میزبانی‌شدن از سوی آن یا برخورداری کامل از حق مشارکت سیاسی سرزمینی را نمی‌دهد؛ مطابق تعریف فصل سوم درباره [شناسایی در برابر میزبانی](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting). **ماده XXV-E** (*موجودات حساس شناسایی‌شده و مشارکت غیرسرزمینی*) تضمین شناسایی برای مشارکت و همکاری مستقل از جغرافیا را مشخص می‌کند.
 
 **آنچه دربرنمی‌گیرد:**
 

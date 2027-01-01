@@ -34,8 +34,8 @@
   - [அத்தியாயம் பத்தொன்பது](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) கூட்டு மாற்றத்திற்கான சட்டப்பூர்வச் சூழல்.
 - துணைப்பிரிவுகள்: [§§ 3–12](#3-amendment-procedure-requirements) திருத்த நடைமுறை, நடைமுறை மற்றும் காவல் செல்லுபடிச் சோதனைகள் (2–4), உறுதிப்படுத்தல்.
 - பிந்தைய மேற்கோள்கள்:
-  - ஏற்பு ஆவணங்களும் பதிப்புக் காவலும் மூன்றாம் அத்தியாயத்தின் வரையறையுடன் தொடர்புடையவை [*உரைத் தொகுப்பு*](definitions/corpus_and_authority.md#defi13-corpus).
-  - இது [உரைத் தொகுப்பும் அதிகார அடுக்கும்](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) தொடர்புடைய அதிகாரக் குழுவை (Def.I1) வரையறுக்கிறது.
+  - ஏற்பு ஆவணங்களும் பதிப்புக் காவலும் மூன்றாம் அத்தியாயத்தின் வரையறையுடன் தொடர்புடையவை [*உரைத் தொகுப்பு*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
+  - இது [உரைத் தொகுப்பும் அதிகார அடுக்கும்](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) தொடர்புடைய அதிகாரக் குழுவை (Def.I1) வரையறுக்கிறது.
   - செல்லாமைக்கான சீரமைப்பு உரிய செயலாக்க அடுக்குகளுடன் தொடர்புடையது.
 - இவற்றுடன் படிக்கவும்: [துணைப்பகுதிகள் 3-A முதல் 3-C வரை](subcore_03.010_definition_structure.md) நடைமுறைச் சோதனை 2 மற்றும் பிரிவு 3 இல் வெளியீடு, பொறுப்பு, தடமறிதல் தேவைகள்.
 </details>

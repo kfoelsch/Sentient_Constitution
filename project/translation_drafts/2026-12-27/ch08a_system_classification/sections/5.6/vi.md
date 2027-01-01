@@ -8,7 +8,7 @@
 <a id="56-class-p-ordinary-community-activity"></a>
 #### 5.6 Hoạt động cộng đồng thông thường Lớp P
 
-Nhóm cộng đồng thông thường vẫn thuộc Lớp P miễn hoạt động dưới mọi ngưỡng của [Tính trọng yếu theo lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Điều này đúng dù có nhiều thành viên, họp thường xuyên và rất quan trọng với người được giúp. Ví dụ, nhóm may chăn tặng người tị nạn mới đến thuộc Lớp P.
+Nhóm cộng đồng thông thường vẫn thuộc Lớp P miễn hoạt động dưới mọi ngưỡng của [Tính trọng yếu theo lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Điều này đúng dù có nhiều thành viên, họp thường xuyên và rất quan trọng với người được giúp. Ví dụ, nhóm may chăn tặng người tị nạn mới đến thuộc Lớp P.
 
 **Quy mô là lý do kiểm tra, chưa phải đáp án.** Nhiều thành viên hay họp thường xuyên là lý do kiểm tra xem nhóm đã vượt một ngưỡng chưa. Tự nó không bao giờ quyết định lớp hệ thống.
 

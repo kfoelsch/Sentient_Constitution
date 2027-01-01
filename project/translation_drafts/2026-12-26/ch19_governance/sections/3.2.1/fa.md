@@ -10,7 +10,7 @@
 
 بررسی‌های حداقل نهاد دموکراتیک در [§3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession](#323-contested-selection-opposition-protection-and-peaceful-succession) هر اختیاردهی و هر طراحی را در بر می‌گیرد:
 
-- این بررسی‌ها بر [**Foundational Constitutional Choice**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (فصل سوم (تعریف‌های بنیادین)) و هر اقدام اختیاردهی دیگر در دامنه سازوکار اعمال می‌شوند.
+- این بررسی‌ها بر [**Foundational Constitutional Choice**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (فصل سوم (تعریف‌های بنیادین)) و هر اقدام اختیاردهی دیگر در دامنه سازوکار اعمال می‌شوند.
 - حداقل‌ها **نسبت به سازوکار بی‌طرف** هستند، یک نوع حکومت را الزام نمی‌کنند و در طرح‌های نمایندگی، قرعه، تصویب فدرال، **پیمان، توافق یا منشور قانون اساسی** و ترکیبی اعمال می‌شوند.
 - مخالفت یا اعتراض مسالمت‌آمیز به صاحبان قدرت که **ماده XII-A** (*گردهمایی، مخالفت و اعتراض مسالمت‌آمیز*) ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) حفاظت می‌کند نباید مشارکت کسی در حکمرانی را از او بگیرد. نباید:
     - حق رأی حکمرانی، نامزدی، تصدی منصب، خدمت در مرجع یا شرکت در فراخوان را کاهش دهد؛ یا

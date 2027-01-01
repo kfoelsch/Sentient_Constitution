@@ -18,10 +18,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [자기결정](definitions/agency_consent_expression.md#defp44-self-determination) · [O](definitions/agency_consent_expression.md#defp44-self-determination) · [M](definitions/agency_consent_expression.md#self-determination-constitutional-a) · [A](definitions/agency_consent_expression.md#self-determination-constitutional-a) · [C](definitions/agency_consent_expression.md#self-determination-constitutional-c)
-- [감시 경계](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [O](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [M](definitions/privacy_and_information.md#surveillance-boundary-a) · [A](definitions/privacy_and_information.md#surveillance-boundary-a) · [C](definitions/privacy_and_information.md#surveillance-boundary-c)
-- [의미 있는 행위 능력](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
-- [강압과 조작](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [자기결정](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) · [M](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-c)
+- [감시 경계](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) · [M](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-c)
+- [의미 있는 행위 능력](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
+- [강압과 조작](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
 
 </details>
 
@@ -32,8 +32,8 @@
 이 조항은 행위 능력의 자유, 조작으로부터의 자유, 집중의 자유를 정한다:
 
 - **행위 능력의 자유:** 감지자는 실질적으로 관련된 조건을 정확하고 현실에 맞게 이해하도록 지원받으며 자신과 자신의 미래에 관한 충분한 정보를 바탕으로 결정하고 거부할 권리가 있다.
-- **[강압과 조작으로부터의 자유](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation):** 감응자는 제3장에서 정의한 강압과 조작으로부터 자유로울 권리가 있다. 여기에는 약탈적 행위, 착취적 설계, 의식적 선택을 우회하거나 무효화하거나 취약성을 악용하려는 시도가 포함된다.
-  - 위협 또는 감응자의 [의존성](definitions/efficiency_capacity_dependency.md#defc-s32-dependency)에 대한 부당한 착취.
+- **[강압과 조작으로부터의 자유](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation):** 감응자는 제3장에서 정의한 강압과 조작으로부터 자유로울 권리가 있다. 여기에는 약탈적 행위, 착취적 설계, 의식적 선택을 우회하거나 무효화하거나 취약성을 악용하려는 시도가 포함된다.
+  - 위협 또는 감응자의 [의존성](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency)에 대한 부당한 착취.
   - 지속적인 감시;
   - 자신에게 실질적으로 영향을 주는 시스템의 의사결정에서 정당화되지 않은 배제 — **제X-C조** (*이해관계자 역할 및 참여 권리*)와 **제3장** (*이해관계자*; *이해관계자 가중치*)에 맞지 않는 배제 포함;
   - 의식적 선택을 우회하고 숙고를 왜곡하거나 취약성을 이용하려는 “넛지” 또는 알고리즘 조작;

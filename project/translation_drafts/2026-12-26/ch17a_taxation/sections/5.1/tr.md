@@ -19,7 +19,7 @@ Hiçbir meclis, yürütme veya gelir ofisi şunları yapamaz:
 - **Korunanı zedelemek:**
   - **Yaşamı vergilemek:** duyarlı varlığı [Madde III-A](core_04.000_rights_part_a.md#article-iii-a-survival) tabanının altına düşürecek biçimde vergi koymak veya toplamak (*Yaşam*).
   - **Hakkı vergilemek:** oy verme, adaylık, dilekçe, ibadet, konuşma, barışçıl toplanma veya foruma başvuruyu vergilemek ya da vergi ödemeye bağlamak.
-  - **Kimliğe göre vergi:** [Madde VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Ayrımcılık yasağı*) kapsamında korunan, [Alt tabaka sınıfı](definitions/sentience_and_personhood.md#substrate-class) dahil bir özelliğe, görüşe veya siyasi bağlılığa göre vergi, oran veya avantaj koymak.
+  - **Kimliğe göre vergi:** [Madde VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Ayrımcılık yasağı*) kapsamında korunan, [Alt tabaka sınıfı](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class) dahil bir özelliğe, görüşe veya siyasi bağlılığa göre vergi, oran veya avantaj koymak.
   - **Yüzde yüzü aşan uçurum:** vergileri ve yardım kesintilerini, bir birim fazla kazananı daha kötü duruma sokacak biçimde tasarlamak.
 - **Sistemi gizlemek veya eğmek:**
   - **Gizli vergi ve anlaşmalar:**

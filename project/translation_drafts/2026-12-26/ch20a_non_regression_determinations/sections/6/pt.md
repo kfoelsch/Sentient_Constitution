@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreio</span></strong></summary>
 
 - A montante: [Capítulo Vinte §3 Piso de Não Regressão](core_19.000_non_regression.md#3-non-regression-floor).
-- Ler com: [Escrutínio Elevado](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny).
+- Ler com: [Escrutínio Elevado](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny).
 
 </details>
 
@@ -23,11 +23,11 @@ Uma mudança que estreita uma proteção do Capítulo Quatro não é enfraquecim
 
 - **Erro e revisão:**
   - **Erro demonstrado:** a proteção escrita frustra sua finalidade, prejudicando a classe protegida ou conflitando com outro Piso de Direitos no mesmo caso. O erro é mostrado por efeitos registrados, não apenas por argumentos;
-  - **Revisão independente:** revisores independentes dos proponentes examinaram o erro sob [Escrutínio Elevado](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny);
+  - **Revisão independente:** revisores independentes dos proponentes examinaram o erro sob [Escrutínio Elevado](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny);
 - **Limites da mudança:**
   - **Mudança mínima:** nenhuma mudança mais estreita removeria o erro;
   - **Núcleo mantido:** a mudança mantém o núcleo da proteção, não leva classe alguma abaixo do mínimo e não remove a proteção nem inverte sua direção; e
-  - **Minoria não prejudicada:** a mudança passa a regra de compensações do §3 (*Compensações entre Classes*), sem piorar a situação da [Minoria](definitions/community_and_fairness.md#defp-i7-minority).
+  - **Minoria não prejudicada:** a mudança passa a regra de compensações do §3 (*Compensações entre Classes*), sem piorar a situação da [Minoria](definitions/subcore_03.participation_community_and_fairness.md#defp-i7-minority).
 
 Uma mudança não reconhecida como correção é julgada como qualquer outra. O rótulo de correção dado pelo proponente é insumo, não a decisão.
 

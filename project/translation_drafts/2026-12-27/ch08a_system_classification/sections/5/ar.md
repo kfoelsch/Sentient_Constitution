@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*الاستمرارية: مصطلحات التراجع التدريجي ونزاهة أنماط الإخفاق*)،
       - **CJS-3.130 §21** (*الاستمرارية: مصطلحات المتانة أمام الخصومة ومقاومة سوء الاستخدام*).
   - [CS-19.305 §11 حوكمة المخاطر المتكاملة (الفئة A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab)؛ **CJS-3.125 §15** (*صدق سجل التصنيف الجوهري*).
-  - [المخاطر الوجودية](definitions/safety_resilience_emergency.md#defc-s63-existential-risk)؛ [الإخفاق المتسلسل](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure)؛ [§4 معنى «نظامي» المحلي](#cs-local-systemic-classification-language).
+  - [المخاطر الوجودية](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk)؛ [الإخفاق المتسلسل](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure)؛ [§4 معنى «نظامي» المحلي](#cs-local-systemic-classification-language).
 
 </details>
 

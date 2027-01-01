@@ -10,11 +10,11 @@
 
 *Basitçe söylemek gerekirse bu sistem hayatta kalma açısından önemli sürede arızalanır ve gerçek bir ikamesi yoksa hissedebilir varlıklar hayatta kalma koşullarını yitirir. Onu azami ve pazarlık konusu olmayan görevlerle temel altyapı olarak ele alın. Tek başına varoluşsal bir felakete yol açabilecek veya ona karşı son engel olan sistem için de aynısı geçerlidir.*
 
-A Sınıfı sistemler genellikle toplumsal, çevresel veya gezegensel ölçekte etkilere ve uygulanabilir sınırlama olmadan yayılan, [Zincirleme Arıza](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) dahil arızalara sahiptir. Hiç kimse ona dayanmasa bile yıllık risk altındaki LEQU değeri A bandına ulaşan çok büyük bir üretici gibi bir sistem yalnızca riski nedeniyle A Sınıfı olabilir.
+A Sınıfı sistemler genellikle toplumsal, çevresel veya gezegensel ölçekte etkilere ve uygulanabilir sınırlama olmadan yayılan, [Zincirleme Arıza](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) dahil arızalara sahiptir. Hiç kimse ona dayanmasa bile yıllık risk altındaki LEQU değeri A bandına ulaşan çok büyük bir üretici gibi bir sistem yalnızca riski nedeniyle A Sınıfı olabilir.
 
 **A Sınıfı — eşik** (tek yol yeterlidir)
 - **Risk yolu:** yıllık risk altındaki LEQU, [§4.1 Risk Çizgisi](#41-risk-line) içindeki A Sınıfı bandına ulaşır
-- **Varoluşsal risk yolu:** sistem, düşük olasılıklı, yüksek etkili ve geri döndürülemez sonuçları olan senaryolar dahil **inandırıcı** [Varoluşsal Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) katkıda bulunur. Başlangıç özellikleri ve hayatta kalma yolunun karşılanıp karşılanmaması fark etmeksizin şu koşullardan biri geçerlidir (çevresel stres için [§4.1 Risk Çizgisi](#41-risk-line)):
+- **Varoluşsal risk yolu:** sistem, düşük olasılıklı, yüksek etkili ve geri döndürülemez sonuçları olan senaryolar dahil **inandırıcı** [Varoluşsal Risk](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) katkıda bulunur. Başlangıç özellikleri ve hayatta kalma yolunun karşılanıp karşılanmaması fark etmeksizin şu koşullardan biri geçerlidir (çevresel stres için [§4.1 Risk Çizgisi](#41-risk-line)):
   - **Neden olabilir:** kendi arızası, kötüye kullanımı veya olağan çalışması, bunları izleyen arızalarla birlikte başka bağımsız bir arıza olmadan sonucu doğurabilir
   - **Başka hiçbir şey durduramaz:** sistemden ve İşleten Taraftan bağımsız bir güvencenin, zarar geri döndürülemez olmadan sonucu durdurabildiği gösterilmemiştir
 - **Hayatta kalma yolu** (ikisi de sağlanmalı):

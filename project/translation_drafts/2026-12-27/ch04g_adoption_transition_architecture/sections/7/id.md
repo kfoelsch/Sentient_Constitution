@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Hulu: [Pasal XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Instansiasi yang Ada, Pelestarian, dan Pengecualian Imbalan yang Tidak Selaras*) dan [Pasal XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Properti dan Sistem yang Tidak Patuh; Insentif Pengalihan Sukarela*).
-- Baca bersama: [Remediasi Aset](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- Baca bersama: [Remediasi Aset](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

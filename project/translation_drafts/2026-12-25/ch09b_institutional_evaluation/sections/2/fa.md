@@ -55,9 +55,9 @@ flowchart TB
 
 - دیباچه:
   - [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این پرونده پوشش می‌دهد:
-    - [مشارکت](definitions/apex_participation_leg.md#participation): کسانی که از نهاد اثر می‌پذیرند می‌توانند در ارزیابی آن نگرانی‌هایشان را مطرح کنند؛
-    - [پاسخ‌گویی](definitions/apex_accountability_leg.md#accountability): نهاد بر پایه آنچه واقعاً تصمیم می‌گیرد و در اختیار دارد سنجیده می‌شود؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): هرچه طبقه بالاتر باشد، بررسی مستقل‌تر است؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): کسانی که از نهاد اثر می‌پذیرند می‌توانند در ارزیابی آن نگرانی‌هایشان را مطرح کنند؛
+    - [پاسخ‌گویی](definitions/subcore_03.apex_accountability_leg.md#accountability): نهاد بر پایه آنچه واقعاً تصمیم می‌گیرد و در اختیار دارد سنجیده می‌شود؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): هرچه طبقه بالاتر باشد، بررسی مستقل‌تر است؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این پرونده به آن‌ها خدمت می‌کند:
     - [شکوفایی](core_00.000_preamble.md#flourishing): گواهی تنها به نهادهایی داده می‌شود که تصمیم‌هایشان به موجودات آگاه متأثر از آن‌ها خدمت می‌کند؛
     - [تداوم](core_00.000_preamble.md#continuity): ارزیابی ضعف‌ها را پیش از تهدید سامانه‌های مشترک می‌یابد؛

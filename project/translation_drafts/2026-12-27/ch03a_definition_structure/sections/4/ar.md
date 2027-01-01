@@ -20,7 +20,7 @@
     - [النواة الفرعية 3-B، القسم 3 — سلامة التعريفات وقيود منع التحايل](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [النواة الفرعية 3-C، القسم 3 — الإنفاذ الحصري وتوزيع الأعباء](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [النواة الفرعية 3-C، القسم 7 — معيار أدلة الامتثال](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- يُقرأ مع: [النواة الفرعية 3-N — قابلية التوقع والمتوقع بصورة معقولة](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — المعنى العملي لكل «متوقع بصورة معقولة» في النوى الفرعية 3-A إلى 3-C.
+- يُقرأ مع: [النواة الفرعية 3-N — قابلية التوقع والمتوقع بصورة معقولة](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — المعنى العملي لكل «متوقع بصورة معقولة» في النوى الفرعية 3-A إلى 3-C.
 
 </details>
 

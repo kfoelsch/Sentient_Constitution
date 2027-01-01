@@ -25,7 +25,7 @@
 - **制限対象の経路：**
   - **第VIII-A条**（*家族とケアの関係*）、**第VIII-E条**（*派生した者と親システムの関係*）、**第VIII-F条**（*発達途上の者、最善利益、段階的能力*）に基づく発達途上または依存状態にある者へのケア、後見、管理、親システム権限。
   - 発達途上または依存状態にある者への監督なしのアクセスを伴う役割。および
-  - 第3章の[*実体化への同意*](definitions/development_family_care.md#defp-s43-instantiation-consent)の定義に基づき、新たな者に代わって同意すること。
+  - 第3章の[*実体化への同意*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)の定義に基づき、新たな者に代わって同意すること。
 - **これだけでは制限されないもの：**
   - 審査フォーラムが安全で各扶養対象の最善利益にかなうと認める監督下の接触。
   - **第VIII-B条**（*生殖と系譜の自律*）に従う身体的生殖、または他の者の創造。後者に及び得るのは[第12章§4.4.7 能力制限](core_12.000_violation_consequences.md#447-capacity-locks)の創造制限のみで、別個の統合記録による。あるいは
@@ -34,7 +34,7 @@
 **制限の限界：**
 
 - **後に生まれ、または派生した者:** 制限中に子が生まれ、または対象者から者が派生した場合、その者へのケア権限に最初から制限が及ぶ。
-- **分離:** 制限が保護されたケア関係を分離する場合、**第VIII-G条**（*非分離*）と[第12章§4.1.5 分離の限界](core_12.000_violation_consequences.md#415-separation-limits)を適用し、第3章の[*最善利益基準*](definitions/development_family_care.md#defp31-best-interest-standard)の定義が扶養対象を規律する。
+- **分離:** 制限が保護されたケア関係を分離する場合、**第VIII-G条**（*非分離*）と[第12章§4.1.5 分離の限界](core_12.000_violation_consequences.md#415-separation-limits)を適用し、第3章の[*最善利益基準*](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard)の定義が扶養対象を規律する。
 - **身体と精神の限界:** 第12章§4.4.7 能力制限の[身体と心の限界](core_12.000_violation_consequences.md#body-and-mind-limit)を本制限に適用する。
 
 **リスクと保護される利益：**
@@ -49,5 +49,5 @@
   - 公正な条件で提示された是正が完了し、独立検証される。
   - 独立審査者が権限の回復は安全で、各扶養対象の最善利益にかなうと認める。さらに、
   - 回復は監督下の接触から段階的に進む。
-- **審査経路:** 管轄フォーラムによる独立審査。扶養対象には独立した代表者がおり、第3章の[*段階的能力*](definitions/development_family_care.md#defp33-graduated-capability)の定義に基づき本人の希望も聴取する。
+- **審査経路:** 管轄フォーラムによる独立審査。扶養対象には独立した代表者がおり、第3章の[*段階的能力*](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability)の定義に基づき本人の希望も聴取する。
 - **再評価時点:** 統合記録に記載された間隔および新たな検証済み証拠があるとき。時間の経過だけでは解除しない。

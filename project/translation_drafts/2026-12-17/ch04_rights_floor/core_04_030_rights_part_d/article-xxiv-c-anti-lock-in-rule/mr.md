@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या (O · M · A · C)</span></strong></summary>
 
-- [Systemic Lock-In](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [Meaningful Agency](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [Systemic Lock-In](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-c)
+- [Dependency](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [Meaningful Agency](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -37,4 +37,4 @@
 - व्यवहार्य संक्रमणासाठी महत्त्वाची असलेली माहिती रोखून धरणे;
 - खुला पर्याय आवश्यकता पूर्ण करतो आणि इतर लोक प्रणालीवर अवलंबून आहेत अशा वेळी, **Article XXIV-D** (*Open Formats and Standards*) अंतर्गत समर्थन नसल्यास बंद स्वरूपे, इंटरफेस किंवा प्रोटोकॉल यांवर अवलंबून राहणे.
 
-हा नियम प्रमाणबद्ध व्यवहार-खर्चांपलीकडे लागू होतो आणि [Systemic Lock-In](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) (**Chapter Three**) गुंतलेले असेल तेव्हाही लागू होतो.
+हा नियम प्रमाणबद्ध व्यवहार-खर्चांपलीकडे लागू होतो आणि [Systemic Lock-In](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) (**Chapter Three**) गुंतलेले असेल तेव्हाही लागू होतो.

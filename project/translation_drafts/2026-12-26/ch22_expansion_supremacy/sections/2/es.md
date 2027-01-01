@@ -16,8 +16,8 @@ Los nuevos derechos y las salvaguardias más fuertes necesitan una vía sencilla
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los pilares que sostiene este capítulo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): la Constitución no se oculta tras otras leyes ni las anula en secreto;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): su relación con otras leyes se declara para que todos puedan verla;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): la Constitución no se oculta tras otras leyes ni las anula en secreto;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): su relación con otras leyes se declara para que todos puedan verla;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este capítulo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): los seres sintientes conservan sus protecciones donde se aplica la Constitución;
     - [Continuidad](core_00.000_preamble.md#continuity): la Constitución puede crecer manteniéndose íntegra;

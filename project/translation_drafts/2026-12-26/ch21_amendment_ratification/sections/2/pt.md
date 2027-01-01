@@ -16,9 +16,9 @@ Uma constituição incapaz de mudar fracassa, e uma que possa mudar em silêncio
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os pilares que este capítulo sustenta:
-    - [Participação](definitions/apex_participation_leg.md#participation): cada mudança é publicada e aberta à contestação antes de entrar em vigor;
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): cada mudança é rastreável a quem a propôs e aprovou;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): as mudanças são examinadas abertamente, sem procedimentos ocultos;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): cada mudança é publicada e aberta à contestação antes de entrar em vigor;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): cada mudança é rastreável a quem a propôs e aprovou;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): as mudanças são examinadas abertamente, sem procedimentos ocultos;
   - [Dois Objetivos Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos servidos por este capítulo:
     - [Prosperidade](core_00.000_preamble.md#flourishing): a Constituição pode melhorar para os seres sem perder sua confiança;
     - [Continuidade](core_00.000_preamble.md#continuity): uma forma justa de mudar mantém o texto vivo sem o romper;

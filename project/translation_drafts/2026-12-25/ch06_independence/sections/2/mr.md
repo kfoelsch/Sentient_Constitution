@@ -23,8 +23,8 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्क](core_00.000_preamble.md#constitutional-tetrad) — या प्रकरणातील घटक:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): कृतीच्या प्रत्येक टप्प्याला जबाबदार आसन असते;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): एक पक्ष तीच कृती सुरू, मंजूर, नोंदवून तिचा न्याय करू शकत नाही.
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): कृतीच्या प्रत्येक टप्प्याला जबाबदार आसन असते;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): एक पक्ष तीच कृती सुरू, मंजूर, नोंदवून तिचा न्याय करू शकत नाही.
   - [दोन संवैधानिक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims) — या प्रकरणाची दोन उद्दिष्टे:
     - [समुन्नती](core_00.000_preamble.md#flourishing): चुका आणि खोटे संवेदनशील जीवांना हानी होण्यापूर्वी सापडते;
     - [सातत्य](core_00.000_preamble.md#continuity): वेगळ्या जबाबदाऱ्यांमुळे ताबा आणि मंद ऱ्हास कठीण होतो.

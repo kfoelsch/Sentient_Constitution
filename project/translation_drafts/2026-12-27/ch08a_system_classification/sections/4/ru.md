@@ -19,13 +19,13 @@
   - **Что следует из класса системы:** [§7 Обязанности каждого класса системы](#7-duties-for-each-system-class); [§8 Переклассификация](#8-reclassification).
 - **Читать вместе с:**
   - **Определения:**
-    - [Существенное воздействие](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [Существенность](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [Управление по уровню классификации](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [Существенное воздействие](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [Существенность](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [Управление по уровню классификации](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **Термины реализации:**
-      - [Риск](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [Зависимость](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [Каскадный отказ](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [Экзистенциальный риск](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [Системный](definitions/capture_and_resistance.md#defc-s103-systemic); [Системная существенность](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [Запись классификации системы](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [Риск](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [Зависимость](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [Каскадный отказ](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [Экзистенциальный риск](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [Системный](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [Системная существенность](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [Запись классификации системы](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **Связанные разделы:**
     - [Глава Шестнадцать §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*уровни существенности форума A/B/C/L/P — только буквенное соответствие*).
     - [Подкорпус 9-A §6 Классификация как распорядителя](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS следует классу воздействия и Dep-A / Dep-B; класс C обусловлен).

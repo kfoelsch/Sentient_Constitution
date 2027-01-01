@@ -13,12 +13,12 @@
 **접근 등급:** 기본 제한([Subcore 4-A §4 접근 등급](subcore_04.010_data_types.md#4-access-posture-bands), [Subcore 4-A §7 데이터 분류](subcore_04.010_data_types.md#7-data-classifications)).
 
 **개인정보 보호 근거:**
-- [개인정보 보호(정보)](definitions/privacy_and_information.md#defc22-privacy-informational) — 개인 및 초상 정보
-- [신원 데이터 보호](definitions/privacy_and_information.md#defc21-identity-data-protection) — 신원 연계 추론
-- [초상 및 문서적 묘사 연계](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) 및 [제IX-A조](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation)(*초상과 평판의 자기 소유*) — 초상과 목소리
+- [개인정보 보호(정보)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — 개인 및 초상 정보
+- [신원 데이터 보호](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — 신원 연계 추론
+- [초상 및 문서적 묘사 연계](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) 및 [제IX-A조](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation)(*초상과 평판의 자기 소유*) — 초상과 목소리
 - [제VII-A조](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)(*신체 자기 소유*) — 건강, 생체 인식 및 기질 연계 기록
 - [제IX-B조](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights)(*경험 및 파생 데이터 권리*) — 개인 자신의 상호작용에서 비롯된 데이터
-- [감시의 경계](definitions/privacy_and_information.md#defc24-surveillance-boundary) — 개인의 기록, 감시 및 활동 추적
+- [감시의 경계](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — 개인의 기록, 감시 및 활동 추적
 
 **정의:** 사망한 이를 포함하여 식별되었거나 합리적으로 식별 가능한 개인에 관한 정보와, 단독으로 또는 합리적으로 이용 가능한 다른 정보와 결합해 그 개인에게 연결할 수 있는 정보다. 개인, 관계, 행동, 건강, 재정, 신원, 귀속, 참여 정보와 개인에 관한 추론을 포함한다. 가명 사용, 이름 삭제, 이전 공표 또는 보유자 변경에도 재식별이 합리적으로 가능한 동안 유형 I 처리는 끝나지 않는다. 다음 예의 자격 증명, 열쇠, 서명 및 식별자 등 신원 및 검증 자료는 식별이나 인증 기능을 할 때 **유형 K이기도 하다**([§6 유형 K](#6-type-k-key--identity-and-verification-data)). 예시는 다음과 같다.
 - **자격 증명과 식별자:**

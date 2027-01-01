@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 규정 준수</span></strong></summary>
 
-- [감사 가능성](definitions/transparency_and_audit.md#defo11-auditability) · [영형](definitions/transparency_and_audit.md#defo11-auditability) · [중](definitions/transparency_and_audit.md#auditability-a) · [에이](definitions/transparency_and_audit.md#auditability-a) · [기음](definitions/transparency_and_audit.md#auditability-c)
-- [경쟁 가능성](definitions/accountability_and_redress.md#defa-s17-contestability) · [영형](definitions/accountability_and_redress.md#defa-s17-contestability) · [중](definitions/accountability_and_redress.md#contestability-a) · [에이](definitions/accountability_and_redress.md#contestability-a) · [기음](definitions/accountability_and_redress.md#contestability-c)
-- [비례](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [영형](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [중](definitions/harm_and_proportionality.md#proportionality-a) · [에이](definitions/harm_and_proportionality.md#proportionality-a) · [기음](definitions/harm_and_proportionality.md#proportionality-c)
+- [감사 가능성](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [영형](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [중](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [에이](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [기음](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [경쟁 가능성](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [영형](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [중](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [에이](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [기음](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [비례](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [영형](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [중](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [에이](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [기음](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 

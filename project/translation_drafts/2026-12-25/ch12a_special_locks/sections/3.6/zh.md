@@ -35,7 +35,7 @@
 - **受限渠道：**
   - 以任何名称或形式重建、复活、重新登记或运营已解散章程方；
   - 其继承者、受控实体及通过代名人、空壳或代理持有且在同一权力中心下继续同一活动的实体；以及
-  - 依[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)共同控制测试与其中任何一方属于同一运营的运营方。这是已解散运营的延续，以下任一情形即可证明：
+  - 依[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)共同控制测试与其中任何一方属于同一运营的运营方。这是已解散运营的延续，以下任一情形即可证明：
     - 同一感知主体、职位或运营方能够指挥或推翻新方的行为，且曾能指挥或推翻已解散方的行为；或
     - 新方作为同一服务的组成部分开展与已解散方相同的活动。
   - 锁定随活动和控制而行，名称、形式、所在地或持有人改变均不能使实体脱离锁定（[第十三章§5.4 防规避与穿透权力](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)）。

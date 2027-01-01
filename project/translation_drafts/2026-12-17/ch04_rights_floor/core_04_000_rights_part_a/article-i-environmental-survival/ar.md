@@ -13,7 +13,7 @@
 - المصادر: المبادئ, الفصل 2 · [§3 الهدف التأسيسي: الرفاه](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) · [§4 السلامة](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 الحقيقة](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12 حل التعارض الدستوري](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) · [§17 الحوكمة تحت انضباط الرعاية](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
 </details>
 
-<strong><span style="color: #2563eb;">التعريفات:</span></strong> [الشروط البيئية المسبقة](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+<strong><span style="color: #2563eb;">التعريفات:</span></strong> [الشروط البيئية المسبقة](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 
 *المادة الأولى هي الحد الدستوري الذي يقدم حماية الكوكب. يجب أن تبقى أنظمة دعم الحياة على الأرض كي يظل الازدهار والاستمرارية ممكنين لكل كائن حساس.*
 
@@ -29,4 +29,4 @@
 - **المساءلة:** يجيب المسؤولون عن الضرر البيئي عن الأذى المادي ومحاولات التهرّب من الانتصاف.
 - **حسن التوقيت:** في الكشف والانتصاف.
 
-يعرّف الفصل الثالث هذه الشروط تحت [الشروط البيئية المسبقة](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions). وعندما يكون التعريف ذا صلة، تنطبق أيضاً النوى الفرعية 3-A إلى 3-C للسجلات القابلة للتتبع والتحقق المستقل والتعريفات المستقرة ومنع التحايل.
+يعرّف الفصل الثالث هذه الشروط تحت [الشروط البيئية المسبقة](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions). وعندما يكون التعريف ذا صلة، تنطبق أيضاً النوى الفرعية 3-A إلى 3-C للسجلات القابلة للتتبع والتحقق المستقل والتعريفات المستقرة ومنع التحايل.

@@ -7,7 +7,7 @@
 
 ##### 6.1.3 Estatística unidirecional
 
-Segundo [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule), dados de qualquer origem entram nas estatísticas e nunca retornam contra quem descrevem.
+Segundo [One-Way Statistics Rule](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule), dados de qualquer origem entram nas estatísticas e nunca retornam contra quem descrevem.
 
 - **Fluxo de dados:**
   - **Entrada:** qualquer fonte, inclusive constatações de infração, processos, atos de aplicação e relatórios de incidentes, pode ser contada em estatísticas, pesquisa ou medição.

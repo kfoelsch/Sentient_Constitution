@@ -49,9 +49,9 @@
 
 - **測るもの：** 検証済みの行為が他者に生じさせた危険、または制御義務があるのに制御しなかった危険。害を生じなかった暴力の試みも同様に測る。
 - **大きさ：** 害の可能性に影響を受ける人数と各人が失うLEQUを掛ける。当時知られていた、または知るべきだったことから判断し、不確実性を示す。
-- **不可逆または壊滅的な結果：** 行為が故意または無謀で、その現実的な結果が、単に想像可能なだけでなく、[Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm)または壊滅的な害であった場合、危険にさらされたLEQUはその最悪の結果で失うLEQU以上とする。通常の過失は期待損失のみで測る。
+- **不可逆または壊滅的な結果：** 行為が故意または無謀で、その現実的な結果が、単に想像可能なだけでなく、[Irreversible Harm](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)または壊滅的な害であった場合、危険にさらされたLEQUはその最悪の結果で失うLEQU以上とする。通常の過失は期待損失のみで測る。
 - **プロセスの場合：** **年間の危険にさらされたLEQU**は、失敗や害を生じる各経路について同じ積を年単位で求め、全経路で足す。
-  - **最悪の結果：** プロセスの現実的な結果が[Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm)または壊滅的な害であれば、その最悪の結果で失うLEQUを下回らない。
+  - **最悪の結果：** プロセスの現実的な結果が[Irreversible Harm](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)または壊滅的な害であれば、その最悪の結果で失うLEQUを下回らない。
   - **適用箇所：** [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk)が適用し、共通の存亡に関わる因果経路と環境ストレスについて二つの例外を定める。
 
 **算入方法：**

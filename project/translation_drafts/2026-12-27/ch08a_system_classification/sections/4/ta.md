@@ -19,13 +19,13 @@
   - **அமைப்பு வகுப்பிலிருந்து பெறப்படுபவை:** [§7 ஒவ்வொரு அமைப்பு வகுப்பின் கடமைகள்](#7-duties-for-each-system-class); [§8 மறுவகைப்பாடு](#8-reclassification).
 - **இதனுடன் படிக்கவும்:**
   - **வரையறைகள்:**
-    - [கணிசமான தாக்கம்](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [கணிசத்தன்மை](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [வகைப்பாட்டிற்கு ஏற்ப ஆளுகை](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [கணிசமான தாக்கம்](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [கணிசத்தன்மை](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [வகைப்பாட்டிற்கு ஏற்ப ஆளுகை](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **செயலாக்கச் சொற்கள்:**
-      - [அபாயம்](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [சார்பு](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [தொடர் செயலிழப்பு](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [இருப்புக்கான அபாயம்](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [அமைப்புசார்](definitions/capture_and_resistance.md#defc-s103-systemic); [அமைப்புசார் கணிசத்தன்மை](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [அமைப்பு வகைப்பாட்டுப் பதிவு](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [அபாயம்](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [சார்பு](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [தொடர் செயலிழப்பு](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [இருப்புக்கான அபாயம்](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [அமைப்புசார்](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [அமைப்புசார் கணிசத்தன்மை](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [அமைப்பு வகைப்பாட்டுப் பதிவு](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **தொடர்புடைய பிரிவுகள்:**
     - [பதினாறாம் அத்தியாயம் §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*மன்றத்தின் கணிசத்தன்மை நிலைகள் A/B/C/L/P — எழுத்துகள் மட்டுமே ஒத்தவை*).
     - [துணைப்பிரிவு 9-A §6 பொறுப்பாளராக வகைப்பாடு](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS தாக்க வகுப்பையும் Dep-A / Dep-B ஐயும் பின்பற்றுகிறது; வகுப்பு C நிபந்தனைக்கு உட்பட்டது).

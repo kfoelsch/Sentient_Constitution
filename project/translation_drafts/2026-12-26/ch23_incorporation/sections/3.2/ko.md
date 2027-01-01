@@ -15,4 +15,4 @@
 - 보관자 신원, 그리고
 - 출처와 적용 범위를 확인하기에 충분한 형태로 채택 문서와 연결한 기록.
 
-채택 연쇄의 채택 기록과 위에서 요구한 보관 기록은 [필수 기록](definitions/forums_and_routing.md#defa24-essential-record)이다. 각각 다른 지역의 최소 세 곳에 서로 다른 보관자가 보유하는 오프라인 물리적 백업이 있어야 한다.
+채택 연쇄의 채택 기록과 위에서 요구한 보관 기록은 [필수 기록](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)이다. 각각 다른 지역의 최소 세 곳에 서로 다른 보관자가 보유하는 오프라인 물리적 백업이 있어야 한다.

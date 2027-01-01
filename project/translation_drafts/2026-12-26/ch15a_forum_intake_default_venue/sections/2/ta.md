@@ -24,10 +24,10 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பு நாற்கூறு](core_00.000_preamble.md#constitutional-tetrad): நான்கு கூறுகளும் நிலையான இயல்புநிலை இடத்தைச் சார்ந்தவை:
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): உணர்வுடையோர் வழக்கறிஞரின் வரைபடமின்றி மன்றத்தைக் கண்டறியலாம்;
-    - [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability): முதன்மை மன்றம் முன்கூட்டியே தெரியும்;
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): வழக்கை வழிப்படுத்தும் அலுவலகம் அதற்குத் தீர்ப்பளிக்க இயலாது;
-    - [காலத்தன்மை](definitions/apex_timeliness_leg.md#timeliness): இடத்தைப் பற்றி தரப்புகள் வாதிடும்போது வழக்கு தேங்காது;
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): உணர்வுடையோர் வழக்கறிஞரின் வரைபடமின்றி மன்றத்தைக் கண்டறியலாம்;
+    - [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability): முதன்மை மன்றம் முன்கூட்டியே தெரியும்;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): வழக்கை வழிப்படுத்தும் அலுவலகம் அதற்குத் தீர்ப்பளிக்க இயலாது;
+    - [காலத்தன்மை](definitions/subcore_03.apex_timeliness_leg.md#timeliness): இடத்தைப் பற்றி தரப்புகள் வாதிடும்போது வழக்கு தேங்காது;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): [தொடர்ச்சி](core_00.000_preamble.md#continuity), ஏனெனில் சரியான மன்றத்தை விரைவில் அடையும் சர்ச்சைகள் குறைந்த நீடித்த தீங்கையே ஏற்படுத்தும்;
 - அத்தியாயம் இரண்டின் கோட்பாடுகள்:
   - [§3.1 நியாயம்](core_02.000_values_principles.md#31-fairness): நிலையான இயல்புநிலை இடம் முதன்மையாக நியாயம் சார்ந்தது;

@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">موضع المتن (غير ملزم): بنية الملفات وقواعد القراءة</span></strong></summary>
 
-> هذا الملف **جزء من دستور الكائنات ذات الإحساس** وهو **ملزم فقط مع** بقية المتن الأساسي المقروء كنص واحد. يتضمن **الفصل الثالث والعشرين**، جسر الإدماج الدستوري لملفات التنفيذ المدمجة. يُقرأ مع مدخل [**المتن الجامع**](definitions/corpus_and_authority.md#defi13-corpus) في [الفصل الثالث](core_03.000_definitions_home.md#chapter-three-foundational-definitions) و[الفصول من العشرين إلى الثاني والعشرين](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) لضوابط الاعتماد والصلاحية. يجب ألا يضيق نص التنفيذ المدمج المعنى الدستوري الموضوعي في الفصول من الأول إلى العشرين، بما فيها [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad) و[الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims). تتطابق أرقام الفصول والإحالات مع النص المتكامل. يحفظ [README.md](README.md) ترتيب القراءة والفصل بين النص الملزم والداعم وبيانات طبعة المتن.
+> هذا الملف **جزء من دستور الكائنات ذات الإحساس** وهو **ملزم فقط مع** بقية المتن الأساسي المقروء كنص واحد. يتضمن **الفصل الثالث والعشرين**، جسر الإدماج الدستوري لملفات التنفيذ المدمجة. يُقرأ مع مدخل [**المتن الجامع**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) في [الفصل الثالث](core_03.000_definitions_home.md#chapter-three-foundational-definitions) و[الفصول من العشرين إلى الثاني والعشرين](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) لضوابط الاعتماد والصلاحية. يجب ألا يضيق نص التنفيذ المدمج المعنى الدستوري الموضوعي في الفصول من الأول إلى العشرين، بما فيها [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad) و[الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims). تتطابق أرقام الفصول والإحالات مع النص المتكامل. يحفظ [README.md](README.md) ترتيب القراءة والفصل بين النص الملزم والداعم وبيانات طبعة المتن.
 
 </details>
 
@@ -18,9 +18,9 @@
 <summary><strong><span style="color: #2563eb;">إرشاد القارئ (غير ملزم): موضع الفصل الثالث والعشرين وما يختص به</span></strong></summary>
 
 > موضع هذا الفصل (للتنقل):
-> - **الاختصاص الدستوري:** جسر الإدماج: أي ملفات **نص التنفيذ** تلزم عند اعتمادها، و**تثبيت الطبعة** و**سلسلة الحيازة**، و**الضمانات** ضد الانحراف الصامت والتحايل، و**استدعاء** الالتزامات المعتمدة ضمن نطاق الاعتماد المعلن، و**إطار الاعتماد**. يرد وضع طبقات المصادر في **[تسلسل السلطة والتدرج الداخلي](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)** في **الفصل الثالث**؛ وترد إجراءات تعارض النص والإدماج في **[الفصل الثاني — §14.4 حل تعارض المعنى الدستوري](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution)**، ولا يعاد بيان أي منهما هنا.
-> - **اختصاص التنفيذ:** توفر ملفات **نص التنفيذ** المحددة (`corpus_*.md` والقوائم اللاحقة في مدخل **[**المتن الجامع**](definitions/corpus_and_authority.md#defi13-corpus)** في **الفصل الثالث**) التفاصيل التشغيلية؛ و**لا** ينسخ هذا الفصل تلك الطبقة إلى مصدر دستوري ثانٍ.
-> - **قاعدة منع نقل الالتزامات:** لا يجوز للمعتمدين الوفاء بالالتزامات المدمجة بانتهاك [**السلامة (قيد دستوري)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) أو [**الحقيقة (قيد دستوري)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)؛ تسري التزامات ملفات التنفيذ **مع الفصل الثاني** وتظل خاضعة لقواعد التناسب والضرورة والتقييم المنهجي والتفاعل في **الفصل الثاني** حيث تحكم.
+> - **الاختصاص الدستوري:** جسر الإدماج: أي ملفات **نص التنفيذ** تلزم عند اعتمادها، و**تثبيت الطبعة** و**سلسلة الحيازة**، و**الضمانات** ضد الانحراف الصامت والتحايل، و**استدعاء** الالتزامات المعتمدة ضمن نطاق الاعتماد المعلن، و**إطار الاعتماد**. يرد وضع طبقات المصادر في **[تسلسل السلطة والتدرج الداخلي](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)** في **الفصل الثالث**؛ وترد إجراءات تعارض النص والإدماج في **[الفصل الثاني — §14.4 حل تعارض المعنى الدستوري](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution)**، ولا يعاد بيان أي منهما هنا.
+> - **اختصاص التنفيذ:** توفر ملفات **نص التنفيذ** المحددة (`corpus_*.md` والقوائم اللاحقة في مدخل **[**المتن الجامع**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)** في **الفصل الثالث**) التفاصيل التشغيلية؛ و**لا** ينسخ هذا الفصل تلك الطبقة إلى مصدر دستوري ثانٍ.
+> - **قاعدة منع نقل الالتزامات:** لا يجوز للمعتمدين الوفاء بالالتزامات المدمجة بانتهاك [**السلامة (قيد دستوري)**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) أو [**الحقيقة (قيد دستوري)**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)؛ تسري التزامات ملفات التنفيذ **مع الفصل الثاني** وتظل خاضعة لقواعد التناسب والضرورة والتقييم المنهجي والتفاعل في **الفصل الثاني** حيث تحكم.
 >
 > **البنية — موضع *بعبارات بسيطة*:** يظهر كل سطر *بعبارات بسيطة* بعد كتلة الإحالات وفاصل السطر التالي لها مباشرة، **وقبل** الفقرات والقوائم الملزمة للقسم أو القسم الفرعي. شرح للقارئ فقط.
 
@@ -30,8 +30,8 @@
 <summary><strong><span style="color: #2563eb;">مسار الإحالات</span></strong></summary>
 
 - المراجع السابقة:
-  - [**المتن الجامع**](definitions/corpus_and_authority.md#defi13-corpus) (*ماهية المتن، وأي **نص التنفيذ** يسرده ومن يحفظه*);
-  - [تسلسل السلطة والتدرج الداخلي](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*وضع طبقات المصادر — لا يعاد بيانه هنا*);
+  - [**المتن الجامع**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*ماهية المتن، وأي **نص التنفيذ** يسرده ومن يحفظه*);
+  - [تسلسل السلطة والتدرج الداخلي](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*وضع طبقات المصادر — لا يعاد بيانه هنا*);
   - [الفصول من العشرين إلى الثاني والعشرين](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*التصديق وسلسلة الاعتماد والسيادة والصلاحية الإجرائية*);
   - [الفصل الثاني والعشرون](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) (22.000)(*التسلسل الداخلي للمعتمدين حيث ينطبق*).
 - الأقسام الفرعية:
@@ -52,7 +52,7 @@
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad) و
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims) — لا يجوز للنص المدمج تضييق التزامات طبقة المبادئ;
   - [الفصل الثاني §14.4 — حل تعارض المعنى الدستوري](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*إجراءات تعارض*);
-  - [تسلسل السلطة والتدرج الداخلي](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*وضع طبقات المصادر*).
+  - [تسلسل السلطة والتدرج الداخلي](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*وضع طبقات المصادر*).
 - يُقرأ مع: [README.md](README.md) (*ترتيب القراءة وتوجيه إطار الاعتماد*); [doc_architecture.md](doc_architecture.md) (*خريطة المحرر؛ غير ملزمة ما لم تعتمد صراحة*).
 </details>
 

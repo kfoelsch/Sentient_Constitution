@@ -23,8 +23,8 @@ Los ejemplos no prueban que un sistema sea infalible. Muestran que la idea es an
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad) — Los componentes que lleva este capítulo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): cada paso del acto corresponde a un puesto que responde por él;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): ninguna parte puede iniciar, aprobar, registrar y juzgar el mismo acto.
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): cada paso del acto corresponde a un puesto que responde por él;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): ninguna parte puede iniciar, aprobar, registrar y juzgar el mismo acto.
   - [Dos Finalidades Constitucionales](core_00.000_preamble.md#two-constitutional-aims) — Los dos fines que sirve este capítulo:
     - [Florecimiento](core_00.000_preamble.md#flourishing): los errores y las mentiras se detectan antes de dañar a seres sintientes;
     - [Continuidad](core_00.000_preamble.md#continuity): las funciones separadas dificultan la captura y la degradación lenta.

@@ -12,7 +12,7 @@
 
 - 上流：[第6節](#6-disputes-involving-external-legal-orders)は外部紛争の枠組み。
 - 下流：外部手続が遅いか不十分な場合は[§6.2](#62-preserved-internal-review-pathways)。
-- 併せて読む：記録保存に適用される[サブコア3-Aから3-C](subcore_03.010_definition_structure.md)、[証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)、[第4章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）の真実と監査可能性の義務。
+- 併せて読む：記録保存に適用される[サブコア3-Aから3-C](subcore_03.010_definition_structure.md)、[証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)、[第4章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）の真実と監査可能性の義務。
 </details>
 
 <br>

@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">جایگاه در مجموعه (غیرالزام‌آور): ساختار پرونده و قواعد خواندن</span></strong></summary>
 
-> این پرونده بخشی از قانون اساسی موجودات ذی‌احساس است. یک [زیرمبنا](definitions/corpus_and_authority.md#subcore) پیوسته به [فصل هفدهم مجامع](core_17.000_assemblies.md#chapter-seventeen-assemblies) است و نیروی همان فصل را دارد. تنها همراه با متن اصلی و باقی زیرمبنا، که یک متن واحد خوانده می‌شوند، الزام‌آور است. این زیرمبنای 17-B پس از 17-A می‌آید و در ۲۷ دسامبر ۲۰۲۶ افزوده شد.
+> این پرونده بخشی از قانون اساسی موجودات ذی‌احساس است. یک [زیرمبنا](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) پیوسته به [فصل هفدهم مجامع](core_17.000_assemblies.md#chapter-seventeen-assemblies) است و نیروی همان فصل را دارد. تنها همراه با متن اصلی و باقی زیرمبنا، که یک متن واحد خوانده می‌شوند، الزام‌آور است. این زیرمبنای 17-B پس از 17-A می‌آید و در ۲۷ دسامبر ۲۰۲۶ افزوده شد.
 >
 > **منابع بالادست:** [فصل هفدهم §3 آنچه مجامع تصمیم می‌گیرند](core_17.000_assemblies.md#3-what-assemblies-decide) (*بودجه را تصویب می‌کند*); [ماده III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*بقا*).
 >

@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight-constitutional) · [โอ](definitions/apex_oversight_leg.md#oversight-constitutional) · [ม](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [ก](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [ค](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [ความสามารถในการแข่งขัน](definitions/accountability_and_redress.md#defa-s17-contestability) · [โอ](definitions/accountability_and_redress.md#defa-s17-contestability) · [ม](definitions/accountability_and_redress.md#contestability-a) · [ก](definitions/accountability_and_redress.md#contestability-a) · [ค](definitions/accountability_and_redress.md#contestability-c)
-- [การจับภาพระบบ](definitions/capture_and_resistance.md#defc-s102-system-capture) · [โอ](definitions/capture_and_resistance.md#defc-s102-system-capture) · [ม](definitions/capture_and_resistance.md#system-capture-a) · [ก](definitions/capture_and_resistance.md#system-capture-a) · [ค](definitions/capture_and_resistance.md#system-capture-c)
+- [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [โอ](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [ม](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [ก](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [ค](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [ความสามารถในการแข่งขัน](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [โอ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [ม](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [ก](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [ค](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [การจับภาพระบบ](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [โอ](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [ม](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [ก](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [ค](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

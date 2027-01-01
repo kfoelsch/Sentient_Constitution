@@ -13,7 +13,7 @@
 
 - 地位记录对象；
 - 主张该记录贡献或指控其违规的一方；以及
-- [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) 中实质控制上述各方或受其实质控制的任何部门。
+- [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) 中实质控制上述各方或受其实质控制的任何部门。
 
 此外还有以下规定。
 

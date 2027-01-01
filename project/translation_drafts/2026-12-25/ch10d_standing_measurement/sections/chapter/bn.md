@@ -38,7 +38,7 @@
   - পরবর্তী:
     - [উপমূল 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*প্রশ্ন 3-এর ফল ও সমন্বয়*);
     - [চতুর্দশ অধ্যায়](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*শুধু নির্ধারণ, প্রশ্ন 2-এর পরিমাপ পুনরায় খোলে না*).
-  - সঙ্গে পড়ুন: [*অবস্থার স্থিতি, অবদান ও লঙ্ঘন*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*প্রামাণ্য সংজ্ঞার নির্দেশ*).
+  - সঙ্গে পড়ুন: [*অবস্থার স্থিতি, অবদান ও লঙ্ঘন*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*প্রামাণ্য সংজ্ঞার নির্দেশ*).
   - সমাধানসহ উদাহরণ, যা কোনো নিয়ম যোগ করে না, আছে [CJS-14.105 প্রয়োগের সংক্ষিপ্ত উদাহরণ](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 পরিমাপের উদাহরণ](#10-measurement-illustrations)):
     - [CJS-14.105 §8 নদীতীরের সমবায় পুনরুদ্ধার (অবদান পরিমাপ)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) যাচাইকৃত অবদান মাপে; এবং
     - [CJS-14.105 §9 পরীক্ষার ফল গোপনসহ জলাধার তত্ত্বাবধায়কের অবহেলা (লঙ্ঘন পরিমাপ)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) যাচাইকৃত লঙ্ঘন মাপে.

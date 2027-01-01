@@ -26,9 +26,9 @@
 
 - الديباجة:
   - [المشاركة](core_00.000_preamble.md#constitutional-tetrad): الركائز التي يخدمها هذا الملف:
-    - [المساءلة](definitions/apex_participation_leg.md#participation): يقرر المبدعون إن كان العمل سينشر وكيف ولمن.
-    - [الرقابة](definitions/apex_accountability_leg.md#accountability): يسجل كل منح ويمكن إنفاذ شروطه.
-    - [الغايتان الدستوريتان](definitions/apex_oversight_leg.md#oversight): يمكن التحقق من سجلات المنح.
+    - [المساءلة](definitions/subcore_03.apex_participation_leg.md#participation): يقرر المبدعون إن كان العمل سينشر وكيف ولمن.
+    - [الرقابة](definitions/subcore_03.apex_accountability_leg.md#accountability): يسجل كل منح ويمكن إنفاذ شروطه.
+    - [الغايتان الدستوريتان](definitions/subcore_03.apex_oversight_leg.md#oversight): يمكن التحقق من سجلات المنح.
   - [الازدهار](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما الملف:
     - [الاستمرارية](core_00.000_preamble.md#flourishing): ينشئ الكائنون بحرية ويشاركون في عائد أعمالهم.
     - [الفصل الثاني §12.2.3 الخصوصية وتقرير المصير المعلوماتي](core_00.000_preamble.md#continuity): تبقى الأعمال متاحة ولا تختفي عند إخفاق حائزها.

@@ -23,8 +23,8 @@ Contoh ini tidak membuktikan sistem mana pun sempurna. Contoh itu menunjukkan ga
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad) — Unsur yang dibawa bab ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): setiap tahap tindakan dipegang kursi yang bertanggung jawab;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): satu pihak tidak dapat memulai, menyetujui, mencatat, dan mengadili tindakan yang sama.
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): setiap tahap tindakan dipegang kursi yang bertanggung jawab;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): satu pihak tidak dapat memulai, menyetujui, mencatat, dan mengadili tindakan yang sama.
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims) — Dua tujuan yang dilayani bab ini:
     - [Berkembang](core_00.000_preamble.md#flourishing): kesalahan dan kebohongan ditemukan sebelum merugikan makhluk berkesadaran;
     - [Kesinambungan](core_00.000_preamble.md#continuity): tugas terpisah mempersulit penguasaan dan kemerosotan perlahan.

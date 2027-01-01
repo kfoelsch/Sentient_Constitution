@@ -7,7 +7,7 @@
 
 #### Retenção provisória da via de um sentiente identificado
 
-Esta subseção define a [Suspensão provisória](definitions/accountability_and_redress.md#defa-s113-interim-hold), medida entre uma alegação e uma constatação verificada de violação. É proteção provisória dirigida ao exercício de um papel, autoridade, via condicionada ou assunto identificado por um sentiente identificado. Não é constatação de violação, bloqueio ou penalidade.
+Esta subseção define a [Suspensão provisória](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold), medida entre uma alegação e uma constatação verificada de violação. É proteção provisória dirigida ao exercício de um papel, autoridade, via condicionada ou assunto identificado por um sentiente identificado. Não é constatação de violação, bloqueio ou penalidade.
 
 **Quando e como se emite uma retenção:**
 
@@ -45,13 +45,13 @@ Esta subseção define a [Suspensão provisória](definitions/accountability_and
 
 **O que uma retenção não faz:**
 
-- **Sem constatação de violação ou efeito na trajetória:** Uma retenção não prova a alegação nem sustenta inferência adversa. Não é um [Registro de trajetória](definitions/standing.md#defa312-standing-record), insumo do Capítulo Dez ou designação do Capítulo Quatorze, e só o processo de mérito verifica os fatos ([Subnúcleo 10-B §4.7 Limite do foro](subcore_10.020_standing_assessment.md#47-forum-boundary)).
+- **Sem constatação de violação ou efeito na trajetória:** Uma retenção não prova a alegação nem sustenta inferência adversa. Não é um [Registro de trajetória](definitions/subcore_03.accountability_standing.md#defa312-standing-record), insumo do Capítulo Dez ou designação do Capítulo Quatorze, e só o processo de mérito verifica os fatos ([Subnúcleo 10-B §4.7 Limite do foro](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **Sem reemissão:** Após expirar ou terminar uma retenção, nenhuma nova é emitida sobre os mesmos fatos ou substancialmente iguais sem fatos novos verificados.
 - **Bloqueio e tempo:** Uma retenção nunca se converte em bloqueio de trajetória. Se o mérito verificar uma violação, as regras do bloqueio se aplicam desde a constatação, e o tempo sob retenção na mesma via condicionada conta para o prazo do bloqueio conforme [Capítulo Doze §4.6 Suspensões e bloqueios provisórios](core_12.000_violation_consequences.md#46-interim-holds-and-locks).
 
 **Erros e publicação:**
 
-- **Se a retenção foi errada:** Uma retenção que expira sem constatação de violação ou é anulada é registrada como tal. Não há inferência adversa. O sentiente tem direito a [Reparação e remediação](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) pelas perdas durante a retenção, e um padrão de retenções indevidas abre revisão de **Integridade**.
+- **Se a retenção foi errada:** Uma retenção que expira sem constatação de violação ou é anulada é registrada como tal. Não há inferência adversa. O sentiente tem direito a [Reparação e remediação](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) pelas perdas durante a retenção, e um padrão de retenções indevidas abre revisão de **Integridade**.
 - **Publicação:** Para cada aplicação e período, o adotante publica as retenções emitidas, os assuntos de mérito abertos, as retenções expiradas sem constatação, as anuladas e a duração mediana, conforme o calendário de **CF-15.445** (*Desempenho dos foros, requisitos de acúmulo, tempestividade da publicação e acessibilidade*). Um padrão de retenções expiradas sem uso ou anuladas, ou repetidas para o mesmo sentiente e assunto, é evidência para revisão de **Integridade**.
 
 **Onde uma retenção pode ser usada:**
@@ -61,7 +61,7 @@ Esta subseção define a [Suspensão provisória](definitions/accountability_and
   - votação de governança ou **Escolha Constitucional Fundamental**, que apenas um bloqueio após constatação verificada pode atingir;
   - fala, reunião, dissenso, petição, denúncia protegida ou defesa;
   - o Piso de Direitos ou acesso crítico à sobrevivência;
-  - o próprio status de [Parte interessada](definitions/collective_choice_and_association.md#defp-s61-stakeholder);
+  - o próprio status de [Parte interessada](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder);
   - a existência ou operação de uma Parte com Carta inteira, sendo nomeado guardião provisório se ela ficasse sem titular legítimo e outros dependessem dela;
   - a operação de uma Parte Operacional por um sentiente que seja seu único titular, salvo os graus leves (divulgação e monitoramento ou cotitular independente), a menos que se demonstre dano a outros segundo o fundamento acima; ou
   - propriedade geral, distinta do peso, fundos ou chaves específicos em disputa.

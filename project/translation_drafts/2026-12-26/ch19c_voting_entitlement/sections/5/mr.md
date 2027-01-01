@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - पूर्वसंदर्भ: [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*शासन सहभाग आणि मतदानाचा हक्क*).
-- सोबत वाचा: [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- सोबत वाचा: [Sentience Non-Exclusion](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 </details>
 
@@ -23,5 +23,5 @@
 
 - **वयबंदी नाही:** **कालदर्शिकेतील वय किंवा जीवनाचा टप्पा एकट्याने** अपात्र ठरवू नये.
 - **निवास हा वय नियम नाही:** [§6 Joining the Electorate](#6-joining-the-electorate) मधील निवास कालावधी प्रत्येक जीवाला समान लागू होतो.
-- **पात्रतेच्या आवश्यकता:** पात्रता, क्षमता किंवा भूमिका योग्यतेच्या अटींनी **उपविभागासह तिसरा अध्याय** ([**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) आणि [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity)) पूर्ण करावा आणि **छुपा वयभेद** ठरू नये.
+- **पात्रतेच्या आवश्यकता:** पात्रता, क्षमता किंवा भूमिका योग्यतेच्या अटींनी **उपविभागासह तिसरा अध्याय** ([**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) आणि [**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)) पूर्ण करावा आणि **छुपा वयभेद** ठरू नये.
 - **स्थगिती आणि पुनर्स्थापना:** या सहभागाची स्थगिती व पुनर्स्थापना त्याच घटनात्मक आणि समाविष्ट निकषांनुसार **लागू पात्रता बंदीच्या जोडणी व उठवण्याचे अनुसरण** करतात.

@@ -20,7 +20,7 @@ Em ambos os padrões, a sociedade se recupera de uma falha sem perda irreversív
 **Classe C — limiar** (ao menos Classe C por qualquer via)
 - **Vias de risco** (qualquer uma basta):
   - **Risco anual:** o LEQU anual em risco alcança a faixa de Classe C de [§4.1 Linha de risco](#41-risk-line)
-  - **Risco sistêmico:** seu uso distribuído ou coordenado produz [Risco](definitions/safety_resilience_emergency.md#defc-s65-risk) sistêmico conforme a postura de [§4 «sistêmico» local](#cs-local-systemic-classification-language)
+  - **Risco sistêmico:** seu uso distribuído ou coordenado produz [Risco](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) sistêmico conforme a postura de [§4 «sistêmico» local](#cs-local-systemic-classification-language)
 - **Via de coordenação:** **molda materialmente os resultados de coordenação** entre populações ou instituições (em qualquer região)
 - **Via de dependência:** populações, organizações ou sistemas maiores dependem dele de modo **amplo, duradouro e difícil de substituir**
 - **Via de efeitos amplos** (ambas devem valer):
@@ -31,7 +31,7 @@ Como aplicar cada via:
 
 - **Vias de risco:**
   - **Risco anual:** a cifra decide sozinha, independentemente do que o sistema produza ou faça
-  - **Risco sistêmico:** um sistema cujo uso distribuído ou coordenado lhe dá capacidade de [Falha em cascata](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) entre domínios é **ao menos Classe C**, mesmo quando suas falhas não ficariam contidas. Aplique o teste de [§5.2 Classe B](#52-class-b-critical-high-dependency-systemically-significant-systems) antes de decidir pela Classe C
+  - **Risco sistêmico:** um sistema cujo uso distribuído ou coordenado lhe dá capacidade de [Falha em cascata](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) entre domínios é **ao menos Classe C**, mesmo quando suas falhas não ficariam contidas. Aplique o teste de [§5.2 Classe B](#52-class-b-critical-high-dependency-systemically-significant-systems) antes de decidir pela Classe C
 - **Via de coordenação:** o sistema organiza, medeia ou molda como outros se coordenam, trocam ou veem informações, além de um contexto **limitado e substituível**. Qualquer destes casos conta:
   - afetar a tomada de decisões, a visibilidade ou os padrões de interação **em escala**
   - criar normas, expectativas ou dependências compartilhadas de coordenação **além** de um contexto local limitado

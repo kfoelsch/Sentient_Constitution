@@ -23,7 +23,7 @@
 - §4 içinde: [Bir Konunun Merciler Arasında Aktarılma Yolları](#ways-a-matter-moves-between-forums) (*merciler arası beş geçiş*); [Geçici Koruma](#interim-protection) (*esas beklenirken mevcut durum ve çok mercili geçici emir çatışmalarının eşgüdümü*); [Adı Belirtilen Duyarlı Varlığın Yoluna Geçici Kısıtlama](#interim-hold-on-a-named-sentients-pathway) (*belirli doğrulanmış olgular, dar kapsam, süre sınırı, konuma etkisi yok*).
 - Birlikte okuyun:
   - [Madde V-E: Algılayanlık-Durumu Karar Tabanı](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [Üçüncü Bölüm — Duyarlılık Statüsü Yargılaması](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [Üçüncü Bölüm — Duyarlılık Statüsü Yargılaması](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [Madde XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*karara bağlanacak sorular — uyum kararları ve genel öğreti*); ve
   - [XXIX-A Maddesi](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Adaletin Amacı ve Kapsamı*) ile [XXIX-B Maddesi](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) arası (*On Dördüncü Bölüm (anayasa karşiti kusurlu davranişin ni̇telendi̇ri̇lmesi̇) tanımlarıyla anılan inceleme güvenceleri*).
 </details>

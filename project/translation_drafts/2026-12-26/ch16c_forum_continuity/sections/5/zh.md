@@ -14,7 +14,7 @@
 
  - 紧急事项受理；
  - 紧急临时救济权限；
- - 足以识别权利底线、[证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)及安全关键案件的分流；
- - 依[证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)进行记录保全与保管链维护；
+ - 足以识别权利底线、[证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)及安全关键案件的分流；
+ - 依[证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)进行记录保全与保管链维护；
  - 质疑紧急命令的途径；
  - 可行时恢复常规场所复核的路径。

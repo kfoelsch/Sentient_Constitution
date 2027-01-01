@@ -29,14 +29,14 @@
   - విస్తృత **జవాబుదారీతనానికి అడ్డంకి** ప్రమాణాల సంబంధానికి [§8](#8-obstruction-of-accountability-criteria-interaction).
 - కలిపి చదవండి:
   - **జవాబుదారీతనం, ఆడిట్:**
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability),
-    - [తనిఖీ సామర్థ్యం](definitions/transparency_and_audit.md#defo11-auditability),
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [తనిఖీ సామర్థ్యం](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **ప్రోత్సాహాలు, నివేదన:**
-    - [ప్రోత్సాహకాల సమన్వయం](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [రక్షిత నివేదనపై ప్రతీకారం, ప్రవేశానికి ఆటంకం](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference),
+    - [ప్రోత్సాహకాల సమన్వయం](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [రక్షిత నివేదనపై ప్రతీకారం, ప్రవేశానికి ఆటంకం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference),
   - **స్వాధీనపరచుకోవడం, సత్యం:**
-    - [వ్యవస్థ స్వాధీనం](definitions/capture_and_resistance.md#defc-s102-system-capture),
-    - [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint);
+    - [వ్యవస్థ స్వాధీనం](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture),
+    - [సత్యం (రాజ్యాంగ పరిమితి)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint);
   - **అసమన్వయ బహుమతులు:**
     - [పన్నెండో అధ్యాయం §4.4.2 అసమన్వయ బహుమతులు](core_12.000_violation_consequences.md#442-misaligned-rewards) (12.000 §4.4.2), దీనికి లోబడి
     - [ఆర్టికల్ XXXIII-A](core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) (*దశలవారీ స్వీకరణ, హక్కుల కనీస స్థాయి కొనసాగింపు*) స్వీకరణ పరివర్తన సమయంలో ప్రోత్సాహాల సమన్వయ మినహాయింపు.
@@ -46,12 +46,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [తనిఖీ సామర్థ్యం](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [ప్రోత్సాహకాల సమన్వయం](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [రక్షిత నివేదనపై ప్రతీకారం, ప్రవేశానికి ఆటంకం](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [O](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [M](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
-- [వ్యవస్థ స్వాధీనం](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
-- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [తనిఖీ సామర్థ్యం](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [ప్రోత్సాహకాల సమన్వయం](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [రక్షిత నివేదనపై ప్రతీకారం, ప్రవేశానికి ఆటంకం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
+- [వ్యవస్థ స్వాధీనం](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
+- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

@@ -19,7 +19,7 @@
 
 *简言之，本节规定如何质疑常设记录、可主张的事项、场所权限与分流去向。*
 
-常设记录质疑为[复审案件](definitions/forums_and_routing.md#defa215-review-case)。任何立案前后均可依下列方式质疑。
+常设记录质疑为[复审案件](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)。任何立案前后均可依下列方式质疑。
 
 - **提出质疑：**
   - 立案前向保管人、记录开启机关或机构任何办公室提出的质疑，记入常设记录并标为*受质疑*，由保管人依[子核心10-B §8.3 常设记录质疑受理](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record)分流。**第十六章第5节**（*及时解决、重要性层级与防拖延纪律*）时限自收到起算，质疑到达场所时开启场所案件记录。

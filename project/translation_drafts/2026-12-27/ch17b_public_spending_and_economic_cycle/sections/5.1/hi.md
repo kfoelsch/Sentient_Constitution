@@ -10,8 +10,8 @@
 
 हर माप लगातार बताता है कि अर्थव्यवस्था अपनी सामान्य स्थिति से कितनी दूर है।
 
-- **राष्ट्रीय:** [राष्ट्रीय आर्थिक माप](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) पूरे अपनाने वाले निकाय को मापता है, चाहे वह स्वयं को राष्ट्र कहे या नहीं।
-- **क्षेत्रीय:** [क्षेत्रीय आर्थिक माप](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) एक क्षेत्र की तुलना उसकी अपनी सामान्य स्थिति से करता है। क्षेत्रों वाले हर निकाय में हर क्षेत्र के लिए एक माप रखा जाता है।
+- **राष्ट्रीय:** [राष्ट्रीय आर्थिक माप](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) पूरे अपनाने वाले निकाय को मापता है, चाहे वह स्वयं को राष्ट्र कहे या नहीं।
+- **क्षेत्रीय:** [क्षेत्रीय आर्थिक माप](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) एक क्षेत्र की तुलना उसकी अपनी सामान्य स्थिति से करता है। क्षेत्रों वाले हर निकाय में हर क्षेत्र के लिए एक माप रखा जाता है।
 
 हर माप के पैमाने पर वही तीन चिह्न हैं।
 

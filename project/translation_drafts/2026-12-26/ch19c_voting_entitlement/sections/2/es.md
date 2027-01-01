@@ -27,9 +27,9 @@ La única parte ajustable es [§7.2 Second Vote after Fast Growth (Adopter-Tunab
 
 - Preámbulo:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): elementos que lleva este archivo:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): la falta grave puede suspender la voz fundacional hasta la restitución,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): toda restricción de voz es individual y revisable,
-    - [Participation](definitions/apex_participation_leg.md#participation): cada ser residente vota con igual peso en cuestiones fundacionales,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): la falta grave puede suspender la voz fundacional hasta la restitución,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): toda restricción de voz es individual y revisable,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): cada ser residente vota con igual peso en cuestiones fundacionales,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ambos objetivos:
     - [Flourishing](core_00.000_preamble.md#flourishing): los seres sintientes tienen voz real en las reglas que viven,
     - [Continuity](core_00.000_preamble.md#continuity): el electorado no puede remodelarse para afianzar a quienes gobiernan,

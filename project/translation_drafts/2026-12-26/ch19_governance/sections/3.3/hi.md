@@ -32,7 +32,7 @@
         - ऐसी सत्ता जो गंभीर रूप से असंगत हो या कब्जे में हो;
         - शांतिपूर्ण उत्तराधिकार के मार्ग से इनकार; या
         - **अधिकारों के न्यूनतम स्तर** को खतरा, जिसका निपटारा **अध्याय चार** और अपनाई गई कार्यान्वयन प्रक्रिया के तहत होता है।
-    - **चरणबद्ध आवश्यकताएँ:** निर्धारित कार्यान्वयन पाठ ऐसी आवश्यकताएँ रख सकता है जो कार्यकाल बीतने के साथ कम हों, यदि वे **अध्याय दो** और **अध्याय तीन, उसके उपखंड सहित** के तहत [**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity) और [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) को पूरा करें।
+    - **चरणबद्ध आवश्यकताएँ:** निर्धारित कार्यान्वयन पाठ ऐसी आवश्यकताएँ रख सकता है जो कार्यकाल बीतने के साथ कम हों, यदि वे **अध्याय दो** और **अध्याय तीन, उसके उपखंड सहित** के तहत [**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) और [**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) को पूरा करें।
 - **प्रक्रियागत निष्पक्षता:** प्रत्याह्वान प्रक्रियाओं को पूरा करना होगा:
     - **अनुच्छेद चौदह** परिवार की लागू **अध्याय चार** आवश्यकताएँ (*हितधारक प्रणाली सहभागिता, प्रतिनिधित्व और उचित प्रक्रिया*); और
     - जहाँ आंतरिक भूमिका प्रक्रिया लागू हो, वहाँ **अनुच्छेद चौदह-सी** (*आंतरिक भूमिकाएँ, जवाबदेही और उचित प्रक्रिया आवश्यकताएँ*)।

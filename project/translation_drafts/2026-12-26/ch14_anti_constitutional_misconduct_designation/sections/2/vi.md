@@ -16,8 +16,8 @@ Một vi phạm có thể nghiêm trọng tự thân và đồng thời tấn c�
 
 - Lời nói đầu:
   - [Bộ bốn hiến pháp](core_00.000_preamble.md#constitutional-tetrad): các trụ cột chương này thể hiện:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): người tấn công những bảo vệ mà mọi người dựa vào phải chịu trách nhiệm;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): việc xác định hành vi sai trái phản hiến pháp có phạm vi hẹp và có bảo đảm bổ sung chống lạm dụng;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): người tấn công những bảo vệ mà mọi người dựa vào phải chịu trách nhiệm;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): việc xác định hành vi sai trái phản hiến pháp có phạm vi hẹp và có bảo đảm bổ sung chống lạm dụng;
   - [Hai mục tiêu hiến pháp](core_00.000_preamble.md#two-constitutional-aims): hai mục tiêu chương này phục vụ:
     - [Phát triển hưng thịnh](core_00.000_preamble.md#flourishing): những bảo vệ mà mỗi thực thể có cảm giác dựa vào được bảo vệ;
     - [Tính liên tục](core_00.000_preamble.md#continuity): gọi tên tổn hại nghiêm trọng nhất bảo vệ trật tự hiến định theo thời gian;

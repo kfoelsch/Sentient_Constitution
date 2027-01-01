@@ -16,8 +16,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف (O · M · A · C)</span></strong></summary>
 
-- [کرامت و جایگاه اخلاقی برابر](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [O](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [M](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
-- [جبران و اصلاح](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [کرامت و جایگاه اخلاقی برابر](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
+- [جبران و اصلاح](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 

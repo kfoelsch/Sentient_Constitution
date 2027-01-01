@@ -25,7 +25,7 @@ Các hội đồng dân cử chịu áp lực chi tiêu thuận chu kỳ. Thu nh
 **Cơ sở:**
 
 - Lời nói đầu:
-  - [Bộ bốn hiến pháp](core_00.000_preamble.md#constitutional-tetrad): [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability) and [Giám sát](definitions/apex_oversight_leg.md#oversight), vì tình trạng tài sản, chi phí và rút dự trữ được công bố và kiểm toán;
+  - [Bộ bốn hiến pháp](core_00.000_preamble.md#constitutional-tetrad): [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability) and [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight), vì tình trạng tài sản, chi phí và rút dự trữ được công bố và kiểm toán;
   - [Hai mục tiêu hiến pháp](core_00.000_preamble.md#two-constitutional-aims): [Liên tục](core_00.000_preamble.md#continuity) and [Phồn vinh](core_00.000_preamble.md#flourishing), vì hạ tầng chung được duy trì và suy thoái tạo năng lực sản xuất lâu dài;
 - Chương Hai:
   - [Chương Hai §9.1 Năng lực sản xuất](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

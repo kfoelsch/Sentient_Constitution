@@ -13,7 +13,7 @@
 
 - प्रस्थिति अभिलेख का विषय;
 - अभिलेख के योगदान का दावा या उल्लंघन का आरोप लगाने वाला पक्ष; और
-- [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) में ऐसा कोई कार्यालय जो उन पक्षों को पर्याप्त रूप से नियंत्रित करता या उनसे पर्याप्त रूप से नियंत्रित होता है।
+- [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) में ऐसा कोई कार्यालय जो उन पक्षों को पर्याप्त रूप से नियंत्रित करता या उनसे पर्याप्त रूप से नियंत्रित होता है।
 
 इस बहिष्करण से आगे:
 

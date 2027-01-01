@@ -19,13 +19,13 @@
   - **ব্যবস্থার শ্রেণি থেকে যা আসে:** [§7 প্রতিটি ব্যবস্থা শ্রেণির কর্তব্য](#7-duties-for-each-system-class); [§8 পুনঃশ্রেণিবিন্যাস](#8-reclassification).
 - **সঙ্গে পড়ুন:**
   - **সংজ্ঞা:**
-    - [বস্তুগত প্রভাব](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [বস্তুগততা](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [শ্রেণিবিন্যাসভিত্তিক শাসন](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [বস্তুগত প্রভাব](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [বস্তুগততা](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [শ্রেণিবিন্যাসভিত্তিক শাসন](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **বাস্তবায়নের পরিভাষা:**
-      - [ঝুঁকি](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [নির্ভরতা](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [ধারাবাহিক ব্যর্থতা](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [অস্তিত্বগত ঝুঁকি](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [ব্যবস্থাগত](definitions/capture_and_resistance.md#defc-s103-systemic); [ব্যবস্থাগত বস্তুগততা](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [ব্যবস্থার শ্রেণিবিন্যাস রেকর্ড](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [ঝুঁকি](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [নির্ভরতা](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [ধারাবাহিক ব্যর্থতা](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [অস্তিত্বগত ঝুঁকি](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [ব্যবস্থাগত](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [ব্যবস্থাগত বস্তুগততা](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [ব্যবস্থার শ্রেণিবিন্যাস রেকর্ড](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **সম্পর্কিত অংশ:**
     - [অধ্যায় ষোলো §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*ফোরামের গুরুত্বস্তর A/B/C/L/P — কেবল বর্ণগত মিল*).
     - [উপখণ্ড 9-A §6 তত্ত্বাবধায়ক হিসেবে শ্রেণিবিন্যাস](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS প্রভাবের শ্রেণি ও Dep-A / Dep-B অনুসরণ করে; C শ্রেণি শর্তাধীন).

@@ -16,8 +16,8 @@
 
 - 前文：
   - [憲法上の四原則](core_00.000_preamble.md#constitutional-tetrad)：本章が担う要素：
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：すべての帰結が見え、復帰経路が明示される。
-    - [適時性](definitions/apex_timeliness_leg.md#timeliness)：回復は明確な道筋をたどり、隠れた恒久的な印を残さない。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：すべての帰結が見え、復帰経路が明示される。
+    - [適時性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：回復は明確な道筋をたどり、隠れた恒久的な印を残さない。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)：本章が資する二つの目的：
     - [繁栄](core_00.000_preamble.md#flourishing)：本人は何が開かれ閉じられているか常に確認できる。
     - [継続性](core_00.000_preamble.md#continuity)：地位の回復は本人を共同生活への全面的な参加に戻す。

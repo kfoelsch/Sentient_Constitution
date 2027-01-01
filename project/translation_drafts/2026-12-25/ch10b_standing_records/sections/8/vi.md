@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*nội dung tối thiểu; trạng thái xem xét*);
     - [§6.4](#64-versioning) (*quản lý phiên bản*);
   - **Chứng cứ:**
-    - [Bảo toàn Bằng chứng](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*chuỗi lưu giữ chứng cứ*).
+    - [Bảo toàn Bằng chứng](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*chuỗi lưu giữ chứng cứ*).
 - Thành phần Bộ Bốn: **trách nhiệm giải trình** (người được nêu chịu trách nhiệm mỗi mục); **giám sát** (không bên nào xác minh yêu cầu của mình). Mục tiêu chính: **Hưng thịnh** và **Liên tục**.
 - Đọc cùng:
   - **Chứng cứ và thiện chí:**
     - [Tiểu lõi 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*chuẩn chứng cứ vị trí xác minh áp dụng cho lời người ghi và các bên*);
-    - [Thiện chí](definitions/truth_and_publication.md#defa-i4-good-faith) (*giả định thành thật, không phải chính xác*);
+    - [Thiện chí](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*giả định thành thật, không phải chính xác*);
   - **Khiếu nại:**
-    - [Khả năng Phản đối](definitions/accountability_and_redress.md#defa-s17-contestability) and
+    - [Khả năng Phản đối](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) and
     - [Điều XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*khiếu nại Hồ sơ được ghi và chuyển trước mọi đơn*);
     - [Chương Mười lăm §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*khiếu nại Hồ sơ khi đến diễn đàn*);
   - **Thời hạn và bản sao:**

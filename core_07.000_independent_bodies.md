@@ -101,8 +101,8 @@ Where an official's decision can be overturned by a phone call, the public gets 
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): officials of an independent office or forum still answer for how they use their office;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): bodies that cannot be leaned on can check those who hold power;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): officials of an independent office or forum still answer for how they use their office;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): bodies that cannot be leaned on can check those who hold power;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients get honest findings and sound money they can rely on;
     - [Continuity](core_00.000_preamble.md#continuity): independence keeps public functions working across changes of power;
@@ -167,7 +167,7 @@ Every Independent Office or Forum meets the standard requirements in full. This 
 
 *In plain terms: this works more like a jury than an election. Anyone who passes the published test and is not barred by a conflict of interest, a standing lock, or a temporary hold can swear the constitutional oath and put their own name in, a public draw picks from those names, and those drawn serve one office or forum term of ten years that cannot be renewed.*
 
-An Independent Office's or Forum's decision-makers are chosen by lot from the sentients who pass its [competency gate](z_subcore_definitions/governance_architecture.md#defa-s310-competency-gate), not by election and not by the choice of any official, so that no one who wants to steer the office or forum can pick who sits on it.
+An Independent Office's or Forum's decision-makers are chosen by lot from the sentients who pass its [competency gate](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s310-competency-gate), not by election and not by the choice of any official, so that no one who wants to steer the office or forum can pick who sits on it.
 
 [Subcore 19-D Sortition Integrity](subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity) holds the one set of rules for this. Neither this chapter nor any subcore of it adds to them or changes them, except in the two subsections below and where a subcore names the fields its competency gate covers:
 
@@ -213,7 +213,7 @@ A member or staff member who leaves an Independent Office or Forum may move to t
   - **Other decision seats:** time in the reserve corps neither shortens nor restarts the between-seats break for any other Independent Office or Forum;
   - **A way back to power:** while lent to the office or forum they left, they train and support. They decide nothing there, and do not check or review their own past decisions;
   - **A favor returned:** a former member who took part in a decision about the Public Backup Office itself first waits out the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*), or is cleared by an independent seat in a published decision; and
-  - **A way around removal:** a sentient removed for cause, or under a standing lock or an [Interim Hold](z_subcore_definitions/accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway, may not use this route.
+  - **A way around removal:** a sentient removed for cause, or under a standing lock or an [Interim Hold](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) that closes the gated pathway, may not use this route.
 
 <a id="5-protected-funding"></a>
 ### 5. Protected Funding

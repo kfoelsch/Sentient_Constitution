@@ -25,9 +25,9 @@
 
 - 전문
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 구현하는 요소
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): 모든 권한은 책임을 물을 수 있는 직무로 추적된다.
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): 각 항목은 확약이 아니라 관찰된 운영으로 시험한다.
-    - [Participation](definitions/apex_participation_leg.md#participation): 기관의 이의 제기와 참여 경로는 실제로 작동해야 한다.
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): 모든 권한은 책임을 물을 수 있는 직무로 추적된다.
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): 각 항목은 확약이 아니라 관찰된 운영으로 시험한다.
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): 기관의 이의 제기와 참여 경로는 실제로 작동해야 한다.
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목적
     - [Flourishing](core_00.000_preamble.md#flourishing): 기관에 의존하는 센티언트가 인증된 지위를 신뢰할 수 있다.
     - [Continuity](core_00.000_preamble.md#continuity): 기관이 무엇을 보상하는지에 대해 단기 결과와 장기 피해를 모두 시험한다.

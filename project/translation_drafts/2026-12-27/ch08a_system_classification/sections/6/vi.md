@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Dẫn chiếu</span></strong></summary>
 
 - Nguồn: [Tiểu mục 8-B Đánh giá chứng nhận sự phù hợp hệ thống](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- Đọc cùng: [Hồ sơ phân loại hệ thống](definitions/system_certification.md#defc-s83-system-classification-record).
+- Đọc cùng: [Hồ sơ phân loại hệ thống](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@ Mỗi hệ thống có một hoặc nhiều loại phụ thuộc sau:
 Xác định và ghi loại phụ thuộc như sau:
 
 - **Dùng mức phụ thuộc mạnh nhất:** xét điều kiện bình thường, suy giảm và đối kháng. Bao gồm phụ thuộc qua chuỗi, hệ thống cùng hoạt động hoặc cộng dồn qua nhiều hệ thống.
-- **Ghi cạnh lớp hệ thống:** [Hồ sơ phân loại hệ thống](definitions/system_certification.md#defc-s83-system-classification-record) phải nêu cả hai. Chữ thường trùng nhưng kết quả này không thay kết quả kia. Chẳng hạn nhà sản xuất rất lớn có thể ở lớp A chỉ do rủi ro trong khi người mua chỉ phụ thuộc ở Dep-L.
+- **Ghi cạnh lớp hệ thống:** [Hồ sơ phân loại hệ thống](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) phải nêu cả hai. Chữ thường trùng nhưng kết quả này không thay kết quả kia. Chẳng hạn nhà sản xuất rất lớn có thể ở lớp A chỉ do rủi ro trong khi người mua chỉ phụ thuộc ở Dep-L.
 - **Nơi sử dụng:** loại phụ thuộc giúp xác định ai là Người quản trị hệ thống thiết yếu ([Tiểu mục 9-A §6 Phân loại với tư cách người quản lý](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) và liệu một thành phần có thể chịu nghĩa vụ nhẹ hơn ([CS-8.305 §7 Quản trị, tiết lộ và khiếu nại phân loại](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).

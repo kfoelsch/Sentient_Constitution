@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 சவால் எங்கு செல்கிறது
 
-[துறைக்குரிய கணிசத்தன்மை](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) அடிப்படையிலான வகைப்பாட்டு முடிவு ஏற்கெனவே உள்ள வழியில் சவால் செய்யப்படும். புதிய அலுவலகம், மன்றம் அல்லது கட்டணம் சேர்க்கப்படாது:
+[துறைக்குரிய கணிசத்தன்மை](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) அடிப்படையிலான வகைப்பாட்டு முடிவு ஏற்கெனவே உள்ள வழியில் சவால் செய்யப்படும். புதிய அலுவலகம், மன்றம் அல்லது கட்டணம் சேர்க்கப்படாது:
 
 - **அமைப்பிற்கு:** [CS-8.305 §7.4 அமைப்பு வகைப்பாட்டுப் பதிவைச் சவால் செய்தல்](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
 - **நிறுவனத்திற்கு:**

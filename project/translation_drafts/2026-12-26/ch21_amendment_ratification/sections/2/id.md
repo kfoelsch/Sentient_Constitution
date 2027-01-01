@@ -16,9 +16,9 @@ Konstitusi yang tidak dapat berubah akan gagal, dan yang dapat diubah diam-diam 
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa bab ini:
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): setiap perubahan dipublikasikan dan terbuka terhadap keberatan sebelum berlaku;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): setiap perubahan dapat ditelusuri kepada pengusul dan pemberi persetujuan;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): perubahan ditinjau secara terbuka, tidak dibuat diam-diam;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): setiap perubahan dipublikasikan dan terbuka terhadap keberatan sebelum berlaku;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): setiap perubahan dapat ditelusuri kepada pengusul dan pemberi persetujuan;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): perubahan ditinjau secara terbuka, tidak dibuat diam-diam;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani bab ini:
     - [Kesejahteraan](core_00.000_preamble.md#flourishing): Konstitusi dapat diperbaiki bagi para sentien tanpa kehilangan kepercayaan mereka;
     - [Kesinambungan](core_00.000_preamble.md#continuity): cara perubahan yang adil menjaga teks tetap hidup tanpa merusaknya;

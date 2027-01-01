@@ -42,4 +42,4 @@
     - দখল; অথবা
     - প্রক্রিয়াগত বিকৃতি।
 
-**সাংবিধানিক আলোচনায় যুব আসন:** সংবিধান সংশোধন বা [মৌলিক সাংবিধানিক নির্বাচন](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) আলোচনার জন্য লটারিতে নির্বাচিত সংস্থা অন্তত একটি [যুব আসন](definitions/development_family_care.md#defp34-youth-seat) রাখে, কারণ সাংবিধানিক পরিবর্তন তরুণদের দীর্ঘতম সময় বাঁধে। বাকি লটারির একই প্রকাশিত নিয়মে যোগ্য সত্তাদের মধ্য থেকে পৃথক লটারিতে আসন পূরণ হয়।
+**সাংবিধানিক আলোচনায় যুব আসন:** সংবিধান সংশোধন বা [মৌলিক সাংবিধানিক নির্বাচন](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) আলোচনার জন্য লটারিতে নির্বাচিত সংস্থা অন্তত একটি [যুব আসন](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat) রাখে, কারণ সাংবিধানিক পরিবর্তন তরুণদের দীর্ঘতম সময় বাঁধে। বাকি লটারির একই প্রকাশিত নিয়মে যোগ্য সত্তাদের মধ্য থেকে পৃথক লটারিতে আসন পূরণ হয়।

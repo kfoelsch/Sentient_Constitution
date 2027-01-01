@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Origen: [Artículo XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Gobernanza, continuidad y reajuste de referencia en la transición de adopción*).
-- Leer junto con: [Transición de adopción](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- Leer junto con: [Transición de adopción](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@ En la práctica, tratar una transición de adopción como una lista lineal de ta
 **Fundamento:**
 
 - Preámbulo:
-  - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims) — [Prosperidad](definitions/apex_flourishing_aim.md#flourishing-constitutional) y [Continuidad](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims) — [Prosperidad](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) y [Continuidad](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad) — Participación, supervisión, rendición de cuentas y puntualidad;
 - Principios del capítulo dos:
   - [§3 Objetivo fundamental: bienestar](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); y

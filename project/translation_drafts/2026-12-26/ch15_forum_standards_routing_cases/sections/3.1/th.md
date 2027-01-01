@@ -22,7 +22,7 @@
    - ผลการรับรองความสอดคล้องของระบบและสถาบัน ตั้งแต่การรับรองแบบมีเงื่อนไขถึงการรับรองใหม่และถอนการรับรอง อยู่ภายใต้ [ซับคอร์ 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes), [ซับคอร์ 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) และ [ซับคอร์ 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) บทบาทองค์ประกอบอยู่ใน [ซับคอร์ 8-D §3.1 การกำกับเวทีและบทบาทองค์ประกอบ](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)
    - การรับรอง**ไม่**แทนการวัดสถานะ ([ซับคอร์ 8-F §6 ความสัมพันธ์กับบันทึกถาวร](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing))
 
-2. **กระบวนการบันทึกสถานะ** (บทที่สิบถึงสิบสี่ ใช้บทที่สองถึงสี่และบรรทัดฐานปฏิบัติ [ประมวล](definitions/corpus_and_authority.md#defi13-corpus) ที่กำหนดในข้อพิพาท)
+2. **กระบวนการบันทึกสถานะ** (บทที่สิบถึงสิบสี่ ใช้บทที่สองถึงสี่และบรรทัดฐานปฏิบัติ [ประมวล](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) ที่กำหนดในข้อพิพาท)
    - การจัดส่งตามประเด็นหลัก การทบทวนเนื้อหาตามที่มอบหมาย การโอน การรวมเรื่อง การประสานการรับรอง และลำดับการเยียวยาสำหรับข้อพิพาทเกี่ยวกับสถานะ
    - บันทึกสถานะ ผล และการกำหนดการประพฤติมิชอบขัดรัฐธรรมนูญ (ACMD) อยู่ภายใต้บทที่สิบและสิบสี่ การยื่นคดีเพียงอย่างเดียวไม่ก่อสถานะ และคำบรรยายเวทีแทนการวัดตามบทที่สิบไม่ได้ ([ซับคอร์ 10-B §4.7 ขอบเขตเวที](subcore_10.020_standing_assessment.md#47-forum-boundary))
 

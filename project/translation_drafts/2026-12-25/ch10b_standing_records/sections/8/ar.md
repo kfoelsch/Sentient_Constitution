@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*المحتويات الدنيا وحالة المراجعة*)؛
     - [§6.4](#64-versioning) (*إدارة الإصدارات*)؛
   - **الأدلة:**
-    - [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*سلسلة حيازة الأدلة*).
+    - [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*سلسلة حيازة الأدلة*).
 - أركان الرباعية: **المساءلة** (فاعل مسمى يجيب عن كل إدخال) و**الرقابة** (لا يتحقق طرف من ادعائه). الغايتان الرئيسيتان **الازدهار** و**الاستمرارية**.
 - يُقرأ مع:
   - **الأدلة وحسن النية:**
     - [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*معيار الأدلة الذي يطبقه مقعد التحقق على أقوال المسجل والأطراف*)؛
-    - [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) (*افتراض الصراحة لا الدقة*)؛
+    - [Good Faith](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*افتراض الصراحة لا الدقة*)؛
   - **الطعن:**
-    - [قابلية الطعن](definitions/accountability_and_redress.md#defa-s17-contestability) و
+    - [قابلية الطعن](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) و
     - [المادة XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*الطعن المقدم على السجل يسجل ويوجه قبل أي إيداع*)؛
     - [Chapter Fifteen §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*الطعن في السجلات بعد وصولها إلى المنتدى*)؛
   - **الوقت والنسخ:**

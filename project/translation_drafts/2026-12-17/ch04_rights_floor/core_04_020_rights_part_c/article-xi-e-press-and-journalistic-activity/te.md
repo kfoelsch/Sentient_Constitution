@@ -16,10 +16,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [పత్రికలు మరియు పాత్రికేయ కార్యకలాపం](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [O](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [M](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [A](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [C](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-c)
-- [కఠిన పరిశీలన](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
-- [అవసరం](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [దామాషా](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [పత్రికలు మరియు పాత్రికేయ కార్యకలాపం](definitions/subcore_03.continuity_privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [M](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-c)
+- [కఠిన పరిశీలన](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-c)
+- [అవసరం](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [దామాషా](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -28,7 +28,7 @@
 
 ఈ ఆర్టికల్ జర్నలిస్టు కార్యకలాపానికి మెరుగైన రక్షణను, విమర్శాత్మక నివేదికల కనిష్ఠ ప్రమాణాన్ని నిర్దేశిస్తుంది:
 
-- **పత్రికా రంగం, జర్నలిస్టు కార్యకలాపం (కఠిన పరిశీలన):** వార్తల సేకరణ, మూలాల రక్షణ, దర్యాప్తు, జర్నలిజంగా పనిచేసే ప్రచురణ వంటి జర్నలిస్టు కార్యకలాపాన్ని లక్ష్యంగా చేసుకునే ప్రభుత్వ, ఆపరేటర్ చర్యలు [కఠిన పరిశీలన](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny)కు లోబడతాయి.
+- **పత్రికా రంగం, జర్నలిస్టు కార్యకలాపం (కఠిన పరిశీలన):** వార్తల సేకరణ, మూలాల రక్షణ, దర్యాప్తు, జర్నలిజంగా పనిచేసే ప్రచురణ వంటి జర్నలిస్టు కార్యకలాపాన్ని లక్ష్యంగా చేసుకునే ప్రభుత్వ, ఆపరేటర్ చర్యలు [కఠిన పరిశీలన](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny)కు లోబడతాయి.
   - ఈ నిబంధన జర్నలిస్టులుగా గుర్తించబడిన సంవేదనశీలులకు ప్రత్యేక హక్కుల కనిష్ఠ ప్రమాణాన్ని సృష్టించదు.
   - ఒక చర్య జర్నలిస్టు కార్యకలాపాన్ని దెబ్బతీయడమే లక్ష్యంగా ఉన్నప్పుడు:
     - **అవసరత**, **అనుపాతబద్ధత** పరిశీలన కఠినమవుతుంది;

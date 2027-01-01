@@ -13,7 +13,7 @@
 Un verrou n’est permanent que si le forum qui l’établit consigne dans son dossier, sur la base des constats vérifiés d’infraction, l’un de deux motifs :
 
 - **Conduite anticonstitutionnelle généralisée :** une désignation finale de [Chapitre Quatorze](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), avec le constat que la conduite traverse le contrôle, le fonctionnement ou la finalité du sujet, de sorte qu’aucune partie ne peut en être séparée et jugée digne de confiance ; ou
-- **Préjudice irréversible non réparé :** [Préjudice irréversible](definitions/harm_and_proportionality.md#defa16-irreversible-harm) vérifié dont la réparation due n’a pas été fournie et ne peut l’être par restitution ou restauration de substitution licite. L’insolvabilité du sujet ne suffit pas à rendre la réparation impossible. Ce motif est consigné ou confirmé au bilan final, lorsque le résultat de la liquidation est connu, et non lors de l’ordonnance.
+- **Préjudice irréversible non réparé :** [Préjudice irréversible](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) vérifié dont la réparation due n’a pas été fournie et ne peut l’être par restitution ou restauration de substitution licite. L’insolvabilité du sujet ne suffit pas à rendre la réparation impossible. Ce motif est consigné ou confirmé au bilan final, lorsque le résultat de la liquidation est connu, et non lors de l’ordonnance.
 
 - **Quels verrous peuvent être permanents :**
   - Seul le verrou de Réformation par dissolution est défini ici comme pouvant être permanent.

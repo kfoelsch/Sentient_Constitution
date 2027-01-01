@@ -26,8 +26,8 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): составляющие, за которые отвечает файл:
-    - [Подотчётность](definitions/apex_accountability_leg.md#accountability): статус основан на установленных фактах, чтобы заслуги и вина относились к нужной стороне;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): факты проверяются и записываются до того, как на них полагаются;
+    - [Подотчётность](definitions/subcore_03.apex_accountability_leg.md#accountability): статус основан на установленных фактах, чтобы заслуги и вина относились к нужной стороне;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): факты проверяются и записываются до того, как на них полагаются;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит файл:
     - [Процветание](core_00.000_preamble.md#flourishing): сознающее существо не судят по слухам или популярности;
     - [Непрерывность](core_00.000_preamble.md#continuity): надёжные записи сохраняют доверие к системе статуса со временем;

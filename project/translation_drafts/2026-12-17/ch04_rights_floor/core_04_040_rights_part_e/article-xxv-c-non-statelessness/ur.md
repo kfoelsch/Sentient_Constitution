@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں (O · M · A · C)</span></strong></summary>
 
-- [بے حیثیت ہونے سے تحفظ](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [بے حیثیت ہونے سے تحفظ](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 <br>
@@ -36,10 +36,10 @@
 - **ضمانت:** کسی sentient کو ایسے نظام کے بغیر نہیں کیا جا سکتا جو:
   - اس کے بنیادی Rights-Floor کو تسلیم کرے؛
   - **دفعہ XXVIII** (*Standing اور شرکت کی حیثیت*) کے تحت اس کے standing کا فیصلہ کرے؛ اور
-  - [ازالہ اور اصلاح](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) کے راستے فراہم کرے۔
+  - [ازالہ اور اصلاح](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) کے راستے فراہم کرے۔
 
-  ہر کام محض رسمی نہیں بلکہ حقیقی ہو: sentient اس تک پہنچ سکے، ایسے فورم کے ذریعے جو اس کی بات سنے۔ یہ **صفر نظام سے بچاؤ کی شناختی کم از کم ضمانت** ہے اور [Sentient کو خارج نہ کرنا](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) کے تحت لاگو ہوتی ہے۔
-- **شناخت میزبانی یا شہریت نہیں:** شناخت کا مطلب ہے کہ کوئی نظام اوپر کے تین کاموں کا جواب دہ ہو۔ صرف شناخت sentient کو اس نظام میں رہنے، اس کی میزبانی پانے یا مکمل مقامی علاقائی سیاسی حق رکھنے کا اہل نہیں بناتی؛ یہ باب تین کے [شناخت بمقابلہ میزبانی](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) کے مطابق ہے۔ جغرافیے سے آزاد شرکت اور حصہ ڈالنے کے لیے شناخت کیا ضمانت دیتی ہے، یہ **دفعہ XXV-E** (*شناخت یافتہ Sentients اور غیر علاقائی شرکت*) میں ہے۔
+  ہر کام محض رسمی نہیں بلکہ حقیقی ہو: sentient اس تک پہنچ سکے، ایسے فورم کے ذریعے جو اس کی بات سنے۔ یہ **صفر نظام سے بچاؤ کی شناختی کم از کم ضمانت** ہے اور [Sentient کو خارج نہ کرنا](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) کے تحت لاگو ہوتی ہے۔
+- **شناخت میزبانی یا شہریت نہیں:** شناخت کا مطلب ہے کہ کوئی نظام اوپر کے تین کاموں کا جواب دہ ہو۔ صرف شناخت sentient کو اس نظام میں رہنے، اس کی میزبانی پانے یا مکمل مقامی علاقائی سیاسی حق رکھنے کا اہل نہیں بناتی؛ یہ باب تین کے [شناخت بمقابلہ میزبانی](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) کے مطابق ہے۔ جغرافیے سے آزاد شرکت اور حصہ ڈالنے کے لیے شناخت کیا ضمانت دیتی ہے، یہ **دفعہ XXV-E** (*شناخت یافتہ Sentients اور غیر علاقائی شرکت*) میں ہے۔
 
 **کن چیزوں کو شامل نہیں کیا گیا:**
 

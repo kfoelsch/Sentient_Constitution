@@ -1,6 +1,6 @@
 # Def.I-I6 - hi
 
-<!-- AI-assisted draft, unreviewed. Source: definitions/corpus_and_authority.md, definition SHA-256 cb47df3d772977779dd8d8ea4dc1d1e878e76e4debcf3727a5522f61a2a77e63. -->
+<!-- AI-assisted draft, unreviewed. Source: definitions/corpus_and_authority.md, definition SHA-256 964804ae81f6668dde296f8cbb16be30574abbb8c136558f8a7496980943362a. -->
 
 <a id="documented-legitimacy-mechanism"></a>
 
@@ -19,10 +19,10 @@
   - [अनुच्छेद X-B: शासन में भागीदारी और मतदान का अधिकार](../../../../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement);
   - [अनुच्छेद XIV-A: प्रणाली में हितधारकों की भागीदारी और प्रतिनिधित्व](../../../../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation)।
 - साथ पढ़ें:
-  - [संवैधानिक अनुबंध स्तर](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer),
-  - [संस्थापक संवैधानिक चयन](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice),
-  - [शासन](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance),
-  - [चुनौतीयोग्यता](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability)।
+  - [संवैधानिक अनुबंध स्तर](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer),
+  - [संस्थापक संवैधानिक चयन](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice),
+  - [शासन](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance),
+  - [चुनौतीयोग्यता](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)।
 - स्तर: **संवैधानिक अनुबंध स्तर (CCL)**। यह पहले से अधिकृत प्रणालियों में **प्रणाली हितधारक भागीदारी (SSP)** से अलग है।
 
 </details>
@@ -44,27 +44,27 @@
     - **बचाव नहीं:** इनमें से कोई शासन का अधिकार नहीं देता:
       - मौन, केवल प्रणाली का उपयोग, बाजार में उपस्थिति या विपणन अनुरूपता; या
       - अलिखित प्रथा या अप्रकाशित नियम।
-  - **दायरे से बाहर:** पहले से अधिकृत प्रणालियों में साधारण हितधारक निर्णय, जो अनुच्छेद X-C (हितधारक की भूमिका और भागीदारी अधिकार) और अनुच्छेद XIV (प्रणाली हितधारक भागीदारी, प्रतिनिधित्व और उचित प्रक्रिया) के तहत [हितधारक भार](../../../../z_subcore_definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) का अनुसरण करते हैं।
+  - **दायरे से बाहर:** पहले से अधिकृत प्रणालियों में साधारण हितधारक निर्णय, जो अनुच्छेद X-C (हितधारक की भूमिका और भागीदारी अधिकार) और अनुच्छेद XIV (प्रणाली हितधारक भागीदारी, प्रतिनिधित्व और उचित प्रक्रिया) के तहत [हितधारक भार](../../../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) का अनुसरण करते हैं।
 <a id="documented-legitimacy-mechanism-a"></a>
 - **मापन और मूल्यांकन कैसे करें**
-  - **प्रमुख माप:** [जवाबदेही मापन परिवार](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — क्या पुरस्कार संरचनाएँ, बाजार शक्ति और उत्तर देने का दायित्व कर्तव्यों को वास्तविक रखते हैं? यहाँ इससे पूछें कि शासन का दावा किसी प्रकाशित, लेखापरीक्षणयोग्य नियम तक पहुँचता है जिसे शासित जाँच और चुनौती दे सकते हैं, या आकार, लोकप्रियता या नियंत्रण पर टिका है।
+  - **प्रमुख माप:** [जवाबदेही मापन परिवार](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) — क्या पुरस्कार संरचनाएँ, बाजार शक्ति और उत्तर देने का दायित्व कर्तव्यों को वास्तविक रखते हैं? यहाँ इससे पूछें कि शासन का दावा किसी प्रकाशित, लेखापरीक्षणयोग्य नियम तक पहुँचता है जिसे शासित जाँच और चुनौती दे सकते हैं, या आकार, लोकप्रियता या नियंत्रण पर टिका है।
 
     **प्रमुख मूल्यांकन:**
     - **क्या वैध तंत्र मौजूद है?**
       - जाँचें कि तंत्र मौजूद है, जानबूझकर चुना गया है और उस जगह प्रकाशित है जहाँ प्रभावित लोग उसे पा सकें।
       - जाँचें कि वह [अध्याय उन्नीस §3.1 तंत्रों के परिवार, लेखापरीक्षणयोग्यता और बहुलता](../../../../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism) में मान्य परिवार से है या अनुच्छेद XIV-A (प्रणाली में हितधारकों की भागीदारी और प्रतिनिधित्व) की वैधता जाँचों से गुजरने वाला मिश्रित तंत्र है।
     - **क्या इसकी लेखापरीक्षा और चुनौती संभव है?**
-      - लेखापरीक्षणयोग्यता जाँचें: अभिलेख प्रणाली के वर्गीकरण और [सार्थक प्रभाव](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) के अनुपात में प्राधिकार का विस्तार, नवीकरण या पुनःप्राधिकरण की आवृत्ति और प्रत्यायोजित शक्ति की वास्तविक सीमाएँ दिखाएँ।
-      - जाँचें कि प्राधिकरण पर विवाद, विचलन या कब्जे की स्थिति में [चुनौतीयोग्य](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) अपील मार्ग हैं और जहाँ संभव हो शांतिपूर्ण उत्तराधिकार या पुनःप्राधिकरण का मार्ग है।
+      - लेखापरीक्षणयोग्यता जाँचें: अभिलेख प्रणाली के वर्गीकरण और [सार्थक प्रभाव](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) के अनुपात में प्राधिकार का विस्तार, नवीकरण या पुनःप्राधिकरण की आवृत्ति और प्रत्यायोजित शक्ति की वास्तविक सीमाएँ दिखाएँ।
+      - जाँचें कि प्राधिकरण पर विवाद, विचलन या कब्जे की स्थिति में [चुनौतीयोग्य](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) अपील मार्ग हैं और जहाँ संभव हो शांतिपूर्ण उत्तराधिकार या पुनःप्राधिकरण का मार्ग है।
     - **विशेष मामले:**
-      - जब तंत्र [संस्थापक संवैधानिक चयन](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) तय करता है, जाँचें कि वह राजनीतिक समानता के न्यूनतम मान के तहत हर पात्र संवेदनशील सत्ता को समान मत देता है ([अध्याय उन्नीस §6.1 अधिकार और पात्रता](../../../../core_19.000_governance.md#61-entitlement-and-eligibility))।
+      - जब तंत्र [संस्थापक संवैधानिक चयन](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) तय करता है, जाँचें कि वह राजनीतिक समानता के न्यूनतम मान के तहत हर पात्र संवेदनशील सत्ता को समान मत देता है ([अध्याय उन्नीस §6.1 अधिकार और पात्रता](../../../../core_19.000_governance.md#61-entitlement-and-eligibility))।
       - जब वह लॉटरी का उपयोग करता है, अध्याय उन्नीस §3.1 (तंत्रों के परिवार, लेखापरीक्षणयोग्यता और बहुलता) का लॉटरी सत्यनिष्ठा न्यूनतम लागू करें।
 <a id="documented-legitimacy-mechanism-c"></a>
 - **क्या कायम रहना चाहिए**
   - **प्राथमिक विफलता:** प्रलेखित वैधता तंत्र के बिना शासन प्राधिकार का दावा या प्रयोग, या मौन, उपयोग, बाजार उपस्थिति या ब्रांड को ऐसा तंत्र मानना।
   - **द्वितीयक विफलता:** ऐसा तंत्र जिसकी लेखापरीक्षा या चुनौती संभव नहीं, जिसमें अप्रकाशित शर्तें, अपील मार्गों का अभाव या संभव पुनःप्राधिकरण के बावजूद अपरीक्षणीय सत्ता निरंतरता हो।
   - **तृतीयक विफलता:**
-    - तंत्र में प्रभाव-आधारित भार जोड़कर [संस्थापक संवैधानिक चयन](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) की राजनीतिक समानता के न्यूनतम मान से बचना; या
+    - तंत्र में प्रभाव-आधारित भार जोड़कर [संस्थापक संवैधानिक चयन](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) की राजनीतिक समानता के न्यूनतम मान से बचना; या
     - लॉटरी, सभाओं या अन्य भागीदारी रूपों को वैधता का नाटक बनाना जबकि हितबद्ध प्राधिकार एजेंडा, साक्ष्य, संचालन या उत्तर नियंत्रित करता हो।
 
 ---

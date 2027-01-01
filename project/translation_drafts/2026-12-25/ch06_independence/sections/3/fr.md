@@ -80,10 +80,10 @@ Les flèches en pointillés à l'intérieur du groupe de sièges montrent un cyc
 
 Chaque acte matériellement contraignant comporte quatre sièges fonctionnellement distincts. Le chapitre cinq fournit leurs significations canoniques ; cette section indique les règles de placement et d'incompatibilité entre processus :
 
-1. **[Siège initial](definitions/governance_architecture.md#defa-s32-initiating-seat)** — demande, propose, opère, revendique ou commence de toute autre manière l'acte.
-2. **[Siège de vérification ou d’autorisation](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — vérifie les preuves et l'autorité par rapport à la norme en vigueur et vérifie, autorise, refuse ou conditionne l'acte.
-3. **[Siège de consignation](definitions/governance_architecture.md#defa-s37-record-seat)** — saisit, versions, conserve, conserve et publie le [Dossier d'acte](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) de ce que le siège de vérification ou d'autorisation a déterminé.
-4. **[Siège de contestation](definitions/governance_architecture.md#defa-s31-contest-seat)** — reçoit et examine une contestation, ordonne des corrections ou des limites lorsque cela est autorisé, et achemine tout problème hors de son autorité.
+1. **[Siège initial](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — demande, propose, opère, revendique ou commence de toute autre manière l'acte.
+2. **[Siège de vérification ou d’autorisation](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — vérifie les preuves et l'autorité par rapport à la norme en vigueur et vérifie, autorise, refuse ou conditionne l'acte.
+3. **[Siège de consignation](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — saisit, versions, conserve, conserve et publie le [Dossier d'acte](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) de ce que le siège de vérification ou d'autorisation a déterminé.
+4. **[Siège de contestation](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — reçoit et examine une contestation, ordonne des corrections ou des limites lorsque cela est autorisé, et achemine tout problème hors de son autorité.
 
 Ces sièges s’appliquent aussi bien aux intendants humains qu’aux intendants de l’IA. Si un système exécute un acte, le signe, puis utilise son propre journal comme preuve, il occupe simultanément les postes d'initiation, de vérification et d'enregistrement. L'automatisation du processus ne rend pas le contrôle indépendant.
 

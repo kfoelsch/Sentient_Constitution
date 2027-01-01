@@ -26,8 +26,8 @@
   - [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) legitimacy context for collective change.
 - Subsections: [§§ 3–12](#3-amendment-procedure-requirements) amendment procedure, procedural and custody validity suite (Procedural Tests 2–4), and ratification.
 - Downstream:
-  - Adoption documents and edition custody tie to the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](z_subcore_definitions/corpus_and_authority.md#defi13-corpus).
-  - The [Corpus and Authority Stack](z_subcore_definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) defines the related authority cluster (Def.I1).
+  - Adoption documents and edition custody tie to the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
+  - The [Corpus and Authority Stack](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) defines the related authority cluster (Def.I1).
   - Invalidity remediation interfaces with owner implementation layers.
 - Read with: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) publication, burden, and traceability requirements invoked in Procedural Test 2 and §3.
 </details>
@@ -40,7 +40,7 @@ Chapter Twenty-One (*Amendment and Ratification*) is the constitutional owner of
 
 *In plain terms: a change can be substantively fine and still fail because of how it was made. This chapter is the procedural and paperwork spine for legitimate change, and it holds amendments to a procedure that is real: a published proposal, a clear chain of authority and custody that proves the text is the real one, and a contest path that works, so that independent reviewers and the public can challenge the change. A rights-affecting update must not snap irreversibly into place before those guardrails have actually run. Ticking procedural boxes cannot save a change that fails the substance check or the publication, custody, or contestability tests.*
 
-**Purpose:** This Constitution, including its [subcore](z_subcore_definitions/corpus_and_authority.md#subcore), and the implementation text in its [Corpus](z_subcore_definitions/corpus_and_authority.md#defi13-corpus) may be amended to improve protection, clarity, binding effect, or institutional fitness under changing conditions. All three are amended by the one procedure in **section 3**. Every amendment is subject to **Chapter Twenty** (*Non-Regression and Substantive Amendment Validity*), **Chapter Twenty-Two** (*Expansion, Supremacy, and External Legal Orders*), and the validity conditions in this chapter.
+**Purpose:** This Constitution, including its [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore), and the implementation text in its [Corpus](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) may be amended to improve protection, clarity, binding effect, or institutional fitness under changing conditions. All three are amended by the one procedure in **section 3**. Every amendment is subject to **Chapter Twenty** (*Non-Regression and Substantive Amendment Validity*), **Chapter Twenty-Two** (*Expansion, Supremacy, and External Legal Orders*), and the validity conditions in this chapter.
 
 **Role:** The chapter is the procedural half of change validity. It covers whether a change was made the right way, and what happens when it was not:
 
@@ -98,9 +98,9 @@ A constitution that cannot change will fail, and one that can be changed quietly
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): every change is published and open to challenge before it takes effect;
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): each change is traceable to who proposed and approved it;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): changes are reviewed in the open, not made in the dark;
+    - [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): every change is published and open to challenge before it takes effect;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): each change is traceable to who proposed and approved it;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): changes are reviewed in the open, not made in the dark;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): the Constitution can improve for sentients without losing their trust;
     - [Continuity](core_00.000_preamble.md#continuity): a fair way to change keeps the text alive without breaking it;
@@ -138,17 +138,17 @@ This section sets what the procedure covers (§3.1 *Scope of the Procedure*), ho
 
 - Upstream: [§1](#1-purpose-role-and-scope) *Purpose*.
 - Downstream: [§3.2](#32-proposal-hearing-and-comment-window) proposal, hearing, and comment window.
-- Read with: [Chapter Three *Corpus*](z_subcore_definitions/corpus_and_authority.md#defi13-corpus) and [*Subcore*](z_subcore_definitions/corpus_and_authority.md#subcore).
+- Read with: [Chapter Three *Corpus*](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) and [*Subcore*](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore).
 </details>
 
 <br>
 
 *In plain terms: one procedure amends the core files, the subcore, and the implementation text, and core text cannot be changed by slipping it into an implementation edit.*
 
-This procedure amends every tier of this Constitution and its [Corpus](z_subcore_definitions/corpus_and_authority.md#defi13-corpus):
+This procedure amends every tier of this Constitution and its [Corpus](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus):
 
 - **Core files:** a change to the core is an amendment of this Constitution.
-- **Subcore files:** a change to a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file is an amendment of this Constitution.
+- **Subcore files:** a change to a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file is an amendment of this Constitution.
 - **Implementation text:** an implementation text file listed in the Corpus is amended by the same procedure.
 
 Every such change follows this chapter in full, including high scrutiny under **section 4** where it affects rights. A change to core or subcore text may not be made as an edit to implementation text.
@@ -160,7 +160,7 @@ Every such change follows this chapter in full, including high scrutiny under **
 
 - Upstream:
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) high scrutiny;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 and [Proposal Publication Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 and [Proposal Publication Integrity](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7) (stewards' duty to those the system affects);
   - [Chapter Twenty §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (20.000 §4)Substantive Test 1 and who decides it.
 - Downstream: [§10](#10-provisional-effect-rule) provisional effect; [§3.3](#33-recorded-effectiveness) recorded effectiveness.
@@ -190,7 +190,7 @@ The **Constitutional Forum** takes up a proposal for determination when it has a
 
 - **From the community:**
   - sign-off by at least 1% of the electorate for governance voting under [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility), counted for the community that adopted the text the change would alter; or
-  - the institution that holds [governing authority](core_19.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) for the community that adopted the text the change would alter, including an assembly where it holds that authority, puts the change forward by a recorded decision taken under its [documented legitimacy mechanism](z_subcore_definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) and entered on the Forum Case Record;
+  - the institution that holds [governing authority](core_19.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) for the community that adopted the text the change would alter, including an assembly where it holds that authority, puts the change forward by a recorded decision taken under its [documented legitimacy mechanism](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) and entered on the Forum Case Record;
 - **From a forum, office, or steward group:**
   - a vote in favor by a majority of the members then seated of any forum, taken in a recorded decision of that forum;
   - a vote in favor by a majority of the decision-makers then seated of any one [Independent Office](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent), taken in a recorded decision of that office; or
@@ -262,7 +262,7 @@ Amendments take effect only on a stated effective date or event recorded in the 
 
 *In plain terms: if you are changing something that touches rights, forums' paths, or integrity rules, expect a harder lane — independent eyes and a public, contestable official record before it counts as adopted.*
 
-Any proposed amendment that materially affects Chapter Four Rights Floors, adjudication pathways, or integrity and oversight conditions must receive [High Scrutiny](z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny). It must receive independent review and contestable publication before adoption.
+Any proposed amendment that materially affects Chapter Four Rights Floors, adjudication pathways, or integrity and oversight conditions must receive [High Scrutiny](z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny). It must receive independent review and contestable publication before adoption.
 
 ### 5. Burden of Justification and Public Traceability
 <details>
@@ -296,14 +296,14 @@ The proposer's claims are tested independently, not taken on trust:
 
 - Upstream: [§1](#validity-floor) validity-floor rule; [§5](#5-burden-of-justification-and-public-traceability) justification content.
 - Downstream: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) Procedural Test 3 custody; [§3.2](#32-proposal-hearing-and-comment-window) proposal and comment window.
-- Read with: [Proposal Publication Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*the general test this section applies*); [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) burden and traceability requirements cited in operative text.
+- Read with: [Proposal Publication Integrity](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*the general test this section applies*); [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) burden and traceability requirements cited in operative text.
 </details>
 
 <br>
 
 *In plain terms: Procedural Test 2 is the "did you actually publish a real proposal with enough detail and time for **affected** **parties** to respond" test — shadow drafts and last-second rewrites that nobody can review do not pass.*
 
-A proposed amendment is invalid unless its publication meets [Proposal Publication Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity). For an amendment:
+A proposed amendment is invalid unless its publication meets [Proposal Publication Integrity](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity). For an amendment:
 
 - **Elements:** the publication includes the exact proposed text, the scope of the amendment, the provisions it affects, its expected impacts, the justification required by **section 5**, and the contest pathways.
 - **Response window:** the window is the amendment comment window in **section 3.2**, and a change to the wording restarts it as that subsection provides.
@@ -315,18 +315,18 @@ A proposed amendment is invalid unless its publication meets [Proposal Publicati
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 proposal publication integrity.
-- Downstream: [§12](#12-ratification-and-adoption) documents and custody expectations; consistency requirements under the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](z_subcore_definitions/corpus_and_authority.md#defi13-corpus).
+- Downstream: [§12](#12-ratification-and-adoption) documents and custody expectations; consistency requirements under the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 - Read with:
-  - [Record Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s118-record-integrity) and [Attribution Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s13-attribution-integrity), the general tests this section applies.
-  - the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](z_subcore_definitions/corpus_and_authority.md#defi13-corpus) and [README.md](README.md) for edition identifiers.
-  - [Corpus and Authority Stack](z_subcore_definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (Def.I1 cluster).
+  - [Record Integrity](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) and [Attribution Integrity](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity), the general tests this section applies.
+  - the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) and [README.md](README.md) for edition identifiers.
+  - [Corpus and Authority Stack](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (Def.I1 cluster).
 </details>
 
 <br>
 
 *In plain terms: Procedural Test 3 is the chain-of-custody test — if nobody can tell which text is authoritative, who approved it, or when it took effect, the amendment does not constitutionally exist as binding.*
 
-A proposed amendment is invalid unless the amendment records meet [Record Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s118-record-integrity) and its chain of authority meets [Attribution Integrity](z_subcore_definitions/accountability_and_redress.md#defa-s13-attribution-integrity). For an amendment:
+A proposed amendment is invalid unless the amendment records meet [Record Integrity](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) and its chain of authority meets [Attribution Integrity](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity). For an amendment:
 
 - **Records:** the adoption document, edition identifier, effective date, and custodian chain are present, consistent, and reliable, measured against **section 12** (*Ratification and Adoption*) and **Corpus** custody controls;
 - **Authority:** anyone can tell which text is authoritative, who approved it, under what authority, and when it took effect.
@@ -338,14 +338,14 @@ A proposed amendment is invalid unless the amendment records meet [Record Integr
 
 - Upstream: [§4](#4-high-scrutiny-for-rights-affecting-changes) independent review expectation; [§7](#7-procedural-test-3--authority-chain-and-custody-validity) custody baseline.
 - Downstream: [§9](#9-review-triggers) automatic high scrutiny; [§10](#10-provisional-effect-rule) irreversible effect timing.
-- Read with: [Contestability](z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) (*the general test this section applies*); [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) contest pathways; [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) independent constitutional review.
+- Read with: [Contestability](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) (*the general test this section applies*); [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) contest pathways; [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) independent constitutional review.
 </details>
 
 <br>
 
 *In plain terms: Procedural Test 4 blocks amendments that kill meaningful pushback — no fake consultation, no bullying **stakeholders** into waiving audit or standing, and no skipping independent review where the chapter demands it.*
 
-A proposed amendment is invalid unless the process that makes it meets [Contestability](z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability). For an amendment, that means the process does not:
+A proposed amendment is invalid unless the process that makes it meets [Contestability](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability). For an amendment, that means the process does not:
 
 - foreclose meaningful contest of the proposal;
 - skip or suppress the independent review that **section 4** requires for high scrutiny; or
@@ -454,7 +454,7 @@ Decision records must identify scope, affected acts, remediation obligations, an
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§11.1](#111-effect-of-an-invalidity-finding) effect of the finding.
-- Downstream: [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation); [Contestability](z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) remedy pathways.
+- Downstream: [Evidence Preservation](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); [Contestability](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) remedy pathways.
 </details>
 
 <br>
@@ -463,7 +463,7 @@ Decision records must identify scope, affected acts, remediation obligations, an
 
 On invalidity determination, adopters must publish a time-bounded remediation plan that:
 - restores controlling prior protections or stricter lawful protections
-- preserves evidence under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation) and audit trails
+- preserves evidence under [Evidence Preservation](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) and audit trails
 - provides contestable remedy pathways proportionate to impact and dependency
 
 <a id="113-serious-misconduct-referral"></a>
@@ -499,7 +499,7 @@ The referral record goes to the chapters that measure, integrate, and designate 
 - Upstream: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) custody validity; [Chapter Twenty-Two §5.1](core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (22.000 §5.1)internal hierarchy for adopters.
 - Subsections: [§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties).
 - Downstream: [§3](#3-amendment-procedure-requirements) notice and recorded effectiveness.
-- Read with: **[CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** classification referenced in §12.1; [Chapter Three *Corpus*](z_subcore_definitions/corpus_and_authority.md#defi13-corpus).
+- Read with: **[CS-8.305](z_corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** classification referenced in §12.1; [Chapter Three *Corpus*](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 </details>
 
 <br>
@@ -544,7 +544,7 @@ This Constitution binds a steward, organization, federation of bodies, or jurisd
 
 - Upstream: [§12.1](#121-deliberate-adoption) deliberate adoption requirement.
 - Downstream: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) Procedural Test 3 chain checks against document contents.
-- Read with: [README.md](README.md) and [Chapter Three *Corpus*](z_subcore_definitions/corpus_and_authority.md#defi13-corpus) (authoritative corpus and edition identifier expectations).
+- Read with: [README.md](README.md) and [Chapter Three *Corpus*](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (authoritative corpus and edition identifier expectations).
 </details>
 
 <br>
@@ -556,13 +556,13 @@ Adopters must maintain an identifiable adoption document. Examples include **joi
 **Custody and corpus consistency**
 
 - identify the custodian of the authoritative edition of this Constitution and its integrated implementation files.
-- be consistent with document-control expectations in [README.md](README.md) and the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](z_subcore_definitions/corpus_and_authority.md#defi13-corpus) (authoritative corpus, edition identifier, custody chain).
-- be consistent with **Corpus** in Chapter Three (*Foundational Definitions*) ([core_03.000_definitions_home.md](z_subcore_definitions/corpus_and_authority.md#defi13-corpus)).
+- be consistent with document-control expectations in [README.md](README.md) and the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (authoritative corpus, edition identifier, custody chain).
+- be consistent with **Corpus** in Chapter Three (*Foundational Definitions*) ([core_03.000_definitions_home.md](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)).
 
 **Required measures and adoption records**
 
 - where [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) is in adoption scope, name the reduction, cap, or interruption measures required by that Article in the adoption document or in incorporated implementation it pins — not a core-chosen numeric target.
-- point to the adopter's published [Adoption Transition Record](z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) and, once it is published, its [Adoption Charter](z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter), so a reader can find them ([§12.4 Adoption Transition Record and Adoption Charter](#124-adoption-transition-record-and-adoption-charter)).
+- point to the adopter's published [Adoption Transition Record](z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) and, once it is published, its [Adoption Charter](z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter), so a reader can find them ([§12.4 Adoption Transition Record and Adoption Charter](#124-adoption-transition-record-and-adoption-charter)).
 
 #### 12.3 Joining by Additional Parties
 <details>
@@ -577,7 +577,7 @@ Adopters must maintain an identifiable adoption document. Examples include **joi
 
 *In plain terms: new adopters can come aboard under published rules — but expanding the club cannot be a back door to dilute rights or challenge rights for those already **covered** without their genuine, procedurally valid consent.*
 
-Additional parties may **join** as adopters under rules published by existing adopters in their [Adoption Charters](z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter) (§12.4.2 *Adoption Charter*). **Joining** must not reduce Rights Floors or challenge rights for already-covered sentients without procedurally valid, informed participation. That participation must be consistent with **Article XIV-B** (*Weighted Participation and Anti-Token Constraints*) where participation weight applies.
+Additional parties may **join** as adopters under rules published by existing adopters in their [Adoption Charters](z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) (§12.4.2 *Adoption Charter*). **Joining** must not reduce Rights Floors or challenge rights for already-covered sentients without procedurally valid, informed participation. That participation must be consistent with **Article XIV-B** (*Weighted Participation and Anti-Token Constraints*) where participation weight applies.
 
 #### 12.4 Adoption Transition Record and Adoption Charter
 <details>
@@ -585,7 +585,7 @@ Additional parties may **join** as adopters under rules published by existing ad
 
 - Upstream: [§12.2](#122-adoption-document) adoption document.
 - Downstream: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) (the Adoption Transition Record's contents and the final phase gate); [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
-- Read with: [Adoption Transition Record](z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) and [Adoption Charter](z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- Read with: [Adoption Transition Record](z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) and [Adoption Charter](z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 </details>
 
 <br>
@@ -599,7 +599,7 @@ Besides the adoption document, an adopter keeps and publishes two documents: the
 
 The Adoption Transition Record is kept during the transition:
 
-- **When:** From the day the adopting document takes effect until the steady-state phase begins, the adopter keeps and publishes an [Adoption Transition Record](z_subcore_definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) with the contents [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) requires.
+- **When:** From the day the adopting document takes effect until the steady-state phase begins, the adopter keeps and publishes an [Adoption Transition Record](z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) with the contents [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) requires.
 - **Provisional entries:** It carries, marked provisional, the forum authority assignment, the record custodian and the office-level contact for gatekeeper checks, and the levels of trust the adopter extends.
 - **Trust needs a forum:** An adopter that extends any level of trust above the public level must have at least a provisional forum authority assignment.
 
@@ -610,31 +610,31 @@ The Adoption Charter is published at the final phase gate:
 
 **Gate and contents**
 
-- **The final phase gate:** When the adopter passes the final phase gate into the steady-state phase, it publishes an [Adoption Charter](z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter) that confirms or replaces the provisional entries, and the Adoption Transition Record is closed and archived. The steady-state phase does not begin until the Adoption Charter is published.
+- **The final phase gate:** When the adopter passes the final phase gate into the steady-state phase, it publishes an [Adoption Charter](z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) that confirms or replaces the provisional entries, and the Adoption Transition Record is closed and archived. The steady-state phase does not begin until the Adoption Charter is published.
 - **Contents:** the Adoption Charter states:
   - **Who the adopter is and what it runs:**
     - a pointer to the adopter's adoption document under [§12.2 Adoption Document](#122-adoption-document), so a reader can see who adopted and what the adoption covers;
-    - the institutions roster: each Independent Office or Forum that [Chapter Seven §8 The Offices and Forums This Constitution Creates](core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) requires, the forum families included, each marked as the adopter's own, shared with named adopters, or used from another adopter, with a [Charter Pointer](z_subcore_definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to each published sharing agreement and to each sortition pool shared with other adopters;
-    - a [Charter Pointer](z_subcore_definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to each [Charter Role Map](z_subcore_definitions/systems_institutions_charters.md#defc-s92-charter-role-map) that applies to the adopter's systems and institutions;
+    - the institutions roster: each Independent Office or Forum that [Chapter Seven §8 The Offices and Forums This Constitution Creates](core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) requires, the forum families included, each marked as the adopter's own, shared with named adopters, or used from another adopter, with a [Charter Pointer](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) to each published sharing agreement and to each sortition pool shared with other adopters;
+    - a [Charter Pointer](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) to each [Charter Role Map](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) that applies to the adopter's systems and institutions;
   - **Who decides and holds Standing Records:**
-    - the [Forum Authority Assignment](z_subcore_definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment);
-    - the record custodian for Standing Records and the office-level contact for a [Gatekeeper Check](z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check);
+    - the [Forum Authority Assignment](z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s111-forum-authority-assignment);
+    - the record custodian for Standing Records and the office-level contact for a [Gatekeeper Check](z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s112-gatekeeper-check);
     - the Backup Record Custodian the adopter keeps under [Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian);
   - **Cross-adopter contacts:**
     - the office that receives another adopter's decision packages for recognition under [CS-4.320 §9 Cross-Jurisdiction Execution and Anti-Evasion Controls](z_corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls);
     - the cross-adopter liaison of the Public Consular and Treaty Office under [Public Consular and Treaty Office §6 Compliance Reporting and Cross-Adopter Liaison](z_subcore_offices/subcore_07.services_consular_and_treaty.md#6-compliance-reporting-and-cross-adopter-liaison), and a pointer to its public register under [Public Consular and Treaty Office §5 Public Treaty and External-Obligations Register](z_subcore_offices/subcore_07.services_consular_and_treaty.md#5-public-treaty-and-external-obligations-register);
   - **Terms with other adopters:**
-    - the [Level of Trust](z_subcore_definitions/inter_adopter_relations.md#defc-s114-level-of-trust) extended to each other adopter, with its reasons, the technical advice it rests on, and any reasons for departing from that advice;
-    - each [Inter-Adopter Standard](z_subcore_definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard) agreed with other adopters;
+    - the [Level of Trust](z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s114-level-of-trust) extended to each other adopter, with its reasons, the technical advice it rests on, and any reasons for departing from that advice;
+    - each [Inter-Adopter Standard](z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s113-inter-adopter-standard) agreed with other adopters;
     - the rules on which the adopter admits additional parties under [§12.3 Joining by Additional Parties](#123-joining-by-additional-parties), where it admits any.
 
 **Gatekeeper contact and publication**
 
 - **The gatekeeper contact:** The office-level contact for gatekeeper checks is a routing contact:
-  - it either holds the Standing Record or tells the gatekeeper which record custodian does, using the [Charter Role Maps](z_subcore_definitions/systems_institutions_charters.md#defc-s92-charter-role-map) that apply;
+  - it either holds the Standing Record or tells the gatekeeper which record custodian does, using the [Charter Role Maps](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) that apply;
   - where a map names no custodian for stakeholder Standing Records, it routes to the Backup Record Custodian under [Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian) and [Chapter Five §6.6.2 Stakeholder Standing Records](core_05.000_charters.md#662-stakeholder-standing-records); and
   - its answer times are set by the check-answer window in [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
-- **How it is published:** It is published as [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) and names offices and roles only. A named sentient's address, phone number, or other contact details are never published in it.
+- **How it is published:** It is published as [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) and names offices and roles only. A named sentient's address, phone number, or other contact details are never published in it.
 
 <a id="1243-changes-vacancies-and-review"></a>
 ##### 12.4.3 Changes, Vacancies, and Review
@@ -643,7 +643,7 @@ The following rules apply to both documents:
 
 - **Changes:** A change to either document takes effect as a new dated version, published, and the earlier versions stay available.
 - **An unplanned vacancy:** If the record custodian or the office-level contact becomes vacant or cannot act, that is a seat vacancy under [Chapter Six §6.3 A Seat the Map Leaves Unplaced, or a Holder Who Cannot Serve](core_06.000_functional_independence_separation_of_duties.md#63-general-seat-vacancy-rule):
-  - the adopter publishes a new dated version naming the replacement within its [Class Repair Window](z_subcore_definitions/accountability_and_redress.md#defa-s15-class-repair-window); and
+  - the adopter publishes a new dated version naming the replacement within its [Class Repair Window](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s15-class-repair-window); and
   - meanwhile the Backup Record Custodian ([Subcore 10-B §9.4 Backup Record Custodian](subcore_10.020_standing_assessment.md#94-backup-record-custodian)) answers gatekeeper checks for that adopter.
 - **Review:** Once the Adoption Charter is published, the adopter confirms it, with its record custodian and office-level contact, at least once in each **Adoption Charter review interval**, which is twelve months, and publishes the confirmation as a new dated version.
 

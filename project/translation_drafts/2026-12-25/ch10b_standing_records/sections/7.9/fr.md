@@ -19,7 +19,7 @@ Les règles complètes et exemples figurent dans [Sous-noyau 10-A §6 Registres 
   - **Aucun groupe requis :** un être seul peut demander un registre de sa contribution ; un groupe sans Charte ou non institution ne bloque pas ses membres.
 - **Données et sièges :**
   - **Pièces propres comme données :** récit, journaux et photos du demandeur et déclaration sur la part d’un autre sont des données, jamais une vérification.
-  - **Sièges distincts :** nul ne vérifie et ne garde le même Registre ; aucun siège ne peut être demandeur ou dans sa [Ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line) ; pareil pour violation informelle.
+  - **Sièges distincts :** nul ne vérifie et ne garde le même Registre ; aucun siège ne peut être demandeur ou dans sa [Ligne de contrôle matériel](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) ; pareil pour violation informelle.
 - **Limites :**
   - **Aucune barrière institutionnelle formelle :** exiger une institution inaccessible quand un organisme indépendant existe est le filtrage arbitraire de [Chapitre Onze §3.2 Seuils et autorisations de compétence](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances).
   - **Le silence reste la règle :** nul Registre requis. Selon [§4.2 Le silence est la règle par défaut](#42-silence-is-the-default), on ne consigne pas le travail informel parce qu’on le pourrait ; la séparation lie seulement dès qu’un Registre est demandé.

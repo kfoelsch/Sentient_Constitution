@@ -21,10 +21,10 @@
 
 **ما يفعله المسجل:**
 - يتلقى ميثاق النظام أو المؤسسة مع خريطة أدوار الميثاق وبيان فحص التأسيس ويسجل الإصدار وتاريخ الإيداع. يجوز لأي شخص الإيداع، بما فيه الطرف المشغل من الفئة P الذي يختار النشر.
-- يفحص الاكتمال فقط وفق الحد الأدنى في [الفصل 5 §5 ما يجب أن تنص عليه مواثيق الأنظمة والمؤسسات](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)، فيتحقق من وجود كل بند وحل كل [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) وأن المودع سلطة الحوكمة أو يعمل لحسابها.
+- يفحص الاكتمال فقط وفق الحد الأدنى في [الفصل 5 §5 ما يجب أن تنص عليه مواثيق الأنظمة والمؤسسات](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)، فيتحقق من وجود كل بند وحل كل [Charter Pointer](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) وأن المودع سلطة الحوكمة أو يعمل لحسابها.
 - يعطي إيصالًا مؤرخًا يبين اكتمال الإيداع أو يسرد الناقص.
 - يحفظ سجلًا عامًا للإيداعات وإصداراتها وتعديلاتها وتواريخ مراجعتها، ويشترك نوعا المسجل في صيغة سجل واحدة.
-- يتلقى طلبًا وفق [الفصل 5 §3.6 عند غياب ميثاق النظام أو ميثاق المؤسسة](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) وتقريرًا داخليًا عن تجاوز حد وفق [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ويحيل أيًا منهما إلى هيئة فرز الاستقبال وفق **CF-15.415 §4** (*هيئة فرز الاستقبال*) دون الحكم عليه.
+- يتلقى طلبًا وفق [الفصل 5 §3.6 عند غياب ميثاق النظام أو ميثاق المؤسسة](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) وتقريرًا داخليًا عن تجاوز حد وفق [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ويحيل أيًا منهما إلى هيئة فرز الاستقبال وفق **CF-15.415 §4** (*هيئة فرز الاستقبال*) دون الحكم عليه.
 
 **ما لا يفعله المسجل:**
 - لا يمنح أو يمنع إذن التأسيس أو التشغيل.

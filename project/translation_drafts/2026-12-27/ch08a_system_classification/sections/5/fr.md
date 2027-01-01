@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*Continuité : termes de dégradation maîtrisée et d’intégrité des modes de défaillance*),
       - **CJS-3.130 §21** (*Continuité : termes de robustesse face aux adversaires et de résistance aux abus*).
   - [CS-19.305 §11 Gouvernance intégrée des risques (Classe A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*honnêteté substantielle du dossier de classification*).
-  - [Risque existentiel](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [Défaillance en cascade](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 « systémique » local](#cs-local-systemic-classification-language).
+  - [Risque existentiel](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [Défaillance en cascade](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 « systémique » local](#cs-local-systemic-classification-language).
 
 </details>
 

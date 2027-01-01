@@ -6,15 +6,15 @@
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - मूल स्रोत: सिद्धांत: अध्याय दो [§5 सत्य](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 भरोसा](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), और [§12.2 ज्ञान-संबंधी प्रकटीकरण की सीमाएँ](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints)।
-- साथ में पढ़ें: अध्याय तीन में [भरोसा](definitions/stewardship_and_trust.md#defc41-trust) और [भरोसेमंदता](definitions/stewardship_and_trust.md#defc43-trustworthiness), ताकि अनुचित भरोसे का अर्थ और भरोसेमंदता के आकलन को समझा जा सके।
+- साथ में पढ़ें: अध्याय तीन में [भरोसा](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) और [भरोसेमंदता](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness), ताकि अनुचित भरोसे का अर्थ और भरोसेमंदता के आकलन को समझा जा सके।
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ (O · M · A · C)</span></strong></summary>
 
-- [भरोसा](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [भरोसेमंदता](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [सत्य (संवैधानिक बाध्यता)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [भरोसा](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [भरोसेमंदता](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [सत्य (संवैधानिक बाध्यता)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

@@ -17,10 +17,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [நல்லெண்ணம்](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [தனியுரிமை (தகவல் சார்ந்தது)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [அறிவுசார் ஒருமைப்பாடு](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [நல்லெண்ணம்](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [தனியுரிமை (தகவல் சார்ந்தது)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [அறிவுசார் ஒருமைப்பாடு](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -31,12 +31,12 @@
 நல்லெண்ணத்துடன் வெளியிடும் சுதந்திரத்தையும் அதன் வரம்புகளையும் இக்கட்டுரை வகுக்கிறது:
 
 - **வெளியிடும் சுதந்திரம் (நல்லெண்ணம்):** உணர்வுடையோர் உண்மை என நியாயமாக நம்பும் தகவலை வெளியிடவும் தொடர்புபடுத்தவும்லாம்.
-  - வெளியீடு [அத்தியாயம் ஐந்து](definitions/truth_and_publication.md#defa-i4-good-faith) *நல்லெண்ணம்* தரநிலையைப் பூர்த்தி செய்ய வேண்டும்.
+  - வெளியீடு [அத்தியாயம் ஐந்து](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) *நல்லெண்ணம்* தரநிலையைப் பூர்த்தி செய்ய வேண்டும்.
   - குரலும் நம்பத்தகுந்த வகையில் அவர்களுக்குச் சுட்டிக்காட்டப்பட்ட செயற்கைச் சித்தரிப்பும் உட்பட, அடையாளம் காணத்தக்க **தோற்ற ஒற்றுமை**, **கட்டுரை IX-A** (*தோற்ற ஒற்றுமை மற்றும் நற்பெயரின் மீதான சுயவுடைமை*) இயல்புநிலை விதிகளுக்கும் அங்குள்ள **உண்மைச் செய்தி அறிக்கை** விதிவிலக்குக்கும் உட்பட்டதே.
   - நிச்சயமின்மை, வரம்புகள், சூழல் ஆகியவற்றைத் துல்லியமாகச் சித்தரிப்பது உட்பட, இந்தச் சுதந்திரத்தைப் பயன்படுத்தும்போது அறிவுசார் ஒருமைப்பாடு காக்கப்பட வேண்டும்.
   - [இருபத்துநான்காம் அத்தியாயம்](core_22.000_incorporation.md) வழியாக இணைக்கப்பட்டு ஏற்றுக்கொள்ளப்பட்ட செயலாக்க உரையில் உள்ள வெளிப்படைத்தன்மை மற்றும் ஒருமைப்பாட்டுக் எதிர்பார்ப்புகளுடன் இது இசைந்திருக்க வேண்டும்.
   - ஊகிக்கப்பட்ட உள்-நிலைகளை உண்மையாகச் சித்தரிக்காத பார்வைகள், சான்றுகள், நல்லெண்ண விளக்கங்கள் ஆகியவற்றை உணர்வுடையோர் பகிரலாம்.
-- **வரம்புகள் (குழுமமாக):** இந்தச் சுதந்திரத்திற்கு வெளியான வெளியீடு பின்வரும் வரம்புகளுக்கு உட்பட்டது [வெளியீடும் அதிகத் தாக்கமுள்ள தொடர்பும்](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · உண்மையும் அறிவுசார் ஒருமைப்பாடும்).
+- **வரம்புகள் (குழுமமாக):** இந்தச் சுதந்திரத்திற்கு வெளியான வெளியீடு பின்வரும் வரம்புகளுக்கு உட்பட்டது [வெளியீடும் அதிகத் தாக்கமுள்ள தொடர்பும்](definitions/subcore_03.oversight_truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · உண்மையும் அறிவுசார் ஒருமைப்பாடும்).
   - உண்மைத்தன்மையும் பொறுப்பற்ற செயல்பாடும்;
   - பாதுகாக்கப்பட்ட தரவும் உள்-நிலை வரம்புகளும்;
   - தோற்ற ஒற்றுமை இடைமுகம்;

@@ -34,9 +34,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Use of Force](definitions/force_and_coercion.md#defa45-use-of-force) · [Use of Force](definitions/force_and_coercion.md#defa45-use-of-force) · [M](definitions/force_and_coercion.md#use-of-force-constitutional-a) · [A](definitions/force_and_coercion.md#use-of-force-constitutional-a) · [C](definitions/force_and_coercion.md#use-of-force-constitutional-c)
+- [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [Use of Force](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) · [Use of Force](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) · [M](definitions/subcore_03.accountability_force_and_coercion.md#use-of-force-constitutional-a) · [A](definitions/subcore_03.accountability_force_and_coercion.md#use-of-force-constitutional-a) · [C](definitions/subcore_03.accountability_force_and_coercion.md#use-of-force-constitutional-c)
 
 </details>
 
@@ -62,4 +62,4 @@
 
 XXVI-A 规定公开武力和军事权力，XXVI-B 规定自主致命或强制系统，XXVI-C 规定征兵、紧急武力常态化和问责，XXVI-D 规定与 XXVII 共用的行为记录。
 
-**范围之外：** 国家或类似权力以惩罚或战斗之外的故意结果夺取生命，依 XXIX-B 和第三章不可逆剥夺定义绝对禁止。无论由人、机器或双方决定，本条均不授权、辩护、扩大或提供法律依据。称其为战斗、紧急、武力或自动决定不会改变性质。此类惩罚仅依 XXIX-B 和该定义裁定，不得以本条解释。 [不可逆剥夺](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)
+**范围之外：** 国家或类似权力以惩罚或战斗之外的故意结果夺取生命，依 XXIX-B 和第三章不可逆剥夺定义绝对禁止。无论由人、机器或双方决定，本条均不授权、辩护、扩大或提供法律依据。称其为战斗、紧急、武力或自动决定不会改变性质。此类惩罚仅依 XXIX-B 和该定义裁定，不得以本条解释。 [不可逆剥夺](definitions/subcore_03.accountability_force_and_coercion.md#defa44-irreversible-deprivation-measure)

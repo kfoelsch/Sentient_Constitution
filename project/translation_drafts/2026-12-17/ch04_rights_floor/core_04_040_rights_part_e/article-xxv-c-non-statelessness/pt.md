@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definições (O · M · A · C)</span></strong></summary>
 
-- [Proibição da Apatridia](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Proibição da Apatridia](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,10 +38,10 @@ Os direitos só funcionam quando há um governo ou comunidade obrigado a proteg�
 - **A garantia:** Nenhum sentient pode ficar sem um regime que:
   - reconheça seu Piso de Direitos básico;
   - decida seu status conforme o **Artigo XXVIII** (*Status de Participação e de Status*); e
-  - ofereça vias de [Reparação e Remediação](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
+  - ofereça vias de [Reparação e Remediação](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation).
 
-  Cada função deve ser real, e não apenas formal: acessível ao sentient por um fórum que o ouvirá. Este é um **piso de reconhecimento sem regime zero**, aplicável sob [Não Exclusão de Sentientes](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
-- **Reconhecimento não é acolhimento nem cidadania:** Reconhecimento significa que o regime responde pelas três funções acima. Não confere, por si só, direito de residir ou ser acolhido em seu território, nem franquia territorial local plena, conforme [reconhecimento versus acolhimento](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) do Capítulo Três. O que o reconhecimento garante quanto a participação e contribuição independentes da geografia está no **Artigo XXV-E** (*Sentients Reconhecidos e Participação Não Territorial*).
+  Cada função deve ser real, e não apenas formal: acessível ao sentient por um fórum que o ouvirá. Este é um **piso de reconhecimento sem regime zero**, aplicável sob [Não Exclusão de Sentientes](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- **Reconhecimento não é acolhimento nem cidadania:** Reconhecimento significa que o regime responde pelas três funções acima. Não confere, por si só, direito de residir ou ser acolhido em seu território, nem franquia territorial local plena, conforme [reconhecimento versus acolhimento](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) do Capítulo Três. O que o reconhecimento garante quanto a participação e contribuição independentes da geografia está no **Artigo XXV-E** (*Sentients Reconhecidos e Participação Não Territorial*).
 
 **O que fica de fora:**
 

@@ -23,8 +23,8 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad) — इस अध्याय के अंग:
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): हर कदम के लिए एक पद जवाबदेह है;
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): कोई पक्ष एक ही कार्य को शुरू, मंजूर, दर्ज और निर्णीत नहीं कर सकता.
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): हर कदम के लिए एक पद जवाबदेह है;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): कोई पक्ष एक ही कार्य को शुरू, मंजूर, दर्ज और निर्णीत नहीं कर सकता.
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims) — इस अध्याय के दो संवैधानिक लक्ष्य:
     - [समुन्नति](core_00.000_preamble.md#flourishing): गलतियाँ और झूठ संवेदनशील प्राणियों को हानि से पहले पकड़े जाते हैं;
     - [निरंतरता](core_00.000_preamble.md#continuity): अलग कर्तव्य कब्जे और धीरे गिरावट को कठिन बनाते हैं.

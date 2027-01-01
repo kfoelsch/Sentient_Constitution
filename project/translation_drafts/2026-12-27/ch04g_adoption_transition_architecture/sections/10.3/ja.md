@@ -12,5 +12,5 @@
 
 - 暫定記録と暫定許可が確定または置換される。
 - 暫定権限が失効する。
-- [採用憲章](definitions/adoption_and_transition.md#defc-i1-adoption-charter)が公表される。および
-- [採用移行記録](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)が完全な履歴を保って保存される。
+- [採用憲章](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)が公表される。および
+- [採用移行記録](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record)が完全な履歴を保って保存される。

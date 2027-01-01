@@ -16,7 +16,7 @@
   - [الفصل الثاني §17 الحوكمة بموجب نظام الإدارة المسؤولة](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17).
 - اقرأ مع: عائلة قياس الاستمرارية (*تدفقات التبعية والموارد كقياس دستوري*)؛ [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad) — **الرقابة** من خلال خرائط التبعية الشفافة وسجلات تدفق الموارد القابلة للتدقيق، **المشاركة** في المراجعة القابلة للطعن بموجب **المادة XVIII-A** (*قابلية التدقيق والأدلة القابلة للملاحظة*)؛ [المقصدان الدستوريان](core_00.000_preamble.md#two-constitutional-aims) — **الازدهار** (التوزيع المرئي للتكلفة والفوائد) و **الاستمرارية** (رؤية التبعية الدائمة عبر الأنظمة المتغيرة).
 - المصب:
-  - [شهادة محاذاة النظام](definitions/system_certification.md#defc-s81-system-alignment-certification) و
+  - [شهادة محاذاة النظام](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) و
   - [القاعدة الفرعية 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) حيث تقوم الأنظمة بتخصيص البنية التحتية المشتركة أو التبعيات الأساسية أو توجيهها أو تمويلها أو استخراجها منها؛
   - **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*تخصيص الموارد وتمويلها الإدارة المسؤولة*)، و
   - **[CS-4.325](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience)** (*الاستدامة التكيفية ومرونة النظام البيئي*).
@@ -25,10 +25,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
 
-- [التبعية](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [الشفافية](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [سلامة حدود النظام](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [O](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [M](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [A](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [C](definitions/systems_institutions_charters.md#system-boundary-integrity-c)
-- [سجل شهادة النظام](definitions/system_certification.md#defc-s82-system-certification-record) · [O](definitions/system_certification.md#defc-s82-system-certification-record) · [M](definitions/system_certification.md#system-certification-record-constitutional-a) · [A](definitions/system_certification.md#system-certification-record-constitutional-a) · [C](definitions/system_certification.md#system-certification-record-constitutional-c)
+- [التبعية](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [الشفافية](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [سلامة حدود النظام](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-boundary-integrity-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-boundary-integrity-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-boundary-integrity-c)
+- [سجل شهادة النظام](definitions/subcore_03.continuity_system_certification.md#defc-s82-system-certification-record) · [O](definitions/subcore_03.continuity_system_certification.md#defc-s82-system-certification-record) · [M](definitions/subcore_03.continuity_system_certification.md#system-certification-record-constitutional-a) · [A](definitions/subcore_03.continuity_system_certification.md#system-certification-record-constitutional-a) · [C](definitions/subcore_03.continuity_system_certification.md#system-certification-record-constitutional-c)
 
 </details>
 
@@ -43,7 +43,7 @@
 
 *بعبارات بسيطة: يجب أن تحتفظ الأنظمة بصورة صادقة وحديثة عما تعتمد عليه، ومن يعتمد عليها، وأين تتدفق الموارد والسلع والخدمات والعمالة والمعلومات والأموال، وأين تكون العلاقات أحادية الجانب أو مخفية. إن شهادة محاذاة النظام هي المكان الذي يتم فيه فحص تلك الصورة، حتى يتمكن الممولين والمدققون والأطراف المتضررة من معرفة من يتحمل التكاليف ومن يحصل على الفوائد.*
 
-تحدد هذه المقالة الأساس لرسم خرائط التبعية وشفافية تدفق الموارد. [شهادة محاذاة النظام](definitions/system_certification.md#defc-s81-system-alignment-certification) ضمن [القاعدة الفرعية 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) هو المكان الذي يتم فيه التحقق من هذا الطابق.
+تحدد هذه المقالة الأساس لرسم خرائط التبعية وشفافية تدفق الموارد. [شهادة محاذاة النظام](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) ضمن [القاعدة الفرعية 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) هو المكان الذي يتم فيه التحقق من هذا الطابق.
 
 - **ما يجب تعيينه:** يجب أن تحتفظ الأنظمة بخرائط وسجلات موثقة وقابلة للتدقيق لما يلي:
   - تبعيات المواد الأولية والنهائية؛

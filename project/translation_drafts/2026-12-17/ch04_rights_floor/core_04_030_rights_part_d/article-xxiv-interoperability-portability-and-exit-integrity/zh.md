@@ -23,9 +23,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义·评估·合规性</span></strong></summary>
 
-- [系统性锁定](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [有意义的代理](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
-- [依赖性](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [系统性锁定](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-c)
+- [有意义的代理](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
+- [依赖性](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
 </details>
 
 <br>
@@ -39,10 +39,10 @@
 - 他人数据仅可经同意或有正当例外时转移，否则须扣留或遮盖。共同作品依4-A，每位贡献者可在原共享范围内保留完整副本。
 - 安全和限制调查S仅在限制有正当理由、有期限、可审查时扣留。除非披露本身造成重大风险，须告知扣留的存在和范围。治理和运行源数据G不成为导出权，可通过审计和公开监督底线O获取。环境、紧急和生存协调E及O的获取不得缩窄。
 - 退出和迁移必须实际有效。数据须经承诺前披露的连续性和导出路径，以接收方可用的有文档格式与接口交付。保留结构、元数据、关系、保真度、来源及变换可追溯性。随附4-A类型以便接收方施加相同保护，转换、导出或转移不得改变类型或降低保护。
-- 这与第三章系统锁定定义一致。依赖、耦合或封闭重要时，应与治理、监督、依赖、分权、集中、市场结构和退出路径完整性的架构及已纳入的实施要求合读。 [系统性锁定](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [III](definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)
+- 这与第三章系统锁定定义一致。依赖、耦合或封闭重要时，应与治理、监督、依赖、分权、集中、市场结构和退出路径完整性的架构及已纳入的实施要求合读。 [系统性锁定](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [III](definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration)
 
-繁荣：通过实际可携带和在重大影响时的相互互操作，使有感知者不受强制锁定、排斥或代理拒绝地选择、切换和协调。连续性：依赖加深或运营者变更时义务持续，不得固化陷阱或未经通知缩窄条件。 [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) · [§14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [§14](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)
+繁荣：通过实际可携带和在重大影响时的相互互操作，使有感知者不受强制锁定、排斥或代理拒绝地选择、切换和协调。连续性：依赖加深或运营者变更时义务持续，不得固化陷阱或未经通知缩窄条件。 [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) · [§14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [§14](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)
 
-参与包括选择、切换、携数据身份迁移和质疑锁定或代理拒绝。监督包括记录边界、默认开放标准、及时携带、提前通知和审查过渡条件是否真实。问责涉及系统锁定、反携带设计或阻碍退出和替代。及时性要求在延误、不透明或程序摩擦使退出或救济无法实现前交付、通知并纠正，依XXX-C。 [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake) · [§14](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in)
+参与包括选择、切换、携数据身份迁移和质疑锁定或代理拒绝。监督包括记录边界、默认开放标准、及时携带、提前通知和审查过渡条件是否真实。问责涉及系统锁定、反携带设计或阻碍退出和替代。及时性要求在延误、不透明或程序摩擦使退出或救济无法实现前交付、通知并纠正，依XXX-C。 [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) · [§](core_00.000_preamble.md#material-stake) · [§14](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in)
 
 XXVIII的地位、能力限制、许可和地位锁定本身不得限制携带或退出，也不得替代个别化司法程序。XXV也适用时，两者互不缩窄地适用。

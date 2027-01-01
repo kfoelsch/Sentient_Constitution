@@ -25,9 +25,9 @@ Un verrou spécial limite l’accès d’un sentient à une voie contrôlée, se
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers repris par ce fichier :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : chaque verrou s’attache seulement à une violation vérifiée et indique ce qui le lèverait ;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : chaque verrou est réexaminé hors de l’organe dont il protège l’intégrité ;
-    - [Participation](definitions/apex_participation_leg.md#participation) : aucun verrou ne supprime la parole, le droit d’être entendu ou les voies de contestation et de réparation ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : chaque verrou s’attache seulement à une violation vérifiée et indique ce qui le lèverait ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : chaque verrou est réexaminé hors de l’organe dont il protège l’intégrité ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : aucun verrou ne supprime la parole, le droit d’être entendu ou les voies de contestation et de réparation ;
   - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims) : les deux fins servies par ce fichier :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les dépendants, parties prenantes et le public sont protégés de la répétition du même préjudice ;
     - [Continuité](core_00.000_preamble.md#continuity) : changer de nom ou de représentant ne déjoue pas forums, certifications ou ordres de dissolution ;

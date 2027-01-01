@@ -16,41 +16,41 @@ Draf terjemahan berbantuan AI, belum ditinjau. Sumber bahasa Inggris `definition
   - [Bab Lima belas §5.6 Sengketa Catatan Transisi Adopsi](../../../../core_15.000_forum.md#56-contests-of-adoption-transition-records) (15.000 §5.6) (*cara forum memeriksa sengketa atas Catatan Transisi Adopsi*).
 - Baca bersama:
   - **Transisi dan serah terima:**
-    - [Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition)
-    - [Piagam Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter)
+    - [Transisi Adopsi](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition)
+    - [Piagam Adopsi](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)
   - **Titik pemeriksaan dan peluncuran:**
-    - [Gerbang Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)
-    - [Kriteria Gerbang Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
-    - [Mulai Operasi](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live).
-- Pembedaan: Catatan Transisi Adopsi bukan dokumen yang digunakan badan untuk mengadopsi Konstitusi ini dan bukan [Piagam Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter), yang menetapkan pengaturan stabil setelah transisi berakhir.
+    - [Gerbang Transisi Adopsi](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate)
+    - [Kriteria Gerbang Transisi Adopsi](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
+    - [Mulai Operasi](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
+- Pembedaan: Catatan Transisi Adopsi bukan dokumen yang digunakan badan untuk mengadopsi Konstitusi ini dan bukan [Piagam Adopsi](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter), yang menetapkan pengaturan stabil setelah transisi berakhir.
 
 </details>
 
 <br>
 
-*Secara sederhana, **Catatan Transisi Adopsi** adalah laporan yang diterbitkan pengadopsi mengenai kemajuan [Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition). Satu lembaga dapat memiliki banyak tahapan pemeriksaan saat memperkenalkan sistem dan proses baru. Untuk setiap lembaga terlihat tahap yang telah dilalui dan yang tersisa, serta apakah langkah menunggu peninjauan atau sudah ditinjau dan belum memenuhi syarat.*
+*Secara sederhana, **Catatan Transisi Adopsi** adalah laporan yang diterbitkan pengadopsi mengenai kemajuan [Transisi Adopsi](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition). Satu lembaga dapat memiliki banyak tahapan pemeriksaan saat memperkenalkan sistem dan proses baru. Untuk setiap lembaga terlihat tahap yang telah dilalui dan yang tersisa, serta apakah langkah menunggu peninjauan atau sudah ditinjau dan belum memenuhi syarat.*
 
 *Catatan juga menunjukkan rencana bertahap, kemajuan menuju setiap Batas Hak, penanggung jawab, batas kewenangan sementara, serta setiap jalur keluar atau penetapan ulang dasar. Beberapa entri ditandai sementara sampai Piagam Adopsi menetapkannya. Saat keadaan stabil tercapai, Piagam mengambil alih dan Catatan ditutup dan diarsipkan dengan riwayat utuh.*
 
 - **Apa artinya**
   - **Termasuk dalam cakupan:**
-    - **Mencakup:** Dokumen terbitan tempat pengadopsi mencatat [Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition) sejak tanggal berlaku dokumen adopsinya hingga fase stabil dimulai. Dokumen ini memuat:
-      - **Rencana dan kemajuan:** rencana bertahap dan [kriteria gerbang Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria); bagi setiap lembaga, [gerbang Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate) yang telah dilalui dan tersisa termasuk yang belum ditinjau; setiap keputusan, hasil dan bukti terverifikasi; serta buku pencapaian Batas Hak dengan setiap ukuran awal, kesenjangan terbuka dan jalur bertanggal.
+    - **Mencakup:** Dokumen terbitan tempat pengadopsi mencatat [Transisi Adopsi](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) sejak tanggal berlaku dokumen adopsinya hingga fase stabil dimulai. Dokumen ini memuat:
+      - **Rencana dan kemajuan:** rencana bertahap dan [kriteria gerbang Transisi Adopsi](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria); bagi setiap lembaga, [gerbang Transisi Adopsi](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate) yang telah dilalui dan tersisa termasuk yang belum ditinjau; setiap keputusan, hasil dan bukti terverifikasi; serta buku pencapaian Batas Hak dengan setiap ukuran awal, kesenjangan terbuka dan jalur bertanggal.
       - **Tanggung jawab dan wewenang:** penanggung jawab transisi dan badan peninjau; wewenang sementara, batasnya dan setiap pemberian ulang atau penetapan ulang dasar; serta jalur keluar akibat kegagalan yang digunakan.
-      - **Entri sementara:** sampai [Piagam Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter) menetapkannya, [Penetapan Wewenang Forum](../../../../z_subcore_definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment), pengampu catatan kelayakan dan kontak untuk [Pemeriksaan Penjaga Gerbang](../../../../z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check), serta setiap [Tingkat Kepercayaan](../../../../z_subcore_definitions/inter_adopter_relations.md#defc-s114-level-of-trust) yang diberikan ditandai sementara. Pada tahap akhir Piagam mengonfirmasi atau menggantinya dan Catatan ditutup dan diarsipkan.
+      - **Entri sementara:** sampai [Piagam Adopsi](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) menetapkannya, [Penetapan Wewenang Forum](../../../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s111-forum-authority-assignment), pengampu catatan kelayakan dan kontak untuk [Pemeriksaan Penjaga Gerbang](../../../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s112-gatekeeper-check), serta setiap [Tingkat Kepercayaan](../../../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s114-level-of-trust) yang diberikan ditandai sementara. Pada tahap akhir Piagam mengonfirmasi atau menggantinya dan Catatan ditutup dan diarsipkan.
 
     - **Aturan:** Terbitkan catatan transisi pengadopsi sejak tanggal berlaku dokumen adopsinya.
     - **Bukan pembelaan:** Piagam Adopsi saja tidak menggantikan Catatan Transisi Adopsi.
   - **Di luar cakupan:**
     - dokumen yang digunakan badan untuk mengadopsi Konstitusi ini;
-    - [Piagam Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter), yang dimulai setelah transisi berakhir;
-    - catatan [Mulai Operasi](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live) untuk sistem baru atau perluasan material; atau
+    - [Piagam Adopsi](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter), yang dimulai setelah transisi berakhir;
+    - catatan [Mulai Operasi](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live) untuk sistem baru atau perluasan material; atau
     - pernyataan penerapan mandiri penatalayanan, yang bukan masuk fase, bukti gerbang, atau adopsi yang sah.
-  - **Bergantung pada:** [Transisi Adopsi](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+  - **Bergantung pada:** [Transisi Adopsi](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
   - Aturan operatif untuk rencana, gerbang, buku besar, dan kewenangan sementara terdapat dalam [Pasal XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Tata Kelola Transisi Adopsi, Kontinuitas, dan Penetapan Ulang Dasar*) beserta pasal-pasal turunannya; entri ini hanya menetapkan arti Bab Tiga dan tidak menciptakan kewajiban baru.
 <a id="adoption-transition-record-a"></a>
 - **Cara mengukur dan menilai**
-  - **Ukuran utama:** [Keluarga pengukuran kontinuitas](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Dapatkah sentien dan sistem bertahan — secara ekologis, andal, dan saat terjadi kegagalan?*
+  - **Ukuran utama:** [Keluarga pengukuran kontinuitas](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Dapatkah sentien dan sistem bertahan — secara ekologis, andal, dan saat terjadi kegagalan?*
 
     **Penilaian utama:** Nilai apakah:
     1. Catatan diterbitkan dan diperbarui sejak dokumen adopsi berlaku.

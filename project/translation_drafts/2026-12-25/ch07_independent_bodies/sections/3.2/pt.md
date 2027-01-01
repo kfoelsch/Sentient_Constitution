@@ -11,7 +11,7 @@
 
 Um Órgão Independente fica fora do controle daqueles com quem lida.
 
-- Fora do controle: fica fora da [Linha de Controle Material](definitions/governance_architecture.md#defa-s48-material-control-line) de todo órgão ou parte a que serve, financia, verifica, mede ou sobre quem decide, e da autoridade governante, exceto pelas competências orçamentárias expressas no texto.
+- Fora do controle: fica fora da [Linha de Controle Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) de todo órgão ou parte a que serve, financia, verifica, mede ou sobre quem decide, e da autoridade governante, exceto pelas competências orçamentárias expressas no texto.
 - Sem sobreposição: ninguém pode dirigir o exercício dos deveres e nenhum ato da autoridade governante ou de outra pessoa pode suspender os requisitos padrão, mesmo na emergência de [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action). O poder emergencial conferido ao órgão é seu e exercido por decisão própria.
 
 Prova de padrão: remoção, realocação ou mudança de remuneração ou verba após decisão, constatação ou número adverso a quem fez a mudança é prova de interferência. O autor deve mostrar razão lícita, publicada e alheia ao resultado.

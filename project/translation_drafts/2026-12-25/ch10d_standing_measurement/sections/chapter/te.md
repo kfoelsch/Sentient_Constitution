@@ -38,7 +38,7 @@
   - తదనంతరం:
     - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*ప్రశ్న 3 ప్రభావాలు, ఏకీకరణ*);
     - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*గుర్తింపు మాత్రమే, ప్రశ్న 2 కొలత తిరిగి తెరుచుకోదు*).
-  - కలిసి చదవాలి: [*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*ప్రామాణిక నిర్వచన మార్గం*).
+  - కలిసి చదవాలి: [*Standing State, Contribution, and Violation*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*ప్రామాణిక నిర్వచన మార్గం*).
   - అనువర్తన ఉదాహరణలు (కొత్త నియమం లేదు), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 కొలత ఉదాహరణలు](#10-measurement-illustrations)):
     - [CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) ధ్రువీకృత సహకారాన్ని కొలుస్తుంది; మరియు
     - [CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) ధ్రువీకృత ఉల్లంఘనను కొలుస్తుంది.

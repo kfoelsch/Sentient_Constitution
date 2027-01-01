@@ -18,7 +18,7 @@
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
   - [第15章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
   - [第19章](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
-- 参阅: [权限层级与内部层级](definitions/corpus_and_authority.md#owner-non-relocation); [第一章责任主体登记册](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- 参阅: [权限层级与内部层级](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation); [第一章责任主体登记册](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 *简言之：后续章节规定各项流程要评估、记录、决定和补救什么。本章规定这些流程执行时必须如何分离权力。*

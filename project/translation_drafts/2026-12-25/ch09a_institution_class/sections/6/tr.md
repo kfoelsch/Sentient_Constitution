@@ -34,7 +34,7 @@
 
 Kimin gözetici sayıldığını [Kritik Sistem Gözeticisi](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) rolü belirler. Bu bölüm rolü özelleştiren sistem düzeyindeki testleri ekler. Görevlerin ne kadar kapsamlı olduğunu [§7 Gözetim kritiklik düzeyleri](#7-stewardship-criticality-levels) belirler.
 
-Testler etkilenen sistemin [Sistem Sınıflandırma Kaydı](definitions/system_certification.md#defc-s83-system-classification-record) belgesini, **etki sınıfını** ([Alt çekirdek 8-A §4 Sistem Sınıfını Belirleme](subcore_08.010_system_classification.md#4-finding-the-system-class)) ve **bağımlılık türlerini** ([Alt çekirdek 8-A §6 Bağımlılık Türleri](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)) kullanır. Ayrı bir sistem sınıfı ölçeği oluşturmazlar. Mülkiyet ve zincir kuralları [CS-19.305 §13 Sistem Sınıflarıyla İlişki](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes) içindedir.
+Testler etkilenen sistemin [Sistem Sınıflandırma Kaydı](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) belgesini, **etki sınıfını** ([Alt çekirdek 8-A §4 Sistem Sınıfını Belirleme](subcore_08.010_system_classification.md#4-finding-the-system-class)) ve **bağımlılık türlerini** ([Alt çekirdek 8-A §6 Bağımlılık Türleri](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)) kullanır. Ayrı bir sistem sınıfı ölçeği oluşturmazlar. Mülkiyet ve zincir kuralları [CS-19.305 §13 Sistem Sınıflarıyla İlişki](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes) içindedir.
 
 Şunlardan biri doğruysa kuruluş **Kritik Sistem Gözeticisidir**:
 

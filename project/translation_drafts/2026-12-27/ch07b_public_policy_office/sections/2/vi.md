@@ -26,9 +26,9 @@ Chính sách thường được thông qua dựa trên dự báo không ai kiể
 
 - Lời nói đầu:
   - [Bốn trụ cột Hiến pháp](core_00.000_preamble.md#constitutional-tetrad): các trụ cột văn bản này thực hiện:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): tác động chính sách hứa được ghi lại và đối chiếu với thực tế;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): việc đánh giá diễn ra bên ngoài cơ quan đề xuất và quyết định;
-    - [Tham gia](definitions/apex_participation_leg.md#participation): các thực thể có tri giác bị ảnh hưởng có thể đọc đánh giá trước quyết định;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): tác động chính sách hứa được ghi lại và đối chiếu với thực tế;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): việc đánh giá diễn ra bên ngoài cơ quan đề xuất và quyết định;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): các thực thể có tri giác bị ảnh hưởng có thể đọc đánh giá trước quyết định;
   - [Hai Mục tiêu Hiến pháp](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu:
     - [Sự hưng thịnh](core_00.000_preamble.md#flourishing): chính sách được xét theo tác động đến phúc lợi chứ không theo lời tuyên bố;
     - [Tính liên tục](core_00.000_preamble.md#continuity): chính sách thất bại được phát hiện và sửa chữa;

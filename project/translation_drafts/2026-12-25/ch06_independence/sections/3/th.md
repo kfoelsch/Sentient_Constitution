@@ -78,10 +78,10 @@ flowchart TB
 
 การกระทำที่มีผลผูกพันในสาระสำคัญทุกกรณีมีที่นั่งสี่ที่นั่งซึ่งแยกหน้าที่กัน บทที่สามระบุความหมายมาตรฐาน ส่วนนี้กำหนดกฎการจัดวางและข้อห้ามการรวมหน้าที่ที่ใช้ข้ามกระบวนการ:
 
-1. **[ที่นั่งเริ่มต้น](definitions/governance_architecture.md#defa-s32-initiating-seat)** — ร้องขอ เสนอ ดำเนินงาน อ้างสิทธิ์ หรือเริ่มการกระทำด้วยวิธีอื่น
-2. **[ที่นั่งยืนยันหรืออนุมัติ](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — ตรวจหลักฐานและอำนาจตามมาตรฐานที่ใช้บังคับ และยืนยัน อนุมัติ ปฏิเสธ หรือกำหนดเงื่อนไขให้การกระทำ
-3. **[ที่นั่งบันทึก](definitions/governance_architecture.md#defa-s37-record-seat)** — บันทึก จัดการรุ่น ถือครอง เก็บรักษา และเผยแพร่[บันทึกการกระทำ](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) ซึ่งระบุสิ่งที่ที่นั่งยืนยันหรืออนุมัติได้ตัดสินไว้
-4. **[ที่นั่งรับข้อโต้แย้ง](definitions/governance_architecture.md#defa-s31-contest-seat)** — รับและทบทวนข้อโต้แย้ง สั่งให้แก้ไขหรือจำกัดเมื่อได้รับอนุญาต และส่งต่อประเด็นที่อยู่นอกอำนาจของตน
+1. **[ที่นั่งเริ่มต้น](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — ร้องขอ เสนอ ดำเนินงาน อ้างสิทธิ์ หรือเริ่มการกระทำด้วยวิธีอื่น
+2. **[ที่นั่งยืนยันหรืออนุมัติ](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — ตรวจหลักฐานและอำนาจตามมาตรฐานที่ใช้บังคับ และยืนยัน อนุมัติ ปฏิเสธ หรือกำหนดเงื่อนไขให้การกระทำ
+3. **[ที่นั่งบันทึก](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — บันทึก จัดการรุ่น ถือครอง เก็บรักษา และเผยแพร่[บันทึกการกระทำ](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) ซึ่งระบุสิ่งที่ที่นั่งยืนยันหรืออนุมัติได้ตัดสินไว้
+4. **[ที่นั่งรับข้อโต้แย้ง](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — รับและทบทวนข้อโต้แย้ง สั่งให้แก้ไขหรือจำกัดเมื่อได้รับอนุญาต และส่งต่อประเด็นที่อยู่นอกอำนาจของตน
 
 ที่นั่งเหล่านี้ใช้กับผู้พิทักษ์ที่เป็นมนุษย์และ AI อย่างเท่าเทียมกัน หากระบบดำเนินการ อนุมัติ แล้วใช้บันทึกของตนเองเป็นหลักฐาน ระบบนั้นกำลังนั่งอยู่ทั้งที่นั่งเริ่มต้น ที่นั่งยืนยัน และที่นั่งบันทึกพร้อมกัน การทำกระบวนการให้เป็นอัตโนมัติไม่ได้ทำให้การตรวจสอบเป็นอิสระ
 

@@ -11,6 +11,6 @@
 
 | **Descripteur de voie de tort** | **Ce qu’il mesure à la Question 2** |
 | --- | --- |
-| **Faute écologique** | La perte LEQU est pondérée par la perte de [Capacité de récupération écologique](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity), capacité d’un écosystème à se régénérer après un tort. Elle peut se cumuler avec la voie violente. |
+| **Faute écologique** | La perte LEQU est pondérée par la perte de [Capacité de récupération écologique](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity), capacité d’un écosystème à se régénérer après un tort. Elle peut se cumuler avec la voie violente. |
 | **Faute par négligence** | Devoir, prévisibilité et possibilité de prévention sont consignés séparément du créneau d’impact. |
 

@@ -32,6 +32,7 @@ The [working announcement plan](plans/announcement_readiness_2026-10-20.md) reco
 Completed implementation details and signoffs are in [TODO_SNAPSHOT_2026-10-21.md](../archive/TODO_SNAPSHOT_2026-10-21.md), [TODO_RESOLVED_2026-10-19.md](../archive/TODO_RESOLVED_2026-10-19.md), and [TODO_RESOLVED_2026-10-20.md](../archive/TODO_RESOLVED_2026-10-20.md). The relevant Substantive Test 1 record is [time-window-test-1-self-check](../evidence/2026-10-18/time-window-test-1-self-check.md).
 
 - [ ] Complete announcement adoption and contest steps for the Chapter Twenty-Nine §3 heightened reviews; recorded review fixes were not independently re-reviewed.
+- [ ] Before the announcement, get `make signoff-ready` to pass: every Core, Definitions, and Subcore file signed, and no signed file with unreviewed changes (SIGN-OFF-VERSION-01; custodian, 2026-12-31).
 - [ ] Run `make edition-bump` on release day.
 - [ ] Ensure the time-window Substantive Test 1 self-check is linked from the relevant PR.
 

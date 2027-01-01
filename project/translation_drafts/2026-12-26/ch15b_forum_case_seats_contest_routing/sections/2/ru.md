@@ -24,10 +24,10 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): части, охватываемые этим файлом:
-    - [Участие](definitions/apex_participation_leg.md#participation): чувствующее существо подает заявление без учреждения и знает, куда идет каждое оспаривание;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): никто не рассматривает оспаривание собственного вывода;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): захват и процессуальные сбои направляются в Форум добросовестности с резервом;
-    - [Своевременность](definitions/apex_timeliness_leg.md#timeliness): сроки каждого уровня идут с получения каждого оспаривания;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): чувствующее существо подает заявление без учреждения и знает, куда идет каждое оспаривание;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): никто не рассматривает оспаривание собственного вывода;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): захват и процессуальные сбои направляются в Форум добросовестности с резервом;
+    - [Своевременность](definitions/subcore_03.apex_timeliness_leg.md#timeliness): сроки каждого уровня идут с получения каждого оспаривания;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит этот файл:
     - [Благополучие](core_00.000_preamble.md#flourishing): ошибочные или неправомерно использованные записи о статусе можно исправить;
     - [Непрерывность](core_00.000_preamble.md#continuity): переход принятия остается добросовестным без повторного проведения;

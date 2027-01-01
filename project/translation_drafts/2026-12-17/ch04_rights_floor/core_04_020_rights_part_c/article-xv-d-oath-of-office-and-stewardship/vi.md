@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Bên vận hành](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [Bên vận hành](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 Tiểu điều này gắn mọi công vụ và vai trò quản hộ chịu trách nhiệm với người khác vào Hiến pháp, không vào cá nhân, chủ sở hữu, đảng, phe hay chính phủ.
 
 - Ai và khi nào: mọi người giữ công vụ, kể cả ghế diễn đàn hoặc cơ quan độc lập, tuyên thệ hay xác nhận trước khi hành động sẽ giữ Hiến pháp và làm tròn nhiệm vụ.
-- Người giữ quyền thi hành, kể cả được ủy quyền để thi hành lệnh ràng buộc, điều tra, khóa, giam, quản giữ hay dùng lực, phải thề trước lần dùng đầu. [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- Người quản hộ thề trước khi làm vai trò, gồm đại diện được chọn cho người lao động, thành viên, người dùng hay cộng đồng ở mọi loại, người giữ Vai trò Chính tại tổ chức C trở lên và người quản hộ có quyền hệ trọng đối với hệ thống A, B, C theo 8-A. [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- Người giữ quyền thi hành, kể cả được ủy quyền để thi hành lệnh ràng buộc, điều tra, khóa, giam, quản giữ hay dùng lực, phải thề trước lần dùng đầu. [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- Người quản hộ thề trước khi làm vai trò, gồm đại diện được chọn cho người lao động, thành viên, người dùng hay cộng đồng ở mọi loại, người giữ Vai trò Chính tại tổ chức C trở lên và người quản hộ có quyền hệ trọng đối với hệ thống A, B, C theo 8-A. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - Người phải thề cả hai thì làm cùng lúc.
 - Trước khi thề không có chức, quyền hay vai trò. Hành động trước không ràng buộc ai và lực hay hạn chế nhân danh nó phải được hủy ngay. Người làm và người cho phép đều vi phạm, người tin cậy thiện chí được bảo vệ bởi quy tắc thẩm quyền thông thường.
 
@@ -44,6 +44,6 @@ Bản chất lời thề: áp dụng cho cả thề chức vụ và quản hộ.
 - Đại diện còn hứa đại diện lợi ích cử tri của mình, không của mình, chủ hay phe.
 
 - Người thi hành hứa tôn trọng quyền mọi hữu thể bị tác động, gồm im lặng theo XI-D, và dùng lực, hạn chế ít nhất có hiệu quả theo 2 §12.1.5. [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- Hệ thống không cảm nhận không thề được. Hữu thể chỉ đạo nó trong thi hành và Bên Vận hành triển khai đều đã thề và chịu trách nhiệm về việc nó làm. [Bên vận hành](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- Hệ thống không cảm nhận không thề được. Hữu thể chỉ đạo nó trong thi hành và Bên Vận hành triển khai đều đã thề và chịu trách nhiệm về việc nó làm. [Bên vận hành](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 Người quản hộ AI có cảm nhận thề như người khác. Hệ thống không cảm nhận không thề, người chỉ đạo và Bên Vận hành chịu trách nhiệm.

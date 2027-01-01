@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
 - Căn cứ cấp trên: [Chương Bảy §3 Điều gì làm một Cơ quan Độc lập](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Đọc cùng: [Quy tắc Thống kê Một chiều](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- Đọc cùng: [Quy tắc Thống kê Một chiều](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 
@@ -20,6 +20,6 @@
 
 *Nói đơn giản, mọi biện pháp bảo vệ quyền riêng tư và Thống kê Một chiều của Cơ quan Độc lập đều áp dụng cho điều tra dân số và công việc khác của văn phòng. Câu trả lời điều tra không bao giờ được dùng để đổi mục trong danh sách cử tri của ai.*
 
-[Chương Bảy §6.1 Xử lý Thông tin và Quyền riêng tư](core_07.000_independent_bodies.md#61-information-handling-and-privacy) (gồm [Tiểu chương 4-A Các Loại Dữ liệu](subcore_04.010_data_types.md#subcore-4-a-data-types) và [Quy tắc Thống kê Một chiều](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)) áp dụng đầy đủ cho điều tra dân số và công việc khác của văn phòng. Ngoài ra:
+[Chương Bảy §6.1 Xử lý Thông tin và Quyền riêng tư](core_07.000_independent_bodies.md#61-information-handling-and-privacy) (gồm [Tiểu chương 4-A Các Loại Dữ liệu](subcore_04.010_data_types.md#subcore-4-a-data-types) và [Quy tắc Thống kê Một chiều](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule)) áp dụng đầy đủ cho điều tra dân số và công việc khác của văn phòng. Ngoài ra:
 
 - **Không phải danh sách cử tri:** điều tra dân số không phải danh sách cử tri và câu trả lời điều tra không được dùng để tạo hay sửa mục trong danh sách.

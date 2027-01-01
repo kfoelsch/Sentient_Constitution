@@ -12,7 +12,7 @@ Bu kısım konu beklemedeyken geçici korumayı belirler:
 
 - Konuda yetkili her aile şu amaçlarla gerekli geçici korumayı sağlayabilir:
   - yakın geri döndürülemez zararı önlemek;
-  - [Kanıt koruma](definitions/transparency_and_audit.md#defo13-evidence-preservation) uyarınca kanıtı korumak;
+  - [Kanıt koruma](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) uyarınca kanıtı korumak;
   - **Ekolojik Toparlanma Kapasitesini** sürdürmek;
   - yönlendirme, sertifikasyon veya teknik inceleme tamamlanırken maddi tırmanmayı durdurmak; veya
   - **esas** karara bağlanana dek **mevcut durumu** korumak.

@@ -67,7 +67,7 @@
 <a id="814-rights-floor-and-domain-findings"></a>
 ##### 8.1.4 یافته‌های کف حقوق و حوزه
 
-- **یافته‌های ارزیابی کل‌نظام:** یافته‌های مادی زیر [§3](../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)، از جمله گسترهٔ سیستمی، دسترس‌پذیری، استناد مشترک حریم خصوصی، خروج، اجتماع، سازگاری زمانی، حکمرانی، انگیزه، و یافته‌های قابلیت اعتراض جایی که درگیرند — و، جایی که خطر سیستمی زیر [§3.1](../../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors) در گستره است، یافته‌های [ارزیابی خطر](../../core_05.040_band_continuity.md#risk-evaluation) همراه با وضعیت [افشای خطر](../../z_subcore_definitions/transparency_and_audit.md#risk-disclosure) (مخاطب یا مسیرگذاری، زمان‌بندی، نگه‌داشت‌ها و جایگزین‌ها، و نقص‌ها یا شروط حل‌نشده)، بیان‌شده روی این سابقه نه به‌عنوان سابقهٔ افشای خطر نام‌گذاری‌شدهٔ جدا؛
+- **یافته‌های ارزیابی کل‌نظام:** یافته‌های مادی زیر [§3](../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)، از جمله گسترهٔ سیستمی، دسترس‌پذیری، استناد مشترک حریم خصوصی، خروج، اجتماع، سازگاری زمانی، حکمرانی، انگیزه، و یافته‌های قابلیت اعتراض جایی که درگیرند — و، جایی که خطر سیستمی زیر [§3.1](../../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors) در گستره است، یافته‌های [ارزیابی خطر](../../core_05.040_band_continuity.md#risk-evaluation) همراه با وضعیت [افشای خطر](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#risk-disclosure) (مخاطب یا مسیرگذاری، زمان‌بندی، نگه‌داشت‌ها و جایگزین‌ها، و نقص‌ها یا شروط حل‌نشده)، بیان‌شده روی این سابقه نه به‌عنوان سابقهٔ افشای خطر نام‌گذاری‌شدهٔ جدا؛
 - **سابقهٔ طبقه‌بندی نظام:** [سابقهٔ طبقه‌بندی نظام](../../core_05.040_band_continuity.md#system-classification-record) — یا محتوای لازم زیر CS-3 — چنان‌که [§2](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation) می‌خواهد، از جمله:
   - تخصیص طبقهٔ نظام؛
   - نوع(های) وابستگی؛
@@ -76,8 +76,8 @@
 - **سابقهٔ انواع دادهٔ نظام:** [سابقهٔ انواع دادهٔ نظام](../../core_05.040_band_continuity.md#system-data-types-record) — یا محتوای لازم زیر CS-2 — چنان‌که [§4](../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) می‌خواهد، از جمله:
   - انواع داده‌ای که از نظر مادی در گستره‌اند و فرض‌های رسیدگی، جداسازی، چرخهٔ عمر، و اطمینان زیرساخت که به آن‌ها تکیه شده؛
   - تازه‌ترین ارزیابی مجدد دوره‌ای نوع داده (تاریخ یا شناسهٔ چرخه، آهنگ مقیاس‌شده با طبقه و اثر، و هر بازگونه‌سازی مادی) زیر **[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** و **[CS-2 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)**؛
-  - قابلیت انتساب کافی برای پشتیبانی از [اقدام قابل‌انتساب](../../z_subcore_definitions/accountability_and_redress.md#attributable-action) و [یکپارچگی انتساب](../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity)؛ و
-  - جایی که خط پایهٔ نوع O اعمال می‌شود، [افشای خط پایهٔ نظارت عمومی](../../z_subcore_definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) چگونه گسترهٔ گواهی‌شده را می‌پوشاند (فیلدهای منشور مورد اتکا، یافته‌های مرز، و هر شکاف پوشش یا شرط)؛
+  - قابلیت انتساب کافی برای پشتیبانی از [اقدام قابل‌انتساب](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#attributable-action) و [یکپارچگی انتساب](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#attribution-integrity)؛ و
+  - جایی که خط پایهٔ نوع O اعمال می‌شود، [افشای خط پایهٔ نظارت عمومی](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#public-oversight-baseline-disclosure) چگونه گسترهٔ گواهی‌شده را می‌پوشاند (فیلدهای منشور مورد اتکا، یافته‌های مرز، و هر شکاف پوشش یا شرط)؛
 - **ارزیابی ردپای بوم‌شناختی:** بارهای محیطی قابل‌انتساب، فرض‌های انتساب چرخهٔ عمر و وابستگی، وضعیت افشا، و یافته‌های مؤلفهٔ ردپا چنان‌که [§5](../../core_09.000_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation) می‌خواهد؛
 - **ارزیابی مدیریت مسئولانهٔ منابع میان‌سیستمی:** یافته‌های نقشهٔ نظام‌های وابسته و جریان منابع، یافته‌های کفایت [همیاری متناسب میان‌سیستمی](../../core_05.040_band_continuity.md#proportionate-cross-system-support)، و یافته‌های مؤلفهٔ انصاف میان‌سیستمی چنان‌که [§6](../../core_09.000_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation) می‌خواهد جایی که ماشهٔ اهمیت مادی **اصل IV** (*تخصیص منابع، وابستگی‌ها، و تأمین زیست‌بوم*) اعمال می‌شود؛
 <a id="815-technical-evidence-and-review-findings"></a>
@@ -200,18 +200,18 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردگیری</span></strong></summary>
 
-- بالادست: [§11](#8-سابقه-گواهی-سامانه) (*محتوای سابقه*)؛ [§2](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation)، [§4](../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation)، [§5](../../core_09.000_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation)، [§6](../../core_09.000_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation)، [§7](../../core_09.000_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation)، [§8](../../core_09.000_system_alignment_certification_evaluation.md#55-accessibility-evaluation)، [§9](../../core_09.000_system_alignment_certification_evaluation.md#52-educational-capability-and-learning-system-integrity-evaluation)، و [§10](../../core_09.000_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation) (*ورودی‌های ارزیابی طبقه، داده، ردپا، پشتیبانی میان‌سیستمی، منع تبعیض، دسترس‌پذیری، قابلیت آموزشی، و اعتمادپذیری*)؛ خانوادهٔ اندازه‌گیری نظارت (*حقیقت و یکپارچگی معرفتی به‌عنوان اندازه‌گیری قانون اساسی*)؛ خانوادهٔ اندازه‌گیری به‌هنگامی (*حل به‌هنگام و انضباط ضدتأخیر*)؛ فصل‌های دوم تا چهارم (*بار، ردگیری، راستی‌آزمایی، و حفظ شاهد*)؛ [چهارگانهٔ قانون اساسی](../../core_00.000_preamble.md#constitutional-tetrad) — **نظارت**، **پاسخگویی**، **مشارکت**، و **به‌هنگامی**؛ [**Def.O1** *شفافیت، قابلیت حسابرسی، و راستی‌آزمایی*](../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)؛ [قابلیت اعتراض](../../z_subcore_definitions/accountability_and_redress.md#contestability).
+- بالادست: [§11](#8-سابقه-گواهی-سامانه) (*محتوای سابقه*)؛ [§2](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation)، [§4](../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation)، [§5](../../core_09.000_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation)، [§6](../../core_09.000_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation)، [§7](../../core_09.000_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation)، [§8](../../core_09.000_system_alignment_certification_evaluation.md#55-accessibility-evaluation)، [§9](../../core_09.000_system_alignment_certification_evaluation.md#52-educational-capability-and-learning-system-integrity-evaluation)، و [§10](../../core_09.000_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation) (*ورودی‌های ارزیابی طبقه، داده، ردپا، پشتیبانی میان‌سیستمی، منع تبعیض، دسترس‌پذیری، قابلیت آموزشی، و اعتمادپذیری*)؛ خانوادهٔ اندازه‌گیری نظارت (*حقیقت و یکپارچگی معرفتی به‌عنوان اندازه‌گیری قانون اساسی*)؛ خانوادهٔ اندازه‌گیری به‌هنگامی (*حل به‌هنگام و انضباط ضدتأخیر*)؛ فصل‌های دوم تا چهارم (*بار، ردگیری، راستی‌آزمایی، و حفظ شاهد*)؛ [چهارگانهٔ قانون اساسی](../../core_00.000_preamble.md#constitutional-tetrad) — **نظارت**، **پاسخگویی**، **مشارکت**، و **به‌هنگامی**؛ [**Def.O1** *شفافیت، قابلیت حسابرسی، و راستی‌آزمایی*](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo1-transparency-auditability-and-verification)؛ [قابلیت اعتراض](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability).
 - پایین‌دست: [§14](../../core_09.005_system_alignment_certification_record_process.md#63-contestability-chain) (*توالی نظارت و زنجیرهٔ قابلیت اعتراض*)؛ [§15](#11-نسبت-با-جایگاه) (*دروازهٔ ورودی راستی‌آزمایی‌شده*)؛ [فصل یازدهم §2.3](../../core_15.000_forum.md#23-forum-case-records-standing-records-and-contests) (*سوابق پروندهٔ مجمع، اعتراض‌های سابقهٔ ردپا*)؛ [فصل یازدهم §5](../../core_15.000_forum.md#5-escalation-and-questions-for-ruling) (*جزئیات ارتقا و گواهی*).
-- خوانده شود با: [اصل XVI: حسابرسی، شفافیت و راستی‌آزمایی مستقل](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)؛ [اصل XIII-B: حق اعتراض، بازبینی و جبران](../../core_06.010_rights_part_c.md)؛ [حفظ شاهد](../../z_subcore_definitions/transparency_and_audit.md#evidence-preservation)؛ [corpus_systems.md](../../corpus_systems.md)، **CS-2 — انواع اطلاعات و رسیدگی** و **CS-3 — طبقه‌بندی و رسیدگی نظام**؛ **CJS-3.4** (*شرط‌های شفافیت طبقه‌بندی‌شده و دسترسی حسابرسی*).
+- خوانده شود با: [اصل XVI: حسابرسی، شفافیت و راستی‌آزمایی مستقل](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)؛ [اصل XIII-B: حق اعتراض، بازبینی و جبران](../../core_06.010_rights_part_c.md)؛ [حفظ شاهد](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation)؛ [corpus_systems.md](../../corpus_systems.md)، **CS-2 — انواع اطلاعات و رسیدگی** و **CS-3 — طبقه‌بندی و رسیدگی نظام**؛ **CJS-3.4** (*شرط‌های شفافیت طبقه‌بندی‌شده و دسترسی حسابرسی*).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">تعریف · سنجش · انطباق</span></strong></summary>
 
-- [شفافیت](../../z_subcore_definitions/transparency_and_audit.md#transparency) · [O](../../z_subcore_definitions/transparency_and_audit.md#transparency) · [M](../../z_subcore_definitions/transparency_and_audit.md#transparency-a) · [A](../../z_subcore_definitions/transparency_and_audit.md#transparency-a) · [C](../../z_subcore_definitions/transparency_and_audit.md#transparency-c)
-- [قابلیت حسابرسی](../../z_subcore_definitions/transparency_and_audit.md#auditability) · [O](../../z_subcore_definitions/transparency_and_audit.md#auditability) · [M](../../z_subcore_definitions/transparency_and_audit.md#auditability-a) · [A](../../z_subcore_definitions/transparency_and_audit.md#auditability-a) · [C](../../z_subcore_definitions/transparency_and_audit.md#auditability-c)
-- [قابلیت اعتراض](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [O](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [M](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#contestability-c)
+- [شفافیت](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency) · [O](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency) · [M](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [قابلیت حسابرسی](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#auditability) · [O](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#auditability) · [M](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [قابلیت اعتراض](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability) · [O](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability) · [M](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -219,7 +219,7 @@
 
 *به زبان ساده: سابقهٔ گواهی فقط وقتی کار می‌کند که حس‌مندان بتوانند آن را بخوانند، راستی‌آزمایی کنند، و وقتی غلط است پس بزنند. این بخش آن سه الزام — شفافیت، قابلیت حسابرسی، و قابلیت اعتراض — را مستقیم روی خود سابقه می‌گذارد، نه به‌عنوان آرمان انتزاعی. زیر پای **نظارت** چهارگانه، نظارت حسابرسی می‌خواهد؛ گواهی هم‌راستایی نظام یکی از فرایندهای حسابرسی به‌ویژه بزرگ است که باید آن کف‌ها را اینجا برآورد — مالک یا جایگزین **اصل XVI** یا حالت‌های حسابرسی هم‌تراز نیست.*
 
-این بخش [شفافیت](../../z_subcore_definitions/transparency_and_audit.md#transparency)، [قابلیت حسابرسی](../../z_subcore_definitions/transparency_and_audit.md#auditability)، و [قابلیت اعتراض](../../z_subcore_definitions/accountability_and_redress.md#contestability) را بر سوابق گواهی هم‌راستایی نظام اعمال می‌کند. خانه‌های اصطلاح معیار و مرزهای مالک زیر [دیباچه — فهرست مثبت مالکان](../../core_00.000_preamble.md#4-principles-definitions-and-rights) و [پشتهٔ اختیار و سلسله‌مراتب درونی](../../z_subcore_definitions/corpus_and_authority.md#owner-non-relocation) است. زیر [چهارگانهٔ قانون اساسی](../../core_00.000_preamble.md#constitutional-tetrad):
+این بخش [شفافیت](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency)، [قابلیت حسابرسی](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#auditability)، و [قابلیت اعتراض](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability) را بر سوابق گواهی هم‌راستایی نظام اعمال می‌کند. خانه‌های اصطلاح معیار و مرزهای مالک زیر [دیباچه — فهرست مثبت مالکان](../../core_00.000_preamble.md#4-principles-definitions-and-rights) و [پشتهٔ اختیار و سلسله‌مراتب درونی](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) است. زیر [چهارگانهٔ قانون اساسی](../../core_00.000_preamble.md#constitutional-tetrad):
 
 - **شفافیت** و **قابلیت حسابرسی** **نظارت** را پیاده می‌کنند؛
 - **قابلیت اعتراض** **پاسخگویی** را پیاده می‌کند و **مشارکت** را در مسیرهای اعتراض نگه می‌دارد؛
@@ -235,13 +235,13 @@
   - شروط؛
   - پیامدها؛ و
   - حدهای اتکا؛
-- حدهای توجیه‌شده با ایمنی و امنیت فقط جایی مجازند که با [یکپارچگی معرفتی](../../z_subcore_definitions/truth_and_publication.md#epistemic-integrity) و قیدهای افشای فصل یکم سازگار باشند؛
+- حدهای توجیه‌شده با ایمنی و امنیت فقط جایی مجازند که با [یکپارچگی معرفتی](../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity) و قیدهای افشای فصل یکم سازگار باشند؛
 - حجم، قالب‌بندی، یا تیرگی فنی نباید جای وضوح مرتبط با تصمیم بنشیند؛
-- خط پایهٔ انتشار برخط، منع دیوار پرداخت برای [افشای خط پایهٔ نظارت عمومی](../../z_subcore_definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)، و انضباط جایگزین عمومی حداکثر ممکن زیر [شفافیت](../../z_subcore_definitions/transparency_and_audit.md#transparency) و [افشای خط پایهٔ نظارت عمومی](../../z_subcore_definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) اداره می‌شوند، و به‌عنوان دادهٔ **نوع O** زیر **[corpus_systems.md](../../corpus_systems.md)، CS-2 — انواع اطلاعات و رسیدگی**، خوانده با **CJS-3.4** (*شرط‌های شفافیت طبقه‌بندی‌شده و دسترسی حسابرسی*) پیاده می‌شوند.
+- خط پایهٔ انتشار برخط، منع دیوار پرداخت برای [افشای خط پایهٔ نظارت عمومی](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#public-oversight-baseline-disclosure)، و انضباط جایگزین عمومی حداکثر ممکن زیر [شفافیت](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#transparency) و [افشای خط پایهٔ نظارت عمومی](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#public-oversight-baseline-disclosure) اداره می‌شوند، و به‌عنوان دادهٔ **نوع O** زیر **[corpus_systems.md](../../corpus_systems.md)، CS-2 — انواع اطلاعات و رسیدگی**، خوانده با **CJS-3.4** (*شرط‌های شفافیت طبقه‌بندی‌شده و دسترسی حسابرسی*) پیاده می‌شوند.
 
 **قابلیت حسابرسی** — حس‌مندان باید بتوانند سابقه را بازسازی و بررسی کنند:
 
-- سابقهٔ گواهی باید قابل‌انتساب، قابل‌بازسازی، و مستقل قابل‌بازبینی باشد زیر فصل‌های دوم تا چهارم و [حفظ شاهد](../../z_subcore_definitions/transparency_and_audit.md#evidence-preservation)؛
+- سابقهٔ گواهی باید قابل‌انتساب، قابل‌بازسازی، و مستقل قابل‌بازبینی باشد زیر فصل‌های دوم تا چهارم و [حفظ شاهد](../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation)؛
 - باید شناسایی کند:
   - چه کسی هر مؤلفهٔ مادی را صادر، تصویب، ارجاع، گواهی، [متوقف](../../core_05.035_band_accountability.md#stay)، یا بازبینی کرد؛
   - به چه شاهدی از نظر مادی تکیه شد؛
@@ -363,12 +363,12 @@
 
 گواهی یکی از دو وضعیت را دارد. هر وضعیت فاصلهٔ گواهی مخصوص خود را دارد که طبق [§8.1 حداقل محتوای سابقه](#81-حداقل-محتوای-سابقه) در سابقهٔ گواهی سامانه ثبت می‌شود:
 
-- **[گواهی موقت](../../z_subcore_definitions/system_certification.md#provisional-certification)** وضعیت این موارد است:
+- **[گواهی موقت](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#provisional-certification)** وضعیت این موارد است:
   - نخستین گواهی یک سامانه، از جمله سامانه‌ای که تازه به کار گرفته شده است؛ و
   - سامانه‌ای که پس از شکست در گواهی مجدد، یا پس از بازبینیِ بازگشایی‌شده یا تازه‌ای که ناهم‌راستایی را یافته، گواهی شده است.
 
   فاصلهٔ گواهی موقت از فاصلهٔ گواهی کامل برای همان ردهٔ سامانه کوتاه‌تر است. محدودیت‌های اتکا در سابقهٔ گواهی سامانه ذکر می‌شود.
-- **[گواهی کامل](../../z_subcore_definitions/system_certification.md#full-certification)** فقط هنگام گواهی مجدد سامانه‌ای که گواهی موقت دارد و تنها با تحقق هر سه شرط زیر به دست می‌آید:
+- **[گواهی کامل](../../z_subcore_definitions/subcore_03.continuity_system_certification.md#full-certification)** فقط هنگام گواهی مجدد سامانه‌ای که گواهی موقت دارد و تنها با تحقق هر سه شرط زیر به دست می‌آید:
   1. سامانه شمار لازم از گواهی‌های مجدد موقتِ پاک و پیاپی را تکمیل کرده باشد: دست‌کم یک نوبت، و برای رده‌های بالاتر تعداد بیشتری که سند مصوب مقرر می‌کند؛
   2. اکنون ناهم‌راستایی وجود نداشته باشد: سابقهٔ گواهی سامانه هیچ ناهم‌راستایی باز، عیبِ اصلاح‌نشده، بررسیِ موعدگذشته یا آزمون رگرسیونِ ناموفق نشان ندهد؛ و
   3. هیچ شاخص پایشی از ناهم‌راستایی قریب‌الوقوع خبر ندهد: محرک‌های پایش و سنجه‌های روندِ درج‌شده در سابقه نه عبور از آستانه و نه حرکت به سوی آن را نشان دهند.
@@ -419,7 +419,7 @@
 اگر علت طراحی باشد:
 
 - شمار گواهی‌های مجدد پاک تا اجرا و راستی‌آزماییِ طراحی مجدد صفر می‌ماند؛
-- مجمعی که علت را یافته، یا مجمع بعدی که طبق [بخش B §6.2 توالی نظارت](../../core_09.005_system_alignment_certification_record_process.md#62-supervisory-sequence) تعیین شده، طراحی مجدد را در [هدف زمانی پذیرش متناظر](../../z_subcore_definitions/timing_and_urgency.md#tier-window) راستی‌آزمایی می‌کند؛ این کار می‌تواند در نخستین گواهی مجدد موقت انجام شود؛
+- مجمعی که علت را یافته، یا مجمع بعدی که طبق [بخش B §6.2 توالی نظارت](../../core_09.005_system_alignment_certification_record_process.md#62-supervisory-sequence) تعیین شده، طراحی مجدد را در [هدف زمانی پذیرش متناظر](../../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#tier-window) راستی‌آزمایی می‌کند؛ این کار می‌تواند در نخستین گواهی مجدد موقت انجام شود؛
 - **ارزیابی مؤلفه** پیش از راستی‌آزمایی طراحی مجدد (بخش ارزیابی یک مؤلفه در گذر گواهی، طبق تعریف [بخش B §6.1 نظارت مجمع و نقش‌های مؤلفه](../../core_09.005_system_alignment_certification_record_process.md#61-forum-supervision-and-component-roles))، هرقدر هم پاک باشد، در شمار پاک منظور نمی‌شود؛ و
 - تغییر شیوهٔ اجرای سامانه این مرحله را برآورده نمی‌کند.
 
@@ -471,7 +471,7 @@
 
 این بخش زیرمرحلهٔ VIa از مرحلهٔ VI (بهره‌برداری) و همراه با [§9 گواهی مجدد و بازگشایی](#9-گواهی-مجدد-و-بازگشایی) است. این بخش توضیح می‌دهد طرف‌های متأثر چگونه سابقهٔ گواهی سامانه را به چالش می‌کشند. طبق [§10.1 زمان گشوده‌شدن مسیر](#101-زمان-گشودهشدن-مسیر)، مسیر منتشرشدهٔ چالش سابقه با انتشار نتیجه باز می‌شود.
 
-طبق [Tetrad قانون اساسی](../../core_00.000_preamble.md#constitutional-tetrad)، [قابلیت اعتراض](../../z_subcore_definitions/accountability_and_redress.md#contestability) **پاسخ‌گویی** را عملی می‌کند و **مشارکت** را در مسیرهای اعتراض باز نگه می‌دارد. مهلت‌های [اصل XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) **به‌موقع‌بودن** را محقق می‌کنند.
+طبق [Tetrad قانون اساسی](../../core_00.000_preamble.md#constitutional-tetrad)، [قابلیت اعتراض](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#contestability) **پاسخ‌گویی** را عملی می‌کند و **مشارکت** را در مسیرهای اعتراض باز نگه می‌دارد. مهلت‌های [اصل XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) **به‌موقع‌بودن** را محقق می‌کنند.
 
 طرف‌های متأثر باید راه‌های واقعی برای به چالش کشیدن سابقه داشته باشند:
 
@@ -592,7 +592,7 @@
 **مرز** — گواهی ردپا نیست:
 
 - سابقهٔ گواهی آثار ردپا را **اعمال نمی‌کند**؛
-- این فصل فقط **گواهی هم‌راستایی نظام و سوابق وابسته** را مالک است — ببینید [دیباچه — فهرست مثبت مالکان](../../core_00.000_preamble.md#4-principles-definitions-and-rights)، خوانده با [پشتهٔ اختیار و سلسله‌مراتب درونی](../../z_subcore_definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)؛
+- این فصل فقط **گواهی هم‌راستایی نظام و سوابق وابسته** را مالک است — ببینید [دیباچه — فهرست مثبت مالکان](../../core_00.000_preamble.md#4-principles-definitions-and-rights)، خوانده با [پشتهٔ اختیار و سلسله‌مراتب درونی](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#authority-stack-and-internal-hierarchy)؛
 - [فصل هشتم](../../core_11.000_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened) سوابق ردپا و اندازه‌گیری خالص‌محور را مالک است؛
 - [فصل نهم](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) ادغام ردپا و آثار را مالک است؛
 - این فصل فقط از راه دروازهٔ بالا می‌تواند ورودی راستی‌آزمایی‌شده بدهد؛

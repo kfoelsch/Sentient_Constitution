@@ -25,7 +25,7 @@
 - **Menos cada año:** el número nunca supera el límite y disminuye cada año hasta que el total está dentro de lo que los sistemas vivos pueden recuperar. Después se mantiene dentro.
 - **Permisos, no propiedad:** el permiso caduca al final del período indicado. La asamblea puede reducir el número más rápido según la evidencia, sin compensar titulares.
 - **Sin atajos:** pagar una reducción en otro lugar (compensación) nunca sustituye un permiso y no se toma prestado ninguno de un año posterior.
-- **Lo que no hace:** un permiso nunca legaliza daño prohibido por esta Constitución o reglas de la asamblea, ni reduce la [Cuota de presión ambiental](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) de su titular según [Subnúcleo 2-A §3.3 Presión ambiental](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress) ni la clase de sistema resultante.
+- **Lo que no hace:** un permiso nunca legaliza daño prohibido por esta Constitución o reglas de la asamblea, ni reduce la [Cuota de presión ambiental](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share) de su titular según [Subnúcleo 2-A §3.3 Presión ambiental](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress) ni la clase de sistema resultante.
 
 **Venta y uso justos:**
 

@@ -7,7 +7,7 @@
 
 ### XXXIII: 採用移行の統治、継続性および基準の再設定
 
-<strong><span style="color: #2563eb;">定義:</span></strong> [採用移行](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [O](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [M](definitions/adoption_and_transition.md#adoption-transition-a) · [A](definitions/adoption_and_transition.md#adoption-transition-a) · [C](definitions/adoption_and_transition.md#adoption-transition-c)
+<strong><span style="color: #2563eb;">定義:</span></strong> [採用移行](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) · [O](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) · [M](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-a) · [A](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-a) · [C](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-c)
 
 *第XXXIII条は移行の最低基準を定める。一つの機関が新たなシステムや手続きを構築し導入する間に、複数の移行審査を経ることがある。各審査では、憲法上の最低基準が進展し、暫定権限が縮小していることを検証済みの証拠で示さなければならない。目標は固定され、差は測定、公表され、日付を定めた道筋で解消されなければならない。 権利の最低基準を初日からすべて運用することはできない。実施するフォーラム、監督、訓練された職員、公的な習慣を構築する必要があるためである。状況を悪化させず、新たな侵害を始めず、意識を持つ可能性のある存在を破壊せず、格差を隠さない義務は初めから拘束する。アクセス、審査、救済の提供義務は、制度と文化の準備が確認されるにつれ段階的に執行可能となる。暫定権限は一時的なものとして縮小しなければならず、移行が停滞した場合は合法的な退出経路と追跡可能な再設定が必要である。*
 
@@ -15,7 +15,7 @@
 - **繁栄：****権利最低基準**は採用移行中も固定目標です。それを執行する制度と文化が整う速さで執行可能にし、その構築過程にセンティエントが実質的に発言できるようにします。採用移行作業は便宜のために尊厳、アクセス、救済、主体性を奪う許可ではありません。
 - **継続性：**共有システムは引継ぎの間も統治可能で、権利を保ち、回復可能でなければなりません。暫定的な取り決めは、例外的権限として固定化したり、憲法上の基準を引き下げたりせず、機能を高める憲法上の制度と手続に譲っていきます。
 正当な追求は[憲法上の四本柱](core_00.000_preamble.md#constitutional-tetrad)を通じ、[重大な利害](core_00.000_preamble.md#material-stake)に応じて行います。影響、依存、リスクが大きいほど各義務も強くなります。
-- **参加：**影響を受ける利害関係者は各採用移行段階で実質的な発言機会を得ます。採択前に[ゲート基準](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)（計画が次段階に進む前に通過すべき公表済みの試験）を確認し意見を述べる機会、基準を満たした証拠を確認する機会、ゲート決定に異議を申し立てる機会、採用移行中の差押えや制限に異議を唱える機会、権利または法的地位に関わる暫定権限の更新に意見を述べる機会が含まれます。
+- **参加：**影響を受ける利害関係者は各採用移行段階で実質的な発言機会を得ます。採択前に[ゲート基準](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)（計画が次段階に進む前に通過すべき公表済みの試験）を確認し意見を述べる機会、基準を満たした証拠を確認する機会、ゲート決定に異議を申し立てる機会、採用移行中の差押えや制限に異議を唱える機会、権利または法的地位に関わる暫定権限の更新に意見を述べる機会が含まれます。
 - **監督：**採用移行は監視・検証可能な状態を保たなければなりません。ゲート達成の記録、暫定権限の独立審査、暫定範囲の縮小・憲法上の運用の成熟・権利最低基準の達成検証による進捗測定、監査可能な記録、遅延・撤回・基準値再設定の理由の公表が必要です。
 - **説明責任：**採用移行を運営する者は、それを隠れみのに使った場合に説明責任を負います。自己招来の遅延、便宜による近道、口実に基づく執行、統治の空白、節目の失敗後の固定化、実施上の不整合を通じた憲法上の最低基準のひそかな引下げが含まれます。
 - **適時性：**暫定権限には実効性のある失効日を設けます。権限の継続期間が長く、権利への影響が大きいほど、再承認の基準は厳しくなります。停滞した採用移行には、一時的な宙づり状態が新たな常態に固まる前に、適法な離脱経路が必要です。

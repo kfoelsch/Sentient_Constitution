@@ -26,8 +26,8 @@ Sin escala común, el mismo daño podría llamarse menor en un lugar y grave en 
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad): componentes que este archivo aplica:
-    - [Responsabilidad](definitions/apex_accountability_leg.md#accountability): ayuda y daño se miden igual para todos;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): una escala común permite ver si la medida se aplicó justamente;
+    - [Responsabilidad](definitions/subcore_03.apex_accountability_leg.md#accountability): ayuda y daño se miden igual para todos;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): una escala común permite ver si la medida se aplicó justamente;
   - [Dos Objetivos Constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos objetivos atendidos por este archivo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): casos semejantes reciben medidas semejantes, base del trato justo;
     - [Continuidad](core_00.000_preamble.md#continuity): una escala estable permite comparar medidas entre años;

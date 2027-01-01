@@ -14,7 +14,7 @@ Her zayıflamış veya acil kipte sistem en az şunları korumalıdır:
 
 - acil konu alımını;
 - acil geçici giderim yetkisini;
-- Haklar Tabanı, [Kanıt Koruma](definitions/transparency_and_audit.md#defo13-evidence-preservation) ve güvenlik açısından kritik konuları belirleyecek yönlendirme veya değerlendirmeyi;
-- [Kanıt Koruma](definitions/transparency_and_audit.md#defo13-evidence-preservation) uyarınca kayıt ve muhafaza zincirinin korunmasını;
+- Haklar Tabanı, [Kanıt Koruma](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ve güvenlik açısından kritik konuları belirleyecek yönlendirme veya değerlendirmeyi;
+- [Kanıt Koruma](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) uyarınca kayıt ve muhafaza zincirinin korunmasını;
 - acil emirlere itiraz yolunu;
 mümkün olduğunda olağan merci incelemesini yeniden tesis yolunu.

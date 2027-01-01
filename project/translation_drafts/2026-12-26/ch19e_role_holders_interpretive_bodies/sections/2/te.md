@@ -25,9 +25,9 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైలు మోసే అంశాలు:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ప్రచురించిన న్యాయ ప్రక్రియ ద్వారా పాత్రధారులను తొలగించవచ్చు,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): వరుస చక్రాల్లో ఏ నియామక వర్గమూ వ్యాఖ్యాన సంస్థను నియంత్రించదు,
-    - [Participation](definitions/apex_participation_leg.md#participation): పాత్ర అవసరాలు, తాము అర్హులా అనేది ఎవరైనా చూడవచ్చు,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రచురించిన న్యాయ ప్రక్రియ ద్వారా పాత్రధారులను తొలగించవచ్చు,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): వరుస చక్రాల్లో ఏ నియామక వర్గమూ వ్యాఖ్యాన సంస్థను నియంత్రించదు,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): పాత్ర అవసరాలు, తాము అర్హులా అనేది ఎవరైనా చూడవచ్చు,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): రెండు లక్ష్యాలు:
     - [Flourishing](core_00.000_preamble.md#flourishing): పాత్రలు ప్రచురిత యోగ్యతపై భర్తీ అవుతాయి, ఆశ్రయంతో కాదు,
     - [Continuity](core_00.000_preamble.md#continuity): వారసత్వం, భ్రమణం సంస్థలను పనిచేసేలా, స్వాధీనానికి గురికాకుండా ఉంచుతాయి,

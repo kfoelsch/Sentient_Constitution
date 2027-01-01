@@ -4,15 +4,15 @@
 
 ### Def.A-S4 حکمرانی، دائرۂ اطلاق میں شامل ادارے اور اثر و رسوخ
 
-[مشترکہ حکمرانی کا قاعدہ](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) اس گروہ کا دائرۂ اطلاق اور اس کے تینوں حصوں پر مشترکہ طور پر اطلاق کی شرائط متعین کرتا ہے۔
+[مشترکہ حکمرانی کا قاعدہ](../../../definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration) اس گروہ کا دائرۂ اطلاق اور اس کے تینوں حصوں پر مشترکہ طور پر اطلاق کی شرائط متعین کرتا ہے۔
 
-- [دائرۂ اطلاق میں شامل ادارہ](../../../definitions/governance_architecture.md#defa-s41-covered-body)
-- [اختیارات کی عدم مرکزیت](../../../definitions/governance_architecture.md#defa-s42-decentralization)
-- [حکمرانی](../../../definitions/governance_architecture.md#defa-s43-governance)
-- [آزادی](../../../definitions/governance_architecture.md#defa-s44-independence)
-- [دیانت داری کا محرک](../../../definitions/governance_architecture.md#defa-s45-integrity-trigger)
-- [دلچسپی رکھنے والا فریق](../../../definitions/governance_architecture.md#defa-s46-interested-party)
-- [بڑا اثرانداز](../../../definitions/governance_architecture.md#defa-s47-major-influencer)
-- [مادی کنٹرول کی حد](../../../definitions/governance_architecture.md#defa-s48-material-control-line)
-- [عوامی شخصیت](../../../definitions/governance_architecture.md#defa-s49-public-figure)
-- [معیار بندی](../../../definitions/governance_architecture.md#defa-s410-standardization)
+- [دائرۂ اطلاق میں شامل ادارہ](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
+- [اختیارات کی عدم مرکزیت](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s42-decentralization)
+- [حکمرانی](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance)
+- [آزادی](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s44-independence)
+- [دیانت داری کا محرک](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s45-integrity-trigger)
+- [دلچسپی رکھنے والا فریق](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
+- [بڑا اثرانداز](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s47-major-influencer)
+- [مادی کنٹرول کی حد](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
+- [عوامی شخصیت](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s49-public-figure)
+- [معیار بندی](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s410-standardization)

@@ -19,7 +19,7 @@
 
 *쉽게 말해 상시 기록을 다투는 방법, 주장 범위, 기관의 권한과 이의 경로를 정한다.*
 
-상시 기록 이의는 [심사 사건](definitions/forums_and_routing.md#defa215-review-case)이다. 접수 전후에 다음과 같이 다툴 수 있다.
+상시 기록 이의는 [심사 사건](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)이다. 접수 전후에 다음과 같이 다툴 수 있다.
 
 - **이의 제기.**
   - 접수 전 관리자, 기록 개설 권한 기관 또는 기관 사무소에 제기한 이의는 상시 기록에 남기고 *이의 중*으로 표시하며 관리자가 [서브코어 10-B §8.3 상시 기록 이의 접수](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record)에 따라 분류한다. **제16장 제5절**(*적시 해결, 중요성 등급 및 지연 방지 규율*) 기간은 접수부터 시작하고 기관 도달 시 사건 기록을 연다.

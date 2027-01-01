@@ -32,7 +32,7 @@ Secara sederhana, makhluk yang menggunakan lembaga untuk melakukan pelanggaran k
       - lulus pemeriksaan pembentukan atau sertifikasi;
   - membalas, dengan sarana apa pun, pelapor terlindungi atau makhluk yang menolak instruksi melawan hukum atau konstitusi, bila laporan atau penolakan menyangkut lembaga atau perusahaan itu;
 - **Penekanan dan imbalan:**
-  - menekan, mengubur, atau menolak menerima laporan [Pelaporan Terlindungi (Pelaporan Pelanggaran)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) melalui lembaga atau perusahaan, termasuk laporan orang dalam tentang pelampauan batas [Materialitas Khusus Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); atau
+  - menekan, mengubur, atau menolak menerima laporan [Pelaporan Terlindungi (Pelaporan Pelanggaran)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) melalui lembaga atau perusahaan, termasuk laporan orang dalam tentang pelampauan batas [Materialitas Khusus Ranah](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); atau
   - secara sadar mempertahankan imbalan tidak selaras yang diterima melalui lembaga atau perusahaan setelah pemberitahuan menurut [Bab Dua Belas §4.4.2 Imbalan Tidak Selaras](core_12.000_violation_consequences.md#442-misaligned-rewards).
 
 **Yang ditutup kunci:**
@@ -47,7 +47,7 @@ Secara sederhana, makhluk yang menggunakan lembaga untuk melakukan pelanggaran k
 - **Tidak dengan sendirinya membatasi:**
   - **Lembaga lain dan kepentingan:**
     - membentuk atau memimpin lembaga atau perusahaan di luar jalur terbatas;
-    - bergabung, bekerja, dilayani, atau menjadi [Pemangku Kepentingan](definitions/collective_choice_and_association.md#defp-s61-stakeholder) di lembaga atau perusahaan mana pun, termasuk yang terkait, dalam peran tanpa wewenang memerintah, mengendalikan, atau memiliki;
+    - bergabung, bekerja, dilayani, atau menjadi [Pemangku Kepentingan](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) di lembaga atau perusahaan mana pun, termasuk yang terkait, dalam peran tanpa wewenang memerintah, mengendalikan, atau memiliki;
   - **Lembaga, kepemilikan, dan batas minimum:**
     - keberadaan atau operasi lembaga atau perusahaan sendiri, yang dapat dipimpin pemegang sah lain;
     - kepemilikan pasif tanpa kendali, suara, atau hak dalam pengangkatan, meski pemulihan terutang darinya tetap dapat ditagih; atau

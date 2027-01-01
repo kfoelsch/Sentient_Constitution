@@ -15,8 +15,8 @@
 - บทนำ:
   - [คำถามพื้นฐานสองข้อ](core_00.000_preamble.md#two-fundamental-questions): ระบบล้มเหลวเมื่อการเปิดเผยหรือลดความเสี่ยงต่อผู้อื่นไม่ได้รับผลตอบแทน และเมื่อการทำให้ผู้อื่นเผชิญความเสี่ยงที่ไม่ยอมรับกลับได้ประโยชน์;
   - [องค์ประกอบสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad):
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): ความเสียหายนับภายนอกหน่วยงานที่ก่อขึ้น;
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): สิ่งมีชีวิตที่รับรู้ทุกตนรายงานอันตรายและเห็นสิ่งที่ตัวเลขแสดงได้;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): ความเสียหายนับภายนอกหน่วยงานที่ก่อขึ้น;
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): สิ่งมีชีวิตที่รับรู้ทุกตนรายงานอันตรายและเห็นสิ่งที่ตัวเลขแสดงได้;
   - [จุดมุ่งหมายสองประการตามรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims): [ความต่อเนื่อง](core_00.000_preamble.md#continuity) เพราะเห็นความเสียหายขณะยังป้องกันได้ และ [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing) เพราะตรวจอันตรายที่กล่าวอ้างกับสิ่งที่เกิดจริงก่อนใช้จำกัดผู้ใด;
 - หลักการบทที่สอง (*คุณค่าและหลักการ*):
   - [§4.1 การรับมือความเสี่ยง](core_02.000_values_principles.md#41-engaging-risk);

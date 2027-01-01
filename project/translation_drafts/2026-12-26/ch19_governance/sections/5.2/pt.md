@@ -13,7 +13,7 @@
 
 - Antecedentes: [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate); [Capítulo Dois §9.1](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (*Capacidade produtiva* como bem instrumental).
 - Referência posterior: A disciplina de resultados e indicadores continua em [§6](#6-voting-and-binding-collective-choice-protocols)–[§7](#7-authorized-roles-competency-development-and-contribution); Capítulo Três (*Divergência de indicadores*; *Eficiência constitucional*; *Encargo evitável*) conforme nomeados no texto operativo.
-- Ler com: [*Capacidade produtiva*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) e definições delimitadoras relacionadas em [Capítulo Três](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
+- Ler com: [*Capacidade produtiva*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity) e definições delimitadoras relacionadas em [Capítulo Três](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 </details>
 
 <br>
@@ -22,6 +22,6 @@
 
 **Valor** é a criação e manutenção duradouras de resultados constitucionais. Inclui condições relevantes à sobrevivência e respeitosas da dignidade, coordenação confiável, integridade ecológica e informacional, agência significativa e **preservação e expansão duradoura da capacidade produtiva**, conforme o **Capítulo Três** (*Capacidade produtiva*) e o **Capítulo Dois**, seção 7.1.
 
-A capacidade produtiva integra o valor do ecossistema como **bem instrumental** que sustenta os outros resultados desta subseção. Não tem a mesma hierarquia que Segurança, Verdade ou o Piso de Direitos no **Capítulo Quatro**, e não se satisfaz com fluxo bruto, utilização, número de pessoas, receita ou outros indicadores que se afastam dos resultados subjacentes ([*Divergência de indicadores*](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence); [*Eficiência constitucional*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency); [*Encargo evitável*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+A capacidade produtiva integra o valor do ecossistema como **bem instrumental** que sustenta os outros resultados desta subseção. Não tem a mesma hierarquia que Segurança, Verdade ou o Piso de Direitos no **Capítulo Quatro**, e não se satisfaz com fluxo bruto, utilização, número de pessoas, receita ou outros indicadores que se afastam dos resultados subjacentes ([*Divergência de indicadores*](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence); [*Eficiência constitucional*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency); [*Encargo evitável*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
 
 Indicadores substitutos, financeiros ou não, só podem informar decisões quando permanecem rastreáveis a esses resultados e não os substituem.

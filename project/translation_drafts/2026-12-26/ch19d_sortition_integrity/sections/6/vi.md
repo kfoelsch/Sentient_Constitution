@@ -28,11 +28,11 @@ Cơ chế lấp ghế cơ quan rộng hơn bằng bốc thăm từ thành viên 
   - **Ai cũng kiểm tra được:** Văn phòng Bầu cử thực hiện theo [Lõi phụ 7-A §8 Bốc thăm Công khai](subcore_07.010_electoral_office.md#8-public-draws) với nguồn ngẫu nhiên công khai. Công bố phương pháp và đầu vào trước bốc để ai cũng tái tạo kết quả.
 - **Trách nhiệm Giải trình và Đại diện:**
   - **Chịu trách nhiệm trong nhiệm kỳ:** thành viên bốc thăm không tái bầu vào cơ quan rộng, nên cơ chế cung cấp mọi điều sau:
-    - phiếu mỗi thành viên về mọi [hành vi ràng buộc trọng yếu](definitions/governance_architecture.md#defa-s33-materially-binding-act) được ghi trong Hồ sơ Hành vi;
+    - phiếu mỗi thành viên về mọi [hành vi ràng buộc trọng yếu](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) được ghi trong Hồ sơ Hành vi;
     - hành vi mỗi thành viên được vị trí độc lập với cơ quan rộng rà soát cuối nhiệm kỳ và công bố rà soát; và
     - có thể cách chức có căn cứ theo [Lõi phụ 19-E §3 Tiêu chí Vai trò, Chuẩn Bổ nhiệm và Lộ trình Cách chức](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
   - **Nhóm bị ảnh hưởng:** khi bốc thăm để nhóm chịu tác động trọng yếu thiếu lộ trình đại diện mà [Điều XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Tham gia và Đại diện Hệ thống Bên liên quan*) yêu cầu cho quyết định tác động cao, cơ chế bổ sung bằng tầng, ghế dành riêng hay lộ trình công bố khác.
-  - **Liên hệ trong hội đồng thường trực:** khi cơ quan rộng ngồi như hội đồng thường trực, cấm liên hệ riêng ở [§4 Quy tắc Liêm chính được Công bố](#4-published-integrity-rules) áp dụng với [bên có lợi ích](definitions/governance_architecture.md#defa-s46-interested-party). Thành viên cộng đồng ủy quyền có thể liên hệ người bốc thăm với tư cách riêng và ghi vào hồ sơ thông tin công khai. Mọi sàn khác của [Điều XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Ranh giới Tiếp xúc Ảnh hưởng và Vận động*) áp dụng nghiêm nhất.
+  - **Liên hệ trong hội đồng thường trực:** khi cơ quan rộng ngồi như hội đồng thường trực, cấm liên hệ riêng ở [§4 Quy tắc Liêm chính được Công bố](#4-published-integrity-rules) áp dụng với [bên có lợi ích](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party). Thành viên cộng đồng ủy quyền có thể liên hệ người bốc thăm với tư cách riêng và ghi vào hồ sơ thông tin công khai. Mọi sàn khác của [Điều XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Ranh giới Tiếp xúc Ảnh hưởng và Vận động*) áp dụng nghiêm nhất.
 
 ---
 

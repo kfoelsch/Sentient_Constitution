@@ -25,9 +25,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): составляющие, отраженные в этом файле:
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): каждое полномочие связано с подотчетной должностью;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): каждый пункт проверяется по наблюдаемой работе без опоры на одно лишь заявление;
-    - [Участие](definitions/apex_participation_leg.md#participation): пути оспаривания и участия института должны работать на деле.
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): каждое полномочие связано с подотчетной должностью;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): каждый пункт проверяется по наблюдаемой работе без опоры на одно лишь заявление;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): пути оспаривания и участия института должны работать на деле.
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит этот файл:
     - [Процветание](core_00.000_preamble.md#flourishing): чувствующие существа, зависящие от института, могут доверять его сертифицированному статусу;
     - [Непрерывность](core_00.000_preamble.md#continuity): то, что институт поощряет, проверяется на долгосрочный вред наряду с краткосрочными результатами.

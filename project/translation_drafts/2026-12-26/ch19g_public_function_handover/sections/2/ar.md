@@ -25,9 +25,9 @@
 
 - الديباجة:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): تستمر الوظيفة حين تعجز الهيئة التي تحملها؛
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): تدفع المؤسسة صاحبة العمل وتُساءل عن التسليم؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): لا يختار أي طرف المتلقي ولا يتلقى المتلقي توجيهاً؛
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): تستمر الوظيفة حين تعجز الهيئة التي تحملها؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): تدفع المؤسسة صاحبة العمل وتُساءل عن التسليم؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): لا يختار أي طرف المتلقي ولا يتلقى المتلقي توجيهاً؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity)، لأن الوظائف العامة تستمر بعد تعطل الهيئات التي تحملها؛
 - مبادئ الفصل الثاني:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)؛

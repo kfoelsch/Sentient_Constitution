@@ -23,8 +23,8 @@
 
 - 전문:
   - [헌법 사원(四元)](core_00.000_preamble.md#constitutional-tetrad) — 이 장이 담당하는 구성 요소:
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 행위의 각 단계는 책임지는 좌석이 맡는다;
-    - [감독](definitions/apex_oversight_leg.md#oversight): 한 당사자가 같은 행위를 개시, 승인, 기록, 판단할 수 없다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 행위의 각 단계는 책임지는 좌석이 맡는다;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 한 당사자가 같은 행위를 개시, 승인, 기록, 판단할 수 없다.
   - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims) — 이 장이 기여하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 오류와 거짓은 감각 있는 존재에게 피해를 주기 전에 발견된다;
     - [연속성](core_00.000_preamble.md#continuity): 분리된 직무는 장악과 점진적 쇠퇴를 어렵게 한다.

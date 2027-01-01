@@ -38,7 +38,7 @@
   - ปลายทาง:
     - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*ผลและการรวมคำถาม 3*);
     - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*กำหนดเท่านั้น ไม่เปิดการวัดคำถาม 2 ใหม่*).
-  - อ่านร่วม: [*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*เส้นทางนิยามหลัก*).
+  - อ่านร่วม: [*Standing State, Contribution, and Violation*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*เส้นทางนิยามหลัก*).
   - ตัวอย่าง (ไม่เพิ่มกฎ), within the [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 ตัวอย่างประกอบการวัด](#10-measurement-illustrations)):
     - [CJS-14.105 §8 Riparian Cooperative Restoration (Contribution Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) วัดผลงานยืนยัน; และ
     - [CJS-14.105 §9 Watershed Steward Negligence with Concealed Test Results (Violation Measurement)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) วัดการละเมิดยืนยัน.

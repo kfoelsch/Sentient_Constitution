@@ -10,7 +10,7 @@
 
 *Dengan kata sederhana: tiap pengadopsi menerbitkan siapa yang mendengar tiap jenis banding. Pertanyaan konstitusional menuju Forum Konstitusional, dan kesalahan konstitusional nyata dalam putusan Forum Konstitusional menuju Panel Peninjauan Konstitusional yang dibentuk terpisah dan hanya memperbaiki kesalahan itu.*
 
-Bagian ini menetapkan siapa meninjau keputusan forum. [perintah mengikat](definitions/accountability_and_redress.md#defa-s14-binding-order) yang dapat diterbitkan badan peninjau, serta catatan banding dan peninjauan sekunder, ada dalam **CF-15.420 §4.5** (*Hasil Banding, Pemulihan, dan Catatan Perkara Forum yang Dapat Ditinjau*).
+Bagian ini menetapkan siapa meninjau keputusan forum. [perintah mengikat](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) yang dapat diterbitkan badan peninjau, serta catatan banding dan peninjauan sekunder, ada dalam **CF-15.420 §4.5** (*Hasil Banding, Pemulihan, dan Catatan Perkara Forum yang Dapat Ditinjau*).
 
 **Penetapan badan peninjau.** Dokumen pengadopsi harus menerbitkan badan yang mendengar tiap banding, peninjauan sekunder, peninjauan darurat, dan peninjauan kesalahan konstitusional nyata. Penetapan harus menyebut peninjau menurut keluarga forum, jenis panel, metode pengangkatan atau pemilihan, dan perlindungan independensi. Kecuali aturan konstitusional lebih khusus mengatur:
 

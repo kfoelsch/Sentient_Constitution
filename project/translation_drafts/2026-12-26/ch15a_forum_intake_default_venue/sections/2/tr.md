@@ -24,10 +24,10 @@ Bir davanın başladığı merci sonucunu, hangi uzmanların dinleneceğini, han
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): dört bileşenin tümü sabit varsayılan merciye bağlıdır:
-    - [Katılım](definitions/apex_participation_leg.md#participation): duyarlı bir varlık avukat rehberi olmadan mercii bulabilir;
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): öncü merci önceden bilinir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): davayı yönlendiren masa ona karar veremez;
-    - [Zamanındalık](definitions/apex_timeliness_leg.md#timeliness): taraflar davanın nereye ait olduğunu tartışırken dava durmaz;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): duyarlı bir varlık avukat rehberi olmadan mercii bulabilir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): öncü merci önceden bilinir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): davayı yönlendiren masa ona karar veremez;
+    - [Zamanındalık](definitions/subcore_03.apex_timeliness_leg.md#timeliness): taraflar davanın nereye ait olduğunu tartışırken dava durmaz;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): [Süreklilik](core_00.000_preamble.md#continuity), çünkü doğru mercie erken ulaşan uyuşmazlıklar daha az kalıcı zarar verir;
 - İkinci Bölüm ilkeleri:
   - [§3.1 Hakkaniyet](core_02.000_values_principles.md#31-fairness): sabit varsayılan merci öncelikle hakkaniyet konusudur;

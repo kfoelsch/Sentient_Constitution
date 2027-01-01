@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Teşvik Uyumu](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [Teşvik Uyumu](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [Güvenilirlik](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [Güvenilirlik](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [Anlamlı Faillik](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [Anlamlı Faillik](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [Teşvik Uyumu](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [Teşvik Uyumu](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [Güvenilirlik](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [Güvenilirlik](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [Anlamlı Faillik](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [Anlamlı Faillik](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -31,7 +31,7 @@ Teşvikler yalana, güvenliği ihmal etmeye, riski gizlemeye veya kullanıcını
 
 Bu madde güven ve güvenlik teşviklerinin hak düzeyindeki sınırlarını belirler.
 
-- **Güven uyumu:** Teşvikler güvenilirlik kaybına, risk gizlemeye, aldatmaya veya özerkliği zayıflatmaya maddi baskı yapıyorsa sistemler esas olarak uygulamaya, sonradan düzeltmeye veya kullanıcı dikkatine dayanamaz. Bu asgari düzeydir. Ayrıntılar Üçüncü Bölümün Teşvik Uyumu kısmındadır. [Teşvik uyumu](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment)
+- **Güven uyumu:** Teşvikler güvenilirlik kaybına, risk gizlemeye, aldatmaya veya özerkliği zayıflatmaya maddi baskı yapıyorsa sistemler esas olarak uygulamaya, sonradan düzeltmeye veya kullanıcı dikkatine dayanamaz. Bu asgari düzeydir. Ayrıntılar Üçüncü Bölümün Teşvik Uyumu kısmındadır. [Teşvik uyumu](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment)
 
 - **Güvenlik uyumu:** Duyarlı varlıklar, teşvikleri öngörülebilir zarar üreten sistemlere maruz kalmama hakkına sahiptir. Güvenilirliği azaltma, riski örtme, bilgiyi çarpıtma ve bilgiye dayalı özerkliği zayıflatma dahildir. Doğrudan, gecikmiş, dolaylı ve birleşik etkiler kapsanır. Güveni aşındıran baskılar etkiye orantılı açıklanmalı, tasarım, kısıt veya karşı mekanizmalarla azaltılmalı ve XVII-A, XVII-B, XVIII, ilgili Üçüncü Bölüm ve belirlenmiş uygulama yükümlülüklerine göre denetime, itiraza ve düzeltmeye tabi olmalıdır.
 

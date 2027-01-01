@@ -9,7 +9,7 @@
 
 #### 5.6 Phản đối Hồ sơ Chuyển tiếp Áp dụng
 
-Phản đối [Hồ sơ Chuyển tiếp Tiếp nhận](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) là [Vụ việc rà soát](definitions/forums_and_routing.md#defa215-review-case). Quy tắc đầy đủ tại [Tiểu lõi 15-B §7 Khiếu nại Hồ sơ Chuyển tiếp Tiếp nhận](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Bảo đảm gồm:
+Phản đối [Hồ sơ Chuyển tiếp Tiếp nhận](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) là [Vụ việc rà soát](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Quy tắc đầy đủ tại [Tiểu lõi 15-B §7 Khiếu nại Hồ sơ Chuyển tiếp Tiếp nhận](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Bảo đảm gồm:
 
 - **Điều có thể phản đối:** sinh thể có cảm giác, thể chế, cộng đồng hay cơ quan giám sát bị ảnh hưởng có thể phản đối quyết định ngưỡng, tuyên bố sẵn sàng thực thi, mục không thể xác minh, thẩm quyền tạm vượt giới hạn hoặc mục tạm được trình bày là đã chốt.
 - **Phiên xét độc lập:** không văn phòng trong tuyến bên áp dụng, chủ sổ, cơ quan Chuyển tiếp Áp dụng hay bên ra quyết định bị phản đối giữ ghế xem xét.

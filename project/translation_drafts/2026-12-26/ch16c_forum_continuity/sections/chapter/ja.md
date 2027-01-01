@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">本文の位置（非拘束的）：ファイル構造と読解規則</span></strong></summary>
 
-> 本ファイルは**センティエント憲法の一部**であり、[副本文](definitions/corpus_and_authority.md#subcore)として[第16章 場の類型、上申、適時の解決、支援](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)に付属する。同章と同じ効力を持ち、本文と副本文の残りと一つの文書として読んだ場合にのみ拘束力を持つ。これは**副本文16-C**である。2026-12-15に追加された。それまでは§3～§5は**CF-15.450**の§3、§5、§6（*場の継続性*）、§6～§8は**CF-15.455**の§3、§5、§6（*代替運用*）、§9～§12は**CF-15.460**の§3、§4、§5、§7（*緊急裁定*）、§13は**CF-15.470**の§4（*場の人員、予備能力、共同管理、構造審査、構造記録*）であった。
+> 本ファイルは**センティエント憲法の一部**であり、[副本文](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)として[第16章 場の類型、上申、適時の解決、支援](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)に付属する。同章と同じ効力を持ち、本文と副本文の残りと一つの文書として読んだ場合にのみ拘束力を持つ。これは**副本文16-C**である。2026-12-15に追加された。それまでは§3～§5は**CF-15.450**の§3、§5、§6（*場の継続性*）、§6～§8は**CF-15.455**の§3、§5、§6（*代替運用*）、§9～§12は**CF-15.460**の§3、§4、§5、§7（*緊急裁定*）、§13は**CF-15.470**の§4（*場の人員、予備能力、共同管理、構造審査、構造記録*）であった。
 >
 > **上流：** [第16章 §7 上申経路、能力、緊急時継承](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession)。
 > **併読：** [第16章 §6 緊急措置と継続の立証責任](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)。

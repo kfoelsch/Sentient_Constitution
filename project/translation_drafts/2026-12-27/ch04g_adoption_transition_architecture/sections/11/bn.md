@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">উৎসের সূত্র</span></strong></summary>
 
 - মূল সূত্র: [অনুচ্ছেদ XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*পর্যায়ক্রমিক গ্রহণ ও অধিকারের ন্যূনতম স্তরের ধারাবাহিকতা*), [অনুচ্ছেদ XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*সংযমের দায়, সেবা প্রদানের দায় ও প্রয়োগের প্রস্তুতি*), ও [অনুচ্ছেদ XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*ব্যর্থতার বিকল্প পথ, ভিত্তিমাত্রা পুনর্নির্ধারণ ও অনুসরণযোগ্যতা*).
-- সঙ্গে পড়ুন: [গ্রহণকালীন রূপান্তরের নথি](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) ও [গ্রহণকালীন রূপান্তরের ধাপ যাচাইয়ের মানদণ্ড](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- সঙ্গে পড়ুন: [গ্রহণকালীন রূপান্তরের নথি](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) ও [গ্রহণকালীন রূপান্তরের ধাপ যাচাইয়ের মানদণ্ড](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 

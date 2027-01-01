@@ -7,7 +7,7 @@
 
 ##### 6.1.3 একমুখী পরিসংখ্যান
 
-[One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) অনুযায়ী যেকোনো উৎসের তথ্য পরিসংখ্যানে যায়, কিন্তু যাকে বর্ণনা করে তার বিরুদ্ধে ফিরে যায় না।
+[One-Way Statistics Rule](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule) অনুযায়ী যেকোনো উৎসের তথ্য পরিসংখ্যানে যায়, কিন্তু যাকে বর্ণনা করে তার বিরুদ্ধে ফিরে যায় না।
 
 - **তথ্যপ্রবাহ:**
   - **ভেতরে যায়:** লঙ্ঘনের সিদ্ধান্ত, মামলার নথি, প্রয়োগমূলক কাজ ও ঘটনার প্রতিবেদনসহ যেকোনো উৎস পরিসংখ্যান, গবেষণা বা পরিমাপে গণনা করা যায়।

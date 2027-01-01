@@ -16,10 +16,10 @@ Les différends exigent des expertises différentes, et certaines questions dép
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : éléments soutenus par ce chapitre :
-    - [Participation](definitions/apex_participation_leg.md#participation) : un être sentient peut accéder à un forum doté de l'expertise requise ;
-    - [Redevabilité](definitions/apex_accountability_leg.md#accountability) : les questions difficiles sont transmises à un forum tenu d'y répondre ;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : le soutien et la saisine supérieure préservent l'intégrité et la capacité des forums ;
-    - [Célérité](definitions/apex_timeliness_leg.md#timeliness) : les délais assurent que les décisions arrivent à temps ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : un être sentient peut accéder à un forum doté de l'expertise requise ;
+    - [Redevabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : les questions difficiles sont transmises à un forum tenu d'y répondre ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : le soutien et la saisine supérieure préservent l'intégrité et la capacité des forums ;
+    - [Célérité](definitions/subcore_03.apex_timeliness_leg.md#timeliness) : les délais assurent que les décisions arrivent à temps ;
   - [Deux finalités constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux finalités servies par ce chapitre :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les êtres sentients reçoivent des décisions auxquelles ils peuvent se fier ;
     - [Continuité](core_00.000_preamble.md#continuity) : les forums restent capables lorsque les dossiers et les questions évoluent ;

@@ -25,9 +25,9 @@
 
 - ప్రస్తావన:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ పాఠం మోసే భాగాలు
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ఘటనలు, సంఘర్షణలు, ఆంక్షలు వాటికి బాధ్యమైన సంస్థ పేరిట నివేదించాలి;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): బయటి హామీ ఫలితాలు, పర్యవేక్షణ చర్యలు అంతర్గతంగా ఉంచకుండా ప్రచురించాలి;
-    - [Participation](definitions/apex_participation_leg.md#participation): సంస్థపై ఆధారపడే ముందు లేదా సవాలు చేసే ముందు జీవులు అది చేసిన పనిని చదవగలగాలి;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ఘటనలు, సంఘర్షణలు, ఆంక్షలు వాటికి బాధ్యమైన సంస్థ పేరిట నివేదించాలి;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): బయటి హామీ ఫలితాలు, పర్యవేక్షణ చర్యలు అంతర్గతంగా ఉంచకుండా ప్రచురించాలి;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): సంస్థపై ఆధారపడే ముందు లేదా సవాలు చేసే ముందు జీవులు అది చేసిన పనిని చదవగలగాలి;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ పాఠం సేవ చేసే రెండు లక్ష్యాలు
     - [Flourishing](core_00.000_preamble.md#flourishing): సంస్థ తమకు సేవ చేస్తుందో జీవులు చూడగలరు;
     - [Continuity](core_00.000_preamble.md#continuity): కాలక్రమ నివేదికలు సమస్యలు సరిచేశారో పెరగనిచ్చారో చూపుతాయి;

@@ -53,7 +53,7 @@
       - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)（*司法の制約*）；
       - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*適時解決*）。
 - **読解補助：**
-  - 併読：[*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J)（*正規定義への案内*）。
+  - 併読：[*Standing State, Contribution, and Violation*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J)（*正規定義への案内*）。
   - 併読：[README.md](README.md)（*読順*）、[doc_architecture.md](doc_architecture.md)（*採用されない限り非拘束の編集地図*）。
   - 適用例（規則を加えない）：[CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)の完全な例はすべて質問1から始まる。例えば：
     - [CJS-14.105 §1 Child Neglect / Care-Duty Failure (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

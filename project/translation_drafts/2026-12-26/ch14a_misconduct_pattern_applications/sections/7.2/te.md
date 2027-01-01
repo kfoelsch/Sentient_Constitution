@@ -31,27 +31,27 @@
 - **పఠనం:**
   - కలిపి చదవండి:
     - **ఆధారం, వరుస ప్రభావం:**
-      - [ఆధారపడటం](definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
-      - [వరుస వైఫల్యం](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure),
+      - [ఆధారపడటం](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency),
+      - [వరుస వైఫల్యం](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure),
     - **భద్రత, తిరోగమన సాధ్యత:**
-      - [భద్రత (రాజ్యాంగ పరిమితి)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-      - [తిరోగమన సాధ్యత](definitions/safety_resilience_emergency.md#defc-s64-reversibility),
+      - [భద్రత (రాజ్యాంగ పరిమితి)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+      - [తిరోగమన సాధ్యత](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility),
     - **హాని, ప్రాముఖ్యత, స్వాధీనం:**
-      - [హాని](definitions/harm_and_proportionality.md#defa15-harm),
-      - [ప్రాముఖ్యత](definitions/materiality_and_scrutiny.md#defo-s16-materiality),
-      - [వ్యవస్థ స్వాధీనం](definitions/capture_and_resistance.md#defc-s102-system-capture).
+      - [హాని](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm),
+      - [ప్రాముఖ్యత](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality),
+      - [వ్యవస్థ స్వాధీనం](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [ఆధారపడటం](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [వరుస వైఫల్యం](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](definitions/safety_resilience_emergency.md#cascading-failure-a) · [A](definitions/safety_resilience_emergency.md#cascading-failure-a) · [C](definitions/safety_resilience_emergency.md#cascading-failure-c)
-- [భద్రత (రాజ్యాంగ పరిమితి)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/safety_resilience_emergency.md#safety-constraint-c)
-- [తిరోగమన సాధ్యత](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
-- [హాని](definitions/harm_and_proportionality.md#defa15-harm) · [O](definitions/harm_and_proportionality.md#defa15-harm) · [M](definitions/harm_and_proportionality.md#harm-a) · [A](definitions/harm_and_proportionality.md#harm-a) · [C](definitions/harm_and_proportionality.md#harm-c)
-- [వ్యవస్థ స్వాధీనం](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [ఆధారపడటం](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [వరుస వైఫల్యం](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-c)
+- [భద్రత (రాజ్యాంగ పరిమితి)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-c)
+- [తిరోగమన సాధ్యత](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
+- [హాని](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-c)
+- [వ్యవస్థ స్వాధీనం](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 
@@ -201,7 +201,7 @@
   - **భద్రత**;
 - **తిరోగమన సాధ్యత, ఆధారాలు, పునరుద్ధరణ:**
   - సాధ్యమైనప్పుడు **తిరోగమన సాధ్యత**;
-  - [ఆధారాల పరిరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation); మరియు
+  - [ఆధారాల పరిరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); మరియు
   - సకాల పునరుద్ధరణ లేదా సమీక్ష మార్గాలు.
 
 భద్రత, నిర్వహణ, యాజమాన్యం, బడ్జెట్ లేదా అత్యవసర పేర్లను కింది వాటికి సాకుగా వాడకూడదు.

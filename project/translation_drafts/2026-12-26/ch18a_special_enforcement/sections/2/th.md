@@ -29,9 +29,9 @@
 
 - อารัมภบท
   - [หลักสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่ไฟล์นี้รับผิดชอบ:
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): ใช้การอายัด ยึด หรือกำลังตามกฎเข้มงวดที่ทบทวนได้เท่านั้น;
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): เฝ้าดูมาตรการที่ทรงอำนาจเหล่านี้อย่างใกล้ชิด;
-    - [ความทันเวลา](definitions/apex_timeliness_leg.md#timeliness): ใช้เพียงเท่าที่จำเป็น
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): ใช้การอายัด ยึด หรือกำลังตามกฎเข้มงวดที่ทบทวนได้เท่านั้น;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): เฝ้าดูมาตรการที่ทรงอำนาจเหล่านี้อย่างใกล้ชิด;
+    - [ความทันเวลา](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ใช้เพียงเท่าที่จำเป็น
   - [เป้าหมายสองประการตามรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims) ที่ไฟล์นี้รับใช้:
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing): คุ้มครองผู้มีความรู้สึกจากผู้ที่ยังเป็นอันตราย
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): การเรียกคืนสิ่งที่พึงได้ช่วยแก้ความเสียหาย

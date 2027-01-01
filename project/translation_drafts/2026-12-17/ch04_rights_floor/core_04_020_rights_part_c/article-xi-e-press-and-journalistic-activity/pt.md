@@ -16,10 +16,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definições · Avaliação · Conformidade</span></strong></summary>
 
-- [Imprensa e atividade jornalística](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [O](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [M](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [A](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [C](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-c)
-- [Escrutínio reforçado](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
-- [Necessidade](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Proporcionalidade](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Imprensa e atividade jornalística](definitions/subcore_03.continuity_privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [M](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-c)
+- [Escrutínio reforçado](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-c)
+- [Necessidade](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Proporcionalidade](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -28,7 +28,7 @@
 
 Este Artigo estabelece proteção reforçada à atividade jornalística e o piso para reportagens críticas:
 
-- **Imprensa e atividade jornalística (escrutínio reforçado):** Ações estatais e de operadores dirigidas à atividade jornalística — coleta de notícias, proteção de fontes, investigação e publicação que funcione como jornalismo — estão sujeitas a [Escrutínio Reforçado](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny).
+- **Imprensa e atividade jornalística (escrutínio reforçado):** Ações estatais e de operadores dirigidas à atividade jornalística — coleta de notícias, proteção de fontes, investigação e publicação que funcione como jornalismo — estão sujeitas a [Escrutínio Reforçado](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny).
   - Esta disposição não cria um Piso de Direitos separado para sentientes identificados como jornalistas.
   - Quando a função de uma ação for prejudicar a atividade jornalística:
     - a revisão de **Necessidade** e **Proporcionalidade** é reforçada;

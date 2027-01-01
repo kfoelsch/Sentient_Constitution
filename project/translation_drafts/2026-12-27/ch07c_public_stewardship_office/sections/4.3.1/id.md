@@ -25,4 +25,4 @@ Prospek melacak kondisi demografi, teknologi, sumber daya, dan ekonomi:
     - tren biaya kebutuhan pokok seperti energi, pangan, perumahan, bahan utama, dan tenaga kerja;
     - siklus ekonomi: posisi ekonomi dalam siklus serta kemungkinan risiko, kedalaman, dan waktu penurunan;
     - pergeseran kerja dan pekerjaan, termasuk pekerjaan yang diambil alih otomatisasi; dan
-    - kondisi [Kapasitas Produktif](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity), termasuk penuaan dan penggantian infrastruktur;
+    - kondisi [Kapasitas Produktif](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity), termasuk penuaan dan penggantian infrastruktur;

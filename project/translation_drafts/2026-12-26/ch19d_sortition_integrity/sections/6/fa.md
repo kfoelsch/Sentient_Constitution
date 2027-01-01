@@ -28,11 +28,11 @@
   - **قرعه قابل بررسی برای همه:** دفتر انتخابات قرعه را طبق [Subcore 7-A §8 Public Draws](subcore_07.010_electoral_office.md#8-public-draws) با منبع عمومی تصادف اجرا می‌کند. روش و ورودی‌ها پیش از قرعه منتشر می‌شوند تا هر کس نتیجه را بازتولید کند.
 - **پاسخگویی و نمایندگی:**
   - **پاسخگویی دوره:** اعضای قرعه‌شده برای نهاد گسترده دوباره انتخاب نمی‌شوند، پس سازوکار همه این موارد را فراهم می‌کند:
-    - رأی هر عضو بر هر [materially binding act](definitions/governance_architecture.md#defa-s33-materially-binding-act) در سابقه عمل او ثبت می‌شود؛
+    - رأی هر عضو بر هر [materially binding act](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) در سابقه عمل او ثبت می‌شود؛
     - رفتار هر عضو در پایان دوره توسط کرسی مستقل از نهاد گسترده بازبینی و بازبینی منتشر می‌شود؛ و
     - برکناری با دلیل طبق [Subcore 18-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways) در دسترس است.
   - **گروه‌های متأثر:** اگر قرعه گروهی با تأثیر مادی را بدون مسیر نمایندگی لازم [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*مشارکت و نمایندگی ذی‌نفعان در نظام*) برای تصمیم پراثر بگذارد، سازوکار با طبقه دیگر، کرسی‌های محفوظ یا مسیر منتشرشده دیگر آن را می‌افزاید.
-  - **تماس در مجمع دائمی:** اگر نهاد گسترده به‌صورت مجمع دائمی بنشیند، منع تماس خصوصی [§4 Published Integrity Rules](#4-published-integrity-rules) بر تماس [**interested party**](definitions/governance_architecture.md#defa-s46-interested-party) اعمال می‌شود. عضو جامعه اختیاردهنده می‌تواند در ظرفیت شخصی با عضو منتخب تماس بگیرد و تماس در سابقه باز توجیه ثبت می‌شود. هر کف دیگر [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*مرزهای تماس نفوذی و لابی‌گری*) به سخت‌ترین شکل اعمال می‌شود.
+  - **تماس در مجمع دائمی:** اگر نهاد گسترده به‌صورت مجمع دائمی بنشیند، منع تماس خصوصی [§4 Published Integrity Rules](#4-published-integrity-rules) بر تماس [**interested party**](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party) اعمال می‌شود. عضو جامعه اختیاردهنده می‌تواند در ظرفیت شخصی با عضو منتخب تماس بگیرد و تماس در سابقه باز توجیه ثبت می‌شود. هر کف دیگر [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*مرزهای تماس نفوذی و لابی‌گری*) به سخت‌ترین شکل اعمال می‌شود.
 
 ---
 

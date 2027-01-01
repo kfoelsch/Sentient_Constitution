@@ -18,7 +18,7 @@
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
   - [అధ్యాయం 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
   - [అధ్యాయం 19](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
-- దీనితో చదవండి: [అధికార శ్రేణి మరియు అంతర్గత క్రమం](definitions/corpus_and_authority.md#owner-non-relocation); [మొదటి అధ్యాయపు బాధ్యతల రిజిస్టర్](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- దీనితో చదవండి: [అధికార శ్రేణి మరియు అంతర్గత క్రమం](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation); [మొదటి అధ్యాయపు బాధ్యతల రిజిస్టర్](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 *సరళంగా చెప్పాలంటే: ప్రతి ప్రక్రియ ఏమి అంచనా వేయాలి, నమోదు చేయాలి, నిర్ణయించాలి, ఏ పరిష్కారం ఇవ్వాలి అన్నది తరువాతి అధ్యాయాలు చెబుతాయి. ఆ పనులు చేసే సమయంలో అధికారాన్ని ఎలా వేరు చేయాలన్నది ఈ అధ్యాయం చెబుతుంది.*

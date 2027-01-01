@@ -14,6 +14,6 @@
 - [corpus_institutions.md](corpus_institutions.md) (*संवैधानिक संस्थाएँ*)
 - [corpus_forum.md](corpus_forum.md) (*संवैधानिक न्यायिक प्रणालियाँ*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*संवैधानिक संयुक्त संरचना*)
-- [**पाठ-संग्रह**](definitions/corpus_and_authority.md#defi13-corpus) की प्रविष्टि में [अध्याय तीन — मूलभूत परिभाषाएँ](core_03.000_definitions_home.md#chapter-three-foundational-definitions) में सूचीबद्ध अन्य **कार्यान्वयन पाठ** फ़ाइलें
+- [**पाठ-संग्रह**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) की प्रविष्टि में [अध्याय तीन — मूलभूत परिभाषाएँ](core_03.000_definitions_home.md#chapter-three-foundational-definitions) में सूचीबद्ध अन्य **कार्यान्वयन पाठ** फ़ाइलें
 
 हर समाविष्ट कार्यान्वयन फ़ाइल **केवल अंगीकृत रूप में** **अध्याय इक्कीस** (*संशोधन और अनुसमर्थन*) और इस अध्याय के अनुसार दर्ज अंगीकरण शृंखला से बाध्यकारी है।

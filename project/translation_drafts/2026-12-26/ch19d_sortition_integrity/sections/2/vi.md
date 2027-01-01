@@ -25,9 +25,9 @@ Chọn ngẫu nhiên chỉ chống chi phối khi cuộc bốc thăm xác minh �
 
 - Lời nói đầu:
   - [Bộ Bốn Hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành phần tệp này đảm nhiệm:
-    - [Trách nhiệm Giải trình](definitions/apex_accountability_leg.md#accountability): có thể phản đối thất bại tuyển chọn, thao túng và chi phối;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): bốc thăm và quy tắc kiểm toán được;
-    - [Tham gia](definitions/apex_participation_leg.md#participation): mọi chủ thể đủ điều kiện có thể được chọn và được hỗ trợ phục vụ;
+    - [Trách nhiệm Giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): có thể phản đối thất bại tuyển chọn, thao túng và chi phối;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): bốc thăm và quy tắc kiểm toán được;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): mọi chủ thể đủ điều kiện có thể được chọn và được hỗ trợ phục vụ;
   - [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu tệp phục vụ:
     - [Phồn vinh](core_00.000_preamble.md#flourishing): cơ quan chọn bằng thăm phục vụ cộng đồng, không phải người bảo trợ;
     - [Tính Liên tục](core_00.000_preamble.md#continuity): quy tắc luân chuyển và thay thế ngăn cơ quan cố kết;

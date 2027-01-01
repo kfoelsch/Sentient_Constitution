@@ -8,4 +8,4 @@
 <a id="81-born-compliant-design"></a>
 #### 8.1 自始合规设计
 
-采纳文件生效后启动的每个新机构、新系统或实质性扩展，均须在[正式启用](definitions/system_certification.md#defc-i18-go-live)之前满足适用的系统章程或机构章程、权利底线和认证要求。
+采纳文件生效后启动的每个新机构、新系统或实质性扩展，均须在[正式启用](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live)之前满足适用的系统章程或机构章程、权利底线和认证要求。

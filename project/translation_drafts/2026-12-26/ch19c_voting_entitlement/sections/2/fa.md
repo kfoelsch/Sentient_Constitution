@@ -27,9 +27,9 @@
 
 - دیباچه:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): جنبه‌هایی که این فایل در بر دارد:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): رفتار خلاف سنگین می‌تواند صدای بنیادین را تا جبران بگیرد؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): هر محدودیت صدا فردی و بازبینی‌پذیر است؛
-    - [Participation](definitions/apex_participation_leg.md#participation): هر موجود ذی‌شعور مقیم در مسائل بنیادین با وزن برابر رأی می‌دهد؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): رفتار خلاف سنگین می‌تواند صدای بنیادین را تا جبران بگیرد؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): هر محدودیت صدا فردی و بازبینی‌پذیر است؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): هر موجود ذی‌شعور مقیم در مسائل بنیادین با وزن برابر رأی می‌دهد؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این فایل به آنها خدمت می‌کند:
     - [Flourishing](core_00.000_preamble.md#flourishing): موجودات ذی‌شعور در قواعد زندگی خود حق اظهار نظر واقعی دارند؛
     - [Continuity](core_00.000_preamble.md#continuity): رأی‌دهندگان را نمی‌توان برای تثبیت صاحبان قدرت بازساخت؛

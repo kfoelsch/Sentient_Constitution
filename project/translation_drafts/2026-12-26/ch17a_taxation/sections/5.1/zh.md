@@ -19,7 +19,7 @@
 - **损害受保护事项：**
   - **征税剥夺生存所需：** 征收或收取税款，使感知生命低于[第三-A条](core_04.000_rights_part_a.md#article-iii-a-survival)（*生存*）的底线。
   - **对权利征税：** 不得对投票、参选、请愿、礼拜、言论、和平集会或向论坛起诉征税，也不得以纳税作为行使这些权利的条件。
-  - **按身份征税：** 不得依[第六-C条](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)（*不歧视*）保护的特征，包括[基质类别](definitions/sentience_and_personhood.md#substrate-class)，或依观点、政治归属设定税、税率或优惠。
+  - **按身份征税：** 不得依[第六-C条](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)（*不歧视*）保护的特征，包括[基质类别](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class)，或依观点、政治归属设定税、税率或优惠。
   - **造成超过百分之百的断崖：** 不得设计税收和福利撤减，使多赚一个单位反而处境更差。
 - **隐瞒或扭曲制度：**
   - **隐性税和交易：**

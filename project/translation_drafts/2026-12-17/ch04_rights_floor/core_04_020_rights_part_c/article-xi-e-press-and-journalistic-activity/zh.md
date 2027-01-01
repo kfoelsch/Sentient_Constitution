@@ -16,10 +16,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [新闻与新闻工作](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [O](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [M](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [A](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [C](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-c)
-- [强化审查](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
-- [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [新闻与新闻工作](definitions/subcore_03.continuity_privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [M](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-c)
+- [强化审查](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-c)
+- [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -28,7 +28,7 @@
 
 本条为新闻活动及批判性报道底线规定强化保护：
 
-- **新闻与新闻工作（强化审查）：**国家与运营者针对新闻活动——新闻采集、消息来源保护、调查以及发挥新闻功能的发表——采取的行动，须接受[强化审查](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny)。
+- **新闻与新闻工作（强化审查）：**国家与运营者针对新闻活动——新闻采集、消息来源保护、调查以及发挥新闻功能的发表——采取的行动，须接受[强化审查](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny)。
   - 本规定不为被认定为记者的有感知者另设一项权利底线。
   - 若某项行动的功能是损害新闻活动：
     - 对**必要性**和**比例性**的审查须予以强化；

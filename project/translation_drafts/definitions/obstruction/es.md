@@ -7,18 +7,18 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
 <details>
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
-- Componente del grupo: [Vías de rendición de cuentas, impugnabilidad y reparación](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
+- Componente del grupo: [Vías de rendición de cuentas, impugnabilidad y reparación](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s1-accountability-contestability-and-redress-pathways).
 - Fuentes descendentes:
   - [Subcore 10-B §5.2 Tipos de eventos de infracción](../../../../../../../subcore_10.020_standing_assessment.md#52-violation-event-types) (*tipo de evento de obstrucción de la rendición de cuentas*);
   - [Subcore 10-D §4.2.2 Cómo se registra la forma en que se causó un daño](../../../../../../../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded); y
   - [Subcore 14-A §8 Obstrucción de la rendición de cuentas: interacción de criterios](../../../../../../../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
 - Leer junto con:
-  - [Rendición de cuentas](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
-  - [Negligencia](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s114-negligence),
-  - [Auditabilidad](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [Preservación de pruebas](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [Impugnabilidad](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s16-contestability), y
-  - [Represalias por denuncias protegidas e interferencia con el acceso](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
+  - [Rendición de cuentas](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability),
+  - [Negligencia](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s114-negligence),
+  - [Auditabilidad](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [Preservación de pruebas](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation),
+  - [Impugnabilidad](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-contestability), y
+  - [Represalias por denuncias protegidas e interferencia con el acceso](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s62-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -38,13 +38,13 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
     - **No es una defensa:** Llamar desacuerdo de procedimiento a la interferencia activa, encauzar el sabotaje mediante subordinados o herramientas automatizadas, o alegar que aún no se ha manifestado ningún daño no excusa la Obstrucción.
   - **Fuera del ámbito:**
     - errores de buena fe, desacuerdos ordinarios o el ejercicio lícito de derechos de privacidad, seguridad o procedimiento;
-    - fallas pasivas o razonablemente evitables de cuidado sin interferencia activa, que corresponden a [Negligencia](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s114-negligence); y
-    - sesgo estructural en las vías de resolución sin conducta de interferencia activa, que corresponde a [Captura de las vías de resolución](../../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways).
+    - fallas pasivas o razonablemente evitables de cuidado sin interferencia activa, que corresponden a [Negligencia](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s114-negligence); y
+    - sesgo estructural en las vías de resolución sin conducta de interferencia activa, que corresponde a [Captura de las vías de resolución](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways).
 <a id="obstruction-a"></a>
 - **Cómo medir y evaluar**
-  - **Medida principal:** [Familia de medición de la rendición de cuentas](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) y [Familia de medición de la supervisión](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — comprueban si los actores interfirieron activamente con la diligencia debida, las salvaguardas, las pruebas, la revisión o la aplicación de las normas.
+  - **Medida principal:** [Familia de medición de la rendición de cuentas](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) y [Familia de medición de la supervisión](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — comprueban si los actores interfirieron activamente con la diligencia debida, las salvaguardas, las pruebas, la revisión o la aplicación de las normas.
 
-    **Evaluación principal:** Examinar registros de auditoría verificables, registros oficiales manipulados o retenidos, controles desactivados, acceso bloqueado o interferencia documentada; distinguir el sabotaje o la ocultación activa de la [Negligencia](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s114-negligence) o del error de buena fe; y evaluar si el actor usó un cargo o autoridad asignados para frustrar la supervisión.
+    **Evaluación principal:** Examinar registros de auditoría verificables, registros oficiales manipulados o retenidos, controles desactivados, acceso bloqueado o interferencia documentada; distinguir el sabotaje o la ocultación activa de la [Negligencia](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s114-negligence) o del error de buena fe; y evaluar si el actor usó un cargo o autoridad asignados para frustrar la supervisión.
 <a id="obstruction-c"></a>
 - **Qué debe cumplirse**
   - **Falla principal:** Es un incumplimiento:

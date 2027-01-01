@@ -26,8 +26,8 @@
 
 - คำนำ
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): หลักที่ไฟล์นี้รองรับ
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ผลจากการวัดเป็นธรรม มีลำดับ และสืบกลับถึงการวัดได้
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): ผลตามลำดับที่กำหนดโดยไม่ล่าช้าไม่สิ้นสุด
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ผลจากการวัดเป็นธรรม มีลำดับ และสืบกลับถึงการวัดได้
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ผลตามลำดับที่กำหนดโดยไม่ล่าช้าไม่สิ้นสุด
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสองที่ไฟล์นี้รองรับ
     - [Flourishing](core_00.000_preamble.md#flourishing): แยกความช่วยเหลือและความเสียหายเพื่อไม่ให้ซ่อนความเสียหายหลังเครดิต
     - [Continuity](core_00.000_preamble.md#continuity): ลำดับที่คาดได้ป้องกันสถานะคลาดเคลื่อนตามเวลา

@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
 
-- [Sistemik Kilitlenme](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [Bağımlılık](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [Anlamlı İrade Kullanımı](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [Sistemik Kilitlenme](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-c)
+- [Bağımlılık](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [Anlamlı İrade Kullanımı](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -37,4 +37,4 @@
 - uygulamada geçiş için maddi önem taşıyan bilgilerin saklanması;
 - gereklilikleri karşılayan açık bir alternatifin bulunduğu ve başkalarının sisteme bağımlı olduğu hâllerde, **Madde XXIV-D** (*Açık Biçimler ve Standartlar*) uyarınca gerekçe olmaksızın kapalı biçimlere, arayüzlere veya protokollere dayanılması.
 
-Kural, orantılı işlem maliyetlerinin ötesinde de uygulanır ve [Sistemik Kilitlenme](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) (**Üçüncü Bölüm**) söz konusu olduğunda geçerlidir.
+Kural, orantılı işlem maliyetlerinin ötesinde de uygulanır ve [Sistemik Kilitlenme](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) (**Üçüncü Bölüm**) söz konusu olduğunda geçerlidir.

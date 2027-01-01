@@ -8,7 +8,7 @@
 <a id="44-interpretation-rule-under-ambiguity"></a>
 #### 4.4 Aturan Penafsiran dalam Ambiguitas
 
-Jika definisi dapat dibaca secara wajar dengan lebih dari satu cara, gunakan pembacaan yang mempertahankan makna penuhnya, sebagaimana diwajibkan [Bab Dua §14.3 Penyelesaian Ambiguitas](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution): pembacaan dengan [Efek Perlindungan Penuh](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect), dan jangan pernah memilih pembacaan melalui [Kekakuan Abstrak](definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness). Pembacaan itu mengatur penerapan definisi, tetap menjaga ketelitian penilaian dan persyaratan dunia nyata.
+Jika definisi dapat dibaca secara wajar dengan lebih dari satu cara, gunakan pembacaan yang mempertahankan makna penuhnya, sebagaimana diwajibkan [Bab Dua §14.3 Penyelesaian Ambiguitas](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution): pembacaan dengan [Efek Perlindungan Penuh](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect), dan jangan pernah memilih pembacaan melalui [Kekakuan Abstrak](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i1-abstract-strictness). Pembacaan itu mengatur penerapan definisi, tetap menjaga ketelitian penilaian dan persyaratan dunia nyata.
 
 Definisi rusak jika penerapannya menimbulkan salah satu masalah ini
 
@@ -18,6 +18,6 @@ Definisi rusak jika penerapannya menimbulkan salah satu masalah ini
 
 Definisi yang rusak sendiri tidak memenuhi Subcore ini. Hal itu berlaku sekalipun sistem tampak berjalan baik dan belum ada yang salah.
 
-Definisi yang rusak tidak pernah mendukung temuan bahwa sistem patuh, dan cacat definisi bukan alasan menghindari atau menunda penilaian. Sampai definisi diperbaiki di tempat resminya, nilai sistem menurut pembacaan definisi dengan [Efek Perlindungan Penuh](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) yang diizinkan oleh kata-kata dan tujuannya, bersama semua definisi lain yang berlaku.
+Definisi yang rusak tidak pernah mendukung temuan bahwa sistem patuh, dan cacat definisi bukan alasan menghindari atau menunda penilaian. Sampai definisi diperbaiki di tempat resminya, nilai sistem menurut pembacaan definisi dengan [Efek Perlindungan Penuh](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect) yang diizinkan oleh kata-kata dan tujuannya, bersama semua definisi lain yang berlaku.
 
 Jika satu pembacaan yang wajar akan melemahkan perlindungan, mempersempit hal yang harus diperiksa, atau menurunkan hasil nyata yang diwajibkan dibanding pembacaan lain yang diizinkan oleh kata-kata dan struktur, pembacaan yang lebih lemah itu tidak diperbolehkan.

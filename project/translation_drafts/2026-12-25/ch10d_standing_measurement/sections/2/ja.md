@@ -26,8 +26,8 @@
 
 - 前文：
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): 本ファイルが担う要素:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): 助けと害は誰にも同じ方法で測る;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): 共通尺度で誰もが公平な適用を確認できる;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): 助けと害は誰にも同じ方法で測る;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): 共通尺度で誰もが公平な適用を確認できる;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): 本ファイルが奉仕する両目的:
     - [Flourishing](core_00.000_preamble.md#flourishing): 同様の事例に同様の尺度を用いることが公正な扱いの基礎となる;
     - [Continuity](core_00.000_preamble.md#continuity): 安定した尺度で年ごとの測定を比較できる;

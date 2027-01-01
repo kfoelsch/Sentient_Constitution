@@ -19,13 +19,13 @@
   - **สิ่งที่ตามมาจากชั้นระบบ:** [§7 หน้าที่ของแต่ละชั้นระบบ](#7-duties-for-each-system-class); [§8 การจัดประเภทใหม่](#8-reclassification).
 - **อ่านร่วมกับ:**
   - **คำนิยาม:**
-    - [ผลกระทบที่มีสาระสำคัญ](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [สาระสำคัญ](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [การกำกับดูแลตามการจัดประเภท](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [ผลกระทบที่มีสาระสำคัญ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [สาระสำคัญ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [การกำกับดูแลตามการจัดประเภท](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **คำศัพท์การดำเนินการ:**
-      - [ความเสี่ยง](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [การพึ่งพา](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [ความล้มเหลวแบบลูกโซ่](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [ความเสี่ยงต่อการดำรงอยู่](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [เชิงระบบ](definitions/capture_and_resistance.md#defc-s103-systemic); [สาระสำคัญเชิงระบบ](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [บันทึกการจัดประเภทระบบ](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [ความเสี่ยง](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [การพึ่งพา](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [ความล้มเหลวแบบลูกโซ่](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [ความเสี่ยงต่อการดำรงอยู่](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [เชิงระบบ](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [สาระสำคัญเชิงระบบ](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [บันทึกการจัดประเภทระบบ](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **ส่วนที่เกี่ยวข้อง:**
     - [บทที่สิบหก §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*ระดับสาระสำคัญของเวที A/B/C/L/P เทียบเพียงตัวอักษร*).
     - [อนุบท 9-A §6 การจัดประเภทในฐานะผู้ดูแล](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS ตามชั้นผลกระทบและ Dep-A / Dep-B ชั้น C มีเงื่อนไข).

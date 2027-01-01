@@ -57,8 +57,8 @@ ACMD اس وقت لاگو ہوتا ہے جب دونوں باتیں درست ہو
 
 حتمی ACMD کے لیے ضروری ہے۔
 
-- [اعلیٰ ترین جانچ](definitions/materiality_and_scrutiny.md#highest-scrutiny) کے تحت جائزہ،
-- [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation)،
+- [اعلیٰ ترین جانچ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny) کے تحت جائزہ،
+- [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)،
 - شائع شدہ اصلاحی کنٹرول،
 - تصدیق ہونے پر متناسب پابندیاں یا مرمت، اور
 - باب دہم کے متعلقہ حیثیت کے نتائج۔

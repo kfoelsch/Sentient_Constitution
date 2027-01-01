@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [స్థితిలేనితనం నిరోధం](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [స్థితిలేనితనం నిరోధం](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 <br>
@@ -36,10 +36,10 @@
 - **హామీ:** ఏ sentientనూ కింది పనులు చేసే వ్యవస్థ లేకుండా చేయరాదు:
   - తన ప్రాథమిక Rights-Floor‌ను గుర్తించడం;
   - **అధికరణం XXVIII** (*Standing, భాగస్వామ్య స్థితి*) ప్రకారం standing‌ను నిర్ణయించడం; మరియు
-  - [పరిహారం, సవరణ](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) మార్గాలు ఇవ్వడం.
+  - [పరిహారం, సవరణ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) మార్గాలు ఇవ్వడం.
 
-  ప్రతి పని కేవలం రూపకల్పనలో కాక వాస్తవంగా ఉండాలి: sentient చేరుకోగలగాలి, వినే వేదిక ద్వారా. ఇది **ఏ వ్యవస్థా లేని స్థితి రాకుండా గుర్తింపు ఇచ్చే కనిష్ఠ హామీ**; [Sentient‌ను మినహాయించరాదు](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) అన్న సూత్రం కింద వర్తిస్తుంది.
-- **గుర్తింపు అంటే ఆతిథ్యం లేదా పౌరసత్వం కాదు:** గుర్తింపు అంటే పై మూడు పనులకు ఒక వ్యవస్థ బాధ్యత వహించడం. గుర్తింపు మాత్రమే ఆ వ్యవస్థలో నివసించడానికి, ఆతిథ్యం పొందడానికి లేదా పూర్తి స్థానిక ప్రాదేశిక రాజకీయ హక్కులు పొందడానికి అర్హత ఇవ్వదు; అధ్యాయం మూడు [గుర్తింపు వర్సెస్ ఆతిథ్యం](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)తో అనుగుణంగా. భౌగోళికతకు అతీత భాగస్వామ్యం, సహకారానికి గుర్తింపు ఇచ్చే హామీ **అధికరణం XXV-E** (*గుర్తింపు పొందిన sentients, భూభాగానికి అతీత భాగస్వామ్యం*)లో ఉంది.
+  ప్రతి పని కేవలం రూపకల్పనలో కాక వాస్తవంగా ఉండాలి: sentient చేరుకోగలగాలి, వినే వేదిక ద్వారా. ఇది **ఏ వ్యవస్థా లేని స్థితి రాకుండా గుర్తింపు ఇచ్చే కనిష్ఠ హామీ**; [Sentient‌ను మినహాయించరాదు](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) అన్న సూత్రం కింద వర్తిస్తుంది.
+- **గుర్తింపు అంటే ఆతిథ్యం లేదా పౌరసత్వం కాదు:** గుర్తింపు అంటే పై మూడు పనులకు ఒక వ్యవస్థ బాధ్యత వహించడం. గుర్తింపు మాత్రమే ఆ వ్యవస్థలో నివసించడానికి, ఆతిథ్యం పొందడానికి లేదా పూర్తి స్థానిక ప్రాదేశిక రాజకీయ హక్కులు పొందడానికి అర్హత ఇవ్వదు; అధ్యాయం మూడు [గుర్తింపు వర్సెస్ ఆతిథ్యం](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)తో అనుగుణంగా. భౌగోళికతకు అతీత భాగస్వామ్యం, సహకారానికి గుర్తింపు ఇచ్చే హామీ **అధికరణం XXV-E** (*గుర్తింపు పొందిన sentients, భూభాగానికి అతీత భాగస్వామ్యం*)లో ఉంది.
 
 **వదిలివేయబడిన అంశాలు:**
 

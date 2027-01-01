@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Penempatan korpus (nonoperatif): struktur berkas dan aturan pembacaan</span></strong></summary>
 
-> Berkas ini **bagian dari Konstitusi Sentien**: berkas [subcore](definitions/corpus_and_authority.md#subcore) yang melekat pada [Bab Dua puluh Nonregresi dan Keabsahan Substantif Amendemen](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity), dengan kekuatan sama seperti bab itu, mengikat hanya bila dibaca bersama inti dan sisa subinti sebagai satu teks. Ini **Subinti 20-A**. Ditambahkan pada 2026-11-23 dan memuat rincian yang sebelumnya ada di Bab Dua puluh §3, §4, §6, dan §7.
+> Berkas ini **bagian dari Konstitusi Sentien**: berkas [subcore](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) yang melekat pada [Bab Dua puluh Nonregresi dan Keabsahan Substantif Amendemen](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity), dengan kekuatan sama seperti bab itu, mengikat hanya bila dibaca bersama inti dan sisa subinti sebagai satu teks. Ini **Subinti 20-A**. Ditambahkan pada 2026-11-23 dan memuat rincian yang sebelumnya ada di Bab Dua puluh §3, §4, §6, dan §7.
 >
 > **Hulu:** [Bab Dua puluh](core_19.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) menjaga batas minimum nonregresi, Uji Substantif 1, dan klausul antipengelakan secara utuh, serta menyatakan tiap aturan berkas ini dalam satu baris.
 > **Hilir:** [Bab Dua puluh satu Uji Prosedural 2 hingga 4, dampak sementara, dan penanganan perubahan tidak sah](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity).

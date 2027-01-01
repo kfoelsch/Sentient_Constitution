@@ -7,7 +7,7 @@
 
 ### लेख XXXII: घटनात्मक उत्क्रांती व स्थिरीकरणास प्रतिबंध
 
-<strong><span style="color: #2563eb;">व्याख्या:</span></strong> [शासन](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">व्याख्या:</span></strong> [शासन](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *सोप्या शब्दांत: आपण स्वतःचे शासन कसे करतो यासाठी कायमस्वरूपी बंदिस्तपणा नको हा **लेख XXXII** चा किमान निकष आहे. कोण निर्णय घेतो, संवेदनशील जीव कसे सहभागी होतात, मतांना किती वजन दिले जाते आणि पैसा कसा वाहतो याचे नियम अजूनही संविधानाची सेवा करतात हे सतत सिद्ध झाले पाहिजे—ते जुने, परिचित किंवा सत्ताधाऱ्यांना सोयीचे आहेत म्हणून गोठून राहू नयेत. संविधान स्वतः उत्क्रांत झाले तर बदल उघडपणे आणि नमूद केलेल्या कारणांसह व्हावा—आणीबाणीच्या शॉर्टकटने किंवा लपवलेल्या अंमलबजावणी युक्तीने नव्हे. कब्जा, वगळणे किंवा अपयशाचे संकेत दिसल्यास पुनरावलोकन वेगाने झाले पाहिजे.*
 

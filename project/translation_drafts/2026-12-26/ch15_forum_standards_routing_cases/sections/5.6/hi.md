@@ -9,7 +9,7 @@
 
 #### 5.6 अंगीकरण संक्रमण अभिलेख की चुनौतियाँ
 
-[अंगीकरण संक्रमण अभिलेख](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) की चुनौती एक [समीक्षा मामला](definitions/forums_and_routing.md#defa215-review-case) है। पूर्ण नियम [उपखंड 15-B §7 अंगीकरण संक्रमण अभिलेख की चुनौतियाँ](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests) में हैं। गारंटियाँ हैं।
+[अंगीकरण संक्रमण अभिलेख](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) की चुनौती एक [समीक्षा मामला](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case) है। पूर्ण नियम [उपखंड 15-B §7 अंगीकरण संक्रमण अभिलेख की चुनौतियाँ](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests) में हैं। गारंटियाँ हैं।
 
 - **चुनौती योग्य:** प्रभावित सेंटिएंट, संस्था, समुदाय या निगरानी निकाय द्वार निर्णय, प्रवर्तन-तत्परता घोषणा, असत्यापनीय बही प्रविष्टि, सीमा से बाहर अंतरिम अधिकार या अंतिम बताई गई अस्थायी प्रविष्टि को चुनौती दे सकता है।
 - **स्वतंत्र सुनवाई:** अंगीकर्ता की अपनी शृंखला का कोई कार्यालय, बही स्वामी, अंगीकरण संक्रमण प्राधिकारी या विवादित निर्णय लेने वाला पक्ष समीक्षा में कोई पीठ नहीं रखता।

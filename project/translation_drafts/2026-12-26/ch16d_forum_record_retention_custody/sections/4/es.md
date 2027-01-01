@@ -17,7 +17,7 @@ El sistema etiqueta cada entrada del Registro de Caso de Foro con una clase de r
 **No rutinaria.** Toda otra entrada es no rutinaria y la duda se resuelve como no rutinaria. Sea cual sea el nivel, son no rutinarias:
 
 - una decisión, orden o registro motivado que termine o configure el fondo de un asunto;
-- un asunto que abra o corrija un [Registro de trayectoria](definitions/standing.md#defa312-standing-record), o confirme, corrija o revoque un Registro de Certificación de Sistema o Institucional;
+- un asunto que abra o corrija un [Registro de trayectoria](definitions/subcore_03.accountability_standing.md#defa312-standing-record), o confirme, corrija o revoque un Registro de Certificación de Sistema o Institucional;
 - una entrada del Registro de Caso de Foro con alcance vinculante o de precedente más allá de las partes, como una pregunta para decisión, fallo constitucional, decisión de alineación o reparación de clase o estructural;
 - una orden urgente, provisional, de retención o restrictiva, y todo asunto que afecte libertad, seguridad o pérdida irreversible, incluidos Riesgo Existencial y Capacidad de Recuperación Ecológica;
 - asuntos de pruebas restringidas y entradas sobre sentientes protegidos;
@@ -30,19 +30,19 @@ El sistema etiqueta cada entrada del Registro de Caso de Foro con una clase de r
 - **Cuándo:** al cierre, resolución final sin revisión pendiente, el sistema hace un respaldo físico de cada entrada no rutinaria. Nadie lo solicita por separado. Si se reabre el asunto, las nuevas entradas se respaldan al cierre siguiente.
 - **Copia anticipada:** si los sistemas digitales fallan o se activa continuidad bajo **CF-15.450** (*Continuidad de foros*) antes del cierre, las entradas no rutinarias existentes se respaldan de inmediato.
 - **Vínculo digital:** cada respaldo físico lleva un hash que lo vincula a la entrada digital y su restauración se prueba en los ejercicios de **CF-15.450 §10** (*Ejercicios y pruebas*).
-- **Custodia:** la parte pública va a [Biblioteca Constitucional](definitions/forums_and_routing.md#defa22-constitutional-library) y la restringida a [Archivo Constitucional](definitions/forums_and_routing.md#defa21-constitutional-archive), según [§5 Biblioteca Constitucional y Archivo Constitucional](#5-constitutional-library-and-constitutional-archive).
+- **Custodia:** la parte pública va a [Biblioteca Constitucional](definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library) y la restringida a [Archivo Constitucional](definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive), según [§5 Biblioteca Constitucional y Archivo Constitucional](#5-constitutional-library-and-constitutional-archive).
 - **Al trasladarse:** la clase de retención acompaña al Registro de Caso de Foro en una transferencia conforme a **CF-15.415 §12** (*Procedimiento de transferencia*), y el asunto cierra una vez en su último foro principal.
 
-**Registros Esenciales.** Los siguientes son [Registros esenciales](definitions/forums_and_routing.md#defa24-essential-record) porque el orden constitucional no podría reconstruirse sin ellos:
+**Registros Esenciales.** Los siguientes son [Registros esenciales](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) porque el orden constitucional no podría reconstruirse sin ellos:
 
 - fallos constitucionales y doctrina general, incluidas decisiones de alineación que fijan doctrina y preguntas para decisión resueltas por foros **Constitucionales**;
 - decisiones de foro que confirmen, corrijan o revoquen un Registro de Certificación de Sistema o Institucional;
 - registros de adjudicación del estatus de sentiencia y decisiones sobre Riesgo Existencial;
 - registros de captura, activación de continuidad, restauración y conciliación;
 - registros e índices de la Biblioteca y el Archivo Constitucionales, incluidos los hashes que vinculan cada respaldo físico a su entrada digital;
-- cada [Registro de colisión constitucional](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record), incluidos sus elementos y enlaces obligatorios, conservando los límites de acceso aplicables;
+- cada [Registro de colisión constitucional](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i3-constitutional-collision-record), incluidos sus elementos y enlaces obligatorios, conservando los límites de acceso aplicables;
 - registros de adopción en su cadena y registros de custodia exigidos por [Capítulo Veintitrés §3.2 Cadena de custodia](core_22.000_incorporation.md#32-custody-chain);
-- cada [Registro de trayectoria](definitions/standing.md#defa312-standing-record) en posición 5 o superior del Eje de Contribución o de Violación, cuyo respaldo físico sigue [Subnúcleo 10-B §8.5 Respaldo físico y copias certificadas](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies); y
+- cada [Registro de trayectoria](definitions/subcore_03.accountability_standing.md#defa312-standing-record) en posición 5 o superior del Eje de Contribución o de Violación, cuyo respaldo físico sigue [Subnúcleo 10-B §8.5 Respaldo físico y copias certificadas](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies); y
 - cada registro de influencia mayor de la Oficina de Divulgación Pública conforme a [Subnúcleo 7-I §7.2 Registro de la persona de gran influencia](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record); y
 - cada registro de acto de poderes excepcionales exigido por [Artículo XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Registros de actos para poderes excepcionales*), conservando límites aplicables de secreto y acceso.
 

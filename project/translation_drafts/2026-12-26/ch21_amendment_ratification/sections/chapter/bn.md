@@ -34,8 +34,8 @@
   - [ঊনবিংশ অধ্যায়](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) সম্মিলিত পরিবর্তনের বৈধতার প্রেক্ষাপট।
 - উপবিভাগ: [§§ 3–12](#3-amendment-procedure-requirements) সংশোধন প্রক্রিয়া, প্রক্রিয়া ও হেফাজতের বৈধতার পরীক্ষাসমূহ (প্রক্রিয়াগত পরীক্ষা ২–৪) এবং অনুসমর্থন।
 - পরবর্তী সূত্র:
-  - গ্রহণের নথি ও সংস্করণের হেফাজত অধ্যায় তিনে [*সংকলন*](definitions/corpus_and_authority.md#defi13-corpus)-এর সংজ্ঞার সঙ্গে যুক্ত।
-  - [সংকলন ও কর্তৃত্বের স্তরবিন্যাস](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) সংশ্লিষ্ট কর্তৃত্বের গুচ্ছ সংজ্ঞায়িত করে (Def.I1)।
+  - গ্রহণের নথি ও সংস্করণের হেফাজত অধ্যায় তিনে [*সংকলন*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)-এর সংজ্ঞার সঙ্গে যুক্ত।
+  - [সংকলন ও কর্তৃত্বের স্তরবিন্যাস](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) সংশ্লিষ্ট কর্তৃত্বের গুচ্ছ সংজ্ঞায়িত করে (Def.I1)।
   - অবৈধতার প্রতিকার সংশ্লিষ্ট দায়িত্বপ্রাপ্তদের বাস্তবায়ন স্তরের সঙ্গে যুক্ত।
 - সঙ্গে পড়ুন: [উপকেন্দ্র ৩-এ থেকে ৩-সি](subcore_03.010_definition_structure.md) প্রকাশনা, প্রমাণের ভার ও অনুসরণযোগ্যতার শর্ত, যা প্রক্রিয়াগত পরীক্ষা ২ ও §৩-এ প্রযোজ্য।
 </details>

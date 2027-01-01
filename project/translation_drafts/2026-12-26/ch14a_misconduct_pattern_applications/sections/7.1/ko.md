@@ -20,7 +20,7 @@
   - **제14장:**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale)(*기준 집합*).
 - 하위 항목: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation)(*위반 축 7–9번 지정*).
-- 함께 읽을 항목: **§15.1** 기제가 참조하는 정의 근거로 **제3장**의 [시장 집중 임계값](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
+- 함께 읽을 항목: **§15.1** 기제가 참조하는 정의 근거로 **제3장**의 [시장 집중 임계값](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
 
 </details>
 

@@ -20,7 +20,7 @@
     - [ఉపమూలం 3-B, విభాగం 3 — నిర్వచన సమగ్రత, తప్పించుకోకుండా పరిమితులు](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [ఉపమూలం 3-C, విభాగం 3 — ప్రత్యేక అమలు, భారం కేటాయింపు](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [ఉపమూలం 3-C, విభాగం 7 — అనుసరణ ఆధార ప్రమాణం](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- కలిపి చదవండి: [ఉపమూలం 3-N — ముందుచూపు, సహేతుకంగా ఊహించగలది](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — ఉపమూలాలు 3-A నుంచి 3-Cలో ప్రతి ‘సహేతుకంగా ఊహించగల’ పదబంధం కార్యార్థం.
+- కలిపి చదవండి: [ఉపమూలం 3-N — ముందుచూపు, సహేతుకంగా ఊహించగలది](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — ఉపమూలాలు 3-A నుంచి 3-Cలో ప్రతి ‘సహేతుకంగా ఊహించగల’ పదబంధం కార్యార్థం.
 
 </details>
 

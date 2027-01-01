@@ -57,8 +57,8 @@
 
 يتطلب ACMD النهائي:
 
-- المراجعة بموجب [أعلى درجات التدقيق](definitions/materiality_and_scrutiny.md#highest-scrutiny)؛
-- [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- المراجعة بموجب [أعلى درجات التدقيق](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny)؛
+- [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - ضوابط إصلاح منشورة؛
 - جزاءات متناسبة أو إصلاحاً عند التأكيد؛ و
 - عواقب المكانة المطابقة في الفصل العاشر.

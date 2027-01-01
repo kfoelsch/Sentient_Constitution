@@ -8,7 +8,7 @@
 <a id="56-class-p-ordinary-community-activity"></a>
 #### 5.6 クラスPの通常の地域活動
 
-通常の地域集団は、その活動が[領域固有の重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)のすべての線を下回る限りクラスPにとどまる。会員が多く、頻繁に集まり、支援先にとって非常に重要でも同様である。例えば、新たに到着した難民にキルトを贈るキルト作りの集まりはクラスPである。
+通常の地域集団は、その活動が[領域固有の重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)のすべての線を下回る限りクラスPにとどまる。会員が多く、頻繁に集まり、支援先にとって非常に重要でも同様である。例えば、新たに到着した難民にキルトを贈るキルト作りの集まりはクラスPである。
 
 **規模は確認の理由であり、答えではない。** 会員の多さや会合の頻繁さは、集団が線を越えたか確認する理由となる。それだけでシステムクラスは決まらない。
 

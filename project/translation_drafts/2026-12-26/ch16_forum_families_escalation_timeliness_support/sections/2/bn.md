@@ -16,10 +16,10 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই অধ্যায় যে উপাদানগুলো বহন করে
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): সংবেদনশীল সত্তা যথাযথ দক্ষতার ফোরামে পৌঁছাতে পারেন
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): কঠিন প্রশ্ন এমন ফোরামে যায় যা উত্তর দিতে বাধ্য
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): সহায়তা ও উত্তরণ ফোরামের সততা ও সক্ষমতা বজায় রাখে
-    - [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness): সময়সীমা যথাসময়ে সিদ্ধান্ত নিশ্চিত করে
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): সংবেদনশীল সত্তা যথাযথ দক্ষতার ফোরামে পৌঁছাতে পারেন
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): কঠিন প্রশ্ন এমন ফোরামে যায় যা উত্তর দিতে বাধ্য
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): সহায়তা ও উত্তরণ ফোরামের সততা ও সক্ষমতা বজায় রাখে
+    - [সময়ানুবর্তিতা](definitions/subcore_03.apex_timeliness_leg.md#timeliness): সময়সীমা যথাসময়ে সিদ্ধান্ত নিশ্চিত করে
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই অধ্যায়ের দুটি লক্ষ্য
     - [বিকাশ](core_00.000_preamble.md#flourishing): সংবেদনশীল সত্তা নির্ভরযোগ্য সিদ্ধান্ত পান
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): মামলার চাপ ও প্রশ্ন বদলালেও ফোরাম সক্ষম থাকে

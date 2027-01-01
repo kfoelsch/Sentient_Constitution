@@ -25,8 +25,8 @@ Proteções se perdem tanto por quem decide quanto pelo texto. Se o órgão cujo
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os pilares que este arquivo sustenta:
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): a questão de a mudança enfraquecer uma proteção é decidida fora do órgão que a propõe ou que perderia com ela;
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): cada determinação é publicada com razões e aberta à revisão;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): a questão de a mudança enfraquecer uma proteção é decidida fora do órgão que a propõe ou que perderia com ela;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): cada determinação é publicada com razões e aberta à revisão;
   - [Dois Objetivos Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos:
     - [Prosperidade](core_00.000_preamble.md#flourishing): as proteções de que dependem os seres sencientes não são sacrificadas em detrimento da classe mais fraca;
     - [Continuidade](core_00.000_preamble.md#continuity): o piso permanece nas mudanças de poder;

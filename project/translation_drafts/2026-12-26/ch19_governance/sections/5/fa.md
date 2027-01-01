@@ -15,21 +15,21 @@
   - [5.1](#51-stewardship-direction)،
   - [5.2](#52-ecosystem-value-orientation)، و
   - [5.3](#53-public-institutions-supporting-stewardship)؛ تعریف‌های مرجع الزامات امانتداری در
-  - [*Strategic Stewardship Obligation*](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)،
-  - [*Review and Correction Duty*](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)،
-  - [*Burden-Reduction Duty*](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)، و
-  - [*Stewardship Failure*](definitions/stewardship_and_trust.md#defc37-stewardship-failure)، با هم از طریق
-  - [**Def.C3** stewardship compound cluster](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)، از جمله ارجاع‌های
+  - [*Strategic Stewardship Obligation*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)،
+  - [*Review and Correction Duty*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)،
+  - [*Burden-Reduction Duty*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)، و
+  - [*Stewardship Failure*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)، با هم از طریق
+  - [**Def.C3** stewardship compound cluster](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)، از جمله ارجاع‌های
   - [Chapter Two §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) و به (
-  - [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)؛
-  - [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)؛
-  - [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) در موارد کاربرد.
+  - [*Avoidable Burden*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)؛
+  - [*Productive Capacity*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity)؛
+  - [*Constitutional Efficiency*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) در موارد کاربرد.
 - همراه با:
   - [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) کف حقوق؛
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) برای
-  - [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)،
-  - [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)،
-  - [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)، و تعریف‌های وظیفه امانتداری که در متن نام برده شده‌اند.
+  - [*Productive Capacity*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity)،
+  - [*Constitutional Efficiency*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)،
+  - [*Avoidable Burden*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)، و تعریف‌های وظیفه امانتداری که در متن نام برده شده‌اند.
 </details>
 
 <br>
@@ -42,9 +42,9 @@
 
 این همسویی در طول زمان، سطوح طبقه‌بندی و مرزهای فدرال، **در محدوده قاعده‌گذاری مجاز** طبق بخش ۳ این فصل اعمال می‌شود.
 
-الزامات امانتداری این بخش در **فصل سوم** با عنوان‌های زیر بیان شده‌اند و برای امانتداران در این محدوده الزام‌آورند. **تعهد امانتداری راهبردی** و **شکست امانتداری** از طریق خوشه مرکب [Stewardship, Governance Discipline, and Shared-System Capacity](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) با هم خوانده می‌شوند.
+الزامات امانتداری این بخش در **فصل سوم** با عنوان‌های زیر بیان شده‌اند و برای امانتداران در این محدوده الزام‌آورند. **تعهد امانتداری راهبردی** و **شکست امانتداری** از طریق خوشه مرکب [Stewardship, Governance Discipline, and Shared-System Capacity](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) با هم خوانده می‌شوند.
 
-- [**Strategic Stewardship Obligation**](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
-- [**Review and Correction Duty**](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
-- [**Burden-Reduction Duty**](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
-- [**Stewardship Failure**](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
+- [**Strategic Stewardship Obligation**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [**Review and Correction Duty**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [**Burden-Reduction Duty**](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [**Stewardship Failure**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)

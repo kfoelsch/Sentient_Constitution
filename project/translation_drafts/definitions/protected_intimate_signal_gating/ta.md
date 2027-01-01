@@ -18,16 +18,16 @@
     - [உறுப்பு VI-C: பாகுபாடின்மை](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - நெருக்கமான ஊகம் உடல் ஒருமைப்பாட்டைத் தொடும்போது [உறுப்பு VII-A: தன் உடலின் உரிமை](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)
     - நெருக்கச் சமிக்ஞைச் செயல்முறைகளுடன் தொடர்புடைய சான்று மற்றும் கண்காணிப்பு வழிகளுக்கு [உறுப்பு XVIII-A: தணிக்கைத் திறனும் கண்காணிக்கக்கூடிய சான்றும்](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence).
-- குழுக் கூறு: [பாகுபாடின்மை, பாதுகாக்கப்பட்ட பண்புகள், கண்ணியம், நெருக்கச் சமிக்ஞைக் கட்டுப்பாடு மற்றும் உறுப்பு VII-E நிலை ஆகியவற்றின் சார்புக் குழு](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- குழுக் கூறு: [பாகுபாடின்மை, பாதுகாக்கப்பட்ட பண்புகள், கண்ணியம், நெருக்கச் சமிக்ஞைக் கட்டுப்பாடு மற்றும் உறுப்பு VII-E நிலை ஆகியவற்றின் சார்புக் குழு](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - இவற்றுடன் வாசிக்கவும்:
-  - [பாதுகாக்கப்பட்ட பண்புகள்](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-  - [பாதுகாக்கப்பட்ட பண்புகளை மாற்றுக் குறியீடாகப் பயன்படுத்தலும் சமமற்ற தாக்கமும்](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
-  - [சம்மதம்](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent),
-  - [பாலியல் சம்மதம்](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual),
-  - [வற்புறுத்தலும் கையாளுதலும்](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-  - [கண்ணியமும் சமமான அறநிலையும்](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [சாரமான நியாயம்](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), மற்றும்
-  - [பாதுகாக்கப்பட்ட உள்நிலைகளின் எல்லையும் வகை N ஐத் தவிர்ப்பதற்கான தடையும்](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+  - [பாதுகாக்கப்பட்ட பண்புகள்](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics),
+  - [பாதுகாக்கப்பட்ட பண்புகளை மாற்றுக் குறியீடாகப் பயன்படுத்தலும் சமமற்ற தாக்கமும்](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
+  - [சம்மதம்](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent),
+  - [பாலியல் சம்மதம்](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s13-consent-sexual),
+  - [வற்புறுத்தலும் கையாளுதலும்](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+  - [கண்ணியமும் சமமான அறநிலையும்](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [சாரமான நியாயம்](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), மற்றும்
+  - [பாதுகாக்கப்பட்ட உள்நிலைகளின் எல்லையும் வகை N ஐத் தவிர்ப்பதற்கான தடையும்](../../../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 </details>
 
 <br>
@@ -60,7 +60,7 @@
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **எவ்வாறு அளவிடுவது, மதிப்பிடுவது**
-  - **முதன்மை அளவு:** [பங்கேற்பு அளவீட்டு வகை](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — பாதிக்கப்பட்ட உணர்வுள்ள உயிர்கள் குரல், அணுகல், நேர்மையான விவாதம், கற்றல், தனியுரிமையுடன் நியாயமாகப் பங்கேற்க முடியுமா? தேவையான வரையறுக்கப்பட்ட நியாயமோ முன்நிபந்தனைகளோ இல்லாமல் பின்வருவன நடக்கின்றனவா எனக் கேட்கவும்:
+  - **முதன்மை அளவு:** [பங்கேற்பு அளவீட்டு வகை](../../../../z_subcore_definitions/subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family) — பாதிக்கப்பட்ட உணர்வுள்ள உயிர்கள் குரல், அணுகல், நேர்மையான விவாதம், கற்றல், தனியுரிமையுடன் நியாயமாகப் பங்கேற்க முடியுமா? தேவையான வரையறுக்கப்பட்ட நியாயமோ முன்நிபந்தனைகளோ இல்லாமல் பின்வருவன நடக்கின்றனவா எனக் கேட்கவும்:
     - நெருக்கமான ஊடகம், பாலியல் வரலாற்றுச் சமிக்ஞைகள், ஒத்த ஊகங்கள் அல்லது வணிகப் பாலியல் சேவையின் உண்மையான அல்லது ஊகிக்கப்பட்ட நிலையைப் பயன்படுத்தி அணுகலைக் கட்டுப்படுத்துவது:
       - வேலைவாய்ப்பு;
       - வீடு;
@@ -71,13 +71,13 @@
       - ஒத்த அணுகல்; அல்லது
     - உறுப்பு VII-E பாதுகாக்கும் நடத்தைக்கு முதன்மையாகச் சுமை ஏற்படுத்தும் “நடுநிலை” விதிகள்.
 
-    **முதன்மை மதிப்பீடு:** நெருக்கமான ஊடகம் அல்லது பாலியல் வரலாற்றுச் சமிக்ஞைகளைச் சேகரித்தல், குறியீடாக்கல், ஊகித்தல் அல்லது மதிப்பெண் அளித்தல் ஆகிய செயல்முறைகளை, வேலை, நிலை, நற்பெயர் அல்லது ஒத்த தேர்வுகளிலும், பாகுபாடு மற்றும் தகவல் தவறான பயன்பாட்டால் தீங்கு ஏற்படும் உயர் ஆபத்துள்ள பயன்பாடுகளாகக் கருதவும். [தேவை](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity), [விகிதாசாரம்](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) படி வரையறுக்கப்பட்ட நியாயம் தேவை. அவை இவற்றுடன் ஒத்திருக்க வேண்டும்:
+    **முதன்மை மதிப்பீடு:** நெருக்கமான ஊடகம் அல்லது பாலியல் வரலாற்றுச் சமிக்ஞைகளைச் சேகரித்தல், குறியீடாக்கல், ஊகித்தல் அல்லது மதிப்பெண் அளித்தல் ஆகிய செயல்முறைகளை, வேலை, நிலை, நற்பெயர் அல்லது ஒத்த தேர்வுகளிலும், பாகுபாடு மற்றும் தகவல் தவறான பயன்பாட்டால் தீங்கு ஏற்படும் உயர் ஆபத்துள்ள பயன்பாடுகளாகக் கருதவும். [தேவை](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity), [விகிதாசாரம்](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) படி வரையறுக்கப்பட்ட நியாயம் தேவை. அவை இவற்றுடன் ஒத்திருக்க வேண்டும்:
     - உறுப்பு VII-A (தன் உடலின் உரிமை);
     - உறுப்பு XVIII-A (தணிக்கைத் திறனும் கண்காணிக்கக்கூடிய சான்றும்);
     - [துணைப்பிரிவு 4-A — தரவு வகைகள்](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) மற்றும் [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (தகவல் வகைகளும் கையாளலும்);
-    - [கண்ணியமும் சமமான அறநிலையும்](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
-    - [எதிர்த்துக் கேட்கும் வாய்ப்பு](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability);
-    - [வெளிப்படைத்தன்மை](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency); மற்றும்
+    - [கண்ணியமும் சமமான அறநிலையும்](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
+    - [எதிர்த்துக் கேட்கும் வாய்ப்பு](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
+    - [வெளிப்படைத்தன்மை](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency); மற்றும்
     - உறுப்பு VI-C (பாகுபாடின்மை).
 
     உறுப்பு VII-E வரம்பிலுள்ள வணிகப் பாலியல் சேவைப் பணியின் உண்மையான அல்லது ஊகிக்கப்பட்ட நிலை பின்வருவனவற்றிற்கான அணுகலைத் தீர்மானிக்கும்போது சிறப்புக் கவனம் செலுத்தவும்:

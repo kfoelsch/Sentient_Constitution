@@ -30,9 +30,9 @@
 
 - 上游：
   - [第二十章](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)（20.000）禁止倒退与实质检验1；
-  - [权力结构与内部层级](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)、
-  - [权力结构与内部层级](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)及相关的
-  - [文献集](definitions/corpus_and_authority.md#defi13-corpus)的边界概念。
+  - [权力结构与内部层级](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)、
+  - [权力结构与内部层级](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)及相关的
+  - [文献集](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)的边界概念。
 - 小节：
   - [第3节](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment)；
@@ -43,8 +43,8 @@
 - 参阅：
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)**（*司法保障、赔偿与康复*），本章规则为跨管辖执行决定而引用时适用；
   - [第十三章第5节——*执行现实性*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems)（13.000 §5），见第十五章第4.3节引用处；
-  - [文献集与权力层级](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)（**Def.I1**组——结合
-  - [文献集](definitions/corpus_and_authority.md#defi13-corpus)理解保管和采纳）。
+  - [文献集与权力层级](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack)（**Def.I1**组——结合
+  - [文献集](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)理解保管和采纳）。
 </details>
 
 <br>

@@ -19,9 +19,9 @@
   - voto ponderado por interés;
   - participación en elección vinculante de partes interesadas;
   - autoridad de representación de partes interesadas; y
-  - vías comparables de participación en sistemas dentro del sistema, institución o ámbito decisorio afectados según [Peso de parte interesada](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) y [Elección vinculante de partes interesadas](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+  - vías comparables de participación en sistemas dentro del sistema, institución o ámbito decisorio afectados según [Peso de parte interesada](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) y [Elección vinculante de partes interesadas](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 - **No restringe por sí solo:**
-  - la condición de [Parte interesada](definitions/collective_choice_and_association.md#defp-s61-stakeholder) ni el reconocimiento de que el sintiente está materialmente afectado;
+  - la condición de [Parte interesada](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) ni el reconocimiento de que el sintiente está materialmente afectado;
   - la vía de **votación de gobernanza**, **Elección Constitucional Fundacional** o elección colectiva vinculante comparable por mecanismo de legitimidad según [Capítulo Diecinueve §6.1 Titularidad y elegibilidad](core_18.000_governance.md#61-entitlement-and-eligibility);
   - mínimos del Piso de Derechos, acceso crítico para sobrevivir ni vías constitucionalmente obligatorias de auditoría, impugnación y reparación.
 

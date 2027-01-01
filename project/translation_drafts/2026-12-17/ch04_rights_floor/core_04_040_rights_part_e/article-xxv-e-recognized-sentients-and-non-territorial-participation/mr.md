@@ -17,9 +17,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या (O · M · A · C)</span></strong></summary>
 
-- [मान्यताप्राप्त Sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-- [राज्यविहीनता निषिद्ध](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-- [Sentience वगळण्यास मनाई](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
+- [मान्यताप्राप्त Sentient](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-c)
+- [राज्यविहीनता निषिद्ध](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Sentience वगळण्यास मनाई](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-c)
 
 </details>
 
@@ -27,7 +27,7 @@
 
 *सोप्या शब्दांत: संविधान स्वीकारून sentient ना मान्यता देण्यासाठी समुदायाला भूभागावर नियंत्रण ठेवण्याची गरज नाही. तुम्ही भौतिकदृष्ट्या कुठे राहता किंवा कोणत्या आधारावर चालता याची पर्वा न करता, भूगोलामुळे अडथळा न येता मान्यता, सहभाग, योगदान, दर्जा निर्माण करणे आणि न्याय्य निवारण मिळवण्याचा वास्तविक मार्ग असला पाहिजे.*
 
-[मान्यताप्राप्त Sentient](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) म्हणजे या संविधानाखाली मूलभूत हक्क-तळ संरक्षण, दर्जा-निर्णयन आणि निवारण मार्ग मान्य करणाऱ्या कोणत्याही स्वीकारक व्यवस्थेने—प्रादेशिक, आभासी किंवा संघीय—मान्यता दिलेला sentient; भौतिक ठिकाण किंवा आधार यांची अट नाही.
+[मान्यताप्राप्त Sentient](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) म्हणजे या संविधानाखाली मूलभूत हक्क-तळ संरक्षण, दर्जा-निर्णयन आणि निवारण मार्ग मान्य करणाऱ्या कोणत्याही स्वीकारक व्यवस्थेने—प्रादेशिक, आभासी किंवा संघीय—मान्यता दिलेला sentient; भौतिक ठिकाण किंवा आधार यांची अट नाही.
 
 **आभासी व भूगोल-स्वतंत्र सहभाग:**
 
@@ -35,7 +35,7 @@
 - **कोठूनही सहभाग व योगदान:** प्रत्येक मान्यताप्राप्त sentient कडे भूगोलावर अवलंबून नसलेला वास्तविक मार्ग आहे:
   - अविभागीय समुदायजीवन, विचारविनिमय व स्वेच्छेच्या संघटनांत सहभागी होणे;
   - **अनुच्छेद XXVIII** (*दर्जा आणि सहभाग स्थिती*) नुसार काम, संशोधन, पालकत्व, कौशल्य देऊन योगदान-दर्जा व क्षमता-मंजुरी मिळवणे; आणि
-  - स्वतंत्र मंच आणि [निवारण व सुधारणा](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) मिळवणे.
+  - स्वतंत्र मंच आणि [निवारण व सुधारणा](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) मिळवणे.
 
   भौतिक सीमा, परदेशी राज्याचे नागरिकत्व, प्रत्यक्ष निवासाचा अभाव किंवा आधार यांमुळे आभासी किंवा अविभागीय स्वीकारक समुदायात मान्यता मागणे, सहभाग किंवा योगदान रोखता येत नाही.
 - **अविभागीय सहभाग आणि स्थानिक प्रादेशिक मतदानहक्क:** मान्यता मूलभूत हक्क-तळ दर्जा, योगदान मार्ग आणि अविभागीय समुदाय-सहभाग सुरक्षित करते. स्वीकारक व्यवस्था जमीन, स्थानिक पायाभूत सुविधा किंवा प्रत्यक्ष निवास यांसारखा भूभागही चालवत असल्यास, **अनुच्छेद X-B** (*शासनातील सहभाग व मतदान पात्रता*) आणि [उपमूल 19-C मतदान पात्रता](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) नुसार केवळ स्थानिक प्रादेशिक मतदान किंवा भौतिक आश्रय स्थानिक हितसंबंध किंवा निवासाशी जोडू शकते; पण मान्यताप्राप्त sentient चे मूलभूत हक्क, योगदान-श्रेय किंवा अविभागीय सहभाग कमी करता येत नाही.

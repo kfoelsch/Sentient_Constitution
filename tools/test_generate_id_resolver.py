@@ -44,7 +44,7 @@ class IdResolverTests(unittest.TestCase):
         )
         self.assertEqual(
             ids["Def.P1"]["file"],
-            "z_subcore_definitions/sentience_and_personhood.md",
+            "z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md",
         )
         self.assertEqual(ids["Def.P1"]["kind"], "cluster")
 
@@ -82,7 +82,7 @@ class IdResolverTests(unittest.TestCase):
         proportionality = next(
             item for item in self.payload["definitions"] if item["term"] == "Proportionality"
         )
-        self.assertEqual(proportionality["file"], "z_subcore_definitions/harm_and_proportionality.md")
+        self.assertEqual(proportionality["file"], "z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md")
         self.assertTrue(proportionality["anchor"].startswith("#"))
         self.assertNotIn("must", proportionality)
         self.assertNotIn("components", proportionality)

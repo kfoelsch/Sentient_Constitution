@@ -13,7 +13,7 @@
 - ঊর্ধ্বসূত্র:
   - [§1](#1-purpose-role-and-scope) (*সেতুর ভূমিকা ও গ্রহণের পরিধিতে প্রয়োগ*);
   - [অধ্যায় একুশ](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) (*নথিভুক্ত গ্রহণ শৃঙ্খল*);
-  - [**মূলপাঠসমষ্টি**](definitions/corpus_and_authority.md#defi13-corpus) (*বাস্তবায়ন পাঠের তালিকা ও কার্যকর মূলপাঠের পরিচয়*)
+  - [**মূলপাঠসমষ্টি**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*বাস্তবায়ন পাঠের তালিকা ও কার্যকর মূলপাঠের পরিচয়*)
   - [অধ্যায় তিন](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 - অধস্তন সূত্র: [§4 সুরক্ষা ব্যবস্থা](#4-safeguards) (*নীরব পরিবর্তন ও ফাঁকি প্রতিরোধের নিয়ম*); [§5 গ্রহণের কাঠামো ও কর্তৃত্বের পরিধি](#5-adoption-framing-and-scope-of-authority) (*গ্রহণ কখন কার্যকর হয় ও কীভাবে বর্ণিত হয়*); নির্দিষ্ট সংস্করণে নির্ধারিত **বাস্তবায়ন পাঠের** ফাইল; §3.4-এ উল্লিখিত [evidence/](evidence) নির্দেশসমূহ।
 - একসঙ্গে পড়ুন: [উপকেন্দ্র 3-A থেকে 3-C](subcore_03.010_definition_structure.md) (*হেফাজতের নিয়ম সমর্থনকারী অনুসরণযোগ্যতা ও যাচাইয়ের প্রত্যাশা*); [doc_architecture.md](doc_architecture.md) (*গ্রহণ ছাড়া বাধ্যতামূলক নয় এমন মানচিত্র ও সংস্করণের তথ্য*)।

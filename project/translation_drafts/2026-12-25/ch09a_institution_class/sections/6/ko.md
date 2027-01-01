@@ -34,7 +34,7 @@
 
 누가 수탁자인지는 [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) 역할이 정한다. 이 절은 그 역할을 구체화하는 시스템 수준 시험을 추가한다. 의무의 엄격성은 [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels)에서 정한다.
 
-시험은 해당 시스템의 [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record)에서 **영향 등급**([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class))과 **의존 유형**([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap))을 사용한다. 별도의 시스템 등급 척도를 만들지 않는다. 소유권과 사슬 규칙은 [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)에 있다.
+시험은 해당 시스템의 [System Classification Record](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record)에서 **영향 등급**([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class))과 **의존 유형**([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap))을 사용한다. 별도의 시스템 등급 척도를 만들지 않는다. 소유권과 사슬 규칙은 [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)에 있다.
 
 다음 중 하나라도 참이면 조직은 **핵심 시스템 수탁자**다.
 

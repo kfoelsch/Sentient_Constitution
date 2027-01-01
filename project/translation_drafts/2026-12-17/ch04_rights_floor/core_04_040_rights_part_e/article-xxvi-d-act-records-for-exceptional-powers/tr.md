@@ -16,9 +16,9 @@
 <details>
 <summary><strong>İzlek</strong></summary>
 
-- [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/governance_architecture.md#materially-binding-act-record-a) · [A](definitions/governance_architecture.md#materially-binding-act-record-a) · [C](definitions/governance_architecture.md#materially-binding-act-record-c)
-- [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) · [O](definitions/forums_and_routing.md#defa24-essential-record) · [M](definitions/forums_and_routing.md#essential-record-a) · [A](definitions/forums_and_routing.md#essential-record-a) · [C](definitions/forums_and_routing.md#essential-record-c)
-- [Denetlenebilirlik](definitions/transparency_and_audit.md#defo11-auditability) · [Denetlenebilirlik](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-c)
+- [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [M](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-c)
+- [Denetlenebilirlik](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [Denetlenebilirlik](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *Güvenlik, istihbarat, karşı casusluk, güç veya özerk zorlama kullanımının her biri eylemi, onayı, itiraz yolunu ve süreyi gösteren resmi kayıt bırakır. Her temel kayıt afet, el koyma veya ele geçirmeye karşı farklı bölgelerde yedeklenir. Acil durum sırayı değiştirir, gizlilik erişimi sınırlar, aktörün günlükleri kaydın yerini tutmaz.*
 
-XXVI ve XXVII kapsamındaki olağanüstü yetki kullanımını onaylama, yürütme, uzatma veya bitirme kararlarının her biri maddi olarak bağlayıcı eylemdir. Gözetim veya gizli toplama emri, karşı casusluk soruşturması açma veya uzatma, konuşlandırma veya güç kullanımı, özerk ölümcül sistem ya da zorlama aracı kullanımı dahildir. Her kayıt Altıncı Bölüm §9 tabanını karşılar ve şunları gösterir [Eylem Kaydı](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
+XXVI ve XXVII kapsamındaki olağanüstü yetki kullanımını onaylama, yürütme, uzatma veya bitirme kararlarının her biri maddi olarak bağlayıcı eylemdir. Gözetim veya gizli toplama emri, karşı casusluk soruşturması açma veya uzatma, konuşlandırma veya güç kullanımı, özerk ölümcül sistem ya da zorlama aracı kullanımı dahildir. Her kayıt Altıncı Bölüm §9 tabanını karşılar ve şunları gösterir [Eylem Kaydı](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 
 - ne yapıldı, kapsamı ve izin veren yetki;
 - kimin istediği, kimin hangi temelde bağımsız onayladığı ve kimin kaydı tuttuğu;
@@ -35,7 +35,7 @@ XXVI ve XXVII kapsamındaki olağanüstü yetki kullanımını onaylama, yürüt
 
 Mevcut resmi kayıt tümünü içeriyorsa ayrı kopya gerekmez.
 
-Temel Kayıt: bağımsız saklayıcılarda ayrı bölgelerde fiziksel yedekler bulunur; tek afet, el koyma, yasal emir veya ele geçirme kaydı silemez. Gizlilik ve erişim sınırları korunur. [Temel Kayıt](definitions/forums_and_routing.md#defa24-essential-record)
+Temel Kayıt: bağımsız saklayıcılarda ayrı bölgelerde fiziksel yedekler bulunur; tek afet, el koyma, yasal emir veya ele geçirme kaydı silemez. Gizlilik ve erişim sınırları korunur. [Temel Kayıt](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)
 
 Acil durumda sıra: Altıncı Bölüm §8 ve On altıncı Bölüm §5.1 uyarınca onaydan önce eylemde gerekçe, kapsam, başlangıç ve bitiş hemen veya fiziksel olarak mümkün olur olmaz kaydedilir. Devam için bağımsız onay gerekir ve o da kaydedilir. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 

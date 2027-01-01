@@ -16,16 +16,16 @@
   - [§7.1](core_02.000_values_principles.md#71-limitation-discipline)
   - [§12.1.1](core_02.020_interaction_interpretation.md#1211-necessity)
 - পরবর্তী: অনুচ্ছেদ XII-B · অনুচ্ছেদ III-C · অনুচ্ছেদ XXVII-E · অনুচ্ছেদ XIV · অনুচ্ছেদ XXVIII
-- সঙ্গে পড়ুন: সমাবেশ · [জনসাধারণের ও যৌথ স্থান](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) · XI-B
+- সঙ্গে পড়ুন: সমাবেশ · [জনসাধারণের ও যৌথ স্থান](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) · XI-B
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [সমাবেশ](definitions/collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/collective_choice_and_association.md#assembly-constitutional-c)
-- [জনসাধারণের ও যৌথ স্থান](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/collective_choice_and_association.md#public-and-shared-spaces-c)
-- [প্রয়োজনীয়তা](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [আনুপাতিকতা](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [সমাবেশ](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-c)
+- [জনসাধারণের ও যৌথ স্থান](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-c)
+- [প্রয়োজনীয়তা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [আনুপাতিকতা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -44,7 +44,7 @@
     - **অনুচ্ছেদ XII-B** (*সংগঠনে চাপিয়ে না দেওয়া ও সম্মতি*)-এর সঙ্গে সামঞ্জস্যপূর্ণ সমন্বিত কাজ।
   - সাবস্ট্রেটের ভিত্তিতে সমাবেশ অস্বীকার করা, বা অস্বীকারের প্রক্সি হিসেবে কাজ করা বণ্টন বা রানটাইম-প্রবেশ নিয়ন্ত্রণ ব্যবস্থার মাধ্যমে অস্বীকার করা—অসঙ্গতিপূর্ণ।
 
-এই অধিকার জনসাধারণের ও যৌথ, উন্মুক্ত বা নির্ভরতা সৃষ্টিকারী এবং ব্যক্তিগত বা বন্ধ স্থানে জনসাধারণের ও যৌথ স্থানের বিধি অনুযায়ী চর্চা হয়। [জনসাধারণের ও যৌথ স্থান](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
+এই অধিকার জনসাধারণের ও যৌথ, উন্মুক্ত বা নির্ভরতা সৃষ্টিকারী এবং ব্যক্তিগত বা বন্ধ স্থানে জনসাধারণের ও যৌথ স্থানের বিধি অনুযায়ী চর্চা হয়। [জনসাধারণের ও যৌথ স্থান](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**ভিন্নমত ও শান্তিপূর্ণ প্রতিবাদের অধিকার-তল:** সব সংজ্ঞ প্রাণীর একা বা একত্রে, শারীরিক, ডিজিটাল ও নেটওয়ার্কভিত্তিক স্থান এবং যৌথ কম্পিউটিং ও রানটাইম পরিবেশে ভিন্নমত ও শান্তিপূর্ণ প্রতিবাদের অধিকার আছে। **স্বাধীনতা (সীমাবদ্ধ কর্তৃত্ব)** [দ্বিতীয় অধ্যায় §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
   - <a id="xi-d-what-dissent-includes"></a>ভিন্নমতে কোনো প্রতিষ্ঠান, কর্তৃপক্ষ, অপারেটর বা তত্ত্বাবধায়ক, নীতি, সিদ্ধান্ত, ব্যবস্থা বা ফোরামের রায় কিংবা সংবিধানের সঙ্গে অসম্মতি, সমালোচনা, আপত্তি, সংগঠিত বিরোধিতা ও পরিবর্তনের প্রচার অন্তর্ভুক্ত, যার মধ্যে অধ্যায় একুশ অনুযায়ী সংশোধনের দাবিও আছে।

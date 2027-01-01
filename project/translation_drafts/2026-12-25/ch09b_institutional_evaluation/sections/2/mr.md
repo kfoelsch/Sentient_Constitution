@@ -55,9 +55,9 @@ flowchart TB
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलमधील आधारस्तंभ:
-    - [सहभाग](definitions/apex_participation_leg.md#participation): संस्थेमुळे प्रभावित व्यक्ती मूल्यमापनात चिंता मांडू शकतात;
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): संस्था प्रत्यक्ष काय ठरवते आणि धारण करते यावर तिचे मूल्यमापन होते;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): वर्ग जितका उच्च तितका आढावा अधिक स्वतंत्र;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): संस्थेमुळे प्रभावित व्यक्ती मूल्यमापनात चिंता मांडू शकतात;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): संस्था प्रत्यक्ष काय ठरवते आणि धारण करते यावर तिचे मूल्यमापन होते;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): वर्ग जितका उच्च तितका आढावा अधिक स्वतंत्र;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): ही फाइल दोन्ही उद्दिष्टांना सेवा देते:
     - [भरभराट](core_00.000_preamble.md#flourishing): ज्यांचे निर्णय प्रभावित सचेतन घटकांना उपयोगी पडतात त्यांनाच प्रमाणीकरण मिळते;
     - [सातत्य](core_00.000_preamble.md#continuity): सामायिक प्रणालींना धोका निर्माण होण्यापूर्वी मूल्यमापन दुर्बलता शोधते;

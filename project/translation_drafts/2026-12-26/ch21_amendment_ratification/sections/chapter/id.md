@@ -34,8 +34,8 @@
   - [Bab Sembilan Belas](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) konteks legitimasi perubahan kolektif.
 - Subbagian: [§§ 3–12](#3-amendment-procedure-requirements) prosedur perubahan, rangkaian keabsahan prosedur dan penguasaan dokumen (Uji Prosedural 2–4), dan ratifikasi.
 - Hilir:
-  - Dokumen adopsi dan penguasaan edisi terkait dengan definisi [*Korpus*](definitions/corpus_and_authority.md#defi13-corpus) dalam Bab Tiga.
-  - [Korpus dan Hierarki Kewenangan](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) mendefinisikan kelompok kewenangan terkait (Def.I1).
+  - Dokumen adopsi dan penguasaan edisi terkait dengan definisi [*Korpus*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) dalam Bab Tiga.
+  - [Korpus dan Hierarki Kewenangan](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) mendefinisikan kelompok kewenangan terkait (Def.I1).
   - Pemulihan ketidakabsahan berhubungan dengan lapisan implementasi penanggung jawab.
 - Baca bersama: [Subinti 3-A hingga 3-C](subcore_03.010_definition_structure.md) persyaratan publikasi, beban, dan keterlacakan yang digunakan dalam Uji Prosedural 2 dan §3.
 </details>

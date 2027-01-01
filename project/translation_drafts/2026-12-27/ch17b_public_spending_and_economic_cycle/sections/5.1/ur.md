@@ -10,8 +10,8 @@
 
 ہر پیمانہ مسلسل ناپتا ہے کہ معیشت معمول کی حالت سے کتنی دور ہے۔
 
-- **قومی:** [قومی معاشی پیمانہ](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) پورے اپنانے والے ادارے کا احاطہ کرتا ہے، خواہ وہ خود کو قوم کہے یا نہ کہے۔
-- **علاقائی:** [علاقائی معاشی پیمانہ](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) ایک علاقے کا اس کی اپنی معمول کی حالت سے موازنہ کرتا ہے۔ علاقوں والا ہر ادارہ ہر علاقے کے لیے ایک پیمانہ رکھتا ہے۔
+- **قومی:** [قومی معاشی پیمانہ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) پورے اپنانے والے ادارے کا احاطہ کرتا ہے، خواہ وہ خود کو قوم کہے یا نہ کہے۔
+- **علاقائی:** [علاقائی معاشی پیمانہ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) ایک علاقے کا اس کی اپنی معمول کی حالت سے موازنہ کرتا ہے۔ علاقوں والا ہر ادارہ ہر علاقے کے لیے ایک پیمانہ رکھتا ہے۔
 
 وہی تین نشان ہر پیمانے کی سطحیں بناتے ہیں۔
 

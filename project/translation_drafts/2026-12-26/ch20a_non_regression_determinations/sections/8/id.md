@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Hulu: [Susunan Kewenangan dan Hierarki Internal](definitions/corpus_and_authority.md#owner-non-relocation).
+- Hulu: [Susunan Kewenangan dan Hierarki Internal](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 - Baca bersama: [Bab Satu — daftar pemilik konstitusional](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 </details>
@@ -19,7 +19,7 @@
 
 *Sederhananya, Bab Dua puluh tidak mengelompokkan pelanggaran, menilai kedudukan, atau menetapkan sanksi. Pengukuran numerik kedudukan berada pada skala terpadu Subinti 10-D §8 Skala LEQU Proporsional Terpadu, dan Bab Empat Belas hanya menambahkan penetapan pelanggaran antikonstitusional yang sesuai pada slot Sumbu Pelanggaran 7–9 yang memenuhi syarat.*
 
-Menurut [Susunan Kewenangan dan Hierarki Internal](definitions/corpus_and_authority.md#owner-non-relocation), Bab Dua puluh dan berkas ini tidak boleh menyerap, menyatakan ulang, atau memindahkan kewajiban lapisan konstitusional lain, termasuk:
+Menurut [Susunan Kewenangan dan Hierarki Internal](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation), Bab Dua puluh dan berkas ini tidak boleh menyerap, menyatakan ulang, atau memindahkan kewajiban lapisan konstitusional lain, termasuk:
 
 - **Klasifikasi dan sanksi:**
   - **Klasifikasi akhir pelanggaran:**
@@ -41,7 +41,7 @@ Pergeseran lintas lapisan **tidak patuh** menurut bagian ini:
   - prosa panduan pembaca yang diberi efek operatif; atau
   - inferensi dari bahasa pemicu peninjauan.
 
-Tambahan mendatang yang menyentuh bahasa pelanggaran, sanksi, atau klasifikasi harus memuat rujukan eksplisit larangan pemindahan ke pemilik kanonis dalam [Bab Satu — daftar pemilik konstitusional](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), dibaca bersama [Susunan Kewenangan dan Hierarki Internal](definitions/corpus_and_authority.md#owner-non-relocation).
+Tambahan mendatang yang menyentuh bahasa pelanggaran, sanksi, atau klasifikasi harus memuat rujukan eksplisit larangan pemindahan ke pemilik kanonis dalam [Bab Satu — daftar pemilik konstitusional](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), dibaca bersama [Susunan Kewenangan dan Hierarki Internal](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Panduan pembaca (nonoperatif): indeks rujukan lapisan Bab Dua puluh</span></strong></summary>

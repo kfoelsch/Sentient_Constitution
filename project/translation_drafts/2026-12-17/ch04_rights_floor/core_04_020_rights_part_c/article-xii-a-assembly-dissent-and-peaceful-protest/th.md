@@ -16,16 +16,16 @@
   - [§7.1](core_02.000_values_principles.md#71-limitation-discipline)
   - [§12.1.1](core_02.020_interaction_interpretation.md#1211-necessity)
 - ปลายทาง: มาตรา XII-B · มาตรา III-C · มาตรา XXVII-E · มาตรา XIV · มาตรา XXVIII
-- อ่านร่วมกับ: การชุมนุม · [พื้นที่สาธารณะและร่วมกัน](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) · XI-B
+- อ่านร่วมกับ: การชุมนุม · [พื้นที่สาธารณะและร่วมกัน](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) · XI-B
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">นิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การชุมนุม](definitions/collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/collective_choice_and_association.md#assembly-constitutional-c)
-- [พื้นที่สาธารณะและร่วมกัน](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/collective_choice_and_association.md#public-and-shared-spaces-c)
-- [ความจำเป็น](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [ความได้สัดส่วน](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [การชุมนุม](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-c)
+- [พื้นที่สาธารณะและร่วมกัน](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-c)
+- [ความจำเป็น](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [ความได้สัดส่วน](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -44,7 +44,7 @@
     - การดำเนินการร่วมกันที่สอดคล้องกับ **บทความ XII-B** (*การไม่บังคับและความยินยอมในการรวมกลุ่ม*)
   - การปฏิเสธการชุมนุมโดยอาศัยฐานรองรับ หรือผ่านกลไกจัดสรรหรือปิดกั้นเวลาทำงานของระบบที่ทำหน้าที่เป็นการปฏิเสธทางอ้อม ถือว่าไม่เป็นไปตามข้อกำหนด
 
-ใช้สิทธินี้ในพื้นที่สาธารณะและร่วมกัน พื้นที่เปิดหรือก่อการพึ่งพา และพื้นที่ส่วนตัวหรือปิด ตามข้อกำหนดพื้นที่สาธารณะและร่วมกัน [พื้นที่สาธารณะและร่วมกัน](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
+ใช้สิทธินี้ในพื้นที่สาธารณะและร่วมกัน พื้นที่เปิดหรือก่อการพึ่งพา และพื้นที่ส่วนตัวหรือปิด ตามข้อกำหนดพื้นที่สาธารณะและร่วมกัน [พื้นที่สาธารณะและร่วมกัน](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**พื้นสิทธิการเห็นต่างและการประท้วงโดยสงบ:** ผู้มีความรู้สึกทุกคนมีสิทธิเห็นต่างและประท้วงโดยสงบ ทั้งลำพังหรือร่วมกัน ในพื้นที่กายภาพ พื้นที่ดิจิทัลและเครือข่าย และสภาพแวดล้อมการประมวลผลร่วมและการทำงานของระบบ พื้นสิทธินี้ทำให้ [บทที่หนึ่ง §7. **เสรีภาพ (ความเป็นผู้กระทำที่มีขอบเขต)** [บทที่สอง §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
   - <a id="xi-d-what-dissent-includes"></a>การเห็นต่างรวมถึงการไม่เห็นด้วย วิจารณ์ คัดค้าน จัดตั้งต่อต้าน และรณรงค์เปลี่ยนสถาบัน อำนาจ ผู้ดำเนินงานหรือผู้ดูแล นโยบาย คำตัดสิน ระบบ คำวินิจฉัยเวที หรือรัฐธรรมนูญเอง รวมถึงเสนอแก้ไขตามบทที่ยี่สิบเอ็ด

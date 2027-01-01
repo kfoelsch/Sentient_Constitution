@@ -16,8 +16,8 @@
 
 - التمهيد:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الأركان التي يحملها الفصل:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): من سبب ضررًا متحققًا منه يجب أن يجبره؛
-    - [الوقتية](definitions/apex_timeliness_leg.md#timeliness): يأتي الإصلاح والوقاية أولًا قبل انتشار الضرر؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): من سبب ضررًا متحققًا منه يجب أن يجبره؛
+    - [الوقتية](definitions/subcore_03.apex_timeliness_leg.md#timeliness): يأتي الإصلاح والوقاية أولًا قبل انتشار الضرر؛
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما الفصل:
     - [الازدهار](core_00.000_preamble.md#flourishing): يعوض المتضررون قدر الإمكان؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): يحمي منع تكرار الضرر الأنظمة المشتركة؛

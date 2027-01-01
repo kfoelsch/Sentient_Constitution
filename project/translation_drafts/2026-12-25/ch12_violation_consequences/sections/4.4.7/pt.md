@@ -15,7 +15,7 @@ Um bloqueio de capacidade fecha uma capacidade usada para cometer violação ver
 **Quando um bloqueio de capacidade se vincula:**
 
 - **Constatação:** violação verificada em que o uso da capacidade nomeada foi parte da violação. Possuir uma capacidade ou poder usá-la nunca é constatação ([§4.1.2 A que um bloqueio se vincula](#412-what-a-lock-attaches-to)).
-- **Mesmos termos em todo substrato:** cada bloqueio é definido pela capacidade e se aplica igualmente a todo senciente capaz de exercê-la. Nenhum se vincula por [Classe de substrato](definitions/sentience_and_personhood.md#substrate-class), derivação ou origem, conforme **Artigo VI-C** (*Não Discriminação*).
+- **Mesmos termos em todo substrato:** cada bloqueio é definido pela capacidade e se aplica igualmente a todo senciente capaz de exercê-la. Nenhum se vincula por [Classe de substrato](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class), derivação ou origem, conforme **Artigo VI-C** (*Não Discriminação*).
 - <a id="body-and-mind-limit"></a>**Limite de corpo e mente:** bloqueio de capacidade só se impõe negando ou condicionando meios externos, instalações, serviços, ferramentas, acesso, recursos, funções e autorizações. Nunca autoriza:
   - intrusão no corpo ou mente do senciente;
   - apagar, sobrescrever ou alterar memória, valores ou outros componentes portadores de estado; nem

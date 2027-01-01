@@ -12,7 +12,7 @@
 
 - 上游：
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) 高度审查；
-  - [第6节](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) 程序检验2及[提案公布完整性](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity)；
+  - [第6节](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) 程序检验2及[提案公布完整性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity)；
   - [第二章第16.7节 代表利益相关者利益的义务](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests)（管理者对受系统影响者的义务）；
   - [第二十章第4节](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) 实质检验1及其决定者。
 - 后续为[§10](#10-provisional-effect-rule) 临时效力及[§3.3](#33-recorded-effectiveness) 记录在案的生效。

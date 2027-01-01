@@ -30,9 +30,9 @@
 
 - పీఠిక
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad)
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight) సంఖ్యలు ఎవరి పనిని వివరిస్తాయో వారి నియంత్రణ వెలుపలే వాటిని తయారు చేస్తారు;
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) పద్ధతులు, సవరణలను తనిఖీ చేయవచ్చు;
-    - [భాగస్వామ్యం](definitions/apex_participation_leg.md#participation) సచేతనులందరికీ ఒకే ప్రజా ఆధారాలు అందుబాటులో ఉంటాయి;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight) సంఖ్యలు ఎవరి పనిని వివరిస్తాయో వారి నియంత్రణ వెలుపలే వాటిని తయారు చేస్తారు;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability) పద్ధతులు, సవరణలను తనిఖీ చేయవచ్చు;
+    - [భాగస్వామ్యం](definitions/subcore_03.apex_participation_leg.md#participation) సచేతనులందరికీ ఒకే ప్రజా ఆధారాలు అందుబాటులో ఉంటాయి;
     - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims) పరిస్థితులు, మార్పులపై ఆధారాలు శ్రేయోభివృద్ధి, కొనసాగింపు సాధించడానికి సహాయపడతాయి;
 - నాలుగవ అధ్యాయంలోని ఆర్టికళ్లు
   - [ఆర్టికల్ II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*డేటా నిర్వహణ, నెట్‌వర్క్ ఆధారపడటం*);

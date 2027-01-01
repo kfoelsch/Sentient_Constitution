@@ -16,16 +16,16 @@
   - [§7.1](core_02.000_values_principles.md#71-limitation-discipline)
   - [§12.1.1](core_02.020_interaction_interpretation.md#1211-necessity)
 - پایین‌دست: ماده XII-B · ماده III-C · ماده XXVII-E · ماده XIV · ماده XXVIII
-- همراه با: گردهمایی · [فضاهای عمومی و مشترک](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) · XI-B
+- همراه با: گردهمایی · [فضاهای عمومی و مشترک](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) · XI-B
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف · ارزیابی · انطباق</span></strong></summary>
 
-- [گردهمایی](definitions/collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/collective_choice_and_association.md#assembly-constitutional-c)
-- [فضاهای عمومی و مشترک](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/collective_choice_and_association.md#public-and-shared-spaces-c)
-- [ضرورت](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [گردهمایی](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-c)
+- [فضاهای عمومی و مشترک](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-c)
+- [ضرورت](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -44,7 +44,7 @@
     - اقدامِ هماهنگِ سازگار با **مادهٔ یازدهم-و** (*منع تحمیل و رضایت در تشکل*).
   - منعِ گردهمایی بر پایهٔ بستر، یا از طریق سازوکارهای تخصیص یا محدودسازیِ زمانِ اجرا که در عمل انکارِ نیابتی باشند، نامنطبق است.
 
-این حق در فضاهای عمومی و مشترک، باز یا وابستگی‌آور و خصوصی یا بسته طبق فضاهای عمومی و مشترک اعمال می‌شود. [فضاهای عمومی و مشترک](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
+این حق در فضاهای عمومی و مشترک، باز یا وابستگی‌آور و خصوصی یا بسته طبق فضاهای عمومی و مشترک اعمال می‌شود. [فضاهای عمومی و مشترک](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**کفِ مخالفت و اعتراضِ مسالمت‌آمیز:** همهٔ موجوداتِ دارای احساس حق دارند به‌تنهایی یا جمعی، در فضاهای فیزیکی، دیجیتال و شبکه‌ای، و محیط‌های محاسباتی و اجراییِ مشترک مخالفت و مسالمت‌آمیز اعتراض کنند. **آزادی (عاملیت محدود)** [فصل دوم §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
   - <a id="xi-d-what-dissent-includes"></a>مخالفت شامل مخالفت‌کردن، نقد، اعتراض، سازمان‌دهی علیه و کارزار تغییر نهاد، مقام، بهره‌بردار یا متولی، سیاست، تصمیم، سامانه یا رأی مرجع، یا خود قانون اساسی است، از جمله دفاع از اصلاح طبق فصل بیست و یکم.

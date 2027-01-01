@@ -25,9 +25,9 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ పత్రం అమలు చేసే భాగాలు
-    - [Participation](definitions/apex_participation_leg.md#participation): రచన విడుదల చేయాలా, ఎలా, ఎవరికి అనేది సృష్టికర్తలు నిర్ణయిస్తారు;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ప్రతి వాణిజ్య అనుమతి నమోదవుతుంది, దాని షరతులను అమలు చేయవచ్చు;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): అనుమతి రికార్డులను తనిఖీ చేయవచ్చు;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): రచన విడుదల చేయాలా, ఎలా, ఎవరికి అనేది సృష్టికర్తలు నిర్ణయిస్తారు;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రతి వాణిజ్య అనుమతి నమోదవుతుంది, దాని షరతులను అమలు చేయవచ్చు;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): అనుమతి రికార్డులను తనిఖీ చేయవచ్చు;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ పత్రం సేవించే రెండు లక్ష్యాలు
     - [Flourishing](core_00.000_preamble.md#flourishing): జీవులు స్వేచ్ఛగా సృష్టించి తమ రచనల ఆదాయంలో భాగం పొందుతారు;
     - [Continuity](core_00.000_preamble.md#continuity): హక్కుదారు విఫలమైనా రచనలు అందుబాటులో ఉంటాయి;

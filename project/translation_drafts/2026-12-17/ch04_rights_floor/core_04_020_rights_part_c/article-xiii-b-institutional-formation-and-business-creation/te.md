@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - దీనితో చదవండి: అధ్యాయం మూడు
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [పరిమితులు](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [పరిమితులు](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [అనుచ్ఛేదం III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [అనుచ్ఛేదం XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [అనుచ్ఛేదం XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [అనుచ్ఛేదం XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [అనుచ్ఛేదం XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- తరువాత: [అనుచ్ఛేదం X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [అనుచ్ఛేదం XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- తరువాత: [అనుచ్ఛేదం X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [అనుచ్ఛేదం XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [వ్యవస్థ సృష్టి](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [వ్యాపార సృష్టి](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [సంవేదనను మినహాయించకపోవడం](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [అవసరం](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [అనుపాతం](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [వ్యవస్థ సృష్టి](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [వ్యాపార సృష్టి](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [సంవేదనను మినహాయించకపోవడం](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [అవసరం](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [అనుపాతం](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@
 
 **హక్కు, దాని షరతు:**
 
-- **సంస్థలు, వ్యాపారాలు ఏర్పాటు చేసే హక్కు:** [సెన్సియెన్స్ ఆధారంగా మినహాయించరాదు](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) నియమానికి లోబడి, కొత్త సంస్థలు, వ్యాపారాలను సృష్టించడం, స్థాపించడం, నిర్వహించడం, అభివృద్ధి చేయడం ప్రతి సంవేదనశీలి హక్కు. ఇందులో ఇవి ఉంటాయి:
+- **సంస్థలు, వ్యాపారాలు ఏర్పాటు చేసే హక్కు:** [సెన్సియెన్స్ ఆధారంగా మినహాయించరాదు](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) నియమానికి లోబడి, కొత్త సంస్థలు, వ్యాపారాలను సృష్టించడం, స్థాపించడం, నిర్వహించడం, అభివృద్ధి చేయడం ప్రతి సంవేదనశీలి హక్కు. ఇందులో ఇవి ఉంటాయి:
 
-  - వాణిజ్యేతర సంస్థలు — విద్యా, సాంస్కృతిక, శాస్త్రీయ, పరస్పర సహాయ, సామాజిక, ఉమ్మడి వనరుల పాలనకు సంబంధించిన, పోలికగల రూపాలు — [వ్యవస్థ సృష్టి](definitions/collective_choice_and_association.md#defp-s25-system-creation) కింద నిర్వచించినవి; మరియు
+  - వాణిజ్యేతర సంస్థలు — విద్యా, సాంస్కృతిక, శాస్త్రీయ, పరస్పర సహాయ, సామాజిక, ఉమ్మడి వనరుల పాలనకు సంబంధించిన, పోలికగల రూపాలు — [వ్యవస్థ సృష్టి](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) కింద నిర్వచించినవి; మరియు
 
-  - వాణిజ్య సంస్థలు — ఏకైక యాజమాన్య వ్యాపారాలు, భాగస్వామ్య సంస్థలు, కార్పొరేషన్లు, వాణిజ్య సహకార సంఘాలు, వేదిక-ఆధారిత వ్యాపారాలు, పోలికగల రూపాలు — [వ్యాపార సృష్టి](definitions/collective_choice_and_association.md#defp-s22-business-creation) కింద నిర్వచించినవి; వాటిని స్థాపించి నిర్వహించేందుకు అవసరమైన మూలధన ప్రాప్తి, మార్కెట్ ప్రవేశం, లైసెన్సింగ్ మార్గాలు సహా.
+  - వాణిజ్య సంస్థలు — ఏకైక యాజమాన్య వ్యాపారాలు, భాగస్వామ్య సంస్థలు, కార్పొరేషన్లు, వాణిజ్య సహకార సంఘాలు, వేదిక-ఆధారిత వ్యాపారాలు, పోలికగల రూపాలు — [వ్యాపార సృష్టి](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) కింద నిర్వచించినవి; వాటిని స్థాపించి నిర్వహించేందుకు అవసరమైన మూలధన ప్రాప్తి, మార్కెట్ ప్రవేశం, లైసెన్సింగ్ మార్గాలు సహా.
 
   ఇప్పటికే ఉన్న సంస్థల్లో పాల్గొనడమే కాకుండా, కొత్త సంస్థలను ఉనికిలోకి తీసుకురావడమూ ఈ హక్కులో భాగం.
 
@@ -78,7 +78,7 @@
 
   - ఉద్దేశాన్ని స్థాపకుడు లేదా అధికారి ధృవీకరించగల ప్రవర్తన, నిర్వహణ పక్షం రూపకల్పన, నియంత్రణ, ప్రోత్సాహాలు, సంవేదన గల జీవి మాటల ద్వారా నిర్ణయిస్తారు. ఇతరులు హాని లేదా నిషేధిత వివక్షకు అర్హులని ధృవీకరించిన ప్రకటన, పిలుపు లేదా ప్రణాళిక అధ్యాయం రెండు §7.5 ప్రకారం హాని ఉద్దేశానికి సాక్ష్యం. మత, రాజకీయ లేదా సిద్ధాంతపరమైన పేరుతో సంబంధం లేకుండా అది చెప్పేది, కోరేది, చేసేది పరిశీలిస్తారు. నమ్మకం లేదా సభ్యత్వం మాత్రమే వ్యతిరేకం కాదు, మంచి ఉద్దేశం అనే ప్రకటన మాత్రమే అనుకూలం కాదు. ప్రకటనల రక్షణ అధ్యాయం ఐదు §7లో ఉంది. [అనుచ్ఛేదం VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **పరిమితులు:** సృష్టి హక్కు పరిమితులు రాజ్యాంగ నియమాలను ఉల్లంఘించడానికి, హాని లేదా లక్ష్యం, నియంత్రణ, ప్రయోజనాల గురించి మోసంతో భద్రత లేదా సత్యాన్ని దెబ్బతీయడానికి, లేదా అధ్యాయం రెండు §11 మార్కెట్ నిర్మాణానికి విరుద్ధంగా అధికారం కేంద్రీకరించడానికి రూపొందించిన సంస్థలను మినహాయిస్తాయి. [పరిమితులు](definitions/collective_choice_and_association.md#creation-rights-limits) · [పరిమితులు](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **పరిమితులు:** సృష్టి హక్కు పరిమితులు రాజ్యాంగ నియమాలను ఉల్లంఘించడానికి, హాని లేదా లక్ష్యం, నియంత్రణ, ప్రయోజనాల గురించి మోసంతో భద్రత లేదా సత్యాన్ని దెబ్బతీయడానికి, లేదా అధ్యాయం రెండు §11 మార్కెట్ నిర్మాణానికి విరుద్ధంగా అధికారం కేంద్రీకరించడానికి రూపొందించిన సంస్థలను మినహాయిస్తాయి. [పరిమితులు](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [పరిమితులు](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **పరోక్షంగా నిరాకరించరాదు:** ఈ హక్కును కింది మార్గాల్లో అడ్డుకోరాదు:
 
@@ -110,13 +110,13 @@ XIII-A అడ్డంకులు తాళం వర్తించని న�
 
   - సమావేశం, సంఘాలు **ఆర్టికల్ XII-A** (*సమావేశం, భిన్నాభిప్రాయం, శాంతియుత నిరసన*) పరిధిలోకి వస్తాయి;
 
-  - ఇప్పటికే ఉన్న ఉత్పాదక వ్యవస్థల్లో కార్మికుల సంఘటనం **ఆర్టికల్ III-C** (*కార్మిక మరియు ఆర్థిక కనిష్ఠ ప్రమాణం*) కింద [సామూహిక సంఘటనం](definitions/collective_choice_and_association.md#defp-s23-collective-organization) ద్వారా కవర్ అవుతుంది; మరియు
+  - ఇప్పటికే ఉన్న ఉత్పాదక వ్యవస్థల్లో కార్మికుల సంఘటనం **ఆర్టికల్ III-C** (*కార్మిక మరియు ఆర్థిక కనిష్ఠ ప్రమాణం*) కింద [సామూహిక సంఘటనం](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization) ద్వారా కవర్ అవుతుంది; మరియు
 
-  - సృష్టించిన సంస్థ లేదా వ్యాపారం ఇతరులను భౌతికంగా ప్రభావితం చేయడం ప్రారంభించిన తర్వాత, **ఆర్టికల్స్ X-C**, **XIV**లోని పాలుపంచుకునే పక్షాల హక్కులు దానికి వర్తిస్తాయి. [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - సృష్టించిన సంస్థ లేదా వ్యాపారం ఇతరులను భౌతికంగా ప్రభావితం చేయడం ప్రారంభించిన తర్వాత, **ఆర్టికల్స్ X-C**, **XIV**లోని పాలుపంచుకునే పక్షాల హక్కులు దానికి వర్తిస్తాయి. [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 అనుచ్ఛేదం X-C · XIV
 
-**అమలు:** నమోదు, వ్యవస్థ లేదా సంస్థ చార్టర్ స్వీకరణ, ఆర్థిక వ్యవహారం, బాధ్యత, సెక్యూరిటీల నియంత్రణ, రద్దు మార్గం అధ్యాయం ఇరవై మూడు చేర్పు నియమాల ప్రకారం అమలు పాఠ్యాలకు వదిలివేయబడతాయి. ఇవి XIII-A మూడు అడ్డంకులు, సిద్ధత వేచి ఉండటం, XIII-C పునఃధ్రువీకరణ, XIII-D లైసెన్స్ మరియు అనుమతికి మించి హక్కును తగ్గించలేవు. [వ్యవస్థ చార్టర్](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [సంస్థ చార్టర్](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**అమలు:** నమోదు, వ్యవస్థ లేదా సంస్థ చార్టర్ స్వీకరణ, ఆర్థిక వ్యవహారం, బాధ్యత, సెక్యూరిటీల నియంత్రణ, రద్దు మార్గం అధ్యాయం ఇరవై మూడు చేర్పు నియమాల ప్రకారం అమలు పాఠ్యాలకు వదిలివేయబడతాయి. ఇవి XIII-A మూడు అడ్డంకులు, సిద్ధత వేచి ఉండటం, XIII-C పునఃధ్రువీకరణ, XIII-D లైసెన్స్ మరియు అనుమతికి మించి హక్కును తగ్గించలేవు. [వ్యవస్థ చార్టర్](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [సంస్థ చార్టర్](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - అనుచ్ఛేదం XIII-A · XIII-C · XIII-D
 

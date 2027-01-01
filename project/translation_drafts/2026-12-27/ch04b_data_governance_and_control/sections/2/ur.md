@@ -25,9 +25,9 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس فائل کے زیر خدمت ستون:
-    - [شرکت](definitions/apex_participation_leg.md#participation): ہستیاں اپنا ڈیٹا دیکھتی، برآمد کرتی اور مٹاتی ہیں;
-    - [جوابدہی](definitions/apex_accountability_leg.md#accountability): ڈیٹا کا ہر استعمال ایک نامزد فاعل سے منسوب کیا جا سکتا ہے;
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): زیادہ اثر والے نظام قسم O کی بنیادی حد شائع کرتے ہیں جسے کوئی بھی جانچ سکتا ہے;
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): ہستیاں اپنا ڈیٹا دیکھتی، برآمد کرتی اور مٹاتی ہیں;
+    - [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ڈیٹا کا ہر استعمال ایک نامزد فاعل سے منسوب کیا جا سکتا ہے;
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): زیادہ اثر والے نظام قسم O کی بنیادی حد شائع کرتے ہیں جسے کوئی بھی جانچ سکتا ہے;
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): ہستیاں اپنی شناخت اور ڈیٹا پر اختیار رکھتی ہیں;
     - [تسلسل](core_00.000_preamble.md#continuity): خدمت ختم یا تبدیل ہونے کے بعد بھی تسلسل کے لیے ضروری ڈیٹا باقی رہتا ہے;

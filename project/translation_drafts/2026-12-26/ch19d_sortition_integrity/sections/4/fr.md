@@ -41,6 +41,6 @@ Un mécanisme de tirage exerçant ou façonnant substantiellement l’**autorit�
     - captation ou
     - déformation procédurale.
 
-**Siège des jeunes en délibération constitutionnelle :** un organisme tiré au sort pour délibérer d’un amendement ou de [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) conserve au moins un [Youth Seat](definitions/development_family_care.md#defp34-youth-seat), car le changement lie les jeunes le plus longtemps. Ce siège fait l’objet de son propre tirage parmi les êtres admissibles, selon les mêmes règles publiées.
+**Siège des jeunes en délibération constitutionnelle :** un organisme tiré au sort pour délibérer d’un amendement ou de [Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) conserve au moins un [Youth Seat](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat), car le changement lie les jeunes le plus longtemps. Ce siège fait l’objet de son propre tirage parmi les êtres admissibles, selon les mêmes règles publiées.
 
 <a id="5-operational-safeguards"></a>

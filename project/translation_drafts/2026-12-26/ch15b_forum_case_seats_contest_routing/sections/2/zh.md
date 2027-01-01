@@ -24,10 +24,10 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad): 本文件承担的要素：
-    - [参与](definitions/apex_participation_leg.md#participation): 有感知主体无需机构即可立案，并知道各项异议的去向；
-    - [问责](definitions/apex_accountability_leg.md#accountability): 任何人不得审理针对自身认定的异议；
-    - [监督](definitions/apex_oversight_leg.md#oversight): 俘获与程序失误交由有备用场所的廉正场所处理；
-    - [及时性](definitions/apex_timeliness_leg.md#timeliness): 各分级期限从收到每项异议时起算；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation): 有感知主体无需机构即可立案，并知道各项异议的去向；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability): 任何人不得审理针对自身认定的异议；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight): 俘获与程序失误交由有备用场所的廉正场所处理；
+    - [及时性](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 各分级期限从收到每项异议时起算；
   - [两个宪法目标](core_00.000_preamble.md#two-constitutional-aims): 本文件服务的两项目标：
     - [繁荣](core_00.000_preamble.md#flourishing): 错误或误用的地位记录可以纠正；
     - [连续性](core_00.000_preamble.md#continuity): 无需重做采纳过渡即可保持其诚实性；

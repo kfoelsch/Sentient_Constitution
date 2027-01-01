@@ -20,7 +20,7 @@
 **উদাহরণমূলক বিষয়।** এই পরিবারে চ্যালেঞ্জ অন্তর্ভুক্ত:
 - প্রাতিষ্ঠানিক ম্যান্ডেট, অনুমোদিত ক্রিয়া, বা দায়িত্বপ্রাপ্ত কাজ;
 - গৃহীত নথি অনুযায়ী তত্ত্বাবধানে থাকা পরিসরের সীমানা ও শ্রেণিবিন্যাস
-- [প্রাতিষ্ঠানিক সনদ](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)-এর পরিসর, প্রাতিষ্ঠানিক সনদ সংশোধনের কর্তৃত্ব, সনদের সঙ্গে আচরণের অমিল বা সনদের পরিসরের বাইরে কাজ
+- [প্রাতিষ্ঠানিক সনদ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)-এর পরিসর, প্রাতিষ্ঠানিক সনদ সংশোধনের কর্তৃত্ব, সনদের সঙ্গে আচরণের অমিল বা সনদের পরিসরের বাইরে কাজ
 - **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*প্রাতিষ্ঠানিক নকশা, ক্ষমতার পৃথকীকরণ ও কর্তৃত্বের হেফাজত*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*শ্রেণিবিন্যাস-সংযুক্ত প্রাতিষ্ঠানিক বাধ্যবাধকতা*) ও সংশ্লিষ্ট স্তর অনুযায়ী প্রাতিষ্ঠানিক দায়িত্ব পালন ও কার্যসম্পাদন
 - ভাগ করা এখতিয়ার-পেরিয়ে বা প্রতিষ্ঠান-পেরিয়ে মানের স্থানীয় বলবৎ;
 - এক গ্রহণকারী অন্য গ্রহণকারীকে যে স্তরের আস্থা দেন, তাতে প্রথম গ্রহণকারীর কর্তৃত্বাধীন সংবেদনশীল সত্তার আপত্তি, অন্য গ্রহণকারীর আপত্তি নয় ([ত্রয়োদশ অধ্যায় §3.4 গ্রহণকারী ও আস্থার স্তরজুড়ে দ্বাররক্ষী পরীক্ষা](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));

@@ -29,9 +29,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [感覚能力による排除の禁止](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [感覚能力による排除の禁止](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -45,7 +45,7 @@
 
 **待機の対象:**
 
-- **新規かつ実質的:**権限は他者に及び、分野別実質性に照らして実質的で、機関憲章と現行の機関認証記録の対象外である。機関は憲章の改正でこれを引き受けるが、公表だけでは行使できない。[9-E §3.1](subcore_09.050_new_material_authority_system_reopening.md#31-what-counts-as-new-material-authority) が定義する。 [分野別実質性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) · [機関憲章](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)
+- **新規かつ実質的:**権限は他者に及び、分野別実質性に照らして実質的で、機関憲章と現行の機関認証記録の対象外である。機関は憲章の改正でこれを引き受けるが、公表だけでは行使できない。[9-E §3.1](subcore_09.050_new_material_authority_system_reopening.md#31-what-counts-as-new-material-authority) が定義する。 [分野別実質性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) · [機関憲章](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)
 - **全クラスが待つ:**免除されるクラスはなく、緊急事態も切迫性も待機を解除しない。
 - **待つのは当該権限だけ:**機関は設立、憲章公表、既存活動を続けられる。待機は運営当事者の設立、運営、加入、就労、サービス受領や、別の運営当事者の設立を妨げない。
 
@@ -53,12 +53,12 @@
 
 - **承認を推定:**フォーラムが機関認証記録上、認証条件では抑えられない六つの障害の一つを示した場合だけ承認されない。[9-E §3.3](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority) に従い、規模、年齢、富、以前の記録の欠如、競争、既存者の保護は障害にならない。
 - **リスクへの準備:**機関のクラスと想定される危害に応じ、信頼できるリスク評価、計画、停止または移管の方法と実行能力を要する。[9-E §3.4](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority) に従う。
-- **沈黙と重大なリスク:**期限後もフォーラムが沈黙すれば、その遅延はフォーラムの欠陥であり、申請は直ちに同じ系列の別フォーラムへ送られる。そこも期限を過ぎれば権限は暫定承認され、申請は再度上位へ送られる。第二章 §15.7 に従う。沈黙は非標準的リスク計画を承認せず、不可逆または破局的危害の信頼できるリスクがある権限も承認しない。系列内の別フォーラムが A 段階の期限内に決める。 [15.7](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) · [不可逆的危害](definitions/harm_and_proportionality.md#defa16-irreversible-harm)
+- **沈黙と重大なリスク:**期限後もフォーラムが沈黙すれば、その遅延はフォーラムの欠陥であり、申請は直ちに同じ系列の別フォーラムへ送られる。そこも期限を過ぎれば権限は暫定承認され、申請は再度上位へ送られる。第二章 §15.7 に従う。沈黙は非標準的リスク計画を承認せず、不可逆または破局的危害の信頼できるリスクがある権限も承認しない。系列内の別フォーラムが A 段階の期限内に決める。 [15.7](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) · [不可逆的危害](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)
 - **期限:**再認証は [条 XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) の期限に従い、手数料や待機を障壁にしてはならない。
 
 **保障:**
 
 - **立証責任:**待機を維持する側は権限が新規かつ実質的であることを示す。
-- **同条件で可能な限り軽く:**同クラスの全機関に同じ待機を適用する。費用と審査の深さは回避可能な負担と分類に応じた統治に従う。新規または小規模機関を排除したり既存者を保護したりしてはならない。 [回避可能な負担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) · [分類に応じた統治](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
+- **同条件で可能な限り軽く:**同クラスの全機関に同じ待機を適用する。費用と審査の深さは回避可能な負担と分類に応じた統治に従う。新規または小規模機関を排除したり既存者を保護したりしてはならない。 [回避可能な負担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) · [分類に応じた統治](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
 - **禁止範囲:**待機は他の仕事の賃金、権利の最低保障、生存に不可欠なアクセス、言論、防御、保護された通報を妨げてはならず、異議者、通報者、労働者の組織者に用いてはならない。
 - **保護:**これらは感知者を待機から守る。機関による新権限の早期行使の根拠にはならない。

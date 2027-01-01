@@ -59,7 +59,7 @@ See: [Article VIII-F](../../../core_04.010_rights_part_b.md#article-viii-f-devel
 - **Today:** A household reshuffle happens, and review is later if at all.
 - **With this Constitution:** Durable separation from a protected care relationship has to be needed, not bigger than the harm, fair, and reviewed on a clock.
 
-See: [Non-Separation](../../../z_subcore_definitions/development_family_care.md#defp-s44-non-separation); [Article VIII-A](../../../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships); [Article VIII-G](../../../core_04.010_rights_part_b.md#article-viii-g-non-separation).
+See: [Non-Separation](../../../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-s44-non-separation); [Article VIII-A](../../../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships); [Article VIII-G](../../../core_04.010_rights_part_b.md#article-viii-g-non-separation).
 
 ## What you might reasonably object to
 

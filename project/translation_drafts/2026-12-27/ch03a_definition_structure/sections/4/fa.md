@@ -20,7 +20,7 @@
     - [زیرمبنای 3-B، بخش 3 — یکپارچگی تعریف و محدودیت‌های گریز](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [زیرمبنای 3-C، بخش 3 — اجرای انحصاری و تخصیص بار](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [زیرمبنای 3-C، بخش 7 — معیار شواهد پایبندی](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- همراه با: [زیرمبنای 3-N — پیش‌بینی‌پذیری و به‌طور معقول پیش‌بینی‌پذیر](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — معنای عملی هر «به‌طور معقول پیش‌بینی‌پذیر» در زیرمبناهای 3-A تا 3-C.
+- همراه با: [زیرمبنای 3-N — پیش‌بینی‌پذیری و به‌طور معقول پیش‌بینی‌پذیر](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — معنای عملی هر «به‌طور معقول پیش‌بینی‌پذیر» در زیرمبناهای 3-A تا 3-C.
 
 </details>
 

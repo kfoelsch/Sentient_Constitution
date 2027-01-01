@@ -12,41 +12,41 @@
 - Источники ниже по иерархии: [Статья XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Поэтапное принятие и непрерывность Минимального уровня прав*); [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*Конституция и управление миграцией при переходе принятия*); [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Управление переходом принятия и развитие институтов*); [Глава пятнадцатая §5.6 Оспаривание записей о переходе принятия](../../../../core_15.000_forum.md#56-contests-of-adoption-transition-records) (15.000 §5.6) (*как Форум рассматривает оспаривание этой записи*).
 - Читать вместе с:
   - **Переход и передача:**
-    - [Переходом принятия](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition)
-    - [Хартией принятия](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter)
+    - [Переходом принятия](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition)
+    - [Хартией принятия](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)
   - **Контрольные этапы и запуск:**
-    - [Шлюзом перехода принятия](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)
-    - [Критериями шлюзов перехода принятия](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
-    - [Вводом в эксплуатацию](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live).
-- Разграничение: Запись о переходе принятия — не документ, которым орган принимает эту Конституцию, и не [Хартия принятия](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter), устанавливающая окончательные договоренности после завершения перехода.
+    - [Шлюзом перехода принятия](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate)
+    - [Критериями шлюзов перехода принятия](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
+    - [Вводом в эксплуатацию](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
+- Разграничение: Запись о переходе принятия — не документ, которым орган принимает эту Конституцию, и не [Хартия принятия](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter), устанавливающая окончательные договоренности после завершения перехода.
 
 </details>
 
 <br>
 
-*Проще говоря, **Запись о переходе к принятию** — опубликованный отчет принимающей стороны о ходе [Перехода к принятию](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition). У одного учреждения может быть много контрольных этапов при внедрении систем и процессов. Для каждого учреждения видны пройденные и оставшиеся этапы, а также ожидает ли шаг проверки или уже проверен и не соответствует требованиям.*
+*Проще говоря, **Запись о переходе к принятию** — опубликованный отчет принимающей стороны о ходе [Перехода к принятию](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition). У одного учреждения может быть много контрольных этапов при внедрении систем и процессов. Для каждого учреждения видны пройденные и оставшиеся этапы, а также ожидает ли шаг проверки или уже проверен и не соответствует требованиям.*
 
 *Запись также показывает поэтапный план, продвижение к каждому Порогу прав, ответственных, пределы временных полномочий и любые выходы при неудаче или пересмотры исходной базы. Некоторые записи отмечаются как временные до их определения Хартией принятия. При достижении устойчивого состояния Хартия принимает их на себя, а Запись закрывается и архивируется с полной историей.*
 
 - **Что это такое**
   - **Входит в сферу действия:**
-    - **Охватывает:** Опубликованный документ, в котором принимающая сторона ведет запись о [Переходе принятия](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition) со дня вступления в силу документа о принятии до начала устойчивой фазы. Он содержит:
-      - **План и прогресс:** поэтапный план и его [критерии этапов перехода к принятию](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria); для каждого учреждения пройденные и оставшиеся [этапы перехода к принятию](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), включая еще не проверенные; каждое решение, его результат и проверенные доказательства; реестр Порога прав с каждым исходным измерением, открытым разрывом и датированным путем.
+    - **Охватывает:** Опубликованный документ, в котором принимающая сторона ведет запись о [Переходе принятия](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) со дня вступления в силу документа о принятии до начала устойчивой фазы. Он содержит:
+      - **План и прогресс:** поэтапный план и его [критерии этапов перехода к принятию](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria); для каждого учреждения пройденные и оставшиеся [этапы перехода к принятию](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate), включая еще не проверенные; каждое решение, его результат и проверенные доказательства; реестр Порога прав с каждым исходным измерением, открытым разрывом и датированным путем.
       - **Ответственность и полномочия:** ответственные за переход и органы проверки; временные полномочия, их пределы и каждое переутверждение или пересмотр базы; использованные выходы при неудаче.
-      - **Временные записи:** до их определения [Хартией принятия](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter) как временные отмечаются [Назначение полномочий Форума](../../../../z_subcore_definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment), хранитель реестра правового статуса и контакт для [Проверка уполномоченного контролёра](../../../../z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check), а также каждый предоставленный [Уровень доверия](../../../../z_subcore_definitions/inter_adopter_relations.md#defc-s114-level-of-trust). На последнем этапе Хартия подтверждает или заменяет их, а Запись закрывается и архивируется.
+      - **Временные записи:** до их определения [Хартией принятия](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) как временные отмечаются [Назначение полномочий Форума](../../../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s111-forum-authority-assignment), хранитель реестра правового статуса и контакт для [Проверка уполномоченного контролёра](../../../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s112-gatekeeper-check), а также каждый предоставленный [Уровень доверия](../../../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s114-level-of-trust). На последнем этапе Хартия подтверждает или заменяет их, а Запись закрывается и архивируется.
 
     - **Правило:** Публиковать запись перехода принимающей стороны с даты вступления в силу ее документа о принятии.
     - **Не является оправданием:** Одна лишь Хартия принятия не заменяет Запись о переходе принятия.
   - **Не входит в сферу действия:**
     - документ, которым орган принимает эту Конституцию;
-    - [Хартия принятия](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter), начинающая действовать после окончания перехода;
-    - запись о [Вводе в эксплуатацию](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live) новой системы или существенного расширения; или
+    - [Хартия принятия](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter), начинающая действовать после окончания перехода;
+    - запись о [Вводе в эксплуатацию](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live) новой системы или существенного расширения; или
     - заявление о самостоятельном применении принципов попечительства, которое не является переходом на этап, доказательством прохождения шлюза или действительным принятием.
-  - **Зависит от:** [Перехода принятия](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+  - **Зависит от:** [Перехода принятия](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
   - Действующие правила плана, шлюзов, реестра и временных полномочий установлены [Статьей XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Управление переходом принятия, непрерывность и пересмотр базовых показателей*) и ее подстатьями. Этот пункт задает только значение для Главы третьей и не создает новой обязанности.
 <a id="adoption-transition-record-a"></a>
 - **Как измерять и оценивать**
-  - **Основная мера:** [Семейство показателей непрерывности](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Могут ли разумные существа и системы существовать длительно — экологически, надежно и при сбоях?*
+  - **Основная мера:** [Семейство показателей непрерывности](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Могут ли разумные существа и системы существовать длительно — экологически, надежно и при сбоях?*
 
     **Основная оценка:** Проверить:
     1. Запись опубликована и обновляется со дня вступления в силу документа о принятии.

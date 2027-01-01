@@ -39,7 +39,7 @@
 
 **共有資源システムの認証:**
 
-- 実質的な影響を持ち、他のシステムや感知者が依存する共有基盤や基礎的依存先を配分、経路指定、資金提供、または利用するシステムには、[システム整合認証](definitions/system_certification.md#defc-s81-system-alignment-certification)が[サブコア 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)に基づき適用される。
+- 実質的な影響を持ち、他のシステムや感知者が依存する共有基盤や基礎的依存先を配分、経路指定、資金提供、または利用するシステムには、[システム整合認証](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)が[サブコア 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)に基づき適用される。
   - **クラスが審査の深さを決める：**審査の深さは[サブコア 8-B — システムクラス](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)による。クラスは実際の機能、他者の依存度、失敗の危険によって決まり、運用者の呼び名によらない。
   - **高いクラスほど強い証拠：**クラスが高いほど、[サブコア 8-B — 公正な割合を還元する](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation)ことの強い証拠と、より頻繁な再確認が必要になる。
   - **成長時の再分類：**他のシステムの依存が深まれば、上位クラスに再分類し再認証しなければならない。

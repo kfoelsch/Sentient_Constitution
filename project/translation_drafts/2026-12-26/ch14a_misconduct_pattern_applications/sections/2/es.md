@@ -25,8 +25,8 @@ La captura, la manipulación de pruebas y el dominio de mercados o información 
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad): los componentes que abarca este archivo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): las formas repetidas de ataque reciben una respuesta consistente;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): quienes revisan reconocen el mismo patrón del mismo modo;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): las formas repetidas de ataque reciben una respuesta consistente;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): quienes revisan reconocen el mismo patrón del mismo modo;
   - [Dos Fines Constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este archivo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): se protege a los sintientes de tácticas que de otro modo se repetirían;
     - [Continuidad](core_00.000_preamble.md#continuity): reconocer patrones pronto evita que desgasten las protecciones;

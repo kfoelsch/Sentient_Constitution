@@ -15,8 +15,8 @@
 
 - دیباچہ:
   - [آئینی چار عناصر](core_00.000_preamble.md#constitutional-tetrad) — اس باب کے زیر بحث عناصر:
-    - [جوابدہی](definitions/apex_accountability_leg.md#accountability): آزاد ادارے کے اہلکار عہدے کے استعمال کے جواب دہ ہیں;
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): دباؤ سے آزاد ادارے طاقت والوں کی جانچ کر سکتے ہیں;
+    - [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability): آزاد ادارے کے اہلکار عہدے کے استعمال کے جواب دہ ہیں;
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): دباؤ سے آزاد ادارے طاقت والوں کی جانچ کر سکتے ہیں;
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims) — وہ دونوں مقاصد جن کی یہ باب خدمت کرتا ہے:
     - [شگفتگی](core_00.000_preamble.md#flourishing): حساس ہستیوں کو معتبر سچے نتائج اور مستحکم رقم ملتی ہے;
     - [تسلسل](core_00.000_preamble.md#continuity): اقتدار کی تبدیلی پر آزادی عوامی کام جاری رکھتی ہے;

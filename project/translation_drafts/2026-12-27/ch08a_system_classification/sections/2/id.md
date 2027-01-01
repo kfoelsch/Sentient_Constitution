@@ -26,8 +26,8 @@ Jika setiap sistem menanggung seluruh kewajiban, sistem kecil dan privat tidak d
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): kewajiban terberat berada di tempat kegagalan paling merugikan;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): kelas sistem menentukan seberapa ketat sistem ditinjau;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): kewajiban terberat berada di tempat kegagalan paling merugikan;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): kelas sistem menentukan seberapa ketat sistem ditinjau;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Kemakmuran](core_00.000_preamble.md#flourishing): sentien mendapat perlindungan terbesar ketika paling bergantung;
     - [Kesinambungan](core_00.000_preamble.md#continuity): sistem bersama yang kritis mendapat perhatian terkuat;

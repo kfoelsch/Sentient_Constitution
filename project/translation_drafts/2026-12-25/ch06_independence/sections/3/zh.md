@@ -78,10 +78,10 @@ flowchart TB
 
 每项实质性约束行为都有四个功能上彼此区分的席位。第三章规定其规范性含义；本节规定跨流程的席位配置和不相容规则：
 
-1. **[发起席位](definitions/governance_architecture.md#defa-s32-initiating-seat)**——请求、提议、操作、主张或以其他方式开始该行为。
-2. **[核验或授权席位](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)**——依据适用标准检查证据与权限，并核验、授权、拒绝或对该行为附加条件。
-3. **[记录席位](definitions/governance_architecture.md#defa-s37-record-seat)**——录入、管理版本、持有、保存并发布[行为记录](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)，记录核验或授权席位所作的决定。
-4. **[质疑席位](definitions/governance_architecture.md#defa-s31-contest-seat)**——接收并审查质疑，在获授权时下令纠正或限制，并转交超出其权限的问题。
+1. **[发起席位](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)**——请求、提议、操作、主张或以其他方式开始该行为。
+2. **[核验或授权席位](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)**——依据适用标准检查证据与权限，并核验、授权、拒绝或对该行为附加条件。
+3. **[记录席位](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)**——录入、管理版本、持有、保存并发布[行为记录](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record)，记录核验或授权席位所作的决定。
+4. **[质疑席位](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)**——接收并审查质疑，在获授权时下令纠正或限制，并转交超出其权限的问题。
 
 这些席位同样适用于人类与 AI 守护者。如果一个系统执行某项行为、签署认可，然后又用自己的日志作为证明，它就同时占据了发起、核验和记录席位。自动化流程并不会使检查变得独立。
 

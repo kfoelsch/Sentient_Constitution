@@ -19,7 +19,7 @@
 
 *Em termos simples, como contestar um Registro de Posição, o que alegar, o que o foro pode fazer e para onde vai cada tipo de contestação.*
 
-Contestação de Registro de Posição é um [Caso em revisão](definitions/forums_and_routing.md#defa215-review-case). O registro pode ser contestado antes ou depois de qualquer protocolo, assim:
+Contestação de Registro de Posição é um [Caso em revisão](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). O registro pode ser contestado antes ou depois de qualquer protocolo, assim:
 
 - **Apresentação da contestação:**
   - Contestação levantada no Registro de Posição antes de qualquer protocolo, ao custodiante, autoridade de abertura ou qualquer escritório da instituição, é registrada nele, marcada *sob contestação* e encaminhada pelo custodiante conforme [Subnúcleo 10-B §8.3 Contestação recebida do Registro de Posição](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record). Os prazos por nível do **Capítulo Dezesseis §5** (*Resolução oportuna, níveis de materialidade e disciplina contra atrasos*) contam do recebimento, e o **registro de caso de foro** abre quando a contestação chega ao foro.

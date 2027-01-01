@@ -42,4 +42,4 @@
     - ele geçirme veya
     - usul bozulması.
 
-**Anayasal müzakerede gençlik koltuğu:** Anayasa değişikliğini veya [Kurucu Anayasal Seçimi](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) görüşmek üzere kurayla seçilen organ en az bir [Gençlik koltuğu](definitions/development_family_care.md#defp34-youth-seat) tutar, çünkü anayasal değişiklik gençleri en uzun süre bağlar. Koltuk, kuranın geri kalanıyla aynı yayımlanmış kurallar altında uygun duyarlı varlıklar arasından ayrı kurayla doldurulur.
+**Anayasal müzakerede gençlik koltuğu:** Anayasa değişikliğini veya [Kurucu Anayasal Seçimi](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) görüşmek üzere kurayla seçilen organ en az bir [Gençlik koltuğu](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat) tutar, çünkü anayasal değişiklik gençleri en uzun süre bağlar. Koltuk, kuranın geri kalanıyla aynı yayımlanmış kurallar altında uygun duyarlı varlıklar arasından ayrı kurayla doldurulur.

@@ -15,14 +15,14 @@
 - Bối cảnh liêm chính và quản trị: [Chương Mười lăm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) để định tuyến họ Liêm chính khi xác định cuối cùng của Chương Mười Bốn là vấn đề chính; [Chương Mười chín](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) khi thẩm quyền, lựa chọn hoặc tính chính đáng quản lý bị bóp méo trọng yếu.
 - Đọc cùng:
   - **Trách nhiệm giải trình và kiểm toán:**
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability),
-    - [Khả năng Kiểm toán](definitions/transparency_and_audit.md#defo11-auditability), kiểm soát xung đột,
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [Khả năng Kiểm toán](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), kiểm soát xung đột,
   - **Khuyến khích và giám sát:**
-    - [Điều chỉnh Khuyến khích](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight-constitutional),
+    - [Điều chỉnh Khuyến khích](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional),
   - **Công bằng và thao túng:**
-    - [Công bằng Thủ tục](definitions/community_and_fairness.md#defp-s31-procedural-fairness), và
-    - [Thao túng Hệ thống](definitions/capture_and_resistance.md#defc-s102-system-capture).
+    - [Công bằng Thủ tục](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), và
+    - [Thao túng Hệ thống](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 - Bối cảnh triển khai: kiểm soát khả năng kiểm toán chống tham nhũng và ảnh hưởng không chính đáng đã thông qua theo [CJS-3.110 §6 — bảo đảm liêm chính và hoạt động phục hồi](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) và kiểm soát quản trị khuyến khích, quản lý tài trợ theo **[CS-19.305 — Quản lý hệ thống trọng yếu](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** và **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Phân bổ nguồn lực và Quản lý Tài trợ*) khi liên quan trọng yếu.
 
 </details>
@@ -30,12 +30,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa (O · M · A · C)</span></strong></summary>
 
-- [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Khả năng Kiểm toán](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Điều chỉnh Khuyến khích](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [Giám sát](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [Công bằng Thủ tục](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Thao túng Hệ thống](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Khả năng Kiểm toán](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Điều chỉnh Khuyến khích](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [Công bằng Thủ tục](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Thao túng Hệ thống](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

@@ -15,8 +15,8 @@
 - 전문:
   - [두 가지 근본 질문](core_00.000_preamble.md#two-fundamental-questions): 타인에 대한 위험을 드러내거나 줄여도 보상받지 못하고 타인이 수락하지 않은 위험에 노출시키는 일이 이익을 주면 시스템은 실패한다;
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad):
-    - [감독](definitions/apex_oversight_leg.md#oversight): 피해는 이를 일으키는 기관 밖에서 집계된다;
-    - [참여](definitions/apex_participation_leg.md#participation): 모든 감각 주체는 위험을 신고하고 수치가 보여주는 것을 볼 수 있다;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 피해는 이를 일으키는 기관 밖에서 집계된다;
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 모든 감각 주체는 위험을 신고하고 수치가 보여주는 것을 볼 수 있다;
   - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims): 피해를 예방할 수 있을 때 발견하므로 [지속성](core_00.000_preamble.md#continuity), 주장된 위험으로 누군가를 제한하기 전에 실제 발생과 대조하므로 [번영](core_00.000_preamble.md#flourishing);
 - 제이장(*가치와 원칙*) 원칙:
   - [§4.1 위험에 대응하기](core_02.000_values_principles.md#41-engaging-risk);

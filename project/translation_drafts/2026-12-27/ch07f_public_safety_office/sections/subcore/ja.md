@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">文書群での位置（非運用）：ファイル構造と読解規則</span></strong></summary>
 
-> このファイルは**Sentient Constitutionの一部**である。[サブコア](definitions/corpus_and_authority.md#subcore)ファイルとして[第七章 独立機関](core_07.000_independent_bodies.md#chapter-seven-independent-bodies)に付属し、同章と同じ効力を持ち、コアおよびサブコアの残りと一体のテキストとして読まれる場合にのみ拘束力を持つ。これは**サブコア7-F**である。2026-12-05に追加された。
+> このファイルは**Sentient Constitutionの一部**である。[サブコア](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)ファイルとして[第七章 独立機関](core_07.000_independent_bodies.md#chapter-seven-independent-bodies)に付属し、同章と同じ効力を持ち、コアおよびサブコアの残りと一体のテキストとして読まれる場合にのみ拘束力を持つ。これは**サブコア7-F**である。2026-12-05に追加された。
 >
 > **上流：** [第七章 §7.3 各局](core_07.000_independent_bodies.md#73-the-offices)（7.000 §7.3）（*公共安全局*）；[第二章 §4.1 リスクへの関与](core_02.000_values_principles.md#41-engaging-risk)（2.000 §4.1）。
 > **併読：** [サブコア7-E 公共リスク局](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)、[サブコア7-D 公共情報局](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)、[サブコア11-A — §4.5 実務免許と実務許可](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)。

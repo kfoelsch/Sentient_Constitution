@@ -26,8 +26,8 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्क](core_00.000_preamble.md#constitutional-tetrad): या फाइलने सांभाळलेले आधार:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): स्थान निश्चित तथ्यांवर आधारते, म्हणून श्रेय व दोष योग्य पक्षाला मिळतात;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): कोणी अवलंबण्यापूर्वी तथ्ये सत्यापित करून लिहिली जातात;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): स्थान निश्चित तथ्यांवर आधारते, म्हणून श्रेय व दोष योग्य पक्षाला मिळतात;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): कोणी अवलंबण्यापूर्वी तथ्ये सत्यापित करून लिहिली जातात;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांना सेवा देते:
     - [समृद्धी](core_00.000_preamble.md#flourishing): कोणत्याही संवेदनक्षम व्यक्तीचा निर्णय अफवा किंवा लोकप्रियतेवर होत नाही;
     - [सातत्य](core_00.000_preamble.md#continuity): विश्वसनीय नोंदी स्थान प्रणालीला काळानुसार विश्वासार्ह ठेवतात;

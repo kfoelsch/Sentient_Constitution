@@ -14,7 +14,7 @@
 
 - 긴급 사안 접수,
 - 긴급 임시 구제 권한,
- - 권리 최저선, [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation) 및 안전상 중대한 사안을 식별할 충분한 분류,
- - [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation)에 따른 기록 보존 및 보관 연계,
+ - 권리 최저선, [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) 및 안전상 중대한 사안을 식별할 충분한 분류,
+ - [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)에 따른 기록 보존 및 보관 연계,
  - 긴급 명령을 다툴 방법,
  - 가능해지면 통상 포럼 검토를 복원할 경로.

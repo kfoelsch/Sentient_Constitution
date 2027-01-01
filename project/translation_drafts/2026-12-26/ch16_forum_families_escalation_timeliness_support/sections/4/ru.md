@@ -23,7 +23,7 @@
 - В §4: [Способы передачи дела между форумами](#ways-a-matter-moves-between-forums) (*пять перемещений между форумами*); [Временная защита](#interim-protection) (*сохранение положения до решения по существу и координация конфликтов временных распоряжений форумов*); [Временное ограничение пути названного чувствующего существа](#interim-hold-on-a-named-sentients-pathway) (*конкретные проверенные факты, узкая сфера, ограниченный срок, отсутствие влияния на статус*).
 - Читать вместе с:
   - [Статья V-E: Пол разбирательства статуса сентентности](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [Глава третья — Рассмотрение статуса чувствующего существа](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [Глава третья — Рассмотрение статуса чувствующего существа](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [Статья XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*вопросы для решения — решения о согласовании и общая доктрина*); и
   - От [Статья XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Цель и сфера правосудия*) до [Статья XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*гарантии пересмотра при обозначениях главы четырнадцатой (квалификация антиконституционного проступка)*).
 </details>

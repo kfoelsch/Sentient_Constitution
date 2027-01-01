@@ -41,4 +41,4 @@
     - الاستحواذ؛ أو
     - تشويه الإجراءات.
 
-**مقعد الشباب في المداولة الدستورية:** تحتفظ الهيئة المسحوب أعضاؤها بالقرعة للمداولة في تعديل مقترح للدستور أو في [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) بمقعد [Youth Seat](definitions/development_family_care.md#defp34-youth-seat) واحد على الأقل، لأن التغيير الدستوري يلزم الشباب أطول مدة. ويملأ المقعد بسحب مستقل من المؤهلين له وفق القواعد المنشورة نفسها لبقية السحب.
+**مقعد الشباب في المداولة الدستورية:** تحتفظ الهيئة المسحوب أعضاؤها بالقرعة للمداولة في تعديل مقترح للدستور أو في [Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) بمقعد [Youth Seat](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat) واحد على الأقل، لأن التغيير الدستوري يلزم الشباب أطول مدة. ويملأ المقعد بسحب مستقل من المؤهلين له وفق القواعد المنشورة نفسها لبقية السحب.

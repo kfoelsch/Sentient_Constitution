@@ -19,9 +19,9 @@ Secara sederhana, makhluk yang merusak, mengambil alih, atau mempermainkan salur
   - suara berbobot kepentingan;
   - partisipasi pilihan pemangku kepentingan mengikat;
   - wewenang mewakili pemangku kepentingan; dan
-  - jalur partisipasi pemangku kepentingan sebanding dalam sistem, lembaga, atau ranah keputusan terbatas terdampak menurut [Bobot Pemangku Kepentingan](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) dan [Pilihan Pemangku Kepentingan yang Mengikat](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+  - jalur partisipasi pemangku kepentingan sebanding dalam sistem, lembaga, atau ranah keputusan terbatas terdampak menurut [Bobot Pemangku Kepentingan](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) dan [Pilihan Pemangku Kepentingan yang Mengikat](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 - **Tidak dengan sendirinya membatasi:**
-  - status [Pemangku Kepentingan](definitions/collective_choice_and_association.md#defp-s61-stakeholder) atau pengakuan bahwa makhluk terdampak secara material;
+  - status [Pemangku Kepentingan](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) atau pengakuan bahwa makhluk terdampak secara material;
   - jalur **pemungutan suara tata kelola**, **Pilihan Konstitusional Dasar**, atau pilihan kolektif mengikat sebanding bermekanisme legitimasi menurut [Bab Sembilan belas §6.1 Hak dan Kelayakan](core_18.000_governance.md#61-entitlement-and-eligibility);
   - batas minimum Hak, akses penting bagi kelangsungan hidup, atau jalur audit, gugatan, dan pemulihan yang diwajibkan konstitusi.
 

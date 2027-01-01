@@ -12,7 +12,7 @@
 
 > Tệp này thuộc Hiến pháp của các hữu thể có cảm nhận và chỉ có tính ràng buộc khi đọc cùng phần lõi còn lại như một văn bản. Chương Sáu đặt yêu cầu xuyên quy trình về độc lập chức năng và phân tách nhiệm vụ. Nó theo sau Chương Năm về Điều lệ mang bản đồ vị trí đã công bố và đi trước các quy trình hiến pháp bắt đầu bằng chứng nhận phù hợp hệ thống. [Hiến chương Hệ thống hoặc Hiến chương Thể chế](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [S8-B — chứng nhận sự phù hợp của hệ thống](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 >
-> - Trách nhiệm hiến pháp gồm phân tách nhiệm vụ của hành vi ràng buộc trọng yếu bằng các vị trí riêng, nội dung tối thiểu của hồ sơ hành vi, độc lập với chủ thể và tuyến kiểm soát trọng yếu của họ, bố trí công khai, định tuyến xung đột, khuyết vị, thay thế và sai vị trí, cùng đặt theo tỷ lệ, bàn giao có thể quy trách nhiệm và điều kiện độc lập tối thiểu của quy trình sau. Yêu cầu chuẩn cho Cơ quan độc lập được nêu tên chuyển sang Chương Bảy ngày 2026-11-20. [Hồ sơ Hành vi Ràng buộc Trọng yếu](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [Tuyến Kiểm soát Trọng yếu](definitions/governance_architecture.md#defa-s48-material-control-line)
+> - Trách nhiệm hiến pháp gồm phân tách nhiệm vụ của hành vi ràng buộc trọng yếu bằng các vị trí riêng, nội dung tối thiểu của hồ sơ hành vi, độc lập với chủ thể và tuyến kiểm soát trọng yếu của họ, bố trí công khai, định tuyến xung đột, khuyết vị, thay thế và sai vị trí, cùng đặt theo tỷ lệ, bàn giao có thể quy trách nhiệm và điều kiện độc lập tối thiểu của quy trình sau. Yêu cầu chuẩn cho Cơ quan độc lập được nêu tên chuyển sang Chương Bảy ngày 2026-11-20. [Hồ sơ Hành vi Ràng buộc Trọng yếu](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [Tuyến Kiểm soát Trọng yếu](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 > - Nguồn nguyên tắc yêu cầu giữ độc lập chức năng và dẫn đến cấu trúc vị trí ở đây. [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - Nó xác định bố trí vị trí thể chế trên Bản đồ vai trò Điều lệ, mức nhân sự tối thiểu, chín loại vị trí, thành phần cơ quan được ủy quyền và phân tách điều tra. [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - Văn bản triển khai bố trí và vận hành các vị trí. Có thể nghiêm ngặt hơn và thêm loại thẩm quyền đặc biệt có giới hạn, không được thu hẹp chương này. [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
@@ -48,11 +48,11 @@
   - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - Đọc cùng:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
-  - [Hành động Có thể Quy trách nhiệm](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [Tính Toàn vẹn của Quy trách nhiệm](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [Khả năng Kiểm toán](definitions/transparency_and_audit.md#defo11-auditability);
-  - [Khả năng Khiếu nại](definitions/accountability_and_redress.md#defa-s17-contestability);
-  - [Tính Tương xứng](definitions/harm_and_proportionality.md#defa-i7-proportionality);
+  - [Hành động Có thể Quy trách nhiệm](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [Tính Toàn vẹn của Quy trách nhiệm](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [Khả năng Kiểm toán](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability);
+  - [Khả năng Khiếu nại](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
+  - [Tính Tương xứng](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality);
 </details>
 
 <br>

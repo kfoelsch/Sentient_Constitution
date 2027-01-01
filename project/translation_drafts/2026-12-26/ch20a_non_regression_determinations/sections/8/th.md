@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ร่องรอย</span></strong></summary>
 
-- ต้นทาง: [ลำดับอำนาจและชั้นภายใน](definitions/corpus_and_authority.md#owner-non-relocation).
+- ต้นทาง: [ลำดับอำนาจและชั้นภายใน](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 - อ่านร่วมกับ: [บทที่ 1 — ทะเบียนเจ้าของอำนาจตามรัฐธรรมนูญ](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 </details>
@@ -19,7 +19,7 @@
 
 *บทที่ 20 ไม่จัดประเภทความผิด ให้คะแนนสถานะ หรือกำหนดโทษ การวัดสถานะเชิงตัวเลขอยู่ในมาตรา LEQU เชิงสัดส่วนรวมของแกนย่อย 10-D §8 และบทที่ 14 เพิ่มเพียงการระบุความประพฤติมิชอบต้านรัฐธรรมนูญที่ตรงกันในช่องแกนละเมิด 7–9 ที่เข้าเกณฑ์*
 
-ตาม [ลำดับอำนาจและชั้นภายใน](definitions/corpus_and_authority.md#owner-non-relocation) บทที่ 20 และไฟล์นี้ห้ามรับมา กล่าวซ้ำ หรือย้ายหน้าที่ของชั้นเจ้าของรัฐธรรมนูญอื่น รวมถึง:
+ตาม [ลำดับอำนาจและชั้นภายใน](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) บทที่ 20 และไฟล์นี้ห้ามรับมา กล่าวซ้ำ หรือย้ายหน้าที่ของชั้นเจ้าของรัฐธรรมนูญอื่น รวมถึง:
 
 - **การจัดประเภทและโทษ:**
   - **การจัดประเภทความผิดสุดท้าย:**
@@ -41,7 +41,7 @@
   - คำแนะนำผู้อ่านที่ยกให้มีผลบังคับ หรือ
   - การอนุมานจากถ้อยคำกระตุ้นการทบทวน
 
-ส่วนเพิ่มเติมที่เกี่ยวกับความผิด โทษ หรือการจัดประเภทต้องมีตัวชี้ห้ามย้ายไปยังเจ้าของหลักใน [บทที่ 1 — ทะเบียนเจ้าของอำนาจตามรัฐธรรมนูญ](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) อย่างชัดเจน อ่านกับ [ลำดับอำนาจและชั้นภายใน](definitions/corpus_and_authority.md#owner-non-relocation)
+ส่วนเพิ่มเติมที่เกี่ยวกับความผิด โทษ หรือการจัดประเภทต้องมีตัวชี้ห้ามย้ายไปยังเจ้าของหลักใน [บทที่ 1 — ทะเบียนเจ้าของอำนาจตามรัฐธรรมนูญ](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) อย่างชัดเจน อ่านกับ [ลำดับอำนาจและชั้นภายใน](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation)
 
 <details>
 <summary><strong><span style="color: #2563eb;">คำแนะนำผู้อ่าน (ไม่มีผลบังคับ): ดัชนีส่งต่อชั้นบทที่ 20</span></strong></summary>

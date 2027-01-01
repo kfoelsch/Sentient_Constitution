@@ -41,6 +41,6 @@
     - การครอบงำ หรือ
     - การบิดเบือนกระบวนการ
 
-**ที่นั่งเยาวชนในการพิจารณารัฐธรรมนูญ:** องค์กรที่จับสลากเพื่อพิจารณาข้อเสนอแก้รัฐธรรมนูญนี้หรือ [การเลือกรัฐธรรมนูญพื้นฐาน](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) ต้องมี [ที่นั่งเยาวชน](definitions/development_family_care.md#defp34-youth-seat) อย่างน้อยหนึ่ง เพราะการเปลี่ยนรัฐธรรมนูญผูกพันคนหนุ่มสาวนานที่สุด จับแยกจากผู้มีความรู้สึกที่มีสิทธิด้วยกฎเผยแพร่เดียวกับส่วนอื่น
+**ที่นั่งเยาวชนในการพิจารณารัฐธรรมนูญ:** องค์กรที่จับสลากเพื่อพิจารณาข้อเสนอแก้รัฐธรรมนูญนี้หรือ [การเลือกรัฐธรรมนูญพื้นฐาน](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) ต้องมี [ที่นั่งเยาวชน](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat) อย่างน้อยหนึ่ง เพราะการเปลี่ยนรัฐธรรมนูญผูกพันคนหนุ่มสาวนานที่สุด จับแยกจากผู้มีความรู้สึกที่มีสิทธิด้วยกฎเผยแพร่เดียวกับส่วนอื่น
 
 <a id="5-operational-safeguards"></a>

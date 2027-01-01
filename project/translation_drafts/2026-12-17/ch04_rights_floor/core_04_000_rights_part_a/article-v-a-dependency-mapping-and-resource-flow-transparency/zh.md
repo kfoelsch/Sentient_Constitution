@@ -17,7 +17,7 @@
   - [第二章 §17 受托管理纪律下的治理](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17).
 - 参见： 连续性测量系列（*作为宪法测量的依赖关系与资源流*）；[宪法四元结构](core_00.000_preamble.md#constitutional-tetrad) — 通过透明的依赖关系图和可审计的资源流记录实现**监督**，根据**第XVIII-A条**（*可审计性与可观察证据*）参与可质疑的审查；[两项宪法目标](core_00.000_preamble.md#two-constitutional-aims) — **繁荣**（成本与收益分配可见）和**连续性**（变化系统中依赖关系的持久可见性）。
 - 下游:
-  - [系统对齐认证](definitions/system_certification.md#defc-s81-system-alignment-certification) · [子核心 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) 当系统从共享基础设施或基础依赖关系中进行分配、路由、资助或提取时;
+  - [系统对齐认证](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [子核心 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) 当系统从共享基础设施或基础依赖关系中进行分配、路由、资助或提取时;
   - **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*资源分配与资助的受托管理*),
   - **[CS-4.325](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience)** (*适应性可持续性与生态系统韧性*).
 </details>
@@ -25,10 +25,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 (O · M · A · C)</span></strong></summary>
 
-- [依赖](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [透明度](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [系统边界完整性](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [O](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [M](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [A](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [C](definitions/systems_institutions_charters.md#system-boundary-integrity-c)
-- [系统认证记录](definitions/system_certification.md#defc-s82-system-certification-record) · [O](definitions/system_certification.md#defc-s82-system-certification-record) · [M](definitions/system_certification.md#system-certification-record-constitutional-a) · [A](definitions/system_certification.md#system-certification-record-constitutional-a) · [C](definitions/system_certification.md#system-certification-record-constitutional-c)
+- [依赖](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [透明度](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [系统边界完整性](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-boundary-integrity-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-boundary-integrity-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-boundary-integrity-c)
+- [系统认证记录](definitions/subcore_03.continuity_system_certification.md#defc-s82-system-certification-record) · [O](definitions/subcore_03.continuity_system_certification.md#defc-s82-system-certification-record) · [M](definitions/subcore_03.continuity_system_certification.md#system-certification-record-constitutional-a) · [A](definitions/subcore_03.continuity_system_certification.md#system-certification-record-constitutional-a) · [C](definitions/subcore_03.continuity_system_certification.md#system-certification-record-constitutional-c)
 
 </details>
 
@@ -43,7 +43,7 @@
 
 *系统必须如实、及时地记录自身依赖什么、谁依赖自身、资源、商品、服务、劳动、信息和资金如何流动，以及哪些关系是单向或隐蔽的。系统对齐认证会核验这幅图景，使资助者、审计人员和受影响方能够看清谁承担成本、谁获得利益。*
 
-本条规定依赖关系制图和资源流透明度的底线。该底线在[子核心 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)下的[系统对齐认证](definitions/system_certification.md#defc-s81-system-alignment-certification)中核验。
+本条规定依赖关系制图和资源流透明度的底线。该底线在[子核心 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)下的[系统对齐认证](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)中核验。
 
 - **必须绘制的内容：** 系统必须保留有文件记录且可审计的地图和记录，涵盖：重要的上游与下游依赖；资源流；以及在实质相关时不透明或不对称的关系。
 - **地图要求：** 地图和流量记录必须完整（覆盖上述三项）；保持最新（根据系统变化速度和关键性，包括已分配的系统类别，及时更新，并反映当前运行状态而非上次认证时状态）；依据**第XVIII-A条**（*可审计性与可观察证据*）可供审计；并以地图及记录的流量实际显示的证据为依据，而非运营者的主张、标签或一次性转移。

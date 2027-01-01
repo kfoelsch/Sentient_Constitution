@@ -25,9 +25,9 @@ Hiến pháp này cho nhiều thể chế thời hạn hành động và nói r�
 
 - Lời mở đầu:
   - [Bốn Trụ cột Hiến pháp](core_00.000_preamble.md#constitutional-tetrad):
-    - [Tính Kịp thời](definitions/apex_timeliness_leg.md#timeliness): chức năng tiếp tục khi cơ quan phụ trách không thể thực hiện;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): thể chế phụ trách công việc trả tiền và chịu trách nhiệm bàn giao;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): không bên nào chọn nơi nhận, và nơi nhận không nhận chỉ đạo;
+    - [Tính Kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): chức năng tiếp tục khi cơ quan phụ trách không thể thực hiện;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): thể chế phụ trách công việc trả tiền và chịu trách nhiệm bàn giao;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): không bên nào chọn nơi nhận, và nơi nhận không nhận chỉ đạo;
   - [Hai Mục tiêu Hiến pháp](core_00.000_preamble.md#two-constitutional-aims): [Tính Liên tục](core_00.000_preamble.md#continuity), vì chức năng công tồn tại khi cơ quan phụ trách thất bại;
 - Các nguyên tắc Chương Hai:
   - [§15.7 Chuyển cấp khi Lỡ Thời hạn](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);

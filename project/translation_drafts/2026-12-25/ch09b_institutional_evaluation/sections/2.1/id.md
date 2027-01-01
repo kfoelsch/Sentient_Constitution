@@ -9,7 +9,7 @@
 
 #### 2.1 Siapa yang Disertifikasi
 
-Institusi Kelas L atau lebih tinggi tercakup dalam berkas ini, dengan kelas yang ditentukan menurut [§3.1 Kelas Institusi](#31-institution-class). Ini mencakup Institusi yang sama sekali tidak menjalankan Sistem. Institusi itu tidak memiliki Catatan Sertifikasi Sistem untuk dikutip, dan kelasnya berasal dari dampaknya sendiri. **Portofolio** Institusi adalah himpunan Sistem yang dioperasikan, diampu, atau dikendalikannya secara material ([Portofolio](definitions/efficiency_capacity_dependency.md#defc-i33-portfolio)).
+Institusi Kelas L atau lebih tinggi tercakup dalam berkas ini, dengan kelas yang ditentukan menurut [§3.1 Kelas Institusi](#31-institution-class). Ini mencakup Institusi yang sama sekali tidak menjalankan Sistem. Institusi itu tidak memiliki Catatan Sertifikasi Sistem untuk dikutip, dan kelasnya berasal dari dampaknya sendiri. **Portofolio** Institusi adalah himpunan Sistem yang dioperasikan, diampu, atau dikendalikannya secara material ([Portofolio](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i33-portfolio)).
 
 - **Menurut kelas:**
   - **Kelas A, B, C, dan L:** proses berlaku dan disesuaikan menurut kelas berdasarkan [§3.2 Penyesuaian menurut Kelas](#32-scaling-by-class).

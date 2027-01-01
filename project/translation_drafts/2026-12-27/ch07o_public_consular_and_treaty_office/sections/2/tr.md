@@ -25,7 +25,7 @@ Dış politika, müzakere edebilen ve ulusal meclise hesap veren sorumlu bir yü
 **Dayanaklar:**
 
 - Başlangıç:
-  - [Anayasal dörtlü](core_00.000_preamble.md#constitutional-tetrad): [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability) ve [Gözetim](definitions/apex_oversight_leg.md#oversight), çünkü bağlayıcı dış taahhütler açık ve denetlenebilir kalır;
+  - [Anayasal dörtlü](core_00.000_preamble.md#constitutional-tetrad): [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability) ve [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight), çünkü bağlayıcı dış taahhütler açık ve denetlenebilir kalır;
   - [İki anayasal amaç](core_00.000_preamble.md#two-constitutional-aims): [Serpilme](core_00.000_preamble.md#flourishing) ve [Süreklilik](core_00.000_preamble.md#continuity), çünkü duyarlı varlıklar sınırlar ve hükümet değişiklikleri boyunca koruma ve hareket haklarını korur;
 - İkinci Bölüm İlkeleri:
   - [Görevlerin ayrılması](core_02.050_governance_incentive_application.md#173-separation-of-duties);

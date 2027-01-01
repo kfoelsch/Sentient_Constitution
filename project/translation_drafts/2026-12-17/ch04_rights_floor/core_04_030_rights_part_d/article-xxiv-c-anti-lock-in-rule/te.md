@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [వ్యవస్థాగత నిష్క్రమణ-బంధం](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [ఆధారపడటం](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [అర్థవంతమైన కార్యసామర్థ్యం](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [వ్యవస్థాగత నిష్క్రమణ-బంధం](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-c)
+- [ఆధారపడటం](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [అర్థవంతమైన కార్యసామర్థ్యం](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -37,4 +37,4 @@
 - ఆచరణాత్మక మార్పిడికి గణనీయంగా అవసరమైన సమాచారాన్ని నిలిపివేయడం;
 - ఓపెన్ ప్రత్యామ్నాయం అవసరాలను తీరుస్తూ, ఇతరులు వ్యవస్థపై ఆధారపడినప్పుడు, మరియు **ఆర్టికల్ XXIV-D** (*ఓపెన్ ఫార్మాట్లు మరియు ప్రమాణాలు*) కింద సమర్థన లేనప్పుడు, మూసివేసిన ఫార్మాట్లు, ఇంటర్‌ఫేస్‌లు లేదా ప్రోటోకాల్స్‌పై ఆధారపడటం.
 
-ఈ నియమం అనుపాతమైన లావాదేవీ ఖర్చుల పరిధిని దాటి కూడా వర్తిస్తుంది; [వ్యవస్థాగత నిష్క్రమణ-బంధం](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) (**అధ్యాయం మూడు**) ఉన్నచోట కూడా వర్తిస్తుంది.
+ఈ నియమం అనుపాతమైన లావాదేవీ ఖర్చుల పరిధిని దాటి కూడా వర్తిస్తుంది; [వ్యవస్థాగత నిష్క్రమణ-బంధం](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) (**అధ్యాయం మూడు**) ఉన్నచోట కూడా వర్తిస్తుంది.

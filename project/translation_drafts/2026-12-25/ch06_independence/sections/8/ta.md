@@ -15,9 +15,9 @@
 - முன்னோடி ஆதாரங்கள்: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [அத்தியாயம் 16 §5.1 — அவசர நடவடிக்கைகளும் தொடர்வதற்கான நிரூபணச் சுமையும்](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [இடைக்கால இயல்புநிலை நிலைப்பாடு](core_02.020_interaction_interpretation.md#default-interim-posture).
 - கீழ்நிலை: குறிப்பிடப்பட்ட செயலாக்க உரையிலுள்ள சம்பவம், கட்டுப்படுத்தல், வெளியீடு, தொடர்ச்சி, நிகழ்வுக்குப் பிந்தைய மதிப்பாய்வு செயல்முறைகள்.
 - உடன் படிக்கவும்:
-  - [காலக்கெடு பொருத்தம்](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [சான்றுப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [தற்காலிக தொடர்ச்சி அதிகாரம்](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [காலக்கெடு பொருத்தம்](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [சான்றுப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [தற்காலிக தொடர்ச்சி அதிகாரம்](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — ஆளுகை அமைப்புகள் பாதிக்கப்படும்போது ஆளுகையின் தொடர்ச்சி](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*பரந்த அளவிலான பாதிப்பும் இறுதி ஆதரவுப் பொறுப்பாளரும்*);
   - [S6-A §6 — இருக்கைப் பட்டியல் — செயல்முறைப் பங்கு வகைகளும் செயல்பாட்டு எல்லைகளும்](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

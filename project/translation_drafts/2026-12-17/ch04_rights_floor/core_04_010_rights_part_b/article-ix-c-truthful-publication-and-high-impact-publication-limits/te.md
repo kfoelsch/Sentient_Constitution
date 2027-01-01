@@ -17,10 +17,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [సద్భావన](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [గోప్యత (సమాచార సంబంధిత)](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [జ్ఞానపరమైన సమగ్రత](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [సద్భావన](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [గోప్యత (సమాచార సంబంధిత)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [జ్ఞానపరమైన సమగ్రత](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -31,12 +31,12 @@
 ఈ ఆర్టికల్ సద్భావనతో ప్రచురించే స్వేచ్ఛను, దాని పరిమితులను నిర్దేశిస్తుంది:
 
 - **ప్రచురణ స్వేచ్ఛ (సద్భావన):** సంవేదనశీలులు నిజమని సహేతుకంగా నమ్మే సమాచారాన్ని ప్రచురించవచ్చు, తెలియజేయవచ్చు.
-  - ప్రచురణ [అధ్యాయం ఐదు](definitions/truth_and_publication.md#defa-i4-good-faith)లోని *సద్భావన* ప్రమాణాన్ని పాటించాలి.
+  - ప్రచురణ [అధ్యాయం ఐదు](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith)లోని *సద్భావన* ప్రమాణాన్ని పాటించాలి.
   - గుర్తించగలిగే **రూపసాదృశ్యం** — స్వరం, విశ్వసనీయంగా ఆపాదించిన కృత్రిమ చిత్రణ సహా — **ఆర్టికల్ IX-A** (*రూపసాదృశ్యం మరియు ప్రతిష్ఠపై స్వాధికారము*) సాధారణ నియమాలకు, అక్కడి **వాస్తవ నివేదిక** మినహాయింపుకు లోబడి ఉంటుంది.
   - ఈ స్వేచ్ఛను వినియోగించేటప్పుడు అనిశ్చితి, పరిమితులు, సందర్భాన్ని ఖచ్చితంగా చూపించడం సహా జ్ఞానపరమైన సమగ్రతను కాపాడాలి.
   - [ఇరవై మూడవ అధ్యాయం](core_22.000_incorporation.md) ద్వారా విలీనం చేసిన ఆమోదిత అమలు పాఠ్యంలోని పారదర్శకత, సమగ్రత అంచనాలకు అనుగుణంగా ఉండాలి.
   - ఊహించిన అంతర్గత స్థితులను వాస్తవాలుగా చూపకుండా, సంవేదనశీలులు పరిశీలనలు, సాక్ష్యాలు, సద్భావనతో చేసిన వ్యాఖ్యానాలను పంచుకోవచ్చు.
-- **పరిమితులు (సమూహీకృతం):** ఈ స్వేచ్ఛకు వెలుపల ప్రచురణ కింది పరిమితులకు లోబడి ఉంటుంది [ప్రచురణ మరియు అధిక ప్రభావ సమాచార మార్పిడి](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · సత్యం మరియు జ్ఞాన సమగ్రత).
+- **పరిమితులు (సమూహీకృతం):** ఈ స్వేచ్ఛకు వెలుపల ప్రచురణ కింది పరిమితులకు లోబడి ఉంటుంది [ప్రచురణ మరియు అధిక ప్రభావ సమాచార మార్పిడి](definitions/subcore_03.oversight_truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · సత్యం మరియు జ్ఞాన సమగ్రత).
   - సత్యనిష్ఠ మరియు నిర్లక్ష్య ప్రవర్తన;
   - రక్షిత డేటా, అంతర్గత-స్థితి పరిమితులు;
   - రూపసాదృశ్య ఇంటర్‌ఫేస్;

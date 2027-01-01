@@ -22,26 +22,26 @@
 - Bối cảnh liêm chính và quản trị: [Chương Mười lăm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) để định tuyến họ Liêm chính khi xác định cuối cùng Chương Mười Bốn là vấn đề chính; [Chương Mười chín](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) khi thẩm quyền, quản lý hay tính chính đáng vai trò bị bóp méo trọng yếu; [Chương Bốn](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Sàn Quyền khi mệnh lệnh trái luật hay vi hiến ảnh hưởng quyền được bảo vệ, phản đối, xem xét hoặc khắc phục.
 - Đọc cùng:
   - **Trách nhiệm giải trình:**
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability),
-    - [Thất bại Trách nhiệm Giải trình Tập thể](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure),
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [Thất bại Trách nhiệm Giải trình Tập thể](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure),
   - **Coercion và contest:**
-    - [Cưỡng ép và Thao túng](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-    - [Khả năng Phản đối](definitions/accountability_and_redress.md#defa-s17-contestability),
+    - [Cưỡng ép và Thao túng](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+    - [Khả năng Phản đối](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
   - **Fairness và reporting:**
-    - [Công bằng Thủ tục](definitions/community_and_fairness.md#defp-s31-procedural-fairness), and
-    - [Báo cáo được bảo vệ](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+    - [Công bằng Thủ tục](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), and
+    - [Báo cáo được bảo vệ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa (O · M · A · C)</span></strong></summary>
 
-- [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Thất bại Trách nhiệm Giải trình Tập thể](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [Cưỡng ép và Thao túng](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [Khả năng Phản đối](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Công bằng Thủ tục](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Báo cáo được bảo vệ](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Thất bại Trách nhiệm Giải trình Tập thể](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [Cưỡng ép và Thao túng](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [Khả năng Phản đối](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Công bằng Thủ tục](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Báo cáo được bảo vệ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@ Các điều sau không loại hành vi khỏi phạm vi nếu chủ thể góp 
 Hành vi chỉ thuộc phạm vi khi có một trong các tác động trọng yếu sau:
 
 - **Quyền và lưu giữ:**
-  - Chỉ đạo hay thúc đẩy vi phạm Sàn Quyền **Chương Bốn**, [Ràng buộc Hiến định](definitions/corpus_and_authority.md#defi12-constitutional-constraint), biện pháp khắc phục ràng buộc hoặc lộ trình báo cáo và phản đối được bảo vệ.
-  - Bóp méo, né tránh hoặc đàn áp việc lưu giữ, xác minh, công bố, kiểm toán, tiết lộ hiến định, [Bảo toàn chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation) hoặc toàn vẹn hồ sơ.
+  - Chỉ đạo hay thúc đẩy vi phạm Sàn Quyền **Chương Bốn**, [Ràng buộc Hiến định](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint), biện pháp khắc phục ràng buộc hoặc lộ trình báo cáo và phản đối được bảo vệ.
+  - Bóp méo, né tránh hoặc đàn áp việc lưu giữ, xác minh, công bố, kiểm toán, tiết lộ hiến định, [Bảo toàn chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) hoặc toàn vẹn hồ sơ.
 - **Phản đối và đảo ngược:**
   - Chặn, làm nản, trì hoãn hoặc làm yếu có chọn lọc lộ trình phản đối, giám sát, xem xét, thực thi hay khắc phục.
   - Gây suy giảm Sàn Quyền, đảo ngược trọng yếu, thao túng hệ thống hoặc lách cấu trúc tương đương.

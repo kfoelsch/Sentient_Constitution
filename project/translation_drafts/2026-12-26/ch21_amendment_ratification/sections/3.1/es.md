@@ -12,17 +12,17 @@
 
 - Referencias anteriores: [§1](#1-purpose-role-and-scope) *Propósito*.
 - Referencias posteriores: [§3.2](#32-proposal-hearing-and-comment-window) propuesta, audiencia y plazo de comentarios.
-- Leer con: [Capítulo Tres *Corpus*](definitions/corpus_and_authority.md#defi13-corpus) y [*Subcentro*](definitions/corpus_and_authority.md#subcore).
+- Leer con: [Capítulo Tres *Corpus*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) y [*Subcentro*](definitions/subcore_03.integrative_corpus_and_authority.md#subcore).
 </details>
 
 <br>
 
 *En términos sencillos: un procedimiento reforma los archivos del núcleo, subcentro y texto de implementación, y el núcleo no puede cambiarse mediante una edición de implementación.*
 
-Este procedimiento reforma todos los niveles de esta Constitución y su [Corpus](definitions/corpus_and_authority.md#defi13-corpus):
+Este procedimiento reforma todos los niveles de esta Constitución y su [Corpus](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus):
 
 - **Archivos del núcleo:** un cambio del núcleo reforma esta Constitución.
-- **Archivos del subcentro:** un cambio de un archivo de [subcentro](definitions/corpus_and_authority.md#subcore) reforma esta Constitución.
+- **Archivos del subcentro:** un cambio de un archivo de [subcentro](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) reforma esta Constitución.
 - **Texto de implementación:** un archivo de implementación listado en el Corpus se reforma por el mismo procedimiento.
 
 Todo cambio así sigue íntegramente este capítulo, incluido el escrutinio elevado de la **sección 4** si afecta derechos. No se puede cambiar el núcleo o subcentro como edición del texto de implementación.

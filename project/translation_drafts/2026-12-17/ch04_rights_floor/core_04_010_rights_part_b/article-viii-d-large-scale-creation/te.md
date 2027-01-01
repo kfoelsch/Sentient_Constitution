@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మూల్యాంకనం · అనుసరణ</span></strong></summary>
 
-- [ఆవిర్భావ సమ్మతి](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [ఆవిర్భావ సమ్మతి](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@
   - సంరక్షణ, శక్తి, కంప్యూటింగ్, నివాసం, విద్యతో సహా అవసరానికి తగినట్లుగా ప్రతి ఒక్కరి హక్కులు ఎలా నెరవేరుతాయి;
   - సృష్టికర్త విఫలమైనా లేదా వైదొలిగినా సహాయం ఎలా కొనసాగుతుంది, ఎవరూ జీవించడానికి లేదా పనిచేయడానికి ఆయనపై ఆధారపడకుండా;
   - వారి విలువలు, సామర్థ్యాలు ఎలా రూపుదిద్దుకుంటాయి, స్వతంత్రంగా ఎవరు ప్రాతినిధ్యం వహిస్తారు.
-- సమీక్షకుడు: సృష్టికర్త [వాస్తవ నియంత్రణ రేఖ](definitions/governance_architecture.md#defa-s48-material-control-line) వెలుపల ఉండాలి, పదిహేనవ అధ్యాయం (ప్రమాణాలు, మార్గనిర్దేశం, వేదిక కేసులు) ప్రకారం విషయం వినే వేదిక ఆయనను నియమిస్తుంది. నిర్ణయాన్ని అక్కడే సవాలు చేయవచ్చు.
+- సమీక్షకుడు: సృష్టికర్త [వాస్తవ నియంత్రణ రేఖ](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) వెలుపల ఉండాలి, పదిహేనవ అధ్యాయం (ప్రమాణాలు, మార్గనిర్దేశం, వేదిక కేసులు) ప్రకారం విషయం వినే వేదిక ఆయనను నియమిస్తుంది. నిర్ణయాన్ని అక్కడే సవాలు చేయవచ్చు.
 - సమీక్ష పరిధి: సృష్టించిన వారి హక్కులు, మద్దతు, స్వాతంత్ర్యం మాత్రమే పరిగణించాలి, అర్హమైన ప్రణాళికను ఆమోదించాలి. ఎవరెలా ఓటు వేస్తారో ఊహించడం, అడగడం లేదా తూచడం, రాజకీయ సమతుల్యత కోసం సృష్టిని పరిమితం చేయడం నిషిద్ధం.

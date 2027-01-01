@@ -8,7 +8,7 @@
 <a id="32-when-it-is-unclear"></a>
 #### 3.2 هنگامی که روشن نیست
 
-اگر بیش از یک نوع ممکن باشد، **حفاظتی‌ترین** تدابیر قابل اعمال حاکم‌اند. حفاظتی‌ترین نوعی را که هنوز مناسب است متناسب با [اثر مادی](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) و [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) به کار ببرید.
+اگر بیش از یک نوع ممکن باشد، **حفاظتی‌ترین** تدابیر قابل اعمال حاکم‌اند. حفاظتی‌ترین نوعی را که هنوز مناسب است متناسب با [اثر مادی](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) و [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) به کار ببرید.
 
 حفاظت ضعیف‌تر فقط با **استثنای موجه و مستند** طبق **CJS-3.125 §12** (*بار توجیه و شروط محدودیت*) مجاز است. سامانه‌ها نباید گزینشی طبقه‌بندی‌های کم‌محدودیت‌تر را برای دسترسی، پردازش یا افشایی که در غیر این صورت ممنوع است به کار برند.
 

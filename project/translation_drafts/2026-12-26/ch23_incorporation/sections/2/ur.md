@@ -16,9 +16,9 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): وہ بنیادیں جو یہ باب سنبھالتا ہے:
-    - [شرکت](definitions/apex_participation_leg.md#participation): سب جان سکتے ہیں کہ اختیار کنندہ کس متن کا پابند ہے;
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): اختیار کنندہ عین اختیار کردہ متن کا جواب دہ ہے;
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): اختیار کردہ متن شائع ہوتا ہے اور اس سے موازنہ ہو سکتا ہے;
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): سب جان سکتے ہیں کہ اختیار کنندہ کس متن کا پابند ہے;
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): اختیار کنندہ عین اختیار کردہ متن کا جواب دہ ہے;
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): اختیار کردہ متن شائع ہوتا ہے اور اس سے موازنہ ہو سکتا ہے;
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ باب خدمت کرتا ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): صاحب احساس مخلوقات جانتی ہیں کہ کون سے تحفظات ان پر لاگو ہیں;
     - [تسلسل](core_00.000_preamble.md#continuity): اختیار کا واضح ریکارڈ وقت کے ساتھ متن کو مستحکم رکھتا ہے;

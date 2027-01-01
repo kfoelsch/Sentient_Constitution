@@ -26,9 +26,9 @@ Kura ancak çekiliş doğrulanabilir ve seçilen üyeler baskıdan uzaksa ele ge
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın desteklediği ayaklar:
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): seçim başarısızlığı, manipülasyon ve ele geçirme itiraz edilebilir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): kura ve kuralları denetlenebilir;
-    - [Katılım](definitions/apex_participation_leg.md#participation): uygun her duyarlı varlık görev desteğiyle kurada seçilebilir;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): seçim başarısızlığı, manipülasyon ve ele geçirme itiraz edilebilir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): kura ve kuralları denetlenebilir;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): uygun her duyarlı varlık görev desteğiyle kurada seçilebilir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): kurayla seçilen organlar hamiler yerine topluluğa hizmet eder;
     - [Süreklilik](core_00.000_preamble.md#continuity): dönüşüm ve değiştirme kuralları organların yerleşmesini önler;

@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">コーパス内の位置づけ（非運用）：ファイル構造と読解規則</span></strong></summary>
 
-> 本ファイルは**有感者の憲法の一部**であり、コアの残りと一つの文章として読まれる場合にのみ**拘束力を持つ**。**第十八章**（*執行*）は、地位決定手続、フォーラム、認証過程が生む[拘束力ある命令](definitions/accountability_and_redress.md#defa-s14-binding-order)を誰がどのように執行し、その回避や遅延をどう防ぐかを扱う。誰が決定するかを定める[第十五章 基準、振分け、フォーラム事件](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)と[第十六章 フォーラム群、上申、適時の解決、支援](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)に続き、特別執行規則を加える[サブコア18-A — 特別執行](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement)と、執行権限を統治する[第十九章 統治](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)より前に読む。章番号と相互参照は `tools/architecture/chapter_numbers.json` の登録簿に一致する。
+> 本ファイルは**有感者の憲法の一部**であり、コアの残りと一つの文章として読まれる場合にのみ**拘束力を持つ**。**第十八章**（*執行*）は、地位決定手続、フォーラム、認証過程が生む[拘束力ある命令](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)を誰がどのように執行し、その回避や遅延をどう防ぐかを扱う。誰が決定するかを定める[第十五章 基準、振分け、フォーラム事件](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)と[第十六章 フォーラム群、上申、適時の解決、支援](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)に続き、特別執行規則を加える[サブコア18-A — 特別執行](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement)と、執行権限を統治する[第十九章 統治](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)より前に読む。章番号と相互参照は `tools/architecture/chapter_numbers.json` の登録簿に一致する。
 >
 > - **憲法上の担当：**命令が現実となる仕組み、執行者と時期、回避、遅延、ひそかな放棄を防ぐもの。
 > - **規則の移動防止：**本章は命令の成立方法や紛争の裁定者を再述しない。それらを生む章が規則を保持し、[§1](#1-purpose-role-and-scope)が本章の範囲と対象外を示す。
@@ -50,4 +50,4 @@
 
 <br>
 
-第十八章は**[拘束力ある命令](definitions/accountability_and_redress.md#defa-s14-binding-order)の執行方法**、すなわち誰がどの期間内に執行でき、回避や遅延を防ぐ保護措置は何かを憲法上担当する。
+第十八章は**[拘束力ある命令](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)の執行方法**、すなわち誰がどの期間内に執行でき、回避や遅延を防ぐ保護措置は何かを憲法上担当する。

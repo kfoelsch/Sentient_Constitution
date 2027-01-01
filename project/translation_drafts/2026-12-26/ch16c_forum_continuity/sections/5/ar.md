@@ -14,7 +14,7 @@
 
 - استقبال الأمور العاجلة؛
 - سلطة الجبر المؤقت الطارئ؛
-- التوجيه أو الفرز الكافي لتحديد قضايا الحد الأدنى للحقوق و[حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation) والقضايا الحرجة للسلامة؛
-- حفظ السجلات وسلسلة الحيازة بموجب [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation)؛
+- التوجيه أو الفرز الكافي لتحديد قضايا الحد الأدنى للحقوق و[حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) والقضايا الحرجة للسلامة؛
+- حفظ السجلات وسلسلة الحيازة بموجب [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)؛
 - وسيلة للطعن في الأوامر الطارئة؛
 - مسار استعادة مراجعة المنتدى العادية حين يمكن ذلك.

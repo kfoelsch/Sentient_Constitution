@@ -15,4 +15,4 @@ Los adoptantes deben mantener una **cadena de custodia auditable** para los mate
 - identidad del custodio; y
 - vínculo al documento de adopción, en forma suficiente para acreditar la procedencia y el alcance aplicable.
 
-Los registros de adopción de la cadena y los de custodia exigidos arriba son [Registros esenciales](definitions/forums_and_routing.md#defa24-essential-record). Cada uno debe tener una copia física desconectada de la red en al menos tres lugares separados de distintas regiones, bajo distintos custodios.
+Los registros de adopción de la cadena y los de custodia exigidos arriba son [Registros esenciales](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record). Cada uno debe tener una copia física desconectada de la red en al menos tres lugares separados de distintas regiones, bajo distintos custodios.

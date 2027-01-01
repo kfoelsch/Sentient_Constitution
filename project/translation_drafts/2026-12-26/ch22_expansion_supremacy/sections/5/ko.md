@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">참조</span></strong></summary>
 
-- 선행: [제21장 제10.1절 개정 중 최고규범성과 이의 제기권의 지속](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment)(21.000 §10.1)은 개정 중 최고규범성의 지속이다. [제3장 *권한 체계와 내부 위계*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+- 선행: [제21장 제10.1절 개정 중 최고규범성과 이의 제기권의 지속](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment)(21.000 §10.1)은 개정 중 최고규범성의 지속이다. [제3장 *권한 체계와 내부 위계*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 - 하위 절: [§5.1](#51-internal-hierarchy-for-adopters)~[§5.3](#53-conflict-disclosure-and-mitigation).
 - 후속: [§6](#6-disputes-involving-external-legal-orders) 외부 재판기관과 유지되는 내부 심사 경로, [제20장](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)(20.000) 내부 위계 조작에 대한 후퇴 금지.
-- 함께 읽기: 규범 본문 §4.1에서 교차 참조하는 [제3장 *권한 체계와 내부 위계*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+- 함께 읽기: 규범 본문 §4.1에서 교차 참조하는 [제3장 *권한 체계와 내부 위계*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 </details>
 
 <br>

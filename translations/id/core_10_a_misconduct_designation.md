@@ -154,7 +154,7 @@ Hanya **bab ini** yang boleh menerbitkan penunjukan **salah laku anti-konstitusi
 
 </details>
 
-<strong><span style="color: #2563eb;">Definisi:</span></strong> [Keperluan](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+<strong><span style="color: #2563eb;">Definisi:</span></strong> [Keperluan](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
 
 *Dalam bahasa sederhana: penilai pertama menerima slot dampak Bab Delapan, lalu membangun satu gambaran koheren tentang apa yang terjadi: satu episode, satu kampanye yang bertahan, atau insiden terpadu lain. Mereka memakai enam pemeriksaan—niat, catatan, penggulungan mundur, penyumbatan dunia nyata, pengambilalihan paksa, dan peniadaan praktis pemulihan—untuk memutuskan apakah penunjukan anti-konstitusi berlaku. Kesalahan penyusunan yang sungguh dan segera diperbaiki dapat mengalahkan penunjukan dalam beberapa kasus perubahan atau catatan, tetapi tidak memaafkan jalur kudeta yang nyata. Mereka tidak boleh memecah satu skema untuk mempermainkan penunjukan.*
 
@@ -249,7 +249,7 @@ Setelah melekat:
 Penunjukan akhir menuntut:
 
 - tinjauan yang ditingkatkan;
-- [Pelestarian bukti](definitions/transparency_and_audit.md#evidence-preservation);
+- [Pelestarian bukti](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation);
 - kendali remediasi yang diterbitkan;
 - sanksi atau perbaikan proporsional di mana dikonfirmasi; dan
 - akibat jejak Bab Sembilan yang berpasangan.
@@ -302,10 +302,10 @@ Setelah penunjukan akhir di bawah **bagian 3** dengan pagar pengaman ini terpenu
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi · Penilaian · Kepatuhan</span></strong></summary>
 
-- [Pemulihan dan remediasi](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [Keadilan restoratif](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [O](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [M](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-c)
-- [Pertanggungjawaban](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Proporsionalitas](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
+- [Pemulihan dan remediasi](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Keadilan restoratif](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice) · [O](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice) · [M](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [A](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [C](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-c)
+- [Pertanggungjawaban](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Proporsionalitas](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 

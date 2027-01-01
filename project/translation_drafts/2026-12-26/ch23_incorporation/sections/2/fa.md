@@ -16,9 +16,9 @@
 
 - دیباچه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این فصل بر عهده دارد:
-    - [مشارکت](definitions/apex_participation_leg.md#participation): همه می‌توانند بدانند پذیرنده به کدام متن ملتزم است;
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): پذیرنده دقیقاً پاسخگوی متن پذیرفته‌شده خود است;
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): متن پذیرفته‌شده منتشر و با این متن مقایسه می‌شود;
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): همه می‌توانند بدانند پذیرنده به کدام متن ملتزم است;
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): پذیرنده دقیقاً پاسخگوی متن پذیرفته‌شده خود است;
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): متن پذیرفته‌شده منتشر و با این متن مقایسه می‌شود;
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدفی که این فصل در خدمت آنهاست:
     - [شکوفایی](core_00.000_preamble.md#flourishing): موجودات آگاه می‌دانند کدام حمایت‌ها شاملشان می‌شود;
     - [تداوم](core_00.000_preamble.md#continuity): سابقه روشن پذیرش متن را در گذر زمان پایدار نگه می‌دارد;

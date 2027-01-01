@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ที่มา</span></strong></summary>
 
 - ต้นทาง: [มาตรา XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*การรับรองเป็นระยะและความต่อเนื่องมาตรฐานขั้นต่ำสิทธิ*) [มาตรา XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*หน้าที่จำกัดตน หน้าที่ส่งมอบ และความพร้อมบังคับใช้*) และ [มาตรา XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*ทางออกเมื่อไม่สำเร็จ การตั้งฐานใหม่ และการติดตามได้*)
-- อ่านร่วมกับ: [§11 ทะเบียนการบรรลุมาตรฐานขั้นต่ำสิทธิ](#11-rights-floor-attainment-ledger) และ [บันทึกการจำกัดตน](definitions/adoption_and_transition.md#defc-i45-restraint-record)
+- อ่านร่วมกับ: [§11 ทะเบียนการบรรลุมาตรฐานขั้นต่ำสิทธิ](#11-rights-floor-attainment-ledger) และ [บันทึกการจำกัดตน](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record)
 
 </details>
 

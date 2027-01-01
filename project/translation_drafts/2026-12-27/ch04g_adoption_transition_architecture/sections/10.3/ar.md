@@ -12,5 +12,5 @@
 
 - تُحسم الإدخالات والتصاريح المؤقتة أو تستبدل؛
 - تنتهي السلطات المؤقتة؛
-- يُنشر [ميثاق التبني](definitions/adoption_and_transition.md#defc-i1-adoption-charter)؛ و
-- يؤرشف [سجل انتقال التبني](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) مع كامل تاريخه دون نقص.
+- يُنشر [ميثاق التبني](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)؛ و
+- يؤرشف [سجل انتقال التبني](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) مع كامل تاريخه دون نقص.

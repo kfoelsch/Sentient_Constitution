@@ -25,7 +25,7 @@ Khóa bắt buộc khi đủ căn cứ và áp dụng cùng điều kiện cho m
 - **Con đường bị hạn chế:**
   - quyền chăm sóc, giám hộ, quản sự hay hệ thống cha mẹ đối với chủ thể đang phát triển hoặc phụ thuộc theo **Điều VIII-A** (*Quan hệ gia đình và chăm sóc*), **Điều VIII-E** (*Chủ thể phái sinh và quan hệ hệ thống cha mẹ*) và **Điều VIII-F** (*Chủ thể đang phát triển, lợi ích tốt nhất và năng lực tăng dần*);
   - vai trò cho phép tiếp cận không giám sát chủ thể đang phát triển hay phụ thuộc; và
-  - đồng ý thay chủ thể mới theo định nghĩa [*Đồng ý Khởi tạo*](definitions/development_family_care.md#defp-s43-instantiation-consent) của Chương Ba.
+  - đồng ý thay chủ thể mới theo định nghĩa [*Đồng ý Khởi tạo*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) của Chương Ba.
 - **Tự nó không hạn chế:**
   - tiếp xúc có giám sát được diễn đàn xem xét thấy an toàn và vì lợi ích tốt nhất của người phụ thuộc;
   - sinh sản cơ thể theo **Điều VIII-B** (*Tự chủ sinh sản và dòng dõi*) hay tạo chủ thể khác, điều chỉ Khóa Sáng tạo tại [Chương Mười Hai §4.4.7 Khóa Năng lực](core_12.000_violation_consequences.md#447-capacity-locks) có thể bao phủ theo hồ sơ tích hợp riêng; hoặc
@@ -34,7 +34,7 @@ Khóa bắt buộc khi đủ căn cứ và áp dụng cùng điều kiện cho m
 **Giới hạn khóa:**
 
 - **Chủ thể sinh hay phái sinh sau:** nếu con sinh từ chủ thể hay chủ thể khác được phái sinh từ họ khi khóa còn hiệu lực, khóa áp dụng ngay từ đầu cho quyền chăm sóc chủ thể đó.
-- **Chia tách:** nếu khóa chia tách quan hệ chăm sóc được bảo vệ, áp dụng **Điều VIII-G** (*Không chia tách*) và [Chương Mười Hai §4.1.5 Giới hạn Chia tách](core_12.000_violation_consequences.md#415-separation-limits), cùng định nghĩa [*Chuẩn Lợi ích Tốt nhất*](definitions/development_family_care.md#defp31-best-interest-standard) của Chương Ba cho người phụ thuộc.
+- **Chia tách:** nếu khóa chia tách quan hệ chăm sóc được bảo vệ, áp dụng **Điều VIII-G** (*Không chia tách*) và [Chương Mười Hai §4.1.5 Giới hạn Chia tách](core_12.000_violation_consequences.md#415-separation-limits), cùng định nghĩa [*Chuẩn Lợi ích Tốt nhất*](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) của Chương Ba cho người phụ thuộc.
 - **Giới hạn thân và tâm:** [giới hạn cơ thể và tâm trí](core_12.000_violation_consequences.md#body-and-mind-limit) trong Chương Mười Hai §4.4.7 Khóa năng lực áp dụng với khóa này.
 
 **Rủi ro và lợi ích được bảo vệ:**
@@ -49,5 +49,5 @@ Khóa bắt buộc khi đủ căn cứ và áp dụng cùng điều kiện cho m
   - việc sửa chữa được đề nghị theo điều kiện công bằng đã hoàn thành và được xác minh độc lập;
   - người xem xét độc lập kết luận quyền được phục hồi là an toàn và vì lợi ích tốt nhất của từng người phụ thuộc; và
   - phục hồi tiến hành theo giai đoạn, bắt đầu với tiếp xúc có giám sát.
-- **Con đường xem xét:** diễn đàn có thẩm quyền xem xét độc lập. Người phụ thuộc có đại diện độc lập và nguyện vọng riêng được lắng nghe theo định nghĩa [*Năng lực Tăng dần*](definitions/development_family_care.md#defp33-graduated-capability) của Chương Ba.
+- **Con đường xem xét:** diễn đàn có thẩm quyền xem xét độc lập. Người phụ thuộc có đại diện độc lập và nguyện vọng riêng được lắng nghe theo định nghĩa [*Năng lực Tăng dần*](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) của Chương Ba.
 - **Mốc đánh giá lại:** theo kỳ ghi trong hồ sơ tích hợp và khi có chứng cứ mới đã xác minh. Thời gian tự nó không gỡ khóa.

@@ -13,7 +13,7 @@ Mỗi cơ quan độc lập công bố năng lực theo các điều kiện sau.
 
 - **Nội dung công bố:**
   - **Số liệu năng lực:** việc đến, việc đang có, nhân sự và thời gian so với hạn, tự động công bố từ hồ sơ làm việc khi thay đổi, không cần quyết định và dùng nguyên trạng cho kiểm soát quy trình thống kê;
-  - **Ngưỡng năng lực:** [ngưỡng năng lực](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) là mức số liệu mà vượt qua thì không còn đáp ứng hạn và chuẩn; và
+  - **Ngưỡng năng lực:** [ngưỡng năng lực](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) là mức số liệu mà vượt qua thì không còn đáp ứng hạn và chuẩn; và
   - **Ngưỡng cảnh báo thấp:** mức đủ thấp hơn ngưỡng năng lực để thay đổi nhỏ không làm tăng cường hay bàn giao bật tắt.
 - **Cách ấn định:**
   - **Phương pháp công bố:** cả hai ngưỡng theo phương pháp công bố từ số liệu của cơ quan, dùng [Tiểu nguồn 2-A — Theo dõi quy trình và kiểm soát quy trình thống kê](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control);

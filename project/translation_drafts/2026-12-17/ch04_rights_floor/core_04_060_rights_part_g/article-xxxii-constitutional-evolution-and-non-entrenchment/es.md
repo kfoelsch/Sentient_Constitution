@@ -7,7 +7,7 @@
 
 ### Artículo XXXII: Evolución constitucional y no atrincheramiento
 
-<strong><span style="color: #2563eb;">Definición:</span></strong> [Gobernanza](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">Definición:</span></strong> [Gobernanza](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *En términos sencillos: el **Artículo XXXII** (*Evolución constitucional y no atrincheramiento*) establece que la gobernanza no puede quedar permanentemente bloqueada. Las reglas sobre quién decide, cómo participan los seres sintientes, cómo se ponderan los votos y cómo circula el dinero deben demostrar continuamente que siguen sirviendo a la Constitución; no pueden quedar congeladas por ser antiguas, familiares o convenientes para quienes ya ejercen el poder. Si la propia Constitución evoluciona, el cambio debe ocurrir abiertamente y con razones declaradas, no mediante atajos de emergencia ni trucos ocultos de implementación. La revisión debe acelerarse cuando aparezcan señales de captura, exclusión o fallo.*
 

@@ -26,7 +26,7 @@
 
 - முகவுரை:
   - [இரண்டு அடிப்படைக் கேள்விகள்](core_00.000_preamble.md#two-fundamental-questions): பொது நிதி நேர்மையான வழங்கலை வெகுமதியளிக்க வேண்டும், கூடுதல் செலவு அல்லது குறைகளுக்கு ஒருபோதும் பணம் தரக்கூடாது என்பதால்;
-  - [அரசியலமைப்பின் நான்கு கூறுகள்](core_00.000_preamble.md#constitutional-tetrad): [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability) மற்றும் [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight), ஒவ்வொரு ஏல மதிப்பெண், மாற்ற ஆணை மற்றும் தர விளைவும் பொதுவில் இருப்பதால்;
+  - [அரசியலமைப்பின் நான்கு கூறுகள்](core_00.000_preamble.md#constitutional-tetrad): [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability) மற்றும் [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight), ஒவ்வொரு ஏல மதிப்பெண், மாற்ற ஆணை மற்றும் தர விளைவும் பொதுவில் இருப்பதால்;
 - இரண்டாம் அத்தியாயக் கொள்கைகள்:
   - [சந்தை அமைப்பு](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [இரண்டாம் அத்தியாயம் §19.1.1 ஊக்கங்கள் என்ன செய்ய வேண்டும்](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

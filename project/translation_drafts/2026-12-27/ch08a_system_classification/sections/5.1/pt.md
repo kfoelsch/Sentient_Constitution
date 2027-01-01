@@ -10,11 +10,11 @@
 
 *Em termos simples: se este sistema falhar em prazo relevante à sobrevivência e não houver substituto real, os seres sencientes perdem as condições de sobrevivência. Trate-o como infraestrutura fundamental com deveres máximos e inegociáveis. O mesmo vale para um sistema que sozinho poderia causar um desastre existencial ou que constitui a última barreira contra ele.*
 
-Sistemas de Classe A geralmente têm impactos sociais, ambientais ou planetários e falhas que se espalham sem contenção viável, inclusive como [Falha em cascata](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure). Um sistema também pode ser Classe A apenas pelo risco, como um fabricante muito grande cujo LEQU anual em risco alcança a faixa A, mesmo sem dependentes.
+Sistemas de Classe A geralmente têm impactos sociais, ambientais ou planetários e falhas que se espalham sem contenção viável, inclusive como [Falha em cascata](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure). Um sistema também pode ser Classe A apenas pelo risco, como um fabricante muito grande cujo LEQU anual em risco alcança a faixa A, mesmo sem dependentes.
 
 **Classe A — limiar** (uma via basta)
 - **Via do risco:** o LEQU anual em risco alcança a faixa de Classe A de [§4.1 Linha de risco](#41-risk-line)
-- **Via do risco existencial:** o sistema contribui materialmente para [Risco existencial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) **plausível**, incluindo cenários de baixa probabilidade, alto impacto e consequências irreversíveis, independentemente das características iniciais e de a via de sobrevivência ser atendida, e uma destas condições é verdadeira (para estresse ambiental, veja [§4.1 Linha de risco](#41-risk-line)):
+- **Via do risco existencial:** o sistema contribui materialmente para [Risco existencial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) **plausível**, incluindo cenários de baixa probabilidade, alto impacto e consequências irreversíveis, independentemente das características iniciais e de a via de sobrevivência ser atendida, e uma destas condições é verdadeira (para estresse ambiental, veja [§4.1 Linha de risco](#41-risk-line)):
   - **Poderia ser a causa:** sua própria falha, uso indevido ou operação normal, com as falhas decorrentes, poderiam causar o resultado sem outra falha independente
   - **Nada mais o impediria:** nenhuma salvaguarda independente do sistema e de sua Parte Operadora demonstrou poder impedir o resultado antes que o dano se torne irreversível
 - **Via de sobrevivência** (ambas devem valer):

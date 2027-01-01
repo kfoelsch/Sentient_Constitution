@@ -15,8 +15,8 @@ Ofisin görevleri bu hükümlere dayanır.
 - Başlangıç:
   - [İki Temel Soru](core_00.000_preamble.md#two-fundamental-questions): başkalarına yönelik riski ortaya çıkarmak veya azaltmak ödüllendirilmezken onların kabul etmediği riske maruz bırakılması kazanç sağlıyorsa sistem başarısızdır;
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad):
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): zarar onu doğuran kurumlardan bağımsız sayılır;
-    - [Katılım](definitions/apex_participation_leg.md#participation): her hissedebilir varlık tehlikeyi bildirebilir ve sayıların ne gösterdiğini görebilir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): zarar onu doğuran kurumlardan bağımsız sayılır;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): her hissedebilir varlık tehlikeyi bildirebilir ve sayıların ne gösterdiğini görebilir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): [Süreklilik](core_00.000_preamble.md#continuity), çünkü zarar önlenebilirken görülür; [Esenlik](core_00.000_preamble.md#flourishing), çünkü öne sürülen tehlike birini kısıtlamak için kullanılmadan önce gerçeklerle sınanır;
 - İkinci Bölüm (*Değerler ve İlkeler*) ilkeleri:
   - [§4.1 Riskle İlgilenme](core_02.000_values_principles.md#41-engaging-risk);

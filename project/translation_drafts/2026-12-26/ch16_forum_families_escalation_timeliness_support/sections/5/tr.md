@@ -27,20 +27,20 @@
   - [§7 Üst Mercie Aktarma Zinciri, Kapasite ve Acil Halefiyet](#7-escalation-chain-capacity-and-emergency-succession) (*kaçırılan sürenin karara kadar izlediği zincir*).
 - Dörtlü bacağı(ları): **zamanındalık** (kesitler-arası yaptırım); **katılım** ve **gözetim** (erişilebilir giriş ve yayımlanmış kilometre taşları). Birincil amaç(lar): **Gelişim** ve **Süreklilik**.
 - Birlikte okuyun: zamanındalık ölçümü ailesi (*Zamanında Çözüm ve Gecikme ve Çözüm Yollarının Ele Geçirilmesi Karşıtı Disiplin*);
-  - [Maddilik belirlemesi](definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-  - [Zamanında çözüm](definitions/accountability_and_redress.md#defa-s123-timely-resolution);
-  - [Çözüm yollarının ele geçirilmesi](definitions/capture_and_resistance.md#capture-of-resolution-pathways);
-  - [Anayasal verimlilik](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
+  - [Maddilik belirlemesi](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality);
+  - [Zamanında çözüm](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution);
+  - [Çözüm yollarının ele geçirilmesi](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways);
+  - [Anayasal verimlilik](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
 - Sorumlu yönetim kapısı (işlemsel değil): Bağlayıcı sonraki-adım bildirimi: [İşlemsel sorumlu yönetim bildirimi (Madde XXV-C)](implementation/STEWARD_ENTRY_DOORS.md#delay). Destek işaretçileri onu daraltamaz.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
 
-- [Zamanında çözüm](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [Maddilik belirlemesi](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [Çözüm yollarının ele geçirilmesi](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [Anayasal verimlilik](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-c)
+- [Zamanında çözüm](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
+- [Maddilik belirlemesi](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [Çözüm yollarının ele geçirilmesi](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [Anayasal verimlilik](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-c)
 
 </details>
 

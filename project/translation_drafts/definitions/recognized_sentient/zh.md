@@ -5,14 +5,14 @@
 <details><summary><strong>溯源</strong></summary>
 
 - 权利底线：[Article XXV-E](../core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation)（*获承认的有感知者与非领土参与*）。
-- 集群组成部分：迁徙、庇护与避免无国籍主题组（参见[承认与接纳的区别](../../../../z_subcore_definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)）。
-- 联读：[避免无国籍](../../../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness)、[不得排除有感知者](../../../../z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)以及[Article XXVIII](../../../../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)（*地位与参与资格*）。
+- 集群组成部分：迁徙、庇护与避免无国籍主题组（参见[承认与接纳的区别](../../../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)）。
+- 联读：[避免无国籍](../../../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness)、[不得排除有感知者](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)以及[Article XXVIII](../../../../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)（*地位与参与资格*）。
 </details>
 
 *简言之：领土型、虚拟或联邦采纳社区承认某个有感知者享有基线宪法权利、诉讼资格和救济，也能参与并作出贡献，而不受其实际居住地点限制。*
 
 - **含义**
-  - **范围：**涵盖任何被采纳政体（领土型、虚拟或联邦）承认为享有基线权利底线保护、依 Article XXVIII 进行的诉讼资格裁定、[救济与补救](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s117-redress-and-remediation)渠道，以及依 Article XXV-E 在该社区中不受地理限制地参与和贡献的有感知者。
+  - **范围：**涵盖任何被采纳政体（领土型、虚拟或联邦）承认为享有基线权利底线保护、依 Article XXVIII 进行的诉讼资格裁定、[救济与补救](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-redress-and-remediation)渠道，以及依 Article XXV-E 在该社区中不受地理限制地参与和贡献的有感知者。
   - **规则：**采纳政体的承认带有此处所述的基线权利底线、诉讼资格裁定和救济。
   - **不得作为抗辩：**地理位置或承载基质本身不能成为拒绝承认或参与的理由。
   - **依赖条件：**不得排除有感知者和避免无国籍。承认适用于不同承载基质，不要求拥有实体领土、实体接纳或地方领土公民身份。

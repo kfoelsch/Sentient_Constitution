@@ -26,7 +26,7 @@
 
 - పీఠిక:
   - [రెండు ప్రాథమిక ప్రశ్నలు](core_00.000_preamble.md#two-fundamental-questions): ప్రజాధనం నిజాయితీగల సరఫరాను ప్రోత్సహించాలి, అదనపు ఖర్చు లేదా లోపాలకు చెల్లించకూడదు కాబట్టి;
-  - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) మరియు [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight), ప్రతి బిడ్ స్కోరు, మార్పు ఆదేశం, నాణ్యత ఫలితం బహిరంగంగా ఉంటుంది కాబట్టి;
+  - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability) మరియు [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight), ప్రతి బిడ్ స్కోరు, మార్పు ఆదేశం, నాణ్యత ఫలితం బహిరంగంగా ఉంటుంది కాబట్టి;
 - రెండవ అధ్యాయ సూత్రాలు:
   - [మార్కెట్ నిర్మాణం](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [రెండవ అధ్యాయం §19.1.1 ప్రోత్సాహకాలు ఏమి చేయాలి](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

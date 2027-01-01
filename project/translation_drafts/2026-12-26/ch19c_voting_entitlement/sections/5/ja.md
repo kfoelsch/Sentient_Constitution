@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
 - 上流：[第X-B条](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)（*統治参加と投票権*）。
-- 併読：[感覚性による排除の禁止](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)。
+- 併読：[感覚性による排除の禁止](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)。
 
 </details>
 
@@ -23,7 +23,7 @@
 
 - **年齢制限なし：****暦年齢または人生段階だけ**で資格を失わせてはならない。
 - **居住は年齢規則ではない：**[第6節 有権者への参加](#6-joining-the-electorate)の居住期間は全感覚主体に等しく適用される。
-- **能力要件：**能力、容量、役割適性の要件は、[**実質的公正**](definitions/community_and_fairness.md#defp-s35-substantive-fairness)、[**比例性**](definitions/harm_and_proportionality.md#defa-i7-proportionality)、[**必要性**](definitions/harm_and_proportionality.md#defa-i6-necessity)を含む**第3章とそのサブコア**を満たし、**隠れた年齢差別**となってはならない。
+- **能力要件：**能力、容量、役割適性の要件は、[**実質的公正**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness)、[**比例性**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)、[**必要性**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)を含む**第3章とそのサブコア**を満たし、**隠れた年齢差別**となってはならない。
 - **停止と回復：**この参加の停止と回復は同じ憲法上および組込基準に従い、**適用される適格性制限の付与と解除に連動する**。
 
 <a id="6-joining-the-electorate"></a>

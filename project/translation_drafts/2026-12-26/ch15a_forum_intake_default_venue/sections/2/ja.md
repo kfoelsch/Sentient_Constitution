@@ -24,10 +24,10 @@
 
 - 前文：
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad): 四要素はいずれも固定された原則的な場に依存する。
-    - [参加](definitions/apex_participation_leg.md#participation): 感覚主体は弁護士の案内なしに場を見つけられる。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability): 主たる場は事前に分かる。
-    - [監督](definitions/apex_oversight_leg.md#oversight): 振り分け窓口は事件を判断できない。
-    - [適時性](definitions/apex_timeliness_leg.md#timeliness): 所管を争う間も事件は停滞しない。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation): 感覚主体は弁護士の案内なしに場を見つけられる。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability): 主たる場は事前に分かる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight): 振り分け窓口は事件を判断できない。
+    - [適時性](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 所管を争う間も事件は停滞しない。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims): [継続性](core_00.000_preamble.md#continuity), 適切な場に早く届く争いは長期の害が少ない。
 - 第2章の原則：
   - [§3.1 公平性](core_02.000_values_principles.md#31-fairness): 固定された原則的な場はまず公正の問題である。

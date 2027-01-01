@@ -25,8 +25,8 @@ Captura, manipulação de provas e dominação de mercados ou informações repe
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os pilares abrangidos por este arquivo:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): formas repetidas de ataque recebem resposta consistente;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): revisores reconhecem o mesmo padrão do mesmo modo;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): formas repetidas de ataque recebem resposta consistente;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): revisores reconhecem o mesmo padrão do mesmo modo;
   - [Dois Fins Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos a que serve este arquivo:
     - [Florescimento](core_00.000_preamble.md#flourishing): sencientes são protegidos de táticas que de outro modo se repetiriam;
     - [Continuidade](core_00.000_preamble.md#continuity): reconhecer padrões cedo evita o desgaste das proteções;

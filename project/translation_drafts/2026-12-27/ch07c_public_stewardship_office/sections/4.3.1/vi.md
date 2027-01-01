@@ -25,4 +25,4 @@ Triển vọng theo dõi điều kiện dân số, công nghệ, tài nguyên v�
     - xu hướng chi phí các nhu yếu phẩm như năng lượng, thực phẩm, nhà ở, vật liệu chủ chốt và lao động;
     - chu kỳ kinh tế: nền kinh tế đang ở đâu trong chu kỳ và nguy cơ, mức độ, thời điểm có thể suy thoái;
     - chuyển dịch công việc và việc làm, gồm cả công việc do tự động hóa đảm nhiệm; và
-    - tình trạng [Năng lực Sản xuất](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity), gồm sự già hóa và thay thế cơ sở hạ tầng;
+    - tình trạng [Năng lực Sản xuất](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity), gồm sự già hóa và thay thế cơ sở hạ tầng;

@@ -12,5 +12,5 @@
 
 - временные записи и подтверждения урегулированы или заменены;
 - временные полномочия прекращены;
-- опубликована [Хартия принятия](definitions/adoption_and_transition.md#defc-i1-adoption-charter); и
-- в архив помещен [Реестр перехода при принятии](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) с полной сохраненной историей.
+- опубликована [Хартия принятия](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter); и
+- в архив помещен [Реестр перехода при принятии](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) с полной сохраненной историей.

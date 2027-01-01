@@ -24,10 +24,10 @@ O direito de contestar depende do foro que o ouve. Se os adotantes pudessem deix
 
 - Preâmbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): as partes cobertas por este arquivo:
-    - [Participação](definitions/apex_participation_leg.md#participation): um ser senciente apresenta sem precisar de instituição e sabe para onde vai cada impugnação;
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): ninguém conhece impugnação de sua própria determinação;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): captura e falhas processuais vão a um Foro de Integridade com reserva;
-    - [Tempestividade](definitions/apex_timeliness_leg.md#timeliness): os prazos de cada nível correm desde o recebimento de cada impugnação;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): um ser senciente apresenta sem precisar de instituição e sabe para onde vai cada impugnação;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): ninguém conhece impugnação de sua própria determinação;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): captura e falhas processuais vão a um Foro de Integridade com reserva;
+    - [Tempestividade](definitions/subcore_03.apex_timeliness_leg.md#timeliness): os prazos de cada nível correm desde o recebimento de cada impugnação;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os fins atendidos por este arquivo:
     - [Florescimento](core_00.000_preamble.md#flourishing): Registros de Posição errados ou mal utilizados podem ser corrigidos;
     - [Continuidade](core_00.000_preamble.md#continuity): uma Transição de Adoção permanece íntegra sem ser repetida;

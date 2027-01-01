@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">出典</span></strong></summary>
 
 - 上流：[第XXXIII-B条](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness)（*抑制義務、提供義務、執行準備*）。
-- 併読：[稼働開始](definitions/system_certification.md#defc-i18-go-live)。
+- 併読：[稼働開始](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live)。
 
 </details>
 

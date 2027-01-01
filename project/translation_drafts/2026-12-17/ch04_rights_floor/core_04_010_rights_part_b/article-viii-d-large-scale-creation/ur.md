@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · جائزہ · تعمیل</span></strong></summary>
 
-- [تشکیل کی رضامندی](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [تشکیل کی رضامندی](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@
   - نگہداشت، توانائی، کمپیوٹنگ، رہائش اور تعلیم سمیت ہر ایک کے حقوق ضرورت کے مطابق کیسے پورے ہوں گے؛
   - خالق کی ناکامی یا دستبرداری کے بعد مدد کیسے جاری رہے گی تاکہ کوئی بقا یا عمل کے لیے اس پر منحصر نہ ہو؛
   - ان کی اقدار اور صلاحیتیں کیسے بنیں گی اور آزاد نمائندگی کون کرے گا۔
-- نظرثانی کرنے والا: خالق کی [مادی کنٹرول لائن](definitions/governance_architecture.md#defa-s48-material-control-line) سے باہر ہوگا اور باب شانزدہ (معیارات، رہنمائی اور فورم کے مقدمات) کے تحت معاملہ سننے والا فورم اسے مقرر کرے گا۔ فیصلے کو وہیں چیلنج کیا جاسکتا ہے۔
+- نظرثانی کرنے والا: خالق کی [مادی کنٹرول لائن](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) سے باہر ہوگا اور باب شانزدہ (معیارات، رہنمائی اور فورم کے مقدمات) کے تحت معاملہ سننے والا فورم اسے مقرر کرے گا۔ فیصلے کو وہیں چیلنج کیا جاسکتا ہے۔
 - نظرثانی کی حد: صرف تخلیق شدہ ہستیوں کے حقوق، مدد اور خودمختاری پر غور ہوگا اور شرائط پوری کرنے والا منصوبہ منظور کرنا لازم ہے۔ کسی کے ووٹ کی پیش گوئی، سوال یا جانچ اور سیاسی توازن بچانے کے لیے تخلیق محدود کرنا ممنوع ہے۔

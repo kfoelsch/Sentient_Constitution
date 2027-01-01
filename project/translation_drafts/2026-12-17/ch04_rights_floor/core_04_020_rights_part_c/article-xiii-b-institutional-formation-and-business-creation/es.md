@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - Léase junto con: Capítulo Tres
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [Límites](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [Límites](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [Artículo III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [Artículo XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [Artículo XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [Artículo XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [Artículo XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- Destino: [Artículo X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [Artículo XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- Destino: [Artículo X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [Artículo XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definiciones · Evaluación · Cumplimiento</span></strong></summary>
 
-- [Creación de sistemas](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [Creación de negocios](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [No exclusión de la sentiencia](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [Necesidad](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Proporcionalidad](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Creación de sistemas](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [Creación de negocios](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [No exclusión de la sentiencia](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [Necesidad](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Proporcionalidad](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@ Artículo XIII-A · XIII-C · XIII-D
 
 **El derecho y su condición:**
 
-- **Derecho a crear instituciones y empresas:** todo sentiente tiene derecho a crear, establecer, dirigir y desarrollar nuevas instituciones y empresas, sujeto a [No exclusión de la sentiencia](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion). Esto comprende:
+- **Derecho a crear instituciones y empresas:** todo sentiente tiene derecho a crear, establecer, dirigir y desarrollar nuevas instituciones y empresas, sujeto a [No exclusión de la sentiencia](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion). Esto comprende:
 
-  - instituciones sin fines comerciales —educativas, culturales, científicas, de ayuda mutua, comunitarias, de gobernanza de bienes comunes y formas comparables— según [Creación de sistemas](definitions/collective_choice_and_association.md#defp-s25-system-creation); y
+  - instituciones sin fines comerciales —educativas, culturales, científicas, de ayuda mutua, comunitarias, de gobernanza de bienes comunes y formas comparables— según [Creación de sistemas](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation); y
 
-  - empresas comerciales —empresas unipersonales, sociedades, corporaciones, cooperativas comerciales, negocios basados en plataformas y formas comparables— según [Creación de negocios](definitions/collective_choice_and_association.md#defp-s22-business-creation), incluidas las vías de acceso a capital, entrada al mercado y licencias necesarias para crearlas y operarlas.
+  - empresas comerciales —empresas unipersonales, sociedades, corporaciones, cooperativas comerciales, negocios basados en plataformas y formas comparables— según [Creación de negocios](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation), incluidas las vías de acceso a capital, entrada al mercado y licencias necesarias para crearlas y operarlas.
 
   El derecho comprende dar existencia a instituciones nuevas, no solo participar en las que ya existen.
 
@@ -78,7 +78,7 @@ La formación y dirección exigen alineación auténtica con el propósito decla
 
   - La intención se determina por la conducta verificable del fundador o titular, el diseño y control de la Parte Operadora, sus recompensas y las declaraciones del sentiente. Una declaración, llamado o plan verificado que afirme que otros merecen daño o discriminación prohibida cuenta como evidencia de intención de dañar según §7.5 del Capítulo Dos. Se juzga lo que expresa, pide o hace, cualquiera que sea su etiqueta religiosa, política o ideológica. La creencia o pertenencia por sí sola no perjudica al sentiente, ni una mera declaración de buena intención lo favorece. Las salvaguardas de las declaraciones constan en el Capítulo Cinco §7. [Artículo VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **Límites:** Los límites de los derechos de creación excluyen instituciones o empresas diseñadas para vulnerar las restricciones constitucionales, socavar la Seguridad o la Verdad mediante daño o engaño sobre propósito, control o intereses, o concentrar poder contra la estructura del mercado del Capítulo Dos §11. [Límites](definitions/collective_choice_and_association.md#creation-rights-limits) · [Límites](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **Límites:** Los límites de los derechos de creación excluyen instituciones o empresas diseñadas para vulnerar las restricciones constitucionales, socavar la Seguridad o la Verdad mediante daño o engaño sobre propósito, control o intereses, o concentrar poder contra la estructura del mercado del Capítulo Dos §11. [Límites](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [Límites](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **Prohibición de denegación indirecta:** este derecho no puede frustrarse mediante:
 
@@ -110,13 +110,13 @@ Las barreras de XIII-A nunca impiden que otros formen o dirijan una Parte Operad
 
   - la reunión y la asociación están comprendidas en **Artículo XII-A**;
 
-  - la organización de trabajadores dentro de sistemas productivos existentes está comprendida en [Organización colectiva](definitions/collective_choice_and_association.md#defp-s23-collective-organization), conforme al **Artículo III-C**; y
+  - la organización de trabajadores dentro de sistemas productivos existentes está comprendida en [Organización colectiva](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization), conforme al **Artículo III-C**; y
 
-  - cuando una institución o empresa creada afecte materialmente a otras personas, se le aplican los derechos de las partes interesadas de los **Artículo X-C** · **XIV**. [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - cuando una institución o empresa creada afecte materialmente a otras personas, se le aplican los derechos de las partes interesadas de los **Artículo X-C** · **XIV**. [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 Artículo X-C · XIV
 
-**Implementación:** El registro, la adopción de una Carta del Sistema o Institucional, el tratamiento fiscal, la responsabilidad, la regulación de valores y la vía de disolución quedan a los textos de implementación bajo la disciplina de incorporación del Capítulo Veintitrés. No pueden restringir el derecho más allá de las tres barreras de XIII-A, la espera de preparación antes de operar, la recertificación de XIII-C y la licencia y autorización práctica de XIII-D. [Carta del Sistema](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [Carta Institucional](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**Implementación:** El registro, la adopción de una Carta del Sistema o Institucional, el tratamiento fiscal, la responsabilidad, la regulación de valores y la vía de disolución quedan a los textos de implementación bajo la disciplina de incorporación del Capítulo Veintitrés. No pueden restringir el derecho más allá de las tres barreras de XIII-A, la espera de preparación antes de operar, la recertificación de XIII-C y la licencia y autorización práctica de XIII-D. [Carta del Sistema](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [Carta Institucional](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - Artículo XIII-A · XIII-C · XIII-D
 

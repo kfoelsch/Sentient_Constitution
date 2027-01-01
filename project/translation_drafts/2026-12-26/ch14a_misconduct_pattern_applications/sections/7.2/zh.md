@@ -31,27 +31,27 @@
 - **阅读：**
   - 参照：
     - **依赖与连锁影响：**
-      - [依赖](definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
-      - [连锁故障](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure),
+      - [依赖](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency),
+      - [连锁故障](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure),
     - **安全与可逆性：**
-      - [安全（宪法约束）](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-      - [可逆性](definitions/safety_resilience_emergency.md#defc-s64-reversibility),
+      - [安全（宪法约束）](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+      - [可逆性](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility),
     - **损害、实质性与俘获：**
-      - [损害](definitions/harm_and_proportionality.md#defa15-harm),
-      - [实质性](definitions/materiality_and_scrutiny.md#defo-s16-materiality),
-      - [系统俘获](definitions/capture_and_resistance.md#defc-s102-system-capture).
+      - [损害](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm),
+      - [实质性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality),
+      - [系统俘获](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定义 (O · M · A · C)</span></strong></summary>
 
-- [依赖](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [连锁故障](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](definitions/safety_resilience_emergency.md#cascading-failure-a) · [A](definitions/safety_resilience_emergency.md#cascading-failure-a) · [C](definitions/safety_resilience_emergency.md#cascading-failure-c)
-- [安全（宪法约束）](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/safety_resilience_emergency.md#safety-constraint-c)
-- [可逆性](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
-- [损害](definitions/harm_and_proportionality.md#defa15-harm) · [O](definitions/harm_and_proportionality.md#defa15-harm) · [M](definitions/harm_and_proportionality.md#harm-a) · [A](definitions/harm_and_proportionality.md#harm-a) · [C](definitions/harm_and_proportionality.md#harm-c)
-- [系统俘获](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [依赖](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [连锁故障](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#cascading-failure-c)
+- [安全（宪法约束）](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-c)
+- [可逆性](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
+- [损害](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa15-harm) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#harm-c)
+- [系统俘获](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 
@@ -201,7 +201,7 @@
   - **安全**；
 - **可逆性、证据与恢复：**
   - 可行时的**可逆性**；
-  - [证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)；以及
+  - [证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)；以及
   - 及时恢复或复核路径。
 
 不得以安全、维护、所有权、预算或紧急情况为托词实施以下任何事项：

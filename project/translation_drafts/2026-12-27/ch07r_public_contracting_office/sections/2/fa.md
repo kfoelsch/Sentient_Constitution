@@ -26,7 +26,7 @@
 
 - دیباچه:
   - [دو پرسش بنیادین](core_00.000_preamble.md#two-fundamental-questions): پول عمومی باید تحویل صادقانه را پاداش دهد و هرگز بابت اضافه‌هزینه یا نقص نپردازد;
-  - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): [پاسخگویی](definitions/apex_accountability_leg.md#accountability) و [نظارت](definitions/apex_oversight_leg.md#oversight), زیرا هر امتیاز پیشنهاد، دستور تغییر و نتیجه کیفیت عمومی می‌ماند;
+  - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability) و [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight), زیرا هر امتیاز پیشنهاد، دستور تغییر و نتیجه کیفیت عمومی می‌ماند;
 - اصول فصل دوم:
   - [ساختار بازار](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [فصل دوم §19.1.1 آنچه مشوق‌ها باید انجام دهند](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

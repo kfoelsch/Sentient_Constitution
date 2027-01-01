@@ -11,7 +11,7 @@
 
 [§3.2.3 Yarışmalı seçim, muhalefetin korunması ve barışçıl halefiyet](#323-contested-selection-opposition-protection-and-peaceful-succession) bölümündeki demokratik kurum asgari denetimleri her yetkilendirmeyi ve her tasarımı kapsar.
 
-- Bu denetimler [**Kurucu Anayasal Seçim**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (üçüncü bölüm (Temel Tanımlar)) ve mekanizma kapsamındaki diğer tüm yetkilendirme işlemleri için geçerlidir.
+- Bu denetimler [**Kurucu Anayasal Seçim**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (üçüncü bölüm (Temel Tanımlar)) ve mekanizma kapsamındaki diğer tüm yetkilendirme işlemleri için geçerlidir.
 - Denetimler **mekanizma bakımından tarafsızdır**. Tek bir siyasal düzen türünü zorunlu kılmaz ve temsil, kura, federe onay, **antlaşma, sözleşme veya Anayasal Şart** ile bunların karma tasarımlarına eşit biçimde uygulanır.
 - **XII-A Maddesi** (*Toplanma, muhalefet ve barışçıl protesto*) kapsamında korunan, iktidardakilere muhalefet etmek veya barışçıl protestoda bulunmak hiç kimseyi yönetime katılma hakkından yoksun bırakmamalıdır ([*Muhalefet ve barışçıl protesto tabanı*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)). Bu davranış
     - yönetimde oy verme, aday olma, görev üstlenme, bir forumda yer alma veya geri çağırmaya katılma hakkını azaltmamalı ve

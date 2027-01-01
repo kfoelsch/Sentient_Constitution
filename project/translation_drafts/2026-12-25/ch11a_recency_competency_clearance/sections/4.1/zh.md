@@ -32,5 +32,5 @@
 <a id="roles-that-could-cause-severe-irreversible-harm"></a>
 **可能造成严重且不可逆伤害的角色。** 若角色可让持有人造成无法挽回的严重伤害，门槛须要求在类似角色的条件下取得、经独立验证的强有力可靠性证据。无论载体为何，对每个有感知者均适用同一门槛。
  - **检查由本人选择：** 有感知者可主动提供内部状态检查作为部分证据。任何人不得强求、施压或将其设为达到门槛的唯一途径。
-  - **自愿检查的条件：** 须有本人[同意](definitions/agency_consent_expression.md#defp-s12-consent)，可获得独立代表，且范围不得超过所述问题。结果为[副编4-D §7 Type N：神经认知与内部数据](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data)下的**Type N**数据，仅用于该许可，随后封存。
+  - **自愿检查的条件：** 须有本人[同意](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent)，可获得独立代表，且范围不得超过所述问题。结果为[副编4-D §7 Type N：神经认知与内部数据](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data)下的**Type N**数据，仅用于该许可，随后封存。
   - **拒绝不产生其他代价：** 拒绝不构成违规或不可靠证据，也不启动地位记录。不影响其权利、持续运行或其他工作和许可。

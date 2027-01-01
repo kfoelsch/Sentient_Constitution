@@ -11,9 +11,9 @@ Usaha yang dijalankan oleh satu atau beberapa sentien dapat menempatkan kursi ve
 
 **Independensi kelompok:**
 
-- **Independen dari bisnis:** Pemegang kursi [independen](definitions/governance_architecture.md#independence) dari bisnis pemrakarsa. Ia berada di luar [Garis Kendali Material](definitions/governance_architecture.md#defa-s48-material-control-line) bisnis tersebut, dan keputusan dalam tindakan itu tidak memberinya kepentingan. Pemasok, pemberi pinjaman, pemilik tempat usaha, atau pelanggan yang menjadi tumpuan bisnis tidak independen untuk tindakan terkait ketergantungan tersebut, seperti sengketa atas kontrak pemasok itu sendiri, karena tindakan itu juga menentukan sesuatu bagi mereka.
+- **Independen dari bisnis:** Pemegang kursi [independen](definitions/subcore_03.accountability_governance_architecture.md#independence) dari bisnis pemrakarsa. Ia berada di luar [Garis Kendali Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) bisnis tersebut, dan keputusan dalam tindakan itu tidak memberinya kepentingan. Pemasok, pemberi pinjaman, pemilik tempat usaha, atau pelanggan yang menjadi tumpuan bisnis tidak independen untuk tindakan terkait ketergantungan tersebut, seperti sengketa atas kontrak pemasok itu sendiri, karena tindakan itu juga menentukan sesuatu bagi mereka.
 
-- **Satu peta untuk kelompok:** Kelompok menerbitkan satu [Peta Peran Piagam](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) untuk kursi yang ditampungnya, dan setiap anggota dapat mengadopsinya melalui rujukan. Peta milik anggota sendiri tetap menyebutkan pengganti dan jalur independennya.
+- **Satu peta untuk kelompok:** Kelompok menerbitkan satu [Peta Peran Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) untuk kursi yang ditampungnya, dan setiap anggota dapat mengadopsinya melalui rujukan. Peta milik anggota sendiri tetap menyebutkan pengganti dan jalur independennya.
 
 - **Saling melayani:** Anggota boleh mengisi kursi satu sama lain untuk tindakan yang berbeda. Dua anggota tidak boleh memeriksa tindakan satu sama lain sebagai pasangan tertutup, dan rotasi tidak boleh mengarahkan tindakan kepada pemegang yang berada dalam garis kendali pemrakarsanya.
 
@@ -29,7 +29,7 @@ Usaha yang dijalankan oleh satu atau beberapa sentien dapat menempatkan kursi ve
 - **Batas penerimaan:** Kelompok boleh menolak atau menunda pemohon karena alasan yang terkait dengan kemampuan layanan kelompok, agar kelompok tidak dipaksa menanggung lebih dari kapasitasnya. Alasan tersebut mencakup:
   - **Kapasitas:** volume tindakan yang mengikat secara material dan diperkirakan dari pemohon akan menghabiskan kapasitas yang diandalkan anggota saat ini. Kelompok boleh membatasi volume yang diterima dari anggota mana pun atau membuat daftar tunggu;
   - **Kecocokan:** jenis atau kelas tindakan pemohon berada di luar kualifikasi dan kapasitas staf pemegang kursi kelompok, misalnya pekerjaan yang membutuhkan redundansi kompetensi melebihi kemampuan kelompok ([§7.6](#76-stake-class-and-what-does-not-justify-a-merger));
-  - **Independensi:** pemegang kursi kelompok tidak dapat menangani tindakan pemohon secara independen karena pemohon berada dalam [Garis Kendali Material](definitions/governance_architecture.md#defa-s48-material-control-line) salah satu dari mereka; dan
+  - **Independensi:** pemegang kursi kelompok tidak dapat menangani tindakan pemohon secara independen karena pemohon berada dalam [Garis Kendali Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) salah satu dari mereka; dan
   - **Perilaku:** pemohon pernah melanggar ketentuan kelompok yang dipublikasikan atau tidak bersedia menerimanya.
 
 - **Penerapan batas:** Setiap batas penerimaan:
@@ -41,7 +41,7 @@ Usaha yang dijalankan oleh satu atau beberapa sentien dapat menempatkan kursi ve
 
 **Biaya, keluar, dan data:**
 
-- **Tidak menjebak:** Ketentuan kelompok tidak boleh membuat kursi menjadi biaya yang tidak sanggup ditanggung bisnis ([Beban yang Dapat Dihindari](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+- **Tidak menjebak:** Ketentuan kelompok tidak boleh membuat kursi menjadi biaya yang tidak sanggup ditanggung bisnis ([Beban yang Dapat Dihindari](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
 
 - **Keluar:** Anggota yang keluar membawa serta catatannya. Kelompok tidak boleh menahan catatan itu atau mensyaratkan agar catatan ditinggalkan sebelum anggota boleh keluar. Kelompok:
   - memberikan ekspor lengkap Act Record dan data di dalamnya kepada anggota dalam format yang dapat digunakan oleh anggota atau host baru ([S4-B §7.2](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability)), serta mengungkapkan terlebih dahulu batas hukum apa pun atas ekspor tersebut;

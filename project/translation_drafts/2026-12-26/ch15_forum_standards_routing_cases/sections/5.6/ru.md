@@ -9,7 +9,7 @@
 
 #### 5.6 Оспаривание реестров перехода принятия
 
-Оспаривание [Запись перехода к принятию](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) — [Дело на рассмотрении](definitions/forums_and_routing.md#defa215-review-case). Полные правила в [Подъядро 15-B §7 Оспаривание записей перехода к принятию](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Гарантии таковы:
+Оспаривание [Запись перехода к принятию](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) — [Дело на рассмотрении](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Полные правила в [Подъядро 15-B §7 Оспаривание записей перехода к принятию](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Гарантии таковы:
 
 - **Что можно оспорить:** затронутое чувствующее существо, институт, сообщество или надзорный орган может оспорить пороговое решение, заявление о готовности к исполнению, непроверяемую запись, превышение временных полномочий или выдачу предварительной записи за окончательную.
 - **Независимое слушание:** ни ведомство принимающей стороны, ни владелец журнала, ни орган перехода принятия, ни сторона, принявшая решение, не занимает места при пересмотре.

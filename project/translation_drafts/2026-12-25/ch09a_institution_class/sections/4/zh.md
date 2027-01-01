@@ -41,7 +41,7 @@
    - 适用[Subcore 8-B §4.3 Time-Consistency Constraint](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint)。可预见的中长期安全、真相或福祉损害尚未解决时，近期指标、局部合规和短期效率并不足够。以此为代价奖励短期结果的结构构成认定事项。
    - 有关激励健全性的机构义务由**CI-4.215**（*资源管理与激励健全性*）规定，此处引用而不重述。
 5. **角色图与保管：**
-   - [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)列明的职位须实际存在，按其所述由人员或替代者担任，并在机构为对象的任何机构认证记录方面与该机构[independent](definitions/governance_architecture.md#independence)。
+   - [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)列明的职位须实际存在，按其所述由人员或替代者担任，并在机构为对象的任何机构认证记录方面与该机构[independent](definitions/subcore_03.accountability_governance_architecture.md#independence)。
    - 独立渠道须可实际使用。
    - 未安置的席位、失去功能的职位或处于机构自身指挥线内的记录保管者均构成认定事项。
 6. **所引用的各系统认证是否有效：**
@@ -54,7 +54,7 @@
        - 谁实际指挥任职者
        - 任职者因何获得薪酬和晋升
        - 任职者在该职能中可核实地做过什么
-       - 任何人，包括任职者，是否因进行[protected report](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)或拒绝违法或违宪指令（[Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)）而受到惩罚
+       - 任何人，包括任职者，是否因进行[protected report](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)或拒绝违法或违宪指令（[Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)）而受到惩罚
      - 未担任受涵盖职位的工作人员不逐一检查。[Chapter Five §7.6 Staff Safeguards Check](core_05.000_charters.md#76-staff-safeguards-check)涵盖他们，论坛同样依据观察到的运营进行测试。其问题包括：
        - 机构的任命、薪酬、晋升和解职规则是否避免奖励违背其声明目的的工作
        - 是否存在受保护的报告渠道，使用该渠道或拒绝违法或违宪指令的工作人员是否未受惩罚

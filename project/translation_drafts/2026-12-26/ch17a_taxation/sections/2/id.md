@@ -26,9 +26,9 @@ Pajak adalah cara paling umum suatu polity mengambil sesuatu dari makhluk berind
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa berkas ini:
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): pajak ditetapkan secara terbuka oleh majelis pilihan komunitas, dan setiap wajib pajak dapat memahami serta menggugat tuntutannya;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): setiap pajak dan keringanan disahkan, dicatat, dihitung biayanya, dan dipertanggungjawabkan;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): pemungutan diaudit, penegakan dapat ditinjau, dan hasil diukur serta dipublikasikan;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): pajak ditetapkan secara terbuka oleh majelis pilihan komunitas, dan setiap wajib pajak dapat memahami serta menggugat tuntutannya;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): setiap pajak dan keringanan disahkan, dicatat, dihitung biayanya, dan dipertanggungjawabkan;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): pemungutan diaudit, penegakan dapat ditinjau, dan hasil diukur serta dipublikasikan;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Berkembang](core_00.000_preamble.md#flourishing): pajak tidak pernah menyentuh kebutuhan hidup makhluk berindra, dan biaya kepatuhan dijaga rendah;
     - [Kesinambungan](core_00.000_preamble.md#continuity): pendapatan stabil, memadai, dan ditanggung luas menjaga lembaga publik tetap berjalan;

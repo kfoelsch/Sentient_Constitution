@@ -22,10 +22,10 @@
 
 清单并非封闭。其他类型机构通过全部测试即可指定。首次指定清单以外的类型属章程修订权限（**CI-6.205 §6.3**（*最低字段（设立模板）*）字段 7）下的修订，须有通知和质疑途径。新增已使用类型的机构属持有者变更。由测试决定。
 - **各席持有者测试。** 适用于保管者及其替代者、开启授权者和质疑席，但仅涉及保管的测试除外。
-  - **控制线之外。** 须位于对象、各主张者及质疑者的 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) 之外。任命、资助、纪律、共同治理机构及共同控制若给予任何一方对该记录所涉机构的实际权力，均计入；仅有成员身份不计。可就相关行为接纳、处分或驱逐对象或主张者，或受其资助的机构不合格。因此专业协会拥有此权力时不得保管其成员行为记录。此限仅针对这些记录席，行为本身的席位仍由 [章 6 §7 按比例调整与合并承载](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)（*联合专业实践*）规范。
+  - **控制线之外。** 须位于对象、各主张者及质疑者的 [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) 之外。任命、资助、纪律、共同治理机构及共同控制若给予任何一方对该记录所涉机构的实际权力，均计入；仅有成员身份不计。可就相关行为接纳、处分或驱逐对象或主张者，或受其资助的机构不合格。因此专业协会拥有此权力时不得保管其成员行为记录。此限仅针对这些记录席，行为本身的席位仍由 [章 6 §7 按比例调整与合并承载](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)（*联合专业实践*）规范。
   - **席位分离。** 任何机构不得兼任同一记录三席中的两席，不得既核实又录入。
   - **不得互持或循环持有。** 两采纳者不得同时或在同一次计划章程审查内轮流持有彼此记录；三者以上形成将控制权返回对象的环路同样不合格。
-  - **连续性。** 公布保管时长，依 [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) 保全审计轨迹，终止、退出或被替换时连同完整轨迹移交保管。
+  - **连续性。** 公布保管时长，依 [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) 保全审计轨迹，终止、退出或被替换时连同完整轨迹移交保管。
   - **质疑途径。** 公布途径并在收到质疑当天转交质疑席。
   - **免费。** 不向对象或任何主张者收取记录费用。
   - **披露。** 行动前公布资助者、治理者及与章程方、主张者或质疑者的一切往来，以供外部检验其他测试。

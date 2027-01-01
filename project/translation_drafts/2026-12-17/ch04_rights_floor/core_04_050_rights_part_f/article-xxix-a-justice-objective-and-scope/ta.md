@@ -15,16 +15,16 @@
   - [அத்தியாயம் இரண்டு §3.3 இழிவுபடுத்தாத நடைமுறை](core_02.000_values_principles.md#33-anti-degrading-process) (2.000 §3.3), மற்றும்
   - [§20 ஒருங்கிணைந்த பயன்பாடு](core_02.050_governance_incentive_application.md#20-integrated-application).
 - கீழ்நிலை: [அத்தியாயம் பன்னிரண்டு §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*மீறல், திருத்தம் மற்றும் தடுப்பு*); [கட்டுரை XXIX-B](#article-xxix-b-restriction-floors) (*கட்டுப்பாட்டு அடித்தளங்கள்*).
-- இவற்றுடன் படிக்கவும்: [கொடுமை](definitions/harm_and_proportionality.md#defa13-cruelty) (*கொடுமைத் தடுப்பு அடித்தளத்தில் துன்பத்தைத் தானே முடிவாக்கும் தரத்திற்கான அத்தியாயம் மூன்றின் வரையறை இடம்*).
+- இவற்றுடன் படிக்கவும்: [கொடுமை](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) (*கொடுமைத் தடுப்பு அடித்தளத்தில் துன்பத்தைத் தானே முடிவாக்கும் தரத்திற்கான அத்தியாயம் மூன்றின் வரையறை இடம்*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [தீர்ப்பளித்தலும் தகராறு தீர்வும்](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
-- [கொடுமை](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [நிவாரணமும் சீரமைப்பும்](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [தீர்ப்பளித்தலும் தகராறு தீர்வும்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [கொடுமை](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
+- [நிவாரணமும் சீரமைப்பும்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -39,5 +39,5 @@
   - திருப்பளிப்பு, சீரமைப்பு, நடத்தை அல்லது அமைப்பை மாற்றுதல் மூலம் திருத்தத்தை உறுதி செய்தல்;
   - சாத்தியமான இடங்களில் மறுவாழ்வு, பாதுகாப்புகள், நீடித்த கட்டுப்பாடுகள் மூலம் மீண்டும் நிகழ்வதைத் தடுத்தல்;
   - **துணைமையங்கள் 10-B மற்றும் 10-D** (*நிலைப் பதிவுகள் மற்றும் நிலை அளவீடு*) கீழ், அதிகாரப்பூர்வப் பதிவிலுள்ள சான்றுகள் ஆதரிக்கும் வகையில் புகழையும் விளைவுகளையும் சரியான செயற்பாட்டாளர்களுக்குச் சேர்த்தல்.
-- **கொடுமைத் தடுப்பு அடித்தளம்:** துன்பத்தைத் தானே ஒரு முடிவாக ஏற்படுத்த நீதி நிர்வகிக்கப்படக்கூடாது. அத்தியாயம் மூன்றில் இதற்குரிய இடம் [கொடுமை](definitions/harm_and_proportionality.md#defa13-cruelty) ஆகும்.
+- **கொடுமைத் தடுப்பு அடித்தளம்:** துன்பத்தைத் தானே ஒரு முடிவாக ஏற்படுத்த நீதி நிர்வகிக்கப்படக்கூடாது. அத்தியாயம் மூன்றில் இதற்குரிய இடம் [கொடுமை](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) ஆகும்.
 <a id="article-xxix-b-restriction-floors"></a>

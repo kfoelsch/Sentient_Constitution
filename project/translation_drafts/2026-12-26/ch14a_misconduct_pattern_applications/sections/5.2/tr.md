@@ -22,26 +22,26 @@
 - Bütünlük ve yönetişim bağlamı: nihai On Dördüncü Bölüm nitelendirmesi temel mesele olduğunda Bütünlük ailesi yönlendirmesi için [On beşinci Bölüm](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000); yönetim yetkisi, gözeticilik veya rol meşruiyeti esaslı çarpıtıldığında [On dokuzuncu Bölüm](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000); hukuka ya da anayasaya aykırı emir korunan hakları, itirazı, incelemeyi veya giderimi etkilediğinde [Dördüncü Bölüm](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Haklar Tabanı.
 - Birlikte oku:
   - **Hesap verebilirlik:**
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability),
-    - [Kolektif Hesap Verebilirlik Başarısızlığı](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure),
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [Kolektif Hesap Verebilirlik Başarısızlığı](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure),
   - **Coercion ve contest:**
-    - [Zorlama ve Manipülasyon](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-    - [İtiraz Edilebilirlik](definitions/accountability_and_redress.md#defa-s17-contestability),
+    - [Zorlama ve Manipülasyon](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+    - [İtiraz Edilebilirlik](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
   - **Fairness ve reporting:**
-    - [Usuli Adalet](definitions/community_and_fairness.md#defp-s31-procedural-fairness), and
-    - [Korunan Bildirim](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+    - [Usuli Adalet](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), and
+    - [Korunan Bildirim](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
 
-- [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Kolektif Hesap Verebilirlik Başarısızlığı](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [Zorlama ve Manipülasyon](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [İtiraz Edilebilirlik](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Usuli Adalet](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Korunan Bildirim](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Kolektif Hesap Verebilirlik Başarısızlığı](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [Zorlama ve Manipülasyon](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [İtiraz Edilebilirlik](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Usuli Adalet](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Korunan Bildirim](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@ Aktör hukuka veya anayasaya aykırı talimatı esaslı biçimde doğurmuş, mü
 Davranış yalnız aşağıdaki esaslı etkilerden birine sahipse kapsamdadır:
 
 - **Haklar ve muhafaza:**
-  - **Dördüncü Bölüm** Haklar Tabanı, [Anayasal Kısıtlar](definitions/corpus_and_authority.md#defi12-constitutional-constraint), bağlayıcı giderimler veya korunan bildirim ve itiraz yollarının ihlalini yöneltme ya da teşvik etme.
-  - Anayasal muhafaza, doğrulama, yayımlama, denetim, açıklama, [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation) veya kayıt bütünlüğünü çarpıtma, dolanma ya da bastırma.
+  - **Dördüncü Bölüm** Haklar Tabanı, [Anayasal Kısıtlar](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint), bağlayıcı giderimler veya korunan bildirim ve itiraz yollarının ihlalini yöneltme ya da teşvik etme.
+  - Anayasal muhafaza, doğrulama, yayımlama, denetim, açıklama, [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) veya kayıt bütünlüğünü çarpıtma, dolanma ya da bastırma.
 - **İtiraz ve geri alma:**
   - İtiraz, gözetim, inceleme, uygulama veya giderim yollarını engelleme, caydırma, geciktirme ya da seçici biçimde zayıflatma.
   - Haklar Tabanının aşınmasını, esaslı geri almayı, sistemin ele geçirilmesini veya eşdeğer yapısal dolanmayı doğurma.

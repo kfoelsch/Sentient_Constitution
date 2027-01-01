@@ -29,9 +29,9 @@ Logika yang sama berlaku bagi kegagalan. Bila perintah sejenis berulang kali tid
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): pembekuan, penyitaan, atau kekuatan hanya digunakan menurut aturan ketat yang dapat ditinjau;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): tindakan kuat ini diawasi ketat karena kekuatannya;
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): tindakan dipakai hanya selama diperlukan;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): pembekuan, penyitaan, atau kekuatan hanya digunakan menurut aturan ketat yang dapat ditinjau;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): tindakan kuat ini diawasi ketat karena kekuatannya;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): tindakan dipakai hanya selama diperlukan;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Kesejahteraan](core_00.000_preamble.md#flourishing): pihak berkesadaran dijaga dari pihak yang masih berbahaya;
     - [Kesinambungan](core_00.000_preamble.md#continuity): pemulihan hak memungkinkan kerugian diperbaiki;

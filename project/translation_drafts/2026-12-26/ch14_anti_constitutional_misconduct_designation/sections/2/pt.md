@@ -16,8 +16,8 @@ Uma violação pode ser grave por si e também atacar o sistema de proteção, p
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os pilares que este capítulo incorpora:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): quem ataca as proteções de que todos dependem deve responder por isso;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): a designação de conduta indevida anticonstitucional é restrita e traz salvaguardas adicionais contra o abuso;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): quem ataca as proteções de que todos dependem deve responder por isso;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): a designação de conduta indevida anticonstitucional é restrita e traz salvaguardas adicionais contra o abuso;
   - [Dois Fins Constitucionais](core_00.000_preamble.md#two-constitutional-aims): os dois objetivos atendidos pelo capítulo:
     - [Florescimento](core_00.000_preamble.md#flourishing): são defendidas as proteções de que cada senciente depende;
     - [Continuidade](core_00.000_preamble.md#continuity): nomear o dano mais grave protege a ordem constitucional ao longo do tempo;

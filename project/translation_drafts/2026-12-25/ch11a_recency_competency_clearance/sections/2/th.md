@@ -25,9 +25,9 @@
 
 - คำนำ
   - [หลักสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่ไฟล์นี้รองรับ
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation) งานไม่เป็นทางการและไม่รับค่าตอบแทนผ่านเกณฑ์เดียวกับคุณวุฒิทางการ
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) น้ำหนักและผลรับรองทุกครั้งแสดงฐานและผู้ที่โต้แย้งได้
-    - [ความทันท่วงที](definitions/apex_timeliness_leg.md#timeliness) คำนวณน้ำหนักอัตโนมัติโดยไม่รออนุมัติด้วยมือ
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation) งานไม่เป็นทางการและไม่รับค่าตอบแทนผ่านเกณฑ์เดียวกับคุณวุฒิทางการ
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) น้ำหนักและผลรับรองทุกครั้งแสดงฐานและผู้ที่โต้แย้งได้
+    - [ความทันท่วงที](definitions/subcore_03.apex_timeliness_leg.md#timeliness) คำนวณน้ำหนักอัตโนมัติโดยไม่รออนุมัติด้วยมือ
   - [เป้าหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims) เป้าหมายทั้งสองที่ไฟล์นี้สนับสนุน
     - [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing) ผู้มีประสบการณ์เข้าถึงบทบาทที่พร้อมโดยไม่มีอุปสรรคเกินจำเป็น
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity) บทบาทที่ผู้อื่นพึ่งพามีผู้มีประสบการณ์ที่พร้อมเป็นผู้ถือ

@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">جایگاه متن (غیرعملیاتی): ساختار فایل و قواعد خواندن</span></strong></summary>
 
-> این فایل **بخشی از قانون اساسی موجودات آگاه** است و **تنها همراه با** باقی متن اصلی که یک متن خوانده می‌شود الزام‌آور است. **فصل بیست و سوم** را در بر دارد، پیوند قانون اساسی به فایل‌های اجرایی ادغام‌شده. همراه با مدخل [**پیکره**](definitions/corpus_and_authority.md#defi13-corpus) در [فصل سوم](core_03.000_definitions_home.md#chapter-three-foundational-definitions) و [فصل‌های بیستم تا بیست و دوم](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) برای ضوابط پذیرش و اعتبار خوانده شود. متن اجرایی ادغام‌شده نباید معنای ماهوی قانون اساسی در فصل‌های یکم تا بیستم، از جمله [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad) و [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims)، را محدود کند. شماره‌ها و ارجاعات با متن یکپارچه مطابقت دارند. ترتیب خواندن، تفکیک متن الزام‌آور و پشتیبان و فراداده نسخه متن در [README.md](README.md) نگهداری می‌شود.
+> این فایل **بخشی از قانون اساسی موجودات آگاه** است و **تنها همراه با** باقی متن اصلی که یک متن خوانده می‌شود الزام‌آور است. **فصل بیست و سوم** را در بر دارد، پیوند قانون اساسی به فایل‌های اجرایی ادغام‌شده. همراه با مدخل [**پیکره**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) در [فصل سوم](core_03.000_definitions_home.md#chapter-three-foundational-definitions) و [فصل‌های بیستم تا بیست و دوم](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) برای ضوابط پذیرش و اعتبار خوانده شود. متن اجرایی ادغام‌شده نباید معنای ماهوی قانون اساسی در فصل‌های یکم تا بیستم، از جمله [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad) و [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims)، را محدود کند. شماره‌ها و ارجاعات با متن یکپارچه مطابقت دارند. ترتیب خواندن، تفکیک متن الزام‌آور و پشتیبان و فراداده نسخه متن در [README.md](README.md) نگهداری می‌شود.
 
 </details>
 
@@ -18,9 +18,9 @@
 <summary><strong><span style="color: #2563eb;">راهنمای خواننده (غیرعملیاتی): جایگاه فصل بیست و سوم و موضوعات آن</span></strong></summary>
 
 > جایگاه این فصل (راهنما):
-> - **مسئولیت قانون اساسی:** پیوند ادغام: کدام فایل‌های **متن اجرایی** پس از پذیرش الزام‌آورند، **تثبیت نسخه** و **زنجیره نگهداری**، **تضمین‌ها** در برابر تغییر خاموش و گریز، **استناد** به تعهدات پذیرفته‌شده در دامنه اعلام‌شده و **چارچوب پذیرش**. جایگاه لایه‌های منبع در **[سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)** در **فصل سوم** و روند تعارض متن و لایه ادغام در **[فصل دوم — §14.4 حل تعارض معنای قانون اساسی](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution)** آمده است؛ هیچ‌یک اینجا تکرار نمی‌شود.
-> - **مسئولیت اجرا:** فایل‌های تعیین‌شده **متن اجرایی** (`corpus_*.md` و فهرست‌های بعدی در مدخل **[**پیکره**](definitions/corpus_and_authority.md#defi13-corpus)** در **فصل سوم**) جزئیات عملیاتی را فراهم می‌کنند؛ این فصل آن لایه را به منبع قانون اساسی دوم **تبدیل نمی‌کند**.
-> - **قاعده منع جابه‌جایی:** پذیرندگان نباید با نقض [**ایمنی (قید قانون اساسی)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) یا [**حقیقت (قید قانون اساسی)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) تعهدات ادغام‌شده را انجام دهند؛ تعهدات فایل اجرایی **همراه با فصل دوم** اعمال می‌شوند و در موارد حاکم تابع قواعد تناسب، ضرورت، ارزیابی سیستمی و تعامل در **فصل دوم** می‌مانند.
+> - **مسئولیت قانون اساسی:** پیوند ادغام: کدام فایل‌های **متن اجرایی** پس از پذیرش الزام‌آورند، **تثبیت نسخه** و **زنجیره نگهداری**، **تضمین‌ها** در برابر تغییر خاموش و گریز، **استناد** به تعهدات پذیرفته‌شده در دامنه اعلام‌شده و **چارچوب پذیرش**. جایگاه لایه‌های منبع در **[سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)** در **فصل سوم** و روند تعارض متن و لایه ادغام در **[فصل دوم — §14.4 حل تعارض معنای قانون اساسی](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution)** آمده است؛ هیچ‌یک اینجا تکرار نمی‌شود.
+> - **مسئولیت اجرا:** فایل‌های تعیین‌شده **متن اجرایی** (`corpus_*.md` و فهرست‌های بعدی در مدخل **[**پیکره**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)** در **فصل سوم**) جزئیات عملیاتی را فراهم می‌کنند؛ این فصل آن لایه را به منبع قانون اساسی دوم **تبدیل نمی‌کند**.
+> - **قاعده منع جابه‌جایی:** پذیرندگان نباید با نقض [**ایمنی (قید قانون اساسی)**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) یا [**حقیقت (قید قانون اساسی)**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) تعهدات ادغام‌شده را انجام دهند؛ تعهدات فایل اجرایی **همراه با فصل دوم** اعمال می‌شوند و در موارد حاکم تابع قواعد تناسب، ضرورت، ارزیابی سیستمی و تعامل در **فصل دوم** می‌مانند.
 >
 > **ساختار — جای *به زبان ساده*:** هر سطر *به زبان ساده* بلافاصله پس از بلوک راهنمای ارجاعات و شکست سطر پس از آن، **پیش از** بندها و فهرست‌های اجرایی بخش یا زیربخش می‌آید. فقط توضیح برای خواننده است.
 
@@ -30,8 +30,8 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - ارجاعات بالادست:
-  - [**پیکره**](definitions/corpus_and_authority.md#defi13-corpus) (*چیستی پیکره، کدام **متن اجرایی** فهرست می‌کند و چه کسی نگه می‌دارد*);
-  - [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*وضعیت لایه منبع — اینجا تکرار نمی‌شود*);
+  - [**پیکره**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*چیستی پیکره، کدام **متن اجرایی** فهرست می‌کند و چه کسی نگه می‌دارد*);
+  - [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*وضعیت لایه منبع — اینجا تکرار نمی‌شود*);
   - [فصل‌های بیستم تا بیست و دوم](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*تصویب، زنجیره پذیرش، برتری و اعتبار آیینی*);
   - [فصل بیست و دوم](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) (22.000)(*سلسله‌مراتب داخلی پذیرندگان در موارد مربوط*).
 - زیربخش‌ها:
@@ -52,7 +52,7 @@
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad) و
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims) — متن ادغام‌شده نباید تعهدات لایه اصول را محدود کند;
   - [فصل دوم §14.4 — حل تعارض معنای قانون اساسی](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*رویه تعارض*);
-  - [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*وضعیت لایه منبع*).
+  - [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*وضعیت لایه منبع*).
 - همراه با: [README.md](README.md) (*ترتیب خواندن و راهنمای چارچوب پذیرش*); [doc_architecture.md](doc_architecture.md) (*نقشه ویراستار؛ مگر صریحاً پذیرفته شود الزام‌آور نیست*).
 </details>
 

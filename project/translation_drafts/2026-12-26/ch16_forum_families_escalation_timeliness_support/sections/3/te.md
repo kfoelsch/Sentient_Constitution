@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*వేదిక ఏర్పాటు, నిర్మాణ పటీకరణ, విభాగ నిర్మాణం*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*సమగ్రత రక్షణలు, ఆధిపత్య నిరోధ నిర్వహణ, స్వీయ తీర్పు నిరోధ సహాయం*) సమన్వయ తీర్పుల కోసం;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*సంస్థాగత రూపకల్పన, అధికార విభజన, అధికార సంరక్షణ*) సంస్థల కుటుంబంలో ప్రతిబింబించే సంస్థ విధులు, పర్యవేక్షిత పరిధి భాష కోసం;
-  - [3వ అధ్యాయం — సంహిత](definitions/corpus_and_authority.md#defi13-corpus) (*చేర్చిన సంస్థ నియమాల అమలు ఫైలు నిర్దేశం, సంరక్షణ పదాలు*).
+  - [3వ అధ్యాయం — సంహిత](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*చేర్చిన సంస్థ నియమాల అమలు ఫైలు నిర్దేశం, సంరక్షణ పదాలు*).
 - 3వ విభాగంలో:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

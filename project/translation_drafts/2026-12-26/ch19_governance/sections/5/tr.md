@@ -16,21 +16,21 @@
   - [5.1](#51-stewardship-direction),
   - [5.2](#52-ecosystem-value-orientation) ve
   - [5.3](#53-public-institutions-supporting-stewardship); gözetim koşullarının temel tanımları
-  - [*Stratejik gözetim yükümlülüğü*](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
-  - [*İnceleme ve düzeltme görevi*](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty),
-  - [*Yük azaltma görevi*](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty) ve
-  - [*Gözetim başarısızlığı*](definitions/stewardship_and_trust.md#defc37-stewardship-failure), şu çerçevede okunur
-  - [**Def.C3** gözetim bileşik tanım kümesi](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), şu göndermeler dahil
+  - [*Stratejik gözetim yükümlülüğü*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
+  - [*İnceleme ve düzeltme görevi*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty),
+  - [*Yük azaltma görevi*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty) ve
+  - [*Gözetim başarısızlığı*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure), şu çerçevede okunur
+  - [**Def.C3** gözetim bileşik tanım kümesi](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), şu göndermeler dahil
   - [İkinci Bölüm §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) ve (
-  - [*Önlenebilir yük*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
-  - [*Üretken kapasite*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity);
-  - [*Anayasal verimlilik*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) uygulanabildiğinde.
+  - [*Önlenebilir yük*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
+  - [*Üretken kapasite*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity);
+  - [*Anayasal verimlilik*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) uygulanabildiğinde.
 - Birlikte okuyun:
   - [Dördüncü Bölüm](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Haklar Tabanı;
   - [Üçüncü Bölüm](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) for
-  - [*Üretken kapasite*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity),
-  - [*Anayasal verimlilik*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
-  - [*Önlenebilir yük*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden), ayrıca metindeki gözetim görevi tanımları.
+  - [*Üretken kapasite*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity),
+  - [*Anayasal verimlilik*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
+  - [*Önlenebilir yük*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden), ayrıca metindeki gözetim görevi tanımları.
 </details>
 
 <br>
@@ -43,9 +43,9 @@ Bu taahhütler **Kurucu Amaç Esenliği** (İkinci Bölüm, 3. kısım), **Güve
 
 Bu uyum zaman, sınıflandırma düzeyleri ve federe sınırlar boyunca, bu bölümün 3. kısmı uyarınca **yetkilendirilmiş kural koyma kapsamı içinde** geçerlidir.
 
-Bu kısım için gözetim koşulları **Üçüncü Bölümde** aşağıdaki başlıklarla belirtilir ve yetkili kapsam içindeki gözetmenleri bağlar. **Stratejik gözetim yükümlülüğü** ve **Gözetim başarısızlığı**, [**Gözetim, yönetim disiplini ve ortak sistem kapasitesi**](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) bileşik tanım kümesiyle birlikte okunur.
+Bu kısım için gözetim koşulları **Üçüncü Bölümde** aşağıdaki başlıklarla belirtilir ve yetkili kapsam içindeki gözetmenleri bağlar. **Stratejik gözetim yükümlülüğü** ve **Gözetim başarısızlığı**, [**Gözetim, yönetim disiplini ve ortak sistem kapasitesi**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) bileşik tanım kümesiyle birlikte okunur.
 
-- [**Stratejik gözetim yükümlülüğü**](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
-- [**İnceleme ve düzeltme görevi**](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
-- [**Yük azaltma görevi**](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
-- [**Gözetim başarısızlığı**](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
+- [**Stratejik gözetim yükümlülüğü**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [**İnceleme ve düzeltme görevi**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [**Yük azaltma görevi**](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [**Gözetim başarısızlığı**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)

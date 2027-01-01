@@ -30,9 +30,9 @@
 
 - 상위:
   - [제20장](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)(20.000) 후퇴 금지와 실체 심사 1;
-  - [권한 체계와 내부 위계](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [권한 체계와 내부 위계](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) 및 관련된
-  - [문헌집](definitions/corpus_and_authority.md#defi13-corpus) 경계 개념.
+  - [권한 체계와 내부 위계](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [권한 체계와 내부 위계](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) 및 관련된
+  - [문헌집](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) 경계 개념.
 - 하위 절:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - 함께 읽기:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)**(*사법 보호, 배상 및 재활*) 이 장의 규칙이 관할 간 결정을 집행하기 위해 인용하는 경우,
   - [제13장 제5절 — *집행의 현실성*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems)(13.000 §5) 제15장 제4.3절에서 인용되는 경우,
-  - [문헌집과 권한 체계](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)(**Def.I1** 묶음, 다음과 함께 읽음,
-  - [문헌집](definitions/corpus_and_authority.md#defi13-corpus) 보관과 채택에 관해,
+  - [문헌집과 권한 체계](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack)(**Def.I1** 묶음, 다음과 함께 읽음,
+  - [문헌집](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) 보관과 채택에 관해,
 </details>
 
 <br>

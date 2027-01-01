@@ -53,7 +53,7 @@
       - [Điều XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*ràng buộc công lý*);
       - [Điều XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*giải quyết kịp thời*).
 - **Hỗ trợ đọc:**
-  - Đọc cùng: [*Trạng thái Địa vị, Đóng góp và Vi phạm*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*dẫn đến định nghĩa chuẩn*).
+  - Đọc cùng: [*Trạng thái Địa vị, Đóng góp và Vi phạm*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*dẫn đến định nghĩa chuẩn*).
   - Đọc cùng: [README.md](README.md) (*thứ tự đọc*); [doc_architecture.md](doc_architecture.md) (*bản đồ biên tập không ràng buộc trừ khi được tiếp nhận*).
   - Ví dụ đã giải (không thêm quy tắc): mỗi ví dụ đầy đủ trong [CJS-14.105 Ví dụ Áp dụng](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) mở ở Câu hỏi 1, chẳng hạn:
     - [CJS-14.105 §1 Sao nhãng Trẻ em / Không làm Nghĩa vụ Chăm sóc (Mức A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

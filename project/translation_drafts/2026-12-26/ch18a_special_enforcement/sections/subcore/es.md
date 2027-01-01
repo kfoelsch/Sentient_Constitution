@@ -37,4 +37,4 @@
 
 <br>
 
-El Subnúcleo 18-A es el titular constitucional de la **ejecución especial**: las salvaguardas adicionales cuando ejecutar una [orden vinculante](definitions/accountability_and_redress.md#defa-s14-binding-order) significa congelar o decomisar dinero o activos, cuando se usa o podría usarse fuerza y cuando la ejecución falla repetidamente del mismo modo.
+El Subnúcleo 18-A es el titular constitucional de la **ejecución especial**: las salvaguardas adicionales cuando ejecutar una [orden vinculante](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) significa congelar o decomisar dinero o activos, cuando se usa o podría usarse fuerza y cuando la ejecución falla repetidamente del mismo modo.

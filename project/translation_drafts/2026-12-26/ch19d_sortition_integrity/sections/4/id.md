@@ -41,6 +41,6 @@ Mekanisme sortisi yang menjalankan atau secara material membentuk **otoritas pem
     - penguasaan; atau
     - distorsi prosedural.
 
-**Kursi pemuda dalam deliberasi konstitusional:** badan yang diundi untuk membahas usulan amendemen Konstitusi ini atau [Pilihan Konstitusional Mendasar](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) mempertahankan sekurangnya satu [Kursi Pemuda](definitions/development_family_care.md#defp34-youth-seat), sebab perubahan konstitusional mengikat kaum muda paling lama. Posisi itu diisi melalui undian tersendiri dari makhluk berperasaan yang memenuhi syarat, dengan aturan terbitan sama seperti undian lainnya.
+**Kursi pemuda dalam deliberasi konstitusional:** badan yang diundi untuk membahas usulan amendemen Konstitusi ini atau [Pilihan Konstitusional Mendasar](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) mempertahankan sekurangnya satu [Kursi Pemuda](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat), sebab perubahan konstitusional mengikat kaum muda paling lama. Posisi itu diisi melalui undian tersendiri dari makhluk berperasaan yang memenuhi syarat, dengan aturan terbitan sama seperti undian lainnya.
 
 <a id="5-operational-safeguards"></a>

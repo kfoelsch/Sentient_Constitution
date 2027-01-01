@@ -25,8 +25,8 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس فائل کے اجزا
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): بار بار ہونے والے حملوں کا یکساں جواب دیا جاتا ہے;
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): جائزہ لینے والے ایک ہی نمونے کو یکساں پہچانتے ہیں;
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): بار بار ہونے والے حملوں کا یکساں جواب دیا جاتا ہے;
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): جائزہ لینے والے ایک ہی نمونے کو یکساں پہچانتے ہیں;
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): باشعور ہستیوں کو ان حربوں سے تحفظ ملتا ہے جو ورنہ دہرائے جاتے;
     - [تسلسل](core_00.000_preamble.md#continuity): نمونوں کی جلد شناخت انہیں تحفظات گھٹانے سے روکتی ہے;

@@ -14,6 +14,6 @@ Ketentuan lengkap ada dalam [Subinti 12-A — §3.2 Kunci Tetap Partisipasi Pema
 
 - **Pemicu:** temuan pelanggaran terverifikasi bahwa subjek merusak, mengambil alih, memaksa, mempermainkan, atau menyalahgunakan secara material jalur partisipasi pemangku kepentingan.
 - **Yang ditutup:** suara berbobot kepentingan, pilihan pemangku kepentingan mengikat, wewenang mewakili mereka, dan jalur partisipasi sebanding dalam sistem, lembaga, atau ranah keputusan terbatas yang terdampak.
-- **Yang tetap terbuka:** status [Pemangku Kepentingan](definitions/collective_choice_and_association.md#defp-s61-stakeholder), jalur pemungutan suara tata kelola dan Pilihan Konstitusional Dasar, batas minimum Hak, akses penting bagi kelangsungan hidup, serta jalur audit, gugatan, dan pemulihan wajib.
+- **Yang tetap terbuka:** status [Pemangku Kepentingan](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder), jalur pemungutan suara tata kelola dan Pilihan Konstitusional Dasar, batas minimum Hak, akses penting bagi kelangsungan hidup, serta jalur audit, gugatan, dan pemulihan wajib.
 - **Cara dicabut:** hanya pada temuan pemulihan independen di luar jalur partisipasi yang dikuasai yang menunjukkan risiko pengulangan berkurang secara material. Kontribusi terdahulu, reputasi, besar kepentingan, ketaktergantian, atau permintaan maaf sendiri tidak mencabutnya.
 - **Tanpa penggantian:** ini tidak menggantikan kunci pemungutan suara tata kelola, dan sebaliknya.

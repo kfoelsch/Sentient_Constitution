@@ -16,7 +16,7 @@
   - পরবর্তী সূত্র: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*লঙ্ঘন অক্ষের 7–9 ঘরের নির্ধারণ*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*চূড়ান্ত ACMD জারির একচেটিয়া কর্তৃত্ব*)।
 - **পথনির্দেশ ও পাঠ:**
   - বিষয়ভিত্তিক বাধ্যতামূলক সহপাঠ: [দ্বাদশ অধ্যায় §4.5 বিশেষ বিধিনিষেধ](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*আপত্তির পথ বা তথ্যক্ষেত্র প্লাবনের প্রশ্ন 3 শর্তাধীন পথের লকে পাঠানো, কেবল সাধারণ লক*)।
-  - সঙ্গে পড়ুন: আপত্তির পথের ব্যবহারযোগ্যতা ও প্রকাশ গুরুত্বপূর্ণ হলে **তৃতীয় অধ্যায়ের** [চ্যালেঞ্জযোগ্যতা](definitions/accountability_and_redress.md#defa-s17-contestability) ও [স্বচ্ছতা](definitions/transparency_and_audit.md#defo17-transparency)।
+  - সঙ্গে পড়ুন: আপত্তির পথের ব্যবহারযোগ্যতা ও প্রকাশ গুরুত্বপূর্ণ হলে **তৃতীয় অধ্যায়ের** [চ্যালেঞ্জযোগ্যতা](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) ও [স্বচ্ছতা](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)।
   - ফোরামের কার্যক্রম: আবেদন বাছাই, একত্রীকরণ ও প্রতিনিধিত্বমূলক ব্যবস্থার জন্য [পঞ্চদশ অধ্যায় §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) থেকে [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture)।
 - **পৃথক ধরন:**
   - পৃথক ধরন: [§4.3](#43-info-sphere-zone-flooding) তথ্যক্ষেত্র প্লাবিত করা নিয়ে।
@@ -26,8 +26,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞাসমূহ (O · M · A · C)</span></strong></summary>
 
-- [চ্যালেঞ্জযোগ্যতা](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [প্রক্রিয়াগত ন্যায্যতা](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [চ্যালেঞ্জযোগ্যতা](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [প্রক্রিয়াগত ন্যায্যতা](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 

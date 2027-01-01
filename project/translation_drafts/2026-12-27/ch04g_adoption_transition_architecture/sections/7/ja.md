@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">出典</span></strong></summary>
 
 - 上流：[第XXXIII-D条](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception)（*既存の実体、保全、報酬の不整合に関する例外*）と[第XXXIII-G条](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives)（*不適合な財産とシステム、任意移管の奨励*）。
-- 併読：[資産是正](definitions/reopening_and_review.md#defc-i4-asset-remediation)。
+- 併読：[資産是正](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation)。
 
 </details>
 

@@ -16,7 +16,7 @@
 - temuan pelanggaran telah diverifikasi;
 - temuan masih terbuka atau kerugian belum diperbaiki secara berarti;
 - temuan menunjukkan perilaku sadar atau sengaja dari salah satu jenis berikut; dan
-- dan perilaku itu material sebagaimana didefinisikan [Materialitas](definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+- dan perilaku itu material sebagaimana didefinisikan [Materialitas](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality).
 
 **Jenis perilaku yang termasuk:**
 

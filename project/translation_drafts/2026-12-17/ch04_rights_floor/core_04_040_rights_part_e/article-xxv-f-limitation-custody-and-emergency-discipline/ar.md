@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [التناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [التناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [عدم انعدام الجنسية](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [عدم انعدام الجنسية](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [التناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [التناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [عدم انعدام الجنسية](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [عدم انعدام الجنسية](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@
 
 - **الطوارئ:** يخضع تقييد التنقل والهجرة والملاذ للفصل السادس عشر §5.1، بما في ذلك حدود الزمن والأساس الفردي والمراجعة المتناسبة والاستعادة. لا تكفي عبارات أمن الحدود أو القدرة الاستيعابية لتبرير قيد دائم. لا يستمر إلا بضرورة وتناسب مثبتين ومسجلين استقلالًا.
 
-- **منع الإنكار غير المباشر:** تُقيّم الآليات البيروقراطية والإدارية وآليات تخصيص الموارد بأثرها الفعلي. لا يجوز التأخير لإرهاق المطالبين، أو الاعتماد للإقصاء خلافًا لعدم استبعاد الكائنات الواعية، أو إحالة المطالبين إلى خدمات غير مكافئة. [عدم استبعاد الكائنات الواعية](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **منع الإنكار غير المباشر:** تُقيّم الآليات البيروقراطية والإدارية وآليات تخصيص الموارد بأثرها الفعلي. لا يجوز التأخير لإرهاق المطالبين، أو الاعتماد للإقصاء خلافًا لعدم استبعاد الكائنات الواعية، أو إحالة المطالبين إلى خدمات غير مكافئة. [عدم استبعاد الكائنات الواعية](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

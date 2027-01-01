@@ -11,9 +11,9 @@
 
 प्रस्थिति अभिलेख उसे पहले रखने वाले सिस्टम से अधिक समय तक रहता है और जिस सेंटिएंट के बारे में है, उसके लिए उसे रख पाना महत्वपूर्ण है।
 
-- **उच्च स्लॉट के अभिलेख आवश्यक अभिलेख हैं:** योगदान या उल्लंघन अक्ष पर स्लॉट 5 या ऊपर का अभिलेख ([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) एक [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) है।
+- **उच्च स्लॉट के अभिलेख आवश्यक अभिलेख हैं:** योगदान या उल्लंघन अक्ष पर स्लॉट 5 या ऊपर का अभिलेख ([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) एक [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) है।
   - **कब:** इसका अभिरक्षक प्रत्येक उस संस्करण का भौतिक बैकअप व्यवस्थित करता है जिसमें स्लॉट 5 या ऊपर है, पहली बार स्लॉट देने वाले संस्करण से ([§6.4 संस्करण प्रबंधन](#64-versioning))। सिस्टम यह नियम से करता है, अलग अनुरोध आवश्यक नहीं।
-  - **कहाँ:** भौतिक बैकअप [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) के तहत आवश्यक अभिलेख के बैकअप के रूप में अलग क्षेत्रों में कम से कम तीन अलग स्थानों पर अलग अभिरक्षकों के पास रखे जाते हैं। रिकॉर्ड अभिरक्षक या विषय अथवा अभिरक्षक की [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) में कोई इन्हें नहीं रखता ([§7.4 स्वयं अभिरक्षा निषिद्ध](#74-no-self-custody))।
+  - **कहाँ:** भौतिक बैकअप [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) के तहत आवश्यक अभिलेख के बैकअप के रूप में अलग क्षेत्रों में कम से कम तीन अलग स्थानों पर अलग अभिरक्षकों के पास रखे जाते हैं। रिकॉर्ड अभिरक्षक या विषय अथवा अभिरक्षक की [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) में कोई इन्हें नहीं रखता ([§7.4 स्वयं अभिरक्षा निषिद्ध](#74-no-self-custody))।
   - **क्या वही रहता है:** अभिरक्षक [§7.3 अभिलेख अभिरक्षक](#73-record-custodian) के तहत कार्यरत अभिलेख रखता है। केवल बैकअप कहीं और रखा जाता है।
 - **अनुरोध पर प्रमाणित प्रति:** कोई भी सेंटिएंट किसी भी स्लॉट पर अपने बारे में हर अभिलेख की प्रमाणित भौतिक प्रति अभिरक्षक से माँग सकता है।
   - **प्रति और उसकी लागत:**

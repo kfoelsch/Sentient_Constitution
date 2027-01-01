@@ -19,13 +19,13 @@
   - **ما يترتب على فئة النظام:** [§7 واجبات كل فئة من فئات النظام](#7-duties-for-each-system-class)؛ [§8 إعادة التصنيف](#8-reclassification).
 - **يُقرأ مع:**
   - **التعريفات:**
-    - [الأثر الجوهري](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [الأهمية الجوهرية](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [الحوكمة المتدرجة حسب التصنيف](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [الأثر الجوهري](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [الأهمية الجوهرية](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [الحوكمة المتدرجة حسب التصنيف](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **مصطلحات التنفيذ:**
-      - [المخاطر](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [الاعتماد](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [الإخفاق المتسلسل](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [المخاطر الوجودية](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [نظامي](definitions/capture_and_resistance.md#defc-s103-systemic); [الأهمية الجوهرية النظامية](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [سجل تصنيف النظام](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [المخاطر](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [الاعتماد](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [الإخفاق المتسلسل](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [المخاطر الوجودية](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [نظامي](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [الأهمية الجوهرية النظامية](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [سجل تصنيف النظام](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **أقسام ذات صلة:**
     - [الفصل السادس عشر §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*درجات الأهمية في المنتدى A/B/C/L/P — تماثل في الحروف فقط*).
     - [القسم الفرعي 9-A §6 التصنيف بوصفه أمانة](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (يتبع CSS فئة الأثر وDep-A / Dep-B؛ للفئة C شروط).

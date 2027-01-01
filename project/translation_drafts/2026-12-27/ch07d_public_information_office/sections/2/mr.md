@@ -30,9 +30,9 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad):
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): ज्यांचे काम आकडे वर्णन करतात त्यांच्या नियंत्रणाबाहेर ते तयार होतात;
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): पद्धती व दुरुस्त्या तपासता येतात;
-    - [सहभाग](definitions/apex_participation_leg.md#participation): चेतन जीवांना समान सार्वजनिक पुरावे उपलब्ध असतात;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): ज्यांचे काम आकडे वर्णन करतात त्यांच्या नियंत्रणाबाहेर ते तयार होतात;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): पद्धती व दुरुस्त्या तपासता येतात;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): चेतन जीवांना समान सार्वजनिक पुरावे उपलब्ध असतात;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): परिस्थिती व बदलांचे पुरावे चेतन जीवांना समृद्धी व सातत्य साधण्यास मदत करतात;
 - प्रकरण चारमधील अनुच्छेद:
   - [अनुच्छेद II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*डेटा हाताळणी आणि नेटवर्क अवलंबित्व*);

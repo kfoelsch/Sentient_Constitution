@@ -25,7 +25,7 @@
 **Основания:**
 
 - Преамбула:
-  - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): [Подотчетность](definitions/apex_accountability_leg.md#accountability) and [Надзор](definitions/apex_oversight_leg.md#oversight), поскольку состояние активов, затраты и изъятия из резерва публикуются и проверяются;
+  - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability) and [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight), поскольку состояние активов, затраты и изъятия из резерва публикуются и проверяются;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): [Преемственность](core_00.000_preamble.md#continuity) and [Процветание](core_00.000_preamble.md#flourishing), поскольку общая инфраструктура содержится, а спады создают долговременный производственный потенциал;
 - Глава вторая:
   - [Глава вторая §9.1 Производственный потенциал](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

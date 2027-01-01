@@ -12,7 +12,7 @@
 
 > هذا الملف جزء من الدستور السنتينتي ويلزم فقط مع بقية المتن عند قراءته نصًا واحدًا. يضم الفصل السادس شرط الاستقلال الوظيفي وفصل الواجبات عبر العمليات. يليه من الفصل الخامس الذي يحدد الميثاق الحامل لخريطة المقاعد المنشورة، وتليه عمليات دستورية تبدأ بشهادة مواءمة النظام. [ميثاق النظام أو الميثاق المؤسسي](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [S8-B — شهادة مواءمة النظام](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 >
-> - الملكية الدستورية: فصل الواجبات في الأفعال الملزمة ماديًا بمقاعد متميزة، والحد الأدنى لسجل الفعل، والاستقلال عن الفاعل وخط سيطرته المادية، وتوزيع المقاعد المنشور، وتوجيه التعارض والشغور والاستبدال والمقعد الخاطئ، والاستضافة المتناسبة، والتسليم القابل للإسناد، وشروط الاستقلال الدنيا للعمليات اللاحقة. انتقلت متطلبات الهيئات المستقلة المسماة إلى الفصل السابع في 2026-11-20. [سجل فعل ملزم مادياً](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [خط السيطرة المادية](definitions/governance_architecture.md#defa-s48-material-control-line)
+> - الملكية الدستورية: فصل الواجبات في الأفعال الملزمة ماديًا بمقاعد متميزة، والحد الأدنى لسجل الفعل، والاستقلال عن الفاعل وخط سيطرته المادية، وتوزيع المقاعد المنشور، وتوجيه التعارض والشغور والاستبدال والمقعد الخاطئ، والاستضافة المتناسبة، والتسليم القابل للإسناد، وشروط الاستقلال الدنيا للعمليات اللاحقة. انتقلت متطلبات الهيئات المستقلة المسماة إلى الفصل السابع في 2026-11-20. [سجل فعل ملزم مادياً](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [خط السيطرة المادية](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 > - يفرض مصدر المبادئ حفظ الاستقلال الوظيفي ويوجه إلى بنية المقاعد هنا. [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - يحدد توزيع المقاعد المؤسسية على خريطة أدوار الميثاق وحدود التوظيف وأنواع المقاعد التسعة وتكوين الهيئات المفوضة وفصل التحقيق. [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - تحدد نصوص التنفيذ المقاعد وتفعلها. يجوز أن تكون أشد وأن تضيف أنواعًا محدودة من السلطة الخاصة، ولا يجوز أن تضيق هذا الفصل. [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
@@ -48,11 +48,11 @@
   - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - اقرأ معه:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
-  - [الفعل القابل للإسناد](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [نزاهة الإسناد](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [قابلية التدقيق](definitions/transparency_and_audit.md#defo11-auditability);
-  - [قابلية الاعتراض](definitions/accountability_and_redress.md#defa-s17-contestability);
-  - [التناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality);
+  - [الفعل القابل للإسناد](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [نزاهة الإسناد](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [قابلية التدقيق](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability);
+  - [قابلية الاعتراض](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
+  - [التناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality);
 </details>
 
 <br>

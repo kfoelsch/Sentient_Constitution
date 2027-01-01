@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">स्रोत</span></strong></summary>
 
 - मूल स्रोत: [अध्याय दो §4.1 जोखिम का सामना](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- साथ पढ़ें: [एकतरफ़ा सांख्यिकी नियम](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- साथ पढ़ें: [एकतरफ़ा सांख्यिकी नियम](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

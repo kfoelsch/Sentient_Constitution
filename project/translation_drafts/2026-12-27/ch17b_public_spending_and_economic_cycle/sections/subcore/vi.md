@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Vị trí trong hệ văn bản (không có hiệu lực ràng buộc): cấu trúc tệp và quy tắc đọc</span></strong></summary>
 
-> Tệp này là một phần của Hiến pháp các thực thể có cảm giác. Đây là một [tiểu lõi](definitions/corpus_and_authority.md#subcore) gắn với [Chương Mười bảy Các hội đồng](core_17.000_assemblies.md#chapter-seventeen-assemblies), có hiệu lực như chương đó. Tệp chỉ có tính ràng buộc khi được đọc cùng phần lõi và phần còn lại của tiểu lõi như một văn bản thống nhất. Đây là Tiểu lõi 17-B, tiếp sau 17-A, được thêm ngày 27 tháng 12 năm 2026.
+> Tệp này là một phần của Hiến pháp các thực thể có cảm giác. Đây là một [tiểu lõi](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) gắn với [Chương Mười bảy Các hội đồng](core_17.000_assemblies.md#chapter-seventeen-assemblies), có hiệu lực như chương đó. Tệp chỉ có tính ràng buộc khi được đọc cùng phần lõi và phần còn lại của tiểu lõi như một văn bản thống nhất. Đây là Tiểu lõi 17-B, tiếp sau 17-A, được thêm ngày 27 tháng 12 năm 2026.
 >
 > **Nguồn phía trước:** [Chương Mười bảy §3 Những gì các hội đồng quyết định](core_17.000_assemblies.md#3-what-assemblies-decide) (*Thông qua ngân sách*); [Điều III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Sinh tồn*).
 >

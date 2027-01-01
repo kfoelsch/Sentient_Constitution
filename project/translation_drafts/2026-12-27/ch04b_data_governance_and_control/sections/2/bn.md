@@ -25,9 +25,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলে প্রযোজ্য অংশগুলো:
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): সংবেদনশীল সত্তারা নিজেদের তথ্য দেখতে, রপ্তানি করতে ও মুছতে পারেন;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): তথ্যের প্রতিটি ব্যবহার নির্দিষ্ট কর্তার সঙ্গে যুক্ত করা যায়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): উচ্চ প্রভাবের ব্যবস্থা এমন **ধরন O** ভিত্তি প্রকাশ করে যা যে কেউ যাচাই করতে পারে;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): সংবেদনশীল সত্তারা নিজেদের তথ্য দেখতে, রপ্তানি করতে ও মুছতে পারেন;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): তথ্যের প্রতিটি ব্যবহার নির্দিষ্ট কর্তার সঙ্গে যুক্ত করা যায়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): উচ্চ প্রভাবের ব্যবস্থা এমন **ধরন O** ভিত্তি প্রকাশ করে যা যে কেউ যাচাই করতে পারে;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইল উভয় লক্ষ্য পূরণে কাজ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সংবেদনশীল সত্তারা নিজের পরিচয় ও তথ্যের নিয়ন্ত্রণ রাখেন;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): ধারাবাহিকতার জন্য জরুরি তথ্য সেবা শেষ বা বদলালেও টিকে থাকে;

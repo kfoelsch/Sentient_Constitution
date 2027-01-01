@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Truy xuất</span></strong></summary>
 
 - Thượng nguồn: [Chương Hai mươi §3 Sàn không thụt lùi](core_19.000_non_regression.md#3-non-regression-floor).
-- Đọc cùng: [Xem xét nghiêm ngặt](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny).
+- Đọc cùng: [Xem xét nghiêm ngặt](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny).
 
 </details>
 
@@ -23,11 +23,11 @@ Thay đổi thu hẹp bảo vệ Chương Bốn không làm yếu khi **Diễn �
 
 - **Lỗi và rà soát:**
   - **Chứng minh lỗi:** Bảo vệ như được viết tự phá mục đích khi hại nhóm nó bảo vệ hay xung đột với Sàn Quyền khác trong cùng vụ việc. Lỗi phải thể hiện qua tác động ghi nhận, chỉ lập luận chưa đủ;
-  - **Rà soát độc lập:** Người rà soát độc lập với người đề xuất đã xem xét lỗi theo [Xem xét nghiêm ngặt](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny);
+  - **Rà soát độc lập:** Người rà soát độc lập với người đề xuất đã xem xét lỗi theo [Xem xét nghiêm ngặt](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny);
 - **Giới hạn thay đổi:**
   - **Thay đổi hẹp nhất:** Không thay đổi hẹp hơn nào loại được lỗi;
   - **Giữ cốt lõi:** Thay đổi giữ cốt lõi bảo vệ, không đưa nhóm nào dưới mức tối thiểu, không xóa hay đảo chiều bảo vệ; và
-  - **Thiểu số không thiệt hơn:** Thay đổi qua quy tắc đánh đổi ở §3 (*Đánh đổi giữa các nhóm*), nên [Thiểu số](definitions/community_and_fairness.md#defp-i7-minority) không bị thiệt hơn.
+  - **Thiểu số không thiệt hơn:** Thay đổi qua quy tắc đánh đổi ở §3 (*Đánh đổi giữa các nhóm*), nên [Thiểu số](definitions/subcore_03.participation_community_and_fairness.md#defp-i7-minority) không bị thiệt hơn.
 
 Thay đổi không được xác định là đính chính được xét như mọi thay đổi khác. Nhãn đính chính của người đề xuất là đầu vào, không phải quyết định.
 

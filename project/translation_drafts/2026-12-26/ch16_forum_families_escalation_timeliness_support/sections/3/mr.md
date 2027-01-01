@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*मंच स्थापन, मंचरचना मांडणी आणि कक्षरचना*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*सचोटी संरक्षण, ताबा प्रतिबंध कार्ये व स्वतःच्या कृतींचा न्यायनिवाडा प्रतिबंध साहाय्य*) सुसंगती निर्णय;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*संस्थात्मक रचना, अधिकारविभाजन आणि अधिकाराची अभिरक्षा*) संस्थात्मक कर्तव्ये व संस्थात्मक कुटुंबात प्रतिबिंबित पर्यवेक्षित व्याप्तीच्या भाषेसाठी;
-  - [अध्याय तीन — संग्रह](definitions/corpus_and_authority.md#defi13-corpus) (*समाविष्ट संस्थात्मक नियमांसाठी अंमलबजावणी फाइलचे नामनिर्देशन व अभिरक्षा अटी*).
+  - [अध्याय तीन — संग्रह](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*समाविष्ट संस्थात्मक नियमांसाठी अंमलबजावणी फाइलचे नामनिर्देशन व अभिरक्षा अटी*).
 - §3 मध्ये:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

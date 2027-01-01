@@ -10,8 +10,8 @@
 </details>
 <details>
 <summary>定義 (O · M · A · C)</summary>
-- [尊厳と等しい道徳的地位](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [O](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [M](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
-- [可逆性](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [尊厳と等しい道徳的地位](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
+- [可逆性](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
 </details>
 <br>
 *簡潔に言えば、刑罰、制裁または公共安全措置として、センティエントを殺害したり不可逆的に終結させたりすることは決して許されない。保護のための拘束が許される上限である。*

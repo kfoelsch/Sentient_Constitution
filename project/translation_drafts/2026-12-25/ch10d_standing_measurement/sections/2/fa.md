@@ -26,8 +26,8 @@
 
 - - مقدمه:
   - - [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): ارکان مورد استفادهٔ این پرونده
-    - - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): یاری و آسیب برای همه یکسان سنجیده می‌شوند؛
-    - - [نظارت](definitions/apex_oversight_leg.md#oversight): مقیاس مشترک نشان می‌دهد سنجه عادلانه اعمال شده است یا نه؛
+    - - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): یاری و آسیب برای همه یکسان سنجیده می‌شوند؛
+    - - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): مقیاس مشترک نشان می‌دهد سنجه عادلانه اعمال شده است یا نه؛
   - - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدفی که این پرونده در خدمت آن‌هاست
     - - [شکوفایی](core_00.000_preamble.md#flourishing): موارد همانند سنجهٔ همانند می‌گیرند، مبنای رفتار عادلانه؛
     - - [تداوم](core_00.000_preamble.md#continuity): مقیاس پایدار سنجه‌ها را در سال‌های مختلف مقایسه‌پذیر می‌کند؛

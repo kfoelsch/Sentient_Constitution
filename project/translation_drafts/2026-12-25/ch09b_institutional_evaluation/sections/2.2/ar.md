@@ -24,8 +24,8 @@
   - **انتظار سلطة مادية جديدة:** تنتظر المؤسسة التي تقرر تولي سلطة مادية جديدة إعادة اعتمادها لإجازة تلك السلطة قبل ممارستها، وفق [الفرع 9-F §4.2.2 إعادة الاعتماد لسلطة مادية جديدة](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority). تنص **المادة XIII-C** (*إعادة الاعتماد لسلطة مادية جديدة*) على الانتظار. ليس من البوابات الثلاث الضيقة ولا بوابة للتأسيس أو التشغيل. يتعلق بالسلطة الجديدة وحدها ويستمر كل عمل آخر. يلخص الشكل في [الفرع 9-F §4.2.2 إعادة الاعتماد لسلطة مادية جديدة](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) الخطوات.
 - **لا باب خلفي:**
   - **لا باب خلفي:** لا يجوز للمنتدى أو المعتمد أو شاغل السلطة استخدام أي شيء في هذا الفصل عتبةَ إذن تستبعد المؤسسين أو تحمي شاغلي السلطة. فهذا يهزم [المادة XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*تأسيس المؤسسات وإنشاء الأعمال*).
-    - تنطبق [الأعباء الممكن تجنبها](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) على تكلفة العملية.
-    - تنطبق [الحوكمة المتدرجة بحسب التصنيف](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) على عمقها.
+    - تنطبق [الأعباء الممكن تجنبها](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) على تكلفة العملية.
+    - تنطبق [الحوكمة المتدرجة بحسب التصنيف](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) على عمقها.
     - وينطبق انتظار السلطة المادية الجديدة بالشروط نفسها على كل مؤسسة من فئتها، ولا يخص إلا السلطة المادية بالفعل للآخرين.
 
 بوابة بدء تشغيل الأنظمة منفصلة وتظل خاصة بها. وبموجب [الفرع 8-D §4.1 بوابة بدء التشغيل](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate)، لا يبدأ تشغيل نظام جديد أو توسع مادي في نظام إلا من خلال اعتماده الخاص، مهما كانت حالة المؤسسة.

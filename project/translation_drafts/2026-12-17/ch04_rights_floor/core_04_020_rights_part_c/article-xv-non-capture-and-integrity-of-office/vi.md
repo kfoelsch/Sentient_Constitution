@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Truy vết</span></strong></summary>
 
-- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture) · [6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · CI-6.210
+- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [System Capture](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [Anti-Capture](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · CI-6.210
 </details>
 
 <br>
@@ -35,7 +35,7 @@
 - Trách nhiệm: thành viên và cơ quan bổ nhiệm chịu trách nhiệm về chiếm quyền, thao túng thủ tục và bãi nhiệm viện cớ.
 - Kịp thời: công bố và rút lui trước quyết định, khắc phục khi bị phản đối.
 
-- Phạm vi: mọi cơ quan có quyền quyết định, xét xử hay diễn giải với người khác, các họ diễn đàn Chương XVI, cơ quan tham gia Điều XIV và các bên bổ nhiệm, thiết kế, luân chuyển và bãi nhiệm họ. [covered body](definitions/governance_architecture.md#defa-s41-covered-body) · [XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process)
+- Phạm vi: mọi cơ quan có quyền quyết định, xét xử hay diễn giải với người khác, các họ diễn đàn Chương XVI, cơ quan tham gia Điều XIV và các bên bổ nhiệm, thiết kế, luân chuyển và bãi nhiệm họ. [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body) · [XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process)
 - XVI bảo vệ cùng các cơ quan khỏi áp lực ngoài. XV-D cũng áp dụng với người giữ công vụ, người thi hành và người quản hộ được nêu, kể cả trong tổ chức và hệ thống tư. [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [XV-D](#article-xv-d-oath-of-office-and-stewardship)
 - Yêu cầu theo lợi ích thực chất và mức phụ thuộc. Mức sàn về công bố, rút lui, thao túng và bãi nhiệm viện cớ áp dụng chung. Diễn đàn hiến pháp chịu bảo đảm nghiêm ngặt nhất của XXXI-C và XXXI-D. [material stake](core_00.000_preamble.md#material-stake) · [XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) · [XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment)
 

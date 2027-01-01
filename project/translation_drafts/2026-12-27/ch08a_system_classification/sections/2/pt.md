@@ -26,8 +26,8 @@ Se cada sistema assumisse todos os deveres integralmente, sistemas pequenos e pr
 
 - Preâmbulo:
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): os pilares abrangidos por este arquivo:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): os deveres mais pesados recaem onde uma falha causaria mais dano;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): a classe define quão de perto o sistema é revisado;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): os deveres mais pesados recaem onde uma falha causaria mais dano;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): a classe define quão de perto o sistema é revisado;
   - [Dois objetivos constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os objetivos, aos quais este arquivo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): seres sencientes recebem mais proteção onde mais dependem;
     - [Continuidade](core_00.000_preamble.md#continuity): sistemas compartilhados críticos recebem o maior cuidado;

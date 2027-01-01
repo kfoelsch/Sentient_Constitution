@@ -25,9 +25,9 @@ Un voto vinculante es tan justo como sus reglas. Si cada adoptante decidiera qu�
 
 - Preámbulo:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): elementos que lleva este archivo:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): cada elección vinculante deja un registro verificable,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): los resultados admiten verificación independiente,
-    - [Participation](definitions/apex_participation_leg.md#participation): se escucha a los afectados antes de decidir,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): cada elección vinculante deja un registro verificable,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): los resultados admiten verificación independiente,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): se escucha a los afectados antes de decidir,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ambos objetivos:
     - [Flourishing](core_00.000_preamble.md#flourishing): los seres sintientes tienen voz justa en las decisiones que los vinculan,
     - [Continuity](core_00.000_preamble.md#continuity): las disputas se resuelven mediante un proceso fiable para todas las partes,

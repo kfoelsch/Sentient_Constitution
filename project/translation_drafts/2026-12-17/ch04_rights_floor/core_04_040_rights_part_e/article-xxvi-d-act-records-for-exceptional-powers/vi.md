@@ -16,9 +16,9 @@
 <details>
 <summary><strong>Liên kết</strong></summary>
 
-- [Hồ sơ Hành vi](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [Hồ sơ Hành vi](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/governance_architecture.md#materially-binding-act-record-a) · [A](definitions/governance_architecture.md#materially-binding-act-record-a) · [C](definitions/governance_architecture.md#materially-binding-act-record-c)
-- [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) · [O](definitions/forums_and_routing.md#defa24-essential-record) · [M](definitions/forums_and_routing.md#essential-record-a) · [A](definitions/forums_and_routing.md#essential-record-a) · [C](definitions/forums_and_routing.md#essential-record-c)
-- [Khả năng kiểm toán](definitions/transparency_and_audit.md#defo11-auditability) · [Khả năng kiểm toán](definitions/transparency_and_audit.md#defo11-auditability) · [MỘT](definitions/transparency_and_audit.md#auditability-a) · [MỘT](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [Hồ sơ Hành vi](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [Hồ sơ Hành vi](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-c)
+- [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [M](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-c)
+- [Khả năng kiểm toán](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [Khả năng kiểm toán](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [MỘT](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [MỘT](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *Mọi việc dùng an ninh, tình báo, phản gián, vũ lực hoặc cưỡng chế tự chủ phải để lại Hồ sơ Hành vi chính thức ghi việc làm, người duyệt, cách khiếu nại và thời hạn. Hồ sơ thiết yếu được sao lưu nhiều vùng để tránh thảm họa, tịch thu hoặc chi phối. Khẩn cấp đổi trình tự, bí mật hạn chế tiếp cận, nhật ký của bên hành động không thay hồ sơ.*
 
-Mỗi quyết định duyệt, thực hiện, gia hạn hoặc chấm dứt sử dụng quyền lực đặc biệt theo XXVI và XXVII là hành vi ràng buộc thực chất. Gồm lệnh giám sát hay thu thập bí mật, mở hoặc gia hạn điều tra phản gián, triển khai hay dùng vũ lực, sử dụng hệ thống sát thương tự chủ hoặc công cụ cưỡng chế. Mỗi hồ sơ phải đạt sàn Chương Sáu §9 và ghi [Hồ sơ Hành vi](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
+Mỗi quyết định duyệt, thực hiện, gia hạn hoặc chấm dứt sử dụng quyền lực đặc biệt theo XXVI và XXVII là hành vi ràng buộc thực chất. Gồm lệnh giám sát hay thu thập bí mật, mở hoặc gia hạn điều tra phản gián, triển khai hay dùng vũ lực, sử dụng hệ thống sát thương tự chủ hoặc công cụ cưỡng chế. Mỗi hồ sơ phải đạt sàn Chương Sáu §9 và ghi [Hồ sơ Hành vi](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 
 - việc đã làm, phạm vi và thẩm quyền cho phép;
 - ai yêu cầu, ai độc lập duyệt trên căn cứ nào và ai giữ hồ sơ;
@@ -35,7 +35,7 @@ Mỗi quyết định duyệt, thực hiện, gia hạn hoặc chấm dứt sử
 
 Hồ sơ chính thức hiện có đủ mọi nội dung có thể dùng, không cần bản trùng riêng.
 
-Hồ sơ thiết yếu có bản sao vật lý ở các vùng riêng do người giữ độc lập quản lý để một thảm họa, tịch thu, lệnh pháp lý hay chi phối không xóa được, đồng thời giữ giới hạn bí mật và tiếp cận. [Hồ sơ thiết yếu](definitions/forums_and_routing.md#defa24-essential-record)
+Hồ sơ thiết yếu có bản sao vật lý ở các vùng riêng do người giữ độc lập quản lý để một thảm họa, tịch thu, lệnh pháp lý hay chi phối không xóa được, đồng thời giữ giới hạn bí mật và tiếp cận. [Hồ sơ thiết yếu](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)
 
 Khẩn cấp đổi trình tự: khi hành động trước phê duyệt theo Chương Sáu §8 và Chương Mười sáu §5.1, ghi ngay lý do, phạm vi, thời điểm bắt đầu và hết hạn hoặc ngay khi khả thi về vật chất. Tiếp tục cần phê duyệt độc lập và cũng phải ghi. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 

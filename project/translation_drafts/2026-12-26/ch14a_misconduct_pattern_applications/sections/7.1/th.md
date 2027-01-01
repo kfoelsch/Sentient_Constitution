@@ -20,7 +20,7 @@
   - **บทที่สิบสี่:**
     - [ข้อ 5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*ชุดเกณฑ์*)
 - ปลายทาง: [ข้อ 6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*การระบุช่องแกนการละเมิด 7–9*)
-- อ่านประกอบ: [เกณฑ์การกระจุกตัวของตลาด](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) ใน **บทที่สาม** เพื่อยึดโยงนิยามที่กลไก **§15.1** อ้างถึง
+- อ่านประกอบ: [เกณฑ์การกระจุกตัวของตลาด](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold) ใน **บทที่สาม** เพื่อยึดโยงนิยามที่กลไก **§15.1** อ้างถึง
 
 </details>
 

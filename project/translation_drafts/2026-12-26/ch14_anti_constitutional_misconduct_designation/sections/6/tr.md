@@ -57,8 +57,8 @@ Uygulandığında:
 
 Nihai ACMD şunları gerektirir:
 
-- uyarınca inceleme [En Yüksek İnceleme](definitions/materiality_and_scrutiny.md#highest-scrutiny);
-- [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- uyarınca inceleme [En Yüksek İnceleme](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny);
+- [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - yayımlanmış onarım denetimleri;
 - doğrulandığı yerde orantılı yaptırımlar ya da onarım; ve
 - Onuncu Bölümün karşılık gelen statü sonuçları.

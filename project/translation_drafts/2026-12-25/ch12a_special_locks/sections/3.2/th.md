@@ -19,9 +19,9 @@
   - การลงคะแนนถ่วงน้ำหนักตามส่วนได้เสีย
   - การมีส่วนร่วมในการเลือกของผู้มีส่วนได้เสียที่มีผลผูกพัน
   - อำนาจเป็นตัวแทนผู้มีส่วนได้เสีย และ
-  - ช่องทางการมีส่วนร่วมในระบบผู้มีส่วนได้เสียที่เทียบเคียงได้ในระบบ สถาบัน หรือขอบเขตการตัดสินใจที่ได้รับผลกระทบ ภายใต้ [น้ำหนักของผู้มีส่วนได้เสีย](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) และ [การเลือกที่ผูกพันของผู้มีส่วนได้เสีย](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice)
+  - ช่องทางการมีส่วนร่วมในระบบผู้มีส่วนได้เสียที่เทียบเคียงได้ในระบบ สถาบัน หรือขอบเขตการตัดสินใจที่ได้รับผลกระทบ ภายใต้ [น้ำหนักของผู้มีส่วนได้เสีย](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) และ [การเลือกที่ผูกพันของผู้มีส่วนได้เสีย](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice)
 - **สิ่งที่การระงับนี้เพียงอย่างเดียวไม่จำกัด**
-  - สถานะ [ผู้มีส่วนได้เสีย](definitions/collective_choice_and_association.md#defp-s61-stakeholder) หรือการรับรู้ว่าบุคคลได้รับผลกระทบอย่างมีนัยสำคัญ
+  - สถานะ [ผู้มีส่วนได้เสีย](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) หรือการรับรู้ว่าบุคคลได้รับผลกระทบอย่างมีนัยสำคัญ
   - ช่องทาง**ลงคะแนนด้านธรรมาภิบาล** **การเลือกตามรัฐธรรมนูญขั้นพื้นฐาน** หรือการเลือกร่วมที่มีผลผูกพันของกลไกความชอบธรรมที่เทียบเคียงได้ภายใต้ [บทที่สิบเก้า §6.1 สิทธิและคุณสมบัติ](core_18.000_governance.md#61-entitlement-and-eligibility)
   - ขั้นต่ำของสิทธิ การเข้าถึงที่จำเป็นต่อการอยู่รอด หรือช่องทางตรวจสอบ คัดค้าน และเยียวยาที่รัฐธรรมนูญกำหนด
 

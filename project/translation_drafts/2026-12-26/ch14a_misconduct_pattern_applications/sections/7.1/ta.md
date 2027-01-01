@@ -20,7 +20,7 @@
   - **பதினான்காம் அத்தியாயம்:**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*அளவுகோல் தொகுப்பு*).
 - கீழ்நிலை: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*மீறல் அச்சின் இடங்கள் 7–9 வகைப்பாடு*).
-- இவற்றுடன் படிக்கவும்: [சந்தைக் குவிப்பு வரம்பு](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) **மூன்றாம் அத்தியாயம்** **§15.1** வழிமுறை சுட்டும் வரையறை அடிப்படைக்காக.
+- இவற்றுடன் படிக்கவும்: [சந்தைக் குவிப்பு வரம்பு](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold) **மூன்றாம் அத்தியாயம்** **§15.1** வழிமுறை சுட்டும் வரையறை அடிப்படைக்காக.
 
 </details>
 

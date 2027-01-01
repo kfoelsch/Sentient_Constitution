@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적 정보</span></strong></summary>
 
-- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) · [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture) · [6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · CI-6.210
+- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) · [§19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) · [System Capture](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [Anti-Capture](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture) · [6.000](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) · CI-6.210
 </details>
 
 <br>
@@ -35,7 +35,7 @@
 - 책임: 위원과 임명권자는 장악, 절차 조작, 구실에 의한 해임에 책임진다.
 - 적시성: 결정 전 공개와 회피, 이의제기 시 구제.
 
-- 범위: 타인에 대한 결정, 재판, 해석 권한을 지닌 모든 기구, XVI장의 포럼 계열, XIV조 참여 기구와 이를 설계, 임명, 순환, 해임하는 권한자와 기관. [covered body](definitions/governance_architecture.md#defa-s41-covered-body) · [XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process)
+- 범위: 타인에 대한 결정, 재판, 해석 권한을 지닌 모든 기구, XVI장의 포럼 계열, XIV조 참여 기구와 이를 설계, 임명, 순환, 해임하는 권한자와 기관. [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body) · [XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process)
 - XVI조는 같은 기구를 외압에서 보호한다. XV-D조는 사적 기관과 시스템을 포함해 모든 공직자, 집행자 및 명시된 수탁자에게도 적용된다. [XVI](#article-xvi-influence-and-anti-corruption-safeguards) · [XV-D](#article-xv-d-oath-of-office-and-stewardship)
 - 요건은 실질적 이해와 의존도에 비례한다. 공개, 회피, 조작, 구실 해임의 최소 기준은 모두에게 적용된다. 헌법 포럼은 XXXI-C와 XXXI-D의 가장 엄격한 보호를 받는다. [material stake](core_00.000_preamble.md#material-stake) · [XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) · [XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment)
 

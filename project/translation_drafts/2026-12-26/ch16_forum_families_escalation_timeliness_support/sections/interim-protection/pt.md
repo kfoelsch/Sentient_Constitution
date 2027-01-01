@@ -12,7 +12,7 @@ Esta subseção define a proteção provisória enquanto um assunto está penden
 
 - Toda família com jurisdição sobre o assunto pode emitir medidas provisórias necessárias para:
   - prevenir dano irreversível iminente;
-  - preservar provas conforme [Preservação de evidência](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - preservar provas conforme [Preservação de evidência](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - manter a **Capacidade de Recuperação Ecológica**;
   - deter o agravamento material enquanto se concluem encaminhamento, certificação ou revisão técnica; ou
   - preservar o **estado atual** até a decisão de **mérito**.

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - पूर्ववर्ती: [उपखंड 8-B प्रणाली संरेखण प्रमाणन मूल्यांकन](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- इसके साथ पढ़ें: [प्रणाली वर्गीकरण अभिलेख](definitions/system_certification.md#defc-s83-system-classification-record).
+- इसके साथ पढ़ें: [प्रणाली वर्गीकरण अभिलेख](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@
 निर्भरता का प्रकार इस तरह खोजें और दर्ज करें:
 
 - **सबसे प्रबल निर्भरता को आधार बनाएँ:** सामान्य, अवनत और विरोधी परिस्थितियाँ देखें। निर्भरता शृंखलाओं से चलने वाली, प्रणालियों के साथ काम करने से उत्पन्न या अनेक प्रणालियों में जुड़ने वाली निर्भरता शामिल करें।
-- **इसे प्रणाली श्रेणी के साथ दर्ज करें:** [प्रणाली वर्गीकरण अभिलेख](definitions/system_certification.md#defc-s83-system-classification-record) में दोनों होने चाहिए। अक्षर अक्सर समान होते हैं, पर एक निष्कर्ष दूसरे का स्थान नहीं लेता। उदाहरण के लिए, बहुत बड़ा निर्माता केवल अपने जोखिम के आधार पर श्रेणी A हो सकता है जबकि उसके खरीदार केवल Dep-L स्तर पर उस पर निर्भर हों।
+- **इसे प्रणाली श्रेणी के साथ दर्ज करें:** [प्रणाली वर्गीकरण अभिलेख](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) में दोनों होने चाहिए। अक्षर अक्सर समान होते हैं, पर एक निष्कर्ष दूसरे का स्थान नहीं लेता। उदाहरण के लिए, बहुत बड़ा निर्माता केवल अपने जोखिम के आधार पर श्रेणी A हो सकता है जबकि उसके खरीदार केवल Dep-L स्तर पर उस पर निर्भर हों।
 - **इसका उपयोग:** निर्भरता का प्रकार यह तय करने में मदद करता है कि कौन अत्यावश्यक प्रणाली का न्यासी है ([उपखंड 9-A §6 न्यासी के रूप में वर्गीकरण](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) और क्या किसी घटक पर हल्के कर्तव्य लागू हो सकते हैं ([CS-8.305 §7 वर्गीकरण शासन, प्रकटीकरण और चुनौती](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge))।

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-A**, the first subcore of that chapter, read before the office subcores. Until 2026-12-28 its text was part of Chapter Seven §3 to §7, and its sections keep those numbers.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 7-A**, the first subcore of that chapter, read before the office subcores. Until 2026-12-28 its text was part of Chapter Seven §3 to §7, and its sections keep those numbers.
 >
 > **Upstream:** [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent).
 > **Downstream:** every Independent Office or Forum listed in [Chapter Seven §8 The Offices and Forums This Constitution Creates](core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates), and any other that designated implementation text names.
@@ -60,8 +60,8 @@ An Independent Office or Forum is only as free as its weakest protection. If eac
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): officials of an independent office or forum still answer for how they use their office;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): bodies that cannot be leaned on can check those who hold power;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): officials of an independent office or forum still answer for how they use their office;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): bodies that cannot be leaned on can check those who hold power;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients get honest findings and sound money they can rely on;
     - [Continuity](core_00.000_preamble.md#continuity): independence keeps public functions working across changes of power;
@@ -104,7 +104,7 @@ Every Independent Office or Forum meets the eight subsections below.
 
 The shared rules are stated once, in this subcore. The §3 (*Independence and Placement*) of each independent office subcore cites [Chapter Seven §3 What Makes an Office or Forum Independent](core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) and adds only:
 
-- **Competency gate:** the fields its decision-makers must know to pass the [competency gate](z_subcore_definitions/governance_architecture.md#defa-s310-competency-gate), under [§4 Appointment by Sortition](#4-appointment-by-sortition);
+- **Competency gate:** the fields its decision-makers must know to pass the [competency gate](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s310-competency-gate), under [§4 Appointment by Sortition](#4-appointment-by-sortition);
 - **Named parties:** those outside the office or forum with the most to gain from its work. The list is not complete, since the rules below cover every party the office or forum deals with, named or not. Each named party counts as one the office or forum decides about, so that:
   - it may not direct, edit, or delay the institution's work, under *No direction* in [§3.3 Independence from Control](#33-independence-from-control);
   - it may not fund the office or forum through fees, charges, or gifts, under *Not paid by those it deals with* in [§5.1 Setting the Floor](#51-setting-the-floor); and
@@ -136,7 +136,7 @@ The standard requirements are what each Independent Office or Forum must meet, a
 
 An Independent Office or Forum stands outside the control of those it deals with:
 
-- **Outside control:** it sits outside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of every institution or party it serves, funds, checks, measures, or decides about, and of the governing authority except for the budget powers that the designating text expressly gives;
+- **Outside control:** it sits outside the [Material Control Line](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) of every institution or party it serves, funds, checks, measures, or decides about, and of the governing authority except for the budget powers that the designating text expressly gives;
 - **No direction:** no one may direct the office or forum in how it carries out its duties, or direct, edit, or delay its findings, decisions, or publications; and
 - **No override:** no act of the governing authority or anyone else may suspend any of the standard requirements, even in an emergency under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action). Any emergency power that the designating text gives the office or forum is its own, used by its own decision.
 
@@ -215,7 +215,7 @@ Where an Independent Office or Forum runs short of staff, the Public Backup Offi
 
 Where adopters share an Independent Office or Forum or one adopter uses another's, each adopter's sentients keep their protections:
 
-- **Shared or borrowed offices and forums:** sharing or borrowing preserves all applicable duties and protections for each adopter and its sentients, including record access, challenges, and required audits. Each adopter lists the office or forum and links the published agreement in the institutions roster of its [Adoption Charter](z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter) under [Chapter Twenty-One §12.4.2 Adoption Charter](core_21.000_amendment_ratification.md#1242-adoption-charter); and
+- **Shared or borrowed offices and forums:** sharing or borrowing preserves all applicable duties and protections for each adopter and its sentients, including record access, challenges, and required audits. Each adopter lists the office or forum and links the published agreement in the institutions roster of its [Adoption Charter](z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) under [Chapter Twenty-One §12.4.2 Adoption Charter](core_21.000_amendment_ratification.md#1242-adoption-charter); and
 - **Using another adopter's Independent Office or Forum:** where an adopter uses another adopter's Independent Office or Forum, the published agreement keeps every sentient of the using adopter's challenge route and privacy protections, and says what the using adopter pays toward the institution's floor and reserve.
 
 <a id="382-seats-and-appointment"></a>
@@ -263,7 +263,7 @@ The floor is set on its own track, apart from those the office or forum checks:
     - **Mutual checks:** where two Independent Offices and Forums check or fund each other, neither sets the other's floor.
   - *Protection against retaliation and mid-cycle cuts:*
     - **No punishment:** its floor may never be cut in response to its findings, decisions, or advice; and
-    - **Cycle protection:** the floor may not be reduced during a [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) except as a last resort under [§5.3 Shortfalls](#53-shortfalls), and a change to the formula takes effect no earlier than the next cycle; and
+    - **Cycle protection:** the floor may not be reduced during a [funding cycle](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) except as a last resort under [§5.3 Shortfalls](#53-shortfalls), and a change to the formula takes effect no earlier than the next cycle; and
 - **Where the money comes from:**
   - **Funding integrity:** the funding-integrity floor of [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*) applies to whoever funds it, whether or not the office or forum decides for others;
   - **Not paid by those it deals with:** no part of the institution's funding comes from fees, charges, or gifts from an institution or party it serves, funds, checks, measures, or decides about, except where its designating text provides for operating income under *Self-funded offices and forums*; and
@@ -272,7 +272,7 @@ The floor is set on its own track, apart from those the office or forum checks:
 <a id="52-the-reserve"></a>
 #### 5.2 The Reserve
 
-Each Independent Office or Forum has one reserve, held in trust for it by the [Public Reserve Office](z_subcore_offices/subcore_07.finance_reserve.md#public-reserve-office). The reserve buffers the office or forum against the fiscal failures of whoever pays it, and pays for surges in its work. It is measured against **full yearly spending**, which is all that the office or forum spends in a [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) on its own costs and on the programs it runs or funds. Money that the office or forum only collects, holds, or passes on for others does not count.
+Each Independent Office or Forum has one reserve, held in trust for it by the [Public Reserve Office](z_subcore_offices/subcore_07.finance_reserve.md#public-reserve-office). The reserve buffers the office or forum against the fiscal failures of whoever pays it, and pays for surges in its work. It is measured against **full yearly spending**, which is all that the office or forum spends in a [funding cycle](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) on its own costs and on the programs it runs or funds. Money that the office or forum only collects, holds, or passes on for others does not count.
 
 <a id="521-how-much"></a>
 ##### 5.2.1 How Much
@@ -377,7 +377,7 @@ Every Independent Office or Forum publishes how much work it can carry, on the t
 Each Independent Office or Forum publishes its live workload figures alongside its capacity threshold and its lower alert threshold:
 
 - **Capacity figures:** its incoming work, work in hand, staffing, and time taken against its deadlines, published automatically from its working records as they change, with no decision needed to publish them, and used as they stand for its statistical process control;
-- **Capacity threshold:** its [capacity threshold](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), the level of those figures past which it can no longer do its work within its deadlines and to its standards; and
+- **Capacity threshold:** its [capacity threshold](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), the level of those figures past which it can no longer do its work within its deadlines and to its standards; and
 - **Lower alert threshold:** a lower level, set far enough below the capacity threshold that a surge or a handover does not start and stop on small changes.
 
 <a id="612-how-capacity-and-alert-thresholds-are-set"></a>
@@ -443,7 +443,7 @@ A surge adds qualified staff quickly without lowering the bar or packing the Ind
 
 A surge that continues past three consecutive independent reviews shows that the office or forum needs more lasting capacity. From that point, by rule and without waiting for any order:
 
-- **Floor raised at once:** the institution's funding floor rises at once to the level its verified capacity figures show it needs, under its published formula, without waiting for the next [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle). This applies the formula to new figures and is not a change to the formula. The Public Tax Office pays the increase first under [Public Tax Office §6 Protected Commitments Paid First](z_subcore_offices/subcore_07.finance_tax.md#6-protected-commitments-paid-first);
+- **Floor raised at once:** the institution's funding floor rises at once to the level its verified capacity figures show it needs, under its published formula, without waiting for the next [funding cycle](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle). This applies the formula to new figures and is not a change to the formula. The Public Tax Office pays the increase first under [Public Tax Office §6 Protected Commitments Paid First](z_subcore_offices/subcore_07.finance_tax.md#6-protected-commitments-paid-first);
 - **Lent staff may stay:** members of the Public Backup Office's reserve corps already working in the office or forum may move to its permanent staff at once, each only by their own consent and on the public pay schedule, in roles that are not decision seats. A decision seat is still filled only by the institution's own draw;
 - **Backup Office refilled:** for each member who moves, the Public Backup Office's funding floor rises at the same time, by its published method, so that it can train and keep enough members to bring its reserve corps back to its published size, under [Public Backup Office §4 General Reserve Capacity](z_subcore_offices/subcore_07.planning_backup.md#4-general-reserve-capacity); and
 - **Failure still heard:** the persistent surge remains a capacity failure of the funding body, heard outside it under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body). The forum finds the cause and may order more capacity or other fixes, but need not order what is already in place.
@@ -486,7 +486,7 @@ What the office or forum publishes protects sentients without hiding the office 
 <a id="713-one-way-statistics"></a>
 ##### 7.1.3 One-Way Statistics
 
-Under the [One-Way Statistics Rule](z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule), data flows into statistics from anywhere, and never flows back out against anyone it describes:
+Under the [One-Way Statistics Rule](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule), data flows into statistics from anywhere, and never flows back out against anyone it describes:
 
 - **The flow of data:**
   - **Flows in:** any source, including violation findings, case files, enforcement acts, and incident reports, may be counted in statistics, research, or measurement;
@@ -533,7 +533,7 @@ A refusal, a late answer, or a broken feed is published and can be overcome:
 
 - **Refusal or delay:** a holder that refuses, misses the window, or stops or degrades a feed states its reason in writing. The Independent Office or Forum publishes each refusal and delay, with the holder's reason, in its yearly report, and may bring it before a forum on the route set in [§7.4 Audit and Challenge](#74-audit-and-challenge), which may order the information provided; and
 - **Treated as interference:** a refusal or delay by a party whose acts are being checked or evaluated is evidence of interference, as under *Pattern evidence* in [§3.3 Independence from Control](#33-independence-from-control), unless that party shows a lawful, published reason. An individual sentient's use of the right of silence under [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) is such a reason and is never interference; records, logs, and required disclosures stay obtainable;
-- **Obstruction:** deliberately withholding, altering, destroying, or delaying information the office or forum is entitled to, or breaking a feed to keep the office or forum from seeing it, is [obstruction](z_subcore_definitions/accountability_and_redress.md#defa-s116-obstruction), with standing consequences for those responsible; and
+- **Obstruction:** deliberately withholding, altering, destroying, or delaying information the office or forum is entitled to, or breaking a feed to keep the office or forum from seeing it, is [obstruction](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction), with standing consequences for those responsible; and
 - **Anti-constitutional misconduct:** obstruction done knowingly to defeat the institution's checks, or as part of a pattern that blinds Independent Offices and Forums, may be anti-constitutional misconduct under [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction), judged on the criteria of Chapter Fourteen (*Anti-Constitutional Misconduct Designation*).
 
 **Tracked as a process:** refusals, delays, and broken feeds point more often to a problem in how offices work together than to one bad actor, so they are also treated as a process:

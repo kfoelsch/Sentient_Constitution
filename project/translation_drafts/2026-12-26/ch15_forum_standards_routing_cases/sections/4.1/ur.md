@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 پہلے سے مجاز نظام، ادارے یا فیصلہ جاتی علاقے میں عام تنازع دو قدموں میں چلتا ہے:
 
-- پہلے یہ اعتراض اور منصفانہ عمل کے لیے شائع شدہ [نظام میں فریقین کی شرکت](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) کا راستہ استعمال کرتا ہے۔
+- پہلے یہ اعتراض اور منصفانہ عمل کے لیے شائع شدہ [نظام میں فریقین کی شرکت](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) کا راستہ استعمال کرتا ہے۔
 - یہ باب **دفعہ 4** کے تحت معاملے کو بنیادی مسئلے کے مطابق فورم میں بھیجتا ہے جب وہ راستہ
   - نتیجے کو بدستور متنازع چھوڑے؛
   - موجود نہ ہو؛

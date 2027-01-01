@@ -57,8 +57,8 @@
 
 최종 ACMD에는 다음이 필요하다.
 
-- [최고 수준 심사](definitions/materiality_and_scrutiny.md#highest-scrutiny)에 따른 심사;
-- [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- [최고 수준 심사](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny)에 따른 심사;
+- [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - 공표된 시정 통제;
 - 확인된 경우 비례적 제재 또는 수리, 그리고
 - 제10장의 해당 지위 결과.

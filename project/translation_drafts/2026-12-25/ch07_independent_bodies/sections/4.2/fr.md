@@ -10,7 +10,7 @@
 L’organisme détient une seule réserve qui le protège contre les défaillances budgétaires de son financeur et finance les surcroîts de travail.
 
 - **Montant :**
-  - **Minimum :** la réserve contient au moins le plancher de l’organisme pour un [cycle de financement](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle). Après avoir atteint son minimum pour la première fois, toute baisse sous ce niveau constitue une insuffisance de financement ;
+  - **Minimum :** la réserve contient au moins le plancher de l’organisme pour un [cycle de financement](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle). Après avoir atteint son minimum pour la première fois, toute baisse sous ce niveau constitue une insuffisance de financement ;
   - **Cible :** la cible publiée correspond par défaut au plancher de trois cycles. Le texte de désignation peut fixer une cible supérieure, jamais inférieure ; et
   - **Cible atteinte :** les contributions prévues cessent lorsque la réserve atteint sa cible. Elles ne reprennent que pour la reconstituer après un prélèvement ou atteindre une cible supérieure lorsque le plancher augmente. Les rendements restent dans la réserve.
 - **Constitution et reconstitution :**

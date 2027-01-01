@@ -29,13 +29,13 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 (O · M · A · C)</span></strong></summary>
 
-- [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/safety_resilience_emergency.md#risk-a) · [A](definitions/safety_resilience_emergency.md#risk-a) · [C](definitions/safety_resilience_emergency.md#risk-c)
-- [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
-- [安全（憲法上の制約）](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/safety_resilience_emergency.md#safety-constraint-c)
-- [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Risk](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-c)
+- [Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [Dependency](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [Reversibility](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
+- [安全（憲法上の制約）](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-c)
+- [Epistemic Integrity](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [Contestability](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -53,7 +53,7 @@
 
 本条は、[二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)に基づき、システムのライフサイクル、環境、可逆性に関する**憲法上の最低基準**を定めます。
 
-- **繁栄：**センティエントは設計、試験、導入、変更の全段階で保護されます。影響と依存の増大に応じ、安全、[認識論的完全性](definitions/truth_and_publication.md#defo21-epistemic-integrity)、異議申立ての権利を保ち、放置すれば損害が残る場合にはロールバック、封じ込め、補償的な回復を行います。
+- **繁栄：**センティエントは設計、試験、導入、変更の全段階で保護されます。影響と依存の増大に応じ、安全、[認識論的完全性](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)、異議申立ての権利を保ち、放置すれば損害が残る場合にはロールバック、封じ込め、補償的な回復を行います。
 - **継続性：**ライフサイクル規律は時間と規模を通じて維持されます。環境を分離し、拡大を記録・監査可能にし、システムが交換困難または共有インフラに深く組み込まれるにつれて可逆性がひそかに失われないようにします。
 
 正当な追求は、[憲法上の四本柱](core_00.000_preamble.md#constitutional-tetrad)を通じて、[実質的利害](core_00.000_preamble.md#material-stake)に応じて行われます。
@@ -71,13 +71,13 @@
 
 - A、B、C級。生存、重要サービス、大規模調整が依存するシステムや、リスク・影響が広範なものは完全な規律を要する。環境を分離し、昇格規則を書面化し、段階的に導入し、復元方法を試験する。変更は慎重に行う。
 - L級。重大な損失なく離脱できる地域限定の低影響システムで、地域ゲームやクラブの予定表など。軽いが実質的な規律とする。完全な環境連鎖なしに規則、内容、設定、コードを毎日変更できるが、重要な変更を通知し、速やかな復元・修正を可能にし、参加者の蓄積を守る。
-- P級。私的で封じ込められたシステムと、分野別実質性の全基準を下回る通常の地域活動。Pの間、完全な連鎖は指針である。本条の権利と全憲法上の制約は拘束力を持つ。封じ込められた実験システムの軽い経路はXXIIIが規律する。 [P-S11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
-- 分類が不確実なら、実質性の不確実性とCS-8.305 §1に従い、確定まで上位級として扱う。 [P-S1.8](definitions/materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty) [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk)
+- P級。私的で封じ込められたシステムと、分野別実質性の全基準を下回る通常の地域活動。Pの間、完全な連鎖は指針である。本条の権利と全憲法上の制約は拘束力を持つ。封じ込められた実験システムの軽い経路はXXIIIが規律する。 [P-S11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- 分類が不確実なら、実質性の不確実性とCS-8.305 §1に従い、確定まで上位級として扱う。 [P-S1.8](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty) [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk)
 
 分類はCS-8.305と下位中核8-Aに従い定める。 [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 
 下位中核8-Aと実施文はこの最低基準を実施し、狭めてはならない。 [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 
-XXIIIによるPの軽い扱いは外部影響がないか、影響が封じ込められると実証された間だけ。分野別の全基準未満の通常地域活動はサンドボックスでなくてもPであり、封じ込め試験を課さず全憲法上の制約に従う。Lは影響が地域内で限定され、重大な損失なく離脱できる間だけ軽い義務となる。そうでなければ8-A §8.1に従い再評価し、必要なら上位級に移す。 [P-S11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) [8-A §8.1](subcore_08.010_system_classification.md#81-reclassification-edges) [8-A §8.1](subcore_08.010_system_classification.md#81-moving-to-a-higher-system-class)
+XXIIIによるPの軽い扱いは外部影響がないか、影響が封じ込められると実証された間だけ。分野別の全基準未満の通常地域活動はサンドボックスでなくてもPであり、封じ込め試験を課さず全憲法上の制約に従う。Lは影響が地域内で限定され、重大な損失なく離脱できる間だけ軽い義務となる。そうでなければ8-A §8.1に従い再評価し、必要なら上位級に移す。 [P-S11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) [8-A §8.1](subcore_08.010_system_classification.md#81-reclassification-edges) [8-A §8.1](subcore_08.010_system_classification.md#81-moving-to-a-higher-system-class)
 
 CS-4.345 §3はゲームや創造・娯楽システムが迅速な変更を続けられる場合と完全経路が必要な場合を定める。 [CS-4.345 §3](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-3-creative-entertainment-and-expressive-systems)

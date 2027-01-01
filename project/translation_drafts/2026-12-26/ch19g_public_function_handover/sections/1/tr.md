@@ -48,4 +48,4 @@
 - bir organın dağıtılmasını veya ona sonuç uygulanmasını, bu konuya bakan foruma aittir; ve
 - [On altıncı Bölüm §7 Yükseltme Zinciri, Kapasite ve Acil Haleflik](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) tarafından belirlenen acil durum kurulunun yetkilerini.
 
-**Finansman döngüsü:** döngülerle sayılan tüm sürelerde [On dokuzuncu Bölüm §8 Kamu İşlevlerinin Sürekliliği ve Devir](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) içindeki bir yıllık [finansman döngüsü](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) kullanılır.
+**Finansman döngüsü:** döngülerle sayılan tüm sürelerde [On dokuzuncu Bölüm §8 Kamu İşlevlerinin Sürekliliği ve Devir](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) içindeki bir yıllık [finansman döngüsü](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) kullanılır.

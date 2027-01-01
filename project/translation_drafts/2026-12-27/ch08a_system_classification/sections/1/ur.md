@@ -13,9 +13,9 @@
 
 - سابقہ حوالہ: [باب ہشتم نظام کی مطابقت کی تصدیق](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000)؛ [ذیلی باب 8-B نظام کی مطابقت کی تصدیق کا جائزہ](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - اس کے ساتھ پڑھیں:
-  - [خطرہ](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [مادی اثر](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [انحصار](definitions/efficiency_capacity_dependency.md#defc-s32-dependency)؛ اور
+  - [خطرہ](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [مادی اثر](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [انحصار](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency)؛ اور
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*نظام کی درجہ بندی کا طریقہ کار*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [باب ہشتم نظام کی مطابقت کی تصدیق](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) اور [ذیلی باب 8-B — نظام کی مطابقت کی تصدیق — جائزہ](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) تصدیق اور جائزے میں نظام کی درجہ بندی لاگو کرتے ہیں۔
 - [باب سوم کی بنیادی تعریفیں](core_03.000_definitions_home.md#chapter-three-foundational-definitions) *خطرے*، *مادی اثر* اور *انحصار* کی مستند تعریفوں کا ماخذ ہے۔ یہ ذیلی باب ان معانی کی بنیاد پر نظاموں کی درجہ بندی کا طریقہ طے کرتا ہے۔
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*نظام کی درجہ بندی کا طریقہ کار*) درجہ بندی کے اندراج، افشا، آڈٹ اور اسے چیلنج کرنے کے طریقے طے کرتا ہے۔ §9 (*درجہ بندی کو چیلنج کرنے کا سادہ طریقہ*) طے کرتا ہے کہ [دائرے سے مخصوص اہمیت](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) سے متعلق چیلنج اس راستے پر کیسے چلتا ہے۔
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*نظام کی درجہ بندی کا طریقہ کار*) درجہ بندی کے اندراج، افشا، آڈٹ اور اسے چیلنج کرنے کے طریقے طے کرتا ہے۔ §9 (*درجہ بندی کو چیلنج کرنے کا سادہ طریقہ*) طے کرتا ہے کہ [دائرے سے مخصوص اہمیت](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) سے متعلق چیلنج اس راستے پر کیسے چلتا ہے۔
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*اہم نظاموں کی امانت داری*) امین کے فرائض طے کرتا ہے۔ [ذیلی باب 9-A §6 امین کے طور پر درجہ بندی](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) طے کرتا ہے کہ امین کون ہے۔
 
 **ذیلی باب کا دائرہ:** اس میں شامل ہیں:

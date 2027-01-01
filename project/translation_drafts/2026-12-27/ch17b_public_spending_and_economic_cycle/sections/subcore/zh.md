@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">文集中的位置（不具约束力）：文件结构与阅读规则</span></strong></summary>
 
-> 本文件是感知存在者宪法的一部分，是附属于[第十七章 议会](core_17.000_assemblies.md#chapter-seventeen-assemblies)的[子核心](definitions/corpus_and_authority.md#subcore)，与该章具有同等效力。只有与核心正文及子核心的其余部分合为一体阅读时才具有约束力。本文件为继17-A之后的子核心17-B，于2026年12月27日加入。
+> 本文件是感知存在者宪法的一部分，是附属于[第十七章 议会](core_17.000_assemblies.md#chapter-seventeen-assemblies)的[子核心](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)，与该章具有同等效力。只有与核心正文及子核心的其余部分合为一体阅读时才具有约束力。本文件为继17-A之后的子核心17-B，于2026年12月27日加入。
 >
 > **上游依据:** [第十七章 §3 议会决定的事项](core_17.000_assemblies.md#3-what-assemblies-decide) (*通过预算*); [第三-A条](core_04.000_rights_part_a.md#article-iii-a-survival) (*生存*).
 >

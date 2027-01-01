@@ -20,7 +20,7 @@
     - [Subinti 3-B, bagian 3 — Integritas definisi dan batas anti-pengelakan](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [Subinti 3-C, bagian 3 — Penegakan eksklusif dan alokasi beban](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [Subinti 3-C, bagian 7 — Standar bukti kepatuhan](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- Baca bersama: [Subinti 3-N — Keterdugaan dan yang dapat diduga secara wajar](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — makna operasional setiap “dapat diduga secara wajar” dalam Subinti 3-A sampai 3-C.
+- Baca bersama: [Subinti 3-N — Keterdugaan dan yang dapat diduga secara wajar](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — makna operasional setiap “dapat diduga secara wajar” dalam Subinti 3-A sampai 3-C.
 
 </details>
 

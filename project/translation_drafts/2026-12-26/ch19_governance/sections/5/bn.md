@@ -16,21 +16,21 @@
   - [5.1](#51-stewardship-direction),
   - [5.2](#52-ecosystem-value-orientation), এবং
   - [5.3](#53-public-institutions-supporting-stewardship); তত্ত্বাবধানের শর্তের প্রামাণ্য সংজ্ঞা
-  - [*কৌশলগত তত্ত্বাবধানের বাধ্যবাধকতা*](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
-  - [*পর্যালোচনা ও সংশোধনের কর্তব্য*](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty),
-  - [*বোঝা হ্রাসের কর্তব্য*](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), এবং
-  - [*তত্ত্বাবধানের ব্যর্থতা*](definitions/stewardship_and_trust.md#defc37-stewardship-failure), যা নিচের আলোকে পড়তে হবে
-  - [**Def.C3** তত্ত্বাবধানের যৌগিক সংজ্ঞাগুচ্ছ](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), যার মধ্যে পারস্পরিক উল্লেখ রয়েছে
+  - [*কৌশলগত তত্ত্বাবধানের বাধ্যবাধকতা*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
+  - [*পর্যালোচনা ও সংশোধনের কর্তব্য*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty),
+  - [*বোঝা হ্রাসের কর্তব্য*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), এবং
+  - [*তত্ত্বাবধানের ব্যর্থতা*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure), যা নিচের আলোকে পড়তে হবে
+  - [**Def.C3** তত্ত্বাবধানের যৌগিক সংজ্ঞাগুচ্ছ](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), যার মধ্যে পারস্পরিক উল্লেখ রয়েছে
   - [দ্বিতীয় অধ্যায় §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) এবং (
-  - [*এড়ানো যায় এমন বোঝা*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
-  - [*উৎপাদনক্ষমতা*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity);
-  - [*সাংবিধানিক দক্ষতা*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) প্রযোজ্য ক্ষেত্রে।
+  - [*এড়ানো যায় এমন বোঝা*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
+  - [*উৎপাদনক্ষমতা*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity);
+  - [*সাংবিধানিক দক্ষতা*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) প্রযোজ্য ক্ষেত্রে।
 - সঙ্গে পড়ুন:
   - [চতুর্থ অধ্যায়](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) অধিকারের ন্যূনতম ভিত্তি;
   - [তৃতীয় অধ্যায়](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) for
-  - [*উৎপাদনক্ষমতা*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity),
-  - [*সাংবিধানিক দক্ষতা*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
-  - [*এড়ানো যায় এমন বোঝা*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden), এবং পাঠ্যে উল্লিখিত তত্ত্বাবধানের কর্তব্যের সংজ্ঞা।
+  - [*উৎপাদনক্ষমতা*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity),
+  - [*সাংবিধানিক দক্ষতা*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
+  - [*এড়ানো যায় এমন বোঝা*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden), এবং পাঠ্যে উল্লিখিত তত্ত্বাবধানের কর্তব্যের সংজ্ঞা।
 </details>
 
 <br>
@@ -43,9 +43,9 @@
 
 এই সামঞ্জস্য সময়, শ্রেণিবিন্যাসের স্তর ও ফেডারেটেড সীমানা জুড়ে প্রযোজ্য, এই অধ্যায়ের ধারা 3 অনুসারে **অনুমোদিত বিধি প্রণয়নের পরিধির মধ্যে**।
 
-এই ধারার তত্ত্বাবধানের শর্ত **তৃতীয় অধ্যায়ে** নিচের শিরোনামে দেওয়া আছে এবং অনুমোদিত পরিধিতে তত্ত্বাবধায়কদের জন্য বাধ্যতামূলক। **কৌশলগত তত্ত্বাবধানের বাধ্যবাধকতা** ও **তত্ত্বাবধানের ব্যর্থতা** [**তত্ত্বাবধান, শাসন শৃঙ্খলা ও যৌথ ব্যবস্থার সক্ষমতা**](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) সংজ্ঞাগুচ্ছের মাধ্যমে একসঙ্গে পড়তে হবে।
+এই ধারার তত্ত্বাবধানের শর্ত **তৃতীয় অধ্যায়ে** নিচের শিরোনামে দেওয়া আছে এবং অনুমোদিত পরিধিতে তত্ত্বাবধায়কদের জন্য বাধ্যতামূলক। **কৌশলগত তত্ত্বাবধানের বাধ্যবাধকতা** ও **তত্ত্বাবধানের ব্যর্থতা** [**তত্ত্বাবধান, শাসন শৃঙ্খলা ও যৌথ ব্যবস্থার সক্ষমতা**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) সংজ্ঞাগুচ্ছের মাধ্যমে একসঙ্গে পড়তে হবে।
 
-- [**কৌশলগত তত্ত্বাবধানের বাধ্যবাধকতা**](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
-- [**পর্যালোচনা ও সংশোধনের কর্তব্য**](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
-- [**বোঝা হ্রাসের কর্তব্য**](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
-- [**তত্ত্বাবধানের ব্যর্থতা**](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
+- [**কৌশলগত তত্ত্বাবধানের বাধ্যবাধকতা**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [**পর্যালোচনা ও সংশোধনের কর্তব্য**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [**বোঝা হ্রাসের কর্তব্য**](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [**তত্ত্বাবধানের ব্যর্থতা**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)

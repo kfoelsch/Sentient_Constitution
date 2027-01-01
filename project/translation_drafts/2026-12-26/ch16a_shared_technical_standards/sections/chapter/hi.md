@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संग्रह में स्थान (गैर-प्रवर्तनकारी): फ़ाइल संरचना और पठन नियम</span></strong></summary>
 
-> यह फ़ाइल **सेंटिएंट संविधान का भाग** है। यह [उपखंड](definitions/corpus_and_authority.md#subcore) फ़ाइल [अध्याय सोलह मंच परिवार, उच्चतर प्रेषण, समय पर समाधान और सहायता](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) से जुड़ी है, उस अध्याय के समान प्रभाव रखती है और मुख्य पाठ तथा शेष उपखंड के साथ एक पाठ के रूप में पढ़े जाने पर ही बाध्यकारी है। यह **उपखंड 16-A** है। इसे 2026-12-15 को जोड़ा गया था। तब तक इसके §3 से §6 **CF-15.440** के §8, §11, §12 और §15 थे (*तकनीकी विशेषज्ञ मंच और विशेषज्ञ कक्ष*)।
+> यह फ़ाइल **सेंटिएंट संविधान का भाग** है। यह [उपखंड](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) फ़ाइल [अध्याय सोलह मंच परिवार, उच्चतर प्रेषण, समय पर समाधान और सहायता](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) से जुड़ी है, उस अध्याय के समान प्रभाव रखती है और मुख्य पाठ तथा शेष उपखंड के साथ एक पाठ के रूप में पढ़े जाने पर ही बाध्यकारी है। यह **उपखंड 16-A** है। इसे 2026-12-15 को जोड़ा गया था। तब तक इसके §3 से §6 **CF-15.440** के §8, §11, §12 और §15 थे (*तकनीकी विशेषज्ञ मंच और विशेषज्ञ कक्ष*)।
 >
 > **पूर्ववर्ती:** [अध्याय सोलह §3.2 तकनीकी मंच क्षेत्र](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)।
 > **साथ पढ़ें:** [अध्याय पंद्रह §4 सामान्य अधिकार-क्षेत्र और प्राथमिक हित](core_15.000_forum.md#4-default-venue-and-primary-stakes)।

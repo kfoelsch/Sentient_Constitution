@@ -16,10 +16,10 @@
 
 - تمہید:
   - [آئینی چوکڑی](core_00.000_preamble.md#constitutional-tetrad): اس باب کے اجزا:
-    - [شرکت](definitions/apex_participation_leg.md#participation): صاحبِ شعور ہستی درست مہارت والے فورم تک پہنچ سکتی ہے؛
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): مشکل سوال ایسے فورم کو بھیجے جاتے ہیں جسے جواب دینا لازم ہے؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): معاونت اور اعلیٰ سطح کو بھیجنا فورموں کو دیانت دار اور اہل رکھتا ہے؛
-    - [بروقت ہونا](definitions/apex_timeliness_leg.md#timeliness): مدتیں فیصلوں کی بروقت آمد یقینی بناتی ہیں؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): صاحبِ شعور ہستی درست مہارت والے فورم تک پہنچ سکتی ہے؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): مشکل سوال ایسے فورم کو بھیجے جاتے ہیں جسے جواب دینا لازم ہے؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): معاونت اور اعلیٰ سطح کو بھیجنا فورموں کو دیانت دار اور اہل رکھتا ہے؛
+    - [بروقت ہونا](definitions/subcore_03.apex_timeliness_leg.md#timeliness): مدتیں فیصلوں کی بروقت آمد یقینی بناتی ہیں؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ باب خدمت کرتا ہے:
     - [شگفتگی](core_00.000_preamble.md#flourishing): صاحبِ شعور ہستیوں کو قابلِ اعتماد فیصلے ملتے ہیں؛
     - [استمرار](core_00.000_preamble.md#continuity): مقدمات اور سوال بدلنے پر بھی فورم اہل رہتے ہیں؛

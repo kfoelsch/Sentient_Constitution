@@ -11,9 +11,9 @@
 
 บันทึกสถานะอยู่ได้นานกว่าระบบแรกที่ถือไว้ และผู้มีความรู้สึกที่บันทึกกล่าวถึงมีส่วนได้เสียในการถือบันทึกนั้น
 
-- **บันทึกสถานะช่องสูงเป็นบันทึกจำเป็น:** บันทึกที่ช่อง 5 ขึ้นไปบนแกนผลงานหรือแกนการละเมิด ([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) เป็น [Essential Record](definitions/forums_and_routing.md#defa24-essential-record)
+- **บันทึกสถานะช่องสูงเป็นบันทึกจำเป็น:** บันทึกที่ช่อง 5 ขึ้นไปบนแกนผลงานหรือแกนการละเมิด ([Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) เป็น [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)
   - **เมื่อใด:** ผู้เก็บจัดสำรองทางกายภาพของทุกรุ่นที่อยู่ช่อง 5 ขึ้นไป เริ่มจากรุ่นแรกที่กำหนดช่อง ([§6.4 การจัดรุ่น](#64-versioning)) ระบบทำตามกฎโดยไม่ต้องร้องขอแยก
-  - **ที่ไหน:** สำรองทางกายภาพเก็บเป็นสำรองบันทึกจำเป็นตาม [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) อย่างน้อยสามแห่งในภูมิภาคต่างกัน โดยผู้เก็บต่างกัน ผู้เก็บบันทึกและผู้ใน [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) ของผู้ถูกบันทึกหรือผู้เก็บไม่ถือสำรอง ([§7.4 ห้ามดูแลตนเอง](#74-no-self-custody))
+  - **ที่ไหน:** สำรองทางกายภาพเก็บเป็นสำรองบันทึกจำเป็นตาม [Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup) อย่างน้อยสามแห่งในภูมิภาคต่างกัน โดยผู้เก็บต่างกัน ผู้เก็บบันทึกและผู้ใน [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) ของผู้ถูกบันทึกหรือผู้เก็บไม่ถือสำรอง ([§7.4 ห้ามดูแลตนเอง](#74-no-self-custody))
   - **สิ่งที่คงเดิม:** ผู้เก็บยังถือบันทึกที่ใช้งานตาม [§7.3 ผู้ดูแลบันทึก](#73-record-custodian) มีเพียงสำรองที่เก็บที่อื่น
 - **สำเนารับรองเมื่อร้องขอ:** ผู้มีความรู้สึกใด ๆ ขอสำเนาทางกายภาพที่รับรองแล้วของแต่ละบันทึกเกี่ยวกับตนได้ทุกช่อง
   - **สำเนาและค่าใช้จ่าย:**

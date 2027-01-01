@@ -14,7 +14,7 @@
 
 - तातडीच्या प्रकरणांचा प्रवेश;
 - आणीबाणी अंतरिम उपायाचा अधिकार;
-- अधिकार किमान हमी, [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation) आणि सुरक्षेसाठी निर्णायक प्रकरणे ओळखण्यापुरते मार्गनिर्देशन किंवा छाननी;
-- [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation) नुसार नोंद जतन व अभिरक्षा साखळी;
+- अधिकार किमान हमी, [पुरावा जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) आणि सुरक्षेसाठी निर्णायक प्रकरणे ओळखण्यापुरते मार्गनिर्देशन किंवा छाननी;
+- [पुरावा जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) नुसार नोंद जतन व अभिरक्षा साखळी;
 - आणीबाणी आदेशांना आव्हानाचा मार्ग;
 - शक्य झाल्यावर सामान्य मंच पुनरावलोकन पुनर्स्थापित करण्याचा मार्ग.

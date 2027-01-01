@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Policy Office**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Policy Office**. It was added on 2026-11-23.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Policy Office*); [Chapter Nineteen §5.3 Public Institutions Supporting Stewardship](../core_19.000_governance.md#53-public-institutions-supporting-stewardship).
 > **Read with:** [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), which prepares the long-horizon section of an evaluation; [Chapter Twenty-One §5 Burden of Justification and Public Traceability](../core_21.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability), which this office's evaluation of a proposed amendment serves (§4.6 *Proposed Amendments*).
@@ -103,9 +103,9 @@ Once a policy is in force, there is rarely a set moment to ask whether it did wh
 
 - Preamble:
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability): a policy's promised effects are written down and checked against what happened;
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): evaluation is done outside the institution that proposes and decides;
-    - [Participation](../z_subcore_definitions/apex_participation_leg.md#participation): affected sentients can read the evaluation before the decision;
+    - [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): a policy's promised effects are written down and checked against what happened;
+    - [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): evaluation is done outside the institution that proposes and decides;
+    - [Participation](../z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): affected sentients can read the evaluation before the decision;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): both aims:
     - [Flourishing](../core_00.000_preamble.md#flourishing): policies are judged by what they do for wellbeing, not by what they claim;
     - [Continuity](../core_00.000_preamble.md#continuity): policies that fail are found and corrected;
@@ -418,7 +418,7 @@ Every evaluation follows the published template and states, at a minimum:
   - **The likely effects:**
       - who is likely to gain and who is likely to bear costs, including effects that fall unevenly by place, income, age, substrate, or other group;
       - effects on rights under the Chapter Four Rights Floor and on access to survival-floor goods and services;
-      - effects on [Productive Capacity](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) and on [Avoidable Burden](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); and
+      - effects on [Productive Capacity](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity) and on [Avoidable Burden](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden); and
       - the cost to public money, now and over time.
   - **Uncertainty:** how confident the office is in each estimate, using the [Public Information Office §5 confidence ladder](subcore_07.records_information.md#5-the-confidence-ladder) and its [§5.2 application rules](subcore_07.records_information.md#52-applying-the-confidence-ladder), and what evidence would change it. The office rates its own estimates using the published criteria and independent checking those rules require.
 - **What it compares and tracks:**
@@ -451,7 +451,7 @@ A proposal above the threshold comes with its sponsor's own account of what it w
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) (2.040 §15.7).
-- Read with: [Proposal Publication Integrity](../z_subcore_definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity).
+- Read with: [Proposal Publication Integrity](../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity).
 
 </details>
 
@@ -476,7 +476,7 @@ Each evaluation is timed to inform the decision, and the office advises without 
 The evaluation is published before the final decision, within the **evaluation period**, which is 60 days from the request, or 30 days for a short-form evaluation:
 
 - **No squeezing the time:** the governing authority may not cut that time short by delaying the request.
-- **Published with the proposal:** the evaluation is part of what is published about the proposal under [Proposal Publication Integrity](../z_subcore_definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity).
+- **Published with the proposal:** the evaluation is part of what is published about the proposal under [Proposal Publication Integrity](../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity).
 
 <a id="72-late-evaluation"></a>
 
@@ -521,7 +521,7 @@ What the office finds never decides the outcome, but the steps of this section m
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §5.3 Public Institutions Supporting Stewardship](../core_19.000_governance.md#53-public-institutions-supporting-stewardship) (19.000 §5.3).
-- Read with: [Review and Correction Duty](../z_subcore_definitions/stewardship_and_trust.md#defc34-review-and-correction-duty).
+- Read with: [Review and Correction Duty](../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty).
 
 </details>
 
@@ -534,7 +534,7 @@ Every evaluated policy is checked again after it takes effect:
 - **Review date:** every policy evaluated under §4 (*What Must Be Evaluated*) carries a review date, set at adoption. If none is set, it falls at the end of the **default review interval**, which is five years after adoption.
 - **The review:** compares what happened with what the evaluation and the sponsor predicted, using the indicators named in §6 (*What an Evaluation Contains*), and states whether the evidence supports keeping, changing, or ending the policy.
 - **Response:** the governing authority publishes a reasoned response to the review, as in §7 (*Timing, Response, and No Veto*).
-- **Link to stewardship:** reviews are an input to the [Review and Correction Duty](../z_subcore_definitions/stewardship_and_trust.md#defc34-review-and-correction-duty) under [Chapter Nineteen §5.3 Public Institutions Supporting Stewardship](../core_19.000_governance.md#53-public-institutions-supporting-stewardship).
+- **Link to stewardship:** reviews are an input to the [Review and Correction Duty](../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty) under [Chapter Nineteen §5.3 Public Institutions Supporting Stewardship](../core_19.000_governance.md#53-public-institutions-supporting-stewardship).
 
 <a id="9-even-handedness-and-no-steering"></a>
 
@@ -769,7 +769,7 @@ The office watches at least these processes:
 <a id="132-capacity"></a>
 #### 13.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="133-security-incidents"></a>
 #### 13.3 Security Incidents

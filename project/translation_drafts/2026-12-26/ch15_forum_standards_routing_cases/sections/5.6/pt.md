@@ -9,7 +9,7 @@
 
 #### 5.6 Contestações de Registros de Transição de Adoção
 
-Contestar um [Registro de Transição de Adoção](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) é um [Caso em revisão](definitions/forums_and_routing.md#defa215-review-case). As regras completas estão no [Subnúcleo 15-B §7 Contestações de Registros de Transição de Adoção](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). As garantias:
+Contestar um [Registro de Transição de Adoção](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) é um [Caso em revisão](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). As regras completas estão no [Subnúcleo 15-B §7 Contestações de Registros de Transição de Adoção](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). As garantias:
 
 - **O que pode ser contestado:** ser senciente, instituição, comunidade ou órgão de supervisão afetado pode contestar decisão de limiar, declaração de prontidão para execução, entrada não verificável, autoridade interina além dos limites ou entrada provisória apresentada como definitiva.
 - **Audiência independente:** nenhum órgão da linha do adotante, dono do livro, autoridade de Transição de Adoção ou parte que tomou a decisão contestada ocupa assento na revisão.

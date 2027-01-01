@@ -16,10 +16,10 @@
 
 - المقدمة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الأرجل التي يحملها هذا الفصل:
-    - [المشاركة](definitions/apex_participation_leg.md#participation): يستطيع الكائن الحساس الوصول إلى منتدى ذي خبرة مناسبة؛
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): تحال الأسئلة الصعبة إلى منتدى ملزم بالإجابة عنها؛
-    - [الإشراف](definitions/apex_oversight_leg.md#oversight): يحفظ الدعم والتصعيد نزاهة المنتديات وقدرتها؛
-    - [الالتزام بالوقت](definitions/apex_timeliness_leg.md#timeliness): تضمن الساعات صدور القرارات في وقتها؛
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يستطيع الكائن الحساس الوصول إلى منتدى ذي خبرة مناسبة؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): تحال الأسئلة الصعبة إلى منتدى ملزم بالإجابة عنها؛
+    - [الإشراف](definitions/subcore_03.apex_oversight_leg.md#oversight): يحفظ الدعم والتصعيد نزاهة المنتديات وقدرتها؛
+    - [الالتزام بالوقت](definitions/subcore_03.apex_timeliness_leg.md#timeliness): تضمن الساعات صدور القرارات في وقتها؛
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما هذا الفصل:
     - [الازدهار](core_00.000_preamble.md#flourishing): يحصل الكائن الحساس على قرارات يمكنه الاعتماد عليها؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): تبقى المنتديات قادرة مع تغير أعباء القضايا والأسئلة؛

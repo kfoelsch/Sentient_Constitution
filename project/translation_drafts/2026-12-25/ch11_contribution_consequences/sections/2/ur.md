@@ -16,8 +16,8 @@
 
 - دیباچہ:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس باب کے متعلقہ ارکان:
-    - [شرکت](definitions/apex_participation_leg.md#participation): شراکت کرنے والی ہستیوں کو نظر آتا ہے کہ ان کے اچھے کام کی قدر ہے؛
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): شراکت کو تصدیق کے بعد ہی کریڈٹ ملتا ہے؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): شراکت کرنے والی ہستیوں کو نظر آتا ہے کہ ان کے اچھے کام کی قدر ہے؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): شراکت کو تصدیق کے بعد ہی کریڈٹ ملتا ہے؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ باب خدمت کرتا ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): اچھے کام کی حوصلہ افزائی ہوتی ہے مگر اس سے پچھلے نقصان سے چھٹکارا نہیں خریدا جا سکتا؛
     - [تسلسل](core_00.000_preamble.md#continuity): تصدیق شدہ شراکت کی قدر ان مشترک نظاموں کو بناتی ہے جن پر سب کا انحصار ہے؛

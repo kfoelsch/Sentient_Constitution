@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
 - المنبع: [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
-- يُقرأ مع: [Def.P2 Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+- يُقرأ مع: [Def.P2 Binding Stakeholder Choice](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 
 </details>
 
@@ -21,11 +21,11 @@
 
 حيث يستلزم الخلاف الجوهري **اختياراً ملزماً لأصحاب المصلحة** داخل نظام أو مؤسسة أو نطاق قرار محدود مأذون به مسبقاً، يجب أن تمتثل العملية لتعريفات الفصل الثالث التالية، حيث ترد المواصفات التنفيذية وتفكيك O/M/A/C:
 
-- **التسلسل المنظم والحوار المحلي أولاً والتقييم المتعدد وإعادة الفتح:** [Binding Stakeholder Choice — Decision-Resolution Requirements](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process).
-- **تمثيل أصحاب المصلحة وحدود الترجيح:** [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) (ومحال إليه أيضاً من [Chapter Nineteen §6.1 Entitlement and Eligibility](core_18.000_governance.md#61-entitlement-and-eligibility)).
-- **ضوابط تعارض حقوق أصحاب المصلحة:** [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice)، ويُقرأ مع **المادة XXX-B** (*إجراء تعارض الحقوق والمواءمة الإصلاحية*) و[Chapter Two §12.1.5 Constitutional Collision Record](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
-- **استثناء الطوارئ:** [Emergency Pre-Deliberation Action (Binding Collective Choice)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice)، ويُقرأ مع:
-  - [Stakeholder Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency)؛
-  - [Constitutional Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) حيث يمس الأمر تفويض السلطة الحاكمة؛
-  - [Emergency and Contingency](definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency)؛ و
+- **التسلسل المنظم والحوار المحلي أولاً والتقييم المتعدد وإعادة الفتح:** [Binding Stakeholder Choice — Decision-Resolution Requirements](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process).
+- **تمثيل أصحاب المصلحة وحدود الترجيح:** [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) (ومحال إليه أيضاً من [Chapter Nineteen §6.1 Entitlement and Eligibility](core_18.000_governance.md#61-entitlement-and-eligibility)).
+- **ضوابط تعارض حقوق أصحاب المصلحة:** [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](definitions/subcore_03.participation_collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice)، ويُقرأ مع **المادة XXX-B** (*إجراء تعارض الحقوق والمواءمة الإصلاحية*) و[Chapter Two §12.1.5 Constitutional Collision Record](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
+- **استثناء الطوارئ:** [Emergency Pre-Deliberation Action (Binding Collective Choice)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice)، ويُقرأ مع:
+  - [Stakeholder Emergency and Contingency](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency)؛
+  - [Constitutional Emergency and Contingency](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) حيث يمس الأمر تفويض السلطة الحاكمة؛
+  - [Emergency and Contingency](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s52-emergency-and-contingency)؛ و
   - **الفصل السادس عشر §6** (*تدابير الطوارئ وعبء الاستمرار*).

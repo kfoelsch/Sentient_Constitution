@@ -30,9 +30,9 @@ A Constituição deve ser julgada pelo que acontece no mundo, e não apenas pelo
 
 - Preâmbulo:
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad):
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): os números são produzidos fora do controle daqueles cujo trabalho descrevem;
-    - [Prestação de contas](definitions/apex_accountability_leg.md#accountability): métodos e correções podem ser verificados;
-    - [Participação](definitions/apex_participation_leg.md#participation): os seres sencientes têm acesso às mesmas evidências públicas;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): os números são produzidos fora do controle daqueles cujo trabalho descrevem;
+    - [Prestação de contas](definitions/subcore_03.apex_accountability_leg.md#accountability): métodos e correções podem ser verificados;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): os seres sencientes têm acesso às mesmas evidências públicas;
   - [Dois objetivos constitucionais](core_00.000_preamble.md#two-constitutional-aims): evidências sobre condições e mudanças ajudam os seres sencientes a buscar o florescimento e a continuidade;
 - Artigos do Capítulo Quatro:
   - [Artigo II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Tratamento de dados e dependência de redes*);

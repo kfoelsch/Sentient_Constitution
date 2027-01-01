@@ -15,8 +15,8 @@
 
 - 서문:
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad) — 이 장이 다루는 요소:
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 독립기관 담당자도 직위 사용에 책임을 진다;
-    - [감독](definitions/apex_oversight_leg.md#oversight): 압력에서 자유로운 기관은 권력자를 점검할 수 있다;
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 독립기관 담당자도 직위 사용에 책임을 진다;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 압력에서 자유로운 기관은 권력자를 점검할 수 있다;
   - [두 헌법적 목적](core_00.000_preamble.md#two-constitutional-aims) — 이 장이 기여하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 감각 존재는 믿을 수 있는 정직한 결과와 건전한 화폐를 얻는다;
     - [연속성](core_00.000_preamble.md#continuity): 독립은 권력 교체에도 공적 기능을 유지한다;

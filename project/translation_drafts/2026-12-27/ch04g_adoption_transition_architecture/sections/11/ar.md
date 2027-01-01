@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
 - المرجع السابق: [المادة XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*التبني المرحلي واستمرارية الحد الأدنى للحقوق*), [المادة XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*واجبات التقييد والتسليم والجاهزية للإنفاذ*), و [المادة XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*مسارات الخروج عند الفشل وإعادة تحديد الأساس وقابلية التتبع*).
-- يقرأ مع: [سجل الانتقال إلى التبني](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) و [معايير مراحل الانتقال إلى التبني](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- يقرأ مع: [سجل الانتقال إلى التبني](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) و [معايير مراحل الانتقال إلى التبني](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 

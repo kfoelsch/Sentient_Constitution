@@ -6,6 +6,7 @@ from __future__ import annotations
 
 
 from corpus_paths import numbered_subcore_paths, DEFINITIONS_DIR, ADOPTED_IMPLEMENTATION_SUBDIRS
+from signoff_versions import blob_id, changes, signed_text
 
 import argparse
 import json
@@ -125,6 +126,53 @@ def save_ledger(root: Path, data: dict) -> None:
     p.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 
 
+def changed_since_signoff(root: Path, ledger: dict) -> tuple[dict[str, list[tuple[str, str]] | None], list[str]]:
+    """Signed files that changed since sign-off, and signed files with no recorded version.
+
+    A value of None means the text differs but this clone does not hold the signed text to compare with.
+    """
+    versions = ledger.get("signed_versions", {})
+    changed: dict[str, list[tuple[str, str]] | None] = {}
+    missing: list[str] = []
+    for rel in sorted(ledger.get("signed_off", [])):
+        path = root / rel
+        if not path.is_file():
+            continue
+        blob = versions.get(rel)
+        if not blob:
+            missing.append(rel)
+            continue
+        data = path.read_bytes()
+        if blob_id(data) == blob:
+            continue
+        old = signed_text(root, blob)
+        found = None if old is None else changes(old, data.decode("utf-8", errors="replace"))
+        if found is None or found:
+            changed[rel] = found
+    return changed, missing
+
+
+def print_changes(root: Path, changed: dict[str, list[tuple[str, str]] | None], only: list[str]) -> None:
+    if not changed:
+        print("No signed file has changed since it was signed.")
+        return
+    print("# Changes since sign-off\n")
+    print("Removed words are struck through; added words are bold. Link, layout, and section-number changes are left out.")
+    for rel, found in changed.items():
+        if only and rel not in only:
+            continue
+        print(f"\n## {extract_title(root / rel)} (`{rel}`)")
+        if found is None:
+            print("\nThe text differs, but this clone does not hold the signed text. Run `git fetch --unshallow`.")
+            continue
+        section = None
+        for where, what in found:
+            if where != section:
+                print(f"\n### {where}\n")
+                section = where
+            print(f"- {what}")
+
+
 def render_support_inventory(root: Path, signed: set[str]) -> str:
     groups = collect_support_groups(root)
     total_files = sum(len(paths) for _, paths in groups)
@@ -193,6 +241,10 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help=f"Write the Support Documents inventory to {INVENTORY_REL}",
     )
+    ap.add_argument("--changes", nargs="*", metavar="PATH",
+                    help="Show what changed in signed files since the custodian signed them")
+    ap.add_argument("--require-current", action="store_true",
+                    help="Fail when a binding file is unsigned or changed since sign-off (before the announcement)")
     args = ap.parse_args(argv)
 
     root = Path(args.root).resolve()
@@ -205,6 +257,11 @@ def main(argv: list[str] | None = None) -> int:
         for rel in args.un_sign:
             signed.discard(rel.replace("\\", "/"))
         ledger["signed_off"] = sorted(signed)
+        versions = ledger.setdefault("signed_versions", {})
+        for rel in (r.replace("\\", "/") for r in args.sign_off):
+            if (root / rel).is_file():
+                versions[rel] = blob_id((root / rel).read_bytes())
+        ledger["signed_versions"] = {r: versions[r] for r in sorted(versions) if r in signed}
         save_ledger(root, ledger)
 
     layers = collect_layers(root)
@@ -215,6 +272,16 @@ def main(argv: list[str] | None = None) -> int:
         for rel in stale:
             print(f"  - {rel}")
         return 1
+
+    changed, missing = changed_since_signoff(root, ledger)
+    if missing and "signed_versions" in ledger:
+        print(f"FAIL: SIGN-OFF-VERSION-01 — {len(missing)} signed file(s) with no signed version in {LEDGER_REL}:")
+        for rel in missing:
+            print(f"  - {rel}  (record it with --sign-off {rel})")
+        return 1
+    if args.changes is not None:
+        print_changes(root, changed, args.changes)
+        return 0
 
     if args.write_inventory:
         inv_path = root / INVENTORY_REL
@@ -267,6 +334,18 @@ def main(argv: list[str] | None = None) -> int:
         f"{ul:>6}/{tl:<6} ({pct(ul, tl):5.1f}%)"
     )
 
+    if changed:
+        print(f"\nSigned, with changes since ({len(changed)} files; `make signoff-changes` shows the words):")
+        for rel, found in changed.items():
+            print(f"  - {rel}: " + ("signed text not in this clone" if found is None else f"{len(found)} passage(s)"))
+
+    if args.require_current:
+        unsigned = [r for n in ("Core", "Definitions", "Subcore") for r in pending_by_layer[n]]
+        if unsigned or changed:
+            print(f"\nFAIL: SIGN-OFF-VERSION-01 — not ready to announce: {len(unsigned)} binding file(s) unsigned, "
+                  f"{len(changed)} signed file(s) with unreviewed changes.")
+            return 1
+
     if args.list_pending:
         for name, pend in pending_by_layer.items():
             if pend:
@@ -291,6 +370,8 @@ def main(argv: list[str] | None = None) -> int:
         f"Corpus {k[1]}/{k[2]} ({pct(k[1], k[2]):.1f}%f) | "
         f"Support {u[1]}/{u[2]} ({pct(u[1], u[2]):.1f}%f)"
     )
+    if changed:
+        print(f"ADVISORY: SIGN-OFF (Changes): {len(changed)} signed file(s) changed since sign-off (make signoff-changes)")
     print(
         "ADVISORY: SIGN-OFF (Definitions): "
         f"{d[1]}/{d[2]} files ({pct(d[1], d[2]):.1f}%), {d[3]}/{d[4]} lines ({pct(d[3], d[4]):.1f}%)"

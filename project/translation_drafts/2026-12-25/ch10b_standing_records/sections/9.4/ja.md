@@ -16,7 +16,7 @@
 
 **活動時と受領範囲。**
 - **憲章の欠落。** 欠落記録日から影響範囲の運営者記録について、開設権者が許可した各版を記入、保管する。各記録は一保管者のもとで完全なままとする。
-  - フォーラム、登記官、バックアップ権限者に欠落通知が届いた日に、当事者の[Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)内の部局が持つ運営者記録は全監査履歴とともに移る。これらの部局は全運営者記録から既に除外されている。
+  - フォーラム、登記官、バックアップ権限者に欠落通知が届いた日に、当事者の[Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)内の部局が持つ運営者記録は全監査履歴とともに移る。これらの部局は全運営者記録から既に除外されている。
   - 移管までは部局は読み取り専用で保ち、版を記入せず、全監査履歴を含む完全なコピーを直ちに本機関へ渡す。
   - 系統外の保管者は記録を保ち、欠落中はバックアップ権限者またはフォーラムが許可した各版を記入する。
   - 保管者が系統内とフォーラムが認めれば、系統内の部局と同様、全監査履歴とともに本機関へ移す。
@@ -27,7 +27,7 @@
 
 **業務。**
 - 依頼を受領日に記録し送付する。
-- 許可された各版を記入し、[Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)に従い全監査履歴とともに保管し、異議経路を公表する。
+- 許可された各版を記入し、[Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)に従い全監査履歴とともに保管し、異議経路を公表する。
 - 記録開設権者として自らを記し、行動理由と有効なシステム・機関憲章の版を記す。
 - 異議を受領時に記録し、状態を*異議審理中*とし、対象者と請求者に通知して争議席に送る。席が未指定または欠落していれば[副編 10-B §4.7 フォーラムの境界](subcore_10.020_standing_assessment.md#47-forum-boundary)に基づき監督フォーラムへ送る。
 - 相反または欠落が終われば、記録された移管で保管を返す。

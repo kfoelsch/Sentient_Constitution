@@ -26,8 +26,8 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলের আওতাধীন স্তম্ভগুলো:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): ব্যর্থতায় যেখানে সবচেয়ে বেশি ক্ষতি হবে সেখানে সবচেয়ে ভারী কর্তব্য পড়ে;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): ব্যবস্থার শ্রেণি তার পর্যালোচনার গভীরতা নির্ধারণ করে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): ব্যর্থতায় যেখানে সবচেয়ে বেশি ক্ষতি হবে সেখানে সবচেয়ে ভারী কর্তব্য পড়ে;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): ব্যবস্থার শ্রেণি তার পর্যালোচনার গভীরতা নির্ধারণ করে;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইল যে দুটি লক্ষ্য পূরণে সহায়তা করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): যেখানে সংবেদনশীল সত্তারা সবচেয়ে বেশি নির্ভর করে সেখানে তারা সবচেয়ে বেশি সুরক্ষা পায়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): অত্যাবশ্যক যৌথ ব্যবস্থাগুলো সবচেয়ে বেশি যত্ন পায়;

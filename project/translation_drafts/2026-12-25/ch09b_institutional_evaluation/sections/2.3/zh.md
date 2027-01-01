@@ -11,7 +11,7 @@
 
 机构必须在采纳文件为其类别规定的期限内提交首份Institutional Certification Record。
 
-- **新机构：**期限从机构首次对他人产生实质影响之日起计算，依照[Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)判定；其首次认证为临时认证。
+- **新机构：**期限从机构首次对他人产生实质影响之日起计算，依照[Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)判定；其首次认证为临时认证。
 - **通知后重新分类的Class P机构：**期限从机构依据[Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)发出通知之日起计算，与新机构相同，绝不从已经结束的Adoption Transition期限起算。
 - **已经运营的机构：**期限为依据[Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window)（*分阶段采纳与权利底线连续性*）设定的Adoption Transition期限，并符合[Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-system-charter-or-institutional-charter-is-due)中的默认规则。
 - **错过期限：**机构未在期限届满前完成首次认证流程，且不符合下述豁免条件时，须记录并纠正该缺陷；错过期限本身会启动该认证流程。已运营的Class L或更高类别机构还会出现下述里程碑违约。由于没有门槛，机构不会因此被停止或禁止运营（[§2.2 No Permission and No Gate on Forming or Running](#22-no-permission-and-no-gate-on-forming-or-running)）。

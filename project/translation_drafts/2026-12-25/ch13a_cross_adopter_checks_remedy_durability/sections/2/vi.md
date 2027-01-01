@@ -25,9 +25,9 @@ Hai bên tin nhau dễ chia sẻ quá mức, còn bên thiếu tiền dễ tài 
 
 - Lời nói đầu:
   - [Bộ bốn hiến pháp](core_00.000_preamble.md#constitutional-tetrad): các trụ cột tệp này thực hiện:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): khóa và khắc phục đã xác minh theo bên chịu trách nhiệm qua biên giới;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): quyết định tin cậy được công bố và việc lệch tư vấn kỹ thuật chịu xem xét tăng cường;
-    - [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness): hệ thống khắc phục có nhân lực và tài trợ để đáp ứng thời hạn từng mức;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): khóa và khắc phục đã xác minh theo bên chịu trách nhiệm qua biên giới;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): quyết định tin cậy được công bố và việc lệch tư vấn kỹ thuật chịu xem xét tăng cường;
+    - [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): hệ thống khắc phục có nhân lực và tài trợ để đáp ứng thời hạn từng mức;
   - [Hai mục tiêu hiến pháp](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà tệp này phục vụ:
     - [Phát triển hưng thịnh](core_00.000_preamble.md#flourishing): tổn hại được khắc phục và dữ liệu riêng tư được giữ kín;
     - [Tính liên tục](core_00.000_preamble.md#continuity): năng lực khắc phục được duy trì và các bên có thể hợp tác rồi hợp nhất;

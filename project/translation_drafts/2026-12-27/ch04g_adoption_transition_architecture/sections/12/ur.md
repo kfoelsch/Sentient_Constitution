@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بالائی ماخذ: [آرٹیکل XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), [آرٹیکل XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), and [آرٹیکل XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
-- ساتھ پڑھیں: [§11 حقوق کی کم از کم سطح کے حصول کا رجسٹر](#11-rights-floor-attainment-ledger) and [ضبط کا ریکارڈ](definitions/adoption_and_transition.md#defc-i45-restraint-record).
+- ساتھ پڑھیں: [§11 حقوق کی کم از کم سطح کے حصول کا رجسٹر](#11-rights-floor-attainment-ledger) and [ضبط کا ریکارڈ](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record).
 
 </details>
 

@@ -13,7 +13,7 @@
 - पूर्व संदर्भ:
   - [§1](#1-purpose-role-and-scope) (*सेतु की भूमिका और अंगीकरण दायरे में संदर्भ*);
   - [अध्याय इक्कीस](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000)(*दर्ज अंगीकरण शृंखला*);
-  - [**पाठ-संग्रह**](definitions/corpus_and_authority.md#defi13-corpus) (*कार्यान्वयन पाठ की सूची और प्रवर्तक पाठ-संग्रह की पहचान*) in
+  - [**पाठ-संग्रह**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*कार्यान्वयन पाठ की सूची और प्रवर्तक पाठ-संग्रह की पहचान*) in
   - [अध्याय तीन](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 - आगामी संदर्भ: [§4 सुरक्षा उपाय](#4-safeguards) (*मौन बदलाव और बच निकलने के विरुद्ध नियम*); [§5 अंगीकरण की रूपरेखा और प्राधिकार का दायरा](#5-adoption-framing-and-scope-of-authority) (*अंगीकरण कब प्रभावी होता है और कैसे बताया जाता है*); निर्धारित संस्करणों की निर्दिष्ट **कार्यान्वयन पाठ** फ़ाइलें; [evidence/](evidence) में §3.4 के नामित संदर्भ।
 - साथ पढ़ें: [उपखंड 3-A से 3-C](subcore_03.010_definition_structure.md) (*अनुसरण और सत्यापन की अपेक्षाएँ जो अभिरक्षा अनुशासन का समर्थन करती हैं*); [doc_architecture.md](doc_architecture.md) (*स्पष्ट अंगीकरण बिना अबाध्यकारी मानचित्रण और संस्करण मेटाडेटा*).

@@ -13,7 +13,7 @@
 모든 의회는 다음 규칙에 따라 결정한다.
 
 - **공개:** 제8절의 제한적이고 기한이 정해진 운영 비밀을 제외하면 회의와 문서는 공개된다.
-- **표결 기록:** 모든 [실질적으로 구속력 있는 행위](definitions/governance_architecture.md#defa-s33-materially-binding-act)에 대한 각 의원의 표를 행위 기록에 남긴다.
+- **표결 기록:** 모든 [실질적으로 구속력 있는 행위](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)에 대한 각 의원의 표를 행위 기록에 남긴다.
 - **다수결:** 일반 규칙, 예산, 집행부의 선택 또는 해임은 의원 과반수로 통과한다. 다음은 의원 3분의 2가 필요하다.
   - 권리를 제한하는 행위,
   - [제21장 §12 비준과 채택](core_20.000_amendment_ratification.md#12-ratification-and-adoption)에 따른 동의,

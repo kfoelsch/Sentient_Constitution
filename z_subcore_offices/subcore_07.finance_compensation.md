@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Compensation Office**. It was added on 2026-12-13.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Compensation Office**. It was added on 2026-12-13.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Compensation Office*); [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do).
 > **Read with:** [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*), [Chapter Two §19.2 Convenient Proxies and Proxy Divergence](../core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence), [Chapter Twelve §4.4.2 Misaligned Rewards](../core_12.000_violation_consequences.md#442-misaligned-rewards), and [Chapter Seventeen §10 Members' Pay](../core_17.000_assemblies.md#10-members-pay).
@@ -28,14 +28,14 @@ Public Compensation Office is the constitutional owner of the **public pay sched
 
 <br>
 
-*In plain terms: pay shapes what sentients do. An independent office sets the pay of public roles by published formula, ties part of it to long-term results where those can be measured honestly, holds the deferred part until the results are known, and checks that no measure is being gamed. No public body sets its own pay, and no one can use pay to lean on a public institution for what it finds.*
+*In plain terms: pay shapes what sentients do. An independent office sets the pay of public roles by published formula, ties part of it to long-term results where workers can influence them and the reward helps the public, holds deferred pay until settlement, and checks that no measure is being gamed. No public body sets its own pay, and no one can use pay to lean on a public institution for what it finds.*
 
 **Purpose:** The Public Compensation Office sets the pay and rewards of public roles by published formula, so that they follow long-term outcomes and performance as [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*Reward long-term outcomes*) requires, and so that pay can never be used to steer what a public institution finds or decides.
 
 **Role:** Where it sits:
 
 - **The duties it serves:** [Chapter Two §19.1 Alignment Requirement](../core_02.050_governance_incentive_application.md#191-alignment-requirement) says what incentives must and must not do. This office applies those duties to the pay of public roles.
-- **The floor beneath it:** the [Fair Compensation](../z_subcore_definitions/labor_and_economic_floor.md#defc13-fair-compensation) standard of [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) holds for every public role, whatever this office's formulas say.
+- **The floor beneath it:** the [Fair Compensation](../z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) standard of [Article III-C](../core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) holds for every public role, whatever this office's formulas say.
 - **What stays elsewhere:**
   - assembly members' pay is fixed by [Chapter Seventeen §10 Members' Pay](../core_17.000_assemblies.md#10-members-pay), and this office does not change it;
   - forfeiture of rewards gained through misconduct is decided by a forum under [Chapter Twelve §4.4.2 Misaligned Rewards](../core_12.000_violation_consequences.md#442-misaligned-rewards); and
@@ -46,7 +46,7 @@ Public Compensation Office is the constitutional owner of the **public pay sched
 - **Its work:**
   - sets the public pay schedule (§4 *Public Pay Schedule*);
   - designs outcome rewards and checks them for gaming (§5 *Outcome Rewards*); and
-  - holds deferred rewards until outcomes are known (§6 *Deferred Rewards*);
+  - holds deferred rewards until settlement (§6 *Deferred Rewards*);
 - **Its bounds:**
   - stays within the limits listed below;
   - works with other institutions (§7 *Working with Other Institutions*); and
@@ -63,9 +63,9 @@ Public Compensation Office is the constitutional owner of the **public pay sched
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- every public role is paid on one published schedule, by the kind of work, the competency it needs, and the responsibility it carries, and base pay alone meets the Fair Compensation standard of **Article III-C** (*Labor and Economic Floor*);
-- no public body sets its own pay, and pay changes only from the next funding cycle and never single out a public institution for what it found or decided;
-- outcome rewards rest on published measures scored so that honesty pays best, never on the volume of acts against others, how a case is decided, or whether a finding is welcome, and measures that stop tracking their outcomes are retired; and
+- every public role is paid on one published schedule, by the demands of the work under §4 (*Public Pay Schedule*), and base pay alone meets the Fair Compensation standard of **Article III-C** (*Labor and Economic Floor*);
+- no public body sets its own pay, and schedule changes take effect only from the next funding cycle and never single out a public institution for what it found or decided;
+- outcome rewards rest on published measures designed to reward honest reporting, never on the volume of acts against others, how a case is decided, or whether a finding is welcome, and measures that stop tracking their outcomes are retired; and
 - it sets no private pay, judges no one's conduct, orders no forfeiture, and directs no public institution's work.
 
 <a id="2-why-the-public-compensation-office-exists"></a>
@@ -89,7 +89,7 @@ Pay set by each public body for itself invites self-dealing. Pay set by whoever 
 
 - Preamble:
   - [Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions): a system fails when doing right goes unrewarded or is penalized, and when doing wrong pays;
-  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability), because rewards follow results that are measured in public;
+  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability), because rewards follow results that are measured in public;
 - Chapter Two (*Values and Principles*) principles:
   - [§19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);
   - [§19.2 Convenient Proxies and Proxy Divergence](../core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence);
@@ -116,7 +116,7 @@ The Public Compensation Office is an Independent Office and meets [Chapter Seven
 
 - **Competency gate:** this competency gate covers labor economics, fair-compensation and LEQU valuation, job-classification methodology, public finance, and conflict-free incentive design.
 - **Named parties:** public-role holders, public-sector unions or associations, executive pay committees, and private compensation consultancies with a stake in public pay formulas.
-- **Its own pay:** the pay of the office's own seats and staff follows the same published schedule as other public roles, and the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) places the office's own roles in their pay categories under §4 (*Public Pay Schedule*), by the same published rule that places every other role, and verifies their pay. The office does not set or score its own pay.
+- **Its own pay:** the [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office) classifies this office's seats and staff under §4 (*Public Pay Schedule*) using the same published rules and schedule as for every other role. It verifies their pay. The Public Compensation Office never sets or scores its own pay.
 
 <a id="4-public-pay-schedule"></a>
 ### 4. Public Pay Schedule
@@ -131,21 +131,26 @@ The Public Compensation Office is an Independent Office and meets [Chapter Seven
 
 <br>
 
-*In plain terms: public roles are paid in a few published pay categories, and each role is placed in one by the kind of work, the skill it needs, and the responsibility it carries. Comparable work gets comparable pay, and pay changes only at the start of a funding cycle.*
+*In plain terms: public roles are paid in a few published pay categories, and each role is placed in one by what the work demands. Workers can challenge how their work is described. Comparable work gets comparable pay, and the schedule changes only at the start of a funding cycle.*
 
 The office publishes one **public pay schedule** for its adopter, by formula:
 
-- **Pay categories:** the schedule has a small number of published pay categories. Each public role is placed in one category by the kind of work, the competency gate it requires, and the responsibility it carries, so that comparable work in different public institutions gets comparable pay.
+- **Pay categories:** the schedule has a small number of published pay categories. The office applies the same criteria across institutions so work of equal value receives comparable pay. In placing each role it weighs:
+  - the kind of work, its competency gate and what it takes to maintain that competency;
+  - physical and cognitive effort, emotional demands and the work of sustaining relationships;
+  - responsibility, including responsibility for others' welfare; and
+  - working conditions, including disruptive schedules, emergency availability and hazards that remain after required protections. Extra pay never replaces a duty to eliminate or reduce a hazard.
 - **Never below the floor:** base pay alone meets the Fair Compensation standard, before any outcome reward.
 - **Open method:** the formula, its inputs, and its reasons are published, and any sentient may comment on a draft before it takes effect.
+- **Worker participation:** before setting or revising classifications, invite affected workers and their representatives to describe the work, review the assessment and contest errors. Publish reasons for accepting or rejecting corrections. This preserves bargaining rights and gives no one power to set their own pay.
 
 **Protection of pay:** pay may not be used to pressure any public institution:
 
-- **Cycle protection:** a change to the schedule takes effect only from the start of the next [funding cycle](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and no one's base pay is cut during a term except by a change that applies to every comparable role alike.
+- **Cycle protection:** a change to the schedule takes effect only from the start of the next [funding cycle](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle), and no one's base pay is cut during a term except by a change that applies to every comparable role alike.
 - **No one sets its own:** no public institution, and no governing authority for its own seats, sets or changes its own pay.
 - **No pay for findings:** no change to the schedule may single out a public institution, or a role in one public institution, because of what that public institution found, decided, or published.
 - **No indirect pressure (burden on the office):** the office may not punish or pressure a public institution indirectly — such as by recategorizing its roles, rewriting formula weights, or cutting its outcome-reward share — after an unwelcome finding, decision, or publication:
-  - where a schedule or reward change follows an unwelcome finding, decision, or publication and disproportionately reduces pay for that public institution or its roles, the Public Compensation Office carries the burden of proving that the change rests on independent, neutral criteria verified under [Subcore 3-C — Burden of Proof, Traceability, and Verification](../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification); and
+  - if a schedule or reward change follows such an act and disproportionately cuts pay for that institution or its roles, the office must prove the change rests on independent, neutral criteria verified under [Subcore 3-C — Burden of Proof, Traceability, and Verification](../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification); and
   - the affected body or role holder does not have to prove retaliatory intent.
 
 <a id="5-outcome-rewards"></a>
@@ -161,19 +166,31 @@ The office publishes one **public pay schedule** for its adopter, by formula:
 
 <br>
 
-*In plain terms: wherever results can be measured honestly over the long term, part of the pay follows them. The office designs the measures and the scoring, keeps them from being gamed, and drops any measure that stops tracking the real result.*
+*In plain terms: the office tests whether paying for a result will improve it and what else might suffer. The office designs the measures and the scoring, keeps them from being gamed, and drops any measure that stops tracking the real result.*
 
 <a id="51-designing-outcome-rewards"></a>
 #### 5.1 Designing Outcome Rewards
 
-*In plain terms: each kind of public work gets measures of the results that matter, scored so that honesty pays best.*
+*In plain terms: the office checks what workers can influence and tests the reward before anyone's pay depends on it.*
 
-Wherever outcomes can be measured, the office designs, with each institution, the outcome rewards for its kinds of work:
+The office designs rewards with each institution. Before using a new or materially changed reward, it must publish evidence that the design passes these tests:
+
+- **Influence:** identify the long-term result and show how the role holder can materially influence it. Account for outside conditions and differences in case difficulty. Where individual contributions cannot be distinguished reliably, test a team reward under the same conditions and publish how it would be shared.
+- **Public benefit:** compare the expected improvement with base pay alone. Show that the benefit justifies the cost of the reward and its administration without compromising other duties.
+- **Trial without pay consequences:** calculate hypothetical payments using past cases or a trial in which pay stays unchanged. Check whether anyone could gain by:
+  - hiding problems, avoiding difficult cases or delaying decisions;
+  - shifting costs to others or undermining cooperation; or
+  - sacrificing long-term resilience.
+- **Independent check:** obtain independent verification of the evidence and trial results. Publish the results and verification with privacy protections before the reward takes effect. A design that rewards any of these practices fails.
+
+The following rules govern pay:
 
 - **Measures:** each reward rests on published measures of the long-term results the work exists to produce, under [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do), not on activity, volume, or short-term targets.
-- **Scoring:** where a role makes forecasts or estimates, they are scored by a proper scoring rule, one under which stating one's honest estimate always scores best, as in [Public Risk Office §3.3 Limits on Power and Accuracy Incentives](subcore_07.technical_risk.md#33-limits-on-power-and-accuracy-incentives) (*Rewarded for accuracy, not volume*).
+- **Scoring:** use a strictly proper scoring rule for forecasts. Reporting the honest probability or distribution uniquely maximizes the expected score. For point estimates, specify the quantity sought and use a score whose expected value is uniquely highest at the honest estimate.
 - **Share:** the outcome reward is a published share of pay on top of base pay, never so large that a role holder depends on it to live.
-- **Where outcomes cannot be measured:** the role is paid base pay only, and the office says why no outcome reward is used.
+- **Base pay only:** if outcomes cannot be measured reliably or neither an individual nor a team reward passes, the role receives base pay only and the office publishes why.
+
+**Enough evidence:** a single outcome can favor a less accurate forecast. Before forecasts count toward pay, publish and justify how many resolved observations are needed and how the rule accounts for related observations and uncertainty. Apply the rule to the full set of eligible forecasts. No pay decision may rest on a single forecast or an insufficient sample.
 
 **Never rewarded:** no reward follows:
 
@@ -189,9 +206,12 @@ Wherever outcomes can be measured, the office designs, with each institution, th
 
 The office reviews each outcome measure for gaming and for proxy divergence:
 
-- **Proxy review:** it reviews each measure for [Proxy Divergence](../z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) under [Chapter Two §19.2 Convenient Proxies and Proxy Divergence](../core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence), on a published cycle and whenever a credible report suggests a measure is being gamed.
-- **Retired when it fails:** a measure that no longer tracks its outcome is replaced from the next funding cycle, and rewards already earned under it stand unless a forum finds misconduct.
+- **Proxy review:** it reviews each measure for [Proxy Divergence](../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence) under [Chapter Two §19.2 Convenient Proxies and Proxy Divergence](../core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence), on a published cycle and whenever a credible report suggests a measure is being gamed.
+- **Retired when it fails:** retire a measure that no longer tracks its outcome. Any replacement must pass §5.1 (*Designing Outcome Rewards*) and takes effect from the next funding cycle.
+- **Harm during a cycle:** on evidence that a measure causes harm, immediately stop new accruals under it. Publish the evidence and reasons with privacy protections. Submit the suspension for expedited independent review under §8 (*Records, Audit, and Challenge*). Any replacement must pass §5.1 (*Designing Outcome Rewards*).
 - **Reports welcome:** any sentient may report that a measure is being gamed, under the protections for reporters in [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent).
+
+Suspension and retirement leave base pay and rewards already earned intact, subject to settlement and forum orders under §6 (*Deferred Rewards*).
 
 <a id="6-deferred-rewards"></a>
 ### 6. Deferred Rewards
@@ -206,14 +226,21 @@ The office reviews each outcome measure for gaming and for proxy divergence:
 
 <br>
 
-*In plain terms: rewards for long-term results are held until the results are known, in an account in the role holder's own name that no budget can touch, and paid even after the role holder has left.*
+*In plain terms: a protected account holds each worker's reward, even after they leave. The rules say in advance what happens if the result can never be established.*
 
 Outcome rewards are deferred and held as follows:
 
 - **Own account:** each role holder's deferred rewards are held in an account in their name, apart from the budget of the public institution they serve, so that no budget cut can reach them.
 - **Paid as outcomes resolve:** a reward is paid when the outcome it rests on is known, including after the role holder's term or service ends. On death it passes to their heirs on the same terms.
-- **Adjusted by rule:** where an outcome turns out worse than first measured, the unpaid reward is reduced by the published rule for that measure. Nothing already paid is taken back by this office.
+- **Adjusted by rule:** the same published formula adjusts unpaid rewards up or down when outcomes change or data are corrected. The office pays any shortfall discovered after payment. It cannot take back money already paid.
 - **Misconduct stays with forums:** forfeiture or clawback for misconduct is ordered only by a forum under [Chapter Twelve §4.4.2 Misaligned Rewards](../core_12.000_violation_consequences.md#442-misaligned-rewards), and the office carries out that order.
+
+Before rewards begin to accrue, the office publishes how it will protect and settle each account:
+
+- **Long delays:** set review dates and settlement steps for each measure. At each review tell the holder what remains unresolved and when the next review falls. Preserve purchasing power from accrual through payment using a published price index.
+- **Missing evidence:** publish a fair fallback formula and the evidence it requires. Use it only after independent verification that the outcome can no longer be established, including where too few forecasts can ever resolve. Delay alone is insufficient. Missing evidence must never reward concealment or count as failure by itself.
+- **Continuity:** if the employing institution closes, the office retains custody. If custody must move, the successor reconciles balances and preserves claims and records through the transfer.
+- **Unclaimed rewards:** if a holder or heir cannot be located, keep the balance protected, document privacy-preserving efforts to reach them and provide a way to verify and claim it. The balance never returns to the employer.
 
 <a id="7-working-with-other-institutions"></a>
 ### 7. Working with Other Institutions
@@ -262,7 +289,15 @@ For this office:
 
 - **Public trail:** the public pay schedule and its formula, every outcome measure and scoring rule, its proxy reviews, and totals of deferred rewards held and paid. Each role holder may see their own account in full.
 - **Yearly report:** the current public pay schedule, every outcome measure added, reviewed, or retired for proxy divergence, and totals of deferred rewards held, adjusted, and paid.
-- **Challenge:** a role holder, a public institution, or any sentient affected by a schedule, measure, or score may challenge it.
+- **Challenge:** a role holder, a public institution, or any sentient affected by a classification, schedule, measure, score or settlement may challenge it. This includes a suspension or a refusal to correct an account.
+
+**Pay equity:** in each yearly report the office compares work of equal value across institutions and, where permitted, across protected characteristics. It examines:
+
+- classification, base pay and access to higher-paid roles;
+- eligibility for rewards, amounts actually paid and adjustments to deferred rewards; and
+- differences in total compensation that separate comparisons might hide.
+
+The office publishes only privacy-protected findings. It explains disparities, corrects unjustified differences and publishes independent verification of whether the corrections worked.
 
 <a id="9-statistical-process-control"></a>
 ### 9. Statistical Process Control
@@ -289,19 +324,27 @@ The office watches at least these processes:
 - **Deferred rewards:** deferred rewards settled late or wrongly.
 - **Formula results:** whether outcomes tied to pay move as the formula expected, charted over time.
 
+**Recruitment and retention:** the office also monitors whether the schedule supports adequate staffing. It tracks:
+
+- persistent vacancies, time to fill them and qualified applicants per opening;
+- turnover, retention and shortages of critical competencies; and
+- pay differences for comparable external work, taking account of working conditions and total compensation.
+
+Where staffing problems persist, the office examines whether pay contributes and publishes its conclusions. External rates inform review and never automatically set public pay.
+
 **Not a ranking:** these measures describe the office's processes. They never rank individual role holders, under [Subcore 2-A §7 Comparable Measures and Guardrails](../subcore_02.010_process_monitoring_statistical_process_control.md#7-comparable-measures-and-guardrails).
 
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents
 
 The office also watches these incidents, counting near misses beside incidents:
 
-- **Payroll:** pay sent to the wrong account, pay for roles that do not exist or to sentients no longer in them, and pay records changed outside the office's recorded process;
+- **Payroll:** pay sent to the wrong account, pay for nonexistent roles or unauthorized payments after service ends, and pay records changed outside the office's recorded process;
 - **Formula inputs:** outcome measures and other formula inputs altered before pay is calculated, under §5.2 (*Keeping Measures Honest*); and
 - **Pay records:** access to a role holder's pay records outside an assigned task.
 

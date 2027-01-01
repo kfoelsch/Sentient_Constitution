@@ -16,8 +16,8 @@
 
 - อารัมภบท:
   - [หลักสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): หลักที่บทนี้รับผิดชอบ
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability): ผู้ก่อความเสียหายที่ตรวจสอบแล้วต้องซ่อมแซม;
-    - [ความทันท่วงที](definitions/apex_timeliness_leg.md#timeliness): ซ่อมแซมและป้องกันก่อนความเสียหายแพร่ขยาย;
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): ผู้ก่อความเสียหายที่ตรวจสอบแล้วต้องซ่อมแซม;
+    - [ความทันท่วงที](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ซ่อมแซมและป้องกันก่อนความเสียหายแพร่ขยาย;
   - [จุดมุ่งหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): จุดมุ่งหมายทั้งสองที่บทนี้รับใช้
     - [ความงอกงาม](core_00.000_preamble.md#flourishing): ชดเชยผู้เสียหายให้ครบถ้วนเท่าที่ทำได้;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): การหยุดความเสียหายซ้ำปกป้องระบบร่วม;

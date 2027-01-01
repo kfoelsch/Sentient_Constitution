@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
 
 - மூல விதி: [உறுப்புரை XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*ஏற்பு மாற்ற அரசியலமைப்பும் இடம்பெயர்வு ஆளுகையும்*).
-- இணைந்து படிக்கவும்: [ஏற்பு மாற்றம்](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- இணைந்து படிக்கவும்: [ஏற்பு மாற்றம்](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 முயற்சி 5: புதிய நிறுவனங்களையும் முறைமைகளையும் முதல் நாளிலிருந்து இணங்கச் செய்தல்](#8-push-5-align-new-institutions-and-systems-from-day-one): தொடக்கத்திலிருந்தே இணக்கம்;
 - **முயற்சிகளின் நேர்மையைப் பேணுபவை:**
   - [§9 திறன், பணியாளர்கள் மற்றும் குடிமைத் தயார்நிலை](#9-cross-cutting-capability-workforce-and-civic-readiness): கடமைகளை அமலாக்கும் முன் பயிற்சி, அறிவு மற்றும் பயன்பாட்டுக் குறைந்தபட்சம்;
-  - [§10 சரிபார்க்கப்பட்ட கட்டங்கள், மாற்று வழிகள் மற்றும் நிலையான ஒப்படைப்பு](#10-verified-gates-off-ramps-and-steady-state-handoff): முடிவுகள், தடை நேர்ந்தால் மாற்று வழிகள் மற்றும் ஏற்புச் சாசனத்தில் நிறைவு ([ஏற்புச் சாசனம்](definitions/adoption_and_transition.md#defc-i1-adoption-charter));
+  - [§10 சரிபார்க்கப்பட்ட கட்டங்கள், மாற்று வழிகள் மற்றும் நிலையான ஒப்படைப்பு](#10-verified-gates-off-ramps-and-steady-state-handoff): முடிவுகள், தடை நேர்ந்தால் மாற்று வழிகள் மற்றும் ஏற்புச் சாசனத்தில் நிறைவு ([ஏற்புச் சாசனம்](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter));
   - [§11 உரிமைக் குறைந்தபட்ச அடைவுப் பதிவு](#11-rights-floor-attainment-ledger): அளவீடு, சரிபார்ப்பு, தோல்வி மற்றும் வெளியீட்டு விதிகள்;
   - [§12 அமலாக்கத் தயார்நிலையும் இடைக்காலப் பாதுகாப்பும்](#12-enforcement-readiness-and-interim-protection): அமலாக்கத்தக்க நிலை அறிவிப்பும் அதுவரை பாதுகாப்பும்;

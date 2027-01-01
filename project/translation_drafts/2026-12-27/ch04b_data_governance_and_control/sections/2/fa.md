@@ -25,9 +25,9 @@
 
 - دیباچه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این پرونده پوشش می‌دهد:
-    - [مشارکت](definitions/apex_participation_leg.md#participation): موجودات داده خود را می‌بینند، صادر و حذف می‌کنند;
-    - [پاسخ‌گویی](definitions/apex_accountability_leg.md#accountability): هر استفاده از داده به عامل مشخصی قابل انتساب است;
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): سامانه‌های پراثر خط پایه نوع O را منتشر می‌کنند که هر کس می‌تواند بررسی کند;
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): موجودات داده خود را می‌بینند، صادر و حذف می‌کنند;
+    - [پاسخ‌گویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر استفاده از داده به عامل مشخصی قابل انتساب است;
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): سامانه‌های پراثر خط پایه نوع O را منتشر می‌کنند که هر کس می‌تواند بررسی کند;
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدفی که پرونده به آن‌ها خدمت می‌کند:
     - [شکوفایی](core_00.000_preamble.md#flourishing): موجودات کنترل هویت و داده خود را حفظ می‌کنند;
     - [تداوم](core_00.000_preamble.md#continuity): داده حیاتی برای تداوم پس از پایان یا تغییر خدمت باقی می‌ماند;

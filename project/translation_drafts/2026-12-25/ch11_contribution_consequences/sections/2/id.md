@@ -16,8 +16,8 @@ Sistem yang tidak pernah mengakui kontribusi mengajarkan bahwa upaya tidak berar
 
 - Prakata:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa bab ini:
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): makhluk berperasaan yang berkontribusi melihat bahwa pekerjaan baik mereka dihargai;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): kontribusi diakui hanya jika terverifikasi;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): makhluk berperasaan yang berkontribusi melihat bahwa pekerjaan baik mereka dihargai;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): kontribusi diakui hanya jika terverifikasi;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani bab ini:
     - [Perkembangan Sejahtera](core_00.000_preamble.md#flourishing): pekerjaan baik didorong tanpa membolehkan penghapusan kerugian masa lalu;
     - [Keberlanjutan](core_00.000_preamble.md#continuity): penghargaan kontribusi terverifikasi membangun sistem bersama yang diandalkan semua;

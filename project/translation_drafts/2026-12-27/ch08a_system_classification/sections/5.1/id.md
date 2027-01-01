@@ -10,11 +10,11 @@
 
 *Secara sederhana: jika sistem ini gagal dalam waktu terkait kelangsungan hidup tanpa pengganti nyata, sentien kehilangan kondisi hidup. Perlakukan sebagai infrastruktur mendasar dengan kewajiban maksimal yang tak dapat ditawar. Hal sama berlaku bagi sistem yang sendiri dapat menyebabkan bencana eksistensial atau merupakan penghalang terakhir terhadapnya.*
 
-Sistem Kelas A biasanya berdampak pada skala masyarakat, lingkungan, atau planet, dan kegagalannya menyebar tanpa pembatasan layak, termasuk sebagai [Kegagalan Berantai](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure). Sistem juga dapat menjadi Kelas A hanya karena risikonya, misalnya produsen sangat besar dengan LEQU tahunan berisiko mencapai rentang Kelas A, meski tak ada yang bergantung padanya.
+Sistem Kelas A biasanya berdampak pada skala masyarakat, lingkungan, atau planet, dan kegagalannya menyebar tanpa pembatasan layak, termasuk sebagai [Kegagalan Berantai](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure). Sistem juga dapat menjadi Kelas A hanya karena risikonya, misalnya produsen sangat besar dengan LEQU tahunan berisiko mencapai rentang Kelas A, meski tak ada yang bergantung padanya.
 
 **Kelas A — ambang** (salah satu jalur cukup)
 - **Risiko route:** LEQU tahunan berisiko mencapai rentang Kelas A pada [§4.1 Garis Risiko](#41-risk-line)
-- **Jalur risiko eksistensial:** sistem berkontribusi material pada **tepercaya** [Risiko Eksistensial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), termasuk skenario berpeluang rendah berdampak tinggi dengan akibat tak dapat dibalik, tanpa memandang ciri dasar atau terpenuhinya jalur hidup, dan salah satu hal ini benar (untuk tekanan lingkungan, lihat [§4.1 Garis Risiko](#41-risk-line)):
+- **Jalur risiko eksistensial:** sistem berkontribusi material pada **tepercaya** [Risiko Eksistensial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk), termasuk skenario berpeluang rendah berdampak tinggi dengan akibat tak dapat dibalik, tanpa memandang ciri dasar atau terpenuhinya jalur hidup, dan salah satu hal ini benar (untuk tekanan lingkungan, lihat [§4.1 Garis Risiko](#41-risk-line)):
   - **Dapat menjadi penyebab:** kegagalan, penyalahgunaan, atau operasi biasa sendiri, bersama kegagalan lanjutannya, dapat menyebabkan hasil itu tanpa kegagalan independen lain
   - **Tak ada yang menghentikannya:** belum terbukti ada perlindungan independen dari sistem dan Pihak Pengoperasinya yang mampu menghentikan hasil sebelum kerugian tak dapat dibalik
 - **Jalur kelangsungan hidup** (keduanya harus terpenuhi):

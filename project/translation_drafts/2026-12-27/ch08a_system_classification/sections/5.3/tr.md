@@ -20,7 +20,7 @@ Her iki örüntüde de toplum kritik işlevi geri döndürülemez biçimde kaybe
 **C Sınıfı — eşik** (tek yol en az C Sınıfı için yeterlidir)
 - **Risk yolları** (biri yeterlidir):
   - **Yıllık risk:** yıllık risk altındaki LEQU, [§4.1 Risk çizgisi](#41-risk-line) içindeki C Sınıfı bandına ulaşır
-  - **Sistemik risk:** dağıtık veya eşgüdümlü kullanımı sistemik [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) doğurur; [§4 yerel “sistemik”](#cs-local-systemic-classification-language) yaklaşımı geçerlidir
+  - **Sistemik risk:** dağıtık veya eşgüdümlü kullanımı sistemik [Risk](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) doğurur; [§4 yerel “sistemik”](#cs-local-systemic-classification-language) yaklaşımı geçerlidir
 - **Eşgüdüm yolu:** topluluklar veya kurumlar arasında **eşgüdüm sonuçlarını önemli ölçüde şekillendirir** (her coğrafyada)
 - **Bağımlılık yolu:** daha büyük nüfuslar, kuruluşlar veya sistemler ona **geniş, kalıcı ve ikamesi zor** biçimde dayanır
 - **Geniş etkiler yolu** (ikisi de sağlanmalı):
@@ -31,7 +31,7 @@ Her yol nasıl uygulanır:
 
 - **Risk yolları:**
   - **Yıllık risk:** sistemin ne ürettiğine veya yaptığına bakılmaksızın sayı tek başına belirler
-  - **Sistemik risk:** dağıtık veya eşgüdümlü kullanımı ona alanlar arası [Zincirleme arıza](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) kapasitesi veren sistem, arızaları sınırlı kalmasa bile **en az C Sınıfıdır**. C Sınıfına karar vermeden önce [§5.2 B Sınıfı](#52-class-b-critical-high-dependency-systemically-significant-systems) testini uygulayın
+  - **Sistemik risk:** dağıtık veya eşgüdümlü kullanımı ona alanlar arası [Zincirleme arıza](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) kapasitesi veren sistem, arızaları sınırlı kalmasa bile **en az C Sınıfıdır**. C Sınıfına karar vermeden önce [§5.2 B Sınıfı](#52-class-b-critical-high-dependency-systemically-significant-systems) testini uygulayın
 - **Eşgüdüm yolu:** sistem başkalarının nasıl eşgüdüm kurduğunu, alışveriş yaptığını veya bilgi gördüğünü **sınırlı ve ikame edilebilir** bağlamın ötesinde düzenler, aracılık eder veya şekillendirir. Şunlardan herhangi biri sayılır:
   - karar vermeyi, görünürlüğü veya etkileşim örüntülerini **ölçekte** etkilemek
   - sınırlı yerel bağlamın **ötesinde** ortak eşgüdüm normları, beklentileri veya bağımlılıkları yaratmak

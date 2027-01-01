@@ -12,13 +12,13 @@
   - [অধ্যায় দুই §17.9 ব্যক্তিগত প্রধান ভূমিকা](../../../../../../../core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [অধ্যায় দুই §17.7 প্রকাশ ও বিরত থাকা](../../../../../../../core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7);
   - [অধ্যায় সাত §3 কোনো সংস্থাকে কী স্বাধীন করে](../../../../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*দ্বৈত ভূমিকা নয়*)।
-- গুচ্ছের উপাদান: [শাসনব্যবস্থার স্থাপত্য, বিকেন্দ্রীকরণ ও কেন্দ্রীভবন](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)।
+- গুচ্ছের উপাদান: [শাসনব্যবস্থার স্থাপত্য, বিকেন্দ্রীকরণ ও কেন্দ্রীভবন](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration)।
 - পাশাপাশি পড়ুন:
-  - [যাচাই বা অনুমোদন আসন](../../../../z_subcore_definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat),
-  - [আপত্তি আসন](../../../../z_subcore_definitions/governance_architecture.md#defa-s31-contest-seat),
-  - [স্বার্থসংশ্লিষ্ট পক্ষ](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
-  - [শাসনব্যবস্থা](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance), এবং
-  - [প্রতিষ্ঠান](../../../../z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution)।
+  - [যাচাই বা অনুমোদন আসন](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat),
+  - [আপত্তি আসন](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat),
+  - [স্বার্থসংশ্লিষ্ট পক্ষ](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party),
+  - [শাসনব্যবস্থা](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance), এবং
+  - [প্রতিষ্ঠান](../../../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution)।
 - স্তর: [প্রস্তাবনা §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers) অনুযায়ী **সাংবিধানিক চুক্তি স্তর (CCL)** এবং **অংশীজন ব্যবস্থা অংশগ্রহণ (SSP)**—উভয় ক্ষেত্রেই প্রযোজ্য।
 
 </details>
@@ -39,11 +39,11 @@
     - **এটি প্রতিরক্ষা নয়:** এমন কর্তৃত্ববিহীন সাধারণ চাকরি প্রধান ভূমিকা প্রতিষ্ঠা করে না।
   - **আওতার বাইরে:** এমন কর্তৃত্বহীন সাধারণ চাকরি, স্বেচ্ছাসেবা এবং একটি বিষয়ে লটারিতে একবারের জন্য নির্বাচিত হয়ে কাজ করা প্রধান ভূমিকা নয়। একই প্রতিষ্ঠানে অন্য একটি প্রধান ভূমিকার অংশ হিসেবেই কেবল থাকা কোনো ভূমিকা—যেমন নিজের সমাবেশের ভেতরে কমিটির আসন—সেই ভূমিকার অংশ, দ্বিতীয় ভূমিকা নয়।
   - **নির্ভরশীল:**
-    - [শাসনব্যবস্থা](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance)
-    - [প্রতিষ্ঠান](../../../../z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution)
+    - [শাসনব্যবস্থা](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance)
+    - [প্রতিষ্ঠান](../../../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution)
 <a id="primary-role-a"></a>
 - **কীভাবে মাপতে ও মূল্যায়ন করতে হবে**
-  - **প্রধান পরিমাপ:** [জবাবদিহি পরিমাপ পরিবার](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — প্রতিষ্ঠানের প্রকাশিত আসন-মানচিত্রে প্রতিটি আসনের প্রকৃত কর্তৃত্ব থেকে কোনগুলো প্রধান ভূমিকা তা চিহ্নিত হয়েছে কি না, তা যাচাই করতে ব্যবহৃত হয়।
+  - **প্রধান পরিমাপ:** [জবাবদিহি পরিমাপ পরিবার](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) — প্রতিষ্ঠানের প্রকাশিত আসন-মানচিত্রে প্রতিটি আসনের প্রকৃত কর্তৃত্ব থেকে কোনগুলো প্রধান ভূমিকা তা চিহ্নিত হয়েছে কি না, তা যাচাই করতে ব্যবহৃত হয়।
 
     **প্রধান মূল্যায়ন:** যাচাই করুন:
     1. প্রতিটি আসন অন্যদের ওপর তার প্রকৃত কর্তৃত্ব অনুযায়ী শ্রেণিবদ্ধ হয়েছে, পদবি, পারিশ্রমিক বা প্রতিষ্ঠানের দেওয়া নাম অনুযায়ী নয়;

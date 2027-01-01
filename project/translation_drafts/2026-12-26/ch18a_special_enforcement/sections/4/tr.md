@@ -19,7 +19,7 @@
 
 <br>
 
-Para, fon ve diğer varlıkların dondurulması, bunlara el konması, bunların alınması ve geri kazanılması [giderime](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) hizmet eder: ihlalden zarar gören duyarlı varlıklara borçlu olunanı güvenceye alır ve varlıkların taşınmasını veya daha fazla zarar için kullanılmasını önler. Tam metin [Alt Çekirdek 18-B §3 Para, Varlıklar ve El Koyma](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure) içindedir. Güvenceleri şunlardır
+Para, fon ve diğer varlıkların dondurulması, bunlara el konması, bunların alınması ve geri kazanılması [giderime](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) hizmet eder: ihlalden zarar gören duyarlı varlıklara borçlu olunanı güvenceye alır ve varlıkların taşınmasını veya daha fazla zarar için kullanılmasını önler. Tam metin [Alt Çekirdek 18-B §3 Para, Varlıklar ve El Koyma](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure) içindedir. Güvenceleri şunlardır
 
 - **Dondurmalar ve sınırlar:**
   - **Önce dondurma ve dondurmanın sona ermesi:** her türlü el koymadan önce dondurma gelir ve işin kademesinin üst sınırından uzun sürmez ([Alt Çekirdek 18-B §3.1 Dondurmalar](subcore_18.020_special_enforcement_procedure.md#31-freezes)).

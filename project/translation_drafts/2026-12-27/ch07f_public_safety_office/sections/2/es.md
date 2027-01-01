@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
 - Origen: [Capítulo Dos §4.1 Abordar el riesgo](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- Leer junto con: [Regla unidireccional de estadísticas](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- Leer junto con: [Regla unidireccional de estadísticas](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

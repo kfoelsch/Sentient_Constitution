@@ -20,7 +20,7 @@
     - [Tiểu lõi 3-B, mục 3 — Toàn vẹn định nghĩa và ràng buộc chống lách](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [Tiểu lõi 3-C, mục 3 — Thực thi độc quyền và phân bổ gánh nặng](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [Tiểu lõi 3-C, mục 7 — Chuẩn bằng chứng tuân thủ](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- Đọc cùng: [Tiểu lõi 3-N — Khả năng dự liệu và điều có thể dự liệu hợp lý](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — nghĩa vận hành của mỗi “có thể dự liệu hợp lý” trong Tiểu lõi 3-A đến 3-C.
+- Đọc cùng: [Tiểu lõi 3-N — Khả năng dự liệu và điều có thể dự liệu hợp lý](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — nghĩa vận hành của mỗi “có thể dự liệu hợp lý” trong Tiểu lõi 3-A đến 3-C.
 
 </details>
 

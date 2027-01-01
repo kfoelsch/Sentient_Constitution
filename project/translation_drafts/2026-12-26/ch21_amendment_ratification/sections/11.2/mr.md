@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">संदर्भक्रम</span></strong></summary>
 
 - आधीचे संदर्भ: [§11.1](#111-effect-of-an-invalidity-finding) निष्कर्षाचा परिणाम.
-- पुढील संदर्भ: [पुराव्याचे जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation); [आव्हानाची शक्यता](definitions/accountability_and_redress.md#defa-s17-contestability) उपायांचे मार्ग.
+- पुढील संदर्भ: [पुराव्याचे जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); [आव्हानाची शक्यता](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) उपायांचे मार्ग.
 </details>
 
 <br>
@@ -20,5 +20,5 @@
 
 अवैधतेचा निर्णय झाल्यावर स्वीकार करणाऱ्यांनी कालमर्यादित उपाययोजना प्रकाशित करावी जी
 - आधीची नियंत्रक संरक्षणे किंवा अधिक कडक कायदेशीर संरक्षणे परत आणते
-- [पुराव्याचे जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation) आणि लेखापरीक्षण मागांनुसार पुरावे जतन करते
+- [पुराव्याचे जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) आणि लेखापरीक्षण मागांनुसार पुरावे जतन करते
 - परिणाम आणि अवलंबित्वाच्या प्रमाणात आक्षेप घेता येतील असे उपायमार्ग देते

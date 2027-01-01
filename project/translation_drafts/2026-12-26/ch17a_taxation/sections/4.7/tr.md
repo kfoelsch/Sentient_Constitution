@@ -25,7 +25,7 @@
 - **Her yıl daha az:** sayı sınırı asla aşmaz ve toplam canlı sistemlerin toparlanabileceği düzeye gelene dek her yıl düşer, sonra o düzeyde kalır.
 - **İzin, mülkiyet değil:** izin belirtilen dönem sonunda biter. Kanıt gerektirirse meclis sayıyı daha hızlı düşürebilir ve sahibine tazminat borçlu değildir.
 - **Açık kapı yok:** başka yerde azaltmaya ödeme yapmak iznin yerini tutmaz ve sonraki yıldan izin ödünç alınmaz.
-- **Yapmadığı:** izin Anayasanın veya meclis kurallarının yasakladığı zararı yasallaştırmaz, sahibinin [Çevresel stres payı](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) değerini [Alt çekirdek 2-A §3.3 Çevresel stres](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress) uyarınca veya bundan doğan sistem sınıfını azaltmaz.
+- **Yapmadığı:** izin Anayasanın veya meclis kurallarının yasakladığı zararı yasallaştırmaz, sahibinin [Çevresel stres payı](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share) değerini [Alt çekirdek 2-A §3.3 Çevresel stres](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress) uyarınca veya bundan doğan sistem sınıfını azaltmaz.
 
 **Adil satış ve kullanım:**
 

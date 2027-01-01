@@ -30,9 +30,9 @@
 
 - पूर्व संदर्भ:
   - [अध्याय बीस](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) अप्रतिगमन और सारभूत परीक्षण 1;
-  - [अधिकारों का क्रम और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [अधिकारों का क्रम और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), और संबंधित
-  - [पाठ-संग्रह](definitions/corpus_and_authority.md#defi13-corpus) की सीमा-संबंधी अवधारणाएँ।
+  - [अधिकारों का क्रम और आंतरिक पदानुक्रम](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [अधिकारों का क्रम और आंतरिक पदानुक्रम](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), और संबंधित
+  - [पाठ-संग्रह](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) की सीमा-संबंधी अवधारणाएँ।
 - उपखंड:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - साथ पढ़ें:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*न्याय सुरक्षा, प्रतिपूर्ति और पुनर्वास*) जहाँ इस अध्याय के नियम विभिन्न अधिकारक्षेत्रों में निर्णय लागू करने के लिए उनका उल्लेख करते हैं;
   - [अध्याय तेरह §5 — *प्रवर्तन यथार्थवाद*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) जहाँ अध्याय पंद्रह §4.3 में उद्धृत है;
-  - [पाठ-संग्रह और प्राधिकार क्रम](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** समूह, साथ में पढ़ें
-  - [पाठ-संग्रह](definitions/corpus_and_authority.md#defi13-corpus) अभिरक्षा और अंगीकरण के लिए)।
+  - [पाठ-संग्रह और प्राधिकार क्रम](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** समूह, साथ में पढ़ें
+  - [पाठ-संग्रह](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) अभिरक्षा और अंगीकरण के लिए)।
 </details>
 
 <br>

@@ -25,8 +25,8 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): составляющие, охватываемые файлом:
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): повторяющиеся формы посягательства получают последовательный ответ;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): проверяющие одинаково распознают одну схему;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): повторяющиеся формы посягательства получают последовательный ответ;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): проверяющие одинаково распознают одну схему;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит файл:
     - [Благополучное развитие](core_00.000_preamble.md#flourishing): чувствующие существа защищены от тактик, которые иначе повторялись бы;
     - [Непрерывность](core_00.000_preamble.md#continuity): раннее распознавание схем не дает им ослаблять защиту;

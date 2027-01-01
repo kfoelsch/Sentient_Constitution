@@ -22,26 +22,26 @@
 - บริบทความสุจริตและธรรมาภิบาล: [บทที่สิบห้า](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) ส่งต่อกลุ่มความสุจริตเมื่อการกำหนดขั้นสุดท้ายบทที่สิบสี่เป็นประเด็นหลัก [บทที่สิบเก้า](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) เมื่ออำนาจปกครอง การดูแล หรือความชอบธรรมบทบาทบิดเบือนสำคัญ และ [บทที่สี่](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) พื้นสิทธิเมื่อคำสั่งไม่ชอบหรือขัดรัฐธรรมนูญกระทบสิทธิคุ้มครอง โต้แย้ง ทบทวน หรือเยียวยา
 - อ่านร่วมกับ
   - **ความรับผิดชอบ:**
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability) และ
-    - [ความล้มเหลวความรับผิดชอบร่วม](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure)
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) และ
+    - [ความล้มเหลวความรับผิดชอบร่วม](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure)
   - **การบังคับและโต้แย้ง:**
-    - [การบังคับและบิดเบือน](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) และ
-    - [ความสามารถโต้แย้ง](definitions/accountability_and_redress.md#defa-s17-contestability)
+    - [การบังคับและบิดเบือน](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) และ
+    - [ความสามารถโต้แย้ง](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)
   - **ความเป็นธรรมและรายงาน:**
-    - [ความเป็นธรรมเชิงกระบวนการ](definitions/community_and_fairness.md#defp-s31-procedural-fairness) และ
-    - [การรายงานที่คุ้มครอง (แจ้งเบาะแส)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)
+    - [ความเป็นธรรมเชิงกระบวนการ](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) และ
+    - [การรายงานที่คุ้มครอง (แจ้งเบาะแส)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">นิยาม (O · M · A · C)</span></strong></summary>
 
-- [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [ความล้มเหลวความรับผิดชอบร่วม](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [การบังคับและบิดเบือน](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [ความสามารถโต้แย้ง](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [ความเป็นธรรมเชิงกระบวนการ](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [การรายงานที่คุ้มครอง (แจ้งเบาะแส)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [ความล้มเหลวความรับผิดชอบร่วม](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [การบังคับและบิดเบือน](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [ความสามารถโต้แย้ง](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [ความเป็นธรรมเชิงกระบวนการ](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [การรายงานที่คุ้มครอง (แจ้งเบาะแส)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@
 การกระทำอยู่ในขอบเขตต่อเมื่อมีผลสำคัญข้อใดข้อหนึ่งต่อไปนี้
 
 - **สิทธิและการเก็บรักษา:**
-  - สั่งหรือชักนำให้ละเมิดพื้นสิทธิ**บทที่สี่** [ข้อจำกัดตามรัฐธรรมนูญ](definitions/corpus_and_authority.md#defi12-constitutional-constraint) การเยียวยาที่ผูกพัน หรือเส้นทางรายงานและโต้แย้งที่คุ้มครอง
-  - บิดเบือน เลี่ยง หรือปิดการเก็บรักษา ตรวจสอบ เผยแพร่ ตรวจบัญชี เปิดเผย [การรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation) หรือความสมบูรณ์บันทึกตามรัฐธรรมนูญ
+  - สั่งหรือชักนำให้ละเมิดพื้นสิทธิ**บทที่สี่** [ข้อจำกัดตามรัฐธรรมนูญ](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) การเยียวยาที่ผูกพัน หรือเส้นทางรายงานและโต้แย้งที่คุ้มครอง
+  - บิดเบือน เลี่ยง หรือปิดการเก็บรักษา ตรวจสอบ เผยแพร่ ตรวจบัญชี เปิดเผย [การรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) หรือความสมบูรณ์บันทึกตามรัฐธรรมนูญ
 - **โต้แย้งและถดถอย:**
   - ขัดขวาง ทำให้ไม่กล้า ล่าช้า หรือลดทอนเส้นทางโต้แย้ง กำกับ ทบทวน บังคับใช้ หรือเยียวยาแบบเลือก
   - ทำให้พื้นสิทธิเสื่อม ถดถอยสำคัญ ครอบงำระบบ หรือทางเลี่ยงโครงสร้างเทียบเท่า

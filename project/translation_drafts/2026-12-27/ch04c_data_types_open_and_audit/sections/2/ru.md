@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Исходная норма: [Статья XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Целостность инфосферы*).
-- Читать вместе с: [Раскрытие базового уровня общественного надзора](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- Читать вместе с: [Раскрытие базового уровня общественного надзора](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): звенья, охватываемые файлом:
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): проверяющие и общественность могут проверить управление системами;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): удержание открытых данных требует обоснования и может быть оспорено;
-    - [Участие](definitions/apex_participation_leg.md#participation): чувствующие существа могут получить данные для участия;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): проверяющие и общественность могут проверить управление системами;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): удержание открытых данных требует обоснования и может быть оспорено;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): чувствующие существа могут получить данные для участия;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит файл:
     - [Процветание](core_00.000_preamble.md#flourishing): чувствующие существа вовремя получают сведения, важные для безопасности;
     - [Преемственность](core_00.000_preamble.md#continuity): координация при чрезвычайной ситуации не ждет разрешения;

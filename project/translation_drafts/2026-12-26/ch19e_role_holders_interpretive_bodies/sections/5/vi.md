@@ -14,7 +14,7 @@
 - Thượng nguồn:
   - [Chương Hai §17.9 Vai trò Chính Tư nhân](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [Chương Hai §17.7 Công bố và Rút lui](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7).
-- Đọc cùng: [Chương Hai §11.1 Cơ chế Ngưỡng Tập trung Thị trường (Có thể Chỉnh)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1), [Vai trò Chính](definitions/governance_architecture.md#defa-s35-primary-role), [Ranh giới Kiểm soát Trọng yếu](definitions/governance_architecture.md#defa-s48-material-control-line).
+- Đọc cùng: [Chương Hai §11.1 Cơ chế Ngưỡng Tập trung Thị trường (Có thể Chỉnh)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1), [Vai trò Chính](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role), [Ranh giới Kiểm soát Trọng yếu](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
 </details>
 
 <br>

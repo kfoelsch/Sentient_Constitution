@@ -39,7 +39,7 @@ Những yêu cầu đó bảo vệ hạ tầng chung và các hệ thống phụ
 
 **Chứng nhận hệ thống tài nguyên chung:**
 
-- Khi hệ thống tác động vật chất phân bổ, định tuyến, tài trợ, hoặc khai thác từ hạ tầng chung hoặc phụ thuộc nền tảng mà hệ thống khác hoặc hữu tri dựa, [Chứng nhận thẳng hàng hệ thống](definitions/system_certification.md#defc-s81-system-alignment-certification) dưới [Tiểu lõi 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) áp.
+- Khi hệ thống tác động vật chất phân bổ, định tuyến, tài trợ, hoặc khai thác từ hạ tầng chung hoặc phụ thuộc nền tảng mà hệ thống khác hoặc hữu tri dựa, [Chứng nhận thẳng hàng hệ thống](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) dưới [Tiểu lõi 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) áp.
   - **Hạng quyết định độ sâu:** Việc xem xét tùy [Tiểu lõi 8-B — hạng hệ thống](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation). Hạng do chức năng thực tế, mức phụ thuộc và rủi ro quyết định, không do tên người vận hành đặt.
   - **Hạng cao, bằng chứng mạnh:** Hạng càng cao càng cần bằng chứng mạnh rằng hệ thống [Tiểu lõi 8-B — trả lại phần công bằng](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) và được kiểm tra lại thường xuyên hơn.
   - **Tăng trưởng phải phân hạng lại:** Khi mức phụ thuộc tăng, phải phân hạng cao hơn và chứng nhận lại.

@@ -32,7 +32,7 @@
       - 設立審査または認証を通過する。
   - 報告または拒否がその機関や企業に関する場合に、保護対象の報告者や違法・違憲の指示を拒んだ者に、手段を問わず報復すること。
 - **抑圧と報酬:**
-  - 機関や企業を通じた[Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)の報告を抑圧、埋没させ、受領を拒むこと。[Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)の線を越えたとの内部者の報告を含む。あるいは
+  - 機関や企業を通じた[Protected Reporting (Whistleblowing)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)の報告を抑圧、埋没させ、受領を拒むこと。[Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)の線を越えたとの内部者の報告を含む。あるいは
   - [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards)に基づく通知後も、機関や企業を通じて得た不整合な報酬を承知で保持すること。
 
 **制限される経路**
@@ -47,7 +47,7 @@
 - **これだけでは制限されないもの：**
   - **他の機関と利害：**
     - 制限対象の経路外で機関や企業を設立、指導すること。
-    - 当該機関を含む機関や企業に参加し、働き、サービスを受け、または統治、支配、所有権限を伴わない役割で[利害関係者](definitions/collective_choice_and_association.md#defp-s61-stakeholder)となること。
+    - 当該機関を含む機関や企業に参加し、働き、サービスを受け、または統治、支配、所有権限を伴わない役割で[利害関係者](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder)となること。
   - **機関、保有資産、最低保障：**
     - 機関や企業自体の存続や運営。別の適法な権限者が指導できる。
     - 支配、投票、任命への発言権を伴わない受動的保有。ただし、そこから支払うべき救済は引き続き徴収できる。あるいは

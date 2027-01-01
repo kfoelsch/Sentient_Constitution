@@ -41,7 +41,7 @@
     - **संवैधानिक मंच:** अर्थ, वैधता और संरचनात्मक उपचार के प्रश्न अपने पास रखते हैं।
 - **प्रणालियों के प्रश्न भेजे जाते हैं**
   - **कहाँ जाता है:** किसी एक प्रणाली का घटक प्रश्न उसी प्रणाली के प्रमाणन दौर में जाता है, संस्था के दौर में नहीं।
-  - **प्रमुख मंच क्या कर सकता है:** वह प्रश्न संदर्भित कर सकता है, निर्णय के लिए भेज सकता है या [freeze](definitions/accountability_and_redress.md#defa-s112-freeze) सकता है, जैसा [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) बताता है।
+  - **प्रमुख मंच क्या कर सकता है:** वह प्रश्न संदर्भित कर सकता है, निर्णय के लिए भेज सकता है या [freeze](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) सकता है, जैसा [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) बताता है।
     - **संदर्भित करना:** प्रश्न उस मंच समूह को सौंपना जिसका वह है।
     - **निर्णय के लिए भेजना:** दूसरे मंच को निर्णयार्थ प्रश्न भेजना और उत्तर की प्रतीक्षा करना। मामला प्रमुख मंच के पास रहता है।
     - **स्थगित करना:** उसे रोकना।

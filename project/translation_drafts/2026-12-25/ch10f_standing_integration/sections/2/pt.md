@@ -26,8 +26,8 @@ Os Subnúcleos 10-B e 10-D estabelecem o ocorrido e sua importância. Ainda é p
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os componentes deste arquivo:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): as consequências de uma medida são justas, ordenadas e rastreáveis;
-    - [Tempestividade](definitions/apex_timeliness_leg.md#timeliness): as consequências seguem ordem definida, sem demora indefinida;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): as consequências de uma medida são justas, ordenadas e rastreáveis;
+    - [Tempestividade](definitions/subcore_03.apex_timeliness_leg.md#timeliness): as consequências seguem ordem definida, sem demora indefinida;
   - [Duas Metas Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os fins a que este arquivo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): ajuda e dano ficam separados para que ninguém oculte dano sob crédito;
     - [Continuidade](core_00.000_preamble.md#continuity): uma ordem previsível impede a deriva do status com o tempo;

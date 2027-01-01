@@ -34,8 +34,8 @@
   - [Chương Mười chín](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) bối cảnh tính chính danh của thay đổi tập thể.
 - Tiểu mục: [§§ 3–12](#3-amendment-procedure-requirements) thủ tục sửa đổi, các phép thử hiệu lực thủ tục và lưu giữ (2–4), và phê chuẩn.
 - Hạ nguồn:
-  - Văn kiện thông qua và việc lưu giữ ấn bản gắn với định nghĩa [*Bộ văn bản*](definitions/corpus_and_authority.md#defi13-corpus) ở Chương Ba.
-  - [Bộ văn bản và Hệ thống Thẩm quyền](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) xác định nhóm thẩm quyền liên quan (Def.I1).
+  - Văn kiện thông qua và việc lưu giữ ấn bản gắn với định nghĩa [*Bộ văn bản*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) ở Chương Ba.
+  - [Bộ văn bản và Hệ thống Thẩm quyền](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) xác định nhóm thẩm quyền liên quan (Def.I1).
   - Khắc phục vô hiệu liên kết với các tầng triển khai thuộc thẩm quyền.
 - Đọc cùng: [Tiểu lõi 3-A đến 3-C](subcore_03.010_definition_structure.md) các yêu cầu công bố, gánh nặng chứng minh và truy xuất trong Phép thử Thủ tục 2 và §3.
 </details>

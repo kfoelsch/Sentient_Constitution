@@ -14,7 +14,7 @@
 **発動条件:** 以下のすべてが真であること。
 
 - 違反認定が検証されている。
-- 認定が、[領域固有の重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)で重大な他者へのリスクの取扱いにおいて、以下の一つ以上の失敗を示す。
+- 認定が、[領域固有の重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)で重大な他者へのリスクの取扱いにおいて、以下の一つ以上の失敗を示す。
 - 失敗により他者が重大な害を受け、または重大な危険にさらされた。さらに、
 - 違反認定が未解決、害が実質的に修復されていない、または制限期間が満了していない。
 
@@ -31,7 +31,7 @@
 
 **制限される経路：**
 
-- **規模:** [領域固有の重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)で他者に重大であり、かつそれを担うものがクラスC以上であるか、誰かに[不可逆的な害](definitions/harm_and_proportionality.md#defa16-irreversible-harm)をもたらし得る場合、リスクは大規模である。
+- **規模:** [領域固有の重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)で他者に重大であり、かつそれを担うものがクラスC以上であるか、誰かに[不可逆的な害](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)をもたらし得る場合、リスクは大規模である。
 - **制限対象の経路：**
   - **地位:** どの領域でも、他者への大規模な重大リスクの取得や管理について決定、承認、指示、条件設定、助言、監査、その他の影響を及ぼせる職、席、役割、契約、取決め。
   - **拡大:** 新たな権限を得て、そうする運営当事者を設立、指導、支配、所有し、または到達範囲、利用者、自動化、速度、てこ作用を増やして、どの領域でも大規模な重大リスクの取得を開始、拡大すること。

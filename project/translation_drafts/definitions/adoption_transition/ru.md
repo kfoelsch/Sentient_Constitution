@@ -13,10 +13,10 @@
 - Компонент группы: отсутствует. Эта запись самостоятельна в блоке непрерывности.
 - Нижестоящие источники: [Статья XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (Поэтапное принятие и непрерывность минимальных уровней прав); [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (Конституция и управление миграцией при переходе к принятию); [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (Управление переходом к принятию и институциональная эволюция).
 - Читать вместе с:
-  - [Ввод в эксплуатацию](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live),
-  - [Контрольный этап перехода к принятию](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [Критерии контрольных этапов перехода к принятию](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) и
-  - [Обратимость](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [Ввод в эксплуатацию](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live),
+  - [Контрольный этап перехода к принятию](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate),
+  - [Критерии контрольных этапов перехода к принятию](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) и
+  - [Обратимость](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -38,20 +38,20 @@
       - **Полномочия и исправительные меры:**
         - временные полномочия, их пределы и повторное разрешение;
         - порядок выхода при неудаче и пересмотр исходных показателей; и
-        - [восстановление активов](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation) в пределах перехода к принятию.
+        - [восстановление активов](../../../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) в пределах перехода к принятию.
     - **Правило:** отслеживать переход от прежней к конституционной работе с даты вступления документа о принятии в силу согласно [Статье XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (Управление переходом к принятию, непрерывность и пересмотр исходных показателей).
     - **Не служит оправданием:** обычное операционное изменение не устанавливает переход к принятию.
   - **За пределами сферы:**
     - переход системы в класс с более высоким воздействием, регулируемый Статьей XXIII-C (Переход к режимам с более высокими обязательствами), не относится к этой записи;
-    - ввод новой системы в эксплуатацию или существенное расширение, регулируемые [Вводом в эксплуатацию](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live);
+    - ввод новой системы в эксплуатацию или существенное расширение, регулируемые [Вводом в эксплуатацию](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live);
     - смена режима или состояния в операциях непрерывности, обычная миграция между поставщиками или форматами и смена полномочий между операторами; и
     - вытеснение труда и индивидуальная смена карьеры —
     регулируются собственными положениями.
-  - **Зависит от:** [Критериев контрольных этапов перехода к принятию](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+  - **Зависит от:** [Критериев контрольных этапов перехода к принятию](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
   - Операционные правила изложены в [Статье XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (Управление переходом к принятию, непрерывность и пересмотр исходных показателей) и ее подстатьях. Эта запись дает лишь значение для главы три (Основополагающие определения). Отдельное слово «переход» в корпусе имеет обычный смысл, а определенный термин всегда пишется как «переход к принятию».
 <a id="adoption-transition-a"></a>
 - **Как измерять и оценивать**
-  - **Основной показатель:** [Семейство измерений непрерывности](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — могут ли чувствующие существа и системы сохраняться экологически, надежно и при сбоях?
+  - **Основной показатель:** [Семейство измерений непрерывности](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — могут ли чувствующие существа и системы сохраняться экологически, надежно и при сбоях?
 
     **Основная оценка:** проверить, выполняется ли следующее:
     1. переход идет по опубликованному поэтапному плану, контрольные этапы открываются при выполнении опубликованных критериев на основе проверенных доказательств, а не по истечении времени, из удобства или под давлением;

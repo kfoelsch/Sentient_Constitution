@@ -11,7 +11,7 @@
 
 *En termes simples : les chapitres précédents décident de ce qui s’est passé et de ses suites, et le chapitre sur les forums indique qui tranche les différends. Ce chapitre concerne la suite : faire en sorte que chaque ordre soit exécuté à temps par quelqu’un et ne puisse être éludé.*
 
-**But :** le chapitre Dix-Huit (Exécution) indique comment sont exécutés les [ordres contraignants](definitions/accountability_and_redress.md#defa-s14-binding-order) issus du processus de détermination du statut, du réexamen des forums et de la certification, afin qu’un ordre ne compte que lorsqu’il a été effectivement exécuté.
+**But :** le chapitre Dix-Huit (Exécution) indique comment sont exécutés les [ordres contraignants](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) issus du processus de détermination du statut, du réexamen des forums et de la certification, afin qu’un ordre ne compte que lorsqu’il a été effectivement exécuté.
 
 **Rôle :** place de ce chapitre :
 

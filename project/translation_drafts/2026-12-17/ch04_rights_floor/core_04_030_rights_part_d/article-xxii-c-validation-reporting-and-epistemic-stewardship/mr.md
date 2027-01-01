@@ -16,9 +16,9 @@
 </details>
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या (O · M · A · C)</span></strong></summary>
-- [पर्यावरणीय ठसा](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/ecology_and_sustainability.md#ecological-footprint-c)
-- [पारदर्शकता](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [सत्य (घटनात्मक बंधन)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [पर्यावरणीय ठसा](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-c)
+- [पारदर्शकता](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [सत्य (घटनात्मक बंधन)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 </details>
 <br>
 *सोप्या शब्दांत: लक्षणीय बाह्य परिणाम असलेल्या सार्वजनिक माहितीने चुका दुरुस्त केल्या पाहिजेत, माहितीचा उगम दाखवला पाहिजे आणि दिशाभूल करण्यासाठी ती विभागली किंवा दडपली जाऊ नये. पर्यावरणीय ठशाचे अहवाल सुलभ आणि निर्णयांसाठी उपयुक्त असले पाहिजेत.*
@@ -30,7 +30,7 @@
 
 **अध्याय दोन §19** (*प्रोत्साहन संरेखन आणि प्रणालीगत ताबा*) अंतर्गत प्रकटीकरण मर्यादित असल्यास, मर्यादा अरुंद, कालमर्यादित आणि पुनरावलोकनयोग्य असाव्यात.
 
-- **ठशाची माहिती:** या उपविभागातील अहवाल **अध्याय तीन**मध्ये परिभाषित केलेल्या [पर्यावरणीय ठशासाठी](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) पारदर्शकता लागू करतात.
+- **ठशाची माहिती:** या उपविभागातील अहवाल **अध्याय तीन**मध्ये परिभाषित केलेल्या [पर्यावरणीय ठशासाठी](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) पारदर्शकता लागू करतात.
   - सर्व संवेदनक्षम घटकांना पारदर्शक, निर्णयांसाठी उपयुक्त अहवाल उपलब्ध असावेत.
   - **वर्ग A**, **वर्ग B**, आणि **वर्ग C** प्रणालींना, **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*प्रणाली वर्गीकरण यंत्रणा*) आणि [उपकेंद्र 8-A — प्रणाली वर्गीकरण](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**मध्ये परिभाषित केल्याप्रमाणे, समान प्रवेश द्यावा.
   - अहवालात ऊर्जा आणि संसाधनांचा वापर तसेच नैसर्गिक जगावरील अंदाजित परिणाम तुलना, लेखापरीक्षण आणि ठसा कमी करण्याच्या उपक्रमांसाठी पुरेशा तपशिलात असावेत.

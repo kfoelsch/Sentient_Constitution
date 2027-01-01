@@ -32,7 +32,7 @@
     - 그 구조가 지적 사항을 초래한 경우 자체 보상 구조를 변경하는 일.
     - [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation)(항목 7)에 따라 진정성이 없다고 판명된 직위 담당자, 예컨대 비공개 통제자를 대리하는 자를 교체하거나 공개하는 일.
   - **좌석, 기관 헌장 및 시스템**
-    - [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)에서 독립적인 좌석 배치를 복원하는 일.
+    - [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)에서 독립적인 좌석 배치를 복원하는 일.
     - 기관 헌장 또는 시스템 포트폴리오를 시정하는 일.
     - 원인 지적 사항이 기관으로 거슬러 올라간 시스템에 대해 책임지는 일([Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **능력:** [Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity)의 요인 외에도 심의기구는 다음을 살핀다.

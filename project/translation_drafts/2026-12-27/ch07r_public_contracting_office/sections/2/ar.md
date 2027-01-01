@@ -26,7 +26,7 @@
 
 - الديباجة:
   - [السؤالان الأساسيان](core_00.000_preamble.md#two-fundamental-questions): لأن المال العام يجب أن يكافئ التسليم الأمين ولا يدفع مقابل تجاوزات التكلفة أو العيوب;
-  - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): [المساءلة](definitions/apex_accountability_leg.md#accountability) و [الرقابة](definitions/apex_oversight_leg.md#oversight), لأن كل درجة عطاء وأمر تغيير ونتيجة جودة تظل علنية;
+  - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability) و [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight), لأن كل درجة عطاء وأمر تغيير ونتيجة جودة تظل علنية;
 - مبادئ الفصل الثاني:
   - [هيكل السوق](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [الفصل الثاني §19.1.1 ما يجب أن تفعله الحوافز](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

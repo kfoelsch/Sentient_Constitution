@@ -15,14 +15,14 @@
 - Contexte d’intégrité et de gouvernance : [Chapitre Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) pour l’orientation vers la famille Intégrité si la qualification définitive du chapitre quatorze est l’enjeu principal ; [Chapitre Dix-Neuf](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) si l’autorité, la sélection ou la légitimité de la gestion sont substantiellement déformées.
 - Lire avec :
   - **Responsabilité et audit :**
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability),
-    - [Possibilité d’audit](definitions/transparency_and_audit.md#defo11-auditability), contrôles des conflits,
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [Possibilité d’audit](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), contrôles des conflits,
   - **Incitations et surveillance :**
-    - [Alignement des incitations](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight-constitutional),
+    - [Alignement des incitations](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional),
   - **Équité et capture :**
-    - [Équité procédurale](definitions/community_and_fairness.md#defp-s31-procedural-fairness), et
-    - [Capture du système](definitions/capture_and_resistance.md#defc-s102-system-capture).
+    - [Équité procédurale](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), et
+    - [Capture du système](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 - Contexte de mise en œuvre : contrôles adoptés d’auditabilité contre la corruption et l’influence indue de [CJS-3.110 §6 — assurance de l’intégrité et opérations de résilience](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) et contrôles adoptés de gouvernance des incitations et du financement de **[CS-19.305 — Gestion des systèmes critiques](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** et **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Allocation des ressources et gestion du financement*) si substantiellement pertinents.
 
 </details>
@@ -30,12 +30,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions (O · M · A · C)</span></strong></summary>
 
-- [Responsabilité](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Possibilité d’audit](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Alignement des incitations](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [Surveillance](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [Équité procédurale](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Capture du système](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Possibilité d’audit](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Alignement des incitations](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [Équité procédurale](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Capture du système](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

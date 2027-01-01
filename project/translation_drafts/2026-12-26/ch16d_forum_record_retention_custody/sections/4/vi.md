@@ -17,7 +17,7 @@ Hệ thống gắn lớp lưu giữ cho mỗi mục Hồ sơ Vụ việc Diễn 
 **Không thường lệ.** Mọi mục khác là không thường lệ, nghi ngờ được giải theo hướng này. Bất kể cấp, các mục sau không thường lệ:
 
 - quyết định, lệnh hoặc hồ sơ có lý do kết thúc hay định hình nội dung vụ;
-- vụ mở hay sửa [Hồ sơ quỹ đạo](definitions/standing.md#defa312-standing-record), hoặc xác nhận, sửa hay thu hồi Hồ sơ Chứng nhận Hệ thống hoặc Thể chế;
+- vụ mở hay sửa [Hồ sơ quỹ đạo](definitions/subcore_03.accountability_standing.md#defa312-standing-record), hoặc xác nhận, sửa hay thu hồi Hồ sơ Chứng nhận Hệ thống hoặc Thể chế;
 - mục ràng buộc hoặc có tiền lệ ngoài các bên, như câu hỏi cần phán quyết, phán quyết hiến định, quyết định nhất quán hoặc khắc phục cho cả lớp hay cơ cấu;
 - lệnh khẩn, tạm thời, giữ hoặc hạn chế, và mọi vụ chạm đến tự do, an toàn hay mất mát không thể đảo ngược, kể cả Rủi ro Hiện sinh và Năng lực Phục hồi Sinh thái;
 - vụ chứng cứ hạn chế và mục về thực thể có cảm giác được bảo vệ;
@@ -30,19 +30,19 @@ Hệ thống gắn lớp lưu giữ cho mỗi mục Hồ sơ Vụ việc Diễn 
 - **Khi nào:** khi đóng, tức quyết định cuối không còn rà soát, hệ thống sao lưu vật lý từng mục không thường lệ. Không cần yêu cầu riêng. Nếu mở lại, mục mới được sao lưu khi đóng lần sau.
 - **Bản sao sớm:** nếu hệ thống số bị suy giảm hoặc liên tục kích hoạt theo **CF-15.450** (*Tính liên tục diễn đàn*) trước khi đóng, mục không thường lệ hiện có được sao lưu ngay.
 - **Liên kết số:** mỗi bản sao vật lý có giá trị băm nối với mục số và việc phục hồi được thử trong diễn tập theo **CF-15.450 mục 10** (*Diễn tập và Kiểm thử*).
-- **Nơi giữ:** phần công khai đến [Thư viện Hiến định](definitions/forums_and_routing.md#defa22-constitutional-library), phần hạn chế đến [Lưu trữ Hiến định](definitions/forums_and_routing.md#defa21-constitutional-archive), theo [§5 Thư viện Hiến pháp và Kho lưu trữ Hiến pháp](#5-constitutional-library-and-constitutional-archive).
+- **Nơi giữ:** phần công khai đến [Thư viện Hiến định](definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library), phần hạn chế đến [Lưu trữ Hiến định](definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive), theo [§5 Thư viện Hiến pháp và Kho lưu trữ Hiến pháp](#5-constitutional-library-and-constitutional-archive).
 - **Khi chuyển:** lớp lưu giữ đi cùng Hồ sơ Vụ việc Diễn đàn theo **CF-15.415 mục 12** (*Thủ tục Chuyển giao*), và vụ chỉ đóng một lần tại diễn đàn chủ trì cuối.
 
-**Hồ sơ Thiết yếu.** Các hồ sơ sau là [Hồ sơ thiết yếu](definitions/forums_and_routing.md#defa24-essential-record) vì không có chúng không thể tái dựng trật tự hiến định:
+**Hồ sơ Thiết yếu.** Các hồ sơ sau là [Hồ sơ thiết yếu](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) vì không có chúng không thể tái dựng trật tự hiến định:
 
 - phán quyết hiến định và học thuyết chung, kể cả phán quyết nhất quán đặt học thuyết và câu hỏi do diễn đàn **Hiến định** quyết định;
 - quyết định diễn đàn xác nhận, sửa hay thu hồi Hồ sơ Chứng nhận Hệ thống hoặc Thể chế;
 - hồ sơ phán xét tình trạng có cảm giác và phán quyết về Rủi ro Hiện sinh;
 - hồ sơ chi phối, kích hoạt liên tục, khôi phục và đối chiếu;
 - sổ và chỉ mục Thư viện và Kho lưu trữ Hiến định, gồm giá trị băm nối mỗi bản sao vật lý với mục số;
-- mỗi [Hồ sơ xung đột hiến pháp](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record), gồm yếu tố và liên kết bắt buộc, giữ giới hạn truy cập áp dụng;
+- mỗi [Hồ sơ xung đột hiến pháp](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i3-constitutional-collision-record), gồm yếu tố và liên kết bắt buộc, giữ giới hạn truy cập áp dụng;
 - hồ sơ thông qua trong chuỗi và hồ sơ quản thủ do [Chương Hai mươi ba §3.2 Chuỗi lưu giữ](core_22.000_incorporation.md#32-custody-chain) yêu cầu;
-- mỗi [Hồ sơ quỹ đạo](definitions/standing.md#defa312-standing-record) ở vị trí 5 trở lên trên Trục Đóng góp hoặc Vi phạm, sao lưu vật lý theo [Tiểu lõi 10-B §8.5 Sao lưu vật lý và bản sao được chứng nhận](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies); và
+- mỗi [Hồ sơ quỹ đạo](definitions/subcore_03.accountability_standing.md#defa312-standing-record) ở vị trí 5 trở lên trên Trục Đóng góp hoặc Vi phạm, sao lưu vật lý theo [Tiểu lõi 10-B §8.5 Sao lưu vật lý và bản sao được chứng nhận](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies); và
 - mỗi hồ sơ ảnh hưởng lớn do Văn phòng Công bố Công khai giữ theo [Tiểu lõi 7-I §7.2 Hồ sơ người có ảnh hưởng lớn](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record); và
 - mỗi Hồ sơ Hành vi cho quyền đặc biệt do [Điều XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) yêu cầu (*Hồ sơ Hành vi cho Quyền Đặc biệt*), giữ giới hạn bí mật và truy cập áp dụng.
 

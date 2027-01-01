@@ -16,8 +16,8 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)中本章承担的部分：
-    - [问责](definitions/apex_accountability_leg.md#accountability): 削弱保障的变更均须被识别并说明理由;
-    - [监督](definitions/apex_oversight_leg.md#oversight): 每项变更均与宪法保障比较;
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability): 削弱保障的变更均须被识别并说明理由;
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight): 每项变更均与宪法保障比较;
   - [宪法两大目标](core_00.000_preamble.md#two-constitutional-aims)均由本章服务：
     - [福祉繁荣](core_00.000_preamble.md#flourishing): 不得悄然撤除有感知主体所依赖的保护;
     - [延续性](core_00.000_preamble.md#continuity): 保障跨越时间和权力变动而持续;

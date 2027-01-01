@@ -14,6 +14,6 @@ Les conditions complètes figurent dans [Sous-noyau 12-A — §3.2 Verrou de sta
 
 - **Déclencheur :** constatation vérifiée que le sujet a corrompu, capté, contraint, manipulé ou matériellement abusé d’une voie de participation des parties prenantes.
 - **Ce qu’il ferme :** votes pondérés, choix contraignant, autorité de représentation et voies comparables dans le système, l’institution ou le domaine décisionnel délimité touché.
-- **Ce qu’il laisse ouvert :** statut de [Partie prenante](definitions/collective_choice_and_association.md#defp-s61-stakeholder), voie du vote de gouvernance et Choix constitutionnel fondateur, minimums du socle des droits, accès vital et voies requises d’audit, contestation et réparation.
+- **Ce qu’il laisse ouvert :** statut de [Partie prenante](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder), voie du vote de gouvernance et Choix constitutionnel fondateur, minimums du socle des droits, accès vital et voies requises d’audit, contestation et réparation.
 - **Comment il se lève :** uniquement par constatation indépendante de restauration, hors de la voie captée, d’une réduction matérielle du risque de répétition. Contribution passée, réputation, poids de l’intérêt, caractère indispensable ou excuses ne suffisent pas seuls.
 - **Sans substitution :** il ne remplace pas un verrou de vote de gouvernance, ni l’inverse.

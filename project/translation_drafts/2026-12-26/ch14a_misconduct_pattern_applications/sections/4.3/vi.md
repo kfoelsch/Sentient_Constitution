@@ -22,11 +22,11 @@
   - Định tuyến theo chủ đề (bắt buộc đọc cùng): [Chương Mười hai §4.5 Hạn chế đặc biệt](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Định tuyến khóa lộ trình có kiểm soát của Câu hỏi 3 cho quá tải lộ trình phản đối hay không gian thông tin — chỉ khóa chung*).
   - Đọc cùng:
     - **Không gian thông tin và toàn vẹn:**
-      - [Không gian Thông tin](definitions/privacy_and_information.md#defp-i5-info-sphere),
-      - [Toàn vẹn Tri thức](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+      - [Không gian Thông tin](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere),
+      - [Toàn vẹn Tri thức](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
     - **Sự thật, minh bạch và định nghĩa:**
-      - [Sự thật (Ràng buộc Hiến định)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) và
-      - [Minh bạch](definitions/transparency_and_audit.md#defo17-transparency) trong
+      - [Sự thật (Ràng buộc Hiến định)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) và
+      - [Minh bạch](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) trong
       - **Chương Ba**.
 - **Bối cảnh quyền và triển khai:**
   - Quyền và xác minh: [Điều XI-B: Biểu đạt Thông thường](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) và [Điều XVIII: Kiểm toán, Minh bạch và Xác minh Độc lập](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) trong **Chương Bốn**. Chúng cung cấp Sàn Quyền và quy tắc xác minh mà không chuyển việc xem xét xác định.
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa (O · M · A · C)</span></strong></summary>
 
-- [Toàn vẹn Tri thức](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [Không gian Thông tin](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [Sự thật (Ràng buộc Hiến định)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [Minh bạch](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Toàn vẹn Tri thức](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [Không gian Thông tin](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [Sự thật (Ràng buộc Hiến định)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [Minh bạch](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@ Các phương tiện đó thuộc phạm vi khi gây tải cho các lộ trình 
 Hành vi chỉ thuộc phạm vi khi có một trong các tác động trọng yếu sau:
 
 - **Toàn vẹn và rõ ràng:**
-  - Làm suy giảm điều kiện **[Toàn vẹn Tri thức](definitions/truth_and_publication.md#defo21-epistemic-integrity)** hoặc **[Sự thật](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)**.
+  - Làm suy giảm điều kiện **[Toàn vẹn Tri thức](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)** hoặc **[Sự thật](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)**.
   - Vùi sự rõ ràng liên quan quyết định dưới lượng lớn hoặc sự tối nghĩa.
 - **Phản đối và sửa chữa:**
   - Ngăn khả năng phản đối thực tế các tuyên bố trọng yếu ở quy mô dân số.
@@ -83,7 +83,7 @@ Sau đây là ví dụ không đầy đủ về phương tiện thuộc phạm v
 - **Thư rác, làm quá tải và thay thế:**
   - Diễn ngôn tổng hợp hay thư rác nhằm làm kiệt năng lực điều tiết của con người, kiểm tra sự thật hoặc kiểm toán.
   - Làm quá tải kênh thông báo quản trị, công bố hiến định hoặc truyền đạt về Sàn Quyền.
-  - Thay sự rõ ràng liên quan quyết định bằng lượng, định dạng hoặc chiếm chú ý theo cách làm thất bại nghĩa vụ **[Minh bạch](definitions/transparency_and_audit.md#defo17-transparency)** trọng yếu.
+  - Thay sự rõ ràng liên quan quyết định bằng lượng, định dạng hoặc chiếm chú ý theo cách làm thất bại nghĩa vụ **[Minh bạch](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)** trọng yếu.
 
 **Ngoại lệ.** Tiểu mục này **không** coi các trường hợp sau là làm quá tải không gian thông tin:
 

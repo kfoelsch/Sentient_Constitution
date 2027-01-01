@@ -176,7 +176,7 @@ them now than after anyone adopts this.
   ask any other adopter whether a lock applies to its own gate, and
   everything else travels only as far as each adopter's level of
   trust allows. We expect that line to be challenged. (Chapter
-  Nineteen §3.1, §3.3 and §3.4)
+  Thirteen §3.1, §3.3 and §3.4)
 
 Start: README.md
 The whole Constitution in brief: guides/CONCEPTUAL_OVERVIEW.md#the-whole-constitution-in-brief
@@ -217,7 +217,7 @@ Any shorter version must still say **pre-release**, **not adoption**, **does not
 | **Independent review** is an external reviewer or published backup the founding crew does not solely staff ([FORUM_FOUNDATION_KIT.md](FORUM_FOUNDATION_KIT.md) Track A). | “Our Slack / markdown panel is independent review.” |
 | **AI handoff trials remain open** ([PRE_PUBLICATION_SPEC.md](../PRE_PUBLICATION_SPEC.md) §6.5). | “AI handoff is ready.” |
 | **Describe the working parts** — definitions with a way to check them ([Chapter Three](../../core_03.000_definitions_home.md)); certification ([Subcore 8-B](../../subcore_08.020_system_alignment_certification_evaluation.md)); Standing Records ([Subcore 10-B](../../subcore_10.020_standing_assessment.md)); contestability ([Chapter Fifteen](../../core_15.000_forum.md)) — as verified, written down, time-limited, and challengeable. | “Simple, proven, and effective.” No adopter has run them yet. |
-| **Name the open questions.** Keep the "Open questions" block when you shorten the announcement, or link to it. Each entry states the rule, what it does not stop, and where the text is ([Chapter Three *Sentient*](../../z_subcore_definitions/sentience_and_personhood.md#defp17-sentient); [Chapter Nineteen §6.1](../../core_19.000_governance.md#61-entitlement-and-eligibility); [Article XXIX-B](../../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors); [Chapter Thirteen §3.4](../../core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)). | “Every hard case is solved.” “Nobody can game the vote.” |
+| **Name the open questions.** Keep the "Open questions" block when you shorten the announcement, or link to it. Each entry states the rule, what it does not stop, and where the text is ([Chapter Three *Sentient*](../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp17-sentient); [Chapter Nineteen §6.1](../../core_19.000_governance.md#61-entitlement-and-eligibility); [Article XXIX-B](../../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors); [Chapter Thirteen §3.4](../../core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)). | “Every hard case is solved.” “Nobody can game the vote.” |
 | **License:** [CC BY 4.0](../../LICENSE). Attribution, not a second constitution. | — |
 
 Quote the Preamble in short authentic spans. Do not paraphrase it into marketing.
@@ -308,3 +308,4 @@ If `docs/index.md` and `README.md` diverge, **`README.md` wins**.
 | 2026-12-23 | v0.16 | The second vote after fast growth is described as a default each adopter may adjust (2197th move). |
 | 2026-12-23 | v0.17 | Article citations follow the split of Article VIII-C into three parts (2202nd move). |
 | 2026-12-25 | v0.18 | The first question is reordered to match the Preamble (2403rd move). No change in meaning. |
+| 2026-12-31 | v0.19 | The "records that follow no one" question cites Chapter Thirteen, the current home of those sections (3200th move). No change in meaning. |

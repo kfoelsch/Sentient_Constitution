@@ -25,7 +25,7 @@
 **ฐานอ้างอิง:**
 
 - อารัมภบท:
-  - [สี่องค์ประกอบรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability) and [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight), เพราะวัดและตรวจสอบสภาพกับผลการฟื้นฟูอย่างเปิดเผย;
+  - [สี่องค์ประกอบรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) and [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight), เพราะวัดและตรวจสอบสภาพกับผลการฟื้นฟูอย่างเปิดเผย;
   - [จุดมุ่งหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): [ความต่อเนื่อง](core_00.000_preamble.md#continuity) and [ความรุ่งเรือง](core_00.000_preamble.md#flourishing), เพราะระบบชีวิตฟื้นตัวและผู้มีความรู้สึกได้งานที่มีศักดิ์ศรีช่วงชะลอตัว;
 - บทที่สอง:
   - [§4 ความปลอดภัย](core_02.000_values_principles.md#4-safety-harm-constraint);

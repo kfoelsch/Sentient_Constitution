@@ -15,8 +15,8 @@
 - প্রস্তাবনা:
   - [দুটি মৌলিক প্রশ্ন](core_00.000_preamble.md#two-fundamental-questions): অন্যদের ঝুঁকি প্রকাশ বা কমানো পুরস্কৃত না হলে এবং তাদের অগ্রহণ করা ঝুঁকিতে ফেললে লাভ হলে ব্যবস্থা ব্যর্থ হয়;
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad):
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): ক্ষতি ঘটানো সংস্থার বাইরে তা গণনা করা হয়;
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): যেকোনো সংবেদনশীল সত্তা বিপদ জানাতে ও সংখ্যায় কী দেখা যায় দেখতে পারে;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): ক্ষতি ঘটানো সংস্থার বাইরে তা গণনা করা হয়;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): যেকোনো সংবেদনশীল সত্তা বিপদ জানাতে ও সংখ্যায় কী দেখা যায় দেখতে পারে;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): [ধারাবাহিকতা](core_00.000_preamble.md#continuity), কারণ প্রতিরোধ সম্ভব থাকতেই ক্ষতি দেখা যায়, এবং [বিকাশ](core_00.000_preamble.md#flourishing), কারণ কাউকে সীমিত করার আগে দাবিকৃত বিপদ বাস্তব ঘটনার সঙ্গে যাচাই হয়;
 - দ্বিতীয় অধ্যায়ের (*মূল্যবোধ ও নীতি*) নীতিসমূহ:
   - [§4.1 ঝুঁকি মোকাবিলা](core_02.000_values_principles.md#41-engaging-risk);

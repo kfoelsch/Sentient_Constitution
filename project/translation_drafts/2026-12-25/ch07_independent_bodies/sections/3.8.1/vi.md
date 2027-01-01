@@ -9,5 +9,5 @@
 
 Khi các bên thông qua dùng chung cơ quan hoặc dùng cơ quan của bên khác, các hữu thể của mỗi bên giữ nguyên bảo vệ.
 
-- Cơ quan dùng chung hoặc mượn: nhiệm vụ và bảo vệ vẫn áp dụng cho mỗi bên và các hữu thể của họ, gồm tiếp cận hồ sơ, đường khiếu challenge và kiểm toán bắt buộc. Mỗi bên liệt kê cơ quan cùng liên kết thỏa thuận công bố trong danh sách tổ chức của [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) theo [22 §12.4.2](core_20.000_amendment_ratification.md#1242-adoption-charter);
+- Cơ quan dùng chung hoặc mượn: nhiệm vụ và bảo vệ vẫn áp dụng cho mỗi bên và các hữu thể của họ, gồm tiếp cận hồ sơ, đường khiếu challenge và kiểm toán bắt buộc. Mỗi bên liệt kê cơ quan cùng liên kết thỏa thuận công bố trong danh sách tổ chức của [Adoption Charter](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) theo [22 §12.4.2](core_20.000_amendment_ratification.md#1242-adoption-charter);
 - Dùng cơ quan bên khác: thỏa thuận công bố giữ đường khiếu nại và riêng tư của mỗi hữu thể, nêu phần đóng góp vào mức sàn và dự trữ.

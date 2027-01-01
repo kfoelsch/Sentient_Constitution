@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*يجوز للمنتديات الفتح والتحديث والتصحيح والتنحية*)؛
   - **التعريفات والأدلة:**
     - [المتون الفرعية 3-A إلى 3-C](subcore_03.010_definition_structure.md) (*السجل والتحقق وإمكان التتبع*)؛
-    - [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*سلسلة حيازة الأدلة*).
+    - [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*سلسلة حيازة الأدلة*).
 - أركان الرباعية: **المساءلة** (فاعل مسمى يجيب عن كل إدخال) و**الرقابة** (لا يتحقق طرف من ادعائه). الغايتان الرئيسيتان **الازدهار** و**الاستمرارية**.
 - يُقرأ مع:
   - **مواثيق الأنظمة والمؤسسات:**
-    - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) و
-    - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*وثائق نطاق منشورة تسمي خريطة أدوار ميثاقها سلطة فتح السجل وحافظه للنطاق*)؛
+    - [*System Charter*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) و
+    - [*Institutional Charter*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*وثائق نطاق منشورة تسمي خريطة أدوار ميثاقها سلطة فتح السجل وحافظه للنطاق*)؛
     - [الفصل 5 §6 خريطة أدوار الميثاق وحفظ سجلات الوضعية](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6)؛
     - **CI-6.205 §6** (*محتويات ميثاق النظام والمؤسسة ومراجعته وقالب تشكيله*) — حقل حفظ سجل المكانة؛
   - **المقاعد وخرائط الأدوار:**

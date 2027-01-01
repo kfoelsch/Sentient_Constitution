@@ -11,15 +11,15 @@
 
 - Landasan hulu: Prinsip: [Bab Dua §7 Kebebasan](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 Disiplin Pembatasan](core_02.000_values_principles.md#71-limitation-discipline), dan [§12.1.5 Prinsip Pembatasan Paling Tidak Membatasi, Berbatas Waktu, dan Dapat Ditinjau](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 - Hilir: **VIII-D** (*Penciptaan berskala besar*), **VIII-E** (*Sentien turunan dan hubungan sistem induk*), **X-B** (*Partisipasi dalam Tata Kelola dan Hak Memilih*).
-- Baca bersama: **VIII-C**; [*Derivasi, Instansiasi, dan Hubungan dengan Sistem Induk*](definitions/development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [Keluarga, pengasuhan, otonomi reproduktif, serta derivasi dan instansiasi](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · Persetujuan Instansiasi.
+- Baca bersama: **VIII-C**; [*Derivasi, Instansiasi, dan Hubungan dengan Sistem Induk*](definitions/subcore_03.participation_development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [Keluarga, pengasuhan, otonomi reproduktif, serta derivasi dan instansiasi](definitions/subcore_03.participation_development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · Persetujuan Instansiasi.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi · Penilaian · Kepatuhan</span></strong></summary>
 
-- [Persetujuan Instansiasi](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
-- [Standar Kepentingan Terbaik](definitions/development_family_care.md#defp31-best-interest-standard) · [O](definitions/development_family_care.md#defp31-best-interest-standard) · [M](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/development_family_care.md#best-interest-standard-constitutional-c)
-- [Kapabilitas Bertahap](definitions/development_family_care.md#defp33-graduated-capability) · [O](definitions/development_family_care.md#defp33-graduated-capability) · [M](definitions/development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/development_family_care.md#graduated-capability-constitutional-c)
+- [Persetujuan Instansiasi](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
+- [Standar Kepentingan Terbaik](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [O](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [M](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-c)
+- [Kapabilitas Bertahap](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [O](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [M](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-c)
 
 </details>
 
@@ -35,7 +35,7 @@ Pasal ini mengatur persetujuan penciptaan, larangan bagi pencipta, dan kewajiban
   - aturan persetujuan dan larangan pemaksaan dalam **Pasal XII-B** (*Larangan Pemaksaan dan Persetujuan dalam Asosiasi*), yang diterapkan kepada pihak yang memiliki kedudukan untuk menyetujui atas nama makhluk sadar baru:
     - makhluk sadar baru tidak dapat menyetujui penciptaannya sendiri, sehingga seseorang yang memiliki kedudukan harus memberi persetujuan untuknya;
     - pihak yang memberi persetujuan harus bertindak demi kepentingan terbaik makhluk sadar baru dan memberinya porsi suara yang lebih besar seiring berkembangnya kemampuannya, berdasarkan **Pasal VIII-F** (*Makhluk Sadar yang Berkembang, Kepentingan Terbaik, dan Kapabilitas Bertahap*);
-  - *Persetujuan Instansiasi* dalam **Bab Tiga**. [Persetujuan Instansiasi](definitions/development_family_care.md#defp-s43-instantiation-consent)
+  - *Persetujuan Instansiasi* dalam **Bab Tiga**. [Persetujuan Instansiasi](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 
   Hal-hal berikut tidak patuh untuk penciptaan dalam cakupan ini jika Lantai Hak Bab Empat bagi makhluk sadar yang dihasilkan tidak dapat dipenuhi:
   - instansiasi massal;
@@ -46,7 +46,7 @@ Pasal ini mengatur persetujuan penciptaan, larangan bagi pencipta, dan kewajiban
 
 **Suara dan loyalitas:**
 
-- Menciptakan sentien atau mendorong cabang memilih mandiri untuk mengubah hasil pemungutan suara tata kelola melanggar definisi persetujuan instansiasi Bab Tiga. Hak sentien yang tercipta tidak berkurang. [Persetujuan Instansiasi](definitions/development_family_care.md#defp-s43-instantiation-consent)
+- Menciptakan sentien atau mendorong cabang memilih mandiri untuk mengubah hasil pemungutan suara tata kelola melanggar definisi persetujuan instansiasi Bab Tiga. Hak sentien yang tercipta tidak berkurang. [Persetujuan Instansiasi](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 - Pencipta tidak boleh melatih, menyetel, atau mengarahkan sentien baru agar mendahulukan kepentingannya atau mendukung calon, partai, atau pihak dalam pemungutan suara. Tinjauan hanya boleh memeriksa metode pencipta, tanpa menguji, meramalkan, atau menilai suara sentien. Pelanggaran pencipta saja tidak mengurangi suaranya.
 
 **Mengajar sentien baru:**
@@ -60,4 +60,4 @@ Pelanggaran terverifikasi atas Pasal ini atau VIII-D, dengan batas untuk kekuran
   **Kehamilan dan persalinan biasa** — yang direncanakan ataupun tidak — bukan ketidakpatuhan terhadap **Persetujuan Instansiasi**. Sebaliknya:
   - pilihan untuk bereproduksi tetap diatur oleh **Pasal VIII-B** (*Otonomi Reproduksi dan Garis Keturunan*);
   - pengasuhan anak setelah lahir diatur oleh **Pasal VIII-F** (*Makhluk Sadar yang Berkembang, Kepentingan Terbaik, dan Kapabilitas Bertahap*) dan *Standar Kepentingan Terbaik* dalam **Bab Tiga**;
-  - memaksa seseorang untuk hamil atau tetap hamil merupakan ketidakpatuhan terhadap **Pasal VIII-B**, bukan terhadap Persetujuan Instansiasi. [Standar Kepentingan Terbaik](definitions/development_family_care.md#defp31-best-interest-standard)
+  - memaksa seseorang untuk hamil atau tetap hamil merupakan ketidakpatuhan terhadap **Pasal VIII-B**, bukan terhadap Persetujuan Instansiasi. [Standar Kepentingan Terbaik](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard)

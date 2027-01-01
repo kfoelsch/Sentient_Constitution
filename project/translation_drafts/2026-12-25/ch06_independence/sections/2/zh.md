@@ -23,8 +23,8 @@
 
 - 序言:
   - [宪法四元](core_00.000_preamble.md#constitutional-tetrad) — 本章承担的各项:
-    - [问责](definitions/apex_accountability_leg.md#accountability): 行为的每一步均由负责的席位承担;
-    - [监督](definitions/apex_oversight_leg.md#oversight): 任何一方不得发起、批准、记录并裁断同一行为.
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability): 行为的每一步均由负责的席位承担;
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight): 任何一方不得发起、批准、记录并裁断同一行为.
   - [两项宪法宗旨](core_00.000_preamble.md#two-constitutional-aims) — 本章服务的两项目标:
     - [繁盛](core_00.000_preamble.md#flourishing): 在伤害有感知者之前发现错误和谎言;
     - [延续](core_00.000_preamble.md#continuity): 职责分离使俘获和缓慢衰败更难发生.

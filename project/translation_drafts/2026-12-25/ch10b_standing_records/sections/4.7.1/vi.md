@@ -9,5 +9,5 @@
 
 ##### 4.7.1 Hồ sơ vụ Diễn đàn
 
-Tệp riêng của diễn đàn về tranh chấp mở là [**hồ sơ vụ diễn đàn**](definitions/forums_and_routing.md#defa25-forum-case-record), định nghĩa tại [Chương Mười lăm §5 Vụ Diễn đàn: Tiếp nhận, Ghế, Hồ sơ và Khiếu nại](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). Nó **không** là Hồ sơ Địa vị.
+Tệp riêng của diễn đàn về tranh chấp mở là [**hồ sơ vụ diễn đàn**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record), định nghĩa tại [Chương Mười lăm §5 Vụ Diễn đàn: Tiếp nhận, Ghế, Hồ sơ và Khiếu nại](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). Nó **không** là Hồ sơ Địa vị.
 

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">İzlenebilirlik</span></strong></summary>
 
 - Kaynak: [Madde XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Benimseme geçişinin yönetişimi, sürekliliği ve temelinin yeniden belirlenmesi*) ve [Madde XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Tanınan hissedebilir varlıklar ve bölge dışı katılım*).
-- Birlikte okuyun: [Benimseme geçişi aşaması](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- Birlikte okuyun: [Benimseme geçişi aşaması](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

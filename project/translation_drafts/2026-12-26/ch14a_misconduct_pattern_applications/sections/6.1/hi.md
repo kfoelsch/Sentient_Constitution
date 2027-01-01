@@ -29,14 +29,14 @@
   - जवाबदेही में बाधा के व्यापक **मानदंडों** के संबंध के लिए [§8](#8-obstruction-of-accountability-criteria-interaction)।
 - साथ पढ़ें:
   - **जवाबदेही और लेखापरीक्षा:**
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability),
-    - [लेखापरीक्षण-योग्यता](definitions/transparency_and_audit.md#defo11-auditability),
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [लेखापरीक्षण-योग्यता](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **प्रोत्साहन और रिपोर्टिंग:**
-    - [प्रोत्साहन संरेखण](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [संरक्षित रिपोर्टिंग पर प्रतिशोध और पहुँच में बाधा](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference),
+    - [प्रोत्साहन संरेखण](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [संरक्षित रिपोर्टिंग पर प्रतिशोध और पहुँच में बाधा](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference),
   - **कब्जा और सत्य:**
-    - [प्रणाली पर कब्जा](definitions/capture_and_resistance.md#defc-s102-system-capture),
-    - [सत्य (संवैधानिक बाध्यता)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint);
+    - [प्रणाली पर कब्जा](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture),
+    - [सत्य (संवैधानिक बाध्यता)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint);
   - **असंरेखित पुरस्कार:**
     - [अध्याय बारह §4.4.2 असंरेखित पुरस्कार](core_12.000_violation_consequences.md#442-misaligned-rewards) (12.000 §4.4.2), जिसके अधीन
     - [अनुच्छेद XXXIII-A](core_04.060_rights_part_g.md#incentive-alignment-adoption-transition-carve-out) (*चरणबद्ध अंगीकरण और अधिकार-न्यूनतम की निरंतरता*) अंगीकरण संक्रमण के दौरान प्रोत्साहन-संरेखण अपवाद।
@@ -46,12 +46,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ (O · M · A · C)</span></strong></summary>
 
-- [जवाबदेही](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [लेखापरीक्षण-योग्यता](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [प्रोत्साहन संरेखण](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [संरक्षित रिपोर्टिंग पर प्रतिशोध और पहुँच में बाधा](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [O](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [M](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
-- [प्रणाली पर कब्जा](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
-- [सत्य (संवैधानिक बाध्यता)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [लेखापरीक्षण-योग्यता](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [प्रोत्साहन संरेखण](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [संरक्षित रिपोर्टिंग पर प्रतिशोध और पहुँच में बाधा](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-retaliation-and-access-interference-c)
+- [प्रणाली पर कब्जा](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
+- [सत्य (संवैधानिक बाध्यता)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

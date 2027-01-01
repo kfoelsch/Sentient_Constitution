@@ -10,5 +10,5 @@
 
 Belanja yang dapat disesuaikan mengikuti indikator kecuali majelis memutuskan lain untuk pos tertentu.
 
-- **Dengan suara terbuka:** majelis memutuskan melalui pemungutan suara terpublikasi yang mencantumkan alasan, biaya, dan tanggal akhir paling lambat penutupan [siklus pendanaan](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle).
+- **Dengan suara terbuka:** majelis memutuskan melalui pemungutan suara terpublikasi yang mencantumkan alasan, biaya, dan tanggal akhir paling lambat penutupan [siklus pendanaan](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle).
 - **Kebutuhan pokok tidak pernah:** tidak ada suara menurut bagian ini yang memindahkan kebutuhan pokok ke kelompok lain.

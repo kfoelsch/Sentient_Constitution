@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">باب سیزدہم §5.4</span></strong></summary>
 
 - سراغ: [آرٹیکل XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*ضبط کے فرائض، فراہمی کے فرائض اور نفاذ کی تیاری*).
-- بالائی ماخذ: [عملی آغاز](definitions/system_certification.md#defc-i18-go-live).
+- بالائی ماخذ: [عملی آغاز](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
 
 </details>
 

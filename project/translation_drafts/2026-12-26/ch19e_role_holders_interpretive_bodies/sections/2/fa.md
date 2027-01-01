@@ -25,9 +25,9 @@
 
 - دیباچه:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): جنبه‌هایی که این فایل در بر دارد:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): صاحبان نقش از مسیر منتشرشده با دادرسی منصفانه برکنار می‌شوند؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): هیچ بلوک انتصاب واحدی نهاد تفسیری را در چرخه‌های پیاپی کنترل نمی‌کند؛
-    - [Participation](definitions/apex_participation_leg.md#participation): هر کس می‌تواند نیازهای نقش و اهلیت خود را ببیند؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): صاحبان نقش از مسیر منتشرشده با دادرسی منصفانه برکنار می‌شوند؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): هیچ بلوک انتصاب واحدی نهاد تفسیری را در چرخه‌های پیاپی کنترل نمی‌کند؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): هر کس می‌تواند نیازهای نقش و اهلیت خود را ببیند؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این فایل به آنها خدمت می‌کند:
     - [Flourishing](core_00.000_preamble.md#flourishing): نقش‌ها بر پایه شایستگی منتشرشده پر می‌شوند نه حامی‌پروری؛
     - [Continuity](core_00.000_preamble.md#continuity): پوشش جانشینی و گردش نهادها را فعال و دور از تسخیر نگه می‌دارد؛

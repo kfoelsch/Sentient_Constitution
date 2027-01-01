@@ -25,7 +25,7 @@ Kebijakan luar negeri memerlukan eksekutif yang bertanggung jawab, mampu berundi
 **Bersumber pada:**
 
 - Pembukaan:
-  - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): [Akuntabilitas](definitions/apex_accountability_leg.md#accountability) dan [Pengawasan](definitions/apex_oversight_leg.md#oversight), karena komitmen eksternal yang mengikat tetap terbuka dan dapat diperiksa;
+  - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability) dan [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight), karena komitmen eksternal yang mengikat tetap terbuka dan dapat diperiksa;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): [Kemakmuran](core_00.000_preamble.md#flourishing) dan [Keberlanjutan](core_00.000_preamble.md#continuity), karena sentien tetap memperoleh perlindungan dan hak bergerak melintasi perbatasan serta pergantian pemerintah;
 - Prinsip Bab Dua:
   - [Pemisahan tugas](core_02.050_governance_incentive_application.md#173-separation-of-duties);

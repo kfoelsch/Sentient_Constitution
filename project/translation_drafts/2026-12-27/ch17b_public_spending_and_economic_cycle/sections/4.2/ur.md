@@ -12,4 +12,4 @@
 
 - **بجٹ میں دکھانا:** ہر بجٹ ہر مد کا گروہ اور ضروری یا مستقل کام کہی گئی ہر مد کی وجہ دکھاتا ہے۔ بے وجہ مد قابل ترمیم ہے۔
 - **اثر سے فیصلہ:** مد کو اس کے نام یا وصول کنندہ سے نہیں بلکہ اس بات سے درجہ بند کیا جاتا ہے کہ تاخیر سے کیا ہوگا۔
-- **جانچ:** [عوامی آڈٹ دفتر 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) ہر [مالی دور](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) میں ایک بار درجہ بندی جانچتا اور غلط گروہ میں ہر مد شائع کرتا ہے۔ مجلس اسے منتقل کرتی ہے یا علانیہ جواب دیتی ہے۔
+- **جانچ:** [عوامی آڈٹ دفتر 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) ہر [مالی دور](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) میں ایک بار درجہ بندی جانچتا اور غلط گروہ میں ہر مد شائع کرتا ہے۔ مجلس اسے منتقل کرتی ہے یا علانیہ جواب دیتی ہے۔

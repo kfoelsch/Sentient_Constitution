@@ -21,9 +21,9 @@ La Clase P tiene dos patrones típicos: una unidad privada y la actividad comuni
       - el uso sigue siendo ordinario y no disruptivo
       - no introduce riesgo, carga ni dependencia externos no triviales
       - no supera materialmente los límites privados
-- **Patrón comunitario ordinario:** un grupo que da, crea, enseña, cuida, acoge o comparte, donde nadie está obligado a aceptar lo que da, no controla el acceso de nadie a algo necesario y su actividad queda bajo toda línea de [Materialidad específica del dominio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (un círculo que hace y regala colchas a refugiados recién llegados)
+- **Patrón comunitario ordinario:** un grupo que da, crea, enseña, cuida, acoge o comparte, donde nadie está obligado a aceptar lo que da, no controla el acceso de nadie a algo necesario y su actividad queda bajo toda línea de [Materialidad específica del dominio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (un círculo que hace y regala colchas a refugiados recién llegados)
 
 El alcance de la contención depende del patrón:
 
 - **Unidad privada:** la contención incluye dimensiones informativas y de conducta para que resultados, datos o efectos no se propaguen indirectamente a sistemas más amplios
-- **Actividad comunitaria ordinaria:** la actividad bajo toda línea de [Materialidad específica del dominio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) no está sujeta a esa prueba de contención
+- **Actividad comunitaria ordinaria:** la actividad bajo toda línea de [Materialidad específica del dominio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) no está sujeta a esa prueba de contención

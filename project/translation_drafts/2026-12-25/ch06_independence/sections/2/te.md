@@ -23,8 +23,8 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad) — ఈ అధ్యాయం కలిగిన భాగాలు:
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): చర్యలో ప్రతి దశకు జవాబుదారీ స్థానం ఉంటుంది;
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): ఒక పక్షం ఒకే చర్యను ప్రారంభించి, ఆమోదించి, నమోదు చేసి, తీర్పు ఇవ్వదు.
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): చర్యలో ప్రతి దశకు జవాబుదారీ స్థానం ఉంటుంది;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): ఒక పక్షం ఒకే చర్యను ప్రారంభించి, ఆమోదించి, నమోదు చేసి, తీర్పు ఇవ్వదు.
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims) — ఈ అధ్యాయం సేవ చేసే రెండు లక్ష్యాలు:
     - [సమున్నతి](core_00.000_preamble.md#flourishing): తప్పులు, అబద్ధాలు చైతన్య జీవులకు హాని కలిగించక ముందే బయటపడతాయి;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): వేరు బాధ్యతలు ఆక్రమణను, నెమ్మది క్షీణతను కష్టతరం చేస్తాయి.

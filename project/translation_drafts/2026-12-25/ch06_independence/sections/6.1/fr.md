@@ -7,7 +7,7 @@
 
 #### 6.1 Ce que la carte doit indiquer
 
-Tout adoptant de classe L ou supérieure qui accomplit des actes matériellement contraignants doit maintenir une [Carte des rôles de la Charte](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) publiée, vérifiable et contestable qui indique :
+Tout adoptant de classe L ou supérieure qui accomplit des actes matériellement contraignants doit maintenir une [Carte des rôles de la Charte](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) publiée, vérifiable et contestable qui indique :
 
 - quel bureau, rôle ou processus héberge chaque siège
 - les actes et la portée auxquels s'applique ce placement ;

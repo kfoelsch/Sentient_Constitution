@@ -25,8 +25,8 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الأوجه التي يحملها هذا الملف:
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): يقرر إضعاف التغيير للحماية خارج الهيئة التي تقترحه أو تخسر بسببه؛
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): ينشر كل قرار بأسبابه ويكون قابلًا للمراجعة؛
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): يقرر إضعاف التغيير للحماية خارج الهيئة التي تقترحه أو تخسر بسببه؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): ينشر كل قرار بأسبابه ويكون قابلًا للمراجعة؛
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): الغايتان:
     - [الازدهار](core_00.000_preamble.md#flourishing): لا تضحى الحمايات التي تعتمد عليها الكائنات الواعية على حساب الفئة الأضعف؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): يبقى الحد الأدنى عبر تغيرات السلطة؛

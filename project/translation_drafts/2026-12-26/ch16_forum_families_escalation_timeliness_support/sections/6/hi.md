@@ -24,4 +24,4 @@
 
 यह खंड स्तर की बाहरी सीमाएँ और खंड 5 का **आपात नियंत्रण के बाद चुनौती बहाली** नियम फिर उपयोग करता है। यह [§5 समय पर समाधान, महत्त्व के स्तर और विलंब-विरोधी अनुशासन](#time-scale-settings) की आपात सेटिंग की 3-दिन संरक्षण सीमा के अतिरिक्त दूसरी अवधि-सारणी नहीं जोड़ता।
 
-समन्वित समझौता कई प्रणालियों या शासन निकायों तक पहुँचे तो [उपखंड 6-A §6 शासन निकायों के प्रभावित होने पर निरंतरता](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised) व्यापक प्रतिक्रिया तथा [अस्थायी निरंतरता प्राधिकार](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) को इन्हीं घड़ियों, निरंतरता भार और समीक्षा न्यूनतम के अंतर्गत नियंत्रित करता है।
+समन्वित समझौता कई प्रणालियों या शासन निकायों तक पहुँचे तो [उपखंड 6-A §6 शासन निकायों के प्रभावित होने पर निरंतरता](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised) व्यापक प्रतिक्रिया तथा [अस्थायी निरंतरता प्राधिकार](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) को इन्हीं घड़ियों, निरंतरता भार और समीक्षा न्यूनतम के अंतर्गत नियंत्रित करता है।

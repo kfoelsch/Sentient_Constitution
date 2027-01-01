@@ -14,7 +14,7 @@
 - முன்னோடி:
   - [Chapter Two §17.9 Private Primary Roles](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [Chapter Two §17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7).
-- உடன் வாசிக்கவும்: [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Primary Role](definitions/governance_architecture.md#defa-s35-primary-role); [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line).
+- உடன் வாசிக்கவும்: [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Primary Role](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role); [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
 </details>
 
 <br>

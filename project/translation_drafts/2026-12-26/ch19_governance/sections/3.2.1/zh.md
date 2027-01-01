@@ -10,7 +10,7 @@
 
 [第3.2.3节 竞争性选拔、反对派保护与和平继任](#323-contested-selection-opposition-protection-and-peaceful-succession)的民主机构最低检查适用于每种授权和设计：
 
-- 这些最低检查适用于[**基础宪法选择**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)（第三章 (基础定义)）及机制范围内任何其他授权行动。
+- 这些最低检查适用于[**基础宪法选择**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)（第三章 (基础定义)）及机制范围内任何其他授权行动。
 - 最低检查**不偏向机制**，不要求单一政体类型，同样适用于代表制、抽选、联邦批准、**条约、协议或宪法宪章**及混合设计。
 - 依**第XII-A条**（*集会、异议与和平抗议*）保护的反对或和平抗议掌权者（[*异议与和平抗议底线*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)），绝不得使任何人失去治理参与权。不得：
     - 减少其治理投票、参选、任职、担任论坛成员或参与罢免的权利；或

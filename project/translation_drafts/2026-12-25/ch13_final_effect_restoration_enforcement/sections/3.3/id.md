@@ -30,7 +30,7 @@ Bagian ini menetapkan apa yang publik atau pribadi serta batas pemberitahuan pub
 
 - **Makhluk dirugikan dan lainnya:** Pemberitahuan tidak mengidentifikasi makhluk yang dirugikan, pelapor terlindungi, atau saksi terlindungi kecuali makhluk itu memilihnya.
   - Pilihan harus berdasarkan informasi dan bebas dari tekanan subjek, forum, atau pihak mana pun, serta dapat ditarik untuk publikasi berikutnya.
-  - Jika makhluk dirugikan tak dapat memutuskan, wakil independennya memutuskan demi kepentingan terbaik menurut [Standar Kepentingan Terbaik](definitions/development_family_care.md#defp31-best-interest-standard).
+  - Jika makhluk dirugikan tak dapat memutuskan, wakil independennya memutuskan demi kepentingan terbaik menurut [Standar Kepentingan Terbaik](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard).
   - Makhluk yang memilih diidentifikasi disebut sebagai makhluk yang dirugikan.
 - **Makhluk berkembang:** Temuan pelanggaran terhadap makhluk berkembang tidak diterbitkan. Pemberitahuan bagi orang dewasa, lembaga, atau sistem yang bertanggung jawab diterbitkan.
 

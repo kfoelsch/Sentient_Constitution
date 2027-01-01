@@ -48,4 +48,4 @@
 - సంస్థ రద్దు లేదా దానిపై పరిణామాల నిర్ణయం ఆ విషయాన్ని విచారించే వేదికకు చెందుతుంది, మరియు
 - అత్యవసర ప్యానెల్ అధికారాలను [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) నిర్దేశిస్తుంది.
 
-**నిధుల చక్రం:** ఈ ఫైలులో చక్రాలుగా లెక్కించే ప్రతి గడియారానికి [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) లోని ఒక సంవత్సరం [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) వర్తిస్తుంది.
+**నిధుల చక్రం:** ఈ ఫైలులో చక్రాలుగా లెక్కించే ప్రతి గడియారానికి [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) లోని ఒక సంవత్సరం [funding cycle](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) వర్తిస్తుంది.

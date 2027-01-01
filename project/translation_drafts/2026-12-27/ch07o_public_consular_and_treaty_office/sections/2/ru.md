@@ -25,7 +25,7 @@
 **Основания:**
 
 - Преамбула:
-  - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): [Подотчетность](definitions/apex_accountability_leg.md#accountability) и [Надзор](definitions/apex_oversight_leg.md#oversight), поскольку обязательные внешние договоренности остаются публичными и проверяемыми;
+  - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability) и [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight), поскольку обязательные внешние договоренности остаются публичными и проверяемыми;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): [Процветание](core_00.000_preamble.md#flourishing) и [Преемственность](core_00.000_preamble.md#continuity), поскольку чувствующие существа сохраняют защиту и права на передвижение через границы и смены правительств;
 - Принципы главы второй:
   - [Разделение обязанностей](core_02.050_governance_incentive_application.md#173-separation-of-duties);

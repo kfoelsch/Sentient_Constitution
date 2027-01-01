@@ -21,10 +21,10 @@
 
 **등록관의 업무.**
 - 역할 지도와 형성 점검 진술을 포함한 시스템 또는 기관 헌장을 받아 버전과 제출일을 기록한다. 공개를 택한 Class P 운영 당사자를 포함해 누구나 제출할 수 있다.
-- [장 5 §5 시스템 헌장과 기관 헌장이 명시해야 하는 내용](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)의 최소 기준에 따라 완전성만 확인한다. 필수 항목이 있고 각 [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)가 해석되며 제출자가 통치 권한자 또는 그 대리인인지 확인한다.
+- [장 5 §5 시스템 헌장과 기관 헌장이 명시해야 하는 내용](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)의 최소 기준에 따라 완전성만 확인한다. 필수 항목이 있고 각 [Charter Pointer](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer)가 해석되며 제출자가 통치 권한자 또는 그 대리인인지 확인한다.
 - 완전한지 또는 무엇이 빠졌는지 적은 날짜 있는 접수증을 준다.
 - 제출물, 버전, 개정, 검토 날짜의 공개 대장을 유지하며 두 종류 등록관은 같은 형식을 쓴다.
-- [장 5 §3.6 시스템 헌장 또는 기관 헌장이 없는 경우](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing)에 따른 요청과 [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)에 따른 내부자의 경계 초과 보고를 받아 판단 없이 **CF-15.415 §4**(*접수 분류 기구*)에 전달한다.
+- [장 5 §3.6 시스템 헌장 또는 기관 헌장이 없는 경우](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing)에 따른 요청과 [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)에 따른 내부자의 경계 초과 보고를 받아 판단 없이 **CF-15.415 §4**(*접수 분류 기구*)에 전달한다.
 
 **등록관이 하지 않는 일.**
 - 설립이나 운영 허가를 부여하거나 보류하지 않는다.

@@ -20,7 +20,7 @@ Dalam kedua pola, masyarakat pulih dari kegagalan tanpa kehilangan fungsi kritis
 **Kelas C — ambang** (setidaknya Kelas C melalui salah satu jalur)
 - **Jalur risiko** (salah satu cukup):
   - **Risiko tahunan:** LEQU tahunan yang berisiko mencapai rentang Kelas C pada [§4.1 Garis Risiko](#41-risk-line)
-  - **Risiko sistemik:** penggunaan tersebar/terkoordinasi menghasilkan [Risiko](definitions/safety_resilience_emergency.md#defc-s65-risk) sistemik menurut sikap [§4 “sistemik” setempat](#cs-local-systemic-classification-language)
+  - **Risiko sistemik:** penggunaan tersebar/terkoordinasi menghasilkan [Risiko](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) sistemik menurut sikap [§4 “sistemik” setempat](#cs-local-systemic-classification-language)
 - **Jalur koordinasi:** sistem **secara material membentuk hasil koordinasi** lintas populasi atau lembaga (wilayah mana pun)
 - **Jalur pengandalan:** populasi, organisasi, atau sistem yang lebih besar bergantung padanya secara **luas, tahan lama, dan sulit diganti**
 - **Jalur dampak luas** (keduanya harus berlaku):
@@ -31,7 +31,7 @@ Cara menerapkan setiap jalur:
 
 - **Jalur risiko:**
   - **Risiko tahunan:** angka itu sendiri menentukan, apa pun yang dibuat atau dilakukan sistem
-  - **Risiko sistemik:** sistem yang penggunaan tersebar atau terkoordinasinya memberi kapasitas [Kegagalan Berantai](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) lintas ranah termasuk **setidaknya Kelas C**, sekalipun kegagalannya tidak dapat dibatasi. Terapkan uji [§5.2 Kelas B](#52-class-b-critical-high-dependency-systemically-significant-systems) sebelum menetapkan Kelas C
+  - **Risiko sistemik:** sistem yang penggunaan tersebar atau terkoordinasinya memberi kapasitas [Kegagalan Berantai](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) lintas ranah termasuk **setidaknya Kelas C**, sekalipun kegagalannya tidak dapat dibatasi. Terapkan uji [§5.2 Kelas B](#52-class-b-critical-high-dependency-systemically-significant-systems) sebelum menetapkan Kelas C
 - **Jalur koordinasi:** sistem mengatur, memediasi, atau membentuk cara pihak lain berkoordinasi, bertukar, atau melihat informasi, melampaui konteks **terbatas dan dapat diganti**. Salah satu berikut diperhitungkan:
   - memengaruhi pengambilan keputusan, visibilitas, atau pola interaksi **dalam skala besar**
   - menciptakan norma koordinasi, harapan, atau ketergantungan bersama **melampaui** konteks lokal terbatas

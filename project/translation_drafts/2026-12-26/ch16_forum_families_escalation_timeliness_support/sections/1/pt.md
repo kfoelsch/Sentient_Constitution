@@ -15,7 +15,7 @@
 **Papel:** posição deste capítulo:
 - Trabalha com o [Capítulo Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), que supervisiona os fóruns, fixa o foro padrão, abre casos e move assuntos entre fóruns. Os dois capítulos são lidos juntos.
 Os prazos de [§5 Resolução oportuna, níveis de materialidade e disciplina contra atrasos](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) são a única tabela de prazos à qual os demais capítulos remetem.
-- A execução de [ordens vinculantes](definitions/accountability_and_redress.md#defa-s14-binding-order) é tratada em [Capítulo Dezoito Execução](core_17.000_enforcement.md#chapter-eighteen-enforcement).
+- A execução de [ordens vinculantes](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) é tratada em [Capítulo Dezoito Execução](core_17.000_enforcement.md#chapter-eighteen-enforcement).
 
 **Alcance do capítulo:** o capítulo abrange:
 

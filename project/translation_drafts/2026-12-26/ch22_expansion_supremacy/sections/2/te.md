@@ -16,8 +16,8 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ అధ్యాయం మోసే స్తంభాలు:
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): రాజ్యాంగం ఇతర చట్టాల వెనుక దాగదు, వాటిని రహస్యంగా అధిగమించదు;
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): ఇతర చట్టాలతో సంబంధాన్ని అందరికీ కనిపించేలా పేర్కొంటుంది;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): రాజ్యాంగం ఇతర చట్టాల వెనుక దాగదు, వాటిని రహస్యంగా అధిగమించదు;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): ఇతర చట్టాలతో సంబంధాన్ని అందరికీ కనిపించేలా పేర్కొంటుంది;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ అధ్యాయం సేవ చేసే రెండు లక్ష్యాలు:
     - [వర్ధిల్లడం](core_00.000_preamble.md#flourishing): రాజ్యాంగం వర్తించే చోటల్లా సంవేదనగల జీవులు తమ రక్షణలను ఉంచుకుంటారు;
     - [నిరంతరత](core_00.000_preamble.md#continuity): రాజ్యాంగం సమగ్రతను కాపాడుకుంటూ పెరగగలదు;

@@ -10,7 +10,7 @@
 
 *En términos sencillos, cada adoptante publica quién conoce de cada apelación. Las cuestiones constitucionales van a los foros Constitucionales y un error constitucional manifiesto de una decisión de foro Constitucional va a un panel separado que solo corrige ese error.*
 
-Esta sección establece quién revisa una decisión de foro. Las [órdenes vinculantes](definitions/accountability_and_redress.md#defa-s14-binding-order) que puede emitir un órgano revisor y los registros de apelación y revisión secundaria constan en **CF-15.420 §4.5** (*Resultados de apelación, remedios y registros de casos de foro revisables*).
+Esta sección establece quién revisa una decisión de foro. Las [órdenes vinculantes](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) que puede emitir un órgano revisor y los registros de apelación y revisión secundaria constan en **CF-15.420 §4.5** (*Resultados de apelación, remedios y registros de casos de foro revisables*).
 
 **Asignación del órgano revisor.** Los documentos de adopción deben publicar qué órgano oye cada apelación, revisión secundaria, revisión de emergencia y revisión por error constitucional manifiesto. La asignación identifica al revisor por familia de foro, tipo de panel, método de nombramiento o selección y salvaguardas de independencia. Salvo norma constitucional más específica:
 

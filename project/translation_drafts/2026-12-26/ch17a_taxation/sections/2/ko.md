@@ -26,9 +26,9 @@
 
 - 전문:
   - [헌법의 네 기둥](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 담당하는 기둥,
-    - [참여](definitions/apex_participation_leg.md#participation): 공동체가 선택한 의회가 공개적으로 세금을 정하고 모든 납세자가 요구를 이해하고 다툴 수 있다.
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 모든 세금과 감세는 제정·기록·비용 산정되며 책임을 져야 한다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 징수를 감사하고 집행을 심사할 수 있으며 결과를 측정해 공개한다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 공동체가 선택한 의회가 공개적으로 세금을 정하고 모든 납세자가 요구를 이해하고 다툴 수 있다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 모든 세금과 감세는 제정·기록·비용 산정되며 책임을 져야 한다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 징수를 감사하고 집행을 심사할 수 있으며 결과를 측정해 공개한다.
   - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 이바지하는 두 목적,
     - [번영](core_00.000_preamble.md#flourishing): 감응 존재의 생존에 필요한 것에는 과세하지 않으며 준수 비용을 낮게 유지한다.
     - [지속성](core_00.000_preamble.md#continuity): 안정적이고 충분하며 널리 분담된 수입이 공공기관을 운영한다.

@@ -21,9 +21,9 @@
   - 명시된 존재가 자신의 기억, 지각, 판단을 의심하거나 신뢰를 잃게 하려는 부정직한 진술.
   - 명시된 존재, 기구, 장소에 대한 위협이나 물리력 행사 요구.
   - 사기, 보관 또는 검증 기록 위조, 정보 영역 범람을 위해 고의로 퍼뜨린 명시된 허위 주장.
-- **판단:** [괴롭힘과 따돌림](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), [잔혹성](definitions/harm_and_proportionality.md#defa13-cruelty), [강압과 조작](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)(가스라이팅 포함), [심리적 피해](definitions/harm_and_proportionality.md#defa17-psychological-harm) 또는 제3장의 관련 정의에 따라 존재 자신의 표현이 피해 수단이었던 검증된 위반 판단. 단지 불쾌하거나 충격적이거나 비판적이거나 인기 없거나 [거친 내용](definitions/agency_consent_expression.md#defp43-hard-content)인 표현은 판단이 아니다.
+- **판단:** [괴롭힘과 따돌림](definitions/subcore_03.accountability_harm_and_proportionality.md#defa14-harassment-and-bullying), [잔혹성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty), [강압과 조작](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation)(가스라이팅 포함), [심리적 피해](definitions/subcore_03.accountability_harm_and_proportionality.md#defa17-psychological-harm) 또는 제3장의 관련 정의에 따라 존재 자신의 표현이 피해 수단이었던 검증된 위반 판단. 단지 불쾌하거나 충격적이거나 비판적이거나 인기 없거나 [거친 내용](definitions/subcore_03.participation_agency_consent_expression.md#defp43-hard-content)인 표현은 판단이 아니다.
 - **형태 선택:**
-  - 발언 내용에 따른 제한이므로 **제XI-B조** (*일반 표현*)의 [최고 수준 심사](definitions/materiality_and_scrutiny.md#highest-scrutiny)을 통과해야 한다. 검증된 위반 판단은 해당 검토의 증거다.
+  - 발언 내용에 따른 제한이므로 **제XI-B조** (*일반 표현*)의 [최고 수준 심사](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny)을 통과해야 한다. 검증된 위반 판단은 해당 검토의 증거다.
   - 행위가 허용하는 한 좁게 설정한다. 타인에게 할 수 있는 말을 제한하기 전에 피해 존재와의 접촉을 금지한다.
   - 영향력 경로 제한 또는 도달 범위나 규모 제한([§4.4.6 영향력 경로 제한](#446-influence-pathway-locks), [§4.4.7 역량 제한](#447-capacity-locks))으로 위험을 차단할 수 있으면 이를 사용한다([§4.2 비례성과 조정](#42-proportionality-and-calibration)).
 

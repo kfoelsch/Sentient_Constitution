@@ -49,9 +49,9 @@ Jangan menghitung bahaya itu sebagai kerugian yang sudah terjadi (kerugian LEQU)
 
 - **Yang diukur:** bahaya bagi orang lain yang diciptakan perilaku terverifikasi atau gagal dikendalikan saat ada kewajiban. Percobaan kekerasan tanpa kerugian diukur sama.
 - **Besaran:** kemungkinan kerugian dikali jumlah yang akan terdampak dikali LEQU yang masing-masing hilangkan. Nilai menurut yang diketahui atau seharusnya diketahui saat itu, dengan ketidakpastiannya dinyatakan.
-- **Hasil tak terpulihkan atau katastrofik:** bila perilaku dilakukan dengan sadar atau sembrono, dan hasil realistis, melampaui sekadar yang dapat dibayangkan, adalah [Kerugian Tak Terpulihkan](definitions/harm_and_proportionality.md#defa16-irreversible-harm) atau kerugian katastrofik, LEQU berisiko tidak kurang dari LEQU yang hilang pada hasil terburuk itu. Kelalaian biasa diukur hanya dengan kerugian harapan.
+- **Hasil tak terpulihkan atau katastrofik:** bila perilaku dilakukan dengan sadar atau sembrono, dan hasil realistis, melampaui sekadar yang dapat dibayangkan, adalah [Kerugian Tak Terpulihkan](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) atau kerugian katastrofik, LEQU berisiko tidak kurang dari LEQU yang hilang pada hasil terburuk itu. Kelalaian biasa diukur hanya dengan kerugian harapan.
 - **Untuk proses:** **LEQU berisiko tahunan** suatu proses adalah hasil perkalian yang sama untuk setiap cara proses dapat gagal atau merugikan, dihitung per tahun dan dijumlahkan.
-  - **Hasil terburuk:** bila hasil realistis proses adalah [Kerugian Tak Terpulihkan](definitions/harm_and_proportionality.md#defa16-irreversible-harm) atau kerugian katastrofik, nilainya tidak kurang dari LEQU yang hilang pada hasil terburuk itu.
+  - **Hasil terburuk:** bila hasil realistis proses adalah [Kerugian Tak Terpulihkan](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) atau kerugian katastrofik, nilainya tidak kurang dari LEQU yang hilang pada hasil terburuk itu.
   - **Penerapan:** [Subkor 2-A §3 Mengukur Risiko Proses](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) menerapkannya dan menyatakan dua pengecualiannya, jalur kausal eksistensial bersama dan tekanan lingkungan.
 
 **Cara penghitungan:**

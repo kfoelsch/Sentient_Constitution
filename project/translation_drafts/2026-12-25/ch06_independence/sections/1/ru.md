@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Трассировка</span></strong></summary>
 
-- Предыстория: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [Надзор](definitions/apex_oversight_leg.md#oversight-constitutional); [Подотчетность](definitions/apex_accountability_leg.md#accountability).
+- Предыстория: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional); [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability).
 - Последствия: [§3](#3-four-seat-constitutional-requirement) – [§10](#10-relationship-to-later-processes).
 - Читайте вместе:
   - [S3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification);
@@ -21,17 +21,17 @@
 
 <br>
 
-*Проще говоря: прежде чем можно доверять конституционному процессу — или решению на уровне заинтересованных сторон внутри уже уполномоченной системы, учреждения либо ограниченной области принятия решений, — функции внутри него должны быть разделены. Этот минимум применяется и к [слою конституционного договора](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer), и к [участию заинтересованных сторон в системе](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight). Сентент, должностное лицо, система ИИ, орган заинтересованных сторон или представитель, добивающийся определенного результата, не может одновременно проводить якобы независимую проверку, контролировать официальную запись этой проверки или разрешать оспаривание ее результатов.*
+*Проще говоря: прежде чем можно доверять конституционному процессу — или решению на уровне заинтересованных сторон внутри уже уполномоченной системы, учреждения либо ограниченной области принятия решений, — функции внутри него должны быть разделены. Этот минимум применяется и к [слою конституционного договора](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer), и к [участию заинтересованных сторон в системе](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight). Сентент, должностное лицо, система ИИ, орган заинтересованных сторон или представитель, добивающийся определенного результата, не может одновременно проводить якобы независимую проверку, контролировать официальную запись этой проверки или разрешать оспаривание ее результатов.*
 
 **Цель:** Глава Шесть разделяет работу в рамках материально обязательного акта между четырьмя местами, запрос или действие, проверка, ведение официальной записи и рассмотрение оспаривания.
 
 **Роль:**
 
-- Она применяется к уровню конституционного договора и [участию заинтересованных сторон в системе](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight). [слою конституционного договора](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [участию заинтересованных сторон в системе](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
+- Она применяется к уровню конституционного договора и [участию заинтересованных сторон в системе](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight). [слою конституционного договора](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [участию заинтересованных сторон в системе](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
 - [Глава Три](core_03.000_definitions_home.md#chapter-three-foundational-definitions) определяет используемые термины, включая материально обязательный акт.
 - Каждый последующий конституционный процесс должен объяснять, как он распределяет и использует четыре места. Последующая глава может усилить требования к разделению, отводу, хранению, составу коллегии или пересмотру и не может сузить эту главу согласно §10.
 
-**Сфера главы:** Эта глава применяется к каждому материально обязательному акту, определенному в главе Три, включая [действиям, имеющим обязательную силу](definitions/governance_architecture.md#defa-s33-materially-binding-act)
+**Сфера главы:** Эта глава применяется к каждому материально обязательному акту, определенному в главе Три, включая [действиям, имеющим обязательную силу](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)
 
 - решение;
 - разрешение или сертификацию;
@@ -57,4 +57,4 @@
 
 Общие требования независимости для органа, названного Независимым органом, находятся в [Глава Семь](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
 
-**Вне сферы:** Эта глава не применяется к действующей стороне класса P. Ее действия остаются в частной единице, у одного чувствующего существа, в домохозяйстве или ограниченном частном круге, выбранном всеми участниками. Сторона, чьим действиям другие обязаны следовать или могут полагаться на них как на решенные, относится как минимум к классу L по CS-8.305 и Subcore 8-A. Одному существу с компьютером не нужен второй держатель места. Требование действует со дня материально обязательного акта. [частная единица](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit)
+**Вне сферы:** Эта глава не применяется к действующей стороне класса P. Ее действия остаются в частной единице, у одного чувствующего существа, в домохозяйстве или ограниченном частном круге, выбранном всеми участниками. Сторона, чьим действиям другие обязаны следовать или могут полагаться на них как на решенные, относится как минимум к классу L по CS-8.305 и Subcore 8-A. Одному существу с компьютером не нужен второй держатель места. Требование действует со дня материально обязательного акта. [частная единица](definitions/subcore_03.oversight_materiality_and_scrutiny.md#domain-specific-materiality-private-unit)

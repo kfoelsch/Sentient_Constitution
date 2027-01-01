@@ -10,8 +10,8 @@
 
 Setiap indikator mengukur secara berkelanjutan jarak ekonomi dari keadaan normalnya.
 
-- **Nasional:** [Indikator Ekonomi Nasional](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) mencakup seluruh pihak pengadopsi, baik menyebut dirinya bangsa maupun tidak.
-- **Regional:** [Indikator Ekonomi Regional](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) mencakup satu wilayah dibandingkan dengan keadaan normalnya sendiri. Setiap pengadopsi yang memiliki wilayah menyimpan satu untuk tiap wilayah.
+- **Nasional:** [Indikator Ekonomi Nasional](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) mencakup seluruh pihak pengadopsi, baik menyebut dirinya bangsa maupun tidak.
+- **Regional:** [Indikator Ekonomi Regional](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) mencakup satu wilayah dibandingkan dengan keadaan normalnya sendiri. Setiap pengadopsi yang memiliki wilayah menyimpan satu untuk tiap wilayah.
 
 Tiga tanda yang sama memberi skala pada setiap indikator.
 

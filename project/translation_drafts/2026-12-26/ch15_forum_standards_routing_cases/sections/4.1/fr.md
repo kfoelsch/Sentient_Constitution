@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 Au sein d’un système, d’une institution ou d’un domaine décisionnel déjà autorisé, un litige ordinaire suit deux étapes :
 
-- Il suit d’abord la voie publiée de [Participation des parties prenantes au système](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) pour les contestations et la procédure régulière.
+- Il suit d’abord la voie publiée de [Participation des parties prenantes au système](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) pour les contestations et la procédure régulière.
 - Ce chapitre oriente l’affaire vers le forum correspondant à son enjeu principal, selon la **section 4**, lorsque cette voie :
   - laisse le résultat contesté ;
   - n’existe pas ;

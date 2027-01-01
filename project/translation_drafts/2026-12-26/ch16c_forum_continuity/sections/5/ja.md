@@ -14,7 +14,7 @@
 
 - 緊急事件の受付、
 - 緊急暫定救済の権限、
-- 権利最低基準、[証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)および安全上重大な事件を特定できる振分け、
-- [証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)に基づく記録保全と保管の連鎖、
+- 権利最低基準、[証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)および安全上重大な事件を特定できる振分け、
+- [証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)に基づく記録保全と保管の連鎖、
  - 緊急命令への異議申立ての経路、
 - 可能になった際に通常の場の審査を復元する経路。

@@ -11,7 +11,7 @@
 
 场所处理四类记录，任何一类均不自行改变任何人的常设地位。
 
-- [**场所案件记录**](definitions/forums_and_routing.md#defa25-forum-case-record)是场所对所审争议的卷宗。该案件记录追踪
+- [**场所案件记录**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)是场所对所审争议的卷宗。该案件记录追踪
   - 请求；
   - 证据；
   - 分流选择；
@@ -19,7 +19,7 @@
   - 待裁决问题；以及
   - 该案最终认定。
 - **系统或机构认证记录**说明认证结果及依赖限度，依[子核心8-F §3 系统认证记录](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record)与[子核心9-F §3 机构认证记录](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record)保存。
-- **常设记录**为[子核心10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened)所要求的第十章**贡献常设记录**或**违规常设记录**（见[地位记录](definitions/standing.md#defa312-standing-record)）。
+- **常设记录**为[子核心10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened)所要求的第十章**贡献常设记录**或**违规常设记录**（见[地位记录](definitions/subcore_03.accountability_standing.md#defa312-standing-record)）。
 - **采纳过渡记录**是采纳方公开持续维护的过渡记录，包含关口、权利底线账簿和临时权限。采纳方依[第XXXIII-A条](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（*分阶段采纳与权利底线连续性*）保存。场所仅依**第5.6节**在质疑时审查，无须保存该记录。
 
 两项规则区分记录类型。

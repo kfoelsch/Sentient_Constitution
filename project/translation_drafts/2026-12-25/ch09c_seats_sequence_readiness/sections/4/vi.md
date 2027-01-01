@@ -41,7 +41,7 @@ Trình tự giám sát tại [Tiểu lõi 8-D §3.2 Trình tự giám sát](subc
     - **Diễn đàn hiến pháp:** giữ thẩm quyền đối với các câu hỏi về ý nghĩa, hiệu lực và khắc phục cơ cấu.
 - **Hệ thống được chuyển giao để xử lý, không được quyết định tại đây:**
   - **Chuyển đi đâu:** câu hỏi về thành phần thuộc về một Hệ thống được chuyển đến đợt chứng nhận riêng của Hệ thống đó, không phải đợt của Tổ chức.
-  - **Diễn đàn chủ trì có thể làm gì:** diễn đàn có thể chuyển câu hỏi, gửi xin phán quyết hoặc [đóng băng](definitions/accountability_and_redress.md#defa-s112-freeze) theo quy định tại [Tiểu lõi 8-D §3.2 Trình tự giám sát](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence).
+  - **Diễn đàn chủ trì có thể làm gì:** diễn đàn có thể chuyển câu hỏi, gửi xin phán quyết hoặc [đóng băng](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) theo quy định tại [Tiểu lõi 8-D §3.2 Trình tự giám sát](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence).
     - **Chuyển:** giao câu hỏi cho họ diễn đàn có thẩm quyền.
     - **Gửi xin phán quyết:** gửi câu hỏi cho diễn đàn khác để xin phán quyết và chờ câu trả lời. Vấn đề vẫn thuộc diễn đàn chủ trì.
     - **Tạm đình chỉ:** tạm dừng vấn đề.

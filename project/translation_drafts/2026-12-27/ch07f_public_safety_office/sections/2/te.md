@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">సంబంధాలు</span></strong></summary>
 
 - పైస్థాయి: [రెండవ అధ్యాయం §4.1 ప్రమాదాన్ని పరిశీలించడం](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- దీనితో చదవాలి: [ఏకముఖ గణాంకాల నియమం](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- దీనితో చదవాలి: [ఏకముఖ గణాంకాల నియమం](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

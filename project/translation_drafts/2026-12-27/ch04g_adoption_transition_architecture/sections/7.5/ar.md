@@ -10,5 +10,5 @@
 
 إذا تعذر جعل نظام أو ملكية موروثة ممتثلاً على نحو جوهري، أو رفض المسؤول التعاون:
 
-- **المعالجة:** تحيله الجهة إلى [معالجة الأصول](definitions/reopening_and_review.md#defc-i4-asset-remediation) وفق [المادة XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*الملكية والأنظمة غير الممتثلة وحوافز التسليم الطوعي*)؛ و
+- **المعالجة:** تحيله الجهة إلى [معالجة الأصول](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) وفق [المادة XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*الملكية والأنظمة غير الممتثلة وحوافز التسليم الطوعي*)؛ و
 - **سوء الاستخدام:** يظل سوء الاستخدام الدائم المناقض للدستور محكوماً بـ [المادة XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*الاستخدام المناقض للدستور للملكية والموارد*).

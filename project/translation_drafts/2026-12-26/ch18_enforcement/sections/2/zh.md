@@ -16,8 +16,8 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)中本章承担的部分：
-    - [问责](definitions/apex_accountability_leg.md#accountability)：只有所要求的行动或克制实际发生，才算命令已执行；
-    - [及时性](definitions/apex_timeliness_leg.md#timeliness)：所命令的救济不得无限期拖延；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：只有所要求的行动或克制实际发生，才算命令已执行；
+    - [及时性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：所命令的救济不得无限期拖延；
   - [宪法两大目标](core_00.000_preamble.md#two-constitutional-aims)均由本章服务：
     - [福祉繁荣](core_00.000_preamble.md#flourishing)：有感者获得应得的救济；
     - [延续性](core_00.000_preamble.md#continuity)：伤害不再获利，从而保护共同系统；

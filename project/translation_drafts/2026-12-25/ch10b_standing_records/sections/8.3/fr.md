@@ -12,8 +12,8 @@
 Une contestation suit ces règles dès son arrivée :
 
 - **Statut et acheminement :**
-  - [*En contestation*](definitions/accountability_and_redress.md#defa-s124-under-challenge) est un statut, pas une suspension. Le Registre reste inspectable, ses versions antérieures demeurent et l’usage de la version contestée pour un effet du sous-noyau 10-F ne cesse que sur ordre du siège de contestation ou d’un forum.
-  - **Consigner, marquer, notifier, acheminer :** [Contestabilité](definitions/accountability_and_redress.md#defa-s17-contestability) ne commence pas au forum. Lorsqu’une partie touchée conteste un Registre, une version ou un effet allégué auprès du gardien, de l’autorité d’ouverture ou de tout bureau de l’institution, le gardien dès réception :
+  - [*En contestation*](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s124-under-challenge) est un statut, pas une suspension. Le Registre reste inspectable, ses versions antérieures demeurent et l’usage de la version contestée pour un effet du sous-noyau 10-F ne cesse que sur ordre du siège de contestation ou d’un forum.
+  - **Consigner, marquer, notifier, acheminer :** [Contestabilité](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) ne commence pas au forum. Lorsqu’une partie touchée conteste un Registre, une version ou un effet allégué auprès du gardien, de l’autorité d’ouverture ou de tout bureau de l’institution, le gardien dès réception :
     - **Consigner :** consigne la contestation selon *Inscription attribuée* ;
     - **Statut :** fixe le statut de révision selon la **section 6.1** à *en contestation* ;
     - **Notifier :** avise le sujet et tout demandeur ; et

@@ -6,7 +6,7 @@
 집행은 문서상의 규칙만이 아니라 실제 점검에 달려 있습니다.
 
 - **시스템이 제대로 작동하는지 확인하기**
-  - **시스템은 가동 전에 검증됩니다:** [시스템 정렬 인증](definitions/system_certification.md#defc-s81-system-alignment-certification)과 [서브코어 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)는 중대한 물질적 영향을 미치는 시스템이 대규모로 의존되기 전에 실제로 규칙을 충족하는지 확인합니다.
+  - **시스템은 가동 전에 검증됩니다:** [시스템 정렬 인증](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)과 [서브코어 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)는 중대한 물질적 영향을 미치는 시스템이 대규모로 의존되기 전에 실제로 규칙을 충족하는지 확인합니다.
   - **신뢰할 수 없는 시스템에 이의를 제기하고 감사할 수 있습니다:** **제XVII조**(*신뢰할 수 있고 믿을 만한 시스템에 대한 권리*)는 sentient가 자신에게 영향을 미치는 시스템에 이의를 제기하고 감사할 권리를 부여합니다.
 - **결정에 이의를 제기하고 접근을 계속 보장하기**
   - **sentient는 인증 결정에 이의를 제기할 수 있습니다:** 제8장부터 제10장까지는 시스템 인증 기록에 이의를 제기하고, 이해관계자 및 접근성 검토를 요구하고, 감독 순서를 유지하며, 타당하지 않은 정렬 결정에 이의를 제기하는 절차도 제공합니다.

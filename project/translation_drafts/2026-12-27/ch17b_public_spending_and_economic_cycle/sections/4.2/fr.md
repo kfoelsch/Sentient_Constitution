@@ -12,4 +12,4 @@ Les groupes sont attribués au grand jour
 
 - **Dans le budget :** chaque budget indique le groupe de chaque ligne et justifie chaque ligne qualifiée d’essentielle ou de travail stable. Sans justification, une ligne est ajustable.
 - **Selon les effets :** une ligne est classée selon ce qui arriverait si elle attendait, jamais selon son nom ou son bénéficiaire.
-- **Vérification :** [le Bureau public de l’audit 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) vérifie le classement une fois par [cycle de financement](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) et publie chaque ligne mal classée. L’assemblée la déplace ou répond publiquement.
+- **Vérification :** [le Bureau public de l’audit 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) vérifie le classement une fois par [cycle de financement](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) et publie chaque ligne mal classée. L’assemblée la déplace ou répond publiquement.

@@ -29,9 +29,9 @@
 
 Hiến chương Hệ thống hoặc Thể chế điều hành chỉ đến các quy tắc của [§4 Yêu cầu Giải quyết Quyết định cho Lựa chọn Ràng buộc của các Bên Liên quan](#4-decision-resolution-requirements-for-binding-stakeholder-choice) mà không lặp lại chúng:
 
-- **Điều được nêu:** [Hiến chương Hệ thống](definitions/systems_institutions_charters.md#defc-s911-system-charter) hoặc [Hiến chương Thể chế](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) điều hành nêu phạm vi vận hành.
+- **Điều được nêu:** [Hiến chương Hệ thống](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) hoặc [Hiến chương Thể chế](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) điều hành nêu phạm vi vận hành.
 - **Điều được chỉ tới:** khi phạm vi tiếp nhận Def.P2 áp dụng, hiến chương phải **chỉ tới** các quy tắc quy trình đã công bố đáp ứng [§4 Yêu cầu Giải quyết Quyết định cho Lựa chọn Ràng buộc của các Bên Liên quan](#4-decision-resolution-requirements-for-binding-stakeholder-choice) ([Chương Năm §5 Những Điều Hiến chương Hệ thống và Thể chế Phải Nêu](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state), mục 8).
 - **Điều ở lại đây:** Hiến chương Hệ thống hoặc Thể chế không chứa trình tự quyết định, mô hình trọng số hay hồ sơ xung đột quyền; chúng nằm trong tệp này và các định nghĩa Chương Ba được nêu.
-- **Trường con trỏ:** [Con trỏ Hiến chương](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) được yêu cầu tại trường 9 của [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*Nội dung, Rà soát và Mẫu Thành lập Hiến chương Hệ thống và Thể chế*).
+- **Trường con trỏ:** [Con trỏ Hiến chương](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) được yêu cầu tại trường 9 của [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*Nội dung, Rà soát và Mẫu Thành lập Hiến chương Hệ thống và Thể chế*).
 
 <a id="6-related-rules-elsewhere"></a>

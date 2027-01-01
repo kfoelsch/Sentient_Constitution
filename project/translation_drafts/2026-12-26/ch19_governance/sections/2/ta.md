@@ -16,10 +16,10 @@
 
 - முன்னுரை:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): இவ்வத்தியாயம் தாங்கும் கூறுகள்:
-    - [Participation](definitions/apex_participation_leg.md#participation): யார் எவ்வாறு ஆள வேண்டும் என்பதில் ஆளப்படுவோருக்குக் கருத்துரிமை உண்டு;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ஆளும் அதிகாரத்தைப் பெற்று பேணி அதற்குப் பதிலளிக்க வேண்டும்;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): நியாயத்தன்மை மீளாய்வுக்குத் திறந்தது, வெறும் கூற்று போதாது;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): அதிகாரம் உரிய நேரத்தில் முடியும் அல்லது புதுப்பிக்கப்படும், என்றும் நீடிக்காது;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): யார் எவ்வாறு ஆள வேண்டும் என்பதில் ஆளப்படுவோருக்குக் கருத்துரிமை உண்டு;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ஆளும் அதிகாரத்தைப் பெற்று பேணி அதற்குப் பதிலளிக்க வேண்டும்;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): நியாயத்தன்மை மீளாய்வுக்குத் திறந்தது, வெறும் கூற்று போதாது;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): அதிகாரம் உரிய நேரத்தில் முடியும் அல்லது புதுப்பிக்கப்படும், என்றும் நீடிக்காது;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): இவ்வத்தியாயத்தின் இரு நோக்கங்கள்:
     - [Flourishing](core_00.000_preamble.md#flourishing): ஆளும் அதிகாரம் உணர்வுள்ளோருக்காகப் பயன்படும், அவர்களை அடக்குவதற்கல்ல;
     - [Continuity](core_00.000_preamble.md#continuity): நியாயமான ஆட்சி பொதுவான அமைப்புகளை தலைமுறைகளுக்கிடையே நிலையாக வைத்திருக்கும்;

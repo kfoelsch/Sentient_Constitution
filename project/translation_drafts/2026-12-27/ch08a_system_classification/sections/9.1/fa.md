@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 اعتراض به کجا می‌رود
 
-یافته رده‌بندی مبتنی بر [اهمیت خاص حوزه](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) از مسیر موجود آن به چالش کشیده می‌شود و هیچ دفتر، مرجع یا هزینه‌ای افزوده نمی‌شود:
+یافته رده‌بندی مبتنی بر [اهمیت خاص حوزه](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) از مسیر موجود آن به چالش کشیده می‌شود و هیچ دفتر، مرجع یا هزینه‌ای افزوده نمی‌شود:
 
 - **برای سامانه:** [CS-8.305 §7.4 اعتراض به سابقه رده‌بندی سامانه](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record)؛
 - **برای نهاد:**

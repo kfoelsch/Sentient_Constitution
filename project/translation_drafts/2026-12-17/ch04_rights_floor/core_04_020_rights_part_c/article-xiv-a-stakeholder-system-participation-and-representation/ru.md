@@ -16,7 +16,7 @@
 - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)
 - [material stake](core_00.000_preamble.md#material-stake)
-- [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)
+- [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record)
 - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 - Уровень: **Stakeholder System Participation (SSP)**. Отличается от санкционирования на уровне **Constitutional Contract Layer (CCL)**.
 
@@ -25,10 +25,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Определения · Оценка · Соблюдение</span></strong></summary>
 
-- [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
-- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Stakeholder](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-c)
+- [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Procedural Fairness](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Contestability](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -44,14 +44,14 @@
   - практической возможностью для затронутых заинтересованных сторон оспорить решение в соответствии с принятыми гарантиями реализации судебных процедур.
 - **Представительство и процессуальный статус при решениях с высоким воздействием:** для решений с существенно высоким воздействием система управления должна:
   - документировать распределение по классам заинтересованных сторон;
-  - поддерживать пути представительства для каждого существенно затронутого класса. Если решение существенно затрагивает [развивающиеся чувствующие существа](definitions/development_family_care.md#defp32-developing-sentient) или связывает будущие поколения согласно принципу [Межпоколенческая ответственность](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), Обычный путь для них — молодежное место в органе, принимающем решение или дающем рекомендации. Иной путь допустим лишь при наличии в записи решения доказательства равного голоса. ([Молодежное место](definitions/development_family_care.md#defp34-youth-seat)).
+  - поддерживать пути представительства для каждого существенно затронутого класса. Если решение существенно затрагивает [развивающиеся чувствующие существа](definitions/subcore_03.participation_development_family_care.md#defp32-developing-sentient) или связывает будущие поколения согласно принципу [Межпоколенческая ответственность](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s45-intergenerational-responsibility), Обычный путь для них — молодежное место в органе, принимающем решение или дающем рекомендации. Иной путь допустим лишь при наличии в записи решения доказательства равного голоса. ([Молодежное место](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat)).
   - сохранять процессуальный статус групп, затронутых зависимостью, и групп высокого риска, даже если у них нет обычной рыночной или институциональной власти.
 - **Проверка легитимности до обязательного принятия:** решение с существенно высоким воздействием не является обязательным, пока до его принятия не завершены и не зафиксированы проверки легитимности. В записи проверок должны быть:
   - достаточность участия;
   - охват затронутых классов;
   - фиксация несогласия;
   - объяснение оценки материально значимых альтернатив, которые не были выбраны.
-- **Запись акта:** если такое решение является [материально обязательным актом](definitions/governance_architecture.md#defa-s33-materially-binding-act), его [Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) должно содержать или включать ссылку на:
+- **Запись акта:** если такое решение является [материально обязательным актом](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act), его [Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) должно содержать или включать ссылку на:
   - распределение заинтересованных сторон по классам и использованные пути представительства;
   - запись участия, проверки легитимности и данное объяснение;
   - путь оспаривания и его статус.

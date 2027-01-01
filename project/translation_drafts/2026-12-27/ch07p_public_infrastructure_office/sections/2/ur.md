@@ -25,7 +25,7 @@
 **بنیاد:**
 
 - تمہید:
-  - [آئینی چارگانہ](core_00.000_preamble.md#constitutional-tetrad): [جوابدہی](definitions/apex_accountability_leg.md#accountability) and [نگرانی](definitions/apex_oversight_leg.md#oversight), کیونکہ اثاثوں کی حالت، لاگت اور ذخیرے سے نکاسی شائع اور جانچی جاتی ہے;
+  - [آئینی چارگانہ](core_00.000_preamble.md#constitutional-tetrad): [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability) and [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight), کیونکہ اثاثوں کی حالت، لاگت اور ذخیرے سے نکاسی شائع اور جانچی جاتی ہے;
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): [تسلسل](core_00.000_preamble.md#continuity) and [خوش حالی](core_00.000_preamble.md#flourishing), کیونکہ مشترکہ ڈھانچے کی دیکھ بھال ہوتی ہے اور مندی پائیدار پیداواری صلاحیت بناتی ہے;
 - باب دوم:
   - [باب دوم §9.1 پیداواری صلاحیت](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

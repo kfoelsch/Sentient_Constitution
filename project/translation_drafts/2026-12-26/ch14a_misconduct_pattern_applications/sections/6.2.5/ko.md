@@ -12,7 +12,7 @@
 [§6.2 집행 거부, 억압 또는 불기소 행위](#62-enforcement-refusal-suppression-or-non-prosecution-conduct)에 따른 기소 또는 집행 거부의 다투어지는 결정은 다음 중 어느 것도 헌법상 차단할 수 없다.
 - **조사와 증거:**
   - 독립 조사;
-  - [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - 보호되는 신고;
 - **감사와 당사자 적격:**
   - 감사;

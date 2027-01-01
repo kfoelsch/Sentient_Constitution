@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): जिम्मेदार निकाय के असमर्थ होने पर भी कार्य चलता है;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): मूल संस्था खर्च देती है और हस्तांतरण का उत्तर देती है;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): कोई पक्ष प्राप्तकर्ता नहीं चुनता और वह निर्देश नहीं लेता;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): जिम्मेदार निकाय के असमर्थ होने पर भी कार्य चलता है;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): मूल संस्था खर्च देती है और हस्तांतरण का उत्तर देती है;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): कोई पक्ष प्राप्तकर्ता नहीं चुनता और वह निर्देश नहीं लेता;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), क्योंकि जिम्मेदार निकाय विफल होने पर भी सार्वजनिक कार्य चलते हैं;
 - अध्याय दो के सिद्धांत:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);

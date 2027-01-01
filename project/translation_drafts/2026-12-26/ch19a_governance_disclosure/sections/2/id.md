@@ -25,9 +25,9 @@ Kekuasaan pemerintahan sah hanya selama pihak yang terdampak dapat melihat bagai
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dimuat berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): insiden, konflik, dan sanksi dilaporkan terhadap lembaga pemiliknya;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): hasil penjaminan luar dan tindakan pengawasan diterbitkan, tidak disimpan internal;
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): makhluk berperasaan dapat membaca tindakan lembaga sebelum mengandalkannya atau menggugatnya;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): insiden, konflik, dan sanksi dilaporkan terhadap lembaga pemiliknya;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): hasil penjaminan luar dan tindakan pengawasan diterbitkan, tidak disimpan internal;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): makhluk berperasaan dapat membaca tindakan lembaga sebelum mengandalkannya atau menggugatnya;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Kemakmuran](core_00.000_preamble.md#flourishing): makhluk berperasaan dapat melihat apakah lembaga melayani mereka;
     - [Kesinambungan](core_00.000_preamble.md#continuity): laporan dari waktu ke waktu menunjukkan apakah masalah diperbaiki atau dibiarkan tumbuh;

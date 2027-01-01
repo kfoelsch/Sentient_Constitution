@@ -14,6 +14,6 @@ Tam koşullar [Alt Çekirdek 12-A — §3.2 Paydaş Katılımı Statü Kısıtla
 
 - **Tetikleyici:** öznenin paydaş katılım yolunu bozduğu, ele geçirdiği, zorladığı, manipüle ettiği veya maddi kötüye kullandığına ilişkin doğrulanmış tespit.
 - **Kapattıkları:** etkilenen sistem, kurum veya sınırlı karar alanında pay ağırlıklı oylar, bağlayıcı seçim, temsil yetkisi ve benzer yollar.
-- **Açık bıraktıkları:** [Paydaş](definitions/collective_choice_and_association.md#defp-s61-stakeholder) statüsü, yönetişim oylaması ve Temel Anayasal Seçim yolu, Haklar Tabanı asgarileri, yaşam için kritik erişim ve gerekli denetim, itiraz ve giderim yolları.
+- **Açık bıraktıkları:** [Paydaş](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) statüsü, yönetişim oylaması ve Temel Anayasal Seçim yolu, Haklar Tabanı asgarileri, yaşam için kritik erişim ve gerekli denetim, itiraz ve giderim yolları.
 - **Nasıl kaldırılır:** yalnız ele geçirilen yol dışında yapılan bağımsız yeniden kazanım tespiti tekrar riskini maddi ölçüde azalmış bulursa. Önceki katkı, itibar, pay büyüklüğü, vazgeçilmezlik veya özür tek başına kaldıramaz.
 - **Yerine geçmeme:** yönetişim oylaması kısıtlamasının yerine geçmez ve o da bunun yerine geçmez.

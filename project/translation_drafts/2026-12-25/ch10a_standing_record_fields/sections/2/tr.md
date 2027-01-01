@@ -25,9 +25,9 @@ Statü Kayıtları benimseyenler, forumlar ve sistemler arasında taşınır ve 
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın kapsadığı unsurlar:
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): her Statü Kaydı doğrulayanı ve muhafızı adlandırır, kimse kendi kaydını tutmaz;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): her Kayıt incelenmesini sağlayan malzemeleri ve itiraz yolunu listeler;
-    - [Katılım](definitions/apex_participation_leg.md#participation): ücretsiz ve gayriresmî iş grup, Sistem veya Kurum Şartı ya da resmî kurum olmadan tanınabilir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): her Statü Kaydı doğrulayanı ve muhafızı adlandırır, kimse kendi kaydını tutmaz;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): her Kayıt incelenmesini sağlayan malzemeleri ve itiraz yolunu listeler;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): ücretsiz ve gayriresmî iş grup, Sistem veya Kurum Şartı ya da resmî kurum olmadan tanınabilir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Gelişip Serpilme](core_00.000_preamble.md#flourishing): bakım, öğretim, onarım ve karşılıklı yardım eşit ölçütlerle tanınır;
     - [Süreklilik](core_00.000_preamble.md#continuity): ekolojik ve altyapısal yardım ve zarar olay türleri arasında sayılır;

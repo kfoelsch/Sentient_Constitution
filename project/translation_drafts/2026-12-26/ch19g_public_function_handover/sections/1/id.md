@@ -48,4 +48,4 @@
 - apakah suatu badan dibubarkan atau dikenai konsekuensi, yang menjadi kewenangan forum yang memeriksa perkara itu; dan
 - wewenang panel darurat, yang ditetapkan [Bab Enam belas §7 Rantai Eskalasi, Kapasitas, dan Suksesi Darurat](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
 
-**Siklus pendanaan:** setiap tenggat dalam berkas ini yang dihitung menurut siklus pendanaan menggunakan [siklus pendanaan](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) satu tahun dalam [Bab Sembilan belas §8 Keberlanjutan Fungsi Publik dan Pengalihan](core_18.000_governance.md#8-continuity-of-public-functions-and-handover).
+**Siklus pendanaan:** setiap tenggat dalam berkas ini yang dihitung menurut siklus pendanaan menggunakan [siklus pendanaan](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) satu tahun dalam [Bab Sembilan belas §8 Keberlanjutan Fungsi Publik dan Pengalihan](core_18.000_governance.md#8-continuity-of-public-functions-and-handover).

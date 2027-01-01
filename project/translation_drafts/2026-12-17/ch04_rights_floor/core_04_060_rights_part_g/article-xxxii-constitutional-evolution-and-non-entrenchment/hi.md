@@ -7,7 +7,7 @@
 
 ### अनुच्छेद XXXII: संवैधानिक विकास और स्थायी जड़ता का निषेध
 
-<strong><span style="color: #2563eb;">परिभाषा:</span></strong> [शासन](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">परिभाषा:</span></strong> [शासन](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *सरल शब्दों में: **अनुच्छेद XXXII** (*संवैधानिक विकास और स्थायी जड़ता का निषेध*) हमारे शासन के लिए स्थायी जकड़न-विरोधी न्यूनतम मानक है। कौन निर्णय लेता है, संवेदनशील प्राणी किस तरह भाग लेते हैं, मतों का भार कैसे तय होता है और धन कैसे प्रवाहित होता है — इन नियमों को यह लगातार सिद्ध करना होगा कि वे संविधान की सेवा करते हैं। केवल पुराने, परिचित या सत्ताधारियों के लिए सुविधाजनक होने के कारण वे स्थिर नहीं हो सकते। जब संविधान स्वयं विकसित हो, तो परिवर्तन खुले तौर पर और घोषित कारणों के साथ होना चाहिए — आपातकालीन शॉर्टकट या छिपी कार्यान्वयन-युक्तियों से नहीं। कब्ज़े, बहिष्करण या विफलता के संकेत मिलते ही समीक्षा तेज़ होनी चाहिए।*
 

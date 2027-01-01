@@ -19,7 +19,7 @@
 
 *Nói đơn giản, điều gì trong chuyển tiếp của bên tiếp nhận có thể bị khiếu nại, ai nghe và diễn đàn được hay không được làm gì.*
 
-Khiếu nại [Hồ sơ Chuyển tiếp Tiếp nhận](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) là một [Vụ việc Rà soát](definitions/forums_and_routing.md#defa215-review-case). Bên tiếp nhận giữ và công bố Hồ sơ Chuyển tiếp Tiếp nhận theo [Điều XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Tiếp nhận theo Giai đoạn và Liên tục Nền tảng Quyền*), và mục này không đổi nghĩa vụ đó. Thực thể có cảm giác, thể chế, cộng đồng hay cơ quan giám sát bị ảnh hưởng có thể khiếu nại:
+Khiếu nại [Hồ sơ Chuyển tiếp Tiếp nhận](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) là một [Vụ việc Rà soát](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Bên tiếp nhận giữ và công bố Hồ sơ Chuyển tiếp Tiếp nhận theo [Điều XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Tiếp nhận theo Giai đoạn và Liên tục Nền tảng Quyền*), và mục này không đổi nghĩa vụ đó. Thực thể có cảm giác, thể chế, cộng đồng hay cơ quan giám sát bị ảnh hưởng có thể khiếu nại:
 
 - **Ngưỡng và sẵn sàng:**
   - quyết định ngưỡng, tiêu chí hay chứng cứ làm căn cứ;
@@ -56,4 +56,4 @@ Diễn đàn rà soát quyết định hoặc mục bị khiếu nại và cách
 
 Diễn đàn **không được** đặt kế hoạch, tiêu chí ngưỡng hay mục tiêu, hạ mục tiêu cố định của nền tảng quyền hoặc làm lại Chuyển tiếp Tiếp nhận. Khiếu nại đang chờ không đình chỉ nghĩa vụ kiềm chế ràng buộc từ ngày hiệu lực, và thời hạn theo cấp tại **Chương Mười sáu §5** (*Giải quyết kịp thời, các mức trọng yếu và kỷ luật chống trì hoãn*) tính từ khi nhận.
 
-**Mục Điều lệ Tiếp nhận:** Khiếu nại một mục trong [Điều lệ Tiếp nhận](definitions/adoption_and_transition.md#defc-i1-adoption-charter) của bên tiếp nhận, như người lưu giữ, đầu mối kiểm tra hay phân công thẩm quyền diễn đàn, theo mục này, kể cả nơi nghe và quyền hạn diễn đàn. Khiếu nại mức tin cậy do bên tiếp nhận mở rộng không được nghe ở đây. [Chương Mười Ba §3.4 Kiểm tra đầu mối theo bên tiếp nhận và mức tin cậy](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) điều chỉnh việc đó.
+**Mục Điều lệ Tiếp nhận:** Khiếu nại một mục trong [Điều lệ Tiếp nhận](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) của bên tiếp nhận, như người lưu giữ, đầu mối kiểm tra hay phân công thẩm quyền diễn đàn, theo mục này, kể cả nơi nghe và quyền hạn diễn đàn. Khiếu nại mức tin cậy do bên tiếp nhận mở rộng không được nghe ở đây. [Chương Mười Ba §3.4 Kiểm tra đầu mối theo bên tiếp nhận và mức tin cậy](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) điều chỉnh việc đó.

@@ -12,7 +12,7 @@
 
 - ارجاعات بالادست:
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) بررسی دقیق‌تر;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) آزمون آیینی 2 و [سلامت انتشار پیشنهاد](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) آزمون آیینی 2 و [سلامت انتشار پیشنهاد](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [فصل دوم §16.7 وظیفه نمایندگی منافع ذی‌نفعان](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7) (وظیفه متولیان در برابر کسانی که سامانه بر آنان اثر دارد);
   - [فصل بیستم §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (20.000 §4)آزمون ماهوی 1 و چه کسی درباره آن تصمیم می‌گیرد.
 - ارجاعات پایین‌دست: [§10](#10-provisional-effect-rule) اثر موقت; [§3.3](#33-recorded-effectiveness) اثر ثبت‌شده.

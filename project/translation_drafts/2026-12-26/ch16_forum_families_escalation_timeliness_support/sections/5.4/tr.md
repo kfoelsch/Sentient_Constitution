@@ -29,7 +29,7 @@ Bu kurallar incelemenin sıklığını ve neyin gecikme sayıldığını belirle
   - aşamalarla gerekçelendirilmeden çözümü uzatmak için kullanılan öz kaynaklı gecikme, usul katmanları, merci arayışı veya kayıt parçalama;
   - zaman kazanmak için iddiaları doğrulanmış ehliyet girdisi saymak ([Alt çekirdek 10-B §4.5 Doğrulanmış Girdi Eşiği](subcore_10.020_standing_assessment.md#45-verified-input-gate));
   - kısıtlı kanıtı veya erişim uyuşmazlığını daha yavaş sütun, uzun süre ya da sürdürme gerekçesi saymak (kısıtlı kanıt süreyi yavaşlatmaz);
-  - gecikme, kapalılık veya karar verici yanlılığıyla [Çözüm yollarının ele geçirilmesi](definitions/capture_and_resistance.md#capture-of-resolution-pathways);
+  - gecikme, kapalılık veya karar verici yanlılığıyla [Çözüm yollarının ele geçirilmesi](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways);
   - zararın sürdüğü sırada karşılanan iş hacmi, kapanış veya dosya hedefini zamanında çözüm saymak;
   - İkinci Bölümdeki [§9.2 Anayasal verimlilik](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) hükmüne aykırı verimlilik iddiaları şunları yapıyorsa:
     - olguları doğrulamayı atlarsa;

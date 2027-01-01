@@ -10,7 +10,7 @@
 Cơ quan giữ một quỹ dự trữ để chống thất bại tài khóa của bên trả và chi cho công việc tăng đột biến.
 
 - **Mức bao nhiêu:**
-  - **Tối thiểu:** quỹ có ít nhất sàn của cơ quan cho một [chu kỳ tài trợ](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle). Sau lần đầu đạt tối thiểu, mức thấp hơn là thiếu hụt tài trợ;
+  - **Tối thiểu:** quỹ có ít nhất sàn của cơ quan cho một [chu kỳ tài trợ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle). Sau lần đầu đạt tối thiểu, mức thấp hơn là thiếu hụt tài trợ;
   - **Mục tiêu:** mặc định mục tiêu công bố bằng sàn ba chu kỳ. Văn bản chỉ định có thể đặt cao hơn, không được thấp hơn; và
   - **Đạt mục tiêu:** khi đạt mục tiêu, đóng góp định kỳ dừng. Chỉ tiếp tục để phục hồi sau rút hoặc đạt mục tiêu cao hơn khi sàn tăng. Lợi tức ở lại trong quỹ.
 - **Lập và phục hồi:**

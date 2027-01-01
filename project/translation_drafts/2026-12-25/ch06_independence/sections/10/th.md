@@ -18,7 +18,7 @@
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
   - [บท 16](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
   - [บท 20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
-- อ่านร่วมกับ: [ลำดับชั้นอำนาจและลำดับภายใน](definitions/corpus_and_authority.md#owner-non-relocation); [ทะเบียนผู้รับผิดชอบบทที่หนึ่ง](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- อ่านร่วมกับ: [ลำดับชั้นอำนาจและลำดับภายใน](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation); [ทะเบียนผู้รับผิดชอบบทที่หนึ่ง](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 *กล่าวอย่างง่าย: บทภายหลังบอกแต่ละกระบวนการว่าต้องประเมิน บันทึก ตัดสิน และเยียวยาอะไร บทนี้บอกว่ากระบวนการเหล่านั้นต้องแยกอำนาจกันอย่างไรในระหว่างดำเนินการ*

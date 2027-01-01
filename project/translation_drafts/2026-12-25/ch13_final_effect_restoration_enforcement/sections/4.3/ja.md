@@ -18,4 +18,4 @@
 
 [§3.3 違反認定の公示](#33-public-notice-of-violation-findings)の公示は違反地位記録が保管に移る際に取り下げる。
 
-保管は削除ではない。[証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)は続く。進行中の案件の再発リスクとの関連を文書で示せば、フォーラムは保管記録にアクセスできる。保管は[副編10-B §6.4 版管理](subcore_10.020_standing_assessment.md#64-versioning)に従い版履歴に記録する。保管記録は制限経路への効果を生まず、そのゲートキーパーに開示されず、能力制限の入力にもならない。ただし、特定の高感度制限経路の公表済み基準がより長い遡及期間を定め、その記載自体が[必要性](definitions/harm_and_proportionality.md#defa-i6-necessity)と[比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality)を満たす場合を除く。
+保管は削除ではない。[証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)は続く。進行中の案件の再発リスクとの関連を文書で示せば、フォーラムは保管記録にアクセスできる。保管は[副編10-B §6.4 版管理](subcore_10.020_standing_assessment.md#64-versioning)に従い版履歴に記録する。保管記録は制限経路への効果を生まず、そのゲートキーパーに開示されず、能力制限の入力にもならない。ただし、特定の高感度制限経路の公表済み基準がより長い遡及期間を定め、その記載自体が[必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)と[比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)を満たす場合を除く。

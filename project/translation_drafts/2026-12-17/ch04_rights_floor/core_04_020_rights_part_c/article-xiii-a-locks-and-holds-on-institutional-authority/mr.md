@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यमापन · अनुपालन</span></strong></summary>
 
-- [संवेदनक्षम जीवांचे अवर्जन](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [आवश्यकता](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [प्रमाणबद्धता](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [संवेदनक्षम जीवांचे अवर्जन](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [आवश्यकता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [प्रमाणबद्धता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -31,7 +31,7 @@ XIII-B नुसार प्रत्येक संवेदनक्षम �
 - लॉकच्या मार्गातील अधिकार घेणे वा वापरणे निषिद्ध. स्वतः किंवा इतरांमार्फत उत्तराधिकारी घडवणे, त्याचे वित्तपोषण, रचना किंवा निर्देशन यांसह, अधिकार घेणे ठरते.
 - लॉक उठल्यावर किंवा मर्यादित झाल्यावर संपतो आणि त्यापलीकडे जात नाही.
 
-- तात्पुरती रोक: अध्याय 16 §4 नुसार अधिकार असलेला मंच नामनिर्दिष्ट जीवावर ती घालतो, जेव्हा घोषित उद्देश किंवा घटनात्मक मर्यादांशी विसंगती किंवा संस्था घडवताना वा चालवताना फसवणूक किंवा हानीचा हेतू अधिक संभाव्य असतो. [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
+- तात्पुरती रोक: अध्याय 16 §4 नुसार अधिकार असलेला मंच नामनिर्दिष्ट जीवावर ती घालतो, जेव्हा घोषित उद्देश किंवा घटनात्मक मर्यादांशी विसंगती किंवा संस्था घडवताना वा चालवताना फसवणूक किंवा हानीचा हेतू अधिक संभाव्य असतो. [Interim Hold](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
 - नमूद संस्थेतील नमूद अधिकार घेणे किंवा नव्या संस्थेत हलवणे रोखते, सर्वसाधारण स्थापना नाही.
 - त्या कलमानुसार संपते. हे उल्लंघनाचा निष्कर्ष, लॉक, स्थिती नोंद किंवा स्थिती परिणाम नाही.
 

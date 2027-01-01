@@ -12,7 +12,7 @@
 
 - 上流：
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) 高度審査。
-  - [第6節](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) 手続審査2および[提案公開の完全性](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity)。
+  - [第6節](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) 手続審査2および[提案公開の完全性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity)。
   - [第2章§16.7 利害関係者の利益を代表する義務](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) （制度の影響を受ける者に対する管理者の義務）。
   - [第20章§4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) 実体審査1とその決定者。
 - 下流では、[§10](#10-provisional-effect-rule) 暫定的効力、[§3.3](#33-recorded-effectiveness) 記録された発効。

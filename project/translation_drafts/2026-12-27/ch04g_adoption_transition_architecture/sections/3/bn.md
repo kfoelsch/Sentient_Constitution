@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">উৎসের সূত্র</span></strong></summary>
 
 - মূল সূত্র: [অনুচ্ছেদ XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*গ্রহণকালীন রূপান্তরের শাসন, ধারাবাহিকতা ও ভিত্তিমাত্রা পুনর্নির্ধারণ*) ও [অনুচ্ছেদ XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*স্বীকৃত অনুভূতিসম্পন্ন সত্তা ও অ-আঞ্চলিক অংশগ্রহণ*).
-- সঙ্গে পড়ুন: [গ্রহণকালীন রূপান্তরের ধাপ যাচাই](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- সঙ্গে পড়ুন: [গ্রহণকালীন রূপান্তরের ধাপ যাচাই](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

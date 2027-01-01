@@ -16,8 +16,8 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): इस अध्याय से संबद्ध स्तंभ:
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): जिसने सत्यापित हानि पहुँचाई, उसे उसकी मरम्मत करनी होगी;
-    - [समयबद्धता](definitions/apex_timeliness_leg.md#timeliness): हानि फैलने से पहले मरम्मत और रोकथाम पहले आती हैं;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): जिसने सत्यापित हानि पहुँचाई, उसे उसकी मरम्मत करनी होगी;
+    - [समयबद्धता](definitions/subcore_03.apex_timeliness_leg.md#timeliness): हानि फैलने से पहले मरम्मत और रोकथाम पहले आती हैं;
   - [दो संवैधानिक लक्ष्य](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य, जिनकी यह अध्याय सेवा करता है:
     - [समृद्धि](core_00.000_preamble.md#flourishing): जहाँ संभव हो, पीड़ितों की हानि पूरी की जाती है;
     - [निरंतरता](core_00.000_preamble.md#continuity): हानि की पुनरावृत्ति रोकना साझा प्रणालियों की रक्षा करता है।

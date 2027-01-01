@@ -11,12 +11,12 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
   - [सबकोर 4-B §5 ट्रिगर गैरवर्तन कधी ठरतो](../../../../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
   - **CI-6.210** (*हितसंबंध-संघर्ष सचोटी, ताबा-प्रतिबंध आणि भ्रष्टाचार-विरोध*); आणि
   - **CJS-3.110 §6** (*सचोटीची हमी आणि लवचिकता कार्यवाही*).
-- समूह घटक: [शासन रचना, विकेंद्रीकरण आणि केंद्रीकरण](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- समूह घटक: [शासन रचना, विकेंद्रीकरण आणि केंद्रीकरण](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - सोबत वाचा:
-  - [हितसंबंधित पक्ष](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
-  - [स्वतंत्रता](../../../../z_subcore_definitions/governance_architecture.md#independence),
-  - [प्रणालीवरील ताबा](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture), आणि
-  - [ताबा-प्रतिबंध](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s101-anti-capture).
+  - [हितसंबंधित पक्ष](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party),
+  - [स्वतंत्रता](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#independence),
+  - [प्रणालीवरील ताबा](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture), आणि
+  - [ताबा-प्रतिबंध](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture).
 - स्तर: प्रस्तावना §3.2 नुसार [घटनात्मक करार स्तर (CCL) आणि हितधारक प्रणाली सहभाग (SSP)](../../../../core_00.000_preamble.md#32-governance-layers) या दोन्हींमध्ये लागू.
 </details>
 
@@ -29,11 +29,11 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
     - **बचाव नाही:** ट्रिगर म्हणजे सत्यापित उल्लंघनाचा निष्कर्ष किंवा गैरवर्तनाचे निर्धारण नाही.
   - **व्याप्तीबाहेर:** ट्रिगर म्हणजे सत्यापित उल्लंघनाचा निष्कर्ष, उल्लंघनाची स्थायी नोंद किंवा घटनाविरोधी गैरवर्तनाचे निर्धारण नाही. निर्णयाशी असहमती, आधार नसलेली तक्रार किंवा तक्रारींची संख्या स्वतःहून ट्रिगर ठरत नाही.
   - **अवलंबून:**
-    - [हितसंबंधित पक्ष](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party)
-    - [स्वतंत्रता](../../../../z_subcore_definitions/governance_architecture.md#independence)
+    - [हितसंबंधित पक्ष](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
+    - [स्वतंत्रता](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#independence)
 <a id="integrity-trigger-a"></a>
 - **मोजमाप आणि मूल्यांकन**
-  - **प्राथमिक मोजमाप:** [उत्तरदायित्व मापन कुटुंब](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) आणि [देखरेख मापन कुटुंब](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) एकत्र वापरून ट्रिगर ओळखले, नोंदवले आणि स्वतंत्र व्यक्तीकडून तपासले गेले का हे तपासणे.
+  - **प्राथमिक मोजमाप:** [उत्तरदायित्व मापन कुटुंब](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) आणि [देखरेख मापन कुटुंब](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) एकत्र वापरून ट्रिगर ओळखले, नोंदवले आणि स्वतंत्र व्यक्तीकडून तपासले गेले का हे तपासणे.
     **प्राथमिक मूल्यांकन:** तपासा की:
     1. अहवाल किंवा संकेत योग्य श्रेणीत वर्गीकृत झाला आणि त्याचा नमूद आधार नोंदवला गेला;
     2. संबंधित व्यक्तींपासून स्वतंत्र व्यक्तीने किंवा सचोटी मंचाने तपास केला; आणि

@@ -14,7 +14,7 @@
 - 上流：
   - [第2章 第17.9節 私的主要役割](core_02.050_governance_incentive_application.md#179-private-primary-roles)（2.050 第17.9節）。
   - [第2章 第17.7節 開示と回避](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal)（2.050 第17.7節）。
-- 併読：[第2章 第11.1節 市場集中閾値機構（採用者調整可）](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable)（2.010 第11.1節）、[主要役割](definitions/governance_architecture.md#defa-s35-primary-role)、[重大な支配線](definitions/governance_architecture.md#defa-s48-material-control-line)。
+- 併読：[第2章 第11.1節 市場集中閾値機構（採用者調整可）](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable)（2.010 第11.1節）、[主要役割](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role)、[重大な支配線](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)。
 </details>
 
 <br>

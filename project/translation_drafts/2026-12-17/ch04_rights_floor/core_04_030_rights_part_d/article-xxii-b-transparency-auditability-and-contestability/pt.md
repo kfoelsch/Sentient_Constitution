@@ -14,9 +14,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definições (O · M · A · C)</span></strong></summary>
 
-- [Transparência](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Auditabilidade](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Contestabilidade](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Transparência](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [Auditabilidade](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Contestabilidade](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 Todos os sencientes têm o direito de comparar interpretações alternativas de informações compartilhadas. As infraestruturas críticas de conhecimento devem preservar a diversidade interpretativa para que vários modelos, estruturas e métodos analíticos permaneçam significativamente acessíveis.
 
-- **Transparência e proveniência:** Antes da distribuição ou da confiança institucional com [Impacto Material](definitions/materiality_and_scrutiny.md#defo-s14-material-impact), devem ser documentados:
+- **Transparência e proveniência:** Antes da distribuição ou da confiança institucional com [Impacto Material](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact), devem ser documentados:
   - fontes materiais;
   - métodos;
   - escopo;

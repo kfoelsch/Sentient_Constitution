@@ -12,7 +12,7 @@
 
 - முன்னோடி: [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship).
 - உடன் வாசிக்கவும்:
-  - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
+  - [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions); மற்றும்
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*வெளிப்படைத்தன்மை, பங்கேற்பு, அணுகக்கூடிய எதிர்ப்பு மற்றும் சேவை வழிகள்*).
 
@@ -36,7 +36,7 @@
   - வெளிப்புற உறுதிப்படுத்தலின் முடிவுகள்; மற்றும்
   - தண்டனைகளும் மேற்பார்வை நடவடிக்கைகளும்.
 
-**வெளியீட்டு நிலை (Type O):** **வகுப்பு A**, **வகுப்பு B**, **வகுப்பு C** நிறுவனங்களுக்கு ஆளுகை வெளிப்படுத்தல் அறிக்கை [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) இன் பகுதி.
+**வெளியீட்டு நிலை (Type O):** **வகுப்பு A**, **வகுப்பு B**, **வகுப்பு C** நிறுவனங்களுக்கு ஆளுகை வெளிப்படுத்தல் அறிக்கை [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) இன் பகுதி.
 
 - **Type O வெளியீடு:** [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) மற்றும் [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) இன் கீழ் **Type O** தரவாக வெளியிடப்படும்; சட்டப்பூர்வ வெளியீட்டு வசதி உள்ள இடமெல்லாம் இலவசமாக இணையத்தில் கிடைக்கும்;
 - **சட்டப்பூர்வ மாற்றுகள்:** பாதுகாக்கப்பட்ட அல்லது அடிப்படை அல்லாத மூலப் பதிவுகள் கட்டுப்பட்டிருந்தால் நிறுவனம் சாத்தியமான வலுவான சட்டப்பூர்வ **Type O** மாற்றை வெளியிடும்; மற்றும்

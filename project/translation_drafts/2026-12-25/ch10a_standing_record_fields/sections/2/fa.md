@@ -25,9 +25,9 @@
 
 - مقدمه:
   - [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این پرونده پوشش می‌دهد:
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): هر سابقهٔ جایگاه نام راستی‌آزمایی‌کننده و نگهدارنده را می‌برد و هیچ‌کس سابقهٔ خود را نگه نمی‌دارد؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): هر سابقهٔ جایگاه مواد لازم برای بازبینی و شیوهٔ اعتراض به آن را فهرست می‌کند؛
-    - [مشارکت](definitions/apex_participation_leg.md#participation): کار بی‌مزد و غیررسمی بدون گروه، منشور سیستم یا نهادی، یا نهاد رسمی قابل شناسایی است؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر سابقهٔ جایگاه نام راستی‌آزمایی‌کننده و نگهدارنده را می‌برد و هیچ‌کس سابقهٔ خود را نگه نمی‌دارد؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): هر سابقهٔ جایگاه مواد لازم برای بازبینی و شیوهٔ اعتراض به آن را فهرست می‌کند؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): کار بی‌مزد و غیررسمی بدون گروه، منشور سیستم یا نهادی، یا نهاد رسمی قابل شناسایی است؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این پرونده در خدمت آن‌هاست:
     - [شکوفایی](core_00.000_preamble.md#flourishing): مراقبت، آموزش، تعمیر و یاری متقابل با معیارهای برابر شناسایی می‌شوند؛
     - [پیوستگی](core_00.000_preamble.md#continuity): کمک و آسیب زیست‌محیطی و زیرساختی در انواع رویداد نام برده شده‌اند؛

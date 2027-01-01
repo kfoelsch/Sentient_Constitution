@@ -31,7 +31,7 @@
 ในบันทึกสถานะดังกล่าว
 
 - **ใครขอได้:**
-  - ผู้มีความรู้สึกที่ทำลำพังไม่ต้องมีกลุ่ม สถาบัน [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) หรือ [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) เพื่อขอบันทึกการมีส่วนช่วยของตน ในกรณีนี้
+  - ผู้มีความรู้สึกที่ทำลำพังไม่ต้องมีกลุ่ม สถาบัน [System Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) หรือ [Institutional Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) เพื่อขอบันทึกการมีส่วนช่วยของตน ในกรณีนี้
     - **ที่นั่ง:**
       - **ผู้ขอ:** ผู้ขอถือที่นั่งเริ่มเรื่องในฐานะผู้ถูกบันทึกและผู้เรียกร้อง
       - **วัสดุของตน:** คำบอกเล่า ล็อก และภาพเป็นข้อมูลเข้า ไม่ใช่การตรวจยืนยัน
@@ -54,12 +54,12 @@
     - **ผู้ไม่ร่วม:** ผู้ได้รับประโยชน์ เพื่อนบ้าน และผู้ไม่ร่วมอื่นให้คำรับรองเป็นวัสดุตรวจยืนยันตาม [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents)
     - **ล็อกของกลุ่ม:** ผู้เก็บเป็นผู้บันทึกและพยานตาม [Subcore 10-B §8.1 Recorder Statements Are Inputs](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs)
   - ผู้เก็บขององค์กรที่อาศัยบันทึกลงและเก็บสิ่งที่ผู้ตรวจยืนยันแยกต่างหากตรวจแล้ว
-    - **ใครถือไม่ได้ทั้งสองที่นั่ง:** ผู้เก็บหรือผู้ตรวจยืนยันต้องไม่เป็นผู้เรียกร้องหรืออยู่ใน [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) ของผู้เรียกร้อง
+    - **ใครถือไม่ได้ทั้งสองที่นั่ง:** ผู้เก็บหรือผู้ตรวจยืนยันต้องไม่เป็นผู้เรียกร้องหรืออยู่ใน [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) ของผู้เรียกร้อง
     - **องค์กรเดียว สองที่นั่ง:** องค์กรที่อาศัยบันทึกอาจมีทั้งสองที่นั่งตามแผนบทบาทกฎบัตรที่เผยแพร่และมีการคุ้มครองอิสระที่ตรวจสอบและคัดค้านได้
     - **ไม่ใช่คนเดียวกัน:** ผู้มีอำนาจ ผู้เก็บ หรือผู้มีความรู้สึกทำทั้งสองหน้าที่ในบันทึกเดียวไม่ได้
 - **กลุ่มและการละเมิด:**
   - สถานะกลุ่มไม่เป็นเงื่อนไขของคำขอสมาชิก
-    - **กลุ่มไม่เป็นทางการ:** กลุ่มที่ไม่มี [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) หรือ [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) หรือไม่ใช่สถาบัน ไม่ขัดขวางสมาชิก
+    - **กลุ่มไม่เป็นทางการ:** กลุ่มที่ไม่มี [System Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) หรือ [Institutional Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) หรือไม่ใช่สถาบัน ไม่ขัดขวางสมาชิก
     - **ผู้ร่วมแต่ละคน:** ขอการยอมรับรายบุคคลสำหรับงานในหรือนอกกลุ่มได้
     - **ขอบเขตบันทึก:** เกี่ยวกับการมีส่วนช่วยของผู้ร่วม ไม่ใช่สถานะกลุ่ม
     - **ตัวอย่าง วงเย็บผ้านวม:** วงที่มอบผ้านวมแก่ผู้ลี้ภัยมาใหม่ให้ผู้เย็บแต่ละคนขอบันทึกได้ โดยองค์กรอิสระที่รับผ้านวมตรวจยืนยัน วงไม่ต้องมีกฎบัตรระบบหรือสถาบัน
@@ -70,7 +70,7 @@
         - **วิดีโอเป็นข้อมูลเข้า:** ผู้ถ่ายเป็นพยาน ภาพเป็นข้อมูลเข้า ไม่ใช่การตรวจยืนยันเอง และการมีภาพไม่เปิดเรื่องเอง ([Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default))
         - **ผู้ในวิดีโอ:** เป็นผู้ถูกบันทึก ต้องแจ้งเมื่อเปิดบันทึก และถือที่นั่งใดไม่ได้ ([Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody))
       - **ที่นั่ง:**
-        - **ที่นั่งตรวจยืนยัน:** องค์กรอิสระที่มีอำนาจเผยแพร่ให้อาศัยบันทึก เช่น หน่วยอนุญาตหรือความปลอดภัยท้องถิ่น หรือเวทีตาม [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) ผู้ถ่ายและเจ้าของบาร์ถูกกันออกหากเป็นผู้เรียกร้องหรืออยู่ใน [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) ของผู้เรียกร้อง
+        - **ที่นั่งตรวจยืนยัน:** องค์กรอิสระที่มีอำนาจเผยแพร่ให้อาศัยบันทึก เช่น หน่วยอนุญาตหรือความปลอดภัยท้องถิ่น หรือเวทีตาม [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) ผู้ถ่ายและเจ้าของบาร์ถูกกันออกหากเป็นผู้เรียกร้องหรืออยู่ใน [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) ของผู้เรียกร้อง
         - **ลง เก็บ และคัดค้าน:** ผู้เก็บแยกลงและเก็บบันทึก การคัดค้านไปที่นั่งคัดค้านหรือเวทีตาม [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) ไม่กลับผู้ตรวจยืนยัน
 - **การกีดกัน:**
   - เมื่อมีองค์กรอิสระที่อาศัยบันทึกได้ การบังคับให้ตรวจยืนยันโดยสถาบันทางการที่กลุ่มไม่เป็นทางการเข้าไม่ถึงเป็นการกีดกันตาม [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) ไม่ใช่การแยกหน้าที่

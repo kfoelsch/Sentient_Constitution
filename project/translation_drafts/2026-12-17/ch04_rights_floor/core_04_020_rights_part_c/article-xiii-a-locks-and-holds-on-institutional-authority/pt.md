@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definições · Avaliação · Conformidade</span></strong></summary>
 
-- [Não exclusão de seres sencientes](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [Necessidade](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Proporcionalidade](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Não exclusão de seres sencientes](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [Necessidade](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Proporcionalidade](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -31,7 +31,7 @@ Cada ser senciente tem direito de formar e gerir instituições e empresas segun
 - É vedado assumir ou exercer autoridade na via bloqueada. Formar sucessor sozinho ou por outros, incluindo financiar, desenhar ou dirigir a formação, conta como assumir autoridade.
 - Termina quando o bloqueio é levantado ou reduzido e não excede seu alcance.
 
-- Suspensão provisória: fórum competente a determina segundo capítulo 16 §4 para ser nomeado se for mais provável o desalinhamento com a finalidade declarada ou restrições constitucionais ou intenção de enganar ou prejudicar ao formar ou operar a entidade. [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
+- Suspensão provisória: fórum competente a determina segundo capítulo 16 §4 para ser nomeado se for mais provável o desalinhamento com a finalidade declarada ou restrições constitucionais ou intenção de enganar ou prejudicar ao formar ou operar a entidade. [Interim Hold](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
 - Veda assumir a autoridade nomeada na entidade indicada ou transferi-la para outra, sem vedar formação em geral.
 - Termina segundo essa seção. Não é constatação de violação, bloqueio, registro ou efeito de condição.
 

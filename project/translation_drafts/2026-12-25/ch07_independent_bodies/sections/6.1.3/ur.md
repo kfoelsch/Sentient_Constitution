@@ -7,7 +7,7 @@
 
 ##### 6.1.3 یک طرفہ شماریات
 
-[One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) کے تحت کسی بھی ذریعے کا ڈیٹا شماریات میں آتا ہے اور جس فرد کو بیان کرتا ہے اس کے خلاف کبھی واپس نہیں جاتا۔
+[One-Way Statistics Rule](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule) کے تحت کسی بھی ذریعے کا ڈیٹا شماریات میں آتا ہے اور جس فرد کو بیان کرتا ہے اس کے خلاف کبھی واپس نہیں جاتا۔
 
 - **ڈیٹا کا بہاؤ:**
   - **اندر آتا ہے:** خلاف ورزی کے نتائج، مقدماتی فائلوں، نفاذی اعمال اور واقعات کی رپورٹوں سمیت ہر ذریعے کو شماریات، تحقیق یا پیمائش میں شمار کیا جا سکتا ہے۔

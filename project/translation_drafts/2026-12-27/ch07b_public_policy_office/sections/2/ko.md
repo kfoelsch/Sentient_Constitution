@@ -26,9 +26,9 @@
 
 - 전문:
   - [헌법의 사중 원리](core_00.000_preamble.md#constitutional-tetrad): 이 문서가 담당하는 요소:
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 정책이 약속한 효과를 기록하고 실제 결과와 대조한다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 제안하고 결정하는 기관 밖에서 평가한다.
-    - [참여](definitions/apex_participation_leg.md#participation): 영향을 받는 지각 있는 존재가 결정 전에 평가를 읽을 수 있다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 정책이 약속한 효과를 기록하고 실제 결과와 대조한다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 제안하고 결정하는 기관 밖에서 평가한다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 영향을 받는 지각 있는 존재가 결정 전에 평가를 읽을 수 있다.
   - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims): 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 정책은 주장보다 안녕에 미치는 효과로 평가한다.
     - [지속](core_00.000_preamble.md#continuity): 실패한 정책을 찾아 바로잡는다.

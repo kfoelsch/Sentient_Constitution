@@ -20,7 +20,7 @@
     - [துணைக்கரு 3-B, பிரிவு 3 — வரையறை முழுமையும் தவிர்ப்புத் தடைகளும்](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [துணைக்கரு 3-C, பிரிவு 3 — தனித்த அமலாக்கமும் சுமை ஒதுக்கீடும்](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [துணைக்கரு 3-C, பிரிவு 7 — இணக்கச் சான்றுத் தரம்](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- உடன் வாசிக்க: [துணைக்கரு 3-N — முன்கணிக்கத்தக்கதும் நியாயமாக முன்கணிக்கத்தக்கதும்](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — துணைக்கரு 3-A முதல் 3-C வரை ஒவ்வொரு ‘நியாயமாக முன்கணிக்கத்தக்க’ என்பதன் செயல்பாட்டு பொருள்.
+- உடன் வாசிக்க: [துணைக்கரு 3-N — முன்கணிக்கத்தக்கதும் நியாயமாக முன்கணிக்கத்தக்கதும்](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — துணைக்கரு 3-A முதல் 3-C வரை ஒவ்வொரு ‘நியாயமாக முன்கணிக்கத்தக்க’ என்பதன் செயல்பாட்டு பொருள்.
 
 </details>
 

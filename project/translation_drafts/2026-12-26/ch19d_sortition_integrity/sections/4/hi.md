@@ -41,4 +41,4 @@
     - कब्जा; या
     - प्रक्रिया विकृति।
 
-**संवैधानिक विचार-विमर्श में युवा स्थान:** संविधान संशोधन या [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) पर विचार करने के लिए लॉटरी से बना निकाय कम से कम एक [Youth Seat](definitions/development_family_care.md#defp34-youth-seat) रखता है, क्योंकि संवैधानिक बदलाव युवाओं को सबसे लंबे समय तक बाँधता है। यह स्थान शेष लॉटरी के समान प्रकाशित नियमों के तहत पात्र प्राणियों में अलग लॉटरी से भरता है।
+**संवैधानिक विचार-विमर्श में युवा स्थान:** संविधान संशोधन या [Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) पर विचार करने के लिए लॉटरी से बना निकाय कम से कम एक [Youth Seat](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat) रखता है, क्योंकि संवैधानिक बदलाव युवाओं को सबसे लंबे समय तक बाँधता है। यह स्थान शेष लॉटरी के समान प्रकाशित नियमों के तहत पात्र प्राणियों में अलग लॉटरी से भरता है।

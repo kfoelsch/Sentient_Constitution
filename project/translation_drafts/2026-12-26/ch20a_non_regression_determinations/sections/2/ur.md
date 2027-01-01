@@ -25,8 +25,8 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس فائل کے پہلو:
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): تبدیلی سے تحفظ کی کمزوری اس ادارے سے باہر طے ہوتی ہے جو اسے تجویز کرے یا اس سے نقصان اٹھائے؛
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): ہر تعین وجوہ کے ساتھ شائع ہوتا ہے اور جائزے کے لیے کھلا ہے؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): تبدیلی سے تحفظ کی کمزوری اس ادارے سے باہر طے ہوتی ہے جو اسے تجویز کرے یا اس سے نقصان اٹھائے؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ہر تعین وجوہ کے ساتھ شائع ہوتا ہے اور جائزے کے لیے کھلا ہے؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد:
     - [خوش حالی](core_00.000_preamble.md#flourishing): باشعور ہستیوں کے لیے ضروری تحفظات کمزور طبقے کے نقصان پر قربان نہیں ہوتے؛
     - [تسلسل](core_00.000_preamble.md#continuity): اقتدار کی تبدیلیوں میں بھی کم از کم حد قائم رہتی ہے؛

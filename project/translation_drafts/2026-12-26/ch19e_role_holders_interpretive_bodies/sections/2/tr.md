@@ -26,9 +26,9 @@ Rol sahibi yetkinin nasıl kullanıldığını belirler. Ölçütler, görevden 
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): dosyanın desteklediği ayaklar:
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): rol sahipleri yayımlanmış ve adil usullü görevden alma yoluyla uzaklaştırılabilir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): hiçbir atama bloğu yorum organını ardışık dönemlerde kontrol edemez;
-    - [Katılım](definitions/apex_participation_leg.md#participation): herkes rolün koşullarını ve bunları karşılayıp karşılamadığını görebilir;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): rol sahipleri yayımlanmış ve adil usullü görevden alma yoluyla uzaklaştırılabilir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): hiçbir atama bloğu yorum organını ardışık dönemlerde kontrol edemez;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): herkes rolün koşullarını ve bunları karşılayıp karşılamadığını görebilir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): roller kayırmayla değil yayımlanmış liyakatle doldurulur;
     - [Süreklilik](core_00.000_preamble.md#continuity): halefiyet kapsamı ve rotasyon kurumları işler ve ele geçirilmemiş tutar;

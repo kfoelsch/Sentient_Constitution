@@ -8,7 +8,7 @@
 <a id="1222-restraint-records"></a>
 ##### 12.2.2 Catatan Menahan Diri
 
-Setiap pengaduan pelanggaran kewajiban menahan diri memiliki [Catatan Menahan Diri](definitions/adoption_and_transition.md#defc-i45-restraint-record) sendiri:
+Setiap pengaduan pelanggaran kewajiban menahan diri memiliki [Catatan Menahan Diri](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record) sendiri:
 
 - **Siapa membukanya:** Penerima pengaduan yang disebut rencana membuka Catatan Menahan Diri saat pengaduan tiba.
 - **Isinya:**
@@ -17,4 +17,4 @@ Setiap pengaduan pelanggaran kewajiban menahan diri memiliki [Catatan Menahan Di
   - tindakan sementara, seperti penghentian perilaku, pembatasan sementara, atau pelestarian; dan
   - hasilnya.
 - **Dihitung dalam register:** Register menghitung setiap Catatan Menahan Diri. Aturan privasi dalam [§11.2.3 Cara Menilai dan Menerbitkan Hasil](#1123-how-results-are-judged-and-published) berlaku untuk hitungan dan informasi tentang makhluk berindra mana pun.
-- **Bukan temuan pelanggaran:** Catatan Menahan Diri menunjukkan dugaan dan tindakan yang dilakukan. Sendiri tidak membuktikan pelanggaran dan bukan [Catatan Kedudukan](definitions/standing.md#defa312-standing-record).
+- **Bukan temuan pelanggaran:** Catatan Menahan Diri menunjukkan dugaan dan tindakan yang dilakukan. Sendiri tidak membuktikan pelanggaran dan bukan [Catatan Kedudukan](definitions/subcore_03.accountability_standing.md#defa312-standing-record).

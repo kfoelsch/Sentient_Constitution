@@ -19,9 +19,9 @@
   - голосование с весом интереса;
   - участие в обязательном выборе заинтересованных сторон;
   - полномочия представительства заинтересованных сторон; и
-  - сопоставимые пути участия в затронутой системе, учреждении или области решений по [Вес заинтересованной стороны](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) и [Обязательный выбор заинтересованных сторон](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+  - сопоставимые пути участия в затронутой системе, учреждении или области решений по [Вес заинтересованной стороны](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) и [Обязательный выбор заинтересованных сторон](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 - **Само по себе не ограничивает:**
-  - статус [Заинтересованная сторона](definitions/collective_choice_and_association.md#defp-s61-stakeholder) или признание существенного воздействия на существо;
+  - статус [Заинтересованная сторона](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) или признание существенного воздействия на существо;
   - путь **голосования по управлению**, **Основополагающий конституционный выбор** или сопоставимый обязательный коллективный выбор по механизму легитимности согласно [Глава Девятнадцать §6.1 Право и соответствие условиям](core_18.000_governance.md#61-entitlement-and-eligibility);
   - минимумы прав, жизненно важный доступ или конституционно обязательные пути аудита, оспаривания и возмещения.
 

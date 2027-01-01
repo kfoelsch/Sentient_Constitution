@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Origem: [Artigo XXXIII-C](core_04.060_rights_part_g.md#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement) (*Caminho, prioridades e medição do piso de direitos*) e [Artigo XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Instanciações existentes, preservação e exceção de recompensas desalinhadas*).
-- Ler com: [Registro da transição de adoção](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
+- Ler com: [Registro da transição de adoção](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record).
 
 </details>
 
@@ -20,4 +20,4 @@
 
 *Em termos simples: antes de corrigir ou substituir instituições e sistemas legados, é preciso ver claramente o que existe, quem detém poder real, onde estão as maiores lacunas do piso de direitos e onde a comunidade interage com jurisdições externas.*
 
-**Esforço 1** (*Mapear o cenário legado*) cria o mapa de referência compartilhado publicado em [Registro da transição de adoção](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
+**Esforço 1** (*Mapear o cenário legado*) cria o mapa de referência compartilhado publicado em [Registro da transição de adoção](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record).

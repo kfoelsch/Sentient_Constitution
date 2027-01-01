@@ -25,9 +25,9 @@
 
 - دیباچه:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این فایل در بر دارد:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): هر انتخاب الزام‌آور سابقه نتیجه‌ای قابل بررسی بر جا می‌گذارد؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): نتایج برای بررسی مستقل باز هستند؛
-    - [Participation](definitions/apex_participation_leg.md#participation): پیش از انتخاب الزام‌آور به افراد متأثر گوش داده می‌شود؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): هر انتخاب الزام‌آور سابقه نتیجه‌ای قابل بررسی بر جا می‌گذارد؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): نتایج برای بررسی مستقل باز هستند؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): پیش از انتخاب الزام‌آور به افراد متأثر گوش داده می‌شود؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): هر دو هدفی که این فایل در خدمت آنهاست:
     - [Flourishing](core_00.000_preamble.md#flourishing): موجودات دارای احساس در انتخاب‌های الزام‌آور برای خود حق اظهارنظر منصفانه دارند؛
     - [Continuity](core_00.000_preamble.md#continuity): اختلاف‌ها با فرایندی حل می‌شوند که همه طرف‌ها به آن اعتماد دارند؛

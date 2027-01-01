@@ -16,7 +16,7 @@
   - [उपखंड 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) आणि [प्रकरण चौदा](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) अधिकृत जबाबदार घटक.
 - पुढील संदर्भ: पुनरावलोकनाच्या अंमलबजावणीसाठी नियुक्त पाठ.
 - सोबत वाचा:
-  - [अधिकाराचा क्रम व अंतर्गत श्रेणीक्रम](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [अधिकाराचा क्रम व अंतर्गत श्रेणीक्रम](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [प्रकरण एक — घटनात्मक जबाबदारी नोंदणी](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000);
   - बदलाचा मार्ग व समावेश यांबाबत [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md);
   - स्थानवर्गीकरणाची पुनरावृत्ती न करणाऱ्या प्रक्रियात्मक चाचण्यांसाठी [प्रकरण एकवीस](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000).

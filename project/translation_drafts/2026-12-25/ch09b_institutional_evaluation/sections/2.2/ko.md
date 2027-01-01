@@ -24,8 +24,8 @@
   - **새로운 중대한 권한의 대기:** 새 권한을 맡기로 한 기관은 [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)에 따라 재인증으로 그 권한이 승인될 때까지 행사를 기다린다. **제XIII-C조**(*새로운 중대한 권한의 재인증*)가 이를 정한다. 세 제한 중 하나도 아니고 설립이나 운영의 제한도 아니다. 새 권한에만 적용되며 나머지 활동은 계속된다. [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)의 그림이 단계를 요약한다.
 - **우회 금지:**
   - **우회 금지:** 심의기구, 채택자 또는 현직자는 이 파일을 설립자를 막거나 현직자를 보호하는 허가 기준으로 이용할 수 없다. 이는 [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)(*기관 설립과 사업 창출*)의 목적을 훼손한다.
-  - [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)은 절차 비용에 적용됩니다.
-  - [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)는 절차의 깊이에 적용됩니다.
+  - [Avoidable Burden](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)은 절차 비용에 적용됩니다.
+  - [Classification-Scaled Governance](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)는 절차의 깊이에 적용됩니다.
   - 새로운 실질 권한에 대한 대기는 같은 등급의 모든 기관에 동일한 조건으로 적용되며, 이미 다른 이들에게 실질적인 권한에만 적용됩니다.
 
 시스템의 가동 개시 관문은 별개이며 시스템에 계속 적용됩니다. [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate)에 따라 새로운 시스템이나 시스템의 실질적 확장은 기관의 상태와 관계없이 자체 인증을 거쳐야만 가동을 시작할 수 있습니다.

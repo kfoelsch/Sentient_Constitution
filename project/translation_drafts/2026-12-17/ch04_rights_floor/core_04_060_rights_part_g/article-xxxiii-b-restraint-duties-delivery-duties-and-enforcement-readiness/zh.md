@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 (O · M · A · C)</span></strong></summary>
 
-- [采纳过渡](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [O](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [M](definitions/adoption_and_transition.md#adoption-transition-a) · [A](definitions/adoption_and_transition.md#adoption-transition-a) · [C](definitions/adoption_and_transition.md#adoption-transition-c)
-- [问责](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [采纳过渡](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) · [O](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) · [M](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-a) · [A](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-a) · [C](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-c)
+- [问责](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -41,4 +41,4 @@
 - 计划中的核实标准达到后，应由独立于台账负责人的一方发布理由并声明该范围可执行。此后扣留声明属于第XXXIII-E条所称的自我造成延迟；受影响者可以质疑过早作出的声明或被扣留的声明。
 - 系统类别范围的声明最迟不得超过相应Tier的上限：A类7天、B类14天、C类30天、L类60天、P类90天。其他范围为14天（Tier B上限）。期限从数据表明标准已满足之日开始计算，无论台账负责人是否已核实；核实步骤本身也必须在相应Tier的受理目标内完成，其他范围则适用Tier B。范围分阶段安排及质疑程序由子核心4-G §11.3规定。 · [子核心4-G §11.3 执行准备声明](subcore_04.070_adoption_transition_architecture.md#113-enforcement-readiness-declarations)
 
-在能够测试角色完整胜任标准之前，可依据已核实的旧资历或已证明的能力发放临时胜任许可，以填补必要岗位。许可须公布与计划及XXXIII-E重新授权相联系的到期日，并在正式记录中标为临时，绝不可当作完整许可。只有通过针对旧培训未考查的宪法义务的补充检查后，方可转为完整许可。经核实的失当行为、未披露的冲突或已证明的无能力可导致立即暂停或撤销。许可不降低胜任标准，并于过渡结束时失效。 · [胜任标准](definitions/standing.md#defa32-competency-bar) · [胜任许可](definitions/standing.md#defa33-competency-clearance) · [子核心4-G §5](subcore_04.070_adoption_transition_architecture.md#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles)
+在能够测试角色完整胜任标准之前，可依据已核实的旧资历或已证明的能力发放临时胜任许可，以填补必要岗位。许可须公布与计划及XXXIII-E重新授权相联系的到期日，并在正式记录中标为临时，绝不可当作完整许可。只有通过针对旧培训未考查的宪法义务的补充检查后，方可转为完整许可。经核实的失当行为、未披露的冲突或已证明的无能力可导致立即暂停或撤销。许可不降低胜任标准，并于过渡结束时失效。 · [胜任标准](definitions/subcore_03.accountability_standing.md#defa32-competency-bar) · [胜任许可](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance) · [子核心4-G §5](subcore_04.070_adoption_transition_architecture.md#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles)

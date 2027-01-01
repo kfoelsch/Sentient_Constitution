@@ -25,8 +25,8 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பின் நான்குமை](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு தாங்கும் கூறுகள்
-    - [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability): மீளும் தாக்குதல் வடிவங்களுக்கு ஒரேவிதமாகப் பதிலளிக்கப்படுகிறது;
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): ஆய்வாளர்கள் ஒரே முறையை ஒரேவிதமாக அடையாளம் காண்கிறார்கள்;
+    - [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability): மீளும் தாக்குதல் வடிவங்களுக்கு ஒரேவிதமாகப் பதிலளிக்கப்படுகிறது;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): ஆய்வாளர்கள் ஒரே முறையை ஒரேவிதமாக அடையாளம் காண்கிறார்கள்;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு சேவை செய்யும் இரு நோக்கங்கள்
     - [செழிப்பு](core_00.000_preamble.md#flourishing): மீண்டும் நிகழக்கூடிய உத்திகளிலிருந்து உணர்வுள்ள உயிர்கள் பாதுகாக்கப்படுகின்றன;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): முறைகளை முன்கூட்டியே அறிவது பாதுகாப்புகள் சிதைவதைத் தடுக்கிறது;

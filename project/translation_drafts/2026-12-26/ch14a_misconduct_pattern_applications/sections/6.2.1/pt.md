@@ -50,8 +50,8 @@ qualquer das seguintes ações quanto a conduta indevida anticonstitucional mate
 - **Execução e proteção:**
   - execução civil;
   - ação protetiva;
-  - [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Preservação de provas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **Reparação, bloqueios e similares:**
-  - busca, entrega ou execução de reparação ([Sistema de reparação](definitions/accountability_and_redress.md#remedy-system));
-  - aplicação ou execução de um [Bloqueio de legitimidade](definitions/standing.md#defa311-standing-lock); ou
+  - busca, entrega ou execução de reparação ([Sistema de reparação](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - aplicação ou execução de um [Bloqueio de legitimidade](definitions/subcore_03.accountability_standing.md#defa311-standing-lock); ou
   - uma ação comparável de responsabilização.

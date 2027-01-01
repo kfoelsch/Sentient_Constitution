@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*కనీస విషయం, సమీక్ష స్థితి*);
     - [§6.4](#64-versioning) (*సంచికల నిర్వహణ*);
   - **సాక్ష్యం:**
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*సాక్ష్య సంరక్షణ శ్రేణి*).
+    - [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*సాక్ష్య సంరక్షణ శ్రేణి*).
 - చతుష్టయం అంశాలు: **జవాబుదారీతనం** (ప్రతి నమోదుకు పేర్కొన్న బాధ్యుడు), **పర్యవేక్షణ** (ఎవరూ తమ వాదనను తామే ధ్రువీకరించరు). ప్రధాన లక్ష్యాలు **సమృద్ధి**, **కొనసాగింపు**.
 - కలిసి చదవాలి:
   - **సాక్ష్యం, సద్భావం:**
     - [Subcore 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*రికార్డర్, పక్షం ప్రకటనలకు ధ్రువీకరణ స్థానం వర్తింపజేసే సాక్ష్య ప్రమాణం*);
-    - [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) (*నిజాయితీగా చెప్పారనే భావన, ఖచ్చితత్వం కాదు*);
+    - [Good Faith](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*నిజాయితీగా చెప్పారనే భావన, ఖచ్చితత్వం కాదు*);
   - **సవాలు:**
-    - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) మరియు
+    - [Contestability](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) మరియు
     - [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*స్థితి రికార్డుపై సవాలు దాఖలుకు ముందే నమోదు చేసి పంపాలి*);
     - [Chapter Fifteen §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*వేదిక చేరిన తర్వాత స్థితి రికార్డు వివాదాలు*);
   - **కాలం, ప్రతులు:**

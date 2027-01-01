@@ -15,14 +15,14 @@
 - Konteks integritas dan tata kelola: [Bab Lima belas](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) untuk penyaluran keluarga Integritas jika penetapan final Bab Empat Belas menjadi kepentingan utama, dan [Bab Sembilan belas](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) jika wewenang pemerintahan, pemilihan, atau legitimasi pengelolaan terdistorsi secara material.
 - Baca bersama:
   - **Akuntabilitas dan audit:**
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability),
-    - [Kemampuan Audit](definitions/transparency_and_audit.md#defo11-auditability), kontrol konflik kepentingan,
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [Kemampuan Audit](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), kontrol konflik kepentingan,
   - **Insentif dan pengawasan:**
-    - [Penyelarasan Insentif](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight-constitutional),
+    - [Penyelarasan Insentif](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional),
   - **Keadilan dan pengambilalihan:**
-    - [Keadilan Prosedural](definitions/community_and_fairness.md#defp-s31-procedural-fairness), dan
-    - [Pengambilalihan Sistem](definitions/capture_and_resistance.md#defc-s102-system-capture).
+    - [Keadilan Prosedural](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), dan
+    - [Pengambilalihan Sistem](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 - Konteks pelaksanaan: kontrol antikorupsi dan auditabilitas pengaruh tidak patut yang diadopsi dalam [CJS-3.110 §6 — operasi penjaminan integritas dan ketahanan](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) serta kontrol tata kelola insentif dan pengelolaan pendanaan dalam **[CS-19.305 — pengelolaan sistem kritis](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** dan **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*alokasi sumber daya dan pengelolaan pendanaan*) jika relevan secara material.
 
 </details>
@@ -30,12 +30,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi (O · M · A · C)</span></strong></summary>
 
-- [Akuntabilitas](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Kemampuan Audit](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Penyelarasan Insentif](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [Pengawasan](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [Keadilan Prosedural](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Pengambilalihan Sistem](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Kemampuan Audit](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Penyelarasan Insentif](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [Keadilan Prosedural](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Pengambilalihan Sistem](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

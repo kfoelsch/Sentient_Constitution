@@ -22,9 +22,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">অনুসরণ</span></strong></summary>
 
-- আগের: [§3](#3-four-seat-constitutional-requirement); [উপাদান বাজি](core_00.000_preamble.md#material-stake); [প্রয়োজনীয়তা](definitions/harm_and_proportionality.md#defa-i6-necessity); [সমানুপাতিকতা](definitions/harm_and_proportionality.md#defa-i7-proportionality).
+- আগের: [§3](#3-four-seat-constitutional-requirement); [উপাদান বাজি](core_00.000_preamble.md#material-stake); [প্রয়োজনীয়তা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity); [সমানুপাতিকতা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality).
 - পরের: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-23.110 §4](corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md#cjs-23110-4-class-scaled-seat-staffing-and-competency-redundancy) (*শ্রেণিভিত্তিক আসন কর্মীবিন্যাস ও দক্ষতার পুনরাবৃত্তি*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*কার্যগত পৃথকীকরণ ও আসন স্থানায়ন*).
-- সঙ্গে পড়ুন: [এড়ানো সম্ভব এমন ভার](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*অবনমন প্রতিরোধী প্রক্রিয়া*).
+- সঙ্গে পড়ুন: [এড়ানো সম্ভব এমন ভার](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*অবনমন প্রতিরোধী প্রক্রিয়া*).
 
 </details>
 

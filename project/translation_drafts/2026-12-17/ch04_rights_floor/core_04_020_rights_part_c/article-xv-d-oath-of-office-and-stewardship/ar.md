@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الطرف المشغل](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [الطرف المشغل](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 تربط هذه المادة كل منصب عام ودور رعاية مسؤول أمام الآخرين بالدستور لا بمن يملك السلطة أو الملكية، فلا يدين صاحب المنصب أو المنفذ أو الراعي لفرد أو مالك أو حزب أو فصيل أو حكومة.
 
 - من يقسم ومتى: كل كائن يتولى منصبًا عامًا، بما فيه مقعد في منتدى أو هيئة مستقلة، يقسم أو يؤكد قبل العمل أنه سيحفظ الدستور ويؤدي الواجب بأمانة.
-- كل حامل لسلطة التنفيذ، مثل تنفيذ الأوامر الملزمة أو التحقيق أو تطبيق قفل أو الاحتجاز أو الحراسة أو القوة، ولو بالتفويض، يقسم قبل أول استعمال. [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- قبل العمل يقسم الرعاة: كل ممثل اختاره أصحاب المصلحة أو جلس ليمثل عمالًا أو أعضاء أو مستخدمين أو مجتمعًا في مؤسسة أو نظام من أي فئة، وكل صاحب دور رئيسي في مؤسسة من الفئة C فأعلى، وكل راع ذي سلطة مؤثرة في نظام من الفئات A أو B أو C وفق 8-A. [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- كل حامل لسلطة التنفيذ، مثل تنفيذ الأوامر الملزمة أو التحقيق أو تطبيق قفل أو الاحتجاز أو الحراسة أو القوة، ولو بالتفويض، يقسم قبل أول استعمال. [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- قبل العمل يقسم الرعاة: كل ممثل اختاره أصحاب المصلحة أو جلس ليمثل عمالًا أو أعضاء أو مستخدمين أو مجتمعًا في مؤسسة أو نظام من أي فئة، وكل صاحب دور رئيسي في مؤسسة من الفئة C فأعلى، وكل راع ذي سلطة مؤثرة في نظام من الفئات A أو B أو C وفق 8-A. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - من يلزمه القسمان يؤديهما معًا.
 - لا منصب أو سلطة تنفيذ أو دور رعاية قبل القسم أو التأكيد. الفعل السابق لا يلزم أحدًا وتبطل فورًا القوة والقيود باسمه. يخالف الفاعل ومن سمح له، ويحفظ الاعتماد بحسن نية الحماية المعتادة لقواعد السلطة.
 
@@ -44,6 +44,6 @@
 - يمثل الراعي الممثل مصالح من اختاروه لا نفسه أو المالك أو فصيله.
 
 - وعود التنفيذ: احترام حقوق كل كائن يشمله الفعل ومنها الصمت في XI-D، واستخدام أقل قوة وقيد فعالين وفق 2 §12.1.5. [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- النظام غير الواعي لا يقسم. الكائن الذي يوجهه في التنفيذ والطرف المشغل الذي ينشره يقسمان ويجيبان عما يفعله. [الطرف المشغل](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- النظام غير الواعي لا يقسم. الكائن الذي يوجهه في التنفيذ والطرف المشغل الذي ينشره يقسمان ويجيبان عما يفعله. [الطرف المشغل](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 الراعي الاصطناعي الواعي يقسم كغيره، أما غير الواعي فلا يقسم ويتحمل موجهه وطرف تشغيله المسؤولية.

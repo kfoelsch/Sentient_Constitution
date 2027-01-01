@@ -26,8 +26,8 @@
 
 - บทนำ:
   - [องค์ประกอบสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): องค์ประกอบที่ไฟล์นี้รับผิดชอบ:
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability): หน้าที่หนักที่สุดอยู่ตรงที่ความล้มเหลวจะก่อความเสียหายมากที่สุด;
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): ชั้นระบบกำหนดความเข้มข้นของการทบทวน;
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): หน้าที่หนักที่สุดอยู่ตรงที่ความล้มเหลวจะก่อความเสียหายมากที่สุด;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): ชั้นระบบกำหนดความเข้มข้นของการทบทวน;
   - [จุดมุ่งหมายสองประการตามรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims): จุดมุ่งหมายทั้งสองที่ไฟล์นี้สนับสนุน:
     - [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing): สิ่งมีความรู้สึกได้รับการคุ้มครองมากที่สุดในจุดที่พึ่งพามากที่สุด;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): ระบบร่วมที่สำคัญได้รับการดูแลสูงสุด;

@@ -25,9 +25,9 @@
 
 - முன்னுரை:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு உள்ளடக்கும் கூறுகள்:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): நிகழ்வுகள், முரண்பாடுகள், தண்டனைகள் சம்பந்தப்பட்ட நிறுவனத்தின் பெயரில் அறிக்கையிடப்படும்;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): வெளிப்புற உறுதிப்படுத்தல் முடிவுகளும் மேற்பார்வை நடவடிக்கைகளும் வெளியிடப்படும்;
-    - [Participation](definitions/apex_participation_leg.md#participation): நிறுவனத்தை நம்புவதற்கோ எதிர்ப்பதற்கோ முன் உணர்வுடையோர் அதன் செயல்களைப் படிக்கலாம்;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): நிகழ்வுகள், முரண்பாடுகள், தண்டனைகள் சம்பந்தப்பட்ட நிறுவனத்தின் பெயரில் அறிக்கையிடப்படும்;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): வெளிப்புற உறுதிப்படுத்தல் முடிவுகளும் மேற்பார்வை நடவடிக்கைகளும் வெளியிடப்படும்;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): நிறுவனத்தை நம்புவதற்கோ எதிர்ப்பதற்கோ முன் உணர்வுடையோர் அதன் செயல்களைப் படிக்கலாம்;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு சேவைசெய்யும் இரு நோக்கங்கள்:
     - [Flourishing](core_00.000_preamble.md#flourishing): நிறுவனம் தமக்குச் சேவைசெய்கிறதா என உணர்வுடையோர் காணலாம்;
     - [Continuity](core_00.000_preamble.md#continuity): காலப்போக்கில் சிக்கல்கள் தீர்க்கப்படுகின்றனவா அல்லது வளர விடப்படுகின்றனவா என அறிக்கைகள் காட்டும்;

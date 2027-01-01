@@ -12,7 +12,7 @@
 
 - 上流は[§12.2](#122-adoption-document) 採択文書。
 - 下流は[第XXXIII-A条](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（*段階的採択と権利の最低保障の継続*）（採択移行記録の内容と最終関門）、[第13章§3.4 採択者間のゲートキーパー審査と信頼水準](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)（13.000 §3.4）。
-- 併読は[採択移行記録](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)と[採択憲章](definitions/adoption_and_transition.md#defc-i1-adoption-charter)。
+- 併読は[採択移行記録](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record)と[採択憲章](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)。
 </details>
 
 <br>

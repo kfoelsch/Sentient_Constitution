@@ -25,9 +25,9 @@
 
 - முன்னுரை:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு உள்ளடக்கும் கூறுகள்:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): பங்கு வகிப்போரை வெளியிடப்பட்ட வழியில் உரிய நடைமுறையுடன் நீக்கலாம்;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ஒரே நியமன அணி தொடர்ச்சியான சுழற்சிகளில் விளக்க அமைப்பைக் கட்டுப்படுத்தாது;
-    - [Participation](definitions/apex_participation_leg.md#participation): எவரும் பங்கின் தேவைகளையும் தம் தகுதியையும் காணலாம்;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): பங்கு வகிப்போரை வெளியிடப்பட்ட வழியில் உரிய நடைமுறையுடன் நீக்கலாம்;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ஒரே நியமன அணி தொடர்ச்சியான சுழற்சிகளில் விளக்க அமைப்பைக் கட்டுப்படுத்தாது;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): எவரும் பங்கின் தேவைகளையும் தம் தகுதியையும் காணலாம்;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு சேவைசெய்யும் இரு நோக்கங்கள்:
     - [Flourishing](core_00.000_preamble.md#flourishing): பங்குகள் வெளியிடப்பட்ட தகுதியின் அடிப்படையில் நிரப்பப்படும், ஆதரவால் அன்று;
     - [Continuity](core_00.000_preamble.md#continuity): வாரிசு ஏற்பாடும் சுழற்சியும் அமைப்புகள் செயல்படவும் கைப்பற்றப்படாமலும் காக்கின்றன;

@@ -26,8 +26,8 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైల్ నిర్వహించే అంశాలు:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): సహాయం, హానిని అందరికీ ఒకే విధంగా కొలుస్తారు;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ఉమ్మడి కొలమానంతో న్యాయంగా వర్తించిందో ఎవరైనా చూడవచ్చు;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): సహాయం, హానిని అందరికీ ఒకే విధంగా కొలుస్తారు;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ఉమ్మడి కొలమానంతో న్యాయంగా వర్తించిందో ఎవరైనా చూడవచ్చు;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైల్ సేవించే రెండు లక్ష్యాలు:
     - [Flourishing](core_00.000_preamble.md#flourishing): సమాన సందర్భాలకు సమాన కొలతలు న్యాయమైన వ్యవహారానికి పునాది;
     - [Continuity](core_00.000_preamble.md#continuity): స్థిర కొలమానం ఏటేటా కొలతలను పోల్చేలా చేస్తుంది;

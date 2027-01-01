@@ -17,7 +17,7 @@ Aturan ini mengisi unsur penautan [Bab Dua Belas §4.5.10 Kunci Penciptaan](core
 
 - **Jalur terbatas:** menciptakan makhluk baru melalui penyalinan, percabangan, derivasi, kloning, pemesanan atau pengendalian instansiasi, atau mendorong cabang memilih berbeda, langsung atau melalui perantara, afiliasi, badan cangkang, penerus, atau sistem terkendali ([Bab Tiga Belas §5.4 Anti-Pengelakan dan Wewenang Penelusuran](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Temuan:** temuan pelanggaran terverifikasi yang masih terbuka atau belum diperbaiki secara berarti, atas:
-  - [*Persetujuan Instansiasi*](definitions/development_family_care.md#defp-s43-instantiation-consent) atau salah satu Pasal di bawah, termasuk instansiasi massal ketika Batas Hak Minimum makhluk baru tidak dapat dipenuhi, instansiasi dalam lingkungan yang dapat diperkirakan tidak patuh, atau menciptakan makhluk untuk menggeser suara tata kelola:
+  - [*Persetujuan Instansiasi*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) atau salah satu Pasal di bawah, termasuk instansiasi massal ketika Batas Hak Minimum makhluk baru tidak dapat dipenuhi, instansiasi dalam lingkungan yang dapat diperkirakan tidak patuh, atau menciptakan makhluk untuk menggeser suara tata kelola:
     - **Pasal VIII-C** (*Menciptakan Makhluk Baru*), untuk kekurangan pengajaran wajib hanya bila pencipta menolak atau terus gagal memperbaikinya;
     - **Pasal VIII-D** (*Penciptaan Skala Besar*); atau
     - **Pasal VIII-E** (*Makhluk Turunan dan Hubungan Sistem Induk*); atau

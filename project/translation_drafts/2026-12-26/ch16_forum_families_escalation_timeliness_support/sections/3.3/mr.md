@@ -20,7 +20,7 @@
 **उदाहरण बाबी.** या कुटुंबात आव्हाने समाविष्ट:
 - संस्थात्मक आदेश, अनुमत कृती, किंवा नेमलेले कार्य;
 - पर्यवेक्षित व्याप्तीच्या सीमा व अंगीकृत दस्तऐवजांनुसार वर्गीकरण;
-- [संस्थात्मक सनद](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) ची व्याप्ती, संस्थात्मक सनद दुरुस्तीचा अधिकार, सनद व वर्तनातील विसंगती किंवा सनदेच्या व्याप्तीबाहेरील कार्य;
+- [संस्थात्मक सनद](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) ची व्याप्ती, संस्थात्मक सनद दुरुस्तीचा अधिकार, सनद व वर्तनातील विसंगती किंवा सनदेच्या व्याप्तीबाहेरील कार्य;
 - **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*संस्थात्मक रचना, अधिकारांचे विभाजन व प्राधिकाराचा ताबा*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*वर्गीकरणाशी जोडलेल्या संस्थात्मक जबाबदाऱ्या*) आणि संबंधित स्तरांनुसार संस्थेने आपली कर्तव्ये पाळली का.
 - सामायिक अधिकारक्षेत्रांतील किंवा संस्थांतील मानकांची स्थानिक अंमलबजावणी;
 - एका अंगीकारकर्त्याने दुसऱ्याला दिलेली विश्वासाची पातळी, जेव्हा पहिल्याच्या अधिकाराखालील संज्ञ सत्ता तिला आव्हान देते, दुसरा अंगीकारकर्ता नव्हे ([अध्याय तेरा §3.4 स्वीकारकर्ते व विश्वास स्तरांमधील प्रवेश तपासण्या](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));

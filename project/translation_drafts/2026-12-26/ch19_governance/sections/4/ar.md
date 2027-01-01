@@ -13,8 +13,8 @@
 - المنبع:
   - [§3](#3-authorization-and-legitimacy-of-governing-authority) فرضية التفويض؛
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) عدسات التعريف لـ
-  - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity)،
-  - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) والتعريفات المتجمعة ذات الصلة في السياقات الاتحادية.
+  - [Epistemic Integrity](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)،
+  - [Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) والتعريفات المتجمعة ذات الصلة في السياقات الاتحادية.
 - المصب: كفاية الشرعية مرتبطة بـ[§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate)؛ وتدخل النزاهة القابلة للملاحظة في تقييم **المحورين الأول والثاني** بموجب [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) حيث ينطبق.
 - يُقرأ مع: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) قابلية تتبع التعريفات إلى النتائج وإمكانية ملاحظتها ومتطلبات التحقق المذكورة أعلاه.
 </details>

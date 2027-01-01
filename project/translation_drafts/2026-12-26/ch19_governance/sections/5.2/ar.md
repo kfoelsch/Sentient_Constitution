@@ -12,7 +12,7 @@
 
 - المنبع: [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate)؛ [Chapter Two §9.1](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (*القدرة الإنتاجية* كخير أداتي).
 - المصب: يستمر ضبط النتائج والمؤشرات عبر [§6](#6-voting-and-binding-collective-choice-protocols)–[§7](#7-authorized-roles-competency-development-and-contribution)؛ والفصل الثالث (*تباعد المؤشر*؛ *الكفاءة الدستورية*؛ *العبء الممكن تجنبه*) كما يسميها النص النافذ.
-- يُقرأ مع: [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) والتعريفات المقيِّدة ذات الصلة في [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
+- يُقرأ مع: [*Productive Capacity*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity) والتعريفات المقيِّدة ذات الصلة في [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 </details>
 
 <br>
@@ -21,6 +21,6 @@
 
 **القيمة** هي الإنشاء المستدام للنتائج الدستورية وصونها. وتشمل الظروف اللازمة للبقاء والمصونة للكرامة، والتنسيق الموثوق، والنزاهة البيئية والمعلوماتية، والقدرة الفعلية على التصرف، و**حفظ القدرة الإنتاجية وتوسيعها على نحو مستدام** وفق تعريف **الفصل الثالث** (*القدرة الإنتاجية*) و**الفصل الثاني**، القسم 7.1.
 
-تدخل القدرة الإنتاجية في قيمة المنظومة بوصفها **خيرًا أداتيًا** يسند النتائج الأخرى المذكورة في هذا القسم الفرعي. ولا تعادل السلامة أو الحقيقة أو أرضية الحقوق في **الفصل الرابع**، ولا تحققها أعداد الإنتاج أو الاستخدام أو العاملين أو الإيرادات أو المؤشرات الأخرى التي تتباعد عن النتائج الأساسية ([*Proxy Divergence*](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence)؛ [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)؛ [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+تدخل القدرة الإنتاجية في قيمة المنظومة بوصفها **خيرًا أداتيًا** يسند النتائج الأخرى المذكورة في هذا القسم الفرعي. ولا تعادل السلامة أو الحقيقة أو أرضية الحقوق في **الفصل الرابع**، ولا تحققها أعداد الإنتاج أو الاستخدام أو العاملين أو الإيرادات أو المؤشرات الأخرى التي تتباعد عن النتائج الأساسية ([*Proxy Divergence*](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence)؛ [*Constitutional Efficiency*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)؛ [*Avoidable Burden*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
 
 لا يجوز للمؤشرات البديلة، المالية أو غيرها، أن ترشد القرارات إلا إذا أمكن تتبعها إلى هذه النتائج ولم تحل محلها.

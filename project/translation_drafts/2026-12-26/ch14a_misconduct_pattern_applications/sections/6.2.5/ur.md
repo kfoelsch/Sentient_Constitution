@@ -12,7 +12,7 @@
 [§6.2 نفاذ سے انکار، دبانا یا استغاثہ نہ کرنا](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) کے تحت استغاثہ یا نفاذ نہ کرنے کا متنازع فیصلہ آئینی طور پر درج ذیل میں سے کسی کو بند نہیں کر سکتا:
 - **تحقیق اور شواہد:**
   - آزاد تحقیق؛
-  - [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - محفوظ اطلاع؛
 - **آڈٹ اور حیثیت:**
   - آڈٹ؛

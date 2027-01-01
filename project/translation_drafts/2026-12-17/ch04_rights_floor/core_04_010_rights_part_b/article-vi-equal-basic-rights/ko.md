@@ -26,7 +26,7 @@
 - **차별 금지**, **제VI-C조**(*차별 금지*)에 따름
 - **접근성**, **제VI-D조**(*접근성*)에 따름
 
-이 원칙은 [제8장](definitions/system_certification.md#defc-s81-system-alignment-certification)에 따른 지속적인 [하위 코어 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)의 요건입니다. 이는 감지자를 분류·순위화·가격 책정·선별·배제하거나, 누가 어떤 부담을 지고 어떤 혜택을 받는지 결정하는 실질적 영향을 가진 모든 체계에 적용됩니다. 여기에는 자격 규칙, 모델 기능, 순위 논리, 플랫폼 정책, 판정 또는 집행 절차, 기타 유사한 의사결정 방식이 포함됩니다 인증은 정렬 상태를 확인한다.
+이 원칙은 [제8장](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)에 따른 지속적인 [하위 코어 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)의 요건입니다. 이는 감지자를 분류·순위화·가격 책정·선별·배제하거나, 누가 어떤 부담을 지고 어떤 혜택을 받는지 결정하는 실질적 영향을 가진 모든 체계에 적용됩니다. 여기에는 자격 규칙, 모델 기능, 순위 논리, 플랫폼 정책, 판정 또는 집행 절차, 기타 유사한 의사결정 방식이 포함됩니다 인증은 정렬 상태를 확인한다.
 
 이러한 바닥은 [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims)에 기여합니다.
 

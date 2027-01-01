@@ -25,8 +25,8 @@
 
 - 前文：
   - [憲法四元](core_00.000_preamble.md#constitutional-tetrad)：本ファイルが担う要素：
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：反復する攻撃に一貫して応答する；
-    - [監督](definitions/apex_oversight_leg.md#oversight)：審査者は同じパターンを同じように認識する；
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：反復する攻撃に一貫して応答する；
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：審査者は同じパターンを同じように認識する；
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが資する二つの目的：
     - [繁栄](core_00.000_preamble.md#flourishing)：感覚ある存在を反復され得る手法から守る；
     - [継続](core_00.000_preamble.md#continuity)：早期認識により保障が徐々に損なわれるのを防ぐ。

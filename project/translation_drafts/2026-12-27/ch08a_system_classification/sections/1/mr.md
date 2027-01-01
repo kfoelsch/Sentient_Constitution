@@ -13,9 +13,9 @@
 
 - पूर्वसंदर्भ: [प्रकरण आठ प्रणाली सुसंगती प्रमाणन](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [उपप्रकरण 8-B प्रणाली सुसंगती प्रमाणन मूल्यमापन](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - यासोबत वाचा:
-  - [जोखीम](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [महत्त्वपूर्ण परिणाम](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [अवलंबित्व](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); आणि
+  - [जोखीम](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [महत्त्वपूर्ण परिणाम](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [अवलंबित्व](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency); आणि
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*प्रणाली वर्गीकरणाची यंत्रणा*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [प्रकरण आठ प्रणाली सुसंगती प्रमाणन](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) आणि [उपप्रकरण 8-B — प्रणाली सुसंगती प्रमाणन — मूल्यमापन](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) प्रमाणन व पुनरावलोकनासाठी प्रणालीचे वर्गीकरण लागू करतात.
 - [प्रकरण तीनमधील मूलभूत व्याख्या](core_03.000_definitions_home.md#chapter-three-foundational-definitions) *जोखीम*, *महत्त्वपूर्ण परिणाम* आणि *अवलंबित्व* यांच्या अधिकृत व्याख्या ठरवते. त्या अर्थांचा वापर करून प्रणालींचे वर्गीकरण कसे करावे हे हे उपप्रकरण ठरवते.
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*प्रणाली वर्गीकरणाची यंत्रणा*) वर्गीकरणाची नोंद, प्रकटीकरण, लेखापरीक्षण आणि त्याला आव्हान देण्याच्या प्रक्रिया ठरवते. §9 (*वर्गीकरणाला आव्हान देण्याची सुलभ प्रक्रिया*) या मार्गावर [क्षेत्रविशिष्ट महत्त्व](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) बाबतचे आव्हान कसे चालते ते ठरवते.
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*प्रणाली वर्गीकरणाची यंत्रणा*) वर्गीकरणाची नोंद, प्रकटीकरण, लेखापरीक्षण आणि त्याला आव्हान देण्याच्या प्रक्रिया ठरवते. §9 (*वर्गीकरणाला आव्हान देण्याची सुलभ प्रक्रिया*) या मार्गावर [क्षेत्रविशिष्ट महत्त्व](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) बाबतचे आव्हान कसे चालते ते ठरवते.
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*अत्यावश्यक प्रणालींचे विश्वस्तत्व*) विश्वस्तांची कर्तव्ये ठरवते. [उपप्रकरण 9-A §6 विश्वस्त म्हणून वर्गीकरण](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) कोण विश्वस्त आहे ते ठरवते.
 
 **उपप्रकरणाची व्याप्ती:** यात पुढील बाबी येतात:

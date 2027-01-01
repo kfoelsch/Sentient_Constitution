@@ -16,9 +16,9 @@
 
 - 前文：
   - [憲法上の四要素](core_00.000_preamble.md#constitutional-tetrad)のうち本章が担うもの：
-    - [参加](definitions/apex_participation_leg.md#participation)：各変更は発効前に公開され、異議申立てに開かれる。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：各変更は提案者と承認者まで追跡できる。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：変更は密かに作らず、公開で審査する。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：各変更は発効前に公開され、異議申立てに開かれる。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：各変更は提案者と承認者まで追跡できる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：変更は密かに作らず、公開で審査する。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)のうち本章が仕える両目的：
     - [繁栄](core_00.000_preamble.md#flourishing)：センティエントの信頼を失わずに憲法を改善できる。
     - [継続性](core_00.000_preamble.md#continuity)：公正な変更方法は本文を壊さず存続させる。

@@ -15,14 +15,14 @@
 - زمینه یکپارچگی و حکمرانی: [فصل پانزدهم](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) برای ارجاع خانواده یکپارچگی، وقتی تعیین نهایی فصل چهاردهم موضوع اصلی است، و [فصل نوزدهم](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) وقتی اقتدار حکمرانی، انتخاب یا مشروعیت امانت‌داری به‌طور مادی تحریف شده است.
 - همراه بخوانید:
   - **پاسخ‌گویی و ممیزی:**
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability),
-    - [ممیزی‌پذیری](definitions/transparency_and_audit.md#defo11-auditability), کنترل تعارض منافع,
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [ممیزی‌پذیری](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), کنترل تعارض منافع,
   - **مشوق‌ها و نظارت:**
-    - [هم‌راستایی مشوق‌ها](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [نظارت](definitions/apex_oversight_leg.md#oversight-constitutional),
+    - [هم‌راستایی مشوق‌ها](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional),
   - **انصاف و تصرف:**
-    - [انصاف رویه‌ای](definitions/community_and_fairness.md#defp-s31-procedural-fairness), و
-    - [تصرف سامانه](definitions/capture_and_resistance.md#defc-s102-system-capture).
+    - [انصاف رویه‌ای](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), و
+    - [تصرف سامانه](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 - زمینه اجرا: کنترل‌های ممیزی‌پذیری مبارزه با فساد و نفوذ ناموجه در [CJS-3.110 §6 — تضمین یکپارچگی و عملیات تاب‌آوری](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations) و کنترل‌های پذیرفته‌شده حکمرانی مشوق‌ها و امانت‌داری مالی در **[CS-19.305 — امانت‌داری سامانه حیاتی](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship)** و **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*تخصیص منابع و امانت‌داری مالی*)، هرگاه ارتباط اساسی داشته باشند.
 
 </details>
@@ -30,12 +30,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
 
-- [پاسخگویی](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [ممیزی‌پذیری](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [هم‌راستایی مشوق‌ها](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [نظارت](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [انصاف رویه‌ای](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [تصرف سامانه](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [ممیزی‌پذیری](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [هم‌راستایی مشوق‌ها](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [انصاف رویه‌ای](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [تصرف سامانه](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

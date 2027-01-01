@@ -28,5 +28,5 @@ Không có Hồ sơ là trạng thái thông thường của sinh thể có ý t
     - Người giữ lộ trình có thể hỏi người lưu giữ liệu tác động áp dụng cho lộ trình đó. Chỉ nhận câu trả lời về lộ trình đó và không được chuyển tiếp.
     - Tuyển hay bổ nhiệm vào vai trò không là lộ trình có điều kiện không cho quyền nhận trả lời.
 - **Thông báo:**
-  - Khi mở Hồ sơ về chủ thể phải báo theo **mục 6**. Chỉ nhu cầu [Bảo toàn Bằng chứng](definitions/transparency_and_audit.md#defo13-evidence-preservation) hay An toàn có tài liệu mới biện minh trì hoãn trong thời hạn giới hạn, định trước. Thông báo cho phép khiếu nại: không biết Hồ sơ thì không thể khiếu nại hay sửa.
+  - Khi mở Hồ sơ về chủ thể phải báo theo **mục 6**. Chỉ nhu cầu [Bảo toàn Bằng chứng](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) hay An toàn có tài liệu mới biện minh trì hoãn trong thời hạn giới hạn, định trước. Thông báo cho phép khiếu nại: không biết Hồ sơ thì không thể khiếu nại hay sửa.
 

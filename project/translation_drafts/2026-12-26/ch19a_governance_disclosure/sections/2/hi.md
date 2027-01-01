@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल से संबंधित पक्ष:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): घटनाएँ, टकराव और दंड संबंधित संस्था के नाम से दर्ज होते हैं;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): बाहरी आश्वासन के परिणाम और पर्यवेक्षी कार्रवाई प्रकाशित होती है;
-    - [Participation](definitions/apex_participation_leg.md#participation): संवेदनशील प्राणी संस्था पर भरोसा करने या उसे चुनौती देने से पहले उसके काम पढ़ सकते हैं;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): घटनाएँ, टकराव और दंड संबंधित संस्था के नाम से दर्ज होते हैं;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): बाहरी आश्वासन के परिणाम और पर्यवेक्षी कार्रवाई प्रकाशित होती है;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): संवेदनशील प्राणी संस्था पर भरोसा करने या उसे चुनौती देने से पहले उसके काम पढ़ सकते हैं;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह फ़ाइल सेवा करती है:
     - [Flourishing](core_00.000_preamble.md#flourishing): प्राणी देख सकते हैं कि संस्था उनकी सेवा करती है या नहीं;
     - [Continuity](core_00.000_preamble.md#continuity): समय के साथ रिपोर्ट दिखाती हैं कि समस्याएँ सुधरती हैं या बढ़ती हैं;

@@ -28,5 +28,5 @@
     - 제한 경로의 문지기는 그 경로에 효과가 적용되는지 보관자에게 물을 수 있다. 해당 경로에 관한 답만 받으며 이를 전달할 수 없다.
     - 제한 경로가 아닌 역할의 채용이나 임명은 답을 받을 권리를 주지 않는다.
 - **통지:**
-  - 대상에 관한 지위 기록이 열리면 **6절**에 따라 알려야 한다. 문서화된 [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) 또는 안전 필요가 정당화할 때만 제한된 정해진 기간 통지를 늦출 수 있다. 통지가 기록에 이의를 제기할 수 있게 한다. 기록을 모르는 대상은 이의를 제기하거나 정정할 수 없다.
+  - 대상에 관한 지위 기록이 열리면 **6절**에 따라 알려야 한다. 문서화된 [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) 또는 안전 필요가 정당화할 때만 제한된 정해진 기간 통지를 늦출 수 있다. 통지가 기록에 이의를 제기할 수 있게 한다. 기록을 모르는 대상은 이의를 제기하거나 정정할 수 없다.
 

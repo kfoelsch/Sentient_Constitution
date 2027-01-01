@@ -31,7 +31,7 @@
     - Indica autorização quando a constatação mostra dano real, porém menor, como queimaduras químicas ou infecção na cosmetologia ou doenças transmitidas por alimentos em seu manuseio.
 - **Os testes e a revisão:**
   - **Teste de Ônus evitável (nada mais leve os protege):**
-    - Uma licença ou autorização representa um custo de conformidade para o ser senciente que deve obtê-la, e só se sustenta se não for um [Ônus evitável](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
+    - Uma licença ou autorização representa um custo de conformidade para o ser senciente que deve obtê-la, e só se sustenta se não for um [Ônus evitável](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
     - A entidade que adota o requisito demonstra, com base na constatação do Gabinete de Risco Público, que ele é necessário e proporcional ao dano indicado, pois divulgação, registro, título protegido, dever da parte operadora anfitriã ou empregadora e supervisão de aprendizes não protegeriam os que estão em risco.
     - O teste se aplica a cada ato listado e a cada nível de prática.
     - Quanto menor o dano constatado, mais provável que baste uma medida mais leve.
@@ -72,7 +72,7 @@
     - Um aprendiz pode atuar sob um supervisor que tenha a licença ou autorização.
     - Não se veda um ato de emergência nem aquele para o qual não seja possível alcançar a tempo um ser senciente licenciado ou autorizado.
   - **Prazos e renovação:**
-    - A decisão segue o prazo de [Artigo XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Resolução tempestiva e piso contra atrasos*) e taxas e esperas não podem virar barreira ([Ônus evitável](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+    - A decisão segue o prazo de [Artigo XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Resolução tempestiva e piso contra atrasos*) e taxas e esperas não podem virar barreira ([Ônus evitável](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
     - Em cada revisão o requisito só continua se o gabinete renovar a constatação e se demonstrar novamente a ausência de ônus evitável. Uma revisão perdida é encaminhada ao nível seguinte e não o encerra (*Revisão regular* acima). Os resultados são publicados.
 
 **Salvaguardas:**

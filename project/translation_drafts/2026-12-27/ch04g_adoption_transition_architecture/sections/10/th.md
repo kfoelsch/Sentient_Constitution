@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ที่มา</span></strong></summary>
 
 - ต้นทาง: [มาตรา XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*การรับรองเป็นระยะและความต่อเนื่องมาตรฐานขั้นต่ำสิทธิ*) และ [มาตรา XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*ทางออกเมื่อไม่สำเร็จ การตั้งฐานใหม่ และการติดตามได้*)
-- อ่านร่วมกับ: [เกณฑ์จุดผ่านการเปลี่ยนผ่านการรับรอง](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) และ [กฎบัตรการรับรอง](definitions/adoption_and_transition.md#defc-i1-adoption-charter)
+- อ่านร่วมกับ: [เกณฑ์จุดผ่านการเปลี่ยนผ่านการรับรอง](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) และ [กฎบัตรการรับรอง](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)
 
 </details>
 

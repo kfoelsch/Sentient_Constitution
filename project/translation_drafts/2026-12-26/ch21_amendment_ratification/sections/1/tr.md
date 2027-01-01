@@ -10,7 +10,7 @@
 
 *Basitçe, bir değişiklik içerik bakımından doğru olsa da yapılış biçimi yüzünden başarısız olabilir. Bu bölüm meşru değişimin usul ve belge temelini kurar. Yayımlanmış bir öneri, metnin gerçekliğini kanıtlayan açık yetki ve muhafaza zinciri ve bağımsız inceleyenlerle halkın kullanabileceği bir itiraz yolu gerekir. Hakları etkileyen değişiklikler bu güvenceler işletilmeden geri döndürülemez hale gelemez. Biçimsel adımlar, içerik, yayımlama, muhafaza veya itiraz testini geçemeyen değişikliği kurtarmaz.*
 
-**Amaç:** Bu Anayasa, onun [subcore](definitions/corpus_and_authority.md#subcore) ve [Külliyat](definitions/corpus_and_authority.md#defi13-corpus) içindeki uygulama metni, değişen koşullarda korumayı, açıklığı, bağlayıcılığı veya kurumsal uygunluğu geliştirmek için değiştirilebilir. Üçü de **3. kısımdaki** tek usule tabidir. Her değişiklik **Bölüm Yirmi** (gerilememe), **Bölüm Yirmi İki** (üstünlük ve dış düzen bağlantısı) ve bu bölümün geçerlilik koşullarına tabidir.
+**Amaç:** Bu Anayasa, onun [subcore](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) ve [Külliyat](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) içindeki uygulama metni, değişen koşullarda korumayı, açıklığı, bağlayıcılığı veya kurumsal uygunluğu geliştirmek için değiştirilebilir. Üçü de **3. kısımdaki** tek usule tabidir. Her değişiklik **Bölüm Yirmi** (gerilememe), **Bölüm Yirmi İki** (üstünlük ve dış düzen bağlantısı) ve bu bölümün geçerlilik koşullarına tabidir.
 
 **Rol:** Bölüm, değişikliğin geçerliliğinin usule ilişkin yarısıdır. Değişikliğin doğru usulle yapılıp yapılmadığını ve yapılmadığında ne olacağını kapsar.
 

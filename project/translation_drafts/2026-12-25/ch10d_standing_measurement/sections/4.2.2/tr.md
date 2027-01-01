@@ -43,7 +43,7 @@ Davranış niteliği olguları ayrı izlenebilir tanımlayıcılar olarak kayded
 | Aldatma, gizleme, kaçınma, bildirimden sonra davranışı yineleme, pervasızca umursamama, yapısal kolaylaştırma (zararı kolay veya olası hâle getirecek düzen kurma) ya da önemli bir bağımlılık dengesizliğini kötüye kullanma (kendisine büyük ölçüde güvenen birinden yararlanma) | Her biri ayrı kaydedilmiş bir davranış olgusu olarak kalır. |
 | Şiddet, zorlama, manipülasyon veya özgürlük tehlikesi | Ayrı kaydedilir ve her koltukta daha güçlü güvenceler gerektirebilir. |
 | Başkalarına riski ihmalle, bilerek veya pervasızca yönetememe | Ayrı kaydedilir ve her koltukta güçlü güvence gerektirebilir. Tehlike [Risk Altındaki LEQU](#lequ-at-risk) olarak ölçülür. |
-| [Zalimlik](definitions/harm_and_proportionality.md#defa13-cruelty) (kendi başına amaç olarak doğrulanmış acı ya da gerekli ve orantılı olanı aşan gereksiz veya aşağılayıcı zarar) | Ayrı davranış olgusudur. [Bölüm On İki §3 İhlal, Düzeltme ve Önleme](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) uyarınca güçlü güvenceler ve aşağılayıcı giderim sınırları gerektirebilir. |
+| [Zalimlik](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) (kendi başına amaç olarak doğrulanmış acı ya da gerekli ve orantılı olanı aşan gereksiz veya aşağılayıcı zarar) | Ayrı davranış olgusudur. [Bölüm On İki §3 İhlal, Düzeltme ve Önleme](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) uyarınca güçlü güvenceler ve aşağılayıcı giderim sınırları gerektirebilir. |
 
 **Sorumluluk ve atıf:**
 

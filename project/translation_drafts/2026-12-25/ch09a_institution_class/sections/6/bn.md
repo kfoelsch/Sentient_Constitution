@@ -35,7 +35,7 @@
 
 [গুরুত্বপূর্ণ সিস্টেমের তত্ত্বাবধায়ক](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) ভূমিকা নির্ধারণ করে কে তত্ত্বাবধায়ক। এই বিভাগ সেই ভূমিকার জন্য সিস্টেম-স্তরের পরীক্ষা যোগ করে। [তত্ত্বাবধানের গুরুত্বের স্তর](#7-stewardship-criticality-levels) দায়িত্বের মাত্রা নির্ধারণ করে।
 
-পরীক্ষাগুলো প্রভাবিত সিস্টেমের [সিস্টেম শ্রেণিবিন্যাস নথি](definitions/system_certification.md#defc-s83-system-classification-record) ব্যবহার করে, তার **প্রভাব শ্রেণি** ([সিস্টেম শ্রেণি নির্ধারণ](subcore_08.010_system_classification.md#4-finding-the-system-class)) ও **নির্ভরতার ধরন** ([নির্ভরতার ধরন](subcore_08.010_system_classification.md#6-dependency-types-dep-ap))। এগুলো আলাদা সিস্টেম শ্রেণির মাপকাঠি তৈরি করে না। মালিকানা ও শৃঙ্খলার নিয়ম [সিস্টেম শ্রেণির সঙ্গে সম্পর্ক](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)-এ আছে।
+পরীক্ষাগুলো প্রভাবিত সিস্টেমের [সিস্টেম শ্রেণিবিন্যাস নথি](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) ব্যবহার করে, তার **প্রভাব শ্রেণি** ([সিস্টেম শ্রেণি নির্ধারণ](subcore_08.010_system_classification.md#4-finding-the-system-class)) ও **নির্ভরতার ধরন** ([নির্ভরতার ধরন](subcore_08.010_system_classification.md#6-dependency-types-dep-ap))। এগুলো আলাদা সিস্টেম শ্রেণির মাপকাঠি তৈরি করে না। মালিকানা ও শৃঙ্খলার নিয়ম [সিস্টেম শ্রেণির সঙ্গে সম্পর্ক](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)-এ আছে।
 
 নিচের যেকোনো একটি সত্য হলে সংগঠনটি **গুরুত্বপূর্ণ সিস্টেমের তত্ত্বাবধায়ক**:
 

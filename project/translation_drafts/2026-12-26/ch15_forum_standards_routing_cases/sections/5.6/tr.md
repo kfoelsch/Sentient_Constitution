@@ -9,7 +9,7 @@
 
 #### 5.6 Benimseme Geçiş Kayıtlarına İtirazlar
 
-[Benimseme Geçiş Kaydı](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) itirazı bir [İnceleme Davası](definitions/forums_and_routing.md#defa215-review-case). Tam kurallar [Alt Çekirdek 15-B §7 Benimseme Geçiş Kaydı İtirazları](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests) içindedir. Güvenceler:
+[Benimseme Geçiş Kaydı](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) itirazı bir [İnceleme Davası](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Tam kurallar [Alt Çekirdek 15-B §7 Benimseme Geçiş Kaydı İtirazları](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests) içindedir. Güvenceler:
 
 - **Neye itiraz edilebilir:** etkilenen hissedebilir varlık, kurum, topluluk veya gözetim organı eşik kararına, uygulama hazırlığı beyanına, doğrulanamayan kayda, sınırlarını aşan geçici yetkiye veya kesin sunulan geçici kayda itiraz edebilir.
 - **Bağımsız duruşma:** benimseyenin kendi hattındaki daire, defter sahibi, Benimseme Geçiş yetkilisi veya itiraz edilen kararı veren taraf incelemede yer tutmaz.

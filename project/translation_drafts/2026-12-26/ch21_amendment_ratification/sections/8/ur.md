@@ -12,14 +12,14 @@
 
 - سابقہ حوالے: [§4](#4-high-scrutiny-for-rights-affecting-changes) آزاد جائزے کی توقع; [§7](#7-procedural-test-3--authority-chain-and-custody-validity) تحویل کی بنیادی حد.
 - بعد کے حوالے: [§9](#9-review-triggers) خودکار سخت جانچ; [§10](#10-provisional-effect-rule) ناقابل واپسی اثر کا وقت.
-- ساتھ پڑھیں: [اعتراض کا امکان](definitions/accountability_and_redress.md#defa-s17-contestability) (*عمومی آزمائش جو یہ دفعہ لاگو کرتی ہے*); [آرٹیکل XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*اعتبار اور قابل اعتماد ہونے کی بنیادی حد*) اعتراض کے راستے; [آرٹیکل XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*آئینی تشریح، جائزہ اور قبضے سے بچاؤ کے تحفظات*) آزاد آئینی جائزہ.
+- ساتھ پڑھیں: [اعتراض کا امکان](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) (*عمومی آزمائش جو یہ دفعہ لاگو کرتی ہے*); [آرٹیکل XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*اعتبار اور قابل اعتماد ہونے کی بنیادی حد*) اعتراض کے راستے; [آرٹیکل XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*آئینی تشریح، جائزہ اور قبضے سے بچاؤ کے تحفظات*) آزاد آئینی جائزہ.
 </details>
 
 <br>
 
 *سادہ الفاظ میں: طریقہ کار کی آزمائش 4 بامعنی اعتراض کو ختم کرنے والی ترامیم روکتی ہے۔ دکھاوے کی مشاورت، **فریقوں** کو جانچ یا حق دعویٰ چھوڑنے پر دھمکانا، اور جہاں باب تقاضا کرے آزاد جائزہ چھوڑنا ممنوع ہے۔*
 
-مجوزہ ترمیم باطل ہے جب تک اسے بنانے کا طریقہ [اعتراض کا امکان](definitions/accountability_and_redress.md#defa-s17-contestability) کو پورا نہ کرے۔ ترمیم کے لیے اس کا مطلب ہے کہ طریقہ
+مجوزہ ترمیم باطل ہے جب تک اسے بنانے کا طریقہ [اعتراض کا امکان](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) کو پورا نہ کرے۔ ترمیم کے لیے اس کا مطلب ہے کہ طریقہ
 
 - تجویز پر بامعنی اعتراض کا راستہ بند نہ کرے؛
 - سخت جانچ کے لیے **دفعہ 4** کے مطلوبہ آزاد جائزے کو چھوڑے یا دبائے نہیں؛ یا

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Education Office**. It was added on 2026-12-21.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Education Office**. It was added on 2026-12-21.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Education Office*); [Article IV](../core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*).
 > **Read with:** [Article IV-A](../core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*) and [Subcore 11-A §4 Competency Bars and Clearances in Detail](../subcore_11.010_recency_competency_clearance.md#4-competency-bars-and-clearances-in-detail).
@@ -223,7 +223,7 @@ Each test must measure what it claims to measure, for every learner:
 Where learners in a group setting sit a test, the setting's combined results are handled as follows:
 
 - **To the setting:** the school, class, or program receives its combined results, with the context needed to read them, to improve its teaching;
-- **As statistics:** combined results leave the office only as statistics, under the [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule); and
+- **As statistics:** combined results leave the office only as statistics, under the [One-Way Statistics Rule](../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule); and
 - **Not a sole measure:** combined results are never the sole basis for the funding, pay, ranking, or sanction of a setting or a teacher, so that teaching is not bent toward the test.
 
 <a id="6-the-learners-record"></a>
@@ -345,7 +345,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

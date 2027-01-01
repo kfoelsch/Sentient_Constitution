@@ -20,7 +20,7 @@ En ambos patrones, la sociedad se recupera de un fallo sin pérdida irreversible
 **Clase C — umbral** (al menos Clase C por cualquiera de las vías)
 - **Vías de riesgo** (basta cualquiera):
   - **Riesgo anual:** el LEQU anual en riesgo alcanza la banda de Clase C de [§4.1 Línea de riesgo](#41-risk-line)
-  - **Riesgo sistémico:** su uso distribuido o coordinado produce [Riesgo](definitions/safety_resilience_emergency.md#defc-s65-risk) sistémico según el criterio de [§4 «sistémico» local](#cs-local-systemic-classification-language)
+  - **Riesgo sistémico:** su uso distribuido o coordinado produce [Riesgo](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) sistémico según el criterio de [§4 «sistémico» local](#cs-local-systemic-classification-language)
 - **Vía de coordinación:** **influye materialmente en los resultados de coordinación** entre poblaciones o instituciones (en cualquier geografía)
 - **Vía de dependencia:** poblaciones, organizaciones o sistemas mayores dependen de él de forma **amplia, duradera y difícil de reemplazar**
 - **Vía de efectos amplios** (deben cumplirse ambas):
@@ -31,7 +31,7 @@ Cómo aplicar cada vía:
 
 - **Vías de riesgo:**
   - **Riesgo anual:** la cifra decide por sí sola, independientemente de lo que el sistema produzca o haga
-  - **Riesgo sistémico:** un sistema cuyo uso distribuido o coordinado le da capacidad de [Fallo en cascada](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) entre dominios es **al menos Clase C**, incluso si sus fallos no pudieran contenerse. Aplique la prueba de [§5.2 Clase B](#52-class-b-critical-high-dependency-systemically-significant-systems) antes de decidir Clase C
+  - **Riesgo sistémico:** un sistema cuyo uso distribuido o coordinado le da capacidad de [Fallo en cascada](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) entre dominios es **al menos Clase C**, incluso si sus fallos no pudieran contenerse. Aplique la prueba de [§5.2 Clase B](#52-class-b-critical-high-dependency-systemically-significant-systems) antes de decidir Clase C
 - **Vía de coordinación:** el sistema organiza, media o moldea cómo otros se coordinan, intercambian o ven información, más allá de un contexto **limitado y reemplazable**. Cuenta cualquiera de estos casos:
   - afecta la toma de decisiones, la visibilidad o los patrones de interacción **a gran escala**
   - crea normas, expectativas o dependencias compartidas de coordinación **más allá** de un contexto local limitado

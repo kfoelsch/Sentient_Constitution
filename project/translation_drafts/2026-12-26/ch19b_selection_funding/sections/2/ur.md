@@ -25,9 +25,9 @@
 
 - دیباچہ:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): اس فائل میں شامل پہلو:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ہر تحفے کا اصل ماخذ معلوم کیا جا سکتا ہے؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): آزاد نشست محفوظ شناخت کی درخواست طے کرتی اور ہر بلند حد کا جائزہ لیتی ہے؛
-    - [Participation](definitions/apex_participation_leg.md#participation): کون حکومت کرے یہ اختیار دینے والی برادری طے کرتی ہے، بیرونی رقم نہیں؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ہر تحفے کا اصل ماخذ معلوم کیا جا سکتا ہے؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): آزاد نشست محفوظ شناخت کی درخواست طے کرتی اور ہر بلند حد کا جائزہ لیتی ہے؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): کون حکومت کرے یہ اختیار دینے والی برادری طے کرتی ہے، بیرونی رقم نہیں؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [Flourishing](core_00.000_preamble.md#flourishing): حکمران ان باشعور افراد کو جواب دیتے ہیں جن کی خدمت کرتے ہیں، مالی معاونین کو نہیں؛
     - [Continuity](core_00.000_preamble.md#continuity): نتائج کا جائزہ اثر کے نئے راستے جمنے سے پہلے پکڑتا ہے؛

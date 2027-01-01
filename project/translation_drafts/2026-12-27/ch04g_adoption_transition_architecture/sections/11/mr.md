@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - मूळ संदर्भ: [अनुच्छेद XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*टप्प्याटप्प्याने स्वीकार आणि हक्कांच्या किमान स्तराचे सातत्य*), [अनुच्छेद XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*संयमाची कर्तव्ये, सेवा देण्याची कर्तव्ये आणि अंमलबजावणीची तयारी*), आणि [अनुच्छेद XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*अपयशातील निर्गमन मार्ग, आधाराची पुनर्निश्चिती आणि मागोवा घेण्याची क्षमता*).
-- यासोबत वाचा: [स्वीकार संक्रमण नोंद](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) आणि [स्वीकार संक्रमण टप्प्यांचे निकष](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- यासोबत वाचा: [स्वीकार संक्रमण नोंद](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) आणि [स्वीकार संक्रमण टप्प्यांचे निकष](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 

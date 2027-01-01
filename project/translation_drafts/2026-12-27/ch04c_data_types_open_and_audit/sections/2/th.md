@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">เส้นทางอ้างอิง</span></strong></summary>
 
 - เอกสารต้นทาง: [มาตรา XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*ความสมบูรณ์ของพื้นที่ข้อมูล*).
-- อ่านร่วมกับ: [การเปิดเผยฐานการกำกับดูแลสาธารณะ](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- อ่านร่วมกับ: [การเปิดเผยฐานการกำกับดูแลสาธารณะ](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@
 
 - บทนำ:
   - [องค์ประกอบสี่ส่วนของรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): องค์ประกอบที่เอกสารนี้รับผิดชอบ:
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): ผู้ทบทวนและประชาชนตรวจสอบการดำเนินระบบได้;
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): การระงับข้อมูลเปิดต้องมีเหตุผลและโต้แย้งได้;
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): บุคคลเข้าถึงข้อมูลที่จำเป็นต่อการมีส่วนร่วมได้;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): ผู้ทบทวนและประชาชนตรวจสอบการดำเนินระบบได้;
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): การระงับข้อมูลเปิดต้องมีเหตุผลและโต้แย้งได้;
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): บุคคลเข้าถึงข้อมูลที่จำเป็นต่อการมีส่วนร่วมได้;
   - [จุดมุ่งหมายสองประการของรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims): จุดมุ่งหมายทั้งสองที่เอกสารนี้สนับสนุน:
     - [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing): บุคคลได้รับข้อมูลสำคัญต่อความปลอดภัยทันเวลา;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): การประสานงานฉุกเฉินไม่รอการอนุญาต;

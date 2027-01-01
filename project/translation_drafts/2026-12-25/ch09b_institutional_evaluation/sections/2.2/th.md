@@ -24,8 +24,8 @@
   - **การรออำนาจใหม่ที่มีสาระสำคัญ:** สถาบันที่ตัดสินใจรับอำนาจใหม่ต้องรอให้การรับรองใหม่อนุมัติอำนาจนั้นก่อนใช้ ตาม [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) **มาตรา XIII-C** (*การรับรองใหม่สำหรับอำนาจใหม่ที่มีสาระสำคัญ*) กำหนดการรอนี้ ไม่ใช่ข้อจำกัดสามอย่างและไม่จำกัดการก่อตั้งหรือดำเนินงาน ใช้เฉพาะอำนาจใหม่ กิจกรรมอื่นดำเนินต่อ ภาพใน [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) สรุปขั้นตอน
 - **ห้ามใช้เป็นช่องทางลัด:**
   - **ห้ามใช้เป็นช่องทางลัด:** คณะพิจารณา ผู้รับไปใช้ หรือผู้ดำรงตำแหน่งเดิม ห้ามใช้ไฟล์นี้เป็นเกณฑ์อนุญาตเพื่อกีดกันผู้ก่อตั้งหรือคุ้มครองผู้ดำรงตำแหน่งเดิม เพราะจะทำให้ [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*การก่อตั้งสถาบันและการสร้างธุรกิจ*) เสียผล
-  - [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) ใช้กับต้นทุนของกระบวนการ
-  - [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) ใช้กับความลึกของกระบวนการ
+  - [Avoidable Burden](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) ใช้กับต้นทุนของกระบวนการ
+  - [Classification-Scaled Governance](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) ใช้กับความลึกของกระบวนการ
   - การรออำนาจใหม่ที่มีสาระใช้เงื่อนไขเดียวกันกับทุกสถาบันในชั้นเดียวกัน และใช้เฉพาะกับอำนาจที่มีสาระต่อผู้อื่นอยู่แล้ว
 
 ประตูเริ่มดำเนินงานสำหรับระบบแยกต่างหากและยังคงใช้กับระบบ ภายใต้ [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate) ระบบใหม่หรือการขยายระบบที่มีสาระจะเริ่มดำเนินงานได้ผ่านการรับรองของตนเองเท่านั้น ไม่ว่าสถาบันจะมีสถานะใด

@@ -11,9 +11,9 @@
 
 地位记录的寿命超过最初持有它的系统，记录所涉主体有权衡自身持有该记录的利益。
 
-- **高槽位地位记录属于必要记录。** 贡献轴或违规轴上槽位 5 及以上的记录（[Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)）是[Essential Record](definitions/forums_and_routing.md#defa24-essential-record)。
+- **高槽位地位记录属于必要记录。** 贡献轴或违规轴上槽位 5 及以上的记录（[Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)）是[Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)。
   - **何时。** 保管者为处于槽位 5 及以上的每个版本安排实体备份，自首次赋予该槽位的版本起（[§6.4 版本管理](#64-versioning)）。系统按规则执行，无须单独请求。
-  - **何处。** 依[Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)作为必要记录备份，在不同地区至少三个地点由不同保管者持有。记录保管者及对象或保管者的[Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)内任何人均不得持有（[§7.4 禁止自行保管](#74-no-self-custody)）。
+  - **何处。** 依[Subcore 15-D §4 Retention Classes and Physical Backup](subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup)作为必要记录备份，在不同地区至少三个地点由不同保管者持有。记录保管者及对象或保管者的[Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)内任何人均不得持有（[§7.4 禁止自行保管](#74-no-self-custody)）。
   - **保持不变。** 保管者仍依[§7.3 记录保管者](#73-record-custodian)持有工作中的记录。只有备份存于别处。
 - **应请求提供认证副本。** 任何主体均可向保管者索取任何槽位上关于自己的每份记录的认证实体副本。
   - **副本及其成本。**

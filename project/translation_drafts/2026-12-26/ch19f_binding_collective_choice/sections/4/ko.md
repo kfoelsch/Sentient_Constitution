@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">참조 경로</span></strong></summary>
 
 - 상위: [제19장 §6.3 구속력 있는 이해관계자 선택의 결정 해결 요건](core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
-- 함께 읽기: [Def.P2 구속력 있는 이해관계자 선택](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+- 함께 읽기: [Def.P2 구속력 있는 이해관계자 선택](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 
 </details>
 
@@ -21,13 +21,13 @@
 
 이미 권한이 부여된 체계, 기관 또는 한정된 결정 영역에서 실질적 의견 불일치로 **구속력 있는 이해관계자 선택**이 필요한 경우, 절차는 다음 제3장 정의를 준수해야 한다(규범적 명세와 O/M/A/C 분해는 그곳에 있다).
 
-- **구조화된 순서, 지역 숙의 우선, 다원적 평가, 재개:** [구속력 있는 집단적 선택 — 결정 해결 절차](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process).
-- **이해관계자 대표와 가중치 제한:** [이해관계자 대표와 가중치 제한(구속력 있는 이해관계자 선택)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice)([제19장 §6.1 권리와 자격](core_18.000_governance.md#61-entitlement-and-eligibility)에서도 상호 참조).
-- **이해관계자 권리 충돌 규율:** [이해관계자 권리 충돌 기록(구속력 있는 이해관계자 선택)](definitions/collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice) — **제XXX-B조**(*권리 충돌 절차와 회복적 정렬*) 및 [제2장 §12.1.5 헌법적 충돌 기록](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)과 함께 읽는다.
-- **비상 예외:** [숙의 전 비상행동(구속력 있는 집단적 선택)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) — 함께 읽기:
-  - [이해관계자 비상사태와 우발사태](definitions/safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency);
-  - 통치 권한의 수권이 관련된 경우 [헌법적 비상사태와 우발사태](definitions/safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency);
-  - [비상사태와 우발사태](definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency) 및
+- **구조화된 순서, 지역 숙의 우선, 다원적 평가, 재개:** [구속력 있는 집단적 선택 — 결정 해결 절차](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process).
+- **이해관계자 대표와 가중치 제한:** [이해관계자 대표와 가중치 제한(구속력 있는 이해관계자 선택)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice)([제19장 §6.1 권리와 자격](core_18.000_governance.md#61-entitlement-and-eligibility)에서도 상호 참조).
+- **이해관계자 권리 충돌 규율:** [이해관계자 권리 충돌 기록(구속력 있는 이해관계자 선택)](definitions/subcore_03.participation_collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice) — **제XXX-B조**(*권리 충돌 절차와 회복적 정렬*) 및 [제2장 §12.1.5 헌법적 충돌 기록](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)과 함께 읽는다.
+- **비상 예외:** [숙의 전 비상행동(구속력 있는 집단적 선택)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) — 함께 읽기:
+  - [이해관계자 비상사태와 우발사태](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency);
+  - 통치 권한의 수권이 관련된 경우 [헌법적 비상사태와 우발사태](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency);
+  - [비상사태와 우발사태](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s52-emergency-and-contingency) 및
   - **제16장 §6**(*비상조치와 지속 입증 책임*).
 
 <a id="5-charter-pointer-rule"></a>

@@ -25,9 +25,9 @@ Birbirine güvenen iki benimseyen gereğinden fazla paylaşmaya, parası az olan
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın taşıdığı ayaklar:
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): doğrulanmış kilit ve giderimler sorumlu aktörü sınır ötesinde izler;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): güven kararları yayımlanır ve teknik tavsiyeden sapmalar sıkı incelemeye tabidir;
-    - [Zamanındalık](definitions/apex_timeliness_leg.md#timeliness): giderim sistemleri düzey sürelerine uymak için personel ve finansmana sahiptir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): doğrulanmış kilit ve giderimler sorumlu aktörü sınır ötesinde izler;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): güven kararları yayımlanır ve teknik tavsiyeden sapmalar sıkı incelemeye tabidir;
+    - [Zamanındalık](definitions/subcore_03.apex_timeliness_leg.md#timeliness): giderim sistemleri düzey sürelerine uymak için personel ve finansmana sahiptir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): zarar giderilir ve özel veriler gizli kalır;
     - [Süreklilik](core_00.000_preamble.md#continuity): giderim kapasitesi sürer, benimseyenler işbirliği yapıp sonra birleşebilir;

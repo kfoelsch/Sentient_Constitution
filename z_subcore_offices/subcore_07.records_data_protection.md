@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Data Protection Office**, which follows Public Market Integrity Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Data Protection Office**, which follows Public Market Integrity Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Data Protection Office*); [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types); [Subcore 4-B Data Governance, Type O Baseline, and Sentient Control](../subcore_04.020_data_governance_and_control.md#subcore-4-b-data-governance-type-o-baseline-and-sentient-control).
 > **Read with:** [Subcore 4-D Restricted and Non-Accessible Data Types (F, H, I, K, N, S)](../subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s), [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*), and [Article IX](../core_04.010_rights_part_b.md#article-ix-likeness-experiential-data-and-publication-rights) (*Likeness, Experiential Data, and Publication Rights*).
@@ -92,7 +92,7 @@ Personal, experiential, and derived data are invisible once copied. Placing data
 **Grounded in:**
 
 - Preamble:
-  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight) and [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability), because data controllers answer to independent verification; and
+  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight) and [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability), because data controllers answer to independent verification; and
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../core_00.000_preamble.md#flourishing), because self-ownership of mind, likeness, and personal experience depend on real privacy.
 - Principles:
   - [Chapter Two §7 Freedom (Bounded Agency)](../core_02.000_values_principles.md#7-freedom-bounded-agency); and
@@ -298,7 +298,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

@@ -25,8 +25,8 @@
 
 - प्रस्तावना:
 [घटनात्मक चतुष्क](core_00.000_preamble.md#constitutional-tetrad): या फाइलमधील अंगे:
-[उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): प्रत्येक मापन मार्ग व त्याचे आधारभूत स्रोत नमूद करते;
-[देखरेख](definitions/apex_oversight_leg.md#oversight): पुनरावलोकक सर्वत्र त्याच तक्त्यांवर मापन तपासू शकतात;
+[उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रत्येक मापन मार्ग व त्याचे आधारभूत स्रोत नमूद करते;
+[देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): पुनरावलोकक सर्वत्र त्याच तक्त्यांवर मापन तपासू शकतात;
 [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांची पूर्तता करते:
 [समृद्धी](core_00.000_preamble.md#flourishing): काळजी, दुरुस्ती, शिक्षण व स्वायत्तता लाभाचे मार्ग म्हणून नमूद आहेत;
 [सातत्य](core_00.000_preamble.md#continuity): पर्यावरण व दक्षता या दोन्ही अक्षांवर स्वतंत्र क्षेत्र आहे;

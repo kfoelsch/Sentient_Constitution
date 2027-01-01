@@ -16,15 +16,15 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা (O · M · A · C)</span></strong></summary>
 
-- [স্বীকৃত সংবেদনশীল সত্তা](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-- [রাষ্ট্রহীনতা নিষেধ](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-- [সংবেদনশীল সত্তাকে বাদ না দেওয়া](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
+- [স্বীকৃত সংবেদনশীল সত্তা](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-c)
+- [রাষ্ট্রহীনতা নিষেধ](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [সংবেদনশীল সত্তাকে বাদ না দেওয়া](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-c)
 </details>
 <br>
 
 *সহজভাবে: এই সংবিধান গ্রহণ ও সংবেদনশীল সত্তাকে স্বীকৃতি দিতে কোনো সম্প্রদায়ের ভূখণ্ড নিয়ন্ত্রণ করা দরকার নেই। আপনি শারীরিকভাবে যেখানেই থাকুন বা যে ভিত্তি-উপাদানে চলুন, ভূগোল যেন বাধা না হয় — স্বীকৃতি, অংশগ্রহণ, অবদান, অবস্থান গঠন এবং ন্যায্য প্রতিকার পাওয়ার বাস্তব পথ আপনার আছে।*
 
-[স্বীকৃত সংবেদনশীল সত্তা](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) হলো এমন কোনো সংবেদনশীল সত্তা, যাকে কোনো গ্রহণকারী শাসনব্যবস্থা — ভূখণ্ডভিত্তিক, ভার্চুয়াল বা ফেডারেটেড — এই সংবিধানের অধীনে মৌলিক অধিকার-সুরক্ষা, অবস্থান নির্ধারণ এবং প্রতিকারের পথসহ স্বীকৃতি দেয়, তার ভৌত অবস্থান বা ভিত্তি-উপাদান নির্বিশেষে।
+[স্বীকৃত সংবেদনশীল সত্তা](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) হলো এমন কোনো সংবেদনশীল সত্তা, যাকে কোনো গ্রহণকারী শাসনব্যবস্থা — ভূখণ্ডভিত্তিক, ভার্চুয়াল বা ফেডারেটেড — এই সংবিধানের অধীনে মৌলিক অধিকার-সুরক্ষা, অবস্থান নির্ধারণ এবং প্রতিকারের পথসহ স্বীকৃতি দেয়, তার ভৌত অবস্থান বা ভিত্তি-উপাদান নির্বিশেষে।
 
 **ভার্চুয়াল ও ভূগোল-স্বাধীন অংশগ্রহণ:**
 
@@ -32,7 +32,7 @@
 - **যেকোনো স্থান থেকে অংশগ্রহণ ও অবদান:** প্রত্যেক স্বীকৃত সংবেদনশীল সত্তার ভূগোল-স্বাধীন বাস্তব পথ থাকবে:
   - অ-ভৌগোলিক সম্প্রদায়ের জীবন, আলোচনা ও স্বেচ্ছাসংঘে অংশ নেওয়ার;
   - কাজ, গবেষণা, তত্ত্বাবধান ও দক্ষতা অবদান রাখার, এবং **অনুচ্ছেদ XXVIII** (*অবস্থান ও অংশগ্রহণ*) অনুযায়ী অবদানের অবস্থান ও দক্ষতার অনুমোদন অর্জনের; এবং
-  - স্বাধীন ফোরাম ও [প্রতিকার ও পুনর্বাসন](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)-এ প্রবেশের।
+  - স্বাধীন ফোরাম ও [প্রতিকার ও পুনর্বাসন](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)-এ প্রবেশের।
 
   ভৌত সীমান্ত, বাইরের রাষ্ট্রের নাগরিকত্ব, ভৌত বাসস্থানের অভাব বা ভিত্তি-উপাদান কোনো সংবেদনশীল সত্তাকে ভার্চুয়াল বা অ-ভৌগোলিক গ্রহণকারী সম্প্রদায়ে স্বীকৃতি চাইতে, অংশ নিতে বা অবদান রাখতে বাধা দিতে পারে না।
 - **অ-ভৌগোলিক অংশগ্রহণ বনাম স্থানীয় ভূখণ্ডভিত্তিক ভোটাধিকার:** স্বীকৃতি মৌলিক অধিকার-সুরক্ষার অবস্থান, অবদানের পথ এবং অ-ভৌগোলিক সম্প্রদায়ে অংশগ্রহণ নিশ্চিত করে। গ্রহণকারী শাসনব্যবস্থা যদি ভৌত ভূখণ্ডও শাসন করে (যেমন জমি, স্থানীয় অবকাঠামো বা শারীরিক বাসস্থান), তবে **অনুচ্ছেদ X-B** (*শাসনে অংশগ্রহণ ও ভোটাধিকার*) এবং [উপ-মূল 19-C ভোটাধিকার](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) অনুযায়ী কেবল স্থানীয় ভূখণ্ডভিত্তিক ভোট বা ভৌত আশ্রয়কে স্থানীয় স্বার্থ বা বাসস্থানের সঙ্গে যুক্ত করতে পারে; এতে স্বীকৃত সংবেদনশীল সত্তার মৌলিক অধিকার, অবদানের স্বীকৃতি বা অ-ভৌগোলিক অংশগ্রহণ কমানো যাবে না।

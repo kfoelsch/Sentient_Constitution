@@ -14,7 +14,7 @@
 
 - అత్యవసర విషయాల స్వీకరణ;
 - అత్యవసర తాత్కాలిక పరిహార అధికారం;
- - హక్కుల కనీస ప్రమాణం, [సాక్ష్య సంరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation), భద్రతకు కీలక విషయాలను గుర్తించగల మార్గం లేదా వర్గీకరణ;
- - [సాక్ష్య సంరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation) కింద రికార్డు సంరక్షణ, స్వాధీన శ్రేణి;
+ - హక్కుల కనీస ప్రమాణం, [సాక్ష్య సంరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), భద్రతకు కీలక విషయాలను గుర్తించగల మార్గం లేదా వర్గీకరణ;
+ - [సాక్ష్య సంరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) కింద రికార్డు సంరక్షణ, స్వాధీన శ్రేణి;
  - అత్యవసర ఆదేశాలను సవాలు చేసే మార్గం;
  - సాధ్యమైనప్పుడు సాధారణ వేదిక సమీక్షను పునరుద్ధరించే మార్గం.

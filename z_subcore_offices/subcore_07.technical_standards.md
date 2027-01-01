@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Standards Office**. It was added on 2026-12-14.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Standards Office**. It was added on 2026-12-14.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Standards Office*); [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*).
 > **Read with:** [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*), [Article II](../core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*), [Chapter Sixteen §3.2 Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains), [Public Risk Office](subcore_07.technical_risk.md#public-risk-office), [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office), [Public Research Evaluation Office](subcore_07.technical_research_evaluation.md#public-research-evaluation-office), [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office), [Public Ecology Office](subcore_07.resilience_ecology.md#public-ecology-office), and [Public Contracting Office](subcore_07.finance_contracting.md#public-contracting-office).
@@ -92,7 +92,7 @@ When a building agency writes its own engineering standards, it faces pressure t
 **Grounded in:**
 
 - Preamble:
-  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight) and [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability), because technical rules are open, testable, and challengeable;
+  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight) and [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability), because technical rules are open, testable, and challengeable;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Continuity](../core_00.000_preamble.md#continuity) and [Flourishing](../core_00.000_preamble.md#flourishing), because shared infrastructure, digital networks, medicines, and chemicals stay safe for sentients and ecosystems;
 - Chapter Two (*Values, Principles, and Framework*) principles:
   - [§4 Safety](../core_02.000_values_principles.md#4-safety-harm-constraint);
@@ -327,7 +327,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

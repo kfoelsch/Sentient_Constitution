@@ -48,4 +48,4 @@
 - அமைப்பைக் கலைப்பதா அல்லது அதன்மீது விளைவு விதிப்பதா என்பது விவகாரத்தை விசாரிக்கும் மன்றத்துக்குரியது; மற்றும்
 - [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) வகுக்கும் அவசரக் குழுவின் அதிகாரங்கள்.
 
-**நிதிச் சுழற்சி:** இக்கோப்பில் சுழற்சிகளால் கணக்கிடும் ஒவ்வொரு காலவரம்பும் [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) இன் ஓராண்டு [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) ஐப் பயன்படுத்தும்.
+**நிதிச் சுழற்சி:** இக்கோப்பில் சுழற்சிகளால் கணக்கிடும் ஒவ்வொரு காலவரம்பும் [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) இன் ஓராண்டு [funding cycle](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) ஐப் பயன்படுத்தும்.

@@ -25,9 +25,9 @@
 
 - 전문:
   - [헌법의 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 담는 요소.
-    - [책무](definitions/apex_accountability_leg.md#accountability): 공표된 적법절차 해임 경로로 역할 보유자를 해임할 수 있다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 단일 임명 세력은 여러 주기에 해석 기구를 지배하지 못한다.
-    - [참여](definitions/apex_participation_leg.md#participation): 누구나 역할 요건과 자신의 자격을 볼 수 있다.
+    - [책무](definitions/subcore_03.apex_accountability_leg.md#accountability): 공표된 적법절차 해임 경로로 역할 보유자를 해임할 수 있다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 단일 임명 세력은 여러 주기에 해석 기구를 지배하지 못한다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 누구나 역할 요건과 자신의 자격을 볼 수 있다.
   - [두 헌법 목표](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목표.
     - [번영](core_00.000_preamble.md#flourishing): 역할은 후원이 아닌 공표된 역량 기준으로 채운다.
     - [지속성](core_00.000_preamble.md#continuity): 승계 보장과 순환이 기관의 기능을 유지하고 포획을 막는다.

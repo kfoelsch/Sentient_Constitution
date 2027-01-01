@@ -25,9 +25,9 @@
 
 - บทนำ
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): หลักที่ไฟล์นี้นำมาใช้
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): อำนาจทุกอย่างสืบกลับไปยังตำแหน่งที่รับผิดได้
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ทดสอบแต่ละรายการจากการดำเนินงานที่สังเกตได้ ไม่ใช่คำรับรอง
-    - [Participation](definitions/apex_participation_leg.md#participation): ช่องทางโต้แย้งและมีส่วนร่วมของสถาบันต้องใช้ได้จริง
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): อำนาจทุกอย่างสืบกลับไปยังตำแหน่งที่รับผิดได้
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ทดสอบแต่ละรายการจากการดำเนินงานที่สังเกตได้ ไม่ใช่คำรับรอง
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): ช่องทางโต้แย้งและมีส่วนร่วมของสถาบันต้องใช้ได้จริง
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสองที่ไฟล์นี้สนับสนุน
     - [Flourishing](core_00.000_preamble.md#flourishing): ผู้มีสำนึกที่พึ่งพาสถาบันสามารถเชื่อถือสถานะที่รับรองได้
     - [Continuity](core_00.000_preamble.md#continuity): สิ่งที่สถาบันให้รางวัลต้องได้รับการทดสอบทั้งผลระยะสั้นและอันตรายระยะยาว

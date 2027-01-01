@@ -55,9 +55,9 @@ System方面：
 
 - 序言：
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)：本文件承担的支柱
-    - [Participation](definitions/apex_participation_leg.md#participation)：受机构影响者可以在机构评估中提出关切；
-    - [Accountability](definitions/apex_accountability_leg.md#accountability)：根据机构实际决定的事项和持有的权力对其进行评估；
-    - [Oversight](definitions/apex_oversight_leg.md#oversight)：类别越高，审查越独立；
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation)：受机构影响者可以在机构评估中提出关切；
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability)：根据机构实际决定的事项和持有的权力对其进行评估；
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight)：类别越高，审查越独立；
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两个目标
     - [Flourishing](core_00.000_preamble.md#flourishing)：只有其决定服务于受影响感知主体的机构才获得认证；
     - [Continuity](core_00.000_preamble.md#continuity)：评估在弱点威胁共享系统之前发现它们；

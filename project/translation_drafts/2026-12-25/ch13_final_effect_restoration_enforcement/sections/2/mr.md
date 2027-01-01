@@ -16,8 +16,8 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या प्रकरणातील आधारस्तंभ:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): प्रत्येक परिणाम दिसतो व परतण्याचा मार्ग सांगितलेला असतो;
-    - [समयोचितता](definitions/apex_timeliness_leg.md#timeliness): पुनर्स्थापनेचा मार्ग स्पष्ट असून लपलेली कायमची खूण नसते;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रत्येक परिणाम दिसतो व परतण्याचा मार्ग सांगितलेला असतो;
+    - [समयोचितता](definitions/subcore_03.apex_timeliness_leg.md#timeliness): पुनर्स्थापनेचा मार्ग स्पष्ट असून लपलेली कायमची खूण नसते;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): या प्रकरणाचे दोन्ही उद्देश:
     - [भरभराट](core_00.000_preamble.md#flourishing): जीवाला आपल्यासाठी काय खुले व बंद आहे हे नेहमी दिसते;
     - [सातत्य](core_00.000_preamble.md#continuity): स्थानाची पुनर्स्थापना जीवांना सामायिक जीवनातील पूर्ण सहभाग परत देते;

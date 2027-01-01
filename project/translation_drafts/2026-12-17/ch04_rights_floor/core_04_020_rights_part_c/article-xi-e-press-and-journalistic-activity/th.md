@@ -16,10 +16,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">นิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [สื่อมวลชนและกิจกรรมวารสารศาสตร์](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [O](definitions/privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [M](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [A](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [C](definitions/privacy_and_information.md#press-and-journalistic-activity-constitutional-c)
-- [การตรวจสอบเข้มงวด](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
-- [ความจำเป็น](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [ความได้สัดส่วน](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [สื่อมวลชนและกิจกรรมวารสารศาสตร์](definitions/subcore_03.continuity_privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defo-i8-press-and-journalistic-activity) · [M](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#press-and-journalistic-activity-constitutional-c)
+- [การตรวจสอบเข้มงวด](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-c)
+- [ความจำเป็น](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [ความได้สัดส่วน](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -28,7 +28,7 @@
 
 บทความนี้กำหนดความคุ้มครองที่เข้มงวดยิ่งขึ้นสำหรับกิจกรรมสื่อสารมวลชน และพื้นสิทธิด้านการรายงานเชิงวิพากษ์:
 
-- **สื่อมวลชนและกิจกรรมสื่อสารมวลชน (การพิจารณาอย่างเข้มงวดเป็นพิเศษ):** การกระทำของรัฐและผู้ดำเนินการที่มุ่งเป้ากิจกรรมสื่อสารมวลชน — การรวบรวมข่าว การคุ้มครองแหล่งข่าว การสืบสวน และการเผยแพร่ที่ทำหน้าที่เป็นวารสารศาสตร์ — ต้องผ่าน[การพิจารณาอย่างเข้มงวดเป็นพิเศษ](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny)
+- **สื่อมวลชนและกิจกรรมสื่อสารมวลชน (การพิจารณาอย่างเข้มงวดเป็นพิเศษ):** การกระทำของรัฐและผู้ดำเนินการที่มุ่งเป้ากิจกรรมสื่อสารมวลชน — การรวบรวมข่าว การคุ้มครองแหล่งข่าว การสืบสวน และการเผยแพร่ที่ทำหน้าที่เป็นวารสารศาสตร์ — ต้องผ่าน[การพิจารณาอย่างเข้มงวดเป็นพิเศษ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny)
   - ข้อกำหนดนี้ไม่ได้สร้างพื้นสิทธิแยกต่างหากสำหรับผู้มีความรู้สึกที่ถูกระบุว่าเป็นนักข่าว
   - เมื่อหน้าที่ของการกระทำคือทำให้กิจกรรมสื่อสารมวลชนเสียหาย:
     - การตรวจสอบ **ความจำเป็น** และ **ความได้สัดส่วน** ต้องเข้มงวดยิ่งขึ้น;

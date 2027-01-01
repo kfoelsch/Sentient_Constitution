@@ -15,14 +15,14 @@
 - سياق النزاهة والحوكمة: [الفصل الخامس عشر](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) لتوجيه فئة النزاهة حيث يكون التوصيف النهائي في الفصل الرابع عشر هو المصلحة الأساسية؛ و[الفصل التاسع عشر](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) حيث تتشوه جوهريًا سلطة الحكم أو الاختيار أو شرعية الرعاية.
 - اقرأ مع:
   - **المساءلة والتدقيق:**
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability),
-    - [قابلية التدقيق](definitions/transparency_and_audit.md#defo11-auditability)، وضوابط تضارب المصالح،
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [قابلية التدقيق](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability)، وضوابط تضارب المصالح،
   - **الحوافز والرقابة:**
-    - [مواءمة الحوافز](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment),
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight-constitutional),
+    - [مواءمة الحوافز](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment),
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional),
   - **الإنصاف والاستحواذ:**
-    - [الإنصاف الإجرائي](definitions/community_and_fairness.md#defp-s31-procedural-fairness), and
-    - [الاستحواذ على النظام](definitions/capture_and_resistance.md#defc-s102-system-capture).
+    - [الإنصاف الإجرائي](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), and
+    - [الاستحواذ على النظام](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture).
 - سياق التنفيذ: ضوابط مكافحة الفساد وقابلية تدقيق التأثير غير الملائم المعتمدة في [CJS-3.110 §6 — عمليات ضمان النزاهة والمرونة](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations)، وضوابط حوكمة الحوافز ورعاية التمويل المعتمدة في **[CS-19.305 — رعاية النظم الحرجة](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) و[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship) (*تخصيص الموارد ورعاية التمويل*)** حيث تكون جوهرية.
 
 </details>
@@ -30,12 +30,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
 
-- [المساءلة](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [قابلية التدقيق](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [مواءمة الحوافز](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [الرقابة](definitions/apex_oversight_leg.md#oversight-constitutional) · [O](definitions/apex_oversight_leg.md#oversight-constitutional) · [M](definitions/apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/apex_oversight_leg.md#oversight-constitutional-c)
-- [الإنصاف الإجرائي](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [الاستحواذ على النظام](definitions/capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/capture_and_resistance.md#system-capture-a) · [A](definitions/capture_and_resistance.md#system-capture-a) · [C](definitions/capture_and_resistance.md#system-capture-c)
+- [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [قابلية التدقيق](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [مواءمة الحوافز](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [O](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional) · [M](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-m) · [A](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-a) · [C](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional-c)
+- [الإنصاف الإجرائي](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [الاستحواذ على النظام](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#system-capture-c)
 
 </details>
 

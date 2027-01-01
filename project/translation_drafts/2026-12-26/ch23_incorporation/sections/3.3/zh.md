@@ -14,6 +14,6 @@
 - [corpus_institutions.md](corpus_institutions.md) (*宪法机构*)
 - [corpus_forum.md](corpus_forum.md) (*宪法司法系统*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*宪法联合结构*)
-- [**文献集**](definitions/corpus_and_authority.md#defi13-corpus)条目（[第三章 — 基础定义](core_03.000_definitions_home.md#chapter-three-foundational-definitions)）列出的其他任何**实施文本**文件
+- [**文献集**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)条目（[第三章 — 基础定义](core_03.000_definitions_home.md#chapter-three-foundational-definitions)）列出的其他任何**实施文本**文件
 
 每份纳入的实施文件仅**按已采纳的内容**，经由依**第二十一章** (*修正与批准*)和本章记录的采纳链而具有约束力。

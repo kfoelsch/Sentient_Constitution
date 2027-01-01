@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بالائی ماخذ: [باب دوم §4.1 خطرے کا سامنا](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- ساتھ پڑھیں: [یک طرفہ شماریات کا اصول](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- ساتھ پڑھیں: [یک طرفہ شماریات کا اصول](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

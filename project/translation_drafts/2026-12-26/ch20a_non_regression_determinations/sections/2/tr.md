@@ -25,8 +25,8 @@ Korumalar kimin karar verdiği yüzünden de yazılı metin yüzünden olduğu k
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın taşıdığı ayaklar:
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): değişikliğin korumayı zayıflatıp zayıflatmadığı, onu öneren veya kayba uğrayacak organın dışında karara bağlanır;
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): her karar gerekçeleriyle yayımlanır ve incelemeye açıktır;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): değişikliğin korumayı zayıflatıp zayıflatmadığı, onu öneren veya kayba uğrayacak organın dışında karara bağlanır;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): her karar gerekçeleriyle yayımlanır ve incelemeye açıktır;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): her iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): duyarlı varlıkların dayandığı korumalar daha zayıf sınıf aleyhine feda edilmez;
     - [Süreklilik](core_00.000_preamble.md#continuity): alt sınır iktidar değişimlerinde sürer;

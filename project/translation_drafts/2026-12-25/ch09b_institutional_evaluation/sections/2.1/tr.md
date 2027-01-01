@@ -9,7 +9,7 @@
 
 #### 1.1 Kim sertifikalandırılır
 
-L veya daha üst sınıftaki bir Kurum, sınıfın [§3.1 Kurum sınıfı](#31-institution-class) uyarınca belirlendiği bu Bölüm kapsamındadır. Buna hiçbir Sistem işletmeyen Kurum da dahildir: atıfta bulunacağı bir Sistem Sertifikasyon Kaydı yoktur ve sınıfı kendi etkisine göre belirlenir. Bir Kurumun **portföyü**, işlettiği, gözettiği veya esaslı biçimde kontrol ettiği Sistemler kümesidir ([Portföy](definitions/efficiency_capacity_dependency.md#defc-i33-portfolio)).
+L veya daha üst sınıftaki bir Kurum, sınıfın [§3.1 Kurum sınıfı](#31-institution-class) uyarınca belirlendiği bu Bölüm kapsamındadır. Buna hiçbir Sistem işletmeyen Kurum da dahildir: atıfta bulunacağı bir Sistem Sertifikasyon Kaydı yoktur ve sınıfı kendi etkisine göre belirlenir. Bir Kurumun **portföyü**, işlettiği, gözettiği veya esaslı biçimde kontrol ettiği Sistemler kümesidir ([Portföy](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i33-portfolio)).
 
 - **Sınıfa göre:**
   - **A, B, C ve L Sınıfları:** süreç [§3.2 Sınıfa göre ölçekleme](#32-scaling-by-class) uyarınca sınıfa göre ölçeklenerek uygulanır.

@@ -16,7 +16,7 @@
   - [Подраздел 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) и [Глава четырнадцатая](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) канонические владельцы полномочий.
 - Последующее: текст исполнения о механике пересмотра.
 - См. также:
-  - [Уровни полномочий и внутренняя иерархия](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [Уровни полномочий и внутренняя иерархия](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [Глава первая — реестр конституционной ответственности](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000);
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) о пути изменения и включении;
   - [Глава двадцать первая](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) о процедурных проверках без дублирования классификации ячеек.

@@ -22,7 +22,7 @@
 | **İncelenecek** | **Etkisi** | **Düzenlendiği yer** |
 | --- | --- | --- |
 | **Toplam büyüklük (LEQU)** | Koltuğu belirleyen ana ölçü. Katkıda doğrulanmış iyinin LEQU toplamı, ihlalde doğrulanmış anayasal kaybın toplamıdır. Bölüm On Dört tanımı ayrı kararlaştırılır. | [§8 Birleşik Orantılı LEQU Ölçeği](#8-unified-proportional-lequ-scale--contribution-and-violation-axes) |
-| **Kime ulaşır (kaç kişi, ne derinlikte, ne kadar savunmasız)** | LEQU tahminini ve fayda ya da zararın önemini ayarlar. | [§6.2 Ortak Etki Ölçekleme Kuralları](#62-shared-impact-scaling-rules); [Önemlilik](definitions/materiality_and_scrutiny.md#defo-s16-materiality) |
+| **Kime ulaşır (kaç kişi, ne derinlikte, ne kadar savunmasız)** | LEQU tahminini ve fayda ya da zararın önemini ayarlar. | [§6.2 Ortak Etki Ölçekleme Kuralları](#62-shared-impact-scaling-rules); [Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) |
 | **Süre (faydanın kalıcılığı, zararın geri döndürülemezliği)** | LEQU tahminini ayarlar. Kalıcı gözetim, kuşaklar arası fayda veya kurumun kalıcı onarımı yüksek koltuklara işaret eder. Kalıcı travma, geri alınamaz kayıp ve öz eyleme yetisine kalıcı zarar toplam kaybı artırır. | [§6.2 Ortak Etki Ölçekleme Kuralları](#62-shared-impact-scaling-rules) |
 | **Nereye ulaşır (yerler veya kurumlar)** | LEQU tahminini ayarlar. Topluluklar, kurumlar veya uygarlık ölçeğindeki fayda genişleyebilir. Bu ölçeklerde yayılan zarar toplam kayıp tahminini artırabilir. | [§6.2 Ortak Etki Ölçekleme Kuralları](#62-shared-impact-scaling-rules) |
 

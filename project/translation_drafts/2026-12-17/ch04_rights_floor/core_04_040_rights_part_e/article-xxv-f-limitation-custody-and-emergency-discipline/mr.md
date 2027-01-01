@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [प्रमाणबद्धता](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [प्रमाणबद्धता](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [राज्यविहीनता निषिद्ध](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [राज्यविहीनता निषिद्ध](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [प्रमाणबद्धता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [प्रमाणबद्धता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [राज्यविहीनता निषिद्ध](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [राज्यविहीनता निषिद्ध](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@
 
 - **आपत्काल:** अध्याय सोळा §5.1 नुसार कालमर्यादा, वैयक्तिक आधार, प्रमाणबद्ध समीक्षा आणि पुनर्स्थापना आवश्यक आहेत. सीमा सुरक्षा किंवा क्षमतेचे सर्वसाधारण दावे दीर्घ मर्यादांना समर्थन देत नाहीत. आवश्यकता व प्रमाणबद्धता स्वतंत्रपणे सिद्ध करून नोंदवावी.
 
-- **अप्रत्यक्ष नकार निषिद्ध:** प्रशासकीय व वाटप यंत्रणांचे मूल्यमापन प्रत्यक्ष परिणामाने करावे. दावेदारांना थकवणारा विलंब, संवेदनक्षम जीवांच्या गैरवगळण्याच्या तत्त्वाविरुद्ध प्रमाणपत्राधारित बहिष्कार आणि असमतुल्य सेवांकडे पाठवणे मान्य नाही. [संवेदनक्षम जीवांचे गैरवगळणे](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **अप्रत्यक्ष नकार निषिद्ध:** प्रशासकीय व वाटप यंत्रणांचे मूल्यमापन प्रत्यक्ष परिणामाने करावे. दावेदारांना थकवणारा विलंब, संवेदनक्षम जीवांच्या गैरवगळण्याच्या तत्त्वाविरुद्ध प्रमाणपत्राधारित बहिष्कार आणि असमतुल्य सेवांकडे पाठवणे मान्य नाही. [संवेदनक्षम जीवांचे गैरवगळणे](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

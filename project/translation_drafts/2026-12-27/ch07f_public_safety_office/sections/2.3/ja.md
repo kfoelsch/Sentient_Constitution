@@ -15,8 +15,8 @@
 - 前文：
   - [二つの根本的な問い](core_00.000_preamble.md#two-fundamental-questions)：他者へのリスクを明らかにし減らしても報われず、同意していないリスクに他者をさらすと利益になるなら、システムは失敗している。
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad)：
-    - [監督](definitions/apex_oversight_leg.md#oversight)：害はそれを引き起こす機関の外で数えられる。
-    - [参加](definitions/apex_participation_leg.md#participation)：どの有感覚主体も危険を報告し、数値が示すものを見られる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：害はそれを引き起こす機関の外で数えられる。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：どの有感覚主体も危険を報告し、数値が示すものを見られる。
   - [憲法の二つの目的](core_00.000_preamble.md#two-constitutional-aims)：防止できるうちに害が見えるため[継続性](core_00.000_preamble.md#continuity)、また、誰かを制限する前に主張された危険を実際の事象と照合するため[繁栄](core_00.000_preamble.md#flourishing)。
 - 第二章（*価値と原則*）の原則：
   - [§4.1 リスクへの関与](core_02.000_values_principles.md#41-engaging-risk)；

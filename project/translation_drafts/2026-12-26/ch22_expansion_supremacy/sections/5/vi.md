@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Truy xuất</span></strong></summary>
 
-- Phần trước: [Chương Hai Mươi Một mục 10.1 Tính liên tục của tính tối cao và quyền phản đối khi sửa đổi](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) tính tối cao liên tục khi sửa đổi, [Chương Ba *Hệ thống Thẩm quyền và Thứ bậc Nội bộ*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+- Phần trước: [Chương Hai Mươi Một mục 10.1 Tính liên tục của tính tối cao và quyền phản đối khi sửa đổi](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) tính tối cao liên tục khi sửa đổi, [Chương Ba *Hệ thống Thẩm quyền và Thứ bậc Nội bộ*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 - Tiểu mục: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation).
 - Phần tiếp: [§6](#6-disputes-involving-external-legal-orders) cơ quan tài phán ngoài và lộ trình xem xét nội bộ được giữ, [Chương Hai mươi](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) không thụt lùi khi vận dụng thứ bậc nội bộ.
-- Đọc cùng: [Chương Ba *Hệ thống Thẩm quyền và Thứ bậc Nội bộ*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) theo tham chiếu chéo từ văn bản có hiệu lực §4.1.
+- Đọc cùng: [Chương Ba *Hệ thống Thẩm quyền và Thứ bậc Nội bộ*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) theo tham chiếu chéo từ văn bản có hiệu lực §4.1.
 </details>
 
 <br>

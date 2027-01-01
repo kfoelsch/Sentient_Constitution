@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [همسویی انگیزه‌ها](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [همسویی انگیزه‌ها](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [اعتمادپذیری](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [اعتمادپذیری](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [عاملیت معنادار](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [عاملیت معنادار](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [همسویی انگیزه‌ها](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [همسویی انگیزه‌ها](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [اعتمادپذیری](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [اعتمادپذیری](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [عاملیت معنادار](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [عاملیت معنادار](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -31,7 +31,7 @@
 
 این ماده محدودیت‌های حق‌محور مشوق‌های اعتماد و ایمنی را تعیین می‌کند.
 
-- **همسویی اعتماد:** اگر مشوق‌ها به‌طور مادی به سوی شکست قابلیت اعتماد، پنهان‌سازی خطر، فریب یا تضعیف عاملیت فشار آورند، اتکای اصلی به اجرا، اصلاح پسینی یا هوشیاری کاربر مجاز نیست. این حداقل است و جزئیات در همسویی مشوق‌ها در فصل سه آمده است. [همسویی مشوق‌ها](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment)
+- **همسویی اعتماد:** اگر مشوق‌ها به‌طور مادی به سوی شکست قابلیت اعتماد، پنهان‌سازی خطر، فریب یا تضعیف عاملیت فشار آورند، اتکای اصلی به اجرا، اصلاح پسینی یا هوشیاری کاربر مجاز نیست. این حداقل است و جزئیات در همسویی مشوق‌ها در فصل سه آمده است. [همسویی مشوق‌ها](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment)
 
 - **همسویی ایمنی:** موجودات ذی‌شعور حق دارند در معرض نظام‌هایی با مشوق‌های مولد آسیب قابل پیش‌بینی قرار نگیرند، از جمله کاهش اعتمادپذیری، پنهان‌کردن خطر، تحریف اطلاعات و تضعیف عاملیت آگاهانه. آثار مستقیم، دیررس، غیرمستقیم و تجمیعی مشمول‌اند. فشارهای تضعیف‌کننده اعتماد باید متناسب با اثر افشا، با طراحی، محدودیت یا سازوکارهای متقابل مهار و طبق XVII-A، XVII-B، XVIII، فصل سه در موارد مربوط و تعهدات اجرایی تعیین‌شده قابل حسابرسی، اعتراض و اصلاح باشند.
 

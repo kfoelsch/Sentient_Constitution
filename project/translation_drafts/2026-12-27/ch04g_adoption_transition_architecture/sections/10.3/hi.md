@@ -12,5 +12,5 @@
 
 - अस्थायी प्रविष्टियाँ और मंजूरियाँ तय या बदली जाती हैं;
 - अंतरिम शक्तियाँ समाप्त होती हैं;
-- [अपनाने का चार्टर](definitions/adoption_and_transition.md#defc-i1-adoption-charter) प्रकाशित होता है; और
-- [अपनाने के संक्रमण का अभिलेख](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) पूरे इतिहास सहित संग्रहित होता है।
+- [अपनाने का चार्टर](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) प्रकाशित होता है; और
+- [अपनाने के संक्रमण का अभिलेख](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) पूरे इतिहास सहित संग्रहित होता है।

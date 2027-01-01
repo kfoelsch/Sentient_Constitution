@@ -7,7 +7,7 @@
 
 ##### 6.1.3 Tek Yönlü İstatistikler
 
-[Tek Yönlü İstatistik Kuralı](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) uyarınca veri her kaynaktan istatistiklere akar ve tanımladığı kişilere karşı geri dönmez:
+[Tek Yönlü İstatistik Kuralı](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule) uyarınca veri her kaynaktan istatistiklere akar ve tanımladığı kişilere karşı geri dönmez:
 
 - **Verinin akışı:**
   - **İçeri akar:** ihlal bulguları, dava dosyaları, uygulama işlemleri ve olay raporları dahil her kaynak istatistik, araştırma veya ölçümde sayılabilir;

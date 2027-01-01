@@ -48,4 +48,4 @@
 - 機関の解散またはその機関への不利益措置の命令は、その案件を審理する法廷の所管である。
 - 緊急パネルの権限は「[第16章§7 上申連鎖、能力および緊急時の継承](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession)」が定める。
 
-**資金周期：** 本ファイルで資金周期により数える期限はすべて、「[第19章§8 公共機能の継続と引継ぎ](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle)」の1年間の「[資金周期](core_18.000_governance.md#8-continuity-of-public-functions-and-handover)」を用いる。
+**資金周期：** 本ファイルで資金周期により数える期限はすべて、「[第19章§8 公共機能の継続と引継ぎ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle)」の1年間の「[資金周期](core_18.000_governance.md#8-continuity-of-public-functions-and-handover)」を用いる。

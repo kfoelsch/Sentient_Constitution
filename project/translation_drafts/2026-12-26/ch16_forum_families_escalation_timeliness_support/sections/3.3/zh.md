@@ -20,7 +20,7 @@
 **示例事项。** 本族系包括对下列事项的质疑：
 - 机构授权、被允许行动或被责成功能；
 - 受监督范围的边界与依据采纳文件的分类；
-- [机构章程](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)的范围、机构章程修订权、机构章程与行为不符，或超出章程范围的运作；
+- [机构章程](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)的范围、机构章程修订权、机构章程与行为不符，或超出章程范围的运作；
 - 依据**[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)**（*机构设计、权力分立与权限保管*）、**[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)**（*与分类相关的机构义务*）及相关层级履行和遵守机构职责；
 - 共享跨管辖或跨机构标准的本地执行；
 - 采纳方给予另一采纳方的信任程度，由其权限下的有感知者提出异议，另一采纳方不得提出（[第十三章第3.4节跨采纳方与信任等级的把关检查](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)）；

@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">همراه با</span></strong></summary>
 
-- [گواهی همسویی نظام](definitions/system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
+- [گواهی همسویی نظام](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 
 </details>
 
@@ -28,10 +28,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
 
-- [Trustworthiness](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [Trust](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) · [O](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) · [M](definitions/safety_resilience_emergency.md#wellbeing-a) · [A](definitions/safety_resilience_emergency.md#wellbeing-a) · [C](definitions/safety_resilience_emergency.md#wellbeing-c)
-- [وابستگی](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Trustworthiness](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [Trust](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [Wellbeing](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-c)
+- [وابستگی](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
 
 </details>
 
@@ -55,7 +55,7 @@
 
 دو ضمانت با هم کار می کنند تا این حق را تضمین کنند: صدور گواهینامه باعث می شود یک سیستم شایسته آن اعتماد باشد، و حقوق افراد حساس آن را صادقانه نگه می دارد.
 
-**صدور گواهینامه باعث ایجاد اعتماد از سمت سیستم می شود:** هنگامی که یک سیستم مهم تأثیر واقعی بر نحوه اتکای افراد به آن دارد، [صدور گواهینامه تراز سیستم](definitions/system_certification.md#defc-s81-system-alignment-certification) زیر [فصل هشتم](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) اعمال می شود. بررسی می کند که افراد حساس می توانند به آنها اعتماد کنند:
+**صدور گواهینامه باعث ایجاد اعتماد از سمت سیستم می شود:** هنگامی که یک سیستم مهم تأثیر واقعی بر نحوه اتکای افراد به آن دارد، [صدور گواهینامه تراز سیستم](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) زیر [فصل هشتم](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) اعمال می شود. بررسی می کند که افراد حساس می توانند به آنها اعتماد کنند:
 
 - آنچه که سیستم می گوید انجام می دهد
 - محدودیت ها و خطرات آن

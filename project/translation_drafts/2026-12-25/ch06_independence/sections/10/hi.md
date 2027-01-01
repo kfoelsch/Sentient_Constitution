@@ -18,7 +18,7 @@
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
   - [अध्याय 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
   - [अध्याय 19](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
-- साथ पढ़ें: [प्राधिकार-स्तर और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#owner-non-relocation); [अध्याय एक की उत्तरदायित्व सूची](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- साथ पढ़ें: [प्राधिकार-स्तर और आंतरिक पदानुक्रम](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation); [अध्याय एक की उत्तरदायित्व सूची](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 *सरल शब्दों में: बाद के अध्याय हर प्रक्रिया को बताते हैं कि क्या मूल्यांकित, दर्ज, निर्णीत और सुधारा जाए। यह अध्याय बताता है कि ऐसा करते समय शक्ति का पृथक्करण कैसे हो।*

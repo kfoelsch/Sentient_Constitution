@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- En amont: [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapitre cinq §3 Quand les chartes des systèmes et institutions sont requises](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- En amont: [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapitre cinq §3 Quand les chartes des systèmes et institutions sont requises](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - À lire avec: [Chapitre six §7 Modulation proportionnelle et hébergement commun](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -20,7 +20,7 @@
 
 *En termes simples : une petite entreprise gère ses affaires. Elle n’a besoin de sièges constitutionnels que pour un acte qui franchit une limite, et une politique appliquée à répétition compte une seule fois.*
 
-Une petite entreprise, dirigée par un ou quelques sentients, décide de ses affaires sans attribuer de sièges constitutionnels sauf si un acte franchit une limite selon [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) :
+Une petite entreprise, dirigée par un ou quelques sentients, décide de ses affaires sans attribuer de sièges constitutionnels sauf si un acte franchit une limite selon [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) :
 
 - **Ses propres décisions :** ce ne sont pas des actes matériellement contraignants lorsque l’entreprise ne peut déterminer les conditions du marché et que ses interlocuteurs peuvent s’en retirer :
   - ce qu’elle fabrique ou vend ;

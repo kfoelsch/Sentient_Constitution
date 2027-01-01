@@ -10,15 +10,15 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적하다</span></strong></summary>
 
-- [§6.1 정정 및 구제](core_02.000_values_principles.md#61-correction-and-remedy) · [§4 안전](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 진실](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) · [XVII-A](#article-xvii-a-reliability-and-trustworthiness-baseline) · [시스템 정렬 인증](definitions/system_certification.md#defc-s81-system-alignment-certification) · [§8.2](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) · [§5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) · [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity)
+- [§6.1 정정 및 구제](core_02.000_values_principles.md#61-correction-and-remedy) · [§4 안전](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 진실](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) · [XVII-A](#article-xvii-a-reliability-and-trustworthiness-baseline) · [시스템 정렬 인증](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [§8.2](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) · [§5](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) · [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 규정 준수</span></strong></summary>
 
-- [시정 및 교정](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [구제시스템](definitions/accountability_and_redress.md#remedy-system) · [O](definitions/accountability_and_redress.md#remedy-system) · [M](definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [A](definitions/accountability_and_redress.md#remedy-system-constitutional-a) · [C](definitions/accountability_and_redress.md#remedy-system-constitutional-c)
-- [시기적절한 해결](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [시정 및 교정](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [구제시스템](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system-constitutional-c)
+- [시기적절한 해결](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 </details>
 
 <br>
@@ -30,7 +30,7 @@
   - 교정에 대한 실질적인 접근; 그리고
   - 비례적인 교정.
   중대한 영향에 대한 시정 및 교정은 다음에 의해 관리됩니다. **3장** 독립적인 정의(*시정 및 교정*).
-- **치료 시스템 내구성:** 구제에는 실제가 필요하다 [구제시스템](definitions/accountability_and_redress.md#remedy-system) — 서류상 구제 경로가 아닌 지속적인 제도적 역량 — 책임 있는 사람이 수정 비용을 부담함 [§6.1](core_02.000_values_principles.md#61-correction-and-remedy) (*정정 및 구제*)가 필요합니다.
+- **치료 시스템 내구성:** 구제에는 실제가 필요하다 [구제시스템](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system) — 서류상 구제 경로가 아닌 지속적인 제도적 역량 — 책임 있는 사람이 수정 비용을 부담함 [§6.1](core_02.000_values_principles.md#61-correction-and-remedy) (*정정 및 구제*)가 필요합니다.
 - **시기적절한 시정:** 실제 액세스에는 다음이 포함됩니다.
   - 시간제한 섭취;
   - 승인; 그리고

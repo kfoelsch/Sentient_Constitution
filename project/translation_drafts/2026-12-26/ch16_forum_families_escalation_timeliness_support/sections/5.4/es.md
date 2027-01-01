@@ -29,7 +29,7 @@ Estas reglas fijan la frecuencia de revisión y qué cuenta como demora:
   - demora autogenerada, capas procesales, elección oportunista de foro o fragmentación de registros usadas para prolongar la resolución sin justificación por hitos;
   - tratar alegaciones como datos de legitimación verificados para ganar tiempo ([Subnúcleo 10-B §4.5 Control de entradas verificadas](subcore_10.020_standing_assessment.md#45-verified-input-gate));
   - tratar el carácter restringido de pruebas o la disputa sobre acceso a información restringida como razón para una columna más lenta, plazo mayor o continuación (las pruebas restringidas no ralentizan el plazo);
-  - [Captura de vías de resolución](definitions/capture_and_resistance.md#capture-of-resolution-pathways) mediante demora, opacidad o sesgo de quien resuelve;
+  - [Captura de vías de resolución](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) mediante demora, opacidad o sesgo de quien resuelve;
   - tratar un objetivo de volumen, cierre o expediente alcanzado como resolución oportuna mientras continúa el daño objeto del asunto;
   - afirmaciones de eficiencia contrarias a [§9.2 Eficiencia constitucional](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) del Capítulo Dos que:
     - omiten verificar hechos;

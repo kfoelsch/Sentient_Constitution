@@ -50,8 +50,8 @@
 - **అమలు, రక్షణ:**
   - పౌర అమలు;
   - రక్షణ చర్య;
-  - [ఆధారాల పరిరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [ఆధారాల పరిరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **పరిహారం, తాళాలు, సమానమైనవి:**
-  - పరిహారం కోరడం, అందించడం లేదా అమలు ([పరిహార వ్యవస్థ](definitions/accountability_and_redress.md#remedy-system));
-  - [స్థితి స్థిరీకరణ](definitions/standing.md#defa311-standing-lock) జోడింపు లేదా అమలు; లేదా
+  - పరిహారం కోరడం, అందించడం లేదా అమలు ([పరిహార వ్యవస్థ](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [స్థితి స్థిరీకరణ](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) జోడింపు లేదా అమలు; లేదా
   - పోల్చదగిన జవాబుదారీతన చర్య.

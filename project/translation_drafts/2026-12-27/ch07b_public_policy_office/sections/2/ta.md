@@ -26,9 +26,9 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பு நான்கிணை](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பின் அடிப்படைகள்:
-    - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): கொள்கையின் வாக்குறுதியான விளைவுகள் எழுதப்பட்டு நடந்தவற்றுடன் ஒப்பிடப்படுகின்றன;
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): முன்மொழிந்து முடிவெடுக்கும் அமைப்புக்கு வெளியே மதிப்பீடு நடக்கிறது;
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): பாதிக்கப்படும் உணர்வுள்ள உயிர்கள் முடிவுக்கு முன் மதிப்பீட்டைப் படிக்கலாம்;
+    - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): கொள்கையின் வாக்குறுதியான விளைவுகள் எழுதப்பட்டு நடந்தவற்றுடன் ஒப்பிடப்படுகின்றன;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): முன்மொழிந்து முடிவெடுக்கும் அமைப்புக்கு வெளியே மதிப்பீடு நடக்கிறது;
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): பாதிக்கப்படும் உணர்வுள்ள உயிர்கள் முடிவுக்கு முன் மதிப்பீட்டைப் படிக்கலாம்;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இரு நோக்கங்களும்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): கொள்கைகள் நல்வாழ்வுக்குச் செய்வதைக் கொண்டு மதிப்பிடப்படும், கூறுவதைக் கொண்டு அல்ல;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): தோல்வியுறும் கொள்கைகள் கண்டறியப்பட்டுத் திருத்தப்படும்;

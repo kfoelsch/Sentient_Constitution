@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">অনুসরণ</span></strong></summary>
 
 - ঊর্ধ্বতন উৎস: [অনুচ্ছেদ XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*পর্যায়ক্রমিক গ্রহণ ও অধিকার-ন্যূনতমের ধারাবাহিকতা*), [অনুচ্ছেদ XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*সংযমের কর্তব্য, সরবরাহের কর্তব্য ও প্রয়োগের প্রস্তুতি*), and [অনুচ্ছেদ XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*ব্যর্থতায় বহির্গমন, ভিত্তি পুনর্নির্ধারণ ও অনুসরণযোগ্যতা*).
-- সঙ্গে পড়ুন: [§11 অধিকার-ন্যূনতম অর্জনের নিবন্ধন](#11-rights-floor-attainment-ledger) and [সংযমের নথি](definitions/adoption_and_transition.md#defc-i45-restraint-record).
+- সঙ্গে পড়ুন: [§11 অধিকার-ন্যূনতম অর্জনের নিবন্ধন](#11-rights-floor-attainment-ledger) and [সংযমের নথি](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record).
 
 </details>
 

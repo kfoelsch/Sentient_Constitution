@@ -26,8 +26,8 @@
 
 - 序言：
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): 本文件体现的支柱:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): 地位基于已确定事实，使功绩和归责归于正确对象;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): 任何人依赖事实前先核实并记录;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): 地位基于已确定事实，使功绩和归责归于正确对象;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): 任何人依赖事实前先核实并记录;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): 本文件服务的两个目标:
     - [Flourishing](core_00.000_preamble.md#flourishing): 不依传闻或人气评判有感知者;
     - [Continuity](core_00.000_preamble.md#continuity): 可靠记录使地位系统长期可信;

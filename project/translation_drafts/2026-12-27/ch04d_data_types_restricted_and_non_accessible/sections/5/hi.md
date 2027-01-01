@@ -13,12 +13,12 @@
 **पहुँच की स्थिति:** मूलतः प्रतिबंधित ([Subcore 4-A §4 पहुँच की स्थिति के वर्ग](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 डेटा वर्गीकरण](subcore_04.010_data_types.md#7-data-classifications))।
 
 **निजता के संबंधित आधार:**
-- [सूचनात्मक निजता](definitions/privacy_and_information.md#defc22-privacy-informational) — व्यक्तिगत और प्रतिरूप संबंधी जानकारी
-- [पहचान डेटा संरक्षण](definitions/privacy_and_information.md#defc21-identity-data-protection) — पहचान से जुड़े अनुमान
-- [प्रतिरूप और दस्तावेजी चित्रण की व्यवस्था](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) और [अनुच्छेद IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*प्रतिरूप और प्रतिष्ठा पर स्वामित्व*) — प्रतिरूप और आवाज
+- [सूचनात्मक निजता](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — व्यक्तिगत और प्रतिरूप संबंधी जानकारी
+- [पहचान डेटा संरक्षण](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — पहचान से जुड़े अनुमान
+- [प्रतिरूप और दस्तावेजी चित्रण की व्यवस्था](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) और [अनुच्छेद IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*प्रतिरूप और प्रतिष्ठा पर स्वामित्व*) — प्रतिरूप और आवाज
 - [अनुच्छेद VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*शरीर पर स्वामित्व*) — स्वास्थ्य, बायोमेट्रिक और आधार से जुड़े रिकॉर्ड
 - [अनुच्छेद IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*अनुभवजन्य और व्युत्पन्न डेटा अधिकार*) — चेतन प्राणी का अपने संवादों से निकला डेटा
-- [निगरानी की सीमा](definitions/privacy_and_information.md#defc24-surveillance-boundary) — चेतन प्राणियों का अभिलेखन, निगरानी और गतिविधि का पता लगाना
+- [निगरानी की सीमा](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — चेतन प्राणियों का अभिलेखन, निगरानी और गतिविधि का पता लगाना
 
 **परिभाषा:** पहचाने गए या यथोचित रूप से पहचाने जा सकने वाले चेतन प्राणी, मृत प्राणी सहित, के बारे में जानकारी और वह जानकारी जिसे अकेले या अन्य यथोचित उपलब्ध जानकारी के साथ उससे जोड़ा जा सकता है। इसमें व्यक्तिगत, संबंधपरक, व्यवहार, स्वास्थ्य, वित्त, पहचान, कर्ता-निर्धारण और भागीदारी की जानकारी तथा प्राणी के बारे में अनुमान शामिल हैं। छद्मनाम, नाम हटाना, पहले प्रकाशन या धारक बदलना प्रकार I का व्यवहार समाप्त नहीं करते, जब तक दोबारा पहचान यथोचित रूप से संभव है। पहचान और सत्यापन की सामग्री, जैसे प्रमाण-पत्र, कुंजियाँ, हस्ताक्षर और पहचानकर्ता, पहचान या प्रमाणीकरण का कार्य करते समय **प्रकार K भी** है ([§6 प्रकार K](#6-type-k-key--identity-and-verification-data))। उदाहरण:
 - **प्रमाण-पत्र और पहचानकर्ता:**

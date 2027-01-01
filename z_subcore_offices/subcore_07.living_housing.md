@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Housing Office**. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Housing Office**. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Housing Office*); [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
 > **Read with:** [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*); [Public Standards Office](subcore_07.technical_standards.md#public-standards-office); [Subcore 4-I §4.2 Civil Months](../subcore_04.090_civil_calendar.md#42-civil-months), for rent and home utilities by the workday.
@@ -84,7 +84,7 @@ Public Housing Office is the constitutional owner of **the public watch over hou
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §3 Foundational Objective: Wellbeing](../core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (2.000 §3); [Chapter Two §4 Safety](../core_02.000_values_principles.md#4-safety-harm-constraint) (2.000 §4).
-- Read with: [Essential-Environment Non-Commodification](../z_subcore_definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification).
+- Read with: [Essential-Environment Non-Commodification](../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification).
 
 </details>
 
@@ -186,7 +186,7 @@ Each year the office publishes a housing report for each tier. It says:
 - **What would help:** options an assembly could adopt, with their likely costs and side effects. The office recommends, and the assembly decides; and
 - **What came of the last report:** which options were adopted, and what they did.
 
-Where prices or market pressure threaten to shut sentients out of homes at scale, the report says so plainly, as evidence under [Essential-Environment Non-Commodification](../z_subcore_definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification).
+Where prices or market pressure threaten to shut sentients out of homes at scale, the report says so plainly, as evidence under [Essential-Environment Non-Commodification](../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification).
 
 <a id="5-a-home-for-every-sentient"></a>
 ### 5. A Home for Every Sentient
@@ -459,7 +459,7 @@ These powers protect sentients, and may never be used to clear them out:
   - **No other purpose:** an order or ruling may not serve to make way for development, lower the price of land, remove a group, or punish a complaint.
   - **No gain from the land:** land that the office buys is not sold for homes while the place is not viable. If that changes, those who left are offered it first.
 - **Safeguards:**
-  - **The same test everywhere:** the office publishes how often it uses each power, by area and income. A pattern that falls more heavily on one group gets [high scrutiny](../z_subcore_definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny).
+  - **The same test everywhere:** the office publishes how often it uses each power, by area and income. A pattern that falls more heavily on one group gets [high scrutiny](../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny).
   - **Kept apart inside the office:** staff who buy, sell, or fund homes take no part in an order or a ruling.
   - **Nothing lost while a challenge is open:** no home is torn down until the challenge is decided, unless it could fall on someone.
 
@@ -572,7 +572,7 @@ For healthy homes:
 <a id="102-capacity"></a>
 #### 10.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="103-security-incidents"></a>
 #### 10.3 Security Incidents

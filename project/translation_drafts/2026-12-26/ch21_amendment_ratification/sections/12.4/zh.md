@@ -12,7 +12,7 @@
 
 - 上游为[§12.2](#122-adoption-document) 采纳文件。
 - 下游为[第XXXIII-A条](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（*分阶段采纳与权利底线连续性*）（采纳过渡记录内容及最终关口）及[第十三章第3.4节 跨采纳者及信任等级的守门检查](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)（13.000 §3.4）。
-- 参阅[采纳过渡记录](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)及[采纳章程](definitions/adoption_and_transition.md#defc-i1-adoption-charter)。
+- 参阅[采纳过渡记录](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record)及[采纳章程](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)。
 </details>
 
 <br>

@@ -15,4 +15,4 @@ Benimseyenler dahil edilen **uygulama metni** kayıtları için **denetlenebilir
 - muhafaza edenin kimliği ve
 - kökeni ve geçerli kapsamı belirlemeye yeterli biçimde benimseme belgesiyle bağlantı.
 
-Zincirdeki benimseme kayıtları ve yukarıda gereken muhafaza kayıtları [Temel Kayıtlar](definitions/forums_and_routing.md#defa24-essential-record) sayılır. Her birinin farklı bölgelerde en az üç ayrı yerde, farklı muhafızlarda çevrimdışı fiziksel yedeği olmalıdır.
+Zincirdeki benimseme kayıtları ve yukarıda gereken muhafaza kayıtları [Temel Kayıtlar](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) sayılır. Her birinin farklı bölgelerde en az üç ayrı yerde, farklı muhafızlarda çevrimdışı fiziksel yedeği olmalıdır.

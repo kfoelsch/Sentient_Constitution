@@ -8,7 +8,7 @@
 <a id="52-warnings-and-naming"></a>
 #### 5.2 Avisos e identificação
 
-O escritório publica um **aviso** quando constata um risco crível e material para terceiros que não está sendo enfrentado. Publica um **aviso urgente** quando o risco é plausivelmente de [dano irreversível](definitions/harm_and_proportionality.md#defa16-irreversible-harm) ou [risco existencial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) e pode ocorrer antes que a revisão ordinária possa agir. Cada aviso
+O escritório publica um **aviso** quando constata um risco crível e material para terceiros que não está sendo enfrentado. Publica um **aviso urgente** quando o risco é plausivelmente de [dano irreversível](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) ou [risco existencial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) e pode ocorrer antes que a revisão ordinária possa agir. Cada aviso
 
 - **Expõe a conclusão**
   - **Risco e fatores** O risco, suas causas raízes e fatores interdependentes, e quais fatores examinados foram considerados materiais ou não materiais, com os motivos.

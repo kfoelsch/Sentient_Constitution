@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Inspection Office**, which follows Public Housing Office. It was added on 2026-12-26. Until then its §4 to §7 were §8 of Public Safety Office.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Inspection Office**, which follows Public Housing Office. It was added on 2026-12-26. Until then its §4 to §7 were §8 of Public Safety Office.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Inspection Office*); [Article XVIII-E](../core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*).
 > **Read with:** [Public Safety Office](subcore_07.oversight_safety.md#public-safety-office) and [Public Risk Office](subcore_07.technical_risk.md#public-risk-office).
@@ -95,7 +95,7 @@ Without inspections, a danger is found only once someone is hurt or speaks up. T
 **Grounded in:**
 
 - Preamble:
-  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight), because someone outside a place looks at how safe it is; and
+  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight), because someone outside a place looks at how safe it is; and
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Continuity](../core_00.000_preamble.md#continuity), because danger is removed while harm can still be prevented.
 - Principles:
   - [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk).
@@ -204,7 +204,7 @@ An inspector may enter an institution's workplace to look for danger under [Arti
 Entry depends on the kind of place:
 
 - **Workplaces and public places:** an inspector may enter at reasonable times, with or without notice, and at any time on a credible report of immediate danger.
-- **Homes:** an inspector enters a home only for one of the three reasons in [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*): consent, an immediate danger of death or serious injury, or a [warrant](../z_subcore_definitions/privacy_and_information.md#defo-i9-warrant). Work done in a home does not open the home.
+- **Homes:** an inspector enters a home only for one of the three reasons in [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*): consent, an immediate danger of death or serious injury, or a [warrant](../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defo-i9-warrant). Work done in a home does not open the home.
 
 <a id="52-how-an-inspector-acts"></a>
 #### 5.2 How an Inspector Acts
@@ -222,7 +222,7 @@ An inspection leaves these protections whole:
 
 - **Bodies and minds:** an inspection never covers a sentient's body, mind, or internal states.
 - **Silence:** each sentient keeps the right of silence under [Article XI-D](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*). Safety records and required disclosures stay open to the inspector.
-- **No retaliation:** a sentient who speaks to an inspector is protected as [Protected Reporting (Whistleblowing)](../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states.
+- **No retaliation:** a sentient who speaks to an inspector is protected as [Protected Reporting (Whistleblowing)](../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) states.
 
 <a id="6-findings-and-follow-up"></a>
 ### 6. Findings and Follow-Up
@@ -441,7 +441,7 @@ The office watches at least these processes:
 <a id="102-capacity"></a>
 #### 10.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="103-security-incidents"></a>
 #### 10.3 Security Incidents

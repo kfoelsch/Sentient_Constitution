@@ -6,15 +6,15 @@
 <summary><strong><span style="color: #2563eb;">অনুসরণসূত্র</span></strong></summary>
 
 - পূর্বসূত্র: নীতিমালা: অধ্যায় দুই [§5 সত্য](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 আস্থা](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), এবং [§12.2 জ্ঞানসংক্রান্ত প্রকাশের সীমাবদ্ধতা](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints)।
-- সঙ্গে পড়ুন: অধ্যায় তিনের [আস্থা](definitions/stewardship_and_trust.md#defc41-trust) এবং [আস্থাযোগ্যতা](definitions/stewardship_and_trust.md#defc43-trustworthiness), অযৌক্তিক আস্থা কী এবং আস্থাযোগ্যতা কীভাবে মূল্যায়িত হয় তা বুঝতে।
+- সঙ্গে পড়ুন: অধ্যায় তিনের [আস্থা](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) এবং [আস্থাযোগ্যতা](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness), অযৌক্তিক আস্থা কী এবং আস্থাযোগ্যতা কীভাবে মূল্যায়িত হয় তা বুঝতে।
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা (O · M · A · C)</span></strong></summary>
 
-- [আস্থা](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [আস্থাযোগ্যতা](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [সত্য (সাংবিধানিক সীমা)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [আস্থা](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [আস্থাযোগ্যতা](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [সত্য (সাংবিধানিক সীমা)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

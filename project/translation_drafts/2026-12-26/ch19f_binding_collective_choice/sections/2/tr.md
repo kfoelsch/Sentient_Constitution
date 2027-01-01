@@ -26,9 +26,9 @@ Bağlayıcı oylamanın adaleti kurallarına bağlıdır. Her benimseyen oylama 
 
 - Başlangıç:
   - [Anayasal dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın taşıdığı ayaklar:
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): her bağlayıcı seçim denetlenebilir sonuç kaydı bırakır;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): sonuçlar bağımsız doğrulamaya açıktır;
-    - [Katılım](definitions/apex_participation_leg.md#participation): etkilenenler bağlayıcı seçimden önce dinlenir;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): her bağlayıcı seçim denetlenebilir sonuç kaydı bırakır;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): sonuçlar bağımsız doğrulamaya açıktır;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): etkilenenler bağlayıcı seçimden önce dinlenir;
   - [İki anayasal amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): duyarlı varlıklar kendilerini bağlayan seçimlerde adil söz hakkına sahiptir;
     - [Süreklilik](core_00.000_preamble.md#continuity): uyuşmazlıklar tüm tarafların güvenebileceği süreçle çözülür;

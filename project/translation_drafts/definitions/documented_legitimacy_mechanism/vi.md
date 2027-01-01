@@ -1,6 +1,6 @@
 # Def.I-I6 - vi
 
-<!-- AI-assisted draft, unreviewed. Source: definitions/corpus_and_authority.md, definition SHA-256 cb47df3d772977779dd8d8ea4dc1d1e878e76e4debcf3727a5522f61a2a77e63. -->
+<!-- AI-assisted draft, unreviewed. Source: definitions/corpus_and_authority.md, definition SHA-256 964804ae81f6668dde296f8cbb16be30574abbb8c136558f8a7496980943362a. -->
 
 <a id="documented-legitimacy-mechanism"></a>
 
@@ -19,10 +19,10 @@
   - [Điều X-B: Tham gia quản trị và quyền bỏ phiếu](../../../../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement);
   - [Điều XIV-A: Sự tham gia và đại diện trong hệ thống bên liên quan](../../../../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation).
 - Đọc cùng với:
-  - [Lớp Hợp đồng Hiến định](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer),
-  - [Lựa chọn Hiến định Nền tảng](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice),
-  - [Quản trị](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance),
-  - [Khả năng phản biện](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - [Lớp Hợp đồng Hiến định](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer),
+  - [Lựa chọn Hiến định Nền tảng](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice),
+  - [Quản trị](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance),
+  - [Khả năng phản biện](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
 - Lớp: **Lớp Hợp đồng Hiến định (CCL)**. Phân biệt với **Sự tham gia trong Hệ thống Bên liên quan (SSP)** bên trong các hệ thống đã được cho phép.
 
 </details>
@@ -44,27 +44,27 @@
     - **Không thể dùng để biện hộ:** không điều nào sau đây cho phép bất kỳ ai cai quản:
       - im lặng, chỉ sử dụng hệ thống, hiện diện trên thị trường hoặc sự phù hợp trong tiếp thị; hay
       - tập quán bất thành văn hoặc quy tắc chưa công bố.
-  - **Ngoài phạm vi:** các quyết định thông thường của bên liên quan trong hệ thống đã được cho phép, tuân theo [Trọng số của Bên liên quan](../../../../z_subcore_definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) theo Điều X-C (Vai trò và quyền tham gia của bên liên quan) và Điều XIV (Sự tham gia, đại diện và thủ tục công bằng trong hệ thống bên liên quan).
+  - **Ngoài phạm vi:** các quyết định thông thường của bên liên quan trong hệ thống đã được cho phép, tuân theo [Trọng số của Bên liên quan](../../../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) theo Điều X-C (Vai trò và quyền tham gia của bên liên quan) và Điều XIV (Sự tham gia, đại diện và thủ tục công bằng trong hệ thống bên liên quan).
 <a id="documented-legitimacy-mechanism-a"></a>
 - **Cách đo lường và đánh giá**
-  - **Thước đo chính:** [Nhóm đo lường trách nhiệm giải trình](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — Cấu trúc phần thưởng, quyền lực thị trường và trách nhiệm giải trình có giúp nghĩa vụ được thực hiện trên thực tế không? Hãy hỏi liệu yêu sách cai quản có thể truy về một quy tắc đã công bố, có thể kiểm toán, mà người được cai quản có thể kiểm tra và phản biện hay không. Quy mô, mức độ phổ biến hay sự kiểm soát không phải căn cứ.
+  - **Thước đo chính:** [Nhóm đo lường trách nhiệm giải trình](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) — Cấu trúc phần thưởng, quyền lực thị trường và trách nhiệm giải trình có giúp nghĩa vụ được thực hiện trên thực tế không? Hãy hỏi liệu yêu sách cai quản có thể truy về một quy tắc đã công bố, có thể kiểm toán, mà người được cai quản có thể kiểm tra và phản biện hay không. Quy mô, mức độ phổ biến hay sự kiểm soát không phải căn cứ.
 
     **Đánh giá chính:**
     - **Có cơ chế hợp lệ không?**
       - Kiểm tra xem cơ chế có tồn tại, đã được lựa chọn có chủ ý và được công bố ở nơi những người chịu ảnh hưởng có thể tìm thấy không.
       - Kiểm tra xem cơ chế có thuộc một nhóm được công nhận trong [Chương Mười Chín §3.1 Các nhóm cơ chế, khả năng kiểm toán và tính đa nguyên](../../../../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism), hoặc là một cơ chế lai vượt qua các điều kiện chính danh của Điều XIV-A (Sự tham gia và đại diện trong hệ thống bên liên quan) không.
     - **Có thể kiểm toán và phản biện không?**
-      - Kiểm tra khả năng kiểm toán. Hồ sơ phải cho thấy phạm vi thẩm quyền, tần suất gia hạn hoặc cho phép lại và giới hạn thực chất của quyền lực được ủy quyền, tương xứng với phân loại hệ thống và [Tác động Thực chất](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact).
-      - Kiểm tra xem có con đường [có thể phản biện](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) khi việc cho phép bị tranh chấp, chệch hướng hoặc bị chiếm đoạt không, và khi khả thi, có con đường dẫn tới kế nhiệm hòa bình hoặc cho phép lại không.
+      - Kiểm tra khả năng kiểm toán. Hồ sơ phải cho thấy phạm vi thẩm quyền, tần suất gia hạn hoặc cho phép lại và giới hạn thực chất của quyền lực được ủy quyền, tương xứng với phân loại hệ thống và [Tác động Thực chất](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact).
+      - Kiểm tra xem có con đường [có thể phản biện](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) khi việc cho phép bị tranh chấp, chệch hướng hoặc bị chiếm đoạt không, và khi khả thi, có con đường dẫn tới kế nhiệm hòa bình hoặc cho phép lại không.
     - **Trường hợp đặc biệt:**
-      - Khi cơ chế quyết định [Lựa chọn Hiến định Nền tảng](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), kiểm tra xem mỗi thực thể có cảm nhận đủ quyền có lá phiếu ngang nhau theo mức sàn bình đẳng chính trị không ([Chương Mười Chín §6.1 Quyền và điều kiện đủ tư cách](../../../../core_19.000_governance.md#61-entitlement-and-eligibility)).
+      - Khi cơ chế quyết định [Lựa chọn Hiến định Nền tảng](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice), kiểm tra xem mỗi thực thể có cảm nhận đủ quyền có lá phiếu ngang nhau theo mức sàn bình đẳng chính trị không ([Chương Mười Chín §6.1 Quyền và điều kiện đủ tư cách](../../../../core_19.000_governance.md#61-entitlement-and-eligibility)).
       - Khi dùng hình thức chọn ngẫu nhiên, áp dụng mức sàn liêm chính của việc chọn ngẫu nhiên trong Chương Mười Chín §3.1 (Các nhóm cơ chế, khả năng kiểm toán và tính đa nguyên).
 <a id="documented-legitimacy-mechanism-c"></a>
 - **Điều phải được bảo đảm**
   - **Thất bại chính:** tuyên bố hoặc thực thi thẩm quyền cai quản mà không có cơ chế chính danh được lập thành văn bản, hoặc coi im lặng, việc sử dụng, sự hiện diện trên thị trường hay xây dựng thương hiệu là cơ chế đó.
   - **Thất bại thứ cấp:** cơ chế không thể kiểm toán hoặc phản biện — điều khoản chưa công bố, không có đường phản biện, hoặc sự tiếp nối quyền lực không thể xem xét lại khi có thể cho phép lại.
   - **Thất bại cấp ba:**
-    - đưa trọng số theo tác động vào cơ chế để né mức sàn bình đẳng chính trị đối với [Lựa chọn Hiến định Nền tảng](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice); hoặc
+    - đưa trọng số theo tác động vào cơ chế để né mức sàn bình đẳng chính trị đối với [Lựa chọn Hiến định Nền tảng](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice); hoặc
     - dùng việc chọn ngẫu nhiên, hội nghị hay các hình thức tham gia khác làm màn trình diễn chính danh trong khi một thẩm quyền có lợi ích liên quan kiểm soát chương trình, chứng cứ, điều phối hoặc phản hồi.
 
 ---

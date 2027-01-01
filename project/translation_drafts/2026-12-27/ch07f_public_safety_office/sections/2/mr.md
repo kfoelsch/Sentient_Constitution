@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">स्रोत</span></strong></summary>
 
 - मूळ स्रोत: [अध्याय दोन §4.1 जोखमीला सामोरे जाणे](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- सोबत वाचा: [एकमार्गी सांख्यिकी नियम](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- सोबत वाचा: [एकमार्गी सांख्यिकी नियम](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

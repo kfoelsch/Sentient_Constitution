@@ -23,7 +23,7 @@
 
 **الغرض:** يجيب المتن الفرعي 10-F عن السؤال 3 في مسار المكانة، ما الذي يترتب على سجلات المكانة المتحقق منها. يثبت [المتن الفرعي 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) ما حدث (السؤال 1)، ويقيس [المتن الفرعي 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) مدى جودته أو سوئه (السؤال 2). يعد هذا الملف كليهما ثابتًا ويحوّل السجلات إلى نتائج وفق [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad) و[الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims).
 
-**[مسار مقيد](definitions/standing.md#defa35-gated-pathway)** مسار محدد من الأدوار أو الامتيازات أو أنواع الوصول يمكن لأثر المكانة فتحه أو تقييده أو إغلاقه، مثل التصويت على الحوكمة أو تولي السلطة في مؤسسة أو الخدمة في منتدى. يسرد [الفصل الثاني عشر §3.2 الوقاية — قيود المكانة العامة](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) الأنواع.
+**[مسار مقيد](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)** مسار محدد من الأدوار أو الامتيازات أو أنواع الوصول يمكن لأثر المكانة فتحه أو تقييده أو إغلاقه، مثل التصويت على الحوكمة أو تولي السلطة في مؤسسة أو الخدمة في منتدى. يسرد [الفصل الثاني عشر §3.2 الوقاية — قيود المكانة العامة](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) الأنواع.
 
 **الدور:** موضع هذا الملف:
 

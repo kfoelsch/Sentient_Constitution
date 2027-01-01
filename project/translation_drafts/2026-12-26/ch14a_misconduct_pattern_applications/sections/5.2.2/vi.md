@@ -14,17 +14,17 @@
   - quy tắc, hành vi hay thay đổi có hiệu lực theo Hiến pháp này;
   - cách quy trình hiến định như xem xét, công bố và giám sát hoạt động thực tế;
 - **Sàn và phản đối:**
-  - Sàn Quyền **Chương Bốn** hoặc [Ràng buộc Hiến định](definitions/corpus_and_authority.md#defi12-constitutional-constraint) khác;
-  - [Khả năng Phản đối](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - Sàn Quyền **Chương Bốn** hoặc [Ràng buộc Hiến định](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) khác;
+  - [Khả năng Phản đối](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
 - **Khắc phục, hồ sơ và vũ lực:**
-  - tiếp cận biện pháp khắc phục ([Hệ thống khắc phục](definitions/accountability_and_redress.md#remedy-system));
-  - [Toàn vẹn Hồ sơ](definitions/accountability_and_redress.md#defa-s118-record-integrity) hoặc [Bảo toàn chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation); hoặc
-  - [Sử dụng Vũ lực](definitions/force_and_coercion.md#defa45-use-of-force) hoặc [Cưỡng ép và Thao túng](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) nhằm vào thẩm quyền hiến định.
+  - tiếp cận biện pháp khắc phục ([Hệ thống khắc phục](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [Toàn vẹn Hồ sơ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) hoặc [Bảo toàn chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); hoặc
+  - [Sử dụng Vũ lực](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) hoặc [Cưỡng ép và Thao túng](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) nhằm vào thẩm quyền hiến định.
 
 Trong trường hợp đó, tất cả điều sau áp dụng:
 
 - Vụ việc được chuyển để xem xét hành vi sai trái phản hiến pháp.
-- Nghĩa vụ [Bảo toàn chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation) áp dụng.
+- Nghĩa vụ [Bảo toàn chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) áp dụng.
 - Áp dụng bảo đảm báo cáo được bảo vệ.
 - Áp dụng kiềm chế tạm thời khi cần ngăn tổn hại tiếp diễn.
 

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Предшествующее положение: [Глава девятнадцать §6.3 Требования к разрешению решений при обязательном выборе заинтересованных сторон](core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
-- См. вместе с: [Def.P2 Обязательный выбор заинтересованных сторон](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+- См. вместе с: [Def.P2 Обязательный выбор заинтересованных сторон](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 
 </details>
 
@@ -22,11 +22,11 @@
 
 Когда существенное разногласие требует **обязательного выбора заинтересованных сторон** в рамках уже разрешенной системы, учреждения или ограниченной области решений, процесс должен соответствовать следующим определениям Главы три, где находятся действующая спецификация и разложение O/M/A/C.
 
-- **Структурированная последовательность, сначала местное обсуждение, множественная оценка, возобновление:** [Обязательный выбор заинтересованных сторон — требования к разрешению решений](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process).
-- **Представительство заинтересованных сторон и пределы веса:** [Представительство и пределы веса заинтересованных сторон (обязательный выбор)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) (также упоминается в [Глава девятнадцать §6.1 Право и допуск](core_18.000_governance.md#61-entitlement-and-eligibility)).
-- **Порядок разрешения столкновений прав заинтересованных сторон:** [Запись столкновения прав заинтересованных сторон (обязательный выбор)](definitions/collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice) — см. также **Статью XXX-B** (*Процедура столкновения прав и восстановительное согласование*) и [Глава вторая §12.1.5 Запись конституционного столкновения](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
-- **Чрезвычайное исключение:** [Чрезвычайное действие до обсуждения (обязательный коллективный выбор)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) — см. также:
-  - [Чрезвычайные ситуации и непредвиденные обстоятельства заинтересованных сторон](definitions/safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency);
-  - [Конституционные чрезвычайные и непредвиденные обстоятельства](definitions/safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) при затрагивании авторизации управляющей власти;
-  - [Чрезвычайные и непредвиденные обстоятельства](definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency); и
+- **Структурированная последовательность, сначала местное обсуждение, множественная оценка, возобновление:** [Обязательный выбор заинтересованных сторон — требования к разрешению решений](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process).
+- **Представительство заинтересованных сторон и пределы веса:** [Представительство и пределы веса заинтересованных сторон (обязательный выбор)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) (также упоминается в [Глава девятнадцать §6.1 Право и допуск](core_18.000_governance.md#61-entitlement-and-eligibility)).
+- **Порядок разрешения столкновений прав заинтересованных сторон:** [Запись столкновения прав заинтересованных сторон (обязательный выбор)](definitions/subcore_03.participation_collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice) — см. также **Статью XXX-B** (*Процедура столкновения прав и восстановительное согласование*) и [Глава вторая §12.1.5 Запись конституционного столкновения](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
+- **Чрезвычайное исключение:** [Чрезвычайное действие до обсуждения (обязательный коллективный выбор)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) — см. также:
+  - [Чрезвычайные ситуации и непредвиденные обстоятельства заинтересованных сторон](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency);
+  - [Конституционные чрезвычайные и непредвиденные обстоятельства](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) при затрагивании авторизации управляющей власти;
+  - [Чрезвычайные и непредвиденные обстоятельства](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s52-emergency-and-contingency); и
   - **Глава шестнадцать §6** (*Чрезвычайные меры и бремя продолжения*).

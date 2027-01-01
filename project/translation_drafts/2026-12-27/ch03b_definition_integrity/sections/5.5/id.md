@@ -10,7 +10,7 @@
 
 *Singkatnya, profil temuan adalah label opsional untuk jalur penanganan dan audit. Profil tidak pernah memutuskan apakah definisi terpenuhi, ada pelanggaran, seberapa berat, atau apa tindak lanjutnya.*
 
-Temuan ketidakpatuhan material dapat disertai [Profil Temuan Ketidakpatuhan](definitions/forums_and_routing.md#defa213-non-compliance-finding-profile). Profil hanya metadata orientasi dan jalur penanganan. Profil ini
+Temuan ketidakpatuhan material dapat disertai [Profil Temuan Ketidakpatuhan](definitions/subcore_03.accountability_forums_and_routing.md#defa213-non-compliance-finding-profile). Profil hanya metadata orientasi dan jalur penanganan. Profil ini
 
 - dapat menyebut unsur [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad) dan orientasi [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims) yang paling menggambarkan kegagalan, misalnya Pengawasan, Partisipasi, atau Akuntabilitas dipadukan dengan Kemakmuran atau Kesinambungan;
 - tidak mengubah apakah definisi dasarnya terpenuhi dan tidak menciptakan label putusan kedua; dan

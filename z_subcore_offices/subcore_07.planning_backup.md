@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Backup Office**. It was added on 2026-12-12.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Backup Office**. It was added on 2026-12-12.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Backup Office*); [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover).
 > **Read with:** [Subcore 19-G Public Function Handover](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover), [Chapter Two §15.8 Emergency Reserve Roster](../core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), and [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](../core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
@@ -83,9 +83,9 @@ Every institution could keep its own spare staff, but most would keep too few, a
 
 - Preamble:
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad):
-    - [Timeliness](../z_subcore_definitions/apex_timeliness_leg.md#timeliness): capacity is ready before it is needed;
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): competence outside each institution makes capture harder;
-    - [Participation](../z_subcore_definitions/apex_participation_leg.md#participation): any sentient may train in the work of public institutions;
+    - [Timeliness](../z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness): capacity is ready before it is needed;
+    - [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): competence outside each institution makes capture harder;
+    - [Participation](../z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): any sentient may train in the work of public institutions;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Continuity](../core_00.000_preamble.md#continuity), because public functions survive the failure of the institutions that hold them;
 - Chapter Two (*Values and Principles*) principles:
   - [§15.7 Missed Windows Escalate](../core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
@@ -337,7 +337,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

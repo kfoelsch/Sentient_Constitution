@@ -34,7 +34,7 @@
 
 誰がスチュワードとなるかは[Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward)の役割が定める。本節はその役割を具体化するシステム水準の試験を加える。義務の厳格さは[§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels)が定める。
 
-試験は影響を受けるシステムの[System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record)にある**影響分類**（[Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)）と**依存関係の種類**（[Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)）を使う。別のシステム分類尺度を作らない。所有と連鎖の規則は[CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)にある。
+試験は影響を受けるシステムの[System Classification Record](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record)にある**影響分類**（[Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)）と**依存関係の種類**（[Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)）を使う。別のシステム分類尺度を作らない。所有と連鎖の規則は[CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)にある。
 
 次のいずれかが真なら、組織は**重要システムのスチュワード**である。
 

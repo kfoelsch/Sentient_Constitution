@@ -32,7 +32,7 @@
     - thay đổi cơ cấu phần thưởng của chính mình khi cơ cấu đó gây ra kết luận;
     - thay thế hoặc công khai người giữ chức vụ bị kết luận không xác thực (chẳng hạn người làm bình phong cho bên kiểm soát chưa được công khai) theo [Tiểu lõi 9-B §4 Đánh giá chứng nhận toàn thể chế](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (mục 7);
   - **Vị trí, Điều lệ Thể chế và hệ thống:**
-    - khôi phục việc bố trí vị trí độc lập trên [Bản đồ chức trách của Điều lệ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) của mình;
+    - khôi phục việc bố trí vị trí độc lập trên [Bản đồ chức trách của Điều lệ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) của mình;
     - sửa Điều lệ Thể chế hoặc danh mục hệ thống của mình; và
     - chịu trách nhiệm về mọi hệ thống có nguyên nhân được xác định bắt nguồn từ thể chế ([Tiểu lõi 9-F §4.5 Lan truyền từ Chứng nhận Hệ thống](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **Năng lực:** Ngoài các yếu tố tại [Tiểu lõi 8-D §4.3.2 Năng lực](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), các diễn đàn xem xét liệu:

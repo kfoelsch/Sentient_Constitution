@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Information Office**.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Information Office**.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Information Office*).
 > **Read with:** [Public Policy Office](subcore_07.planning_policy.md#public-policy-office) and [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office).
@@ -69,7 +69,7 @@ The census is not a condition of rights or standing.
 - constitutional measurements are mapped to the principles and outcomes they address, with gaps and limits made visible;
 - statistics and census results are published with their methods, uncertainty, and corrections;
 - the census seeks to include every sentient in its stated population without making a count a condition of rights or standing; and
-- information collected for statistics is protected under the [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule): it is never used against the sentient who gave it or anyone it identifies.
+- information collected for statistics is protected under the [One-Way Statistics Rule](../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule): it is never used against the sentient who gave it or anyone it identifies.
 
 <a id="2-why-the-public-information-office-exists"></a>
 ### 2. Why the Public Information Office Exists
@@ -96,9 +96,9 @@ The Constitution must be judged by what happens in the world, not only by what i
 
 - Preamble:
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad):
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): figures are produced outside the control of those whose work they describe;
-    - [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability): methods and corrections can be checked;
-    - [Participation](../z_subcore_definitions/apex_participation_leg.md#participation): sentients have access to the same public evidence;
+    - [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): figures are produced outside the control of those whose work they describe;
+    - [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): methods and corrections can be checked;
+    - [Participation](../z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): sentients have access to the same public evidence;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): evidence about conditions and change helps sentients pursue flourishing and continuity;
 - Chapter Four Articles:
   - [Article II-E](../core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*);
@@ -298,7 +298,7 @@ The rung accompanies the office's figure or finding when it is published, along 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seven §3 What Makes an Office or Forum Independent](../core_07.000_independent_bodies.md#3-what-makes-an-office-or-forum-independent) (7.000 §3).
-- Read with: [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- Read with: [One-Way Statistics Rule](../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 
@@ -306,7 +306,7 @@ The rung accompanies the office's figure or finding when it is published, along 
 
 *In plain terms: every privacy and One-Way Statistics safeguard for independent offices applies to the census as well as the office's other work, and census answers are never used to change anyone's entry on the electorate roll.*
 
-[Subcore 7-A §7.1 Information Handling and Privacy](../subcore_07.010_independent_body_requirements.md#71-information-handling-and-privacy) (including [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and the [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)) applies in full to the census as well as the office's other work. In addition:
+[Subcore 7-A §7.1 Information Handling and Privacy](../subcore_07.010_independent_body_requirements.md#71-information-handling-and-privacy) (including [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and the [One-Way Statistics Rule](../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule)) applies in full to the census as well as the office's other work. In addition:
 
 - **Not the electorate roll:** the census is not the electorate roll, and census responses are not used to make or amend a roll entry.
 
@@ -389,7 +389,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

@@ -11,7 +11,7 @@
 
 Un foro trabaja con cuatro tipos de registro y ninguno cambia por sí solo la legitimación de alguien:
 
-- Un **[registro de caso de foro](definitions/forums_and_routing.md#defa25-forum-case-record)** es el expediente del foro sobre la controversia. Ese Registro sigue:
+- Un **[registro de caso de foro](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)** es el expediente del foro sobre la controversia. Ese Registro sigue:
   - las pretensiones;
   - las pruebas;
   - las elecciones de remisión;
@@ -19,7 +19,7 @@ Un foro trabaja con cuatro tipos de registro y ninguno cambia por sí solo la le
   - las preguntas para resolución; y
   - las determinaciones finales del caso.
 - Un **Registro de Certificación de Sistema o Institucional** indica el resultado y los límites de confianza en él. Se conserva conforme a [Subnúcleo 8-F §3 Registro de Certificación del Sistema](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) y [Subnúcleo 9-F §3 Registro de Certificación Institucional](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
-- Un **Registro de Legitimación** es un **registro de contribución** o **de infracción** del Capítulo Diez, según exige [Subnúcleo 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (véase [Registro de Posición](definitions/standing.md#defa312-standing-record)).
+- Un **Registro de Legitimación** es un **registro de contribución** o **de infracción** del Capítulo Diez, según exige [Subnúcleo 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (véase [Registro de Posición](definitions/subcore_03.accountability_standing.md#defa312-standing-record)).
 - Un **Registro de Transición de Adopción** es el registro publicado y continuo del adoptante sobre su transición, incluidos sus umbrales, libro del Piso de Derechos y autoridad interina. El adoptante lo conserva según [Artículo XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adopción por fases y continuidad del Piso de Derechos*). El foro solo lo revisa al impugnarse conforme a la **sección 5.6** y no lo conserva.
 
 Estas dos reglas mantienen separados los tipos de registro:

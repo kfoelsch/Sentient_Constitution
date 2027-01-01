@@ -13,8 +13,8 @@
 - 上流：
   - [第3節](#3-authorization-and-legitimacy-of-governing-authority)の権限付与の前提。
   - [第3章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)（3.000）の定義の観点は
-  - [認識上の完全性](definitions/truth_and_publication.md#defo21-epistemic-integrity)、
-  - [重要性](definitions/materiality_and_scrutiny.md#defo-s16-materiality)および連邦的文脈の関連する定義。
+  - [認識上の完全性](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)、
+  - [重要性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality)および連邦的文脈の関連する定義。
 - 下流：正当性の十分性は[第5節](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate)に結び付き、観察可能な完全性は該当する場合[サブコア10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)（S10-B）に基づく**軸I／II**評価に反映される。
 - 併読：[サブコア3-A～3-C](subcore_03.010_definition_structure.md)の定義と結果、観察可能性、上記の検証要件との追跡可能性。
 </details>

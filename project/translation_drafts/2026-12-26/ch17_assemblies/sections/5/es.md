@@ -13,7 +13,7 @@
 Toda asamblea decide según estas reglas:
 
 - **En público:** las sesiones y sus documentos son públicos, salvo secretos operativos limitados y temporales según la sección 8.
-- **Votos registrados:** el voto de cada miembro en todo [acto materialmente vinculante](definitions/governance_architecture.md#defa-s33-materially-binding-act) se registra en su Registro de Actos.
+- **Votos registrados:** el voto de cada miembro en todo [acto materialmente vinculante](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) se registra en su Registro de Actos.
 - **Mayorías:** una regla general, un presupuesto y la elección o destitución de un ejecutivo se aprueban por mayoría de miembros. Requieren dos tercios de los miembros:
   - todo acto que limite un derecho;
   - todo consentimiento según [Capítulo Veintiuno §12 Ratificación y adopción](core_20.000_amendment_ratification.md#12-ratification-and-adoption);

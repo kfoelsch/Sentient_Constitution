@@ -25,9 +25,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলের স্তম্ভগুলো:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিষ্ঠান এমন আসনের কাছে জবাব দেয় যা সে নিয়ন্ত্রণ করে না;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): স্বাধীন ফোরাম পর্যালোচনার প্রতিটি অংশে নেতৃত্ব দেয় ও যাচাই করে;
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): প্রভাবিত সদস্য, কর্মী, ব্যবহারকারী ও সম্প্রদায় প্রমাণ দেয়, প্রয়োজনে পরিচয় গোপন রেখে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিষ্ঠান এমন আসনের কাছে জবাব দেয় যা সে নিয়ন্ত্রণ করে না;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): স্বাধীন ফোরাম পর্যালোচনার প্রতিটি অংশে নেতৃত্ব দেয় ও যাচাই করে;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): প্রভাবিত সদস্য, কর্মী, ব্যবহারকারী ও সম্প্রদায় প্রমাণ দেয়, প্রয়োজনে পরিচয় গোপন রেখে;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইলের সেবায় উভয় লক্ষ্য:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সচেতন সত্তারা প্রতিষ্ঠানের প্রত্যয়িত অবস্থার ওপর নির্ভর করতে পারে;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): ব্যর্থতা প্রতিষ্ঠানের সিস্টেমে ছড়ানোর আগেই শনাক্ত ও সংশোধন করা হয়;

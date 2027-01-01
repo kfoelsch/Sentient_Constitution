@@ -25,9 +25,9 @@
 
 - 前文。
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad): 本書が担う要素。
-    - [参加](definitions/apex_participation_leg.md#participation): 本人が自分のデータを閲覧、出力、削除できる。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability): すべてのデータ利用を名前のある行為者に帰属できる。
-    - [監督](definitions/apex_oversight_leg.md#oversight): 影響の大きいシステムは誰もが確認できる**型O**の基準を公表する。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation): 本人が自分のデータを閲覧、出力、削除できる。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability): すべてのデータ利用を名前のある行為者に帰属できる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight): 影響の大きいシステムは誰もが確認できる**型O**の基準を公表する。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims): 本書が担う二つの目的。
     - [繁栄](core_00.000_preamble.md#flourishing): 本人は自分の身元とデータを管理し続ける。
     - [継続性](core_00.000_preamble.md#continuity): 継続性に重要なデータはサービスの終了や変更後も残る。

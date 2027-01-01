@@ -12,7 +12,7 @@
 
 - పూర్వ సంబంధం: [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship).
 - కలిపి చదవాలి:
-  - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
+  - [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions); మరియు
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*పారదర్శకత, భాగస్వామ్యం, అందుబాటులోని సవాలు మరియు సేవా మార్గాలు*).
 
@@ -36,7 +36,7 @@
   - బయటి హామీ పరిశీలన ఫలితాలు; మరియు
   - ఆంక్షలు, పర్యవేక్షణ చర్యలు.
 
-**ప్రచురణ స్థితి (Type O):** **A వర్గం**, **B వర్గం**, **C వర్గం** సంస్థలకు పాలన వెల్లడింపు నివేదిక [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) లో భాగం
+**ప్రచురణ స్థితి (Type O):** **A వర్గం**, **B వర్గం**, **C వర్గం** సంస్థలకు పాలన వెల్లడింపు నివేదిక [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) లో భాగం
 
 - **Type O విడుదల:** [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions), [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) ప్రకారం దీనిని **Type O** సమాచారంగా ప్రచురించాలి. చట్టబద్ధ ప్రచురణ మౌలిక సదుపాయాలు ఉన్నచోట చెల్లింపు అవసరం లేకుండా ఆన్‌లైన్‌లో ఉచితంగా అందుబాటులో ఉండాలి;
 - **చట్టబద్ధ ప్రత్యామ్నాయాలు:** రక్షిత లేదా ప్రాథమికేతర ముడి నమోదులపై పరిమితి ఉన్నప్పుడు సాధ్యమైనంత బలమైన చట్టబద్ధ **Type O** ప్రత్యామ్నాయాన్ని సంస్థ ప్రచురించాలి; మరియు

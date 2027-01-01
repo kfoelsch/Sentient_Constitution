@@ -29,9 +29,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): основы, поддерживаемые этим файлом:
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): замораживание, изъятие или сила применяются лишь по строгим пересматриваемым правилам;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): за этими сильными мерами внимательно следят ввиду их воздействия;
-    - [Своевременность](definitions/apex_timeliness_leg.md#timeliness): они применяются только столько, сколько нужно;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): замораживание, изъятие или сила применяются лишь по строгим пересматриваемым правилам;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): за этими сильными мерами внимательно следят ввиду их воздействия;
+    - [Своевременность](definitions/subcore_03.apex_timeliness_leg.md#timeliness): они применяются только столько, сколько нужно;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит этот файл:
     - [Процветание](core_00.000_preamble.md#flourishing): субъекты защищены от того, кто остается опасен;
     - [Непрерывность](core_00.000_preamble.md#continuity): возврат причитающегося позволяет возместить вред;

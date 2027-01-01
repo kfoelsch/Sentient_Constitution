@@ -19,7 +19,7 @@
 
 *Yalın ifadeyle, Statü Kaydına nasıl itiraz edildiği, nelerin ileri sürülebileceği, mercinin ne yapabileceği ve her itirazın nereye gittiği.*
 
-Statü Kaydı itirazı bir [İnceleme Davası](definitions/forums_and_routing.md#defa215-review-case)’dır. Kayıt herhangi bir başvurudan önce veya sonra şöyle itiraz edilebilir:
+Statü Kaydı itirazı bir [İnceleme Davası](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)’dır. Kayıt herhangi bir başvurudan önce veya sonra şöyle itiraz edilebilir:
 
 - **İtirazın ileri sürülmesi:**
   - Herhangi bir başvurudan önce Statü Kaydına yönelik olarak koruyucuya, kaydı açan yetkiliye veya kurumun herhangi bir bürosuna yapılan itiraz kayda işlenir, *itiraz altında* işaretlenir ve koruyucu tarafından [10-B Alt Çekirdek §8.3 Statü Kaydına İtirazın Alınması](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record) uyarınca yönlendirilir. **On altıncı Bölüm §5** (*Zamanında Çözüm, Önem Kademeleri ve Gecikmeyi Önleme Disiplini*) süreleri alındığında başlar ve itiraz merciye ulaştığında **merci dava kaydı** açılır.

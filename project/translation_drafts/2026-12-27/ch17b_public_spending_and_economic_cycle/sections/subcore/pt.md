@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Lugar no corpus (sem efeito normativo): estrutura do arquivo e regras de leitura</span></strong></summary>
 
-> Este arquivo faz parte da Constituição dos Seres Sencientes. É um [subnúcleo](definitions/corpus_and_authority.md#subcore) ligado ao [Capítulo Dezessete Assembleias](core_17.000_assemblies.md#chapter-seventeen-assemblies), com a mesma força desse capítulo. Só vincula junto com o núcleo e o restante do subnúcleo, lidos como um único texto. É o Subnúcleo 17-B, que segue o 17-A. Foi acrescentado em 27 de dezembro de 2026.
+> Este arquivo faz parte da Constituição dos Seres Sencientes. É um [subnúcleo](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) ligado ao [Capítulo Dezessete Assembleias](core_17.000_assemblies.md#chapter-seventeen-assemblies), com a mesma força desse capítulo. Só vincula junto com o núcleo e o restante do subnúcleo, lidos como um único texto. É o Subnúcleo 17-B, que segue o 17-A. Foi acrescentado em 27 de dezembro de 2026.
 >
 > **Antecedentes:** [Capítulo Dezessete §3 O que as assembleias decidem](core_17.000_assemblies.md#3-what-assemblies-decide) (*Adota o orçamento*); [Artigo III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Sobrevivência*).
 >

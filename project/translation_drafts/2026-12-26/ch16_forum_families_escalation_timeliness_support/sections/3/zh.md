@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*场所设立、结构映射与审判庭结构*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*诚信保障、防俘获运作与防自审支持*) 协调裁定;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*机构设计、权力分立与权限保管*)，涉及机构类别中对应的机构职责与受监督范围表述;
-  - [第三章——文集](definitions/corpus_and_authority.md#defi13-corpus) (*纳入机构规则的实施文件指定与保管术语*).
+  - [第三章——文集](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*纳入机构规则的实施文件指定与保管术语*).
 - 第3节内：
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

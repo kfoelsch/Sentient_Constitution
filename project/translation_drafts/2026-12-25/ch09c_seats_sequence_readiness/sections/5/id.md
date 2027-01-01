@@ -32,7 +32,7 @@
     - mengubah struktur imbalannya sendiri jika struktur itu menyebabkan temuan;
     - mengganti atau mengungkapkan pemegang jabatan yang dinyatakan tidak autentik, misalnya pemegang yang menjadi kedok bagi pengendali yang tidak diungkapkan, menurut [Subinti 9-B §4 Evaluasi Sertifikasi Seluruh Institusi](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (butir 7);
   - **Kursi, Piagam Institusional, dan Sistem:**
-    - memulihkan penempatan kursi independen dalam [Peta Peran Piagam](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+    - memulihkan penempatan kursi independen dalam [Peta Peran Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map);
     - memperbaiki Piagam Institusional atau portofolio Sistemnya; dan
     - mempertanggungjawabkan setiap Sistem yang temuannya menelusuri penyebab ke Institusi ([Subinti 9-F §4.5 Rambatan dari Sertifikasi Sistem](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **Kapasitas:** Selain faktor dalam [Subinti 8-D §4.3.2 Kapasitas](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), forum memeriksa apakah:

@@ -34,8 +34,8 @@
   - [บทที่ 19](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) บริบทความชอบธรรมของการเปลี่ยนแปลงร่วมกัน
 - หัวข้อย่อย: [§§ 3–12](#3-amendment-procedure-requirements) กระบวนการแก้ไข ชุดทดสอบความสมบูรณ์ของกระบวนการและการเก็บรักษา (การทดสอบ 2–4) และการให้สัตยาบัน
 - ปลายทาง
-  - เอกสารการรับรองและการเก็บรักษาฉบับเชื่อมกับนิยาม [*ประมวล*](definitions/corpus_and_authority.md#defi13-corpus) ในบทที่ 3
-  - [ประมวลและลำดับอำนาจ](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) กำหนดกลุ่มอำนาจที่เกี่ยวข้อง (Def.I1)
+  - เอกสารการรับรองและการเก็บรักษาฉบับเชื่อมกับนิยาม [*ประมวล*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) ในบทที่ 3
+  - [ประมวลและลำดับอำนาจ](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) กำหนดกลุ่มอำนาจที่เกี่ยวข้อง (Def.I1)
   - การเยียวยาความไม่สมบูรณ์เชื่อมกับชั้นการนำไปใช้ของผู้รับผิดชอบ
 - อ่านร่วมกับ: [ซับคอร์ 3-A ถึง 3-C](subcore_03.010_definition_structure.md) ข้อกำหนดการเผยแพร่ ภาระการพิสูจน์ และการตรวจสอบย้อนกลับที่ใช้ในการทดสอบ 2 และ §3
 </details>

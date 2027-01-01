@@ -30,9 +30,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad):
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): যাদের কাজের বিবরণ সংখ্যাগুলি দেয় তাদের নিয়ন্ত্রণের বাইরে সংখ্যাগুলি তৈরি হয়;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): পদ্ধতি ও সংশোধন যাচাই করা যায়;
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): সংবেদনশীল সত্তারা একই প্রকাশ্য প্রমাণের নাগাল পায়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): যাদের কাজের বিবরণ সংখ্যাগুলি দেয় তাদের নিয়ন্ত্রণের বাইরে সংখ্যাগুলি তৈরি হয়;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): পদ্ধতি ও সংশোধন যাচাই করা যায়;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): সংবেদনশীল সত্তারা একই প্রকাশ্য প্রমাণের নাগাল পায়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): অবস্থা ও পরিবর্তনের প্রমাণ সংবেদনশীল সত্তাদের বিকাশ ও ধারাবাহিকতার পথে সাহায্য করে;
 - চতুর্থ অধ্যায়ের অনুচ্ছেদ:
   - [অনুচ্ছেদ II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*তথ্য পরিচালনা ও নেটওয়ার্ক নির্ভরতা*);

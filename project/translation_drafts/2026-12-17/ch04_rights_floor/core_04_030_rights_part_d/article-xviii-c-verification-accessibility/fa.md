@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف · ارزیابی · انطباق</span></strong></summary>
 
-- [قابلیت حسابرسی](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [م](definitions/transparency_and_audit.md#auditability-a) · [الف](definitions/transparency_and_audit.md#auditability-a) · [سی](definitions/transparency_and_audit.md#auditability-c)
-- [قابل رقابت](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [م](definitions/accountability_and_redress.md#contestability-a) · [الف](definitions/accountability_and_redress.md#contestability-a) · [سی](definitions/accountability_and_redress.md#contestability-c)
-- [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [م](definitions/harm_and_proportionality.md#proportionality-a) · [الف](definitions/harm_and_proportionality.md#proportionality-a) · [سی](definitions/harm_and_proportionality.md#proportionality-c)
+- [قابلیت حسابرسی](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [م](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [الف](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [سی](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [قابل رقابت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [م](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [الف](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [سی](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [م](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [الف](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [سی](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 

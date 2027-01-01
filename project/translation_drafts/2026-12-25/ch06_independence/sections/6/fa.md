@@ -20,9 +20,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- بالادست: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [شفافیت](definitions/transparency_and_audit.md#defo17-transparency); [ممیزی‌پذیری](definitions/transparency_and_audit.md#defo11-auditability).
+- بالادست: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [شفافیت](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency); [ممیزی‌پذیری](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability).
 - پایین‌دست: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*جدایی کارکردی و جای‌دهی کرسی‌ها*); [CI-19.205 §5](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-5-authorized-roles-and-accountability-chains) (*نقش‌های مجاز و زنجیره‌های پاسخگویی*); سوابق فصل‌های هشت و چهارده.
-- همراه با این بخش بخوانید: [منشور سیستم](definitions/systems_institutions_charters.md#defc-s911-system-charter); [منشور نهادی](definitions/systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 نقشهٔ نقش‌های منشور و نگهداری سوابق احراز صلاحیت](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
+- همراه با این بخش بخوانید: [منشور سیستم](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter); [منشور نهادی](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 نقشهٔ نقش‌های منشور و نگهداری سوابق احراز صلاحیت](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
 
 </details>
 

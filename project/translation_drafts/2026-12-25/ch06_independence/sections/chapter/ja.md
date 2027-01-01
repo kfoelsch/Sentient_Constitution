@@ -12,7 +12,7 @@
 
 > 本ファイルは感覚ある存在の憲法の一部であり、残りの中核本文と一体として読んだ場合にのみ拘束力を持つ。第六章は過程横断的な機能的独立と職務分離を定める。公表された席の配置図を載せる憲章の第五章に続き、システム整合認証から始まる憲法上の過程に先立つ。 [システム憲章または機関憲章](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [S8-B — システム整合認証](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 >
-> - 憲法上の所管：別々の席による実質的拘束行為の職務分離、行為記録の最低内容、行為者とその実質的支配線からの独立、公表配置、利益相反・欠員・代替・誤った席への経路、比例的な共同配置、帰属可能な引継ぎ、後続過程の最低独立条件。独立機関の標準要件は2026-11-20に第七章へ移った。 [重大な拘束力を持つ行為の記録](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [物的支配ライン](definitions/governance_architecture.md#defa-s48-material-control-line)
+> - 憲法上の所管：別々の席による実質的拘束行為の職務分離、行為記録の最低内容、行為者とその実質的支配線からの独立、公表配置、利益相反・欠員・代替・誤った席への経路、比例的な共同配置、帰属可能な引継ぎ、後続過程の最低独立条件。独立機関の標準要件は2026-11-20に第七章へ移った。 [重大な拘束力を持つ行為の記録](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [物的支配ライン](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 > - 原則の出典は機能的独立を維持することを求め、ここでの席構造を示す。 [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - 憲章役割図上の機関の席配置、人員最低数、九種類の席、委任機関の構成、調査分離を定める。 [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - 実施文書は席を配置し運用可能にする。より厳格な要件や限定された特別権限の席を加えられるが、本章を狭められない。 [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
@@ -48,11 +48,11 @@
   - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - 併読:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
-  - [帰属可能な行為](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [帰属の完全性](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [監査可能性](definitions/transparency_and_audit.md#defo11-auditability);
-  - [異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability);
-  - [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality);
+  - [帰属可能な行為](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [帰属の完全性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [監査可能性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability);
+  - [異議申立て可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
+  - [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality);
 </details>
 
 <br>

@@ -37,4 +37,4 @@
 
 <br>
 
-서브코어 18-A는 **특별 집행**을 헌법상 관할한다. [구속력 있는 명령](definitions/accountability_and_redress.md#defa-s14-binding-order)의 집행이 돈이나 자산의 동결·압류를 뜻할 때, 물리력이 사용되거나 사용될 수 있을 때, 집행이 같은 방식으로 계속 실패할 때 적용되는 추가 보호 장치다.
+서브코어 18-A는 **특별 집행**을 헌법상 관할한다. [구속력 있는 명령](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)의 집행이 돈이나 자산의 동결·압류를 뜻할 때, 물리력이 사용되거나 사용될 수 있을 때, 집행이 같은 방식으로 계속 실패할 때 적용되는 추가 보호 장치다.

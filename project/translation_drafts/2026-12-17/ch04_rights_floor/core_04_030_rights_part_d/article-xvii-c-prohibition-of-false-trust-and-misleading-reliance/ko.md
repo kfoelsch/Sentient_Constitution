@@ -5,15 +5,15 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위 원칙: 제2장 원칙 [§5 진실](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 신뢰](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), [§12.2 인식론적 공개 제약](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
-- 함께 읽을 항목: 제3장 [신뢰](definitions/stewardship_and_trust.md#defc41-trust)와 [신뢰성](definitions/stewardship_and_trust.md#defc43-trustworthiness). 무엇이 정당화되지 않은 신뢰에 해당하는지, 신뢰성을 어떻게 평가하는지 다룬다.
+- 함께 읽을 항목: 제3장 [신뢰](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust)와 [신뢰성](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness). 무엇이 정당화되지 않은 신뢰에 해당하는지, 신뢰성을 어떻게 평가하는지 다룬다.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [신뢰](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [신뢰성](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [진실(헌법상 제약)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [신뢰](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [신뢰성](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [진실(헌법상 제약)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

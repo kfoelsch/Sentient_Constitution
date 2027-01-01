@@ -19,4 +19,4 @@
 
 *Secara sederhana, jika Anda mengubah sesuatu yang menyentuh hak, jalur forum, atau aturan integritas, diperlukan jalur lebih ketat: pemeriksaan independen dan catatan resmi publik yang dapat digugat sebelum dianggap diadopsi.*
 
-Setiap usulan amendemen yang secara material memengaruhi Batas Dasar Hak Bab Empat, jalur adjudikasi, atau kondisi integritas dan pengawasan harus menjalani [Penelaahan Ketat](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny). Sebelum diadopsi, usulan harus ditinjau secara independen dan dipublikasikan dengan cara yang dapat digugat.
+Setiap usulan amendemen yang secara material memengaruhi Batas Dasar Hak Bab Empat, jalur adjudikasi, atau kondisi integritas dan pengawasan harus menjalani [Penelaahan Ketat](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny). Sebelum diadopsi, usulan harus ditinjau secara independen dan dipublikasikan dengan cara yang dapat digugat.

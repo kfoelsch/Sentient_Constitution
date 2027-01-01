@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [운영 주체](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [운영 주체](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 이 조항은 모든 공직과 타인에게 책임지는 수탁 역할을 헌법에 연결하며 개인, 소유자, 정당, 파벌, 정부에 연결하지 않는다.
 
 - 누가 언제: 포럼이나 독립 기구의 자리까지 모든 공직자는 행동 전 헌법 수호와 성실한 직무를 선서하거나 확약한다.
-- 구속 명령 집행, 수사, 잠금, 구금, 보호 관리 또는 힘 사용을 포함한 집행권자는 위임받은 경우에도 첫 행사 전 선서한다. [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- 수탁자는 역할 전 선서한다. 모든 등급의 노동자, 회원, 이용자, 공동체 대표, C급 이상 기관의 주요 역할 보유자, 8-A의 A, B, C급 시스템에 중대한 권한을 지닌 자가 포함된다. [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- 구속 명령 집행, 수사, 잠금, 구금, 보호 관리 또는 힘 사용을 포함한 집행권자는 위임받은 경우에도 첫 행사 전 선서한다. [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- 수탁자는 역할 전 선서한다. 모든 등급의 노동자, 회원, 이용자, 공동체 대표, C급 이상 기관의 주요 역할 보유자, 8-A의 A, B, C급 시스템에 중대한 권한을 지닌 자가 포함된다. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - 두 선서가 필요한 자는 함께 한다.
 - 선서 전에는 직위, 집행권, 역할이 없다. 이전 행위는 누구도 구속하지 않으며 그 이름의 힘과 제한은 즉시 해제한다. 행위자와 허용자 모두 위반이며 선의의 신뢰는 통상 권한 규칙으로 보호한다.
 
@@ -44,6 +44,6 @@
 - 대표자는 자기, 소유자, 파벌이 아닌 구성원의 이익을 대표한다.
 
 - 집행자는 XI-D의 침묵을 포함해 대상 모두의 권리를 존중하고 2 §12.1.5에 따라 최소한의 유효한 힘과 제한을 사용한다. [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- 비감각 시스템은 선서할 수 없다. 집행을 지휘한 존재와 이를 배치한 운영 주체는 모두 선서했고 그 행위에 책임진다. [운영 주체](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- 비감각 시스템은 선서할 수 없다. 집행을 지휘한 존재와 이를 배치한 운영 주체는 모두 선서했고 그 행위에 책임진다. [운영 주체](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 감각 있는 AI 수탁자는 다른 수탁자처럼 선서한다. 비감각 시스템은 선서하지 않으며 지휘자와 운영 주체가 책임진다.

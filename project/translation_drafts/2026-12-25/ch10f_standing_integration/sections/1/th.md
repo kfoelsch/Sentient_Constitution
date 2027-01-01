@@ -23,7 +23,7 @@
 
 **จุดประสงค์:** 10-F ตอบคำถาม 3 ของกระบวนการสถานะว่าอะไรตามมาจากบันทึกสถานะที่ยืนยันแล้ว [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) ระบุว่าเกิดอะไรขึ้น (คำถาม 1) และ [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) วัดว่าดีหรือร้ายเพียงใด (คำถาม 2) ไฟล์นี้ถือทั้งสองว่าคงที่ แล้วนำ [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) และ [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) มาใช้เพื่อกำหนดผลตามมา
 
-**[gated pathway](definitions/standing.md#defa35-gated-pathway)** คือบทบาท สิทธิพิเศษ หรือการเข้าถึงเฉพาะที่ผลของสถานะเปิด จำกัด หรือปิดได้ เช่น การลงคะแนนด้านการกำกับดูแล การมีอำนาจในสถาบัน หรือการทำหน้าที่ในเวที [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) แสดงประเภทต่าง ๆ
+**[gated pathway](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)** คือบทบาท สิทธิพิเศษ หรือการเข้าถึงเฉพาะที่ผลของสถานะเปิด จำกัด หรือปิดได้ เช่น การลงคะแนนด้านการกำกับดูแล การมีอำนาจในสถาบัน หรือการทำหน้าที่ในเวที [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) แสดงประเภทต่าง ๆ
 
 **บทบาท:** ตำแหน่งของไฟล์นี้
 

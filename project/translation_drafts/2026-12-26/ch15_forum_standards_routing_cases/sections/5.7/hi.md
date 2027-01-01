@@ -13,7 +13,7 @@
 
 मंच मामला अभिलेख ऐसे स्थानों पर रखे जाते हैं जहाँ जरूरतमंद सेंटिएंट उन तक पहुँच सकें और कोई एक विफलता उन्हें मिटा न सके।
 
-- मंच मामला अभिलेख का सार्वजनिक भाग [संवैधानिक पुस्तकालय](definitions/forums_and_routing.md#defa22-constitutional-library) में रखा जाता है। प्रतिबंधित भाग पूरा [संवैधानिक अभिलेखागार](definitions/forums_and_routing.md#defa21-constitutional-archive) में रखा जाता है और हर सीलबंद वस्तु पुस्तकालय में संकेत छोड़ती है।
+- मंच मामला अभिलेख का सार्वजनिक भाग [संवैधानिक पुस्तकालय](definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library) में रखा जाता है। प्रतिबंधित भाग पूरा [संवैधानिक अभिलेखागार](definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive) में रखा जाता है और हर सीलबंद वस्तु पुस्तकालय में संकेत छोड़ती है।
 - प्रविष्टियाँ बनाने वाले मंच से स्वतंत्र संरक्षक पुस्तकालय और संग्रहागार रखता है।
 - मामला बंद होने पर हर गैर-नियमित प्रविष्टि की भौतिक बैकअप प्रति मंच की अपनी प्रणालियों से अलग, ऑफलाइन रखी जाती है। नियमित प्रविष्टियों को इसकी जरूरत नहीं और संदेह में गैर-नियमित माना जाता है।
-- [अनिवार्य अभिलेख](definitions/forums_and_routing.md#defa24-essential-record) की भौतिक बैकअप प्रति अलग क्षेत्रों में कम से कम तीन अलग स्थानों पर रहती है। स्थान 5 और उससे ऊपर के स्थायी अभिलेख आवश्यक अभिलेख हैं ([उपखंड 10-B §8.5 भौतिक बैकअप और प्रमाणित प्रतियाँ](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies))।
+- [अनिवार्य अभिलेख](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) की भौतिक बैकअप प्रति अलग क्षेत्रों में कम से कम तीन अलग स्थानों पर रहती है। स्थान 5 और उससे ऊपर के स्थायी अभिलेख आवश्यक अभिलेख हैं ([उपखंड 10-B §8.5 भौतिक बैकअप और प्रमाणित प्रतियाँ](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies))।

@@ -25,9 +25,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলে প্রযোজ্য অংশগুলো:
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): স্রষ্টারা সিদ্ধান্ত নেন কাজ প্রকাশিত হবে কি না, কীভাবে ও কাদের কাছে;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিটি বাণিজ্যিক অধিকার প্রদান নথিভুক্ত ও তার শর্ত প্রয়োগযোগ্য;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): অধিকার প্রদানের নথি যাচাই করা যায়;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): স্রষ্টারা সিদ্ধান্ত নেন কাজ প্রকাশিত হবে কি না, কীভাবে ও কাদের কাছে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিটি বাণিজ্যিক অধিকার প্রদান নথিভুক্ত ও তার শর্ত প্রয়োগযোগ্য;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): অধিকার প্রদানের নথি যাচাই করা যায়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই ফাইল উভয় লক্ষ্য পূরণে কাজ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সংবেদনশীল সত্তারা স্বাধীনভাবে সৃষ্টি করেন ও কাজের আয়ে অংশ পান;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): কাজ উপলব্ধ থাকে এবং ধারক ব্যর্থ হলে হারিয়ে যায় না;

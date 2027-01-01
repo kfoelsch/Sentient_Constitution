@@ -16,9 +16,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): опоры этой главы:
-    - [Участие](definitions/apex_participation_leg.md#participation): каждый может установить, какой текст обязателен для стороны;
-    - [Подотчётность](definitions/apex_accountability_leg.md#accountability): сторона отвечает именно за принятый текст;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): принятый текст публикуется и сравнивается с этим;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): каждый может установить, какой текст обязателен для стороны;
+    - [Подотчётность](definitions/subcore_03.apex_accountability_leg.md#accountability): сторона отвечает именно за принятый текст;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): принятый текст публикуется и сравнивается с этим;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит глава:
     - [Процветание](core_00.000_preamble.md#flourishing): чувствующие существа знают, какая защита к ним применяется;
     - [Непрерывность](core_00.000_preamble.md#continuity): ясная запись принятия сохраняет стабильность текста;

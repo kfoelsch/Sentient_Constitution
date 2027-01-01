@@ -14,9 +14,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [పారదర్శకత](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [ఆడిట్ చేయగలగడం](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [సవాలు చేసే సామర్థ్యం](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [పారదర్శకత](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [ఆడిట్ చేయగలగడం](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [సవాలు చేసే సామర్థ్యం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 </details>
 <br>
 
@@ -24,7 +24,7 @@
 
 పంచుకున్న సమాచారానికి ప్రత్యామ్నాయ అర్థాలను పోల్చే హక్కు అన్ని sentients‌కు ఉంది. కీలక జ్ఞాన మౌలిక సదుపాయాలు వ్యాఖ్యాన వైవిధ్యాన్ని కాపాడి, అనేక నమూనాలు, చట్రాలు, విశ్లేషణ పద్ధతులు అర్థవంతంగా అందుబాటులో ఉండేలా చేయాలి.
 
-- **పారదర్శకత మరియు మూల సమాచారం:** [గణనీయమైన ప్రభావం](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) ఉన్న సమాచారాన్ని పంపిణీ చేయడానికి లేదా సంస్థాగతంగా ఆధారపడడానికి ముందు ఇవి నమోదు చేయాలి:
+- **పారదర్శకత మరియు మూల సమాచారం:** [గణనీయమైన ప్రభావం](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) ఉన్న సమాచారాన్ని పంపిణీ చేయడానికి లేదా సంస్థాగతంగా ఆధారపడడానికి ముందు ఇవి నమోదు చేయాలి:
   - ముఖ్యమైన మూలాలు;
   - పద్ధతులు;
   - పరిధి;

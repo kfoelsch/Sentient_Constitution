@@ -22,11 +22,11 @@
   - 主題別経路（必須併読）：[第12章 §4.5 特別ロック](core_12.000_violation_consequences.md#45-special-locks)（12.000 §4.5）（*異議経路または情報圏氾濫の問い3制限経路ロック、一般ロックのみ*）。
   - 併読：
     - **情報圏と完全性：**
-      - [情報圏](definitions/privacy_and_information.md#defp-i5-info-sphere)、
-      - [認識上の完全性](definitions/truth_and_publication.md#defo21-epistemic-integrity)、
+      - [情報圏](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere)、
+      - [認識上の完全性](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)、
     - **真実、透明性、定義：**
-      - [真実（憲法上の制約）](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)、および
-      - [透明性](definitions/transparency_and_audit.md#defo17-transparency)（所管：
+      - [真実（憲法上の制約）](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)、および
+      - [透明性](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)（所管：
       - **第3章**。
 - **権利と実施の文脈：**
   - 権利と検証：**第4章**の[第XI-B条：通常の表明](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression)と[第XVIII条：監査、透明性、独立検証](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)。指定審査を移さず権利最低基準と検証規律を定める。
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義（O · M · A · C）</span></strong></summary>
 
-- [認識上の完全性](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [情報圏](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [真実（憲法上の制約）](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [透明性](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [認識上の完全性](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [情報圏](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [真実（憲法上の制約）](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [透明性](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 次の実質的影響のいずれかがある場合に限り対象となる。
 
 - **完全性と明瞭性：**
-  - [認識上の完全性](definitions/truth_and_publication.md#defo21-epistemic-integrity)または[真実](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)の条件の劣化。
+  - [認識上の完全性](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)または[真実](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)の条件の劣化。
   - 判断に関わる明瞭さを量や不明瞭さで埋めること。
 - **異議と是正：**
   - 人口規模で重大な主張への実際の異議申立て可能性を失わせること。
@@ -83,7 +83,7 @@
 - **スパム、氾濫、代替：**
   - 人による調整、事実確認、監査の能力を使い果たすための合成言説やスパム。
   - 統治通知、憲法上の公表、権利最低基準の連絡に使うチャネルの氾濫。
-  - 実質的に関係する場合、**[透明性](definitions/transparency_and_audit.md#defo17-transparency)**の義務を妨げる形で、判断に必要な明瞭さを量、書式、注意の捕捉に置き換えること。
+  - 実質的に関係する場合、**[透明性](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)**の義務を妨げる形で、判断に必要な明瞭さを量、書式、注意の捕捉に置き換えること。
 
 **除外。**本項は次を情報圏の氾濫として扱わ**ない**。
 

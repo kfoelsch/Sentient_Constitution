@@ -23,7 +23,7 @@
 - ضمن §4: [طرق انتقال المسألة بين المنتديات](#ways-a-matter-moves-between-forums) (*الانتقالات الخمسة بين المنتديات*)؛ [الحماية المؤقتة](#interim-protection) (*الوضع القائم حتى الفصل وتنسيق تعارض الأوامر المؤقتة بين المنتديات*)؛ [الوقف المؤقت لمسار كائن حساس مسمى](#interim-hold-on-a-named-sentients-pathway) (*وقائع محددة متحققة، ونطاق ضيق ومدة محددة بلا أثر على الأهلية*).
 - اقرأ مع:
   - [المادة VI-B: الحد الأدنى للبت في حالة الوعي](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [الفصل الثالث — البت في حالة الوعي](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [الفصل الثالث — البت في حالة الوعي](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [المادة XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*أسئلة البت — أحكام المواءمة والمذهب العام*)؛ و
   - [المادة XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*هدف العدالة ونطاقها*) مروراً بـ [المادة XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*ضمانات المراجعة المرتبطة بتسميات الفصل الرابع عشر (توصيف سوء السلوك المضاد للدستور)*).
 </details>

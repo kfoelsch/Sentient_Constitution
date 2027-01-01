@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल द्वारा समर्थित स्तंभ:
-    - [भागीदारी](definitions/apex_participation_leg.md#participation): चेतन प्राणी अपना डेटा देख, निर्यात और मिटा सकते हैं;
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): डेटा के हर उपयोग का उत्तरदायी कर्ता नाम से पहचाना जा सकता है;
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): अधिक प्रभाव वाली प्रणालियाँ प्रकार O की आधाररेखा प्रकाशित करती हैं जिसे कोई भी जाँच सकता है;
+    - [भागीदारी](definitions/subcore_03.apex_participation_leg.md#participation): चेतन प्राणी अपना डेटा देख, निर्यात और मिटा सकते हैं;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): डेटा के हर उपयोग का उत्तरदायी कर्ता नाम से पहचाना जा सकता है;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): अधिक प्रभाव वाली प्रणालियाँ प्रकार O की आधाररेखा प्रकाशित करती हैं जिसे कोई भी जाँच सकता है;
   - [दो संवैधानिक लक्ष्य](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य जिनकी यह फ़ाइल सेवा करती है:
     - [समृद्धि](core_00.000_preamble.md#flourishing): चेतन प्राणी अपनी पहचान और डेटा पर नियंत्रण रखते हैं;
     - [निरंतरता](core_00.000_preamble.md#continuity): निरंतरता के लिए महत्वपूर्ण डेटा सेवा के अंत या बदलाव के बाद भी बचता है;

@@ -18,7 +18,7 @@
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
   - [第15章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
   - [第19章](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
-- 併読: [権限の階層と内部序列](definitions/corpus_and_authority.md#owner-non-relocation); [第1章の責任主体一覧](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- 併読: [権限の階層と内部序列](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation); [第1章の責任主体一覧](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 *平易に言えば、後続の章は各プロセスが何を評価し、記録し、決定し、救済すべきかを示す。本章は、それらを行う間に権限をどう分離するかを定める。*

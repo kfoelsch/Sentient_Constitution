@@ -16,8 +16,8 @@ Un sistema obtiene más de aquello que recompensa ([Lo que los sistemas recompen
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los pilares que sostiene este capítulo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): una orden vinculante solo se considera ejecutada cuando ha ocurrido la acción o abstención exigida;
-    - [Oportunidad](definitions/apex_timeliness_leg.md#timeliness): las reparaciones ordenadas se entregan sin demoras indefinidas;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): una orden vinculante solo se considera ejecutada cuando ha ocurrido la acción o abstención exigida;
+    - [Oportunidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness): las reparaciones ordenadas se entregan sin demoras indefinidas;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines, a los que sirve este capítulo:
     - [Florecimiento](core_00.000_preamble.md#flourishing): los sintientes reciben las reparaciones que se les deben;
     - [Continuidad](core_00.000_preamble.md#continuity): causar daño deja de ser rentable, lo que protege los sistemas compartidos;

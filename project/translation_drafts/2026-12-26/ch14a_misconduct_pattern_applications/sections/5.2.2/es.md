@@ -14,17 +14,17 @@ Esto se aplica a una directiva ilícita o inconstitucional bien respaldada por p
   - si una regla, acto o cambio es válido bajo esta Constitución;
   - cómo funcionan en la práctica los procesos constitucionales, como revisión, publicación y supervisión;
 - **Pisos e impugnación:**
-  - el Piso de Derechos del **Capítulo Cuatro** u otras [Restricciones constitucionales](definitions/corpus_and_authority.md#defi12-constitutional-constraint);
-  - [Impugnabilidad](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - el Piso de Derechos del **Capítulo Cuatro** u otras [Restricciones constitucionales](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint);
+  - [Impugnabilidad](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
 - **Reparación, registros y fuerza:**
-  - acceso a recursos ([Sistema de reparación](definitions/accountability_and_redress.md#remedy-system));
-  - [Integridad de registros](definitions/accountability_and_redress.md#defa-s118-record-integrity) o [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation); o
-  - [Uso de fuerza](definitions/force_and_coercion.md#defa45-use-of-force) o [Coerción y manipulación](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) dirigidas a la autoridad constitucional.
+  - acceso a recursos ([Sistema de reparación](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [Integridad de registros](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) o [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); o
+  - [Uso de fuerza](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) o [Coerción y manipulación](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) dirigidas a la autoridad constitucional.
 
 En ese caso se aplica todo lo siguiente:
 
 - El asunto se remite a revisión de conducta indebida anticonstitucional.
-- Se aplican los deberes de [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- Se aplican los deberes de [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 - Se aplican salvaguardias de denuncia protegida.
 - Se establece contención provisional cuando sea necesaria para prevenir daño continuado.
 

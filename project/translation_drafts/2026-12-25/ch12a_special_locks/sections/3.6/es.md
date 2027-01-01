@@ -35,7 +35,7 @@
 - **Vía restringida:**
   - reconstituir, revivir, reinscribir o dirigir la Parte Constituida disuelta bajo cualquier nombre o forma;
   - sus sucesoras, entidades controladas y toda entidad en manos de testaferros, entidades pantalla o representantes mediante la cual continuaría la misma actividad bajo el mismo centro de poder; y
-  - toda Parte Operadora que constituya una operación con cualquiera de ellas según la prueba de control común en [Materialidad específica del ámbito](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Es la operación disuelta que continúa, demostrada por cualquiera de estos hechos:
+  - toda Parte Operadora que constituya una operación con cualquiera de ellas según la prueba de control común en [Materialidad específica del ámbito](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Es la operación disuelta que continúa, demostrada por cualquiera de estos hechos:
     - los mismos sintientes, cargo o Parte Operadora pueden dirigir o anular lo que hace la nueva y podían dirigir o anular lo que hacía la disuelta; o
     - la nueva realiza la misma actividad que la disuelta, como partes de un solo servicio.
   - El bloqueo sigue la actividad y el control, cualquiera que sea la etiqueta. Cambiar nombre, forma, sede o titular no excluye a una entidad del bloqueo ([Capítulo Trece §5.4 Autoridad contra la evasión y de examen de control](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).

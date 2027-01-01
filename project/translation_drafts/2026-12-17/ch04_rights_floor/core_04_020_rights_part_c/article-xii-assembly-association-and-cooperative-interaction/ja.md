@@ -14,7 +14,7 @@
 - XIIIは制度と事業を設立し運営する権利と、それを制限しうる許可、待機、免許を扱う。
 - 協力の手順はVIからXの境界を尊重する。
 - VII-Eは自己所有の観点から成人の合意に基づく商業的性的サービスと性的搾取を扱う。
-- [憲法上の共同体](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [押し付けの禁止（協働的相互行為）](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [修復的司法](definitions/accountability_and_redress.md#defa-s122-restorative-justice)
+- [憲法上の共同体](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [押し付けの禁止（協働的相互行為）](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [修復的司法](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice)
 </details>
 
 <details>
@@ -27,9 +27,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [憲法上の共同体](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [O](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [M](definitions/community_and_fairness.md#constitutional-community-a) · [A](definitions/community_and_fairness.md#constitutional-community-a) · [C](definitions/community_and_fairness.md#constitutional-community-c)
-- [押し付けの禁止（協働的相互行為）](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [O](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [M](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [A](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [C](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-c)
-- [修復的司法](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
+- [憲法上の共同体](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [M](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-c)
+- [押し付けの禁止（協働的相互行為）](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [M](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-c)
+- [修復的司法](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-c)
 </details>
 
 <br>

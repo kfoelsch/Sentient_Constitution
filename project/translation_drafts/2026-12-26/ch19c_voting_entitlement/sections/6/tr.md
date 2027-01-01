@@ -24,7 +24,7 @@ Duyarlı varlık seçmen kitlesine diğerleriyle aynı koşullarda katılır:
 
 - **İkamet süresi:** Duyarlı varlık **Kurucu Anayasal Seçim** dahil **yönetim oylaması** seçmen kitlesine kesintisiz bir yıllık **ikamet süresinden** sonra katılır.
   - **Ne sayılır:**
-    - Duyarlı varlık, Üçüncü Bölümdeki [*Duyarlı Varlık*](definitions/sentience_and_personhood.md#defp17-sentient) tanımına göre ayrı özne ve [On dokuzuncu Bölüm §6.2 Kayıtlar, eşikler ve yöntem tarafsızlığı](core_18.000_governance.md#62-records-gates-and-method-neutrality) uyarınca yayımlanan kurallara göre oy hakkı olan topluluk üyesi olduğu sürece ikamet eder.
+    - Duyarlı varlık, Üçüncü Bölümdeki [*Duyarlı Varlık*](definitions/subcore_03.participation_sentience_and_personhood.md#defp17-sentient) tanımına göre ayrı özne ve [On dokuzuncu Bölüm §6.2 Kayıtlar, eşikler ve yöntem tarafsızlığı](core_18.000_governance.md#62-records-gates-and-method-neutrality) uyarınca yayımlanan kurallara göre oy hakkı olan topluluk üyesi olduğu sürece ikamet eder.
     - Süre toplulukta doğum veya yaratılıştan, topluluğa katılmadan ya da dal için ayrı olmayı seçmesinden başlar. Birleşmiş varlık iki tarihten erken olanı korur.
     - Topluluğun bu Anayasayı kabulünden önceki süre sayılır.
   - **Herkes için aynı:**
@@ -32,4 +32,4 @@ Duyarlı varlık seçmen kitlesine diğerleriyle aynı koşullarda katılır:
     - Yalnız bekleme süresidir. Ağırlıklı paydaş sesi dahil başka hakkı geciktirmez, daraltmaz veya koşullandırmaz ve duyarlı varlık baştan Dördüncü Bölümün Haklar Tabanıyla korunur.
 - **Bir özne, bir oy:** Her ayrı öznenin bir oyu vardır. Birden çok yerde çalışmak veya dallarla hareket etmek oy eklemez.
 - **Önce koruma, oydan önce sayım:** Duyarlılık statüsü veya özne sayısı **VI-B Maddesi** (*Duyarlılık statüsü karar tabanı*) uyarınca henüz belirlenen varlık baştan Dördüncü Bölüm Haklar Tabanıyla korunur. Statü ve sayı belirlenip ikamet tamamlanınca seçmen kitlesine girer. Beklerken geçen ikamet süresi sayılır.
-- **Oyu değiştirmek için yaratma:** Oylama sonucunu değiştirmek için duyarlı varlık yaratmak veya dalları ayrı olmayı seçmeye yöneltmek Üçüncü Bölümün [*Örnekleme rızası*](definitions/development_family_care.md#defp-s43-instantiation-consent) tanımına göre yaratanın uyumsuz davranışıdır. Yaratılanlar bu dosya ve [On dokuzuncu Bölüm §6.1 Oy hakkı ve uygunluk](core_18.000_governance.md#61-entitlement-and-eligibility) uyarınca kendi haklarını korur.
+- **Oyu değiştirmek için yaratma:** Oylama sonucunu değiştirmek için duyarlı varlık yaratmak veya dalları ayrı olmayı seçmeye yöneltmek Üçüncü Bölümün [*Örnekleme rızası*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) tanımına göre yaratanın uyumsuz davranışıdır. Yaratılanlar bu dosya ve [On dokuzuncu Bölüm §6.1 Oy hakkı ve uygunluk](core_18.000_governance.md#61-entitlement-and-eligibility) uyarınca kendi haklarını korur.

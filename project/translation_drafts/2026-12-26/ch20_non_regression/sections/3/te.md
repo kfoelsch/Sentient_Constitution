@@ -12,12 +12,12 @@
 
 - ఎగువ సూచనలు:
   - కనీస ప్రమాణ మూలాలు: [అధ్యాయం రెండు](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000) పరిమితులు, [ఉపకేంద్రాలు 3-A నుంచి 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [అధ్యాయం నాలుగు](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), [అధ్యాయం పంతొమ్మిది](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000). సమీకృత నిర్వచనాలు
-  - [భద్రత (రాజ్యాంగ పరిమితి)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#defo21-epistemic-integrity) (ప్రామాణిక O/M/A/C
-  - [సత్యం, జ్ఞాన సమగ్రత](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity) ప్రకారం),
-  - [గౌరవం, సమాన నైతిక హోదా](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [అర్థవంతమైన స్వయంక్రియ](definitions/agency_consent_expression.md#defp-s14-meaningful-agency), కార్యనిర్దేశ పాఠంలో పేర్కొన్న ఇతర కనీస ప్రమాణాలు (
+  - [భద్రత (రాజ్యాంగ పరిమితి)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [సత్యం (రాజ్యాంగ పరిమితి)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [జ్ఞాన సమగ్రత](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) (ప్రామాణిక O/M/A/C
+  - [సత్యం, జ్ఞాన సమగ్రత](definitions/subcore_03.oversight_truth_and_publication.md#defo2-truth-and-epistemic-integrity) ప్రకారం),
+  - [గౌరవం, సమాన నైతిక హోదా](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [అర్థవంతమైన స్వయంక్రియ](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency), కార్యనిర్దేశ పాఠంలో పేర్కొన్న ఇతర కనీస ప్రమాణాలు (
   - [అధ్యాయం మూడు నిర్వచనాలు](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - దిగువ సూచనలు: సారభూత పరీక్ష 1 జాబితా [§4](#4-substantive-test-1--substantive-non-regression-validity), తప్పించుకోవడం నిరోధం [§5](#5-anti-evasion-clause).
 - కలిపి చదవాలి: హక్కుల కనీస ప్రమాణ వివరాలకు [అధ్యాయం నాలుగు](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), ధ్రువీకరణ, హోదా అర్హతలు, పరిశీలనీయత ద్వారా పరోక్ష సంకోచానికి [ఉపకేంద్రాలు 3-A నుంచి 3-C](subcore_03.010_definition_structure.md).

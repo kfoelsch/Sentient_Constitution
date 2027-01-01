@@ -25,9 +25,9 @@ Kecepatan berkurangnya kontribusi dan cara ambang ditetapkan menentukan siapa ya
 
 - Prakata:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa berkas ini:
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): kerja informal dan tanpa upah memenuhi ambang dengan standar yang sama seperti kredensial formal;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): setiap bobot dan hasil izin menunjukkan dasarnya dan siapa yang dapat menggugatnya;
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): bobot dihitung otomatis tanpa menunggu persetujuan manual;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): kerja informal dan tanpa upah memenuhi ambang dengan standar yang sama seperti kredensial formal;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): setiap bobot dan hasil izin menunjukkan dasarnya dan siapa yang dapat menggugatnya;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): bobot dihitung otomatis tanpa menunggu persetujuan manual;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Perkembangan Sejahtera](core_00.000_preamble.md#flourishing): makhluk berperasaan mencapai peran yang siap dijalankan tanpa hambatan tak perlu;
     - [Keberlanjutan](core_00.000_preamble.md#continuity): peran yang diandalkan orang lain dipegang makhluk yang siap;

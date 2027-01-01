@@ -25,7 +25,7 @@
 **근거:**
 
 - 전문:
-  - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad): [책무성](definitions/apex_accountability_leg.md#accountability) 및 [감독](definitions/apex_oversight_leg.md#oversight), 구속력 있는 대외 약속이 공개되고 검증 가능하기 때문이다;
+  - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad): [책무성](definitions/subcore_03.apex_accountability_leg.md#accountability) 및 [감독](definitions/subcore_03.apex_oversight_leg.md#oversight), 구속력 있는 대외 약속이 공개되고 검증 가능하기 때문이다;
   - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims): [번영](core_00.000_preamble.md#flourishing) 및 [연속성](core_00.000_preamble.md#continuity), 유정 존재가 국경과 정부 교체를 넘어 보호와 이동권을 유지하기 때문이다;
 - 제2장 원칙:
   - [직무 분리](core_02.050_governance_incentive_application.md#173-separation-of-duties);

@@ -43,7 +43,7 @@
 
 <br>
 
-*Проще говоря: прежде чем можно доверять конституционному процессу — или решению на уровне заинтересованных сторон внутри уже уполномоченной системы, учреждения либо ограниченной области принятия решений, — функции внутри него должны быть разделены. Этот минимум применяется и к [слою конституционного договора](../../z_subcore_definitions/corpus_and_authority.md#constitutional-contract-layer), и к [участию заинтересованных сторон в системе](../../core_05_band_participation.md#stakeholder-status-and-weight). Сентент, должностное лицо, система ИИ, орган заинтересованных сторон или представитель, добивающийся определенного результата, не может одновременно проводить якобы независимую проверку, контролировать официальную запись этой проверки или разрешать оспаривание ее результатов.*
+*Проще говоря: прежде чем можно доверять конституционному процессу — или решению на уровне заинтересованных сторон внутри уже уполномоченной системы, учреждения либо ограниченной области принятия решений, — функции внутри него должны быть разделены. Этот минимум применяется и к [слою конституционного договора](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#constitutional-contract-layer), и к [участию заинтересованных сторон в системе](../../core_05_band_participation.md#stakeholder-status-and-weight). Сентент, должностное лицо, система ИИ, орган заинтересованных сторон или представитель, добивающийся определенного результата, не может одновременно проводить якобы независимую проверку, контролировать официальную запись этой проверки или разрешать оспаривание ее результатов.*
 
 Эта глава применяется ко всем [действиям, имеющим обязательную силу](../../core_05_band_accountability.md#materially-binding-act), в значении, установленном Главой пятой, включая:
 
@@ -352,7 +352,7 @@ flowchart TB
 
 - Предшествующие положения: от [§1](#1-purpose-scope-and-owner-boundary) до [§8](#8-act-records-and-attributable-handoffs).
 - Последующие положения: [Глава восьмая](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [Глава девятая](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Глава двенадцатая](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [Глава тринадцатая](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- Читать совместно с: [Стек полномочий и внутренняя иерархия](../../z_subcore_definitions/corpus_and_authority.md#owner-non-relocation) и [реестр компетенций преамбулы](../../core_00_preamble.md#4-principles-definitions-and-rights).
+- Читать совместно с: [Стек полномочий и внутренняя иерархия](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) и [реестр компетенций преамбулы](../../core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

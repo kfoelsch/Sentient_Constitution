@@ -11,19 +11,19 @@
 <summary><strong><span style="color: #2563eb;">İzlenebilirlik</span></strong></summary>
 
 - Önceki başvurular:
-  - [**Metin külliyatı**](definitions/corpus_and_authority.md#defi13-corpus) (*uygulama külliyatı listesi ve muhafaza çerçevesi*);
-  - [**Maddilik**](definitions/materiality_and_scrutiny.md#defo-s16-materiality) ve
-  - [**Maddi Etki**](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)
+  - [**Metin külliyatı**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*uygulama külliyatı listesi ve muhafaza çerçevesi*);
+  - [**Maddilik**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) ve
+  - [**Maddi Etki**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)
   - [Üçüncü Bölüm](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*§3'te atıf yapılan*);
   - [İkinci Bölüm](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (
-  - [**Güvenlik (Anayasal Kısıt)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [**Hakikat (Anayasal Kısıt)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), orantılılık, gereklilik, sistemik değerlendirme).
+  - [**Güvenlik (Anayasal Kısıt)**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [**Hakikat (Anayasal Kısıt)**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), orantılılık, gereklilik, sistemik değerlendirme).
 - Sonraki başvurular: [§3 Muhafaza, Sürümler ve İşlemsel Etki](#3-custody-editions-and-operative-effect) (*neyin uygulandığı, hangi sürümün sabitlendiği ve kimin sakladığı*); [§4 Koruyucu Önlemler](#4-safeguards) (*değişimi ve dolanmayı önleme kuralları*); [§5 Benimseme Çerçevesi ve Yetki Kapsamı](#5-adoption-framing-and-scope-of-authority) (*benimseme ve yargı yetkisinin anlatımı*).
 - Birlikte okuyun:
   - [Dördüncü Bölüm](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*Haklar Tabanının Yorum Sınırları*);
-  - [Yetki Yapısı ve İç Hiyerarşi](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [Güven](definitions/stewardship_and_trust.md#defc41-trust) ve
-  - [Güvenilirlik](definitions/stewardship_and_trust.md#defc43-trustworthiness)
+  - [Yetki Yapısı ve İç Hiyerarşi](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Güven](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) ve
+  - [Güvenilirlik](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness)
   - [Üçüncü Bölüm](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000);
   - [İkinci Bölüm §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*çatışma usulü burada yinelenmez*);
   - [Alt çekirdek 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) ve
@@ -42,11 +42,11 @@
 
 **Rol:** uygulama dosyalarına geçerlilik kazandıran bu bölümdür. Geçerli benimseme durumunda:
 
-- Belirlenmiş **uygulama metni** dosyaları [**Metin külliyatı**](definitions/corpus_and_authority.md#defi13-corpus) maddesinde, [Üçüncü Bölüm](core_03.000_definitions_home.md#chapter-three-foundational-definitions) içinde listelenir ve kapsadıkları yükümlülükler için **yetkili uygulama metni** olarak bağlayıcıdır.
+- Belirlenmiş **uygulama metni** dosyaları [**Metin külliyatı**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) maddesinde, [Üçüncü Bölüm](core_03.000_definitions_home.md#chapter-three-foundational-definitions) içinde listelenir ve kapsadıkları yükümlülükler için **yetkili uygulama metni** olarak bağlayıcıdır.
 - Bu dosyalar Anayasanın uygulanmasına ilişkin ayrıntıları sağlar. **İkinci Bölüm** uyarınca okunur ve Anayasanın yerine geçmez.
 - Dosyaları paketleme amacıyla tek belgede toplamak, listede kaldıkları sürece statülerini **değiştirmez**.
 - Bu ciltlerin herhangi bir yerinde **Yirmi Üçüncü Bölüme** veya dahil edilen dosyaya başvuru, karşılık gelen **benimsenmiş** yükümlülükleri yalnızca **uygulandıkları yerde** ve **belirtilen benimseme kapsamında** çağırır.
-- [alt çekirdek](definitions/corpus_and_authority.md#subcore) uygulama metni **değildir**. Anayasanın parçasıdır, ayrı dahil etme olmadan her benimseyeni bağlar ve ait olduğu bölümlerle aynı sürüme sabitlenir.
+- [alt çekirdek](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) uygulama metni **değildir**. Anayasanın parçasıdır, ayrı dahil etme olmadan her benimseyeni bağlar ve ait olduğu bölümlerle aynı sürüme sabitlenir.
 
 **Bölüm kapsamı:** şunları kapsar:
 

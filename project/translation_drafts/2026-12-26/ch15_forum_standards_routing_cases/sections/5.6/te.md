@@ -9,7 +9,7 @@
 
 #### 5.6 ఆమోద మార్పు రికార్డు సవాళ్లు
 
-[స్వీకరణ పరివర్తన రికార్డు](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) సవాలు ఒక [సమీక్ష కేసు](definitions/forums_and_routing.md#defa215-review-case). పూర్తి నియమాలు [ఉపమూలం 15-B §7 స్వీకరణ పరివర్తన రికార్డు సవాళ్లు](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests)లో ఉన్నాయి. హామీలు ఇవి.
+[స్వీకరణ పరివర్తన రికార్డు](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) సవాలు ఒక [సమీక్ష కేసు](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). పూర్తి నియమాలు [ఉపమూలం 15-B §7 స్వీకరణ పరివర్తన రికార్డు సవాళ్లు](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests)లో ఉన్నాయి. హామీలు ఇవి.
 
 - **సవాలు చేయగలవి:** ప్రభావిత సంవేదనశీలుడు, సంస్థ, సమాజం లేదా పర్యవేక్షణ సంస్థ అర్హత నిర్ణయం, అమలు సంసిద్ధత ప్రకటన, ధృవీకరించలేని లెడ్జర్ నమోదు, హద్దు దాటిన తాత్కాలిక అధికారం లేదా స్థిరమని చూపిన తాత్కాలిక నమోదును సవాలు చేయవచ్చు.
 - **స్వతంత్ర విచారణ:** ఆమోదకుడి సొంత శ్రేణిలోని కార్యాలయం, లెడ్జర్ యజమాని, ఆమోద మార్పు అధికారి లేదా వివాదిత నిర్ణయం చేసిన పక్షం సమీక్ష స్థానంలో ఉండరు.

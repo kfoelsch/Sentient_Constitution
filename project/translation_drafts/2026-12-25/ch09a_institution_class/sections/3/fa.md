@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - بالادست: [زیربخش 9-B §3.1 طبقه نهاد](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class); [زیربخش 8-A طبقه‌بندی سامانه](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
-- همراه با: [اهمیت خاص حوزه](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [زیربخش 9-F §4.2 محرک‌های بازگشایی](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers).
+- همراه با: [اهمیت خاص حوزه](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [زیربخش 9-F §4.2 محرک‌های بازگشایی](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers).
 
 </details>
 
@@ -27,7 +27,7 @@
      - تصمیم‌هایش درباره دسترسی دیگر موجودات آگاه به ضروریات بقا، آموزش، ایمنی، معاش، حقوق یا جایگاه؛ و
      - آنچه در اختیار دارد، مانند وجوه، سوابق، عضویت‌ها، نگهداری سوابق جایگاه یا وظیفه مجمع، گواهی‌دهنده یا دفتر ثبت.
    - **ماهوی بودن:**
-     - آیا فعالیت خود آن در هر حوزه‌ای از [اهمیت خاص حوزه](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ماهوی است، از جمله انجام [اقدامات ماهوی الزام‌آور](definitions/governance_architecture.md#defa-s33-materially-binding-act) که دیگران باید پیروی کنند یا می‌توانند آن‌ها را قطعی بدانند؛
+     - آیا فعالیت خود آن در هر حوزه‌ای از [اهمیت خاص حوزه](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ماهوی است، از جمله انجام [اقدامات ماهوی الزام‌آور](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) که دیگران باید پیروی کنند یا می‌توانند آن‌ها را قطعی بدانند؛
      - نهادی که در هر یک از حوزه‌ها ماهوی است طبق **CS-8.305** (*سازوکار طبقه‌بندی سامانه*) و **زیربخش 8-A** (*طبقه‌بندی سامانه*) دست‌کم در طبقه L است؛ و
      - دادن کمک، کالا، کار یا خدماتی که دیگران در پذیرش یا رد آن آزادند و دسترسی کسی به نیازهایش را کنترل نمی‌کند، کسی را ملزم نمی‌سازد. این رفتار است و عمل ماهوی الزام‌آور نیست و فقط از طریق عوامل دیگر به حساب می‌آید.
    - **میزان وابستگی:**
@@ -35,5 +35,5 @@
      - میزان تمرکز اختیار آن در معنای خط کنترل ماهوی؛ و
      - میزان برگشت‌پذیری تصمیم‌هایش.
    - **میزان خطری که بر دیگران تحمیل می‌کند:** [زیربخش 8-A §4.1 خط خطر](subcore_08.010_system_classification.md#risk-line) بر فرایندهای خود نهاد مانند فرایندهای سامانه اعمال می‌شود و طبق [زیربخش 2-A §3 اندازه‌گیری خطر فرایند](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) سنجیده می‌شود.
-3. **کنترل مشترک:** طرف‌های عملیاتی که طبق قاعده تجمیع [اهمیت خاص حوزه](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) یک عملیات‌اند، هنگامی که در عمل چون یک نهاد کار می‌کنند با هم طبقه‌بندی می‌شوند. منظور کنترل عملی مشترک در محدوده [خط کنترل ماهوی](definitions/governance_architecture.md#defa-s48-material-control-line) است و تأمین مالی به‌تنهایی کافی نیست. تقسیم طرف عملیاتی، مجموعه یا اختیار آن به‌گونه‌ای که هیچ بخش به طبقه L نرسد، گریز از دامنه و مرز طبق [زیربخش 3-B §4.1 الگوهای رایج گریز](subcore_03.020_definition_integrity.md#41-common-evasion-patterns) است.
+3. **کنترل مشترک:** طرف‌های عملیاتی که طبق قاعده تجمیع [اهمیت خاص حوزه](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) یک عملیات‌اند، هنگامی که در عمل چون یک نهاد کار می‌کنند با هم طبقه‌بندی می‌شوند. منظور کنترل عملی مشترک در محدوده [خط کنترل ماهوی](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) است و تأمین مالی به‌تنهایی کافی نیست. تقسیم طرف عملیاتی، مجموعه یا اختیار آن به‌گونه‌ای که هیچ بخش به طبقه L نرسد، گریز از دامنه و مرز طبق [زیربخش 3-B §4.1 الگوهای رایج گریز](subcore_03.020_definition_integrity.md#41-common-evasion-patterns) است.
 4. **طبقه‌بندی مجدد:** طبقه بر اساس محرک‌های [زیربخش 9-F §4.2 محرک‌های بازگشایی](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) دوباره ارزیابی می‌شود. طبقه و دلایل آن در سابقه گواهی نهادی ثبت می‌شود.

@@ -25,9 +25,9 @@ A rapidez com que a contribuição perde peso e a definição do limiar decidem 
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os componentes abrangidos por este arquivo:
-    - [Participação](definitions/apex_participation_leg.md#participation): trabalho informal e não remunerado atende aos limiares pelo mesmo padrão das credenciais formais;
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): cada peso e resultado de autorização mostra sua base e quem pode contestá-lo;
-    - [Tempestividade](definitions/apex_timeliness_leg.md#timeliness): pesos são calculados automaticamente, sem aguardar aprovação manual;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): trabalho informal e não remunerado atende aos limiares pelo mesmo padrão das credenciais formais;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): cada peso e resultado de autorização mostra sua base e quem pode contestá-lo;
+    - [Tempestividade](definitions/subcore_03.apex_timeliness_leg.md#timeliness): pesos são calculados automaticamente, sem aguardar aprovação manual;
   - [Dois Fins Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os fins a que serve este arquivo:
     - [Florescimento](core_00.000_preamble.md#flourishing): seres sencientes alcançam papéis para os quais estão preparados sem barreiras desnecessárias;
     - [Continuidade](core_00.000_preamble.md#continuity): papéis de que outros dependem são ocupados por seres sencientes preparados;

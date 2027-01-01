@@ -10,5 +10,5 @@
 
 실질적으로 비준수인 기존 시스템이나 재산을 준수 상태로 만들 수 없거나 관리자가 협조를 거부하면 다음과 같다.
 
-- **시정:** 도입 주체는 이를 [자산 시정](definitions/reopening_and_review.md#defc-i4-asset-remediation)에 회부하며 [제XXXIII-G조](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives)(*비준수 재산과 시스템, 자발적 이관 유인*)에 따른다. 그리고
+- **시정:** 도입 주체는 이를 [자산 시정](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation)에 회부하며 [제XXXIII-G조](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives)(*비준수 재산과 시스템, 자발적 이관 유인*)에 따른다. 그리고
 - **오용:** 영구적인 반헌법적 오용에는 계속 [제XXXIII-H조](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources)(*재산과 자원의 반헌법적 사용*)이 적용된다.

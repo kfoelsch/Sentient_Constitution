@@ -25,9 +25,9 @@
 
 - Pembukaan：
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad)：本書が担う要素。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：事故、相反、制裁はそれを有する機関について報告する。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：外部保証の結果と監督措置は内部に留めず公表する。
-    - [参加](definitions/apex_participation_leg.md#participation)：感覚主体は依拠または異議申立ての前に機関の行為を読める。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：事故、相反、制裁はそれを有する機関について報告する。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：外部保証の結果と監督措置は内部に留めず公表する。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：感覚主体は依拠または異議申立ての前に機関の行為を読める。
   - [二つの憲法目標](core_00.000_preamble.md#two-constitutional-aims)：本書が資する両目標。
     - [繁栄](core_00.000_preamble.md#flourishing)：感覚主体は機関が自らに資するか確認できる。
     - [継続性](core_00.000_preamble.md#continuity)：時系列の報告は問題が修正されたか拡大に任されたかを示す。

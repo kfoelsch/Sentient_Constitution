@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Source en amont: [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Propriété de son corps*); [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Propriété de son esprit*); [Article XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Limites de la sécurité, du renseignement et du pouvoir clandestin*).
-- À lire avec: [Sous-noyau 4-A §7 Classifications des données](subcore_04.010_data_types.md#7-data-classifications); [**Def.C2** (*Vie privée (informationnelle)* — tête du groupe de niveau pair)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- À lire avec: [Sous-noyau 4-A §7 Classifications des données](subcore_04.010_data_types.md#7-data-classifications); [**Def.C2** (*Vie privée (informationnelle)* — tête du groupe de niveau pair)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -21,6 +21,6 @@
 
 **Objet :** le **sous-noyau 4-D** définit les six types restreints ou inaccessibles par défaut et fixe leurs devoirs d’accès et de traitement.
 
-**Rôle :** [Sous-noyau 4-A Types de données](subcore_04.010_data_types.md#subcore-4-a-data-types) situe ces types dans les bandes *restreint par défaut* et *inaccessible par défaut* et fixe les règles communes. Ce sous-noyau précise leur contenu, leurs fondements de confidentialité et leurs devoirs. Il constitue la règle au niveau des systèmes pour le groupe de confidentialité de ces types dans [**Def.C2** (*Vie privée (informationnelle)* — tête du groupe de niveau pair)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+**Rôle :** [Sous-noyau 4-A Types de données](subcore_04.010_data_types.md#subcore-4-a-data-types) situe ces types dans les bandes *restreint par défaut* et *inaccessible par défaut* et fixe les règles communes. Ce sous-noyau précise leur contenu, leurs fondements de confidentialité et leurs devoirs. Il constitue la règle au niveau des systèmes pour le groupe de confidentialité de ces types dans [**Def.C2** (*Vie privée (informationnelle)* — tête du groupe de niveau pair)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 **Portée :** tout système et toute institution détenant des données de **type F**, **H**, **I**, **K**, **N** ou **S**, y compris dans des matériaux ouverts ou accessibles à l’audit.

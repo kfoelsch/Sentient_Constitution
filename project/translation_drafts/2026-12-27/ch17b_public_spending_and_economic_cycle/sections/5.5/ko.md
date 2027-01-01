@@ -10,5 +10,5 @@
 
 의회가 특정 항목에 대해 달리 결정하지 않으면 조정 가능한 지출은 지표를 따른다.
 
-- **공개 표결로:** 의회는 이유, 비용, [자금 조달 주기](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) 종료일까지의 종료일을 명시한 표결을 공개한다.
+- **공개 표결로:** 의회는 이유, 비용, [자금 조달 주기](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) 종료일까지의 종료일을 명시한 표결을 공개한다.
 - **필수 항목은 예외다:** 이 항에 따른 표결로 필수 항목을 다른 집단으로 옮길 수 없다.

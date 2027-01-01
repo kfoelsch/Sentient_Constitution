@@ -18,9 +18,9 @@ status: AI-assisted draft; requires human review
 +<details>
 +<summary><strong><span style="color: #2563eb;">คำจำกัดความ (O · M · A · C)</span></strong></summary>
 +
-+- [ผู้มีสำนึกรู้ที่ได้รับการรับรอง](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-+- [การไม่ไร้รัฐ](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-+- [การไม่กีดกันผู้มีสำนึกรู้](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
++- [ผู้มีสำนึกรู้ที่ได้รับการรับรอง](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-c)
++- [การไม่ไร้รัฐ](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
++- [การไม่กีดกันผู้มีสำนึกรู้](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-c)
 +
 +</details>
 +
@@ -28,7 +28,7 @@ status: AI-assisted draft; requires human review
 +
 +*กล่าวอย่างง่าย: ชุมชนไม่จำเป็นต้องควบคุมที่ดินเพื่อรับรัฐธรรมนูญนี้และรับรองผู้มีสำนึกรู้ ไม่ว่าคุณจะอาศัยอยู่ที่ใดหรือทำงานบนสื่อรองรับแบบใด คุณมีช่องทางจริงในการได้รับการรับรอง เข้าร่วม มีส่วนช่วย สร้างสถานะ และเข้าถึงการเยียวยาที่เป็นธรรม โดยภูมิศาสตร์ไม่เป็นอุปสรรค*
 +
-+[ผู้มีสำนึกรู้ที่ได้รับการรับรอง](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) หมายถึงผู้มีสำนึกรู้ใด ๆ ที่ระบอบผู้รับรอง—ไม่ว่าจะเป็นระบอบอาณาเขต เสมือนจริง หรือสหพันธ์—รับรองว่ามีความคุ้มครองสิทธิขั้นต่ำ การพิจารณาสถานะ และช่องทางเยียวยาตามรัฐธรรมนูญนี้ โดยไม่คำนึงถึงสถานที่ทางกายภาพหรือสื่อรองรับ
++[ผู้มีสำนึกรู้ที่ได้รับการรับรอง](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) หมายถึงผู้มีสำนึกรู้ใด ๆ ที่ระบอบผู้รับรอง—ไม่ว่าจะเป็นระบอบอาณาเขต เสมือนจริง หรือสหพันธ์—รับรองว่ามีความคุ้มครองสิทธิขั้นต่ำ การพิจารณาสถานะ และช่องทางเยียวยาตามรัฐธรรมนูญนี้ โดยไม่คำนึงถึงสถานที่ทางกายภาพหรือสื่อรองรับ
 +
 +**การมีส่วนร่วมเสมือนจริงและเป็นอิสระจากภูมิศาสตร์:**
 +
@@ -36,7 +36,7 @@ status: AI-assisted draft; requires human review
 +- **เข้าร่วมและมีส่วนช่วยได้จากทุกที่:** ผู้มีสำนึกรู้ที่ได้รับการรับรองทุกคนมีช่องทางจริงที่ไม่ขึ้นกับภูมิศาสตร์เพื่อ:
 +  - เข้าร่วมชีวิตชุมชน การพิจารณาหารือ และสมาคมโดยสมัครใจที่ไม่ขึ้นกับอาณาเขต;
 +  - สนับสนุนงาน การวิจัย การดูแลรักษา และความเชี่ยวชาญ และได้รับสถานะจากการมีส่วนร่วมกับการรับรองความสามารถตาม **บทบัญญัติ XXVIII** (*สถานะและสถานะการมีส่วนร่วม*); และ
-+  - เข้าถึงเวทีอิสระและ [การเยียวยาและการฟื้นฟู](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)
++  - เข้าถึงเวทีอิสระและ [การเยียวยาและการฟื้นฟู](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)
 +
 +  ห้ามใช้พรมแดนทางกายภาพ สัญชาติของรัฐภายนอก การไม่มีถิ่นพำนักทางกายภาพ หรือสื่อรองรับ เป็นเหตุห้ามผู้มีสำนึกรู้ขอการรับรอง เข้าร่วม หรือมีส่วนช่วยในชุมชนผู้รับรองเสมือนจริงหรือไม่ขึ้นกับอาณาเขต
 +- **การมีส่วนร่วมที่ไม่ขึ้นกับอาณาเขตกับสิทธิออกเสียงท้องถิ่นตามอาณาเขต:** การรับรองประกันสถานะตามสิทธิขั้นต่ำ ช่องทางการมีส่วนช่วย และการมีส่วนร่วมในชุมชนที่ไม่ขึ้นกับอาณาเขต หากระบอบผู้รับรองยังปกครองอาณาเขตทางกายภาพด้วย (เช่น ที่ดิน โครงสร้างพื้นฐานท้องถิ่น หรือการพำนักทางกายภาพ) ระบอบนั้นอาจกำหนดให้การออกเสียงเฉพาะเรื่องท้องถิ่นตามอาณาเขตหรือการจัดสถานที่ทางกายภาพขึ้นกับส่วนได้เสียหรือถิ่นพำนักในท้องถิ่นตาม **บทบัญญัติ X-B** (*การมีส่วนร่วมในการปกครองและสิทธิออกเสียง*) และ [ซับคอร์ 19-C สิทธิออกเสียง](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) โดยห้ามลดสิทธิพื้นฐาน เครดิตการมีส่วนร่วม หรือการเข้าร่วมที่ไม่ขึ้นกับอาณาเขตของผู้มีสำนึกรู้ที่ได้รับการรับรอง

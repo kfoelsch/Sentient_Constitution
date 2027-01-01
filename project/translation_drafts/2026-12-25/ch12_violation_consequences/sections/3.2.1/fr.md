@@ -18,7 +18,7 @@ Un **verrou de statut** est une mesure de prévention et de réduction des risqu
 - les voies de crédit, au sens de reconnaissance de la contribution (qui est reconnu comme ayant fait le travail), sans rapport avec l’argent ou le prêt ;
 - les voies de supervision ;
 - les voies de reconnaissance ;
-- les voies d’influence, telles que les définit [Voie d’influence](definitions/standing.md#defa36-influence-pathway) ;
+- les voies d’influence, telles que les définit [Voie d’influence](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway) ;
 - les voies de **vote de gouvernance** ;
 - les voies de **participation des parties prenantes** ;
 - les voies de soin et de responsabilité tutélaire, selon [§4.5.7 Verrou de soin et de responsabilité tutélaire](#457-care-and-stewardship-lock) ;

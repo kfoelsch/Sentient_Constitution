@@ -12,12 +12,12 @@
 
 - पूर्वसंदर्भ:
   - किमान हमीचे स्रोत: [प्रकरण दोन](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000) मधील मर्यादा, [उपखंड 3-A ते 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [प्रकरण चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) आणि [प्रकरण एकोणीस](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000); एकत्रित व्याख्या —
-  - [सुरक्षितता (घटनात्मक मर्यादा)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [सत्य (घटनात्मक मर्यादा)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [ज्ञानविषयक अखंडता](definitions/truth_and_publication.md#defo21-epistemic-integrity) (अधिकृत O/M/A/C अंतर्गत
-  - [सत्य आणि ज्ञानविषयक अखंडता](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
-  - [प्रतिष्ठा आणि समान नैतिक स्थान](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [अर्थपूर्ण कर्तृत्व](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) आणि कार्यकारी पाठातील इतर संबंधित किमान हमी (
+  - [सुरक्षितता (घटनात्मक मर्यादा)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [सत्य (घटनात्मक मर्यादा)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [ज्ञानविषयक अखंडता](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) (अधिकृत O/M/A/C अंतर्गत
+  - [सत्य आणि ज्ञानविषयक अखंडता](definitions/subcore_03.oversight_truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
+  - [प्रतिष्ठा आणि समान नैतिक स्थान](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [अर्थपूर्ण कर्तृत्व](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) आणि कार्यकारी पाठातील इतर संबंधित किमान हमी (
   - [प्रकरण तीनमधील व्याख्या](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - पुढील संदर्भ: [§4](#4-substantive-test-1--substantive-non-regression-validity) मधील मूलभूत चाचणी 1 ची यादी; [§5](#5-anti-evasion-clause) मधील टाळाटाळविरोध.
 - सोबत वाचा: हक्कांच्या किमान हमीच्या तपशीलांसाठी [प्रकरण चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000); पडताळणी, पात्रता आणि निरीक्षणक्षमता या अप्रत्यक्ष संकुचनाच्या शक्यता समजण्यासाठी [उपखंड 3-A ते 3-C](subcore_03.010_definition_structure.md).

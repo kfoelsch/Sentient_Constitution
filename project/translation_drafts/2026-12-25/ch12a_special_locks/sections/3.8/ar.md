@@ -16,7 +16,7 @@
 - تحققت نتيجة انتهاك؛
 - لا تزال النتيجة مفتوحة أو لم يجبر الضرر على نحو جوهري؛
 - تبين النتيجة سلوكًا عن علم أو قصد من الأنواع التالية؛ و
-- كان السلوك جوهريًا وفق تعريف [الأهمية الجوهرية](definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+- كان السلوك جوهريًا وفق تعريف [الأهمية الجوهرية](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality).
 
 **أنواع السلوك المحتسبة:**
 

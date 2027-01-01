@@ -24,10 +24,10 @@ Hak menggugat bergantung pada forum yang mendengarnya. Jika pengadopsi dapat men
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang didukung berkas ini:
-    - [partisipasi](definitions/apex_participation_leg.md#participation): makhluk berperasaan dapat mengajukan tanpa lembaga dan tahu ke mana tiap gugatan pergi;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): tak seorang pun mendengar gugatan atas temuannya sendiri;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): kegagalan penguasaan dan proses menuju Forum Integritas dengan cadangan;
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): rentang tingkat berjalan sejak penerimaan setiap gugatan;
+    - [partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): makhluk berperasaan dapat mengajukan tanpa lembaga dan tahu ke mana tiap gugatan pergi;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): tak seorang pun mendengar gugatan atas temuannya sendiri;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): kegagalan penguasaan dan proses menuju Forum Integritas dengan cadangan;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): rentang tingkat berjalan sejak penerimaan setiap gugatan;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Perkembangan](core_00.000_preamble.md#flourishing): Catatan Standing yang salah atau disalahgunakan dapat dikoreksi;
     - [Keberlanjutan](core_00.000_preamble.md#continuity): Transisi Adopsi dijaga tetap jujur tanpa dijalankan ulang;

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ردپا</span></strong></summary>
 
 - بالادست: [ماده XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), [ماده XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), and [ماده XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
-- همراه بخوانید: [§11 دفتر دستیابی به کف حقوق](#11-rights-floor-attainment-ledger) and [سابقه خویشتن‌داری](definitions/adoption_and_transition.md#defc-i45-restraint-record).
+- همراه بخوانید: [§11 دفتر دستیابی به کف حقوق](#11-rights-floor-attainment-ledger) and [سابقه خویشتن‌داری](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record).
 
 </details>
 

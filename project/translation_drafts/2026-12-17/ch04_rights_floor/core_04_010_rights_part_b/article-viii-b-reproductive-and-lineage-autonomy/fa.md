@@ -14,17 +14,17 @@
 
 - بالادست: [فصل یکم §7 آزادی](core_02.000_values_principles.md#7-freedom-bounded-agency) و [§7.1 انضباط محدودیت](core_02.000_values_principles.md#71-limitation-discipline).
 - پایین‌دست: کف کرامت **VI-A** (*کرامت و منزلت اخلاقی برابر*)؛ **VI-C** (*منع تبعیض*)؛ مالکیت بدنی **VII-A** (*مالکیت بر بدن*)؛ خلق مصنوعی، ترکیبی و تحت کنترل بهره‌بردار در **VIII-C** (*آفرینش موجودات حساس جدید*)؛ مراقبت پس از پدیدآمدن حس‌مند جدید در **VIII-F** (*حس‌مندان در حال رشد، بهترین منفعت و توانایی مرحله‌ای*).
-- همراه با: [خانواده، مراقبت، خودمختاری تولیدمثل و اشتقاق/نمونه‌سازی](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation)؛ فصل سوم *خودمختاری تولیدمثل*، *رضایت*، *اجبار و دستکاری*.
+- همراه با: [خانواده، مراقبت، خودمختاری تولیدمثل و اشتقاق/نمونه‌سازی](definitions/subcore_03.participation_development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation)؛ فصل سوم *خودمختاری تولیدمثل*، *رضایت*، *اجبار و دستکاری*.
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف · ارزیابی · انطباق</span></strong></summary>
 
-- [خودمختاری تولیدمثل](definitions/development_family_care.md#defp-s46-reproductive-autonomy) · [O](definitions/development_family_care.md#defp-s46-reproductive-autonomy) · [M](definitions/development_family_care.md#reproductive-autonomy-constitutional-a) · [A](definitions/development_family_care.md#reproductive-autonomy-constitutional-a) · [C](definitions/development_family_care.md#reproductive-autonomy-constitutional-c)
-- [رضایت](definitions/agency_consent_expression.md#defp-s12-consent) · [O](definitions/agency_consent_expression.md#defp-s12-consent) · [M](definitions/agency_consent_expression.md#consent-constitutional-a) · [A](definitions/agency_consent_expression.md#consent-constitutional-a) · [C](definitions/agency_consent_expression.md#consent-constitutional-c)
-- [ضرورت](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [خودمختاری تولیدمثل](definitions/subcore_03.participation_development_family_care.md#defp-s46-reproductive-autonomy) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s46-reproductive-autonomy) · [M](definitions/subcore_03.participation_development_family_care.md#reproductive-autonomy-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#reproductive-autonomy-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#reproductive-autonomy-constitutional-c)
+- [رضایت](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) · [M](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-c)
+- [ضرورت](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 

@@ -16,8 +16,8 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या प्रकरणाचे आधारस्तंभ:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): संविधान इतर कायद्यामागे लपत नाही किंवा त्याला गुप्तपणे डावलत नाही;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): इतर कायद्याशी त्याचे नाते सर्वांना दिसेल असे सांगितले आहे;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): संविधान इतर कायद्यामागे लपत नाही किंवा त्याला गुप्तपणे डावलत नाही;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): इतर कायद्याशी त्याचे नाते सर्वांना दिसेल असे सांगितले आहे;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): या प्रकरणाने साधलेली दोन्ही उद्दिष्टे:
     - [भरभराट](core_00.000_preamble.md#flourishing): संविधान लागू असेल तेथे संवेदनक्षम जीवांचे संरक्षण टिकते;
     - [सातत्य](core_00.000_preamble.md#continuity): संविधान अखंड राहून वाढू शकते;

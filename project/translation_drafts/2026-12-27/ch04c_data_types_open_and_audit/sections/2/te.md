@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">మూల సంబంధం</span></strong></summary>
 
 - మూలం: [Article XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*).
-- వీటితో చదవండి: [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- వీటితో చదవండి: [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ పత్రం అమలు చేసే భాగాలు
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): వ్యవస్థలు ఎలా నడుస్తాయో పరిశీలకులు, ప్రజలు తనిఖీ చేయవచ్చు;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): బహిరంగ డేటాను నిలిపివేయడాన్ని సమర్థించాలి, దాన్ని సవాలు చేయవచ్చు;
-    - [Participation](definitions/apex_participation_leg.md#participation): పాల్గొనడానికి అవసరమైన డేటాను జీవులు పొందవచ్చు;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): వ్యవస్థలు ఎలా నడుస్తాయో పరిశీలకులు, ప్రజలు తనిఖీ చేయవచ్చు;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): బహిరంగ డేటాను నిలిపివేయడాన్ని సమర్థించాలి, దాన్ని సవాలు చేయవచ్చు;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): పాల్గొనడానికి అవసరమైన డేటాను జీవులు పొందవచ్చు;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ పత్రం సేవించే రెండు లక్ష్యాలు
     - [Flourishing](core_00.000_preamble.md#flourishing): భద్రతకు కీలకమైన సమాచారాన్ని జీవులు సమయానికి పొందుతారు;
     - [Continuity](core_00.000_preamble.md#continuity): అత్యవసర సమన్వయం అనుమతి కోసం వేచి ఉండదు;

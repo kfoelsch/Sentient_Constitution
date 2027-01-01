@@ -25,9 +25,9 @@
 
 - प्रस्तावना
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल में शामिल अंग
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): हर प्रस्थिति अभिलेख बताता है कि किसने सत्यापित किया और किसके पास है, और कोई अपना अभिलेख स्वयं नहीं रखता।
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): हर प्रस्थिति अभिलेख समीक्षा योग्य बनाने वाली सामग्री और चुनौती का तरीका सूचीबद्ध करता है।
-    - [Participation](definitions/apex_participation_leg.md#participation): अवैतनिक और अनौपचारिक काम को समूह, प्रणाली चार्टर, संस्थागत चार्टर या औपचारिक संस्था के बिना मान्यता मिल सकती है।
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): हर प्रस्थिति अभिलेख बताता है कि किसने सत्यापित किया और किसके पास है, और कोई अपना अभिलेख स्वयं नहीं रखता।
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): हर प्रस्थिति अभिलेख समीक्षा योग्य बनाने वाली सामग्री और चुनौती का तरीका सूचीबद्ध करता है।
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): अवैतनिक और अनौपचारिक काम को समूह, प्रणाली चार्टर, संस्थागत चार्टर या औपचारिक संस्था के बिना मान्यता मिल सकती है।
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): इस फ़ाइल द्वारा समर्थित दोनों उद्देश्य
     - [Flourishing](core_00.000_preamble.md#flourishing): देखभाल, शिक्षण, मरम्मत और पारस्परिक सहायता को समान मानकों पर मान्यता मिलती है।
     - [Continuity](core_00.000_preamble.md#continuity): पारिस्थितिकी और अवसंरचना की सहायता तथा हानि घटना प्रकारों में बताई जाती हैं।

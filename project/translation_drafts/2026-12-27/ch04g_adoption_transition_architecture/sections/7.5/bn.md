@@ -10,5 +10,5 @@
 
 গুরুতরভাবে অননুগত পুরোনো ব্যবস্থা বা সম্পদ অনুগত করা না গেলে অথবা দায়িত্বপ্রাপ্ত ব্যক্তি সহযোগিতা না করলে:
 
-- **সংশোধন:** গ্রহণকারী [সম্পদ সংশোধন](definitions/reopening_and_review.md#defc-i4-asset-remediation)-এ [অনুচ্ছেদ XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*অননুগত সম্পত্তি ও ব্যবস্থা এবং স্বেচ্ছা হস্তান্তরের প্রণোদনা*) অনুযায়ী পাঠায়; এবং
+- **সংশোধন:** গ্রহণকারী [সম্পদ সংশোধন](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation)-এ [অনুচ্ছেদ XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*অননুগত সম্পত্তি ও ব্যবস্থা এবং স্বেচ্ছা হস্তান্তরের প্রণোদনা*) অনুযায়ী পাঠায়; এবং
 - **অপব্যবহার:** স্থায়ী সংবিধানবিরোধী ব্যবহার [অনুচ্ছেদ XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*সম্পত্তি ও সম্পদের সংবিধানবিরোধী ব্যবহার*) দ্বারা নিয়ন্ত্রিত থাকে।

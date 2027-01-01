@@ -25,9 +25,9 @@
 
 - التمهيد:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الأركان التي يحملها هذا الملف:
-    - [المشاركة](definitions/apex_participation_leg.md#participation): يفي العمل غير الرسمي وغير المدفوع بالعتبات وفق معيار الشهادات الرسمية نفسه؛
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): يبين كل وزن ونتيجة تصريح أساسه ومن يستطيع الطعن فيه؛
-    - [الوقتية](definitions/apex_timeliness_leg.md#timeliness): تحسب الأوزان تلقائيًا دون انتظار موافقة يدوية؛
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يفي العمل غير الرسمي وغير المدفوع بالعتبات وفق معيار الشهادات الرسمية نفسه؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يبين كل وزن ونتيجة تصريح أساسه ومن يستطيع الطعن فيه؛
+    - [الوقتية](definitions/subcore_03.apex_timeliness_leg.md#timeliness): تحسب الأوزان تلقائيًا دون انتظار موافقة يدوية؛
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): يصل الواعون إلى الأدوار التي يستعدون لها دون حواجز غير لازمة؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): يشغل الأدوار التي يعتمد عليها الآخرون واعون مستعدون لها؛

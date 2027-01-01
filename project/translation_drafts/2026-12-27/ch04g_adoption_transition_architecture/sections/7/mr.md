@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">अध्याय तेरा §5.4</span></strong></summary>
 
 - स्रोत: [अनुच्छेद XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*विद्यमान उदाहरणे, जतन आणि विसंगत बक्षिसांचा अपवाद*) and [अनुच्छेद XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*विसंगत मालमत्ता आणि प्रणाली व स्वैच्छिक हस्तांतरण प्रोत्साहन*).
-- मूळ स्रोत: [मालमत्ता सुधारणा](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- मूळ स्रोत: [मालमत्ता सुधारणा](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

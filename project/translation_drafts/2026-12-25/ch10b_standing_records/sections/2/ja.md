@@ -26,8 +26,8 @@
 
 - 前文：
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): 本ファイルが担う柱:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): 地位は確定事実に基づき、功績と責任は適切な当事者に帰する;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): 依拠する前に事実を検証し記録する;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): 地位は確定事実に基づき、功績と責任は適切な当事者に帰する;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): 依拠する前に事実を検証し記録する;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): 本ファイルが担う二つの目的:
     - [Flourishing](core_00.000_preamble.md#flourishing): 噂や人気で知覚主体を判断しない;
     - [Continuity](core_00.000_preamble.md#continuity): 信頼できる記録が地位制度の信頼性を時とともに保つ;

@@ -13,7 +13,7 @@
 通常運用の能力が不足する場合、場は次を優先しなければならない。
 
 - 切迫した生命喪失または不可逆的な害の事件、
-- 遅延すれば不可能となり得る[証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)の必要、
+- 遅延すれば不可能となり得る[証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)の必要、
 - [第16章 §5 適時の解決、重大性の段階、遅延防止規律](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)（*迅速審査*）の**迅速審査期間**内に審査が必要な拘禁、押収、排除その他同等の強制措置、
  - 構成不能または自己審判防止の事件で適法な本案裁定が妨げられるもの、
 - 遅延によって実効的救済が失われると予見できる事件。

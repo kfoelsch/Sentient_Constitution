@@ -24,7 +24,7 @@
 **Quand il commence :** le transfert commence automatiquement lorsque l’institution :
 
 - **Dépasse un délai :** un délai de [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) expire sans achèvement du travail,
-- **Dépasse sa capacité :** elle dépasse son [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) publié et ni sa réserve ni le personnel prêté ne peuvent la rétablir à temps,
+- **Dépasse sa capacité :** elle dépasse son [capacity threshold](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) publié et ni sa réserve ni le personnel prêté ne peuvent la rétablir à temps,
 - **Ne peut agir équitablement :** récusation, conflit ou captation alléguée de façon crédible empêche toute intervention, ou
 - **Cesse :** elle est dissoute, suspendue ou perd son adoptant par retrait ou sortie d’une fédération avant l’achèvement.
 

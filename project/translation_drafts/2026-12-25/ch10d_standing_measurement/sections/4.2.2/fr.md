@@ -43,7 +43,7 @@ Les faits de caractère sont consignés comme descripteurs traçables distincts.
 | Tromperie, dissimulation, contournement, répétition du comportement après notification, indifférence téméraire, facilitation structurelle (mise en place de conditions rendant le préjudice facile ou probable) ou abus d’un important déséquilibre de dépendance (exploitation d’une personne qui dépend fortement de vous) | Chacun reste un fait de comportement consigné séparément. |
 | Violence, coercition, manipulation ou danger pour la liberté | Fait de conduite distinct pouvant exiger des garanties renforcées quel que soit le créneau. |
 | Défaillance négligente, consciente ou téméraire face au risque pour autrui | Consignée séparément, elle peut exiger des garanties renforcées à tout créneau. Le danger se mesure en [LEQU à risque](#lequ-at-risk). |
-| [Cruauté](definitions/harm_and_proportionality.md#defa13-cruelty) (souffrance vérifiée comme fin ou préjudice gratuit ou dégradant au-delà du nécessaire et proportionné) | Fait de conduite distinct. Peut exiger des garanties renforcées et limiter les recours dégradants selon [Chapitre Douze §3 Violation, correction et prévention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention). |
+| [Cruauté](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) (souffrance vérifiée comme fin ou préjudice gratuit ou dégradant au-delà du nécessaire et proportionné) | Fait de conduite distinct. Peut exiger des garanties renforcées et limiter les recours dégradants selon [Chapitre Douze §3 Violation, correction et prévention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention). |
 
 **Responsabilité et attribution :**
 

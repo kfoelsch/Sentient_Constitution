@@ -25,8 +25,8 @@ Statü Kayıtları benimseyenler arasında taşınır ve statü etkileri bunlard
 
 - Başlangıç:
 - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın kapsadığı unsurlar:
-  - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): her ölçüm yolu ve dayandığı kaynakları adlandırır;
-  - [Gözetim](definitions/apex_oversight_leg.md#oversight): incelemeciler her yerde aynı tablolarla ölçümü kontrol edebilir;
+  - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): her ölçüm yolu ve dayandığı kaynakları adlandırır;
+  - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): incelemeciler her yerde aynı tablolarla ölçümü kontrol edebilir;
 - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): dosyanın hizmet ettiği iki amaç:
   - [Gelişip Serpilme](core_00.000_preamble.md#flourishing): bakım, onarım, öğretim ve özerklik yarar yolları olarak adlandırılır;
   - [Süreklilik](core_00.000_preamble.md#continuity): ekoloji ve özen iki eksende de ayrı alandır;

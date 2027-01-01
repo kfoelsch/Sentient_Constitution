@@ -19,7 +19,7 @@
   - **집단 불필요:** 단독 존재도 자신의 기여 기록을 요청할 수 있다. 시스템 또는 기관 헌장이 없거나 기관이 아닌 집단은 구성원을 막지 않는다.
 - **입력과 자리:**
   - **자체 자료는 입력:** 청구인의 설명, 로그, 사진과 다른 구성원 몫에 대한 진술은 입력이며 검증이 아니다.
-  - **자리 분리:** 누구도 같은 기록을 검증하고 보관할 수 없으며 어느 자리도 청구인 또는 그 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) 안일 수 없다. 비공식 위반 기록도 같다.
+  - **자리 분리:** 누구도 같은 기록을 검증하고 보관할 수 없으며 어느 자리도 청구인 또는 그 [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) 안일 수 없다. 비공식 위반 기록도 같다.
 - **한계:**
   - **공식 기관 장벽 금지:** 독립 의존 기구가 있는데 비공식 집단이 접근할 수 없는 공식 기관의 검증을 요구하는 것은 [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)의 자의적 문지기 행위다.
   - **기록 없음이 기본:** 기록의 존재를 요구하지 않는다. [§4.2 기록이 없는 것이 기본](#42-silence-is-the-default)에 따라 가능하다고 비공식 업무를 기록하지 않으며 기록을 요청할 때만 직무 분리가 구속한다.

@@ -8,7 +8,7 @@
 <a id="32-when-it-is-unclear"></a>
 #### 3.2 عند عدم الوضوح
 
-إذا انطبق أكثر من نوع محتمل، تسري **الحماية الأشد** من بين الحمايات المنطبقة. استخدم النوع الأكثر حماية الذي لا يزال ملائمًا، بما يتناسب مع [الأثر الجوهري](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) و[التناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality).
+إذا انطبق أكثر من نوع محتمل، تسري **الحماية الأشد** من بين الحمايات المنطبقة. استخدم النوع الأكثر حماية الذي لا يزال ملائمًا، بما يتناسب مع [الأثر الجوهري](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) و[التناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality).
 
 لا تجوز الحماية الأضعف إلا **بتجاوز مبرر وموثق** وفق **CJS-3.125 §12** (*عبء التبرير وشروط القيود*). ولا يجوز للنظم تطبيق تصنيفات أقل تقييدًا انتقائيًا لتمكين وصول أو معالجة أو إفصاح محظور لولا ذلك.
 

@@ -8,7 +8,7 @@
 <a id="55-timely-implementation"></a>
 #### 5.5 Thực hiện đúng hạn
 
-Việc bắt đầu khắc phục, các mốc sửa sai, xem xét khóa và đánh giá lại phải đáp ứng [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Chương Mười sáu §5 Giải quyết kịp thời, các cấp trọng yếu và kỷ luật chống trì hoãn](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) và **Điều XXX-C** (*Mức sàn Giải quyết Đúng hạn và Chống Trì hoãn*). Trì hoãn làm tăng tổn hại, che giấu việc không thực hiện hoặc phá vỡ xem xét là sự kiện mới đã xác minh cho Câu hỏi 3 và có thể biện minh cho biện pháp bảo vệ tăng cường mà không đổi mức gốc của Tiểu lõi 10-D.
+Việc bắt đầu khắc phục, các mốc sửa sai, xem xét khóa và đánh giá lại phải đáp ứng [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional), [Chương Mười sáu §5 Giải quyết kịp thời, các cấp trọng yếu và kỷ luật chống trì hoãn](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) và **Điều XXX-C** (*Mức sàn Giải quyết Đúng hạn và Chống Trì hoãn*). Trì hoãn làm tăng tổn hại, che giấu việc không thực hiện hoặc phá vỡ xem xét là sự kiện mới đã xác minh cho Câu hỏi 3 và có thể biện minh cho biện pháp bảo vệ tăng cường mà không đổi mức gốc của Tiểu lõi 10-D.
 
 Quyền và hệ quả vị thế chỉ thực sự có khi hữu thể có cảm nhận có thể viện dẫn, xác minh, tài trợ sửa chữa thực tế, nhận xem xét kịp thời và thực thi nghĩa vụ đối với các bên thực tế chịu trách nhiệm.
 

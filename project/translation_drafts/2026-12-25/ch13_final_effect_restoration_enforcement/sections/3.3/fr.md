@@ -30,7 +30,7 @@ Cette sous-section précise ce qui est public, ce qui reste privé et les limite
 
 - **Sentients lésés et autres protégés :** l’avis n’identifie ni le sentient lésé, ni les lanceurs d’alerte ou témoins protégés, sauf choix de la personne concernée.
   - Le choix doit être éclairé et libre de toute pression du sujet, du forum ou de toute partie ; il peut être retiré pour les publications ultérieures.
-  - Si le sentient lésé ne peut décider, son représentant indépendant décide dans son intérêt supérieur selon [Norme de l’intérêt supérieur](definitions/development_family_care.md#defp31-best-interest-standard).
+  - Si le sentient lésé ne peut décider, son représentant indépendant décide dans son intérêt supérieur selon [Norme de l’intérêt supérieur](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard).
   - Le sentient qui choisit d’être identifié est nommé comme le sentient lésé.
 - **Sentients en développement :** un constat contre un sentient en développement n’est pas publié. L’avis relatif à l’adulte, l’institution ou le système responsable l’est.
 

@@ -10,7 +10,7 @@
 
 *Em termos simples: um perfil é rótulo opcional para encaminhamento e auditoria. Nunca decide se a definição é satisfeita, se há violação, sua gravidade ou o que segue.*
 
-Uma constatação material de não conformidade pode levar um [Perfil de constatação de não conformidade](definitions/forums_and_routing.md#defa213-non-compliance-finding-profile). É apenas metadado de orientação e encaminhamento
+Uma constatação material de não conformidade pode levar um [Perfil de constatação de não conformidade](definitions/subcore_03.accountability_forums_and_routing.md#defa213-non-compliance-finding-profile). É apenas metadado de orientação e encaminhamento
 
 - pode nomear o componente da [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad) e a orientação dos [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims) que melhor descrevem a falha, como supervisão, participação ou responsabilização combinadas com florescimento ou continuidade;
 - não muda se a definição é satisfeita nem cria segundo rótulo de veredicto; e

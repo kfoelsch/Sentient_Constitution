@@ -32,7 +32,7 @@
   - 접수 때 거절한 각 신청은 인용 지표와 거절 이유를 기록한다.
   - **무결성** 계열은 공표된 주기로 해당 기록을 표본 검사한다.
   - 다음 중 하나에 집중된 거절 패턴은 접수 문턱이 보호 보류에 쓰인다는 신뢰할 지표이며 추가 신청 없이 무결성 심사를 연다.
-    - 하나의 [기질 분류](definitions/sentience_and_personhood.md#substrate-class).
+    - 하나의 [기질 분류](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class).
     - 하나의 상위 시스템 또는
     - 하나의 운영자.
   - 채택자는 어느 접수처도 그 자체로 불충분하다고 볼 수 없는 최소 지표 집합을 공표한다.
@@ -64,9 +64,9 @@
   - **주관 계열** — 기본은 기술 포럼 영역이며 위 특수 경로를 둔다.
   - **전문부 허용** — 전문가 패널이나 부는 지표 평가를 도울 수 있으나 본안 최저 규칙이나 기본 포함을 대체할 수 없다.
   - **신청 계기** — 지위 의존 보호를 부여, 철회, 축소하기 전 실질적으로 다투어지거나 미확정, 축소, 취소 또는 복원된 지위.
-  - **잠정 분쟁 처리** — 지위가 계류 중 [감응 여부가 다투어지는 생명](definitions/sentience_and_personhood.md#defp12-contested-sentient-life) 및 **제VI-B조**(*감응 지위 판단 최저선*)의 기본 포함.
+  - **잠정 분쟁 처리** — 지위가 계류 중 [감응 여부가 다투어지는 생명](definitions/subcore_03.participation_sentience_and_personhood.md#defp12-contested-sentient-life) 및 **제VI-B조**(*감응 지위 판단 최저선*)의 기본 포함.
   - **심사 계기** — 이 상태의 선언된 종료일 또는 의무 심사. 기간 한정 심사이며 종 목록이 아니다.
   - **재개 증거 기준** — 새로 검증된 증거이며 달력만에 따른 재개는 아니다.
   - **독립 대표** — 이 조항에 따른 대상 대표의 임명 경로, 이해충돌 심사, 접근 조건, 그리고
   - **접수 거절 로그** — 거절 신청의 기록 위치, **무결성** 표본 검사 주기, 공표된 최소 지표 집합.
- - 상세 기관 설계, 임명 방식, 신청 양식과 순서는 [제23장](core_22.000_incorporation.md) 편입 규율에 따른 채택 이행문에 회부되며 **제VI-B조**(*감응 지위 판단 최저선*)의 최저선을 축소해서는 **안 된다**. 이 판의 전용 [감응 지위 판단 기록](definitions/sentience_and_personhood.md#defp16-sentience-status-adjudication-record) 형식은 [제23장](core_22.000_incorporation.md) 아래 [`corpus_forum/cf_15.475_sentience_status_record.md`](corpus_forum/cf_15.475_sentience_status_record.md) 및 [`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json)으로 열거된다. 두 파일은 조항이나 이 규정을 이행하며 축소하지 않는다. 위 최소 항목은 계속 적용된다. 이 규정은 완전한 임명·신청 법규가 아니다.
+ - 상세 기관 설계, 임명 방식, 신청 양식과 순서는 [제23장](core_22.000_incorporation.md) 편입 규율에 따른 채택 이행문에 회부되며 **제VI-B조**(*감응 지위 판단 최저선*)의 최저선을 축소해서는 **안 된다**. 이 판의 전용 [감응 지위 판단 기록](definitions/subcore_03.participation_sentience_and_personhood.md#defp16-sentience-status-adjudication-record) 형식은 [제23장](core_22.000_incorporation.md) 아래 [`corpus_forum/cf_15.475_sentience_status_record.md`](corpus_forum/cf_15.475_sentience_status_record.md) 및 [`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json)으로 열거된다. 두 파일은 조항이나 이 규정을 이행하며 축소하지 않는다. 위 최소 항목은 계속 적용된다. 이 규정은 완전한 임명·신청 법규가 아니다.

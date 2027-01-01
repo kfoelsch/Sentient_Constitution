@@ -15,7 +15,7 @@
 **Роль:** место этой главы:
 - Она действует вместе с [Глава пятнадцать](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), которая контролирует форумы, устанавливает подсудность по умолчанию, открывает дела и передает их между форумами. Обе главы читаются вместе.
 Сроки [§5 Своевременное разрешение, уровни существенности и противодействие задержкам](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) составляют единую таблицу сроков, на которую ссылаются другие главы.
-- Порядок исполнения [обязательных распоряжений](definitions/accountability_and_redress.md#defa-s14-binding-order) изложен в [Глава восемнадцатая Исполнение](core_17.000_enforcement.md#chapter-eighteen-enforcement).
+- Порядок исполнения [обязательных распоряжений](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) изложен в [Глава восемнадцатая Исполнение](core_17.000_enforcement.md#chapter-eighteen-enforcement).
 
 **Сфера главы:** глава охватывает:
 

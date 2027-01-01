@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">İz sürümü</span></strong></summary>
 
 - Önceki hüküm: [On dokuzuncu Bölüm §6.3 Bağlayıcı paydaş seçiminde karar çözümleme gerekleri](core_18.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
-- Birlikte okuyun: [Def.P2 Bağlayıcı paydaş seçimi](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+- Birlikte okuyun: [Def.P2 Bağlayıcı paydaş seçimi](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 
 </details>
 
@@ -22,11 +22,11 @@
 
 Önemli anlaşmazlık, önceden yetkilendirilmiş bir sistem, kurum veya sınırlı karar alanında **bağlayıcı paydaş seçimi** gerektiriyorsa süreç, işleyen tanımın ve O/M/A/C çözümlemesinin bulunduğu Üçüncü Bölümün aşağıdaki tanımlarına uymalıdır.
 
-- **Yapılandırılmış sıra, önce yerel müzakere, çoğul değerlendirme, yeniden açma:** [Bağlayıcı paydaş seçimi — karar çözümleme gerekleri](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process).
-- **Paydaş temsili ve ağırlık sınırları:** [Paydaş temsili ve ağırlık sınırları (bağlayıcı paydaş seçimi)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) (ayrıca [On dokuzuncu Bölüm §6.1 Hak ve uygunluk](core_18.000_governance.md#61-entitlement-and-eligibility) içinde anılır).
-- **Paydaş hak çatışması düzeni:** [Paydaş hak çatışması kaydı (bağlayıcı paydaş seçimi)](definitions/collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice) — **XXX-B Maddesi** (*Hak çatışması usulü ve onarıcı uyum*) ve [İkinci Bölüm §12.1.5 Anayasal çatışma kaydı](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) ile birlikte okuyun.
-- **Acil durum istisnası:** [Müzakere öncesi acil eylem (bağlayıcı kolektif seçim)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) — birlikte okuyun:
-  - [Paydaş acil durumu ve beklenmedik durum](definitions/safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency);
-  - Yönetim yetkisinin yetkilendirilmesi söz konusuysa [Anayasal acil ve beklenmedik durum](definitions/safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency);
-  - [Acil ve beklenmedik durum](definitions/safety_resilience_emergency.md#defc-s52-emergency-and-contingency) ve
+- **Yapılandırılmış sıra, önce yerel müzakere, çoğul değerlendirme, yeniden açma:** [Bağlayıcı paydaş seçimi — karar çözümleme gerekleri](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process).
+- **Paydaş temsili ve ağırlık sınırları:** [Paydaş temsili ve ağırlık sınırları (bağlayıcı paydaş seçimi)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) (ayrıca [On dokuzuncu Bölüm §6.1 Hak ve uygunluk](core_18.000_governance.md#61-entitlement-and-eligibility) içinde anılır).
+- **Paydaş hak çatışması düzeni:** [Paydaş hak çatışması kaydı (bağlayıcı paydaş seçimi)](definitions/subcore_03.participation_collective_choice_and_association.md#defp23-stakeholder-rights-collision-record-binding-stakeholder-choice) — **XXX-B Maddesi** (*Hak çatışması usulü ve onarıcı uyum*) ve [İkinci Bölüm §12.1.5 Anayasal çatışma kaydı](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) ile birlikte okuyun.
+- **Acil durum istisnası:** [Müzakere öncesi acil eylem (bağlayıcı kolektif seçim)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) — birlikte okuyun:
+  - [Paydaş acil durumu ve beklenmedik durum](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency);
+  - Yönetim yetkisinin yetkilendirilmesi söz konusuysa [Anayasal acil ve beklenmedik durum](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency);
+  - [Acil ve beklenmedik durum](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s52-emergency-and-contingency) ve
   - **On altıncı Bölüm §6** (*Acil önlemler ve sürdürme yükü*).

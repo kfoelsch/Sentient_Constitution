@@ -12,7 +12,7 @@
 
 - Aguas arriba: [§12.2](#122-adoption-document) documento de adopción.
 - Referencias posteriores: [Artículo XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adopción gradual y continuidad del piso de derechos*) (contenido del registro de transición y control final); [Capítulo Trece §3.4 Comprobaciones entre adoptantes y niveles de confianza](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
-- Leer con: [Registro de transición de adopción](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) y [Carta de adopción](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- Leer con: [Registro de transición de adopción](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) y [Carta de adopción](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 </details>
 
 <br>

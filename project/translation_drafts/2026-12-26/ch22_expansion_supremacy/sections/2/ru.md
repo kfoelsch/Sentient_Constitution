@@ -16,8 +16,8 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): опоры, которые поддерживает эта глава:
-    - [Подотчётность](definitions/apex_accountability_leg.md#accountability): Конституция не прикрывается другим правом и не отменяет его тайно;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): её отношения с другим правом изложены открыто;
+    - [Подотчётность](definitions/subcore_03.apex_accountability_leg.md#accountability): Конституция не прикрывается другим правом и не отменяет его тайно;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): её отношения с другим правом изложены открыто;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит глава:
     - [Процветание](core_00.000_preamble.md#flourishing): чувствующие существа сохраняют защиту везде, где действует Конституция;
     - [Непрерывность](core_00.000_preamble.md#continuity): Конституция может развиваться, оставаясь целой;

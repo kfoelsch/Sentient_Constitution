@@ -23,7 +23,7 @@
 - Within §4: [मंचांदरम्यान प्रकरण जाण्याचे मार्ग](#ways-a-matter-moves-between-forums) (*मंचांमधील पाच हालचाली*); [अंतरिम संरक्षण](#interim-protection) (*गुणदोष निर्णयापर्यंतची स्थिती आणि अनेक मंचांच्या अंतरिम आदेशांतील विरोधाचा समन्वय*); [नाव दिलेल्या संज्ञ प्राण्याच्या मार्गावरील अंतरिम स्थगिती](#interim-hold-on-a-named-sentients-pathway) (*विशिष्ट पडताळलेली तथ्ये, मर्यादित, कालबद्ध, पात्रतेवर परिणाम नाही*).
 - सोबत वाचा:
   - [कलम VI-B: संज्ञता-स्थिती न्यायनिर्णय किमान हमी](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [अध्याय तीन — संज्ञता-स्थिती न्यायनिर्णय](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [अध्याय तीन — संज्ञता-स्थिती न्यायनिर्णय](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [कलम XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*निर्णयासाठी प्रश्न, सुसंगती निर्णय व सर्वसाधारण सिद्धांत*); and
   - [कलम XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*न्यायाचे उद्दिष्ट व व्याप्ती*) ते [कलम XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*अध्याय चौदा (संविधानविरोधी गैरवर्तनाचे निर्धारण) निर्धारणांशी संबंधित पुनरावलोकन संरक्षणे*).
 </details>

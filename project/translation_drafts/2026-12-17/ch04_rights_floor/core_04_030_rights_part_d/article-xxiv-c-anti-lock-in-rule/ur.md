@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں (O · M · A · C)</span></strong></summary>
 
-- [نظامی لاک اِن](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [انحصارِ ضرورت](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [بامعنی خود اختیاری](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [نظامی لاک اِن](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-c)
+- [انحصارِ ضرورت](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [بامعنی خود اختیاری](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -37,4 +37,4 @@
 - عملی منتقلی کے لیے مادی طور پر درکار معلومات روکنا؛
 - بند فارمیٹس، انٹرفیس یا پروٹوکولز پر انحصار، جب کوئی کھلا متبادل تقاضے پورے کرتا ہو اور دوسرے نظام پر انحصار کرتے ہوں، اور **آرٹیکل XXIV-D** (*کھلے فارمیٹس اور معیارات*) کے تحت کوئی جواز موجود نہ ہو۔
 
-یہ اصول متناسب لین دین کے اخراجات سے آگے بھی لاگو ہوتا ہے، اور وہاں بھی لاگو ہے جہاں [نظامی لاک اِن](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) (**باب تین**) کا معاملہ ہو۔
+یہ اصول متناسب لین دین کے اخراجات سے آگے بھی لاگو ہوتا ہے، اور وہاں بھی لاگو ہے جہاں [نظامی لاک اِن](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) (**باب تین**) کا معاملہ ہو۔

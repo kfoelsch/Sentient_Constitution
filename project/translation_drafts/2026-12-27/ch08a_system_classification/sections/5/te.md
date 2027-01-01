@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*కొనసాగింపు: క్రమంగా సామర్థ్యం తగ్గడం, వైఫల్య రకాల సమగ్రత పదాలు*),
       - **CJS-3.130 §21** (*కొనసాగింపు: ప్రతికూల వినియోగాన్ని తట్టుకోవడం, దుర్వినియోగ నిరోధకత పదాలు*).
   - [CS-19.305 §11 సమగ్ర ప్రమాద పాలన (Class A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*గణనీయ వర్గీకరణ రికార్డు నిజాయితీ*).
-  - [అస్తిత్వ ప్రమాదం](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [శ్రేణీబద్ధ వైఫల్యం](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 స్థానిక “వ్యవస్థాగత” అర్థం](#cs-local-systemic-classification-language).
+  - [అస్తిత్వ ప్రమాదం](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [శ్రేణీబద్ధ వైఫల్యం](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 స్థానిక “వ్యవస్థాగత” అర్థం](#cs-local-systemic-classification-language).
 
 </details>
 

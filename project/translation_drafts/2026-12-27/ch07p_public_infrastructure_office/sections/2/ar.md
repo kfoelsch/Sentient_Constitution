@@ -25,7 +25,7 @@
 **الأسس:**
 
 - الديباجة:
-  - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): [المساءلة](definitions/apex_accountability_leg.md#accountability) and [الرقابة](definitions/apex_oversight_leg.md#oversight), لأن حالة الأصول والتكاليف والسحوبات من الاحتياطي تنشر وتدقق;
+  - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability) and [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight), لأن حالة الأصول والتكاليف والسحوبات من الاحتياطي تنشر وتدقق;
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): [الاستمرارية](core_00.000_preamble.md#continuity) and [الازدهار](core_00.000_preamble.md#flourishing), لأن البنية المشتركة تصان ويولد الركود قدرة إنتاجية دائمة;
 - الفصل الثاني:
   - [الفصل الثاني §9.1 القدرة الإنتاجية](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

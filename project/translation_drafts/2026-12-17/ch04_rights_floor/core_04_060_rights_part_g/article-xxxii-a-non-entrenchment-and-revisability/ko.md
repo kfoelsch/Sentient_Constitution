@@ -14,9 +14,9 @@
 <details>
 <summary><strong>Definitions (O · M · A · C)</strong></summary>
 
-- [Accountability](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Transparency](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
+- [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Transparency](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [Stakeholder](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-c)
 </details>
 
 <br>

@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">தொடர்புத் தடம்</span></strong></summary>
 
-- முந்தைய மேற்கோள்கள்: [இருபத்தொன்றாம் அத்தியாயம் §10.1 திருத்தத்தின்போது உயர்நிலை மற்றும் எதிர்ப்பு உரிமைகளின் தொடர்ச்சி](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) திருத்தத்தின்போது மேலாதிக்கத் தொடர்ச்சி; [மூன்றாம் அத்தியாயம் *அதிகார அடுக்கும் உள் படிநிலையும்*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+- முந்தைய மேற்கோள்கள்: [இருபத்தொன்றாம் அத்தியாயம் §10.1 திருத்தத்தின்போது உயர்நிலை மற்றும் எதிர்ப்பு உரிமைகளின் தொடர்ச்சி](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) திருத்தத்தின்போது மேலாதிக்கத் தொடர்ச்சி; [மூன்றாம் அத்தியாயம் *அதிகார அடுக்கும் உள் படிநிலையும்*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 - துணைப்பிரிவுகள்: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation).
 - பிந்தைய: [§6](#6-disputes-involving-external-legal-orders) வெளித் தீர்ப்பாயங்களும் பாதுகாக்கப்பட்ட உள் ஆய்வு வழிகளும்; [அத்தியாயம் இருபது](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) உள் படிநிலைச் சூழ்ச்சிகளில் பின்னடைவு தவிர்ப்பு.
-- இவற்றுடன் படிக்கவும்: [மூன்றாம் அத்தியாயம் *அதிகார அடுக்கும் உள் படிநிலையும்*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) §4.1 செயல்பாட்டு உரையில் இணைக்கப்பட்டபடி.
+- இவற்றுடன் படிக்கவும்: [மூன்றாம் அத்தியாயம் *அதிகார அடுக்கும் உள் படிநிலையும்*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) §4.1 செயல்பாட்டு உரையில் இணைக்கப்பட்டபடி.
 </details>
 
 <br>

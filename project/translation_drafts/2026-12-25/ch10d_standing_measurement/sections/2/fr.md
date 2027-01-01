@@ -26,8 +26,8 @@ Sans échelle commune, le même préjudice pourrait être mineur ici et grave ai
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : volets que ce fichier porte :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : aide et préjudice sont mesurés pareillement pour tous ;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : une échelle commune permet de voir si la mesure fut équitable ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : aide et préjudice sont mesurés pareillement pour tous ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : une échelle commune permet de voir si la mesure fut équitable ;
   - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims) : les deux finalités servies par ce fichier :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : cas semblables, mesures semblables, fondement du traitement équitable ;
     - [Continuité](core_00.000_preamble.md#continuity) : une échelle stable rend les mesures comparables d’année en année ;

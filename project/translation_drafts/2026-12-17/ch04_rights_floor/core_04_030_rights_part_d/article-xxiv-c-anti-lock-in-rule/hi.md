@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ (O · M · A · C)</span></strong></summary>
 
-- [प्रणालीगत निर्भरता-बंधन](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [निर्भरता](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [अर्थपूर्ण कार्य-क्षमता](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [प्रणालीगत निर्भरता-बंधन](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-c)
+- [निर्भरता](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [अर्थपूर्ण कार्य-क्षमता](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -37,4 +37,4 @@
 - व्यावहारिक संक्रमण के लिए महत्वपूर्ण रूप से आवश्यक जानकारी रोकना;
 - बंद प्रारूपों, इंटरफेसों या प्रोटोकॉलों पर निर्भरता, जबकि कोई खुला विकल्प आवश्यकताओं को पूरा करता हो और अन्य लोग प्रणाली पर निर्भर हों, तथा **Article XXIV-D** (*खुले प्रारूप और मानक*) के अंतर्गत कोई औचित्य न हो।
 
-यह नियम आनुपातिक लेन-देन लागतों से आगे लागू होता है और जहाँ [प्रणालीगत निर्भरता-बंधन](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) (**अध्याय तीन**) जुड़ा हो, वहाँ भी लागू होता है।
+यह नियम आनुपातिक लेन-देन लागतों से आगे लागू होता है और जहाँ [प्रणालीगत निर्भरता-बंधन](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) (**अध्याय तीन**) जुड़ा हो, वहाँ भी लागू होता है।

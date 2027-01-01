@@ -14,7 +14,7 @@ Esta regra preenche os campos de vinculação assim:
 
 **O que o bloqueio fecha e quando:**
 
-- **Via sujeita a controle:** a [Via de influência](definitions/standing.md#defa36-influence-pathway), fechada de uma das duas formas:
+- **Via sujeita a controle:** a [Via de influência](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway), fechada de uma das duas formas:
   - **Bloqueio só de registro**, padrão: fecha toda via exceto o registro aberto do caso no fórum e o contato registrado e divulgado sob [Artigo XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Limites de Contato de Influência e Lobby*). Veda canais privados, assentos de acesso, troca de benefícios, apoio fabricado e pressão.
   - **Bloqueio sem contato:** fecha também contato registrado com órgãos, titulares ou sistemas nomeados. O senciente ainda pode peticionar no registro aberto do caso no fórum e as proteções de [§4.1.4 O que um bloqueio não restringe por si só](#414-what-a-lock-does-not-itself-restrict) permanecem.
 - **Constatação:** violação verificada em que o uso de rota de influência foi parte da violação.

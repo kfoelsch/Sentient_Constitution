@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*连续性：渐进降级与故障模式完整性术语*),
       - **CJS-3.130 §21** (*连续性：对抗稳健性与抗滥用术语*).
   - [CS-19.305 §11 综合风险治理（A/B类）](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*重大分类记录的诚实性*).
-  - [生存性风险](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [级联故障](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 本地“系统性”](#cs-local-systemic-classification-language).
+  - [生存性风险](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [级联故障](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 本地“系统性”](#cs-local-systemic-classification-language).
 
 </details>
 

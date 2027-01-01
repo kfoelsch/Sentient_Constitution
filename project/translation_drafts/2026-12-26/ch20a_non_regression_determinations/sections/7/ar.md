@@ -23,7 +23,7 @@
 
 - التدقيق المشدد؛
 - التعليق المؤقت عند الضرورة الجوهرية؛
-- [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation)؛ و
+- [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)؛ و
 - نشر المعالجة.
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

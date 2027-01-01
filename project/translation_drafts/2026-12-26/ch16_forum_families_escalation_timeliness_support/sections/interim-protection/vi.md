@@ -12,7 +12,7 @@ Tiểu mục này quy định bảo vệ tạm thời trong khi vụ việc đan
 
 - Mọi nhóm có thẩm quyền đối với vụ việc có thể ban hành biện pháp tạm thời cần thiết để
   - ngăn thiệt hại không thể đảo ngược sắp xảy ra;
-  - bảo toàn chứng cứ theo [Bảo toàn bằng chứng](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - bảo toàn chứng cứ theo [Bảo toàn bằng chứng](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - duy trì **Năng lực Phục hồi Sinh thái**;
   - ngăn leo thang đáng kể trong khi hoàn tất định tuyến, chứng nhận hoặc rà soát kỹ thuật; hoặc
   - giữ **nguyên trạng** chờ quyết định **nội dung**.

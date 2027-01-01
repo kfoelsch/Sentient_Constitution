@@ -55,9 +55,9 @@ Dayanaklar
 
 - Başlangıç
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın kapsadığı öğeler:
-    - [Katılım](definitions/apex_participation_leg.md#participation): bir kurumdan etkilenenler değerlendirmesinde kaygılarını dile getirebilir;
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): kurum gerçekten karar verdiği ve elinde tuttuğu şeylere göre değerlendirilir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): sınıf yükseldikçe inceleme daha bağımsız olur;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): bir kurumdan etkilenenler değerlendirmesinde kaygılarını dile getirebilir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): kurum gerçekten karar verdiği ve elinde tuttuğu şeylere göre değerlendirilir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): sınıf yükseldikçe inceleme daha bağımsız olur;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): sertifikasyon yalnızca kararları etkiledikleri duyarlı varlıklara hizmet eden kurumlara verilir;
     - [Süreklilik](core_00.000_preamble.md#continuity): değerlendirme, zayıflıkları ortak sistemleri tehdit etmeden önce bulur;

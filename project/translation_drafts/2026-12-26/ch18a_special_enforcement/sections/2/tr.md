@@ -29,9 +29,9 @@ Aynı mantık başarısızlık için de geçerlidir. Aynı tür karar sürekli u
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın taşıdığı dayanaklar:
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): dondurma, el koyma veya güç yalnızca sıkı ve incelenebilir kurallarla kullanılır;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): bu güçlü tedbirler güçleri nedeniyle yakından izlenir;
-    - [Zamanlılık](definitions/apex_timeliness_leg.md#timeliness): yalnızca gereken süre boyunca kullanılır;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): dondurma, el koyma veya güç yalnızca sıkı ve incelenebilir kurallarla kullanılır;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): bu güçlü tedbirler güçleri nedeniyle yakından izlenir;
+    - [Zamanlılık](definitions/subcore_03.apex_timeliness_leg.md#timeliness): yalnızca gereken süre boyunca kullanılır;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): duyarlı varlıklar hâlâ tehlikeli olandan korunur;
     - [Süreklilik](core_00.000_preamble.md#continuity): borçlu olunanın geri alınması zararın onarılmasını sağlar;

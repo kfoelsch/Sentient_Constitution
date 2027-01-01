@@ -13,7 +13,7 @@
 每个议会按以下规则决策：
 
 - **公开：**会议和文件公开，第8节规定的狭窄且有时限的行动秘密除外。
-- **记录投票：**每位议员对每项[具有实质约束力的行为](definitions/governance_architecture.md#defa-s33-materially-binding-act)所投的票均记入行为记录。
+- **记录投票：**每位议员对每项[具有实质约束力的行为](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)所投的票均记入行为记录。
 - **多数表决：**一般规则、预算和行政机关的选择或罢免以议员过半数通过。以下事项须获议员三分之二同意：
   - 限制权利的任何行为；
   - [第二十一章 §12 批准与采纳](core_20.000_amendment_ratification.md#12-ratification-and-adoption)规定的任何同意；

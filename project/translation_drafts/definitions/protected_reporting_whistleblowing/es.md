@@ -1,6 +1,6 @@
 # Def.A-S2.1 Denuncia protegida (denuncia de irregularidades)
 
-<!-- AI-assisted draft, unreviewed. Source: definitions/accountability_and_redress.md, definition SHA-256 d055d3f71a497f0611adae3635d162f0530c7f2b2ae51e84c8d9d5f8dbea3646. -->
+<!-- AI-assisted draft, unreviewed. Source: definitions/accountability_and_redress.md, definition SHA-256 6f44ea8923e2d31f4068318c4a1aa0e1511cc48dc436ebbc95466b73907e407c. -->
 
 <a id="protected-reporting-whistleblowing"></a>
 
@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
 - Fuentes posteriores: [2.1 Restricciones no negociables: seguridad y verdad](../../../../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [S8-B §4 Evaluación de certificación de todo el sistema](../../../../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation); [S8-B §6 Evaluaciones del piso de derechos y dominios](../../../../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — cuando la denuncia aporta pruebas de seguridad, verdad, rendición de cuentas o riesgo material.
-- Componente del grupo: [Denuncia protegida y protección contra represalias](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- Componente del grupo: [Denuncia protegida y protección contra represalias](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - Léase junto con:
-  - [Rendición de cuentas](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
-  - [Impugnabilidad](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Auditabilidad](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [Preservación de pruebas](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [Transparencia](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency),
-  - [Reparación y remedio](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [Represalias por denuncia protegida e interferencia con el acceso](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+  - [Rendición de cuentas](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability),
+  - [Impugnabilidad](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [Auditabilidad](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [Preservación de pruebas](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation),
+  - [Transparencia](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency),
+  - [Reparación y remedio](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [Represalias por denuncia protegida e interferencia con el acceso](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -34,10 +34,10 @@
   - **Fuera del ámbito:** Comentarios laborales ordinarios, buzones de sugerencias o quejas personales que no reclaman protección constitucional de denuncia.
 <a id="protected-reporting-whistleblowing-a"></a>
 - **Cómo medir y evaluar**
-  - **Medida primaria:** [Familia de medición de la rendición de cuentas](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — Comprueba si los seres sintientes pueden comunicar preocupaciones graves con seguridad y si los informes se reciben, conservan y revisan.
+  - **Medida primaria:** [Familia de medición de la rendición de cuentas](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) — Comprueba si los seres sintientes pueden comunicar preocupaciones graves con seguridad y si los informes se reciben, conservan y revisan.
 
-    **Evaluación primaria:** Examine lo que hace el informe, no solo su nombre. Incluye elevación interna, denuncia externa por vías autorizadas de supervisión o foro, conservación de pruebas y participación de buena fe en una auditoría o revisión. [Preservación de pruebas](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
-  - **Medida secundaria:** [Rendición de cuentas](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability), [Impugnabilidad](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [Preservación de pruebas](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), [Auditabilidad](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) — Comedidas que pueden frustrar la denuncia aun cuando existan canales formales.
+    **Evaluación primaria:** Examine lo que hace el informe, no solo su nombre. Incluye elevación interna, denuncia externa por vías autorizadas de supervisión o foro, conservación de pruebas y participación de buena fe en una auditoría o revisión. [Preservación de pruebas](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)
+  - **Medida secundaria:** [Rendición de cuentas](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability), [Impugnabilidad](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability), [Preservación de pruebas](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), [Auditabilidad](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) — Comedidas que pueden frustrar la denuncia aun cuando existan canales formales.
 
     **Evaluación secundaria:** No se exige al denunciante formular perfectamente la cuestión jurídica. La protección se aplica cuando tenía una base razonable y utilizó un canal proporcionado a las circunstancias.
 <a id="protected-reporting-whistleblowing-c"></a>

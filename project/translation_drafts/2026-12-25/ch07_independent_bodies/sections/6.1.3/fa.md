@@ -7,7 +7,7 @@
 
 ##### 6.1.3 آمار یک‌طرفه
 
-طبق [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) داده از هر منبعی وارد آمار می‌شود و هرگز علیه فردی که توصیف می‌کند بازنمی‌گردد.
+طبق [One-Way Statistics Rule](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule) داده از هر منبعی وارد آمار می‌شود و هرگز علیه فردی که توصیف می‌کند بازنمی‌گردد.
 
 - **جریان داده:**
   - **ورود:** هر منبع، از جمله یافته‌های تخلف، پرونده‌ها، اقدامات اجرایی و گزارش رخداد، می‌تواند در آمار، پژوهش یا اندازه‌گیری شمارش شود.

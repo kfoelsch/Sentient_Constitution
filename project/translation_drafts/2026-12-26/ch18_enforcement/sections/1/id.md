@@ -10,7 +10,7 @@
 
 *Sederhananya: bab sebelumnya memutuskan apa yang terjadi dan akibatnya, dan bab forum menyatakan siapa yang memutus sengketa. Bab ini memastikan setiap perintah mengikat dilaksanakan tepat waktu oleh seseorang dan tidak dapat dielakkan.*
 
-**Tujuan:** Bab Delapan belas (Pelaksanaan) menyatakan cara menjalankan [perintah mengikat](definitions/accountability_and_redress.md#defa-s14-binding-order) dari alur penetapan kedudukan, peninjauan forum, dan proses sertifikasi, sehingga perintah hanya dihitung jika benar-benar dipenuhi.
+**Tujuan:** Bab Delapan belas (Pelaksanaan) menyatakan cara menjalankan [perintah mengikat](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) dari alur penetapan kedudukan, peninjauan forum, dan proses sertifikasi, sehingga perintah hanya dihitung jika benar-benar dipenuhi.
 
 **Peran:** Kedudukan bab ini:
 

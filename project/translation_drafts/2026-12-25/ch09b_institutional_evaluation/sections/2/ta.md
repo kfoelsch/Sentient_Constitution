@@ -55,9 +55,9 @@ flowchart TB
 
 - முன்னுரை:
   - [அரசியலமைப்பு நான்மம்](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு எடுத்துக்கொள்ளும் அடித்தூண்கள்:
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): நிறுவனத்தால் பாதிக்கப்படுவோர் அதன் மதிப்பீட்டில் கவலைகளை எழுப்பலாம்;
-    - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): நிறுவனம் உண்மையில் தீர்மானிப்பதையும் வைத்திருப்பதையும் கொண்டு மதிப்பிடப்படுகிறது;
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): வகை உயரும்போது ஆய்வு மேலும் சுயாதீனமாகிறது;
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): நிறுவனத்தால் பாதிக்கப்படுவோர் அதன் மதிப்பீட்டில் கவலைகளை எழுப்பலாம்;
+    - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): நிறுவனம் உண்மையில் தீர்மானிப்பதையும் வைத்திருப்பதையும் கொண்டு மதிப்பிடப்படுகிறது;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): வகை உயரும்போது ஆய்வு மேலும் சுயாதீனமாகிறது;
   - [இரண்டு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு சேவை செய்யும் இரு நோக்கங்களும்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): முடிவுகளால் பாதிக்கப்படும் உணர்வுள்ள உயிர்களுக்கு உதவும் நிறுவனங்களுக்கே சான்றளிப்பு கிடைக்கும்;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): பகிரப்பட்ட அமைப்புகளை அச்சுறுத்துமுன் மதிப்பீடு பலவீனங்களைக் கண்டறிகிறது;

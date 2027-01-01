@@ -20,9 +20,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
-- மேல்நிலை: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [வெளிப்படைத்தன்மை](definitions/transparency_and_audit.md#defo17-transparency); [தணிக்கைத்திறன்](definitions/transparency_and_audit.md#defo11-auditability).
+- மேல்நிலை: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [வெளிப்படைத்தன்மை](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency); [தணிக்கைத்திறன்](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability).
 - கீழ்நிலை: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*செயல்பாட்டுப் பிரிப்பும் இருக்கை நியமனமும்*); [CI-19.205 §5](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-5-authorized-roles-and-accountability-chains) (*அங்கீகரிக்கப்பட்ட பங்குகளும் பொறுப்புச் சங்கிலிகளும்*); எட்டாம் மற்றும் பதினான்காம் அத்தியாயப் பதிவுகள்.
-- இதனுடன் வாசிக்கவும்: [அமைப்பு சாசனத்தை](definitions/systems_institutions_charters.md#defc-s911-system-charter); [நிறுவன சாசனம்](definitions/systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 சாசனப் பங்கு வரைபடமும் நிலைத்தடப் பதிவுக் காப்பும்](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
+- இதனுடன் வாசிக்கவும்: [அமைப்பு சாசனத்தை](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter); [நிறுவன சாசனம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 சாசனப் பங்கு வரைபடமும் நிலைத்தடப் பதிவுக் காப்பும்](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
 
 </details>
 

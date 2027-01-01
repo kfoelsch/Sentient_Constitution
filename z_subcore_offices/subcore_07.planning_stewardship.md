@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Stewardship Office**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Stewardship Office**. It was added on 2026-11-23.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Stewardship Office*); [Chapter Nineteen §5 Strategy, Stewardship Direction, and Ecosystem Value](../core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate).
 > **Read with:** [Public Policy Office](subcore_07.planning_policy.md#public-policy-office); [Chapter Five §5.1 What a System Charter States](../core_05.000_charters.md#51-what-a-system-charter-states) (item 11, *Stewardship planning and evaluation*).
@@ -93,7 +93,7 @@ Public Stewardship Office is the constitutional owner of the **Long-Term Outlook
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article I-C](../core_04.000_rights_part_a.md#article-i-c-intergenerational-responsibility) (*Intergenerational Responsibility*).
-- Read with: [Strategic Stewardship Obligation](../z_subcore_definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation).
+- Read with: [Strategic Stewardship Obligation](../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation).
 
 </details>
 
@@ -107,14 +107,14 @@ Those who govern answer to the sentients alive and able to vote now, over terms 
 
 - Preamble:
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability): the governing authority must answer for how its strategy meets long-term risks;
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): long-term risks are assessed outside the institution that would rather not see them;
-    - [Participation](../z_subcore_definitions/apex_participation_leg.md#participation): future generations gain a voice in decisions that affect them;
+    - [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): the governing authority must answer for how its strategy meets long-term risks;
+    - [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): long-term risks are assessed outside the institution that would rather not see them;
+    - [Participation](../z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): future generations gain a voice in decisions that affect them;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): both aims:
     - [Flourishing](../core_00.000_preamble.md#flourishing): wellbeing is pursued for those who come later as well as those here now;
     - [Continuity](../core_00.000_preamble.md#continuity): risks to survival, ecology, and productive capacity are seen early enough to act on;
 - Chapter Nineteen (*Governance and Legitimacy*):
-  - [§5 Strategy, Stewardship Direction, and Ecosystem Value](../core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate), including the [Strategic Stewardship Obligation](../z_subcore_definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation);
+  - [§5 Strategy, Stewardship Direction, and Ecosystem Value](../core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate), including the [Strategic Stewardship Obligation](../z_subcore_definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation);
 - Chapter Two (*Values and Principles*):
   - [§16.7 Duty to Represent Stakeholder Interests](../core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests): representing those a system or institution affects includes planning for their future;
 - Chapter Four Articles:
@@ -148,7 +148,7 @@ These rules govern who may hold a seat on the office, for how long, and what its
 
 - *Competency, youth representation, and terms:*
   - **Competency gate:** the competency gate covers foresight and scenario methods, ecology, demography, public finance, and critical systems. The members cover these fields together.
-  - **Youth seat:** at least one seat is a [Youth Seat](../z_subcore_definitions/development_family_care.md#defp34-youth-seat), so that a sentient who will live longest with today's choices sits on the office. Its holder meets the competency gate as [Graduated Capability](../z_subcore_definitions/development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
+  - **Youth seat:** at least one seat is a [Youth Seat](../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat), so that a sentient who will live longest with today's choices sits on the office. Its holder meets the competency gate as [Graduated Capability](../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) scales it, with the office's support.
   - **Seats and terms:** members serve the standard term of every Independent Office or Forum, under [Subcore 19-D §8.5 Terms and Limits](../subcore_19.040_sortition_integrity.md#85-terms-and-limits).
 - *Conflict scope and funding separation:*
   - **Named parties:** every planning body whose stewardship plan the office reviews, and every applicant for a Stewardship Fund award.
@@ -160,7 +160,7 @@ These rules govern who may hold a seat on the office, for how long, and what its
 
 Under [Chapter Two §19.1.1 What Incentives Must Do](../core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (*Reward long-term outcomes*), members and staff may be rewarded for the accuracy of the first-outlook-horizon projections they sign, on the rules of [Public Risk Office §3.3 Limits on Power and Accuracy Incentives](subcore_07.technical_risk.md#33-limits-on-power-and-accuracy-incentives) (*Rewarded for accuracy, not volume*):
 
-- **How it is scored:** by a proper scoring rule against what happened, paid as the projections resolve. The Public Compensation Office scores the rewards and holds them until then, under [Public Compensation Office §6 Deferred Rewards](subcore_07.finance_compensation.md#6-deferred-rewards);
+- **How it is scored:** under [Public Compensation Office §5.1 Designing Outcome Rewards](subcore_07.finance_compensation.md#51-designing-outcome-rewards) against what happened, with payment once enough projections resolve under the published rule. The Public Compensation Office scores the rewards and holds them until then, under [Public Compensation Office §6 Deferred Rewards](subcore_07.finance_compensation.md#6-deferred-rewards);
 - **What it never rewards:** whether advice is welcome; and
 - **No penalty:** a low score is never a cause for removal.
 
@@ -228,7 +228,7 @@ The outlook tracks demographic, technological, resource, and economic conditions
     - cost trends for essentials such as energy, food, housing, key materials, and labor;
     - economic cycles: where the economy stands in the cycle, and the likely risk, depth, and timing of downturns;
     - shifts in work and employment, including work taken over by automation; and
-    - the condition of [Productive Capacity](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity), including the aging and replacement of infrastructure;
+    - the condition of [Productive Capacity](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity), including the aging and replacement of infrastructure;
 
 <a id="432-nature-and-critical-systems"></a>
 ##### 4.3.2 Nature and Critical Systems
@@ -346,7 +346,7 @@ Certification and independent verification of whether the test is met rest with 
 <a id="634-the-boom-test"></a>
 ##### 6.3.4 The Boom Test
 
-The office also sets the **boom test**. With the recession test, it sets the marks on the [National Economic Gauge](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) and on every [Regional Economic Gauge](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge), under [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges):
+The office also sets the **boom test**. With the recession test, it sets the marks on the [National Economic Gauge](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) and on every [Regional Economic Gauge](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge), under [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges):
 
 - **Three signs together:** the test is met only when all three hold:
   - **Output:** the economy produces more than its trend;
@@ -999,7 +999,7 @@ The office watches at least these processes:
 <a id="162-capacity"></a>
 #### 16.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="163-security-incidents"></a>
 #### 16.3 Security Incidents

@@ -13,7 +13,7 @@
 Toda assembleia decide por estas regras:
 
 - **Em público:** sessões e documentos são públicos, salvo segredos operacionais restritos e temporários conforme a seção 8.
-- **Votos registrados:** o voto de cada membro em todo [ato materialmente vinculante](definitions/governance_architecture.md#defa-s33-materially-binding-act) é registrado no Registro de Atos.
+- **Votos registrados:** o voto de cada membro em todo [ato materialmente vinculante](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) é registrado no Registro de Atos.
 - **Maiorias:** regra geral, orçamento e escolha ou remoção de executivo passam por maioria dos membros. Exigem dois terços dos membros:
   - todo ato que limite um direito;
   - todo assentimento conforme [Capítulo Vinte e um §12 Ratificação e adoção](core_20.000_amendment_ratification.md#12-ratification-and-adoption);

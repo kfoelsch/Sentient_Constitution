@@ -13,7 +13,7 @@
 Setiap majelis memutuskan menurut aturan ini:
 
 - **Terbuka:** sidang dan dokumennya terbuka, kecuali rahasia operasional sempit dan berbatas waktu menurut bagian 8.
-- **Suara tercatat:** suara setiap anggota atas setiap [tindakan yang secara material mengikat](definitions/governance_architecture.md#defa-s33-materially-binding-act) dicatat dalam Catatan Tindakannya.
+- **Suara tercatat:** suara setiap anggota atas setiap [tindakan yang secara material mengikat](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) dicatat dalam Catatan Tindakannya.
 - **Mayoritas:** aturan umum, anggaran, dan pemilihan atau pemberhentian eksekutif disahkan dengan mayoritas anggota. Hal berikut memerlukan dua pertiga anggota:
   - setiap tindakan yang membatasi hak;
   - setiap persetujuan menurut [Bab Dua puluh satu §12 Ratifikasi dan Adopsi](core_20.000_amendment_ratification.md#12-ratification-and-adoption);

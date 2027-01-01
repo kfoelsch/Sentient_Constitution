@@ -14,17 +14,17 @@ Ini berlaku pada arahan melawan hukum atau inkonstitusional yang didukung bukti 
   - keabsahan aturan, tindakan, atau perubahan menurut Konstitusi ini,
   - cara proses konstitusional seperti tinjauan, publikasi, dan pengawasan bekerja dalam praktik,
 - **Lantai dan keberatan:**
-  - Lantai Hak **Bab Empat** atau [Kendala Konstitusional](definitions/corpus_and_authority.md#defi12-constitutional-constraint) lainnya,
-  - [Kemampuan Mengajukan Keberatan](definitions/accountability_and_redress.md#defa-s17-contestability),
+  - Lantai Hak **Bab Empat** atau [Kendala Konstitusional](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) lainnya,
+  - [Kemampuan Mengajukan Keberatan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
 - **Pemulihan, catatan, dan kekuatan:**
-  - akses pemulihan ([Sistem Pemulihan](definitions/accountability_and_redress.md#remedy-system)),
-  - [Integritas Catatan](definitions/accountability_and_redress.md#defa-s118-record-integrity) atau [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation), atau
-  - [Penggunaan Kekuatan](definitions/force_and_coercion.md#defa45-use-of-force) atau [Paksaan dan Manipulasi](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) yang ditujukan pada wewenang konstitusional.
+  - akses pemulihan ([Sistem Pemulihan](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system)),
+  - [Integritas Catatan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) atau [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), atau
+  - [Penggunaan Kekuatan](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) atau [Paksaan dan Manipulasi](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) yang ditujukan pada wewenang konstitusional.
 
 Bila demikian, semua berikut berlaku:
 
 - Perkara dirutekan untuk tinjauan pelanggaran antikonstitusional.
-- Kewajiban [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation) berlaku.
+- Kewajiban [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) berlaku.
 - Perlindungan pelaporan terlindungi berlaku.
 - Penahanan sementara diterapkan jika perlu mencegah bahaya berlanjut.
 

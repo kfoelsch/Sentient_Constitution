@@ -41,7 +41,7 @@
    - ใช้ [Subcore 8-B §4.3 Time-Consistency Constraint](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint) ตัวชี้วัดระยะใกล้ การปฏิบัติตามเฉพาะจุด และประสิทธิภาพระยะสั้นไม่เพียงพอ หากความเสียหายระยะกลางหรือยาวต่อความปลอดภัย ความจริง หรือความเป็นอยู่ที่ดีซึ่งคาดเห็นได้ยังไม่ได้รับการแก้ไข โครงสร้างที่จ่ายเพื่อผลระยะสั้นด้วยต้นทุนดังกล่าวเป็นข้อค้นพบ
    - หน้าที่สถาบันด้านความซื่อตรงของแรงจูงใจอยู่ใน **CI-4.215** (*การดูแลทรัพยากรและความซื่อตรงของแรงจูงใจ*) ให้ใช้อ้างอิงโดยไม่กล่าวซ้ำ
 5. **แผนผังบทบาทและการเก็บรักษา:**
-   - ตำแหน่งที่ [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ระบุต้องมีอยู่จริง มีผู้ดำรงตำแหน่งหรือผู้แทนตามที่ระบุ และ [independent](definitions/governance_architecture.md#independence) จากสถาบันสำหรับบันทึกการรับรองสถาบันใดที่สถาบันนั้นเป็นผู้ถูกประเมิน
+   - ตำแหน่งที่ [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) ระบุต้องมีอยู่จริง มีผู้ดำรงตำแหน่งหรือผู้แทนตามที่ระบุ และ [independent](definitions/subcore_03.accountability_governance_architecture.md#independence) จากสถาบันสำหรับบันทึกการรับรองสถาบันใดที่สถาบันนั้นเป็นผู้ถูกประเมิน
    - ช่องทางอิสระต้องใช้ได้จริง
    - ตำแหน่งที่ไม่จัดคนลง ตำแหน่งที่ไม่ทำงาน หรือผู้เก็บบันทึกในสายบังคับบัญชาของสถาบันเอง ต่างเป็นข้อค้นพบ
 6. **ความเป็นปัจจุบันของการรับรองระบบที่อ้างแต่ละระบบ:**
@@ -54,7 +54,7 @@
        - ใครกำกับผู้ดำรงตำแหน่งจริง
        - ได้ค่าตอบแทนและเลื่อนตำแหน่งเพราะอะไร
        - ผู้ดำรงตำแหน่งทำอะไรในหน้าที่ที่ตรวจสอบได้ และ
-       - ผู้ใดรวมถึงผู้ดำรงตำแหน่งถูกลงโทษเพราะ [protected report](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) หรือปฏิเสธคำสั่งที่ผิดกฎหมายหรือขัดรัฐธรรมนูญหรือไม่ ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist))
+       - ผู้ใดรวมถึงผู้ดำรงตำแหน่งถูกลงโทษเพราะ [protected report](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) หรือปฏิเสธคำสั่งที่ผิดกฎหมายหรือขัดรัฐธรรมนูญหรือไม่ ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist))
      - ไม่ตรวจพนักงานที่ไม่ได้ดำรงตำแหน่งที่ครอบคลุมทีละคน [Chapter Five §7.6 Staff Safeguards Check](core_05.000_charters.md#76-staff-safeguards-check) ครอบคลุมคนเหล่านี้ และคณะพิจารณาทดสอบกับการดำเนินงานที่สังเกตได้เช่นกัน โดยถามว่า
        - กฎแต่งตั้ง ค่าตอบแทน เลื่อนตำแหน่ง และถอดถอน ไม่ให้รางวัลแก่การทำงานขัดวัตถุประสงค์ที่ระบุไว้หรือไม่
        - มีช่องทางรายงานที่ได้รับคุ้มครอง และไม่มีพนักงานที่ใช้หรือปฏิเสธคำสั่งผิดกฎหมายหรือขัดรัฐธรรมนูญถูกลงโทษหรือไม่ และ

@@ -23,7 +23,7 @@
 
 - بررسی دقیق؛
 - تعلیق موقت در صورت ضرورت مادی؛
-- [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation)؛ و
+- [حفظ شواهد](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)؛ و
 - انتشار اصلاح.
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

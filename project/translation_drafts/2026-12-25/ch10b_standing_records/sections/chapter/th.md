@@ -53,7 +53,7 @@
       - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*ข้อจำกัดความยุติธรรม*);
       - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*การแก้ไขทันเวลา*)
 - **ตัวช่วยอ่าน:**
-  - อ่านร่วม: [*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*เส้นทางนิยามหลัก*)
+  - อ่านร่วม: [*Standing State, Contribution, and Violation*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*เส้นทางนิยามหลัก*)
   - อ่านร่วม: [README.md](README.md) (*ลำดับอ่าน*); [doc_architecture.md](doc_architecture.md) (*แผนผังบรรณาธิการไม่ผูกพันเว้นแต่รับรอง*)
   - ตัวอย่าง (ไม่เพิ่มกฎ): ตัวอย่างเต็มทุกเรื่องใน [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) เริ่มที่คำถาม 1 เช่น
     - [CJS-14.105 §1 Child Neglect / Care-Duty Failure (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

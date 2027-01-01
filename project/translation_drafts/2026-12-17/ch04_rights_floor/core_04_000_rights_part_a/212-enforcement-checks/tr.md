@@ -6,7 +6,7 @@
 Uygulama, yalnızca kâğıt üzerindeki kurallara değil, gerçek denetimlere dayanır:
 
 - **Sistemlerin çalıştığını denetlemek**
-  - **Sistemler devreye alınmadan önce doğrulanır:** [Sistem Uyum Sertifikasyonu](definitions/system_certification.md#defc-s81-system-alignment-certification) ve [Alt Çekirdek 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), maddi açıdan önemli etkisi olan sistemlerin geniş ölçekte güvenilmeden önce kuralları gerçekten karşıladığından emin olur.
+  - **Sistemler devreye alınmadan önce doğrulanır:** [Sistem Uyum Sertifikasyonu](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) ve [Alt Çekirdek 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), maddi açıdan önemli etkisi olan sistemlerin geniş ölçekte güvenilmeden önce kuralları gerçekten karşıladığından emin olur.
   - **Güvenilir olmayan sistemlere itiraz edilebilir ve bunlar denetlenebilir:** **Madde XVII** (*Güvenilir ve İtimat Edilebilir Sistemlere İlişkin Hak*), sentientlere kendilerini etkileyen sistemlere itiraz etme ve bunları denetleme hakkı verir.
 - **Kararlara itiraz etmek ve erişimi açık tutmak**
   - **Sentientler sertifikasyon kararlarına itiraz edebilir:** Sekiz ila Onuncu Bölümler ayrıca Sistem Sertifikasyon Kaydı'na itiraz etme, paydaş ve erişilebilirlik incelemesi isteme, gözetim sırasını koruma ve dayanaksız uyum kararlarına karşı çıkma yolları sağlar.

@@ -154,7 +154,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">Определение:</span></strong> [Необходимость](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+<strong><span style="color: #2563eb;">Определение:</span></strong> [Необходимость](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
 
 *Простыми словами: оценщики сначала принимают ячейку воздействия Главы восьмой, затем строят одну связную картину того, что произошло: один эпизод, одна устойчивая кампания или иной единый инцидент. Они используют шесть проверок — намерение, записи, откат, реальное блокирование, насильственный захват и практическое обнуление средств защиты — чтобы решить, применяется ли антиконституционное обозначение. Подлинная ошибка составления, быстро исправленная, может сорвать обозначение в некоторых случаях изменения или записи, но не извиняет реальный путь переворота. Нельзя дробить одну схему, чтобы обыграть обозначение.*
 
@@ -249,7 +249,7 @@
 Окончательное обозначение требует:
 
 - повышенного пересмотра;
-- [Сохранения доказательств](definitions/transparency_and_audit.md#evidence-preservation);
+- [Сохранения доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation);
 - опубликованных контролей устранения;
 - соразмерных санкций или починки там, где подтверждено; и
 - соответствующих последствий траектории Главы девятой.
@@ -302,10 +302,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Определения · Оценка · Соответствие</span></strong></summary>
 
-- [Восстановление и устранение](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [Восстановительное правосудие](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [O](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [M](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-c)
-- [Подотчётность](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Соразмерность](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
+- [Восстановление и устранение](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Восстановительное правосудие](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice) · [O](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice) · [M](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [A](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [C](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-c)
+- [Подотчётность](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Соразмерность](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 

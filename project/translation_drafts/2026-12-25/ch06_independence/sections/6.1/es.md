@@ -7,7 +7,7 @@
 
 #### 6.1 Qué debe indicar el mapa
 
-Todo adoptante de Clase L o superior que realice actos materialmente vinculantes debe mantener un [Mapa de funciones de la Carta](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) publicado, auditable e impugnable que identifique:
+Todo adoptante de Clase L o superior que realice actos materialmente vinculantes debe mantener un [Mapa de funciones de la Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) publicado, auditable e impugnable que identifique:
 
 - qué oficina, función o proceso alberga cada puesto
 - los actos y el alcance a los que se aplica esa asignación;

@@ -25,7 +25,7 @@
 **ভিত্তি:**
 
 - প্রস্তাবনা:
-  - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): [জবাবদিহি](definitions/apex_accountability_leg.md#accountability) and [তদারকি](definitions/apex_oversight_leg.md#oversight), কারণ সম্পদের অবস্থা, ব্যয় ও তহবিল উত্তোলন প্রকাশিত ও নিরীক্ষিত হয়;
+  - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability) and [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight), কারণ সম্পদের অবস্থা, ব্যয় ও তহবিল উত্তোলন প্রকাশিত ও নিরীক্ষিত হয়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): [ধারাবাহিকতা](core_00.000_preamble.md#continuity) and [সমৃদ্ধি](core_00.000_preamble.md#flourishing), কারণ যৌথ অবকাঠামো রক্ষিত হয় এবং মন্দায় স্থায়ী উৎপাদন ক্ষমতা গড়ে ওঠে;
 - দ্বিতীয় অধ্যায়:
   - [দ্বিতীয় অধ্যায় §9.1 উৎপাদন ক্ষমতা](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

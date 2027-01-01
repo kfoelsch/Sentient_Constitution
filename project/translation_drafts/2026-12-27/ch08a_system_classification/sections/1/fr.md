@@ -13,9 +13,9 @@
 
 - En amont : [Chapitre Huit Certification de l’alignement des systèmes](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [Évaluation de certification de l’alignement du système du Sous-noyau 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - À lire avec :
-  - [Risque](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [Impact matériel](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [Dépendance](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); et
+  - [Risque](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [Impact matériel](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [Dépendance](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency); et
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mécanisme de classification des systèmes*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [Chapitre Huit Certification de l’alignement des systèmes](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) et [Sous-noyau 8-B — Certification de l’alignement du système — Évaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) appliquent la classification des systèmes à la certification et à l’examen.
 - [Chapitre Trois Définitions fondamentales](core_03.000_definitions_home.md#chapter-three-foundational-definitions) contient les définitions canoniques de *Risque*, *Impact matériel*, et *Dépendance*; ce Sous-noyau définit comment classer les systèmes selon ces sens.
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mécanisme de classification des systèmes*) définit les procédures d’enregistrement, de divulgation, d’audit et de contestation d’une classification. §9 (*Procédure légère de contestation de classification*) définit comment une contestation relative à [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) suit cette voie.
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mécanisme de classification des systèmes*) définit les procédures d’enregistrement, de divulgation, d’audit et de contestation d’une classification. §9 (*Procédure légère de contestation de classification*) définit comment une contestation relative à [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) suit cette voie.
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*Gestion responsable des systèmes critiques*) définit les obligations du responsable. [Sous-noyau 9-A §6 Classification comme responsable](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) détermine qui est responsable.
 
 **Portée du Sous-noyau :** Ce Sous-noyau couvre :

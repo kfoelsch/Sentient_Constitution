@@ -27,20 +27,20 @@
   - [§7 పైస్థాయి పంపకం శ్రేణి, సామర్థ్యం, అత్యవసర వారసత్వం](#7-escalation-chain-capacity-and-emergency-succession) (*గడువు తప్పితే తీర్పు వరకు అనుసరించే శ్రేణి*).
 - చతుష్టయ భాగాలు: **సమయబద్ధత** (అన్నిచోట్ల అమలు), **భాగస్వామ్యం**, **పర్యవేక్షణ** (అందుబాటు స్వీకరణ, ప్రచురిత దశలు). ప్రధాన లక్ష్యాలు **సమృద్ధి**, **నిరంతరత**.
 - కలిపి చదవండి: సమయబద్ధత కొలత కుటుంబం (*సకాల పరిష్కారం, ఆలస్య నిరోధం, పరిష్కార మార్గ క్రమశిక్షణ*);
-  - [ప్రాముఖ్యత](definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-  - [సకాల పరిష్కారం](definitions/accountability_and_redress.md#defa-s123-timely-resolution);
-  - [పరిష్కార మార్గాల స్వాధీనీకరణ](definitions/capture_and_resistance.md#capture-of-resolution-pathways);
-  - [రాజ్యాంగ సమర్థత](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
+  - [ప్రాముఖ్యత](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality);
+  - [సకాల పరిష్కారం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution);
+  - [పరిష్కార మార్గాల స్వాధీనీకరణ](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways);
+  - [రాజ్యాంగ సమర్థత](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
 - సంరక్షక ద్వారం (బంధనంలేని): తదుపరి దశ కార్డు: [ఆలస్యం](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [సకాల పరిష్కారం](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [ప్రాముఖ్యత](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [పరిష్కార మార్గాల స్వాధీనీకరణ](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [రాజ్యాంగ సమర్థత](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-c)
+- [సకాల పరిష్కారం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
+- [ప్రాముఖ్యత](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [పరిష్కార మార్గాల స్వాధీనీకరణ](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [రాజ్యాంగ సమర్థత](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-c)
 
 </details>
 

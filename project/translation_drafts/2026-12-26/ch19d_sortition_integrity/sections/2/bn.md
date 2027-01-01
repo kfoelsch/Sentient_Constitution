@@ -26,9 +26,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইল যে স্তম্ভ বহন করে:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): নির্বাচন ব্যর্থতা, কারসাজি ও দখলে আপত্তি করা যায়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): লটারি ও নিয়ম নিরীক্ষাযোগ্য;
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): যোগ্য যেকোনো সত্তা সেবার সহায়তাসহ লটারিতে নির্বাচিত হতে পারে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): নির্বাচন ব্যর্থতা, কারসাজি ও দখলে আপত্তি করা যায়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): লটারি ও নিয়ম নিরীক্ষাযোগ্য;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): যোগ্য যেকোনো সত্তা সেবার সহায়তাসহ লটারিতে নির্বাচিত হতে পারে;
   - [দুই সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): ফাইল উভয় লক্ষ্যকে সেবা করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): লটারিতে নির্বাচিত সংস্থা পৃষ্ঠপোষকের বদলে সম্প্রদায়কে সেবা দেয়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): আবর্তন ও প্রতিস্থাপনের নিয়ম সংস্থাকে স্থায়ী হয়ে বসা থেকে ঠেকায়;

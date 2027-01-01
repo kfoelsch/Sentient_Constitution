@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - இவற்றுடன் படிக்கவும்: அத்தியாயம் மூன்று
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [வரம்புகள்](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [வரம்புகள்](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [கட்டுரை III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [கட்டுரை XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [கட்டுரை XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [கட்டுரை XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [கட்டுரை XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- அடுத்தது: [கட்டுரை X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [கட்டுரை XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- அடுத்தது: [கட்டுரை X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [கட்டுரை XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [அமைப்பு உருவாக்கம்](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [வணிக உருவாக்கம்](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [உணர்திறன் விலக்காமை](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [அவசியம்](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [விகிதாசாரம்](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [அமைப்பு உருவாக்கம்](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [வணிக உருவாக்கம்](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [உணர்திறன் விலக்காமை](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [அவசியம்](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [விகிதாசாரம்](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@
 
 **உரிமையும் அதன் நிபந்தனையும்:**
 
-- **நிறுவனங்களையும் வணிகங்களையும் உருவாக்கும் உரிமை:** [உணர்வுள்ள உயிர்களை விலக்காமை](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)க்கு உட்பட்டு, ஒவ்வொரு உணர்வுள்ள உயிருக்கும் புதிய நிறுவனங்களையும் வணிகங்களையும் உருவாக்க, நிறுவ, நடத்த, வளர்க்க உரிமை உண்டு. இதில் பின்வருவன அடங்கும்:
+- **நிறுவனங்களையும் வணிகங்களையும் உருவாக்கும் உரிமை:** [உணர்வுள்ள உயிர்களை விலக்காமை](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)க்கு உட்பட்டு, ஒவ்வொரு உணர்வுள்ள உயிருக்கும் புதிய நிறுவனங்களையும் வணிகங்களையும் உருவாக்க, நிறுவ, நடத்த, வளர்க்க உரிமை உண்டு. இதில் பின்வருவன அடங்கும்:
 
-  - [அமைப்பு உருவாக்கம்](definitions/collective_choice_and_association.md#defp-s25-system-creation) என வரையறுக்கப்படும் வணிகமற்ற நிறுவனங்கள் — கல்வி, பண்பாடு, அறிவியல், பரஸ்பர உதவி, சமூக, பொதுவள ஆளுகை மற்றும் ஒப்பிடத்தக்க வடிவங்கள்; மற்றும்
+  - [அமைப்பு உருவாக்கம்](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) என வரையறுக்கப்படும் வணிகமற்ற நிறுவனங்கள் — கல்வி, பண்பாடு, அறிவியல், பரஸ்பர உதவி, சமூக, பொதுவள ஆளுகை மற்றும் ஒப்பிடத்தக்க வடிவங்கள்; மற்றும்
 
-  - [வணிக உருவாக்கம்](definitions/collective_choice_and_association.md#defp-s22-business-creation) என வரையறுக்கப்படும் வணிக நிறுவனங்கள் — தனியுரிமை வணிகங்கள், கூட்டாண்மைகள், நிறுவனங்கள், வணிகக் கூட்டுறவுகள், தள அடிப்படையிலான வணிகங்கள் மற்றும் ஒப்பிடத்தக்க வடிவங்கள்; அவற்றை உருவாக்கவும் நடத்தவும் தேவையான மூலதன அணுகல், சந்தை நுழைவு, உரிமம் பெறும் வழிகளும் இதில் அடங்கும்.
+  - [வணிக உருவாக்கம்](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) என வரையறுக்கப்படும் வணிக நிறுவனங்கள் — தனியுரிமை வணிகங்கள், கூட்டாண்மைகள், நிறுவனங்கள், வணிகக் கூட்டுறவுகள், தள அடிப்படையிலான வணிகங்கள் மற்றும் ஒப்பிடத்தக்க வடிவங்கள்; அவற்றை உருவாக்கவும் நடத்தவும் தேவையான மூலதன அணுகல், சந்தை நுழைவு, உரிமம் பெறும் வழிகளும் இதில் அடங்கும்.
 
   ஏற்கெனவே உள்ள நிறுவனங்களில் பங்கேற்பது மட்டுமல்லாமல், புதிய நிறுவனங்களை உருவாக்குவதையும் இந்த உரிமை உள்ளடக்கும்.
 
@@ -78,7 +78,7 @@
 
   - நோக்கம் நிறுவுநர் அல்லது உரிமையாளரின் சரிபார்க்கக்கூடிய நடத்தை, இயக்கத் தரப்பின் வடிவமைப்பு மற்றும் கட்டுப்பாடு, வெகுமதிகள் மற்றும் உணர்திறன் கொண்ட உயிரின் கூற்றுகளால் தீர்மானிக்கப்படுகிறது. பிறர் தீங்கு அல்லது தடைசெய்யப்பட்ட பாகுபாட்டுக்குத் தகுதியானவர்கள் என்ற சரிபார்க்கப்பட்ட கூற்று, அழைப்பு அல்லது திட்டம் அத்தியாயம் இரண்டு §7.5 படி தீங்கு நோக்கத்திற்கான சான்று. மத, அரசியல் அல்லது கருத்தியல் பெயரைப் பொருட்படுத்தாமல் கூற்று சொல்வது, கோருவது அல்லது செய்வது மதிப்பிடப்படுகிறது. நம்பிக்கை அல்லது உறுப்பினர் நிலை மட்டும் எதிராகாது, வெறும் நல்ல நோக்க அறிவிப்பும் ஆதரவாகாது. கூற்றுக்கான பாதுகாப்புகள் அத்தியாயம் ஐந்து §7 இல் உள்ளன. [கட்டுரை VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **வரம்புகள்:** உருவாக்க உரிமையின் வரம்புகள் அரசியலமைப்புக் கட்டுப்பாடுகளை மீறவும், தீங்கு அல்லது நோக்கம், கட்டுப்பாடு, நலன்கள் பற்றிய ஏமாற்றத்தால் பாதுகாப்பு அல்லது உண்மையைச் சிதைக்கவும், அத்தியாயம் இரண்டு §11 சந்தைக் கட்டமைப்புக்கு எதிராக அதிகாரத்தைக் குவிக்கவும் வடிவமைக்கப்பட்ட நிறுவனங்களை விலக்குகின்றன. [வரம்புகள்](definitions/collective_choice_and_association.md#creation-rights-limits) · [வரம்புகள்](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **வரம்புகள்:** உருவாக்க உரிமையின் வரம்புகள் அரசியலமைப்புக் கட்டுப்பாடுகளை மீறவும், தீங்கு அல்லது நோக்கம், கட்டுப்பாடு, நலன்கள் பற்றிய ஏமாற்றத்தால் பாதுகாப்பு அல்லது உண்மையைச் சிதைக்கவும், அத்தியாயம் இரண்டு §11 சந்தைக் கட்டமைப்புக்கு எதிராக அதிகாரத்தைக் குவிக்கவும் வடிவமைக்கப்பட்ட நிறுவனங்களை விலக்குகின்றன. [வரம்புகள்](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [வரம்புகள்](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **மறைமுகமாக மறுக்கக் கூடாது:** பின்வருவன மூலம் இந்த உரிமையைத் தோற்கடிக்கக் கூடாது:
 
@@ -110,13 +110,13 @@ XIII-A தடைகள் பூட்டு எட்டாத இயக்க�
 
   - கூடுதலும் கூட்டமைப்பும் **கட்டுரை XII-A** (*கூடுகை, எதிர்ப்புக் குரல் மற்றும் அமைதியான போராட்டம்*) மூலம் கையாளப்படுகின்றன;
 
-  - ஏற்கெனவே உள்ள உற்பத்தி அமைப்புகளுக்குள் தொழிலாளர்களை ஒழுங்கமைத்தல், **கட்டுரை III-C** (*தொழிலாளர் மற்றும் பொருளாதார அடித்தளம்*) கீழ் [கூட்டமைப்பு](definitions/collective_choice_and_association.md#defp-s23-collective-organization) மூலம் கையாளப்படுகிறது; மற்றும்
+  - ஏற்கெனவே உள்ள உற்பத்தி அமைப்புகளுக்குள் தொழிலாளர்களை ஒழுங்கமைத்தல், **கட்டுரை III-C** (*தொழிலாளர் மற்றும் பொருளாதார அடித்தளம்*) கீழ் [கூட்டமைப்பு](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization) மூலம் கையாளப்படுகிறது; மற்றும்
 
-  - உருவாக்கப்பட்ட நிறுவனம் அல்லது வணிகம் மற்றவர்களைப் பொருளில் பாதித்தவுடன், **கட்டுரைகள் X-C** மற்றும் **XIV**யின் பங்குதாரர் உரிமைகள் அதற்குப் பொருந்தும். [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - உருவாக்கப்பட்ட நிறுவனம் அல்லது வணிகம் மற்றவர்களைப் பொருளில் பாதித்தவுடன், **கட்டுரைகள் X-C** மற்றும் **XIV**யின் பங்குதாரர் உரிமைகள் அதற்குப் பொருந்தும். [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 கட்டுரை X-C · XIV
 
-**செயலாக்கம்:** பதிவு, அமைப்பு அல்லது நிறுவனச் சாசனம் ஏற்றல், நிதி நடைமுறை, பொறுப்பு, பத்திர ஒழுங்குமுறை மற்றும் கலைப்பு வழி அத்தியாயம் இருபத்து நான்கின் இணைப்பு விதிப்படி செயலாக்க உரைகளுக்கு விடப்படுகின்றன. XIII-A இன் மூன்று தடைகள், தயாரிப்புக் காத்திருப்பு, XIII-C மறுசான்று, XIII-D உரிமம் மற்றும் அனுமதிக்கு அப்பால் உரிமையை அவை குறுக்க முடியாது. [அமைப்புச் சாசனம்](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [நிறுவனச் சாசனம்](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**செயலாக்கம்:** பதிவு, அமைப்பு அல்லது நிறுவனச் சாசனம் ஏற்றல், நிதி நடைமுறை, பொறுப்பு, பத்திர ஒழுங்குமுறை மற்றும் கலைப்பு வழி அத்தியாயம் இருபத்து நான்கின் இணைப்பு விதிப்படி செயலாக்க உரைகளுக்கு விடப்படுகின்றன. XIII-A இன் மூன்று தடைகள், தயாரிப்புக் காத்திருப்பு, XIII-C மறுசான்று, XIII-D உரிமம் மற்றும் அனுமதிக்கு அப்பால் உரிமையை அவை குறுக்க முடியாது. [அமைப்புச் சாசனம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [நிறுவனச் சாசனம்](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - கட்டுரை XIII-A · XIII-C · XIII-D
 

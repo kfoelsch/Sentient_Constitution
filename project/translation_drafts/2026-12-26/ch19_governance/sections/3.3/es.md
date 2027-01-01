@@ -32,7 +32,7 @@
         - autoridad materialmente desalineada o capturada,
         - denegación de la vía de sucesión pacífica o
         - una amenaza al **Piso de Derechos**, tratada según el **Capítulo Cuatro** y el procedimiento de implementación adoptado.
-    - **Requisitos escalonados:** el texto de implementación designado puede reducir los requisitos a lo largo del mandato si cumple [**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity) y [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) según los **Capítulos Dos** y **Tres, incluido su subcentro**.
+    - **Requisitos escalonados:** el texto de implementación designado puede reducir los requisitos a lo largo del mandato si cumple [**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) y [**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) según los **Capítulos Dos** y **Tres, incluido su subcentro**.
 - **Equidad procesal:** los procedimientos de revocación deben cumplir:
     - los requisitos aplicables del **Capítulo Cuatro** de la familia del **Artículo XIV**, y
     - el **Artículo XIV-C** cuando corresponda un procedimiento interno de roles.

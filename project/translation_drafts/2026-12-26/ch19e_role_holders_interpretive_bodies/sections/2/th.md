@@ -25,9 +25,9 @@
 
 - อารัมภบท
   - [องค์ประกอบสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่ไฟล์นี้รองรับ
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) ปลดผู้ดำรงบทบาทผ่านช่องทางเผยแพร่ที่มีกระบวนการชอบ
-    - [การกำกับตรวจสอบ](definitions/apex_oversight_leg.md#oversight) ไม่มีกลุ่มแต่งตั้งเดียวคุมองค์กรตีความข้ามรอบ
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation) ทุกคนเห็นข้อกำหนดบทบาทและคุณสมบัติตนได้
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) ปลดผู้ดำรงบทบาทผ่านช่องทางเผยแพร่ที่มีกระบวนการชอบ
+    - [การกำกับตรวจสอบ](definitions/subcore_03.apex_oversight_leg.md#oversight) ไม่มีกลุ่มแต่งตั้งเดียวคุมองค์กรตีความข้ามรอบ
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation) ทุกคนเห็นข้อกำหนดบทบาทและคุณสมบัติตนได้
   - [เป้าหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims) เป้าหมายทั้งสองที่ไฟล์นี้รับใช้
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing) เติมบทบาทตามเกณฑ์ความสามารถเผยแพร่ มิใช่อุปถัมภ์
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity) การสืบทอดและหมุนเวียนให้สถาบันทำงานและไม่ถูกครอบงำ

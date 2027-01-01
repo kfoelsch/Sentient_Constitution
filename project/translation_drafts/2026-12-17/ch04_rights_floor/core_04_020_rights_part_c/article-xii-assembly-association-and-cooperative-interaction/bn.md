@@ -14,7 +14,7 @@
 - প্রতিষ্ঠান ও উদ্যোগ গঠন ও চালানোর অধিকার এবং অনুমতি, অপেক্ষা ও লাইসেন্সের শর্ত XIII-তে।
 - সহযোগিতার প্রোটোকল VI–X-এর সীমা মানে।
 - VII-E আত্মমালিকানার অংশ হিসেবে প্রাপ্তবয়স্কদের সম্মতিমূলক বাণিজ্যিক যৌনসেবা ও যৌন শোষণ আলোচনা করে।
-- [সাংবিধানিক সম্প্রদায়](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [চাপিয়ে না দেওয়া (সহযোগিতামূলক মিথস্ক্রিয়া)](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [পুনরুদ্ধারমূলক ন্যায়বিচার](definitions/accountability_and_redress.md#defa-s122-restorative-justice)
+- [সাংবিধানিক সম্প্রদায়](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [চাপিয়ে না দেওয়া (সহযোগিতামূলক মিথস্ক্রিয়া)](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [পুনরুদ্ধারমূলক ন্যায়বিচার](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice)
 </details>
 
 <details>
@@ -27,9 +27,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [সাংবিধানিক সম্প্রদায়](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [O](definitions/community_and_fairness.md#defp-i2-constitutional-community) · [M](definitions/community_and_fairness.md#constitutional-community-a) · [A](definitions/community_and_fairness.md#constitutional-community-a) · [C](definitions/community_and_fairness.md#constitutional-community-c)
-- [চাপিয়ে না দেওয়া (সহযোগিতামূলক মিথস্ক্রিয়া)](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [O](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [M](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [A](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [C](definitions/agency_consent_expression.md#non-imposition-cooperative-interaction-c)
-- [পুনরুদ্ধারমূলক ন্যায়বিচার](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/accountability_and_redress.md#restorative-justice-a) · [A](definitions/accountability_and_redress.md#restorative-justice-a) · [C](definitions/accountability_and_redress.md#restorative-justice-c)
+- [সাংবিধানিক সম্প্রদায়](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-i2-constitutional-community) · [M](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#constitutional-community-c)
+- [চাপিয়ে না দেওয়া (সহযোগিতামূলক মিথস্ক্রিয়া)](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction) · [M](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#non-imposition-cooperative-interaction-c)
+- [পুনরুদ্ধারমূলক ন্যায়বিচার](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s122-restorative-justice) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#restorative-justice-c)
 </details>
 
 <br>

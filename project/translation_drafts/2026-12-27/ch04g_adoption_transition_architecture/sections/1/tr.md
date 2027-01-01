@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">İzlenebilirlik</span></strong></summary>
 
 - Kaynak: [Madde XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Benimseme geçişinin yönetişimi, sürekliliği ve temelinin yeniden belirlenmesi*).
-- Birlikte okuyun: [Benimseme geçişi](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- Birlikte okuyun: [Benimseme geçişi](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 Çaba 5: Yeni kurumları ve sistemleri ilk günden uyumlu kılma](#8-push-5-align-new-institutions-and-systems-from-day-one): yeni kurum ve sistemleri başlangıçtan itibaren uyumlu tutma;
 - **Çabaların dürüstlüğünü sağlayan unsurlar:**
   - [§9 Kesişen yetkinlik, iş gücü ve yurttaş hazırlığı](#9-cross-cutting-capability-workforce-and-civic-readiness): sunum yükümlülükleri uygulanabilir ilan edilmeden önce gereken eğitim, okuryazarlık ve pratik kullanılabilirlik alt sınırı;
-  - [§10 Doğrulanmış aşamalar, çıkış yolları ve kararlı duruma devir](#10-verified-gates-off-ramps-and-steady-state-handoff): beş çabanın doğrulanmış aşama kararlarını nasıl beslediği, duraklamada çıkış yollarını nasıl başlattığı ve sonunda ulaştığı [Benimseme Şartı](definitions/adoption_and_transition.md#defc-i1-adoption-charter);
+  - [§10 Doğrulanmış aşamalar, çıkış yolları ve kararlı duruma devir](#10-verified-gates-off-ramps-and-steady-state-handoff): beş çabanın doğrulanmış aşama kararlarını nasıl beslediği, duraklamada çıkış yollarını nasıl başlattığı ve sonunda ulaştığı [Benimseme Şartı](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter);
   - [§11 Haklar tabanına erişim defteri](#11-rights-floor-attainment-ledger): her erişim defterinin izlediği kurallar, ölçtükleri, doğrulanmaları, bir alanın ne zaman başarısız olduğu ve yayımlanmaları dahil; ve
   - [§12 Uygulama hazırlığı ve geçici koruma](#12-enforcement-readiness-and-interim-protection): haklar tabanının nasıl uygulanabilir ilan edildiği ve o zamana dek hissedebilir varlıkları neyin koruduğu.

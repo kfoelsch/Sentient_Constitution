@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">参照</span></strong></summary>
 
 - 上流は[§11.1](#111-effect-of-an-invalidity-finding) 認定の効果。
-- 下流は[証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation) と[異議申立て可能性](definitions/accountability_and_redress.md#defa-s17-contestability) の救済経路。
+- 下流は[証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) と[異議申立て可能性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) の救済経路。
 </details>
 
 <br>
@@ -20,5 +20,5 @@
 
 無効判断に際し、採択者は次を満たす期限付き是正計画を公表しなければならない。
 - 適用されていた従前の保護またはより厳格で合法な保護を回復する。
-- [証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)に従い証拠と監査証跡を保存する。
+- [証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)に従い証拠と監査証跡を保存する。
 - 影響と依存度に応じた、異議申立て可能な救済経路を提供する。

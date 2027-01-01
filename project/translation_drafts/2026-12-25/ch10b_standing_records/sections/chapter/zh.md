@@ -53,7 +53,7 @@
       - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)（*正义约束*）；
       - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*及时解决*）。
 - **阅读辅助：**
-  - 合读：[*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation)（S3-J）（*规范定义路径*）。
+  - 合读：[*Standing State, Contribution, and Violation*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation)（S3-J）（*规范定义路径*）。
   - 合读：[README.md](README.md)（*阅读顺序*）；[doc_architecture.md](doc_architecture.md)（*未经采纳不具约束力的编辑图*）。
   - 应用实例（不增添规则）：[CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)中的完整实例均从问题 1 开始，例如
     - [CJS-14.105 §1 Child Neglect / Care-Duty Failure (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

@@ -13,7 +13,7 @@ Her bağımsız organ kapasitesini şu koşullarla yayımlar.
 
 - **Yayımlananlar:**
   - **Kapasite sayıları:** gelen iş, eldeki iş, personel ve sürelere göre geçen zaman, değiştikçe çalışma kayıtlarından otomatik yayımlanır. Yayın kararı gerekmez ve istatistiksel süreç kontrolünde olduğu gibi kullanılır;
-  - **Kapasite eşiği:** [kapasite eşiği](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), aşıldığında işin süre ve standartlara uygun yapılamadığı sayı düzeyidir; ve
+  - **Kapasite eşiği:** [kapasite eşiği](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), aşıldığında işin süre ve standartlara uygun yapılamadığı sayı düzeyidir; ve
   - **Alt uyarı eşiği:** küçük değişikliklerin artışı veya devri başlatıp durdurmaması için kapasite eşiğinin yeterince altındaki düzeydir.
 - **Belirlenme yöntemi:**
   - **Yayımlanmış yöntem:** iki eşik organın kendi sayılarından [Alt çekirdek 2-A — Süreç İzleme ve İstatistiksel Süreç Kontrolü](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) yöntemleriyle yayımlanmış yöntemle belirlenir;

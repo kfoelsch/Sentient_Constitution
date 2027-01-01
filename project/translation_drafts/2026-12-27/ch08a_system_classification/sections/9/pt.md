@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Referências</span></strong></summary>
 
-- Origem: [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Capítulo Cinco §3 Quando são exigidos estatutos de sistema e institucionais](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- Origem: [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Capítulo Cinco §3 Quando são exigidos estatutos de sistema e institucionais](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - Ler junto com: [CS-8.305 §7.4 Contestar o registro de classificação do sistema](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record); [Subnúcleo 9-F §5 Contestação de uma certificação](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
 
 </details>

@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 규정 준수</span></strong></summary>
 
-- [진실(헌법적 제약)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [인식론적 완전성](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [감사 가능성](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [진실(헌법적 제약)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [인식론적 완전성](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [감사 가능성](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 </details>
 
 <br>
@@ -42,7 +42,7 @@
   - 장기적 설명 또는 예측 신뢰성.
   저널 브랜드, 임팩트 팩터 프록시 또는 비공개 편집 상태를 추적해서는 안 됩니다.
   - 규율이 높을수록 신뢰도가 높아진다. 개인과 기관이 출판, 증거, 재현, 정정 기준을 충실히 충족할수록 공적 결정, 안전, 통치에 쓰이는 결과의 헌법적 신뢰도와 비중이 커진다. 공공정보청은 9단계 신뢰 사다리를 유지하고 공공연구평가청은 이를 외부 과학 주장에 적용하며 독립 재현을 의뢰하고 재현, 영가설 결과, 정정의 공개 등록부를 유지한다. [7-D §5](subcore_07.040_public_information_office.md#5-the-confidence-ladder) · [7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)
-  - 클레임 [중대한 영향](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) 정책 관련, 안전 관련 또는 종속성 관련은 지속적인 제도적 존중을 받기 전에 독립적 복제, 적대적 검토 또는 두 가지 모두에 대한 강력한 추정에 직면해야 합니다.
+  - 클레임 [중대한 영향](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) 정책 관련, 안전 관련 또는 종속성 관련은 지속적인 제도적 존중을 받기 전에 독립적 복제, 적대적 검토 또는 두 가지 모두에 대한 강력한 추정에 직면해야 합니다.
   - 복제, null 결과 및 수정 중심 작업은 명성 신호에 의존하지 않는 용어로 출판 및 인용 가능해야 합니다.
 - **수정 및 경합 가능성:** 선의의 수정, 개정 및 대체는 은폐보다 쉬워야 합니다.
   - 검토 및 편집 시스템은 주요 승인, 수정 및 철회 결정에 있어 이의를 제기할 수 있고, 감사할 수 있고, 갈등을 규율하고, 이유를 제시해야 합니다.

@@ -24,7 +24,7 @@
     - **제3자 지출:** 후보나 피지명자가 아닌 자가 선출에 영향을 주려 지출하면 등록, 신원 공개, 출처와 지출 보고를 하고 공개 한도를 지키며 후보, 피지명자 또는 임명권자와 조율해서는 안 된다. 자금 제공자에게도 적격 출처 규칙과 상한이 적용된다. 기본 한도는 [서브코어 19-B §6 제3자 지출 한도](subcore_19.020_selection_funding.md#6-third-party-spending-limits)에 있다.
     - **공적 지원(선택):** 채택자는 후보에게 공적 지원을 할 수 있지만 의무는 아니다. 제공할 경우 접근 규칙이 기존 후보나 정당을 고착시켜서는 안 된다. 기본 설계는 [서브코어 19-B §7 공적 지원 기본 설계](subcore_19.020_selection_funding.md#7-public-support-default-design)에 있다.
 - **공개성과 충돌:**
-    - **공개:** 후보, 피지명자 또는 임명권자를 위한 [**이해관계자**](definitions/governance_architecture.md#defa-s46-interested-party)의 실질적 돈, 현물 지원 또는 조직적 선거운동은 수권 공동체가 평가할 수 있도록 선출 결정 전에 공개해야 한다. [서브코어 19-B §3 공개 대장과 보호된 신원 경로](subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route)는 기부 공개 기록과 보복 우려 기부자가 금액은 공개하면서 이름을 비공개로 유지하는 방법을 설명한다.
+    - **공개:** 후보, 피지명자 또는 임명권자를 위한 [**이해관계자**](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)의 실질적 돈, 현물 지원 또는 조직적 선거운동은 수권 공동체가 평가할 수 있도록 선출 결정 전에 공개해야 한다. [서브코어 19-B §3 공개 대장과 보호된 신원 경로](subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route)는 기부 공개 기록과 보복 우려 기부자가 금액은 공개하면서 이름을 비공개로 유지하는 방법을 설명한다.
     - **의존:** 선출된 감응 존재와 지원자 사이에 실질적 의존을 만드는 지원은 **제 XV-A조**(*포획 방지 구조*)의 이해 충돌이다. 이를 공개하고 지원자가 실질적 이해를 가진 사안에서 선출자는 회피해야 한다.
 - **집행과 검토:**
     - **집행:** 후보와 임명권자에게서 구조적으로 분리된 기구, 즉 [**무결성**](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) 심판기구 또는 동등한 독립 점검이 준수를 감사해야 한다. 시정, 부적격 자금 환수, 위반이 실질적인 경우 자격 박탈을 명할 수 있다. 위반은 [서브코어 4-F §3 무결성 촉발 범주](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories)에 따른 촉발 사유이며 [서브코어 4-F §4 촉발의 효과](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off)에 따라 처리한다.

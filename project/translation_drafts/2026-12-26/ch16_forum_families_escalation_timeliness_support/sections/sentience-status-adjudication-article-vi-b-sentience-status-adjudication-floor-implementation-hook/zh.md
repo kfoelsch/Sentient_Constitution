@@ -32,7 +32,7 @@
   - 每份在受理时被拒申请均须记录所引指标与拒绝理由。
   - **完整性**家族按公布周期抽查该日志。
   - 拒绝集中于以下任一对象的模式本身即为门槛被用作不予保护手段的可信指标，无须另行申请即可启动完整性审查：
-    - 一个[基质类别](definitions/sentience_and_personhood.md#substrate-class)；
+    - 一个[基质类别](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class)；
     - 一个母系统；或
     - 一个运营者。
   - 采纳者须公布最低指标集，任何受理处不得仅凭其本身认定其不足。
@@ -64,9 +64,9 @@
   - **主办家族**——默认技术场所领域，并保留上述特别路径；
   - **专家庭许可**——专家小组或庭可协助评估指标，不得取代实体底线规则或默认纳入；
   - **申请触发条件**——在给予、撤回或缩小地位相关保护前，地位存在实质争议、未定、缩小、撤销或恢复；
-  - **争议期间待遇**——地位仍待决时适用[地位有争议的感知生命](definitions/sentience_and_personhood.md#defp12-contested-sentient-life)及**第六-B条**（*感知地位裁定底线*）的默认纳入；
+  - **争议期间待遇**——地位仍待决时适用[地位有争议的感知生命](definitions/subcore_03.participation_sentience_and_personhood.md#defp12-contested-sentient-life)及**第六-B条**（*感知地位裁定底线*）的默认纳入；
   - **审查触发条件**——声明的结束日期或强制审查，实行限时审查而非物种清单；
   - **重开证据标准**——须有新的经核实证据，不得仅按日历重开；
   - **独立代表**——依本条款任命实体代表的路径、冲突筛查与访问条款；以及
   - **受理拒绝日志**——记录拒绝申请的位置、**完整性**家族抽查的周期及公布的最低指标集。
- - 详细机构设计、任命机制、申请表和顺序依[第23章](core_22.000_incorporation.md)纳入纪律转至采纳的实施文本，**不得**缩小**第六-B条**（*感知地位裁定底线*）底线。本版专用[感知地位裁定记录](definitions/sentience_and_personhood.md#defp16-sentience-status-adjudication-record)格式在[第23章](core_22.000_incorporation.md)下列为[`corpus_forum/cf_15.475_sentience_status_record.md`](corpus_forum/cf_15.475_sentience_status_record.md)及[`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json)；这些文件实施该条及本条款，均不缩小其范围。上述最低字段仍适用。本条款并非完整的任命或申请法规。
+ - 详细机构设计、任命机制、申请表和顺序依[第23章](core_22.000_incorporation.md)纳入纪律转至采纳的实施文本，**不得**缩小**第六-B条**（*感知地位裁定底线*）底线。本版专用[感知地位裁定记录](definitions/subcore_03.participation_sentience_and_personhood.md#defp16-sentience-status-adjudication-record)格式在[第23章](core_22.000_incorporation.md)下列为[`corpus_forum/cf_15.475_sentience_status_record.md`](corpus_forum/cf_15.475_sentience_status_record.md)及[`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json)；这些文件实施该条及本条款，均不缩小其范围。上述最低字段仍适用。本条款并非完整的任命或申请法规。

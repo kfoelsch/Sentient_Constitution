@@ -25,7 +25,7 @@
 **بنیاد:**
 
 - تمہید:
-  - [آئینی چارگانہ](core_00.000_preamble.md#constitutional-tetrad): [جوابدہی](definitions/apex_accountability_leg.md#accountability) and [نگرانی](definitions/apex_oversight_leg.md#oversight), کیونکہ ماحولیاتی حالت اور نتائج عوامی طور پر ناپے اور جانچے جاتے ہیں;
+  - [آئینی چارگانہ](core_00.000_preamble.md#constitutional-tetrad): [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability) and [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight), کیونکہ ماحولیاتی حالت اور نتائج عوامی طور پر ناپے اور جانچے جاتے ہیں;
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): [تسلسل](core_00.000_preamble.md#continuity) and [خوش حالی](core_00.000_preamble.md#flourishing), کیونکہ زندہ نظام بحال ہوتے اور حساس جاندار مندی میں باعزت کام پاتے ہیں;
 - باب دوم:
   - [§4 حفاظت](core_02.000_values_principles.md#4-safety-harm-constraint);

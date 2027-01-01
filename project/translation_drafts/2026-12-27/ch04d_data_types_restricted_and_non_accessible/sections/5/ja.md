@@ -13,12 +13,12 @@
 **アクセス区分。** 原則制限付き（[Subcore 4-A §4 アクセス区分](subcore_04.010_data_types.md#4-access-posture-bands)、[Subcore 4-A §7 データ分類](subcore_04.010_data_types.md#7-data-classifications)）。
 
 **プライバシーの根拠：**
-- [プライバシー（情報）](definitions/privacy_and_information.md#defc22-privacy-informational) — 個人情報と肖像情報
-- [本人識別データの保護](definitions/privacy_and_information.md#defc21-identity-data-protection) — 身元に結びつく推論
-- [肖像と文書記録上の表現の接点](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface)および[第IX-A条](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation)（*肖像と評判の自己所有*）— 肖像と声
+- [プライバシー（情報）](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — 個人情報と肖像情報
+- [本人識別データの保護](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — 身元に結びつく推論
+- [肖像と文書記録上の表現の接点](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface)および[第IX-A条](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation)（*肖像と評判の自己所有*）— 肖像と声
 - [第VII-A条](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)（*身体の自己所有*）— 健康、生体識別および基体に結びつく記録
 - [第IX-B条](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights)（*経験および派生データの権利*）— 本人の相互作用から生じたデータ
-- [監視の境界](definitions/privacy_and_information.md#defc24-surveillance-boundary) — 本人の記録、監視および活動追跡
+- [監視の境界](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — 本人の記録、監視および活動追跡
 
 **定義。** 特定された、または合理的に特定可能な本人についての情報。故人も含み、単独で、または合理的に入手可能な他の情報と合わせて本人に結びつけられる情報も含む。個人、関係、行動、健康、財務、身元、帰属、参加に関する情報と本人についての推論を含む。仮名、名前の削除、過去の公表、保有者の変更によっても、再識別が合理的に可能な間は型Iの取扱いは終わらない。次の例にある認証情報、鍵、署名、識別子などの身元確認資料は、識別または認証の機能を果たす場合には**型Kでもある**（[§6 型K](#6-type-k-key--identity-and-verification-data)）。例には次を含む。
 - **認証情報と識別子：**

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ردپا</span></strong></summary>
 
 - بالادست: [ماده XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*قانون اساسی گذار پذیرش و حکمرانی مهاجرت*).
-- همراه بخوانید: [گذار پذیرش](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- همراه بخوانید: [گذار پذیرش](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 اقدام 5: همسوسازی نهادها و سامانه‌های جدید از روز نخست](#8-push-5-align-new-institutions-and-systems-from-day-one): همسویی از آغاز;
 - **آنچه اقدامات را صادق نگه می‌دارد:**
   - [§9 توانایی، نیروی کار و آمادگی مدنی](#9-cross-cutting-capability-workforce-and-civic-readiness): کف آموزش، سواد و کاربرد پیش از اجرای تعهدات ارائه;
-  - [§10 مراحل راستی‌آزمایی‌شده، خروج و تحویل پایدار](#10-verified-gates-off-ramps-and-steady-state-handoff): چگونگی تصمیم‌ها، خروج هنگام توقف و پایان با منشور پذیرش ([منشور پذیرش](definitions/adoption_and_transition.md#defc-i1-adoption-charter));
+  - [§10 مراحل راستی‌آزمایی‌شده، خروج و تحویل پایدار](#10-verified-gates-off-ramps-and-steady-state-handoff): چگونگی تصمیم‌ها، خروج هنگام توقف و پایان با منشور پذیرش ([منشور پذیرش](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter));
   - [§11 دفتر دستیابی به کف حقوق](#11-rights-floor-attainment-ledger): قواعد سنجش، تأیید، شکست حوزه و انتشار;
   - [§12 آمادگی اجرا و حفاظت موقت](#12-enforcement-readiness-and-interim-protection): اعلام قابلیت اجرا و حفاظت تا آن زمان;

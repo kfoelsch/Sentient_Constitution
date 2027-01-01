@@ -40,4 +40,4 @@
   - 「非実質的な構成整理」、または
   - 「編集上の圧縮」。
 
-  **[第20章第5節](core_20.000_non_regression.md#5-anti-evasion-clause)**の回避禁止**規則**が適用される。有効な改正なしに作業用テキストが採択版から逸脱した場合、**明確に採択された基準版**と[最大限の保護効果](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect)が**[第2章 §14.4.3 編入層](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)**に基づき、**第20章と第21章**に従って公式記録が修正されるまで適用される。
+  **[第20章第5節](core_20.000_non_regression.md#5-anti-evasion-clause)**の回避禁止**規則**が適用される。有効な改正なしに作業用テキストが採択版から逸脱した場合、**明確に採択された基準版**と[最大限の保護効果](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect)が**[第2章 §14.4.3 編入層](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)**に基づき、**第20章と第21章**に従って公式記録が修正されるまで適用される。

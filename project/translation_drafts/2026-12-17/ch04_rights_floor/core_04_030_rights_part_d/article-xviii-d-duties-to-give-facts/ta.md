@@ -18,11 +18,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [கட்டாயச் சாட்சி](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [O](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [M](definitions/truth_and_publication.md#compelled-testimony-a) · [A](definitions/truth_and_publication.md#compelled-testimony-a) · [C](definitions/truth_and_publication.md#compelled-testimony-c)
-- [வணிக இணக்கம்](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/collective_choice_and_association.md#commercial-compliance-c)
-- [செயல்பாட்டுத் தரப்பு](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
-- [தேவையுடைமை](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [விகிதாசாரம்](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [கட்டாயச் சாட்சி](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [M](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#compelled-testimony-c)
+- [வணிக இணக்கம்](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-c)
+- [செயல்பாட்டுத் தரப்பு](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
+- [தேவையுடைமை](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [விகிதாசாரம்](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -34,19 +34,19 @@
 
 **கடமைகள் எதை உள்ளடக்குகின்றன:**
 
-- **கட்டாயச் சாட்சி:** மன்ற வழக்கு, விசாரணை, தணிக்கை அல்லது சான்றளிப்பில் [கட்டாயச் சாட்சி](definitions/truth_and_publication.md#defa-i1-compelled-testimony), அல்லது பொது நடவடிக்கைகளுக்குக் கணக்களிக்க வேண்டிய அலுவலரிடமிருந்து சாட்சி, [**கட்டுரை XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*மௌன உரிமை*) அனுமதிக்கும் அளவிலேயே கோரப்படலாம்.
+- **கட்டாயச் சாட்சி:** மன்ற வழக்கு, விசாரணை, தணிக்கை அல்லது சான்றளிப்பில் [கட்டாயச் சாட்சி](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony), அல்லது பொது நடவடிக்கைகளுக்குக் கணக்களிக்க வேண்டிய அலுவலரிடமிருந்து சாட்சி, [**கட்டுரை XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*மௌன உரிமை*) அனுமதிக்கும் அளவிலேயே கோரப்படலாம்.
 - **பதிவுகள் சாட்சியல்ல:** மௌன உரிமை, sentient இப்போது சொல்லும்படி வற்புறுத்தப்படும் சொற்களைப் பாதுகாக்கிறது. ஏற்கனவே வைக்கப்பட்ட பதிவுகள், [அத்தியாயம் ஆறு §9 செயல் பதிவுகள் மற்றும் பொறுப்புடன் இணைக்கக்கூடிய ஒப்படைப்புகள்](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) கீழான செயல் பதிவுகள் மற்றும் ஒருவரின் சொற்களிலிருந்து தனியாக உள்ள பிற சான்றுகள் அவற்றுக்குரிய விதிகளின் கீழ் பெறப்படலாம்.
-- **தேவையான வெளிப்பாடுகளும் பதில்களும்:** அரசியலமைப்பு கோரும் வெளிப்பாடுகள்—உதாரணமாக [வணிக இணக்கம்](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) கோரும் உண்மைகள் அல்லது சான்றளிப்பு அறிக்கை—மற்றும் [துணைமையம் 7-E பொதுஆபத்து அலுவலகம்](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) அளிக்கும் எச்சரிக்கைக்கான பதில் போன்ற கட்டாயப் பதில்கள் வழங்கப்பட வேண்டும்.
+- **தேவையான வெளிப்பாடுகளும் பதில்களும்:** அரசியலமைப்பு கோரும் வெளிப்பாடுகள்—உதாரணமாக [வணிக இணக்கம்](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) கோரும் உண்மைகள் அல்லது சான்றளிப்பு அறிக்கை—மற்றும் [துணைமையம் 7-E பொதுஆபத்து அலுவலகம்](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) அளிக்கும் எச்சரிக்கைக்கான பதில் போன்ற கட்டாயப் பதில்கள் வழங்கப்பட வேண்டும்.
 - **ஒரு உண்மையாக இணைப்பு:** ஒரு sentient-ன் இணைப்பைப் பற்றிய கேள்வி, அந்த இணைப்பே தீர்மானிக்கப்படும் விவகாரத்தின் ஒரு பகுதியாக இருந்தால் மட்டுமே உண்மை சார்ந்ததாகும்.
 
 **இவை ஏன் கட்டாயப் பேச்சல்ல:**
 
 - **செய்தியல்ல, உண்மை:** உண்மைகளை வழங்கும் சட்டபூர்வ கடமை—கட்டாயச் சாட்சியையும் சேர்த்து—[**கட்டுரை XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*மௌன உரிமை*)யின் *கட்டாயப் பேச்சு* விதிகளின்படி கட்டாயப் பேச்சல்ல. ஒவ்வொரு கடமையும் அதன் சொந்த விதிகளுக்கும் இந்தத் துணைக் கட்டுரைக்கும் உட்படும்.
-- **வணிக இணக்கம்:** [வணிக இணக்கம்](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) நிபந்தனை கட்டாயப் பேச்சல்ல. அது:
+- **வணிக இணக்கம்:** [வணிக இணக்கம்](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) நிபந்தனை கட்டாயப் பேச்சல்ல. அது:
   - பிறருக்கு ஒன்றை வழங்கும் செயலில் பொருந்துகிறது;
   - அதைப் பற்றிய சரிபார்க்கக்கூடிய உண்மைகளை மட்டுமே கேட்கிறது;
   - எளிதில் மதிப்பிடவோ தவிர்க்கவோ முடியாத பெறுநர்களுக்கு உடல் அல்லது அதே அளவு தீவிரமான தீங்கை ஏற்படுத்தும் நம்பத்தகுந்த வழி வழங்கப்படும் பொருளில் உள்ளது என்ற வெளியிடப்பட்ட முடிவை அடிப்படையாகக் கொள்கிறது; மேலும்
-  - மூன்றாம் அத்தியாயத்தின் [*வணிக இணக்கம்*](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) வரையறையிலுள்ள நான்கு கேள்விகளுக்கும் “ஆம்” எனப் பதிலளிக்கிறது. முதல் மூன்று (வழங்கல், உண்மை, ஆபத்து) மேலுள்ள அம்சங்களைப் பற்றியவை. நான்காவது (குறைந்தபட்சம்) கேட்பவை:
+  - மூன்றாம் அத்தியாயத்தின் [*வணிக இணக்கம்*](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) வரையறையிலுள்ள நான்கு கேள்விகளுக்கும் “ஆம்” எனப் பதிலளிக்கிறது. முதல் மூன்று (வழங்கல், உண்மை, ஆபத்து) மேலுள்ள அம்சங்களைப் பற்றியவை. நான்காவது (குறைந்தபட்சம்) கேட்பவை:
     - இன்னும் இலகுவான நடவடிக்கை பெறுநர்களைப் பாதுகாக்க முடியாதா;
     - அதே வகை வழங்கலைச் செய்யும் எல்லா தரப்புகளுக்கும் ஒரே விதி பொருந்துகிறதா; மற்றும்
     - நிபந்தனையை எதிர்த்து மறுபரிசீலனை கோர முடியுமா, அதை விதிக்கும் தரப்பின் மீதே சுமை உள்ளதா.
@@ -55,7 +55,7 @@
 
 **நிறுவனங்களுக்கும் அமைப்புகளுக்கும் சிறப்புரிமை இல்லை:**
 
-- **செயல்பாட்டுப் பதிவுகளைப் பெறலாம்:** நிறுவனங்கள், [செயல்பாட்டுத் தரப்புகள்](definitions/materiality_and_scrutiny.md#defo-i7-operating-party), அமைப்புகள் ஆகியவற்றுக்கு இந்தக் கடமைகளிலிருந்து விலக்கு இல்லை. அவற்றின் செயல்பாட்டுப் பதிவுகள், பதிவேடுகள் மற்றும் தேவையான வெளிப்பாடுகளைப் பெறலாம். அவற்றில் பணிபுரியும் sentient ஒருவர் தன்னைப் பற்றிய பதிலை [**கட்டுரை XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*மௌன உரிமை*)ப்படி மறுக்கலாம்.
+- **செயல்பாட்டுப் பதிவுகளைப் பெறலாம்:** நிறுவனங்கள், [செயல்பாட்டுத் தரப்புகள்](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party), அமைப்புகள் ஆகியவற்றுக்கு இந்தக் கடமைகளிலிருந்து விலக்கு இல்லை. அவற்றின் செயல்பாட்டுப் பதிவுகள், பதிவேடுகள் மற்றும் தேவையான வெளிப்பாடுகளைப் பெறலாம். அவற்றில் பணிபுரியும் sentient ஒருவர் தன்னைப் பற்றிய பதிலை [**கட்டுரை XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*மௌன உரிமை*)ப்படி மறுக்கலாம்.
 
 **ஒவ்வொரு கடமைக்கும் உள்ள வரம்புகள்:**
 

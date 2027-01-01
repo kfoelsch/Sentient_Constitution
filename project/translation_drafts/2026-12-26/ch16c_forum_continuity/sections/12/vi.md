@@ -14,7 +14,7 @@ Những điều sau mặc định không tuân thủ trừ khi được giải t
 
 - chế độ diễn đàn khẩn vô hạn không tái cho phép;
 - dùng số đại biểu khẩn tập trung kiểm soát lâu dài;
-- mất danh tính hồ sơ hoặc chuỗi quản thủ theo [Bảo toàn Chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- mất danh tính hồ sơ hoặc chuỗi quản thủ theo [Bảo toàn Chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - lệnh khẩn không có đường rà soát sau;
 - kích hoạt liên tục để né rút lui, chống tự xét xử hoặc công bố;
 - khôi phục sau chi phối do nhóm bị thay thế hoặc xâm hại kiểm soát;

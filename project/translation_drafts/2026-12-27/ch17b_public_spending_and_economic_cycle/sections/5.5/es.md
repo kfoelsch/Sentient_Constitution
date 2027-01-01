@@ -10,5 +10,5 @@
 
 El gasto ajustable sigue los indicadores salvo que la asamblea decida otra cosa para una partida concreta.
 
-- **Por voto abierto:** la asamblea decide mediante voto publicado con sus razones, el costo y una fecha final no posterior al cierre del [ciclo de financiación](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle).
+- **Por voto abierto:** la asamblea decide mediante voto publicado con sus razones, el costo y una fecha final no posterior al cierre del [ciclo de financiación](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle).
 - **Nunca las necesidades esenciales:** ningún voto de esta subsección traslada una necesidad esencial a otro grupo.

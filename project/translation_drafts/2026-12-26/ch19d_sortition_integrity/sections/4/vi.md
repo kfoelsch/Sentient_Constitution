@@ -41,6 +41,6 @@ Cơ chế chọn ngẫu nhiên thực thi hay định hình đáng kể **thẩm
     - chi phối; hoặc
     - méo mó thủ tục.
 
-**Ghế Thanh niên trong thảo luận hiến định:** cơ quan được bốc thăm để thảo luận sửa đổi Hiến pháp hay [Lựa chọn Hiến định Nền tảng](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) giữ ít nhất một [Ghế Thanh niên](definitions/development_family_care.md#defp34-youth-seat), vì thay đổi hiến định ràng buộc người trẻ lâu nhất. Ghế được bốc riêng từ chủ thể đủ điều kiện theo cùng quy tắc công bố.
+**Ghế Thanh niên trong thảo luận hiến định:** cơ quan được bốc thăm để thảo luận sửa đổi Hiến pháp hay [Lựa chọn Hiến định Nền tảng](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) giữ ít nhất một [Ghế Thanh niên](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat), vì thay đổi hiến định ràng buộc người trẻ lâu nhất. Ghế được bốc riêng từ chủ thể đủ điều kiện theo cùng quy tắc công bố.
 
 <a id="5-operational-safeguards"></a>

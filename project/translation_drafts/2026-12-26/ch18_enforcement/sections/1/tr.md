@@ -11,7 +11,7 @@
 
 *Sade bir ifadeyle: önceki bölümler ne olduğunu ve sonuçlarını belirler, forum bölümü uyuşmazlıkları kimin karara bağladığını söyler. Bu bölüm sonrasını ele alır. Her bağlayıcı kararın biri tarafından zamanında yerine getirilmesini ve karardan kaçınılamamasını sağlar.*
 
-**Amaç:** On sekizinci Bölüm (İcra), statü belirleme, forum incelemesi ve sertifikasyon süreçlerinin [bağlayıcı kararlarının](definitions/accountability_and_redress.md#defa-s14-binding-order) nasıl uygulandığını belirtir. Böylece bir karar ancak fiilen yerine getirildiğinde sayılır.
+**Amaç:** On sekizinci Bölüm (İcra), statü belirleme, forum incelemesi ve sertifikasyon süreçlerinin [bağlayıcı kararlarının](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) nasıl uygulandığını belirtir. Böylece bir karar ancak fiilen yerine getirildiğinde sayılır.
 
 **Rol:** bu bölümün yeri:
 

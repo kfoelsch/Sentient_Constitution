@@ -22,26 +22,26 @@
 - سالمیت اور حکمرانی کا سیاق: [سولھواں باب](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) سالمیت کے خاندان کی رہنمائی کے لیے جہاں باب چہاردہم کا حتمی تعین بنیادی معاملہ ہو، [باب انیسویں](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) جہاں حکمرانی کا اختیار، نگہداشت یا کردار کی قانونی حیثیت اہم طور پر بگڑے، اور [باب چہارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) حقوق کی کم از کم حد کے لیے جہاں غیر قانونی یا آئین مخالف حکم محفوظ حقوق، اعتراض، جائزے یا تلافی کو متاثر کرے۔
 - ساتھ پڑھیں:
   - **جواب دہی:**
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability),
-    - [اجتماعی جواب دہی کی ناکامی](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure),
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [اجتماعی جواب دہی کی ناکامی](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure),
   - **جبر اور اعتراض:**
-    - [جبر اور ہیرا پھیری](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-    - [اعتراض پذیری](definitions/accountability_and_redress.md#defa-s17-contestability),
+    - [جبر اور ہیرا پھیری](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+    - [اعتراض پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
   - **انصاف اور اطلاع:**
-    - [طریقہ کار کا انصاف](definitions/community_and_fairness.md#defp-s31-procedural-fairness), اور
-    - [محفوظ اطلاع (بدعنوانی کا انکشاف)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+    - [طریقہ کار کا انصاف](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), اور
+    - [محفوظ اطلاع (بدعنوانی کا انکشاف)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں (O · M · A · C)</span></strong></summary>
 
-- [جواب دہی](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [اجتماعی جواب دہی کی ناکامی](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [جبر اور ہیرا پھیری](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [اعتراض پذیری](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [طریقہ کار کا انصاف](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [محفوظ اطلاع (بدعنوانی کا انکشاف)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [اجتماعی جواب دہی کی ناکامی](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [جبر اور ہیرا پھیری](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [اعتراض پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [طریقہ کار کا انصاف](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [محفوظ اطلاع (بدعنوانی کا انکشاف)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@
 یہ طرز عمل صرف تب دائرے میں ہے جب اس کا درج ذیل میں سے کوئی اہم اثر ہو۔
 
 - **حقوق اور تحویل:**
-  - **باب چہارم** کے حقوق کی کم از کم حد، [آئینی قیود](definitions/corpus_and_authority.md#defi12-constitutional-constraint)، پابند تلافی یا محفوظ اطلاع اور اعتراض کے راستوں کی خلاف ورزی کا حکم یا ترغیب دینا۔
-  - آئینی تحویل، تصدیق، اشاعت، آڈٹ، افشا، [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation) یا ریکارڈ کی سالمیت کو بگاڑنا، نظرانداز کرنا یا دبانا۔
+  - **باب چہارم** کے حقوق کی کم از کم حد، [آئینی قیود](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint)، پابند تلافی یا محفوظ اطلاع اور اعتراض کے راستوں کی خلاف ورزی کا حکم یا ترغیب دینا۔
+  - آئینی تحویل، تصدیق، اشاعت، آڈٹ، افشا، [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) یا ریکارڈ کی سالمیت کو بگاڑنا، نظرانداز کرنا یا دبانا۔
 - **اعتراض اور پسپائی:**
   - اعتراض پذیری، نگرانی، جائزہ، نفاذ یا تلافی کے راستے روکنا، دبانا، مؤخر کرنا یا چن کر کمزور کرنا۔
   - حقوق کی کم از کم حد کا زوال، اہم پسپائی، نظام پر قبضہ یا مساوی ساختی متبادل پیدا کرنا۔

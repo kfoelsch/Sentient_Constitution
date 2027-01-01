@@ -12,12 +12,12 @@
 
 - بالادست:
   - منابع کف: قیود [فصل دوم](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000)، [زیربخش‌های 3-A تا 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)، [فصل چهارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) و [فصل نوزدهم](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000)؛ تعاریف یکپارچه —
-  - [ایمنی (قید قانون اساسی)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [حقیقت (قید قانون اساسی)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [درستی معرفتی](definitions/truth_and_publication.md#defo21-epistemic-integrity) (مرجع O/M/A/C طبق
-  - [حقیقت و درستی معرفتی](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
-  - [کرامت و جایگاه اخلاقی برابر](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [عاملیت معنادار](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) و کف‌های مرتبط در متن عملیاتی (
+  - [ایمنی (قید قانون اساسی)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [حقیقت (قید قانون اساسی)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [درستی معرفتی](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) (مرجع O/M/A/C طبق
+  - [حقیقت و درستی معرفتی](definitions/subcore_03.oversight_truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
+  - [کرامت و جایگاه اخلاقی برابر](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [عاملیت معنادار](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) و کف‌های مرتبط در متن عملیاتی (
   - [تعاریف فصل سوم](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - پایین‌دست: فهرست آزمون ماهوی 1 در [§4](#4-substantive-test-1--substantive-non-regression-validity)؛ منع دور زدن در [§5](#5-anti-evasion-clause).
 - همراه با: [فصل چهارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) برای جزئیات کف حقوق؛ [زیربخش‌های 3-A تا 3-C](subcore_03.010_definition_structure.md) برای راستی‌آزمایی، شرایط جایگاه و مشاهده‌پذیری به‌عنوان راه‌های احتمالی محدودسازی غیرمستقیم.

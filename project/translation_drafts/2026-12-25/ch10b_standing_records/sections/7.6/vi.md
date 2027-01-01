@@ -14,7 +14,7 @@
 - **Người lưu bị loại và lưu giữ:**
   - **Người lưu bị loại:** Người đó:
     - **Ghi:** yêu cầu và xung đột theo *Mục quy thuộc*.
-    - **Bảo toàn:** Hồ sơ và bằng chứng nguyên vẹn theo [Bảo toàn Bằng chứng](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+    - **Bảo toàn:** Hồ sơ và bằng chứng nguyên vẹn theo [Bảo toàn Bằng chứng](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
     - **Giữ mở:** đường khiếu nại công bố.
     - **Không ghi:** phiên bản mới khi còn xung đột.
   - **Nơi chuyển lưu giữ:** Chuyển cùng toàn dấu kiểm toán đến:

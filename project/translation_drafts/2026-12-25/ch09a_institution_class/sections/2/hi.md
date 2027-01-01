@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल द्वारा लागू पक्ष
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): हर प्राधिकार का पता जवाबदेह कार्यालय तक चलता है।
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): हर मद की जाँच घोषणा से नहीं, देखे गए संचालन से होती है।
-    - [Participation](definitions/apex_participation_leg.md#participation): संस्था के चुनौती और भागीदारी के मार्ग वास्तव में काम करने चाहिए।
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): हर प्राधिकार का पता जवाबदेह कार्यालय तक चलता है।
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): हर मद की जाँच घोषणा से नहीं, देखे गए संचालन से होती है।
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): संस्था के चुनौती और भागीदारी के मार्ग वास्तव में काम करने चाहिए।
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य जिनकी यह फ़ाइल सेवा करती है
     - [Flourishing](core_00.000_preamble.md#flourishing): संस्था पर निर्भर संवेदनशील प्राणी उसकी प्रमाणित स्थिति पर भरोसा कर सकें।
     - [Continuity](core_00.000_preamble.md#continuity): संस्था जिस बात को पुरस्कृत करती है, उसमें अल्पकालीन परिणामों के साथ दीर्घकालीन हानि की भी जाँच हो।

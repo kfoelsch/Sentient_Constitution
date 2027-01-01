@@ -7,7 +7,7 @@
 
 ### অনুচ্ছেদ XXXII: সাংবিধানিক বিবর্তন ও স্থায়ীভাবে গেঁথে যাওয়া নিষেধ
 
-<strong><span style="color: #2563eb;">সংজ্ঞা:</span></strong> [শাসন](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">সংজ্ঞা:</span></strong> [শাসন](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *সহজ কথায়: **অনুচ্ছেদ XXXII** (*সাংবিধানিক বিবর্তন ও স্থায়ীভাবে গেঁথে যাওয়া নিষেধ*) আমাদের শাসনব্যবস্থাকে স্থায়ীভাবে আটকে না ফেলার ন্যূনতম মান। কে সিদ্ধান্ত নেবে, সংবেদনশীল সত্তারা কীভাবে অংশ নেবে, ভোটের ওজন কীভাবে নির্ধারিত হবে এবং অর্থ কীভাবে প্রবাহিত হবে — এসব নিয়মকে বারবার প্রমাণ করতে হবে যে তারা এখনও সংবিধানের সেবা করে। কেবল পুরোনো, পরিচিত বা ক্ষমতায় থাকা ব্যক্তিদের সুবিধাজনক বলেই নিয়মগুলি স্থির হয়ে যেতে পারে না। সংবিধান নিজেই বিবর্তিত হলে পরিবর্তন প্রকাশ্যে, ঘোষিত কারণসহ ঘটতে হবে — জরুরি শর্টকাট বা গোপন বাস্তবায়ন-কৌশলে নয়। দখল, বর্জন বা ব্যর্থতার সংকেত দেখা দিলে পর্যালোচনা দ্রুত করতে হবে।*
 

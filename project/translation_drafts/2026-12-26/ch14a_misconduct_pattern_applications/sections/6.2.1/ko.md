@@ -50,8 +50,8 @@
 - **집행과 보호:**
   - 민사 집행;
   - 보호 조치;
-  - [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **구제, 잠금 및 유사 사항:**
-  - 구제의 추구, 제공 또는 집행([구제 체계](definitions/accountability_and_redress.md#remedy-system));
-  - [지위 고정](definitions/standing.md#defa311-standing-lock)의 부착 또는 집행, 또는
+  - 구제의 추구, 제공 또는 집행([구제 체계](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [지위 고정](definitions/subcore_03.accountability_standing.md#defa311-standing-lock)의 부착 또는 집행, 또는
   - 비교 가능한 책임 규명 조치.

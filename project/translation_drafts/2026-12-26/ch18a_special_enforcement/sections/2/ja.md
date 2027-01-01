@@ -29,9 +29,9 @@
 
 - 前文：
   - [憲法上の四要素](core_00.000_preamble.md#constitutional-tetrad)のうち本ファイルが担うもの：
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：凍結、押収、力の行使は厳格で審査可能な規則の下でのみ用いる。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：強力な措置であるため厳重に監視する。
-    - [適時性](definitions/apex_timeliness_leg.md#timeliness)：必要な期間に限り用いる。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：凍結、押収、力の行使は厳格で審査可能な規則の下でのみ用いる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：強力な措置であるため厳重に監視する。
+    - [適時性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：必要な期間に限り用いる。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)のうち本ファイルが仕える両目的：
     - [繁栄](core_00.000_preamble.md#flourishing)：なお危険な者から有感者を守る。
     - [継続性](core_00.000_preamble.md#continuity)：権利に基づくものの回収により害を修復できる。

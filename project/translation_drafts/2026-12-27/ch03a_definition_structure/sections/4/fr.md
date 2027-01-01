@@ -20,7 +20,7 @@
     - [Sous-noyau 3-B, section 3 — Intégrité des définitions et contraintes contre le contournement](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [Sous-noyau 3-C, section 3 — Application exclusive et attribution des charges](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [Sous-noyau 3-C, section 7 — Norme de preuve de conformité](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- À lire avec: [Sous-noyau 3-N — Prévisibilité et raisonnablement prévisible](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — sens opératoire de chaque « raisonnablement prévisible » dans les sous-noyaux 3-A à 3-C.
+- À lire avec: [Sous-noyau 3-N — Prévisibilité et raisonnablement prévisible](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — sens opératoire de chaque « raisonnablement prévisible » dans les sous-noyaux 3-A à 3-C.
 
 </details>
 

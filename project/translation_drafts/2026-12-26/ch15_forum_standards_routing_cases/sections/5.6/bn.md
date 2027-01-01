@@ -9,7 +9,7 @@
 
 #### 5.6 গ্রহণ-রূপান্তর রেকর্ডে আপত্তি
 
-[গ্রহণান্তর নথি](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)-এ আপত্তি একটি [পর্যালোচনা মামলা](definitions/forums_and_routing.md#defa215-review-case)। পূর্ণ নিয়ম [উপমূলপাঠ 15-B §7 গ্রহণ-রূপান্তর রেকর্ডে আপত্তি](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests)-এ রয়েছে। নিশ্চয়তাগুলো
+[গ্রহণান্তর নথি](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record)-এ আপত্তি একটি [পর্যালোচনা মামলা](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)। পূর্ণ নিয়ম [উপমূলপাঠ 15-B §7 গ্রহণ-রূপান্তর রেকর্ডে আপত্তি](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests)-এ রয়েছে। নিশ্চয়তাগুলো
 
 - **যাতে আপত্তি করা যায়:** প্রভাবিত সচেতন সত্তা, প্রতিষ্ঠান, সম্প্রদায় বা তদারকি সংস্থা ধাপের সিদ্ধান্ত, প্রয়োগের প্রস্তুতির ঘোষণা, অযাচাইযোগ্য খতিয়ান এন্ট্রি, সীমার বাইরের অন্তর্বর্তী কর্তৃত্ব বা চূড়ান্ত হিসেবে দেখানো সাময়িক এন্ট্রিতে আপত্তি করতে পারে।
 - **স্বাধীন শুনানি:** গ্রহণকারীর নিজস্ব প্রশাসনরেখার কোনো দপ্তর, খতিয়ানের মালিক, গ্রহণ-রূপান্তর কর্তৃপক্ষ বা বিতর্কিত সিদ্ধান্তদাতা পর্যালোচনায় আসন পায় না।

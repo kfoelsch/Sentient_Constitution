@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Kaynaklar</span></strong></summary>
 
 - Üst kaynak: [Altçekirdek 8-B Sistem Uyum Sertifikasyonu Değerlendirmesi](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- Birlikte okuyun: [Sistem Sınıflandırma Kaydı](definitions/system_certification.md#defc-s83-system-classification-record).
+- Birlikte okuyun: [Sistem Sınıflandırma Kaydı](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@ Her sistem şu bağımlılık türlerinden birini veya birkaçını alır:
 Bağımlılık türünü şöyle bulun ve kaydedin:
 
 - **Bulunan en güçlü bağımlılığı kullanın:** normal, bozulmuş ve hasmane koşullara bakın. Bağımlılık zincirlerinden geçen, birlikte çalışan sistemlerden doğan veya birçok sistemde biriken bağımlılığı dahil edin.
-- **Sistem sınıfının yanına kaydedin:** bu [Sistem Sınıflandırma Kaydı](definitions/system_certification.md#defc-s83-system-classification-record) ikisini de belirtmelidir. Harfler sıkça eşleşir, ancak bir bulgu diğerinin yerini tutmaz. Örneğin çok büyük bir üretici yalnızca riski nedeniyle A Sınıfı olabilir, alıcıları ise ona yalnızca Dep-L düzeyinde dayanabilir.
+- **Sistem sınıfının yanına kaydedin:** bu [Sistem Sınıflandırma Kaydı](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) ikisini de belirtmelidir. Harfler sıkça eşleşir, ancak bir bulgu diğerinin yerini tutmaz. Örneğin çok büyük bir üretici yalnızca riski nedeniyle A Sınıfı olabilir, alıcıları ise ona yalnızca Dep-L düzeyinde dayanabilir.
 - **Nerede kullanılır:** bağımlılık türü kimin Kritik Sistem Yöneticisi olduğunu belirlemeye yardımcı olur ([Altçekirdek 9-A §6 Sorumlu Yönetici Olarak Sınıflandırma](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) ve bir bileşene daha hafif görevler uygulanıp uygulanamayacağını ([CS-8.305 §7 Sınıflandırma Yönetişimi, Açıklama ve İtiraz](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).

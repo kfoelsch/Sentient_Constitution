@@ -16,9 +16,9 @@
 
 - 序言：
   - [宪法四支柱](core_00.000_preamble.md#constitutional-tetrad)：本章承载的支柱：
-    - [参与](definitions/apex_participation_leg.md#participation)：感知者选择其议会，可将问题提交投票并查看每一票；
-    - [问责](definitions/apex_accountability_leg.md#accountability)：议员和行政机关在每份行为记录中对其行为负责，并可被更换；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：议会质询并可罢免行政机关，审理机构审查议会的每项行为；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：感知者选择其议会，可将问题提交投票并查看每一票；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：议员和行政机关在每份行为记录中对其行为负责，并可被更换；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：议会质询并可罢免行政机关，审理机构审查议会的每项行为；
   - [宪法的两个目标](core_00.000_preamble.md#two-constitutional-aims)：本章服务于这两个目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：一般规则和预算在受其约束的社区附近制定；
     - [连续性](core_00.000_preamble.md#continuity)：各类紧急状态按时结束，选举恢复，使自治得以渡过危机；

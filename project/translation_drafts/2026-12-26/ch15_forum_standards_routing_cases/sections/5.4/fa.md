@@ -9,7 +9,7 @@
 
 #### 5.4 اعتراض به سوابق گواهی
 
-اعتراض به گواهی یک [پرونده بازبینی](definitions/forums_and_routing.md#defa215-review-case) است. مسیرها و مرجع هر یک در [زیرمتن 15-B §5 مسیرهای اعتراض به گواهی](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths) به‌تفصیل آمده‌اند. تضمین‌های آن‌ها چنین‌اند:
+اعتراض به گواهی یک [پرونده بازبینی](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case) است. مسیرها و مرجع هر یک در [زیرمتن 15-B §5 مسیرهای اعتراض به گواهی](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths) به‌تفصیل آمده‌اند. تضمین‌های آن‌ها چنین‌اند:
 
 - **چهار مسیر به مراجع:** مسیر منتشرشده اعتراض به سابقه، مسیر مرجع جزء، مسیر اصلی یکپارچگی و مسیر ارجاع بالاتر، که راه‌های ورود به مراجع‌اند و مرجع تازه‌ای نیستند. بازبینی داخلی بهره‌بردار، گواهی فروشنده یا تأیید فنی مسیر منتشرشده نیست.
 - **مدت از دریافت آغاز می‌شود:** اعتراض در سابقه گواهی ثبت می‌شود و مهلت‌های طبقات طبق [فصل شانزدهم §۵ حل‌وفصل به‌موقع، رده‌های اهمیت و انضباط ضدتأخیر](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) از دریافت آن آغاز می‌شوند.

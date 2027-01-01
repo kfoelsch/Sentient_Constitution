@@ -20,9 +20,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- 상위: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [투명성](definitions/transparency_and_audit.md#defo17-transparency); [감사 가능성](definitions/transparency_and_audit.md#defo11-auditability).
+- 상위: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [투명성](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency); [감사 가능성](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability).
 - 하위: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*기능 분리와 자리 배치*); [CI-19.205 §5](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-5-authorized-roles-and-accountability-chains) (*승인된 역할과 책임 사슬*); 제8장과 제14장 기록.
-- 함께 읽기: [시스템 헌장](definitions/systems_institutions_charters.md#defc-s911-system-charter); [기관 헌장](definitions/systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 헌장 역할 지도와 궤적 기록 보관](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
+- 함께 읽기: [시스템 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter); [기관 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 헌장 역할 지도와 궤적 기록 보관](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
 
 </details>
 

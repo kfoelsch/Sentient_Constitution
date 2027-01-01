@@ -25,9 +25,9 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad): 本文承担的要素：
-    - [参与](definitions/apex_participation_leg.md#participation): 个体可查看、导出和删除关于自身的数据；
-    - [问责](definitions/apex_accountability_leg.md#accountability): 每次使用数据均可归责于具名行为者；
-    - [监督](definitions/apex_oversight_leg.md#oversight): 高影响系统公布任何人均可核查的**O类**基线；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation): 个体可查看、导出和删除关于自身的数据；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability): 每次使用数据均可归责于具名行为者；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight): 高影响系统公布任何人均可核查的**O类**基线；
   - [宪法两项目标](core_00.000_preamble.md#two-constitutional-aims): 本文服务的两项目标：
     - [繁荣发展](core_00.000_preamble.md#flourishing): 个体持续控制自身身份和数据；
     - [连续性](core_00.000_preamble.md#continuity): 对连续性至关重要的数据在服务结束或变更后仍存续；

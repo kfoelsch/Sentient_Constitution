@@ -14,6 +14,6 @@ Os termos completos estão em [Subnúcleo 12-A — §3.2 Bloqueio de posição p
 
 - **Gatilho:** constatação verificada de que o sujeito corrompeu, capturou, coagiu, manipulou ou abusou materialmente de via de participação de partes interessadas.
 - **O que fecha:** votos ponderados, escolha vinculante, autoridade de representação e vias comparáveis no sistema, instituição ou domínio decisório delimitado afetado.
-- **O que deixa aberto:** condição de [Parte interessada](definitions/collective_choice_and_association.md#defp-s61-stakeholder), via de votação de governança e Escolha Constitucional Fundacional, mínimos do Piso de Direitos, acesso crítico à sobrevivência e vias exigidas de auditoria, contestação e reparação.
+- **O que deixa aberto:** condição de [Parte interessada](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder), via de votação de governança e Escolha Constitucional Fundacional, mínimos do Piso de Direitos, acesso crítico à sobrevivência e vias exigidas de auditoria, contestação e reparação.
 - **Como se levanta:** só por constatação independente de restauração, fora da via capturada, de redução material do risco de recorrência. Contribuição anterior, reputação, tamanho do interesse, indispensabilidade ou desculpas não bastam por si.
 - **Sem substituição:** não substitui bloqueio de votação de governança, nem este o substitui.

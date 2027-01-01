@@ -19,13 +19,13 @@
   - **システムクラスに伴う事項:** [§7 各システムクラスの義務](#7-duties-for-each-system-class); [§8 再分類](#8-reclassification).
 - **併読:**
   - **定義:**
-    - [重大な影響](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [重大性](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [分類に応じた統治](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [重大な影響](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [分類に応じた統治](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **実装用語:**
-      - [リスク](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [依存](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [連鎖故障](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [存亡リスク](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [システム的](definitions/capture_and_resistance.md#defc-s103-systemic); [システム的重大性](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [システム分類記録](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [リスク](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [依存](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [連鎖故障](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [存亡リスク](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [システム的](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [システム的重大性](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [システム分類記録](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **関連節:**
     - [第十六章 §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*審理機関の重大性区分A/B/C/L/P、文字の対応のみ*).
     - [サブコア9-A §6 管理者としての分類](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSSは影響クラスとDep-A / Dep-Bに従い、クラスCは条件付き).

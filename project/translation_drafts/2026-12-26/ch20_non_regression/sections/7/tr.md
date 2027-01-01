@@ -16,7 +16,7 @@
   - [Alt Çekirdek 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) ve [Bölüm On Dört](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) kanonik sorumlular.
 - Sonraki bağlantılar: incelemenin yürütülmesi için uygulama metni.
 - Birlikte okuyun:
-  - [Yetki Katmanları ve İç Hiyerarşi](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [Yetki Katmanları ve İç Hiyerarşi](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [Bölüm Bir — anayasal sorumluluk sicili](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000);
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) değişiklik yolu ve dahil etme hakkında;
   - [Bölüm Yirmi bir](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) yuva sınıflamasını yinelemeyen usuli testler için.

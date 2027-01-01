@@ -13,12 +13,12 @@
 **அணுகல் நிலை:** இயல்பாகக் கட்டுப்படுத்தப்பட்டது ([Subcore 4-A §4 அணுகல் நிலை வகைகள்](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 தரவு வகைப்பாடுகள்](subcore_04.010_data_types.md#7-data-classifications)).
 
 **தனியுரிமை சார்ந்த தளங்கள்:**
-- [தகவல் தனியுரிமை](definitions/privacy_and_information.md#defc22-privacy-informational) — தனிப்பட்ட மற்றும் ஒப்புரு பற்றிய தகவல்
-- [அடையாளத் தரவு பாதுகாப்பு](definitions/privacy_and_information.md#defc21-identity-data-protection) — அடையாளத்துடன் இணைந்த ஊகம்
-- [ஒப்புருவும் ஆவணச் சித்தரிப்பும் சார்ந்த இணைப்பு](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) மற்றும் [பிரிவு IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*ஒப்புருவும் நற்பெயரும் சார்ந்த சுய உடைமை*) — ஒப்புருவும் குரலும்
+- [தகவல் தனியுரிமை](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — தனிப்பட்ட மற்றும் ஒப்புரு பற்றிய தகவல்
+- [அடையாளத் தரவு பாதுகாப்பு](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — அடையாளத்துடன் இணைந்த ஊகம்
+- [ஒப்புருவும் ஆவணச் சித்தரிப்பும் சார்ந்த இணைப்பு](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) மற்றும் [பிரிவு IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*ஒப்புருவும் நற்பெயரும் சார்ந்த சுய உடைமை*) — ஒப்புருவும் குரலும்
 - [பிரிவு VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*உடலின் சுய உடைமை*) — உடல்நலம், உயிரளவீடு மற்றும் அடித்தளத்துடன் இணைந்த பதிவுகள்
 - [பிரிவு IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*அனுபவ மற்றும் பெறப்பட்ட தரவு உரிமைகள்*) — உயிரின் சொந்தத் தொடர்புகளிலிருந்து பெறப்பட்ட தரவு
-- [கண்காணிப்பு எல்லை](definitions/privacy_and_information.md#defc24-surveillance-boundary) — உயிர்களின் பதிவுகள், கண்காணிப்பு மற்றும் செயல்பாட்டின் தடமறிதல்
+- [கண்காணிப்பு எல்லை](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — உயிர்களின் பதிவுகள், கண்காணிப்பு மற்றும் செயல்பாட்டின் தடமறிதல்
 
 **வரையறை:** அடையாளம் காணப்பட்ட அல்லது நியாயமாக அடையாளம் காணக்கூடிய உயிரைப் பற்றிய தகவல், இறந்த உயிரும் உட்பட, மற்றும் தனியாகவோ நியாயமாகக் கிடைக்கும் பிற தகவலுடனோ அந்த உயிருடன் இணைக்கக்கூடிய தகவல். தனிப்பட்ட, உறவு, நடத்தை, உடல்நலம், நிதி, அடையாளம், செயற்பாட்டாளர் இணைப்பு, பங்கேற்புத் தகவல் மற்றும் உயிரைப் பற்றிய ஊகங்களும் இதில் அடங்கும். புனைப்பெயர், பெயர் நீக்கம், முந்தைய வெளியீடு அல்லது பொறுப்பாளர் மாற்றம் ஆகியவை மீண்டும் அடையாளம் காண்பது நியாயமாகச் சாத்தியமாக இருக்கும் வரை வகை I பாதுகாப்பை முடிக்காது. சான்றுகள், சாவிகள், கையொப்பங்கள் மற்றும் அடையாளங்காட்டிகள் போன்ற அடையாளச் சரிபார்ப்புப் பொருட்கள் அடையாளம் காணும் அல்லது உறுதிப்படுத்தும் பணியைச் செய்யும்போது **வகை K ஆகவும்** அமையும் ([§6 வகை K](#6-type-k-key--identity-and-verification-data)). எடுத்துக்காட்டுகள்
 - **சான்றுகளும் அடையாளங்காட்டிகளும்:**

@@ -13,5 +13,5 @@
 Les informations du bureau proviennent de trois sources :
 
 - **Son propre accès :** il peut obtenir les informations nécessaires à ses fonctions selon le [Chapitre Sept §6.2 Accès à l’information](core_07.000_independent_bodies.md#62-access-to-information), auprès des organismes publics et de tout organisme dont il évalue le risque pour autrui.
-- **Signalements protégés :** tout être sensible peut signaler un risque au bureau. Il bénéficie de la protection prévue par [Signalement protégé](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) (*Lanceurs d’alerte*), et le bureau garde son identité confidentielle sauf consentement à sa divulgation.
+- **Signalements protégés :** tout être sensible peut signaler un risque au bureau. Il bénéficie de la protection prévue par [Signalement protégé](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) (*Lanceurs d’alerte*), et le bureau garde son identité confidentielle sauf consentement à sa divulgation.
 - **Statistiques publiques :** il utilise les statistiques publiées du Bureau de l’information publique et peut demander publiquement si une statistique rend compte d’un risque.

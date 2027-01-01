@@ -11,7 +11,7 @@
 
 Форум работает с четырьмя видами записей, ни один сам по себе не меняет правоспособность:
 
-- **[запись дела форума](definitions/forums_and_routing.md#defa25-forum-case-record)** — досье форума по спору. Он отслеживает:
+- **[запись дела форума](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)** — досье форума по спору. Он отслеживает:
   - требования;
   - доказательства;
   - выбор направления;
@@ -19,7 +19,7 @@
   - вопросы для решения; и
   - окончательные выводы по делу.
 - **Реестр сертификации системы или института** указывает результат и пределы доверия к нему. Он ведется по [Подъядро 8-F §3 Запись сертификации системы](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) и [Подъядро 9-F §3 Запись сертификации учреждения](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
-- **Реестр правоспособности** — реестр **вклада** или **нарушения** главы десятой по [Подъядро 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (см. [Запись статуса](definitions/standing.md#defa312-standing-record)).
+- **Реестр правоспособности** — реестр **вклада** или **нарушения** главы десятой по [Подъядро 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (см. [Запись статуса](definitions/subcore_03.accountability_standing.md#defa312-standing-record)).
 - **Реестр перехода принятия** — опубликованная текущая запись принимающей стороны о переходе, его порогах, журнале минимального уровня прав и временных полномочиях. Ее ведет принимающая сторона по [Статья XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Поэтапное принятие и непрерывность минимального уровня прав*). Форум проверяет ее только при оспаривании по **разделу 5.6** и не ведет ее.
 
 Эти два правила разделяют виды записей:

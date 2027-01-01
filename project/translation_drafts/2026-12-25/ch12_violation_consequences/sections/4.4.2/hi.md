@@ -39,8 +39,8 @@
 
 <a id="442-adoption-transition-exception-misaligned-rewards"></a>
 - **अंगीकृत संक्रमण अपवाद:** **अनुच्छेद XXXIII** (*अंगीकरण संक्रमण शासन, निरंतरता और पुनःआधारीकरण*) के अनुमोदित चरणों में [उपमूल 8-B — प्रणाली संरेखण प्रमाणन](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) के साथ पढ़ने पर, केवल साझा प्रणालियों के अभी प्रमाणित न होने या पूरी तरह संरेखित न होने के कारण उनसे मिलने वाले पुरस्कारों पर रिपोर्टिंग कर्तव्य तथा जब्ती और रखने के नियम **लागू नहीं होते**, बशर्ते।
-  - संचालन **दस्तावेजीकृत अंगीकरण संक्रमण योजना** और **अनुच्छेद XXXIII** के प्रकाशित [अंगीकरण संक्रमण की प्रवेश कसौटियाँ](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) के भीतर रहे;
-  - प्रणाली प्रकाशित समयक्रम पर [प्रणाली संरेखण प्रमाणन](definitions/system_certification.md#defc-s81-system-alignment-certification) की ओर बढ़े, जिसमें अध्याय आठ द्वारा अनुमत **सशर्त** या **स्थगित प्रमाणन** शामिल है; और
+  - संचालन **दस्तावेजीकृत अंगीकरण संक्रमण योजना** और **अनुच्छेद XXXIII** के प्रकाशित [अंगीकरण संक्रमण की प्रवेश कसौटियाँ](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) के भीतर रहे;
+  - प्रणाली प्रकाशित समयक्रम पर [प्रणाली संरेखण प्रमाणन](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) की ओर बढ़े, जिसमें अध्याय आठ द्वारा अनुमत **सशर्त** या **स्थगित प्रमाणन** शामिल है; और
   - संचालक और लाभार्थी **जानबूझकर छिपाव** न करें, अनुमोदित संक्रमण दायरे के बाहर संचालन न करें या प्रमाणन, सुधार अथवा संरक्षित रिपोर्टिंग से बचने के लिए संक्रमण स्थिति का उपयोग न करें।
 
   निम्न में से कुछ भी होने पर अपवाद **लागू नहीं होता**।

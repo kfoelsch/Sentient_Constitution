@@ -15,7 +15,7 @@
 **పాత్ర:** ఈ అధ్యాయం స్థానం:
 - ఇది [15వ అధ్యాయం](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)తో కలిసి పనిచేస్తుంది. అది వేదికలను పర్యవేక్షిస్తుంది, సాధారణ పరిధిని నిర్ణయిస్తుంది, కేసులను తెరుస్తుంది, వేదికల మధ్య వ్యవహారాలను బదిలీ చేస్తుంది. రెండు అధ్యాయాలను కలిపి చదవాలి.
 - [§5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయిలు, ఆలస్య నిరోధం](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)లోని గడువుల పట్టిక ఇతర అధ్యాయాలు సూచించే ఏకైక గడువుల పట్టిక.
-- [బంధన ఉత్తర్వులు](definitions/accountability_and_redress.md#defa-s14-binding-order) ఎలా అమలవుతాయో [18వ అధ్యాయం అమలు](core_17.000_enforcement.md#chapter-eighteen-enforcement)లో ఉంది.
+- [బంధన ఉత్తర్వులు](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) ఎలా అమలవుతాయో [18వ అధ్యాయం అమలు](core_17.000_enforcement.md#chapter-eighteen-enforcement)లో ఉంది.
 
 **అధ్యాయ పరిధి:** ఇందులో ఇవి ఉన్నాయి.
 

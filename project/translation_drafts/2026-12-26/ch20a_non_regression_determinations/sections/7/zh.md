@@ -23,7 +23,7 @@
 
 - 严格审查；
 - 确有必要时临时暂停；
-- [证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)；以及
+- [证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)；以及
 - 补救公布。
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

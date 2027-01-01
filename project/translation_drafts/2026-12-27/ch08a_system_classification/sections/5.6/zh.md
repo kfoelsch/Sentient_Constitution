@@ -8,7 +8,7 @@
 <a id="56-class-p-ordinary-community-activity"></a>
 #### 5.6 P类普通社区活动
 
-普通社区群体只要活动低于[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线，就保持P类。即使成员众多、经常聚会且对受助者十分重要，也仍如此。例如，向新到难民赠送拼布被的缝纫小组属P类。
+普通社区群体只要活动低于[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)所有界线，就保持P类。即使成员众多、经常聚会且对受助者十分重要，也仍如此。例如，向新到难民赠送拼布被的缝纫小组属P类。
 
 **规模是检查的理由，并非答案。** 成员众多或频繁聚会是检查群体是否跨越某条界线的理由。规模本身从不决定系统类别。
 

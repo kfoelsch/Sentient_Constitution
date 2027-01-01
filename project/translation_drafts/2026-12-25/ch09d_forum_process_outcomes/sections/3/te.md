@@ -20,14 +20,14 @@
     - [Chapter Sixteen §3.3 Institutional Forums](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3);
     - [Chapter Fifteen §6 Transfer, consolidation, and anti-self-judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (20.000 §6) (*ఫోరంల మధ్య స్వీయ నిర్ణయ నిరోధ నియమం*);
   - **చర్య రికార్డులు:**
-    - [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+    - [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record).
 - దిగువ సంబంధం:
   - [§4](#4-certification-outcomes);
   - [Subcore 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [Subcore 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (20.000).
 - కలిపి చదవాలి:
-  - [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+  - [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map);
   - **CF-15.415** (*మార్గం, బదిలీ, నిర్ణయ ప్రశ్నలు, ప్రతినిధుల నిర్వహణ*);
   - **CF-15.425** (*సమగ్రత రక్షణలు, ఆధిపత్య నిరోధ చర్యలు, స్వీయ నిర్ణయ నిరోధ మద్దతు*);
   - [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).

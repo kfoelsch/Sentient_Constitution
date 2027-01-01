@@ -7,7 +7,7 @@
 
 ### XXXII. Madde: anayasal evrim ve kökleşmeyi önleme
 
-<strong><span style="color: #2563eb;">Tanım:</span></strong> [Yönetişim](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">Tanım:</span></strong> [Yönetişim](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *Özetle: **XXXII. Madde** (*Anayasal Evrim ve Kökleşmeyi Önleme*), kendimizi nasıl yönettiğimiz konusunda kalıcı kilitlenmeye karşı tabandır. Kimin karar verdiğine, sentientlerin nasıl katıldığına, oyların nasıl ağırlıklandırıldığına ve paranın nasıl aktığına ilişkin kurallar, Anayasaya hâlâ hizmet ettiklerini kanıtlamayı sürdürmelidir — sırf eski, alışıldık veya iktidardakiler için elverişli diye oldukları yerde donup kalamazlar. Anayasanın kendisi evrildiğinde bu değişiklik, olağanüstü hâl kestirmeleri veya gizli uygulama hileleriyle değil, açıkça ve belirtilen gerekçelerle yapılmalıdır. Ele geçirilme, dışlanma veya başarısızlık belirtileri ortaya çıktığında inceleme hızlandırılmalıdır.*
 

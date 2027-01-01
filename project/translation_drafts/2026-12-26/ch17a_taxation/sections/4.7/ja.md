@@ -25,7 +25,7 @@
 - **毎年減少：**許可数は限度を超えず、生体システムが回復できる総量になるまで毎年減り、その後も限度内に留まる。
 - **財産ではなく許可：**許可は明示期間末に失効する。証拠が求めれば議会は数をより速く減らせ、保有者に補償を負わない。
 - **抜け穴なし：**他所の削減への支払（相殺）は許可に代わらず、将来年の許可を借りない。
-- **許可の限界：**憲法や議会規則が禁じる害を合法にせず、[サブコア2-A §3.3 環境負荷](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share)による保有者の[環境負荷分担](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)やそれによるシステム区分を下げない。
+- **許可の限界：**憲法や議会規則が禁じる害を合法にせず、[サブコア2-A §3.3 環境負荷](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share)による保有者の[環境負荷分担](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)やそれによるシステム区分を下げない。
 
 **公正な販売と利用：**
 

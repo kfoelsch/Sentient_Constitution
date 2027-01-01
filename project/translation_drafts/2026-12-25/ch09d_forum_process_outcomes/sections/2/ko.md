@@ -26,10 +26,10 @@
 
 - 전문:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 다루는 기둥
-    - [Participation](definitions/apex_participation_leg.md#participation): 영향을 받는 존재는 우려를 제기하고 인증에 이의를 제기할 수 있다.
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): 기관이 통제하지 않는 심의기구가 결정하며 이유는 기관 인증 기록에 공개된다.
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): 기관은 자신의 심사자를 선택하지 않는다.
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): 심사는 정해진 기한 안에 끝난다.
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): 영향을 받는 존재는 우려를 제기하고 인증에 이의를 제기할 수 있다.
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): 기관이 통제하지 않는 심의기구가 결정하며 이유는 기관 인증 기록에 공개된다.
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): 기관은 자신의 심사자를 선택하지 않는다.
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 심사는 정해진 기한 안에 끝난다.
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목표
     - [Flourishing](core_00.000_preamble.md#flourishing): 감응적 존재는 인증된 기관을 신뢰할 수 있다.
     - [Continuity](core_00.000_preamble.md#continuity): 독립 심사는 포획된 기관이 공유 권력을 보유하지 못하게 한다.

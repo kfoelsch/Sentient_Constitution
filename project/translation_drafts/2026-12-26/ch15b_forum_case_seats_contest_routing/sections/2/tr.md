@@ -24,10 +24,10 @@
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın kapsadığı bileşenler:
-    - [Katılım](definitions/apex_participation_leg.md#participation): duyarlı bir varlık herhangi bir kuruma gerek duymadan başvurur ve her itirazın nereye gittiğini bilir;
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): kimse kendi tespitine yönelik itiraza bakmaz;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): ele geçirme ve süreç aksaklıkları yedeği olan Bütünlük Merciine gider;
-    - [Zamanındalık](definitions/apex_timeliness_leg.md#timeliness): her düzeyin süresi her itirazın alınmasından başlar;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): duyarlı bir varlık herhangi bir kuruma gerek duymadan başvurur ve her itirazın nereye gittiğini bilir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): kimse kendi tespitine yönelik itiraza bakmaz;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): ele geçirme ve süreç aksaklıkları yedeği olan Bütünlük Merciine gider;
+    - [Zamanındalık](definitions/subcore_03.apex_timeliness_leg.md#timeliness): her düzeyin süresi her itirazın alınmasından başlar;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): yanlış veya kötüye kullanılan Statü Kayıtları düzeltilebilir;
     - [Süreklilik](core_00.000_preamble.md#continuity): Benimseme Geçişi yeniden yürütülmeden dürüst tutulur;

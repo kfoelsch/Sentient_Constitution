@@ -16,7 +16,7 @@
   - கீழ்நிலை: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*மீறல் அச்சின் இடங்கள் 7–9 வகைப்பாடு*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*இறுதி ACMD வழங்கும் தனிப்பட்ட அதிகாரம்*).
 - **வழிமுறைகளும் வாசிப்பும்:**
   - தலைப்பு வழிமுறை (கூட்டுவாசிப்பு கட்டாயம்): [பன்னிரண்டாம் அத்தியாயம் §4.5 சிறப்புத் தடைகள்](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*எதிர்ப்புப் பாதை அல்லது தகவல் பரப்பு நிரப்புதலுக்கான கேள்வி 3 கட்டுப்பட்ட பாதைப் பூட்டு வழிமுறை, பொதுப் பூட்டுகள் மட்டும்*).
-  - இவற்றுடன் படிக்கவும்: [எதிர்ப்புத் திறன்](definitions/accountability_and_redress.md#defa-s17-contestability) மற்றும் [வெளிப்படைத்தன்மை](definitions/transparency_and_audit.md#defo17-transparency) இல் **மூன்றாம் அத்தியாயம்**. எதிர்ப்புப் பாதைப் பயன்பாடும் வெளியீடும் கணிசமான இடங்களில்.
+  - இவற்றுடன் படிக்கவும்: [எதிர்ப்புத் திறன்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) மற்றும் [வெளிப்படைத்தன்மை](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) இல் **மூன்றாம் அத்தியாயம்**. எதிர்ப்புப் பாதைப் பயன்பாடும் வெளியீடும் கணிசமான இடங்களில்.
   - மன்றச் செயல்பாடுகள்: [பதினாறு அத்தியாயம் §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) வரை [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) உள்வரவு முன்னுரிமை, ஒருங்கிணைப்பு மற்றும் பிரதிநிதித்துவ அணுகுமுறைக்கு.
 - **தனித்த முறை:**
   - தனித்த முறை: [§4.3](#43-info-sphere-zone-flooding) தகவல் பரப்பு நிரப்புதலை உள்ளடக்குகிறது.
@@ -26,8 +26,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [எதிர்ப்புத் திறன்](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [நடைமுறை நியாயம்](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [எதிர்ப்புத் திறன்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [நடைமுறை நியாயம்](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 

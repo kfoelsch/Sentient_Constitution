@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [생태 발자국](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/ecology_and_sustainability.md#ecological-footprint-c)
-- [투명성](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [진실(헌법상 제약)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [생태 발자국](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-c)
+- [투명성](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [진실(헌법상 제약)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -37,7 +37,7 @@
 
 **제2장 §19** (*인센티브 정렬과 시스템 포획*)에 따라 공개가 제한되는 경우, 제한은 좁은 범위로 한정되고 기간이 제한되며 검토 가능해야 한다.
 
-- **발자국 데이터:** 이 항의 보고는 **제3장**에서 정의한 [생태 발자국](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint)의 투명성을 구현한다.
+- **발자국 데이터:** 이 항의 보고는 **제3장**에서 정의한 [생태 발자국](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint)의 투명성을 구현한다.
   - 모든 감각 주체는 투명하고 의사결정에 유용한 보고를 이용할 수 있어야 한다.
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*시스템 분류 체계*) 및 [하위핵심 8-A — 시스템 분류](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**에서 정의한 **A급**, **B급**, **C급** 시스템에도 동일한 접근권을 보장해야 한다.
   - 보고에는 에너지 및 자원 소비와 자연 세계에 대한 추정 영향을 비교, 감사 및 발자국 감축 활동에 충분한 방식으로 포함해야 한다.

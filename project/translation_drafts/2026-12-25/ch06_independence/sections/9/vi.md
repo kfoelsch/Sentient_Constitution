@@ -14,17 +14,17 @@
 
 - Căn cứ trước:
   - [§3](#3-four-seat-constitutional-requirement) – [§8](#8-emergency-and-urgent-action);
-  - [Hồ sơ Hành vi Ràng buộc Trọng yếu](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - [Hành động Có thể Quy trách nhiệm](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [Tính Toàn vẹn của Quy trách nhiệm](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [Tính toàn vẹn của Hồ sơ](definitions/accountability_and_redress.md#defa-s118-record-integrity).
+  - [Hồ sơ Hành vi Ràng buộc Trọng yếu](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record);
+  - [Hành động Có thể Quy trách nhiệm](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [Tính Toàn vẹn của Quy trách nhiệm](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [Tính toàn vẹn của Hồ sơ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 - Áp dụng sau: [hành động có thể quy trách nhiệm và kiểm tra được CS-19.305 §10](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — quy tắc ghế chung](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*mẫu cơ bản máy có thể kiểm tra, hỗ trợ quy trình, không phải định nghĩa thứ hai*).
 - Đọc cùng: [§5 Định tuyến Sai Vị trí](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 
 *Nói đơn giản: mọi hành vi có hiệu lực ràng buộc trọng yếu đều có Hồ sơ Hành vi cho biết điều gì đã xảy ra, ai nắm từng vị trí, điều gì đã được quyết định và khiếu nại sẽ được gửi đến đâu.*
 
-Mọi hành vi có hiệu lực ràng buộc trọng yếu phải có [Hồ sơ Hành vi Ràng buộc Trọng yếu](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) có thể nhận diện (**Hồ sơ Hành vi**). Hồ sơ Hành vi có thể nằm trong một hồ sơ chính thức cụ thể của quy trình đang áp dụng hoặc trong một tập hợp hồ sơ chính thức có liên kết, có thể quy trách nhiệm và bảo toàn tính toàn vẹn. Không cần tài liệu trùng lặp riêng nếu hồ sơ chính thức hiện có hoặc tập hợp liên kết xác định rõ mọi yếu tố bắt buộc, bảo toàn liên kết và lịch sử phiên bản, đồng thời vẫn truy cập được qua lộ trình hồ sơ chính thức được cho phép.
+Mọi hành vi có hiệu lực ràng buộc trọng yếu phải có [Hồ sơ Hành vi Ràng buộc Trọng yếu](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) có thể nhận diện (**Hồ sơ Hành vi**). Hồ sơ Hành vi có thể nằm trong một hồ sơ chính thức cụ thể của quy trình đang áp dụng hoặc trong một tập hợp hồ sơ chính thức có liên kết, có thể quy trách nhiệm và bảo toàn tính toàn vẹn. Không cần tài liệu trùng lặp riêng nếu hồ sơ chính thức hiện có hoặc tập hợp liên kết xác định rõ mọi yếu tố bắt buộc, bảo toàn liên kết và lịch sử phiên bản, đồng thời vẫn truy cập được qua lộ trình hồ sơ chính thức được cho phép.
 
 Hồ sơ Hành vi phải xác định ít nhất:
 

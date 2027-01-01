@@ -53,7 +53,7 @@
       - [உறுப்புரை XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*நீதிக் கட்டுப்பாடுகள்*);
       - [உறுப்புரை XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*காலத்தே தீர்வு*).
 - வாசிப்பு உதவிகள்:
-  - உடன் வாசிக்கவும்: [*நிலை, பங்களிப்பு, மீறல்*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*நியம வரையறைச் சுட்டி*).
+  - உடன் வாசிக்கவும்: [*நிலை, பங்களிப்பு, மீறல்*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*நியம வரையறைச் சுட்டி*).
   - உடன் வாசிக்கவும்: [README.md](README.md) (*வாசிப்பு வரிசை*); [doc_architecture.md](doc_architecture.md) (*ஏற்கப்படாவிட்டால் பிணிக்காத பதிப்பாசிரியர் வரைபடங்கள்*).
   - *செயல்முறை எடுத்துக்காட்டுகள் (விதி சேர்ப்பதில்லை):* [CJS-14.105 பயன்பாட்டு எடுத்துக்காட்டுகள்](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) இன் ஒவ்வொரு முழு எடுத்துக்காட்டும் கேள்வி 1 இல் தொடங்குகிறது, எடுத்துக்காட்டாக
     - [CJS-14.105 §1 குழந்தைப் புறக்கணிப்பு / பராமரிப்புக் கடமைத் தவறு (அடுக்கு A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

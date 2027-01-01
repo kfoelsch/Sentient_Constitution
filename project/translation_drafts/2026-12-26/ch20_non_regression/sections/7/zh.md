@@ -16,7 +16,7 @@
   - [子核心10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)（S10-B）和[第十四章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)（14.000）为规范归属。
 - 下游：审查执行机制的实施文本。
 - 参阅：
-  - [权力结构与内部层级](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [权力结构与内部层级](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [第一章——宪法归属登记](core_01.000_constitutional_map.md#6-principles-definitions-and-rights)（1.000）；
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md)涉及变更路径与纳入；
   - [第二十一章](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)（21.000）涉及不重复档位分类体系的程序检验。

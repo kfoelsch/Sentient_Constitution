@@ -15,7 +15,7 @@
 **役割：**本章の位置づけ：
  - [第15章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)と併せて読む。同章は場の監督、原則的管轄、事件の開始と場の間の移送を定める。両章は一体として読む。
 - [§5 適時の解決、重要度の区分、遅延防止規律](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)の時間基準は他章が参照する唯一の時限表である。
-- [拘束力のある命令](definitions/accountability_and_redress.md#defa-s14-binding-order)の執行方法は[第18章 執行](core_17.000_enforcement.md#chapter-eighteen-enforcement)にある。
+- [拘束力のある命令](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)の執行方法は[第18章 執行](core_17.000_enforcement.md#chapter-eighteen-enforcement)にある。
 
 **章の範囲：**本章は以下を扱う。
 

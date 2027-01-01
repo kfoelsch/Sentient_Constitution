@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Sebelumnya: [§11.1](#111-effect-of-an-invalidity-finding) akibat temuan.
-- Selanjutnya: [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation) jalur pemeliharaan bukti dan [Kemampuan Menggugat](definitions/accountability_and_redress.md#defa-s17-contestability) jalur pemulihan yang dapat digugat.
+- Selanjutnya: [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) jalur pemeliharaan bukti dan [Kemampuan Menggugat](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) jalur pemulihan yang dapat digugat.
 </details>
 
 <br>
@@ -20,5 +20,5 @@
 
 Setelah penetapan ketidakabsahan, pengadopsi harus menerbitkan rencana pemulihan berbatas waktu yang:
 - memulihkan perlindungan sebelumnya yang mengendalikan atau perlindungan sah yang lebih ketat;
-- menjaga bukti menurut [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation) dan jejak audit;
+- menjaga bukti menurut [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) dan jejak audit;
 - menyediakan jalur pemulihan yang dapat digugat dan sebanding dengan dampak serta ketergantungan.

@@ -13,7 +13,7 @@
 - Trước đó: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) hiệu lực lưu giữ và [Chương Hai mươi hai §5.1](core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (22.000 §5.1) thứ bậc nội bộ của bên thông qua.
 - Các tiểu mục: [§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties).
 - Tiếp theo: [§3](#3-amendment-procedure-requirements) thông báo và hiệu lực được ghi nhận.
-- Đọc cùng: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Cơ chế Phân loại Hệ thống*) và [Phần lõi phụ 8-A — Phân loại Hệ thống](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** về phân loại được dẫn tại §12.1; [Chương Ba *Bộ văn bản*](definitions/corpus_and_authority.md#defi13-corpus).
+- Đọc cùng: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Cơ chế Phân loại Hệ thống*) và [Phần lõi phụ 8-A — Phân loại Hệ thống](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** về phân loại được dẫn tại §12.1; [Chương Ba *Bộ văn bản*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 </details>
 
 <br>

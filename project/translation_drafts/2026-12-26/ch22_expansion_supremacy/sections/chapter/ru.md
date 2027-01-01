@@ -30,9 +30,9 @@
 
 - Предшествующие ссылки:
   - [Глава двадцатая](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) недопустимость регресса и материальный тест 1;
-  - [Структура полномочий и внутренняя иерархия](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [Структура полномочий и внутренняя иерархия](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) и связанные понятия границ
-  - [Корпус](definitions/corpus_and_authority.md#defi13-corpus).
+  - [Структура полномочий и внутренняя иерархия](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Структура полномочий и внутренняя иерархия](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) и связанные понятия границ
+  - [Корпус](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 - Подразделы:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - Читайте вместе с:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*Гарантии правосудия, возмещение и реабилитация*) в случаях ссылки правил главы на них для исполнения решений между юрисдикциями;
   - [Глава тринадцатая §5 — *Реализм правоприменения*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5), когда на него ссылается §4.3 главы пятнадцатой;
-  - [Корпус и структура полномочий](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (группа **Def.I1** — читайте с
-  - [Корпус](definitions/corpus_and_authority.md#defi13-corpus) для хранения и принятия).
+  - [Корпус и структура полномочий](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (группа **Def.I1** — читайте с
+  - [Корпус](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) для хранения и принятия).
 </details>
 
 <br>

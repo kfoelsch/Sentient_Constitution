@@ -15,8 +15,8 @@ Bir telefonla karar değiştirilebiliyorsa halk arayanın istediği kararı alı
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad) — Bu bölümün ele aldığı unsurlar:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): Bağımsız organ görevlileri makam kullanımından sorumludur;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): Baskıdan uzak organlar iktidar sahiplerini denetleyebilir;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): Bağımsız organ görevlileri makam kullanımından sorumludur;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): Baskıdan uzak organlar iktidar sahiplerini denetleyebilir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims) — Bu bölümün hizmet ettiği iki amaç:
     - [Gelişim](core_00.000_preamble.md#flourishing): Duyarlı varlıklar güvenilir dürüst bulgular ve sağlam para edinir;
     - [Süreklilik](core_00.000_preamble.md#continuity): Bağımsızlık iktidar değişiminde kamu işlevlerini sürdürür;

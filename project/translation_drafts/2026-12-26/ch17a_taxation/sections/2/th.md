@@ -26,9 +26,9 @@
 
 - อารัมภบท:
   - [จตุรฐานรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): หลักที่ไฟล์นี้รองรับ:
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): สภาที่ชุมชนเลือกกำหนดภาษีอย่างเปิดเผย และผู้เสียภาษีทุกคนเข้าใจและคัดค้านสิ่งที่เรียกได้;
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): ภาษีและสิทธิภาษีทุกอย่างตรา บันทึก คิดต้นทุน และรับผิดชอบ;
-    - [การกำกับตรวจสอบ](definitions/apex_oversight_leg.md#oversight): ตรวจสอบการเก็บ ทบทวนการบังคับใช้ได้ และวัดเผยแพร่ผล;
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): สภาที่ชุมชนเลือกกำหนดภาษีอย่างเปิดเผย และผู้เสียภาษีทุกคนเข้าใจและคัดค้านสิ่งที่เรียกได้;
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): ภาษีและสิทธิภาษีทุกอย่างตรา บันทึก คิดต้นทุน และรับผิดชอบ;
+    - [การกำกับตรวจสอบ](definitions/subcore_03.apex_oversight_leg.md#oversight): ตรวจสอบการเก็บ ทบทวนการบังคับใช้ได้ และวัดเผยแพร่ผล;
   - [เป้าหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): ทั้งสองเป้าหมายที่ไฟล์นี้รับใช้:
     - [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing): ไม่เก็บภาษีสิ่งจำเป็นต่อการอยู่รอดและรักษาต้นทุนปฏิบัติตามให้ต่ำ;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): รายได้มั่นคง เพียงพอ และแบ่งภาระกว้างช่วยให้องค์กรสาธารณะดำเนินงาน;

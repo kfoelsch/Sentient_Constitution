@@ -15,8 +15,8 @@
 - Преамбула:
   - [Два основных вопроса](core_00.000_preamble.md#two-fundamental-questions): система дает сбой, когда выявление или снижение риска для других не вознаграждается, а создание непринятого ими риска окупается;
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad):
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): вред подсчитывается вне органов, которые его причиняют;
-    - [Участие](definitions/apex_participation_leg.md#participation): любое чувствующее существо может сообщить об опасности и увидеть результаты подсчета;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): вред подсчитывается вне органов, которые его причиняют;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): любое чувствующее существо может сообщить об опасности и увидеть результаты подсчета;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): [Непрерывность](core_00.000_preamble.md#continuity), поскольку вред замечают, пока его можно предотвратить, и [Процветание](core_00.000_preamble.md#flourishing), поскольку заявленную опасность проверяют по фактам до ограничения кого-либо;
 - Принципы главы Два (*Ценности и принципы*):
   - [§4.1 Работа с риском](core_02.000_values_principles.md#41-engaging-risk);

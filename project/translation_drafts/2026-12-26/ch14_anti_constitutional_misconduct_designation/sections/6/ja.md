@@ -57,8 +57,8 @@
 
 最終ACMDには次が必要である。
 
-- [最高度の審査](definitions/materiality_and_scrutiny.md#highest-scrutiny)による審査。
-- [証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)。
+- [最高度の審査](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny)による審査。
+- [証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)。
 - 公表された是正統制。
 - 確認された場合の比例的な制裁または修復。および
 - 第10章の対応する地位上の帰結。

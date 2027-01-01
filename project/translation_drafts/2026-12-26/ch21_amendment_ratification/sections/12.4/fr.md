@@ -12,7 +12,7 @@
 
 - En amont : [§12.2](#122-adoption-document) document d’adoption.
 - Références en aval : [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adoption progressive et continuité du plancher des droits*) (contenu du registre de transition et contrôle final) ; [Chapitre Treize §3.4 Contrôles entre adoptants et niveaux de confiance](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
-- À lire avec : [Registre de transition d’adoption](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) et [Charte d’adoption](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- À lire avec : [Registre de transition d’adoption](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) et [Charte d’adoption](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 </details>
 
 <br>

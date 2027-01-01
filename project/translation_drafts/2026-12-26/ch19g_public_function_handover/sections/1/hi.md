@@ -48,4 +48,4 @@
 - किसी निकाय को भंग करना या उसके विरुद्ध परिणाम का आदेश देना उस मंच का विषय है जो मामला सुनता है; आणि
 - आपात पैनल की शक्तियाँ, जिन्हें [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) तय करता है।
 
-**वित्तपोषण चक्र:** इस फ़ाइल में चक्रों में गिनी हर समय-सीमा [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) के एक वर्षीय [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) का उपयोग करती है।
+**वित्तपोषण चक्र:** इस फ़ाइल में चक्रों में गिनी हर समय-सीमा [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) के एक वर्षीय [funding cycle](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) का उपयोग करती है।

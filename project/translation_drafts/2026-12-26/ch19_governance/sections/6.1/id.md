@@ -14,7 +14,7 @@
 - Hilir: Partisipasi tata kelola dan kedudukan dalam
   - [Pasal X-B: Partisipasi Tata Kelola dan Hak Suara](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
   - [Pasal XXVIII: Kedudukan dan Status Partisipasi](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status); pilihan konstitusional mendasar dan mekanisme pemangku kepentingan dalam
-  - [Bab Tiga — Pilihan Konstitusional Mendasar](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) dan terkait
+  - [Bab Tiga — Pilihan Konstitusional Mendasar](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) dan terkait
   - entri [Bab Tiga](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) sebagai jalur teks operatif;
   - **Bab Empat Belas** (*Pelanggaran Antikonstitusional*) untuk **penetapan akhir pelanggaran antikonstitusional (ACMD)** atas temuan **slot Sumbu Pelanggaran 7, 8, atau 9** yang memenuhi syarat dan perlindungan proses hukum terkait klausul **pelanggaran antikonstitusional — prasyarat restitusi** dalam subbagian ini.
 - Baca bersama:

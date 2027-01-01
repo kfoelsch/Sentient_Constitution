@@ -12,5 +12,5 @@ Benimseme geçişi yalnızca son doğrulanmış aşamada şu koşullarda kapanı
 
 - geçici kayıtlar ve geçici onaylar kesinleştirildiğinde veya değiştirildiğinde;
 - ara yetkiler sona erdiğinde;
-- [Benimseme Şartı](definitions/adoption_and_transition.md#defc-i1-adoption-charter) yayımlandığında; ve
-- [Benimseme geçiş kaydı](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) tüm geçmişi korunarak arşivlendiğinde.
+- [Benimseme Şartı](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) yayımlandığında; ve
+- [Benimseme geçiş kaydı](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) tüm geçmişi korunarak arşivlendiğinde.

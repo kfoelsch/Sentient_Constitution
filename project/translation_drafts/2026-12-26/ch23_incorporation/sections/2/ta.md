@@ -16,9 +16,9 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பு நாற்கூறு](core_00.000_preamble.md#constitutional-tetrad): இவ்வத்தியாயம் தாங்கும் கூறுகள்:
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): ஏற்பவர் எந்த உரையால் கட்டுப்படுகிறார் என அனைவரும் அறியலாம்;
-    - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): ஏற்பவர் தான் ஏற்ற துல்லியமான உரைக்குப் பொறுப்பாவார்;
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): ஏற்ற உரை வெளியிடப்படுகிறது, இதனுடன் ஒப்பிடலாம்;
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): ஏற்பவர் எந்த உரையால் கட்டுப்படுகிறார் என அனைவரும் அறியலாம்;
+    - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): ஏற்பவர் தான் ஏற்ற துல்லியமான உரைக்குப் பொறுப்பாவார்;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): ஏற்ற உரை வெளியிடப்படுகிறது, இதனுடன் ஒப்பிடலாம்;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இவ்வத்தியாயம் சேவையாற்றும் இரு நோக்கங்களும்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): உணர்வுள்ள உயிர்கள் தங்களுக்குப் பொருந்தும் பாதுகாப்புகளை அறிகின்றன;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): தெளிவான ஏற்புப் பதிவு காலப்போக்கில் உரையை நிலையாக வைத்திருக்கிறது;

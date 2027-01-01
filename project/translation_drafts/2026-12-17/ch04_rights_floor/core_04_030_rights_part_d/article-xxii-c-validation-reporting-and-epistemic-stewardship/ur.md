@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں (O · M · A · C)</span></strong></summary>
 
-- [ماحولیاتی نقشِ قدم](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/ecology_and_sustainability.md#ecological-footprint-c)
-- [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [سچائی (آئینی پابندی)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [ماحولیاتی نقشِ قدم](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-c)
+- [شفافیت](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [سچائی (آئینی پابندی)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -37,7 +37,7 @@
 
 جہاں **باب دو §19** (*ترغیبات کی ہم آہنگی اور نظام پر قبضہ*) کے تحت انکشاف محدود ہو، وہاں پابندیاں محدود دائرے، محدود مدت، اور جائزے کے تابع رہیں۔
 
-- **ماحولیاتی نقشِ قدم کا ڈیٹا:** یہ ذیلی دفعہ [ماحولیاتی نقشِ قدم](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) کے لیے شفافیت نافذ کرتی ہے، جیسا کہ **باب تین** میں تعریف کی گئی ہے۔
+- **ماحولیاتی نقشِ قدم کا ڈیٹا:** یہ ذیلی دفعہ [ماحولیاتی نقشِ قدم](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) کے لیے شفافیت نافذ کرتی ہے، جیسا کہ **باب تین** میں تعریف کی گئی ہے۔
   - تمام ذی شعور ہستیوں کو شفاف اور فیصلوں میں قابلِ استعمال رپورٹنگ تک رسائی ہونی چاہیے۔
   - **کلاس A**، **کلاس B**، اور **کلاس C** نظام، جیسا کہ [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*نظام کی درجہ بندی کا طریقۂ کار*) اور [ذیلی بنیادی متن 8-A — نظام کی درجہ بندی](subcore_08.010_system_classification.md#subcore-8-a-system-classification) میں متعین ہیں، یہی رسائی فراہم کریں۔
   - رپورٹنگ میں توانائی اور وسائل کا استعمال، اور قدرتی دنیا پر اندازاً اثرات اس حد تک شامل ہوں کہ موازنہ، آڈٹ، اور ماحولیاتی نقشِ قدم کم کرنے کی سرگرمی ممکن ہو۔

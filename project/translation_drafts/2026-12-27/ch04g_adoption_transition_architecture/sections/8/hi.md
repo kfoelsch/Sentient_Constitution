@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">अध्याय तेरह §5.4</span></strong></summary>
 
 - स्रोत: [अनुच्छेद XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*प्रतिबंध दायित्व, वितरण दायित्व और प्रवर्तन तैयारी*).
-- मूल स्रोत: [संचालन आरंभ](definitions/system_certification.md#defc-i18-go-live).
+- मूल स्रोत: [संचालन आरंभ](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
 
 </details>
 

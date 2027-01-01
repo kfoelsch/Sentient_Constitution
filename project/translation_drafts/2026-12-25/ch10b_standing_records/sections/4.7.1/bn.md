@@ -9,5 +9,5 @@
 
 ##### 4.7.1 ফোরাম মামলার নথি
 
-খোলা বিরোধে ফোরামের নিজস্ব ফাইল হলো [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record), যা [পঞ্চদশ অধ্যায় §5 ফোরাম মামলা: গ্রহণ, আসন, নথি ও চ্যালেঞ্জ](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)-এ সংজ্ঞায়িত। এটি **অবস্থান নথি নয়**।
+খোলা বিরোধে ফোরামের নিজস্ব ফাইল হলো [**forum case record**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record), যা [পঞ্চদশ অধ্যায় §5 ফোরাম মামলা: গ্রহণ, আসন, নথি ও চ্যালেঞ্জ](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)-এ সংজ্ঞায়িত। এটি **অবস্থান নথি নয়**।
 

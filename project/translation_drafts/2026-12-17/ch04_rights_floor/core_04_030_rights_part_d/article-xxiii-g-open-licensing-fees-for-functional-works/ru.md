@@ -18,9 +18,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Определения · Оценка · Соблюдение</span></strong></summary>
 
-- [Вознаграждение инноваций и противодействие огораживанию](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [Единицы эквивалентной жизни](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
-- [Справедливая компенсация](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
+- [Вознаграждение инноваций и противодействие огораживанию](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [Единицы эквивалентной жизни](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
+- [Справедливая компенсация](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-c)
 
 </details>
 
@@ -28,12 +28,12 @@
 
 *В фазе открытого лицензирования плату рассчитывают как справедливую оплату времени, сэкономленного благодаря изобретению, или принесенного им блага. Изобретения, повышающие производительность, приносят больше. Плата может составлять не более половины подтвержденной выгоды, а при расширении использования ее доля снижается, но не ниже 1%, если только изобретатель не выберет меньшую плату или отказ от нее. Она не зависит от готовности рынка платить. Принимающая сторона может установить предел ниже половины. Минимум в 1% действует при взимании платы с учетом выбора изобретателя.*
 
-В фазе открытого лицензирования по статье XXIII-F плата должна быть пропорциональна подтвержденной конституционной пользе изобретения, измеренной в [Единицы эквивалентной жизни](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) по оси вклада согласно [Единая пропорциональная шкала LEQU — оси вклада и нарушения](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
+В фазе открытого лицензирования по статье XXIII-F плата должна быть пропорциональна подтвержденной конституционной пользе изобретения, измеренной в [Единицы эквивалентной жизни](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) по оси вклада согласно [Единая пропорциональная шкала LEQU — оси вклада и нарушения](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
 
 - **Справедливая оплата времени. Подтвержденную пользу переводят в плату, оценивая ее как время чувствующих существ по справедливой ставке.**
   - Для прироста производительности учитывают сэкономленное рабочее время или добавленное продуктивное время пользователей.
   - Для иной пользы учитывают эквивалентное время жизни по мере LEQU.
-  - Это время оценивается по ставке, отвечающей [Справедливая компенсация](definitions/labor_and_economic_floor.md#defc13-fair-compensation).
+  - Это время оценивается по ставке, отвечающей [Справедливая компенсация](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation).
 
   Чем больше подтвержденный рост производительности или благополучия, тем выше вознаграждение.
 

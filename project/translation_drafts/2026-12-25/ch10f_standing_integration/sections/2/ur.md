@@ -26,8 +26,8 @@
 
 - تمہید:
   - [آئینی چوکڑی](core_00.000_preamble.md#constitutional-tetrad): وہ اجزا جن کی یہ فائل ذمہ دار ہے:
-    - [جوابدہی](definitions/apex_accountability_leg.md#accountability): پیمائش کے نتائج منصفانہ، مرتب اور اس سے قابل سراغ ہوتے ہیں;
-    - [بر وقت ہونا](definitions/apex_timeliness_leg.md#timeliness): نتائج مقررہ ترتیب سے بلا اختتام تاخیر کے بغیر آتے ہیں;
+    - [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability): پیمائش کے نتائج منصفانہ، مرتب اور اس سے قابل سراغ ہوتے ہیں;
+    - [بر وقت ہونا](definitions/subcore_03.apex_timeliness_leg.md#timeliness): نتائج مقررہ ترتیب سے بلا اختتام تاخیر کے بغیر آتے ہیں;
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): مدد اور نقصان الگ رہتے ہیں تاکہ کوئی کریڈٹ کے پیچھے نقصان نہ چھپائے;
     - [تسلسل](core_00.000_preamble.md#continuity): قابل پیش گوئی ترتیب وقت کے ساتھ حیثیت کو بے قاعدہ بدلنے سے روکتی ہے;

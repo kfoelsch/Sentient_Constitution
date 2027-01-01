@@ -78,10 +78,10 @@ flowchart TB
 
 प्रत्येक वस्तुनिष्ठरीत्या बंधनकारक कृतीत कार्यात्मकदृष्ट्या वेगळी चार आसने असतात. अध्याय पाच त्यांचे प्रमाणित अर्थ सांगतो; हा विभाग प्रक्रियांमध्ये लागू होणारे आसन-वाटप आणि विसंगतीचे नियम सांगतो:
 
-1. **[प्रारंभ-आसन](definitions/governance_architecture.md#defa-s32-initiating-seat)** — कृतीची विनंती, प्रस्ताव, संचालन, दावा किंवा अन्य प्रकारे सुरुवात करते.
-2. **[पडताळणी-किंवा-प्राधिकरण आसन](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — नियंत्रक मानकानुसार पुरावा व अधिकार तपासते आणि कृती पडताळते, प्राधिकृत करते, नाकारते किंवा अटी घालते.
-3. **[नोंद-आसन](definitions/governance_architecture.md#defa-s37-record-seat)** — पडताळणी-किंवा-प्राधिकरण आसनाने ठरविलेल्या बाबींचा [कृती-अभिलेख](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) दाखल, आवृत्तीकृत, धारण, जतन व प्रकाशित करते.
-4. **[आक्षेप-आसन](definitions/governance_architecture.md#defa-s31-contest-seat)** — आक्षेप स्वीकारते व पुनरावलोकन करते, अधिकृत असल्यास दुरुस्ती किंवा मर्यादांचे आदेश देते आणि आपल्या अधिकाराबाहेरील मुद्दे पुढे पाठवते.
+1. **[प्रारंभ-आसन](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — कृतीची विनंती, प्रस्ताव, संचालन, दावा किंवा अन्य प्रकारे सुरुवात करते.
+2. **[पडताळणी-किंवा-प्राधिकरण आसन](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — नियंत्रक मानकानुसार पुरावा व अधिकार तपासते आणि कृती पडताळते, प्राधिकृत करते, नाकारते किंवा अटी घालते.
+3. **[नोंद-आसन](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — पडताळणी-किंवा-प्राधिकरण आसनाने ठरविलेल्या बाबींचा [कृती-अभिलेख](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) दाखल, आवृत्तीकृत, धारण, जतन व प्रकाशित करते.
+4. **[आक्षेप-आसन](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — आक्षेप स्वीकारते व पुनरावलोकन करते, अधिकृत असल्यास दुरुस्ती किंवा मर्यादांचे आदेश देते आणि आपल्या अधिकाराबाहेरील मुद्दे पुढे पाठवते.
 
 ही आसने मानवी आणि AI संरक्षकांना समानपणे लागू आहेत. प्रणालीने कृती केली, तिला मान्यता दिली आणि नंतर स्वतःच्या नोंदीला पुरावा म्हणून वापरले, तर ती एकाच वेळी प्रारंभ, पडताळणी आणि नोंद या आसनांवर बसली आहे. प्रक्रिया स्वयंचलित केल्याने तपास स्वतंत्र होत नाही.
 

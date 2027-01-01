@@ -19,9 +19,9 @@
   - voto ponderado pelo interesse;
   - participação em escolha vinculante de partes interessadas;
   - autoridade de representação de partes interessadas; e
-  - vias comparáveis de participação no sistema, instituição ou domínio decisório afetado sob [Peso da parte interessada](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) e [Escolha vinculante das partes interessadas](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice).
+  - vias comparáveis de participação no sistema, instituição ou domínio decisório afetado sob [Peso da parte interessada](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) e [Escolha vinculante das partes interessadas](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice).
 - **Não restringe por si só:**
-  - a condição de [Parte interessada](definitions/collective_choice_and_association.md#defp-s61-stakeholder) ou reconhecimento de que o senciente é materialmente afetado;
+  - a condição de [Parte interessada](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) ou reconhecimento de que o senciente é materialmente afetado;
   - a via de **votação de governança**, **Escolha Constitucional Fundacional** ou escolha coletiva vinculante comparável por mecanismo de legitimidade sob [Capítulo Dezenove §6.1 Titularidade e elegibilidade](core_18.000_governance.md#61-entitlement-and-eligibility);
   - mínimos do Piso de Direitos, acesso crítico à sobrevivência ou vias constitucionalmente exigidas de auditoria, contestação e reparação.
 

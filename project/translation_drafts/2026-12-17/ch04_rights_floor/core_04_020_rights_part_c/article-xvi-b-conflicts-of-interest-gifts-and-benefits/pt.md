@@ -23,11 +23,11 @@ Conflito aparente: membro ou painelista divulga e se afasta se observador justo 
 
 Benefícios que compram influência: membros, painelistas, autoridades e pessoal não aceitam presentes, hospitalidade, viagens, empréstimos não comerciais ou benefícios que pareçam razoavelmente destinados a influenciá-los.
 
-- De parte interessada com assunto pendente ou previsível, nada de valor salvo refrescos ou materiais oferecidos a todos em termos iguais. [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- De parte interessada com assunto pendente ou previsível, nada de valor salvo refrescos ou materiais oferecidos a todos em termos iguais. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - De outros, o total de uma fonte em doze meses não supera o limite publicado. Até a publicação vale a mediana do salário diário local.
 - Benefício vedado é recusado, devolvido ou entregue ao público e registrado. Todo benefício aceito acima do valor nominal entra no registro público de presentes. [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity)
 
-- Discutir papel futuro, emprego, contrato ou benefício com parte cujo assunto está aberto é conflito. Deve-se divulgar e afastar até liberação independente. [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- Discutir papel futuro, emprego, contrato ou benefício com parte cujo assunto está aberto é conflito. Deve-se divulgar e afastar até liberação independente. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - Órgãos publicam regras pós-serviço proporcionais ao interesse material. Papel ou benefício ligado a assunto tratado é vedado até o prazo ou liberação independente publicada.
 - O padrão é cinco anos desde a última participação. Pode ser maior, menor só com baixo interesse e razões publicadas. Após Papel Primário público, nenhum Papel Primário privado pago ou não em instituição C ou superior por cinco anos da saída, mesmo sem tratar de assunto dela. Vale o prazo maior e o segundo não pode ser encurtado. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 

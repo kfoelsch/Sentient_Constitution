@@ -50,8 +50,8 @@
 - **執行と保護：**
   - 民事執行；
   - 保護措置；
-  - [証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)；
+  - [証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)；
 - **救済、ロックなど：**
-  - 救済の追求、提供、執行（[救済制度](definitions/accountability_and_redress.md#remedy-system)）；
-  - [地位の固定](definitions/standing.md#defa311-standing-lock)の付加または執行；または
+  - 救済の追求、提供、執行（[救済制度](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system)）；
+  - [地位の固定](definitions/subcore_03.accountability_standing.md#defa311-standing-lock)の付加または執行；または
   - 同等の説明責任措置。

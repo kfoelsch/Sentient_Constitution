@@ -57,8 +57,8 @@ Uma vez aplicada:
 
 Uma ACMD final exige:
 
-- revisão sob [escrutínio máximo](definitions/materiality_and_scrutiny.md#highest-scrutiny);
-- [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- revisão sob [escrutínio máximo](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny);
+- [Preservação de provas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - controles de remediação publicados;
 - sanções ou reparo proporcionais onde se confirmem; e
 - as consequências de situação correspondentes do Capítulo Dez.

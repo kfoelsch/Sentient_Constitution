@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">కార్పస్‌లో స్థానం (అమలుకు సంబంధించినది కాదు): ఫైల్ నిర్మాణం, పఠన నియమాలు</span></strong></summary>
 
-> ఈ ఫైల్ **సెంటియెంట్ రాజ్యాంగంలో భాగం**. ఇది [Subcore](definitions/corpus_and_authority.md#subcore) ఫైల్. [ఏడవ అధ్యాయం స్వతంత్ర సంస్థలు](core_07.000_independent_bodies.md#chapter-seven-independent-bodies)తో అనుబంధంగా ఉంది. ఆ అధ్యాయంతో సమాన బలం ఉంటుంది. కోర్, మిగిలిన సబ్‌కోర్‌తో కలిపి ఒకే పాఠ్యంగా చదివినప్పుడే బంధిస్తుంది. ఇది **Subcore 7-F**. 2026-12-05న చేర్చారు.
+> ఈ ఫైల్ **సెంటియెంట్ రాజ్యాంగంలో భాగం**. ఇది [Subcore](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) ఫైల్. [ఏడవ అధ్యాయం స్వతంత్ర సంస్థలు](core_07.000_independent_bodies.md#chapter-seven-independent-bodies)తో అనుబంధంగా ఉంది. ఆ అధ్యాయంతో సమాన బలం ఉంటుంది. కోర్, మిగిలిన సబ్‌కోర్‌తో కలిపి ఒకే పాఠ్యంగా చదివినప్పుడే బంధిస్తుంది. ఇది **Subcore 7-F**. 2026-12-05న చేర్చారు.
 >
 > **పైస్థాయి:** [ఏడవ అధ్యాయం §7.3 కార్యాలయాలు](core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3) (*ప్రజా భద్రత కార్యాలయం*); [రెండవ అధ్యాయం §4.1 ప్రమాదాన్ని పరిశీలించడం](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
 > **దీనితో చదవాలి:** [Subcore 7-E ప్రజా ప్రమాద కార్యాలయం](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), [Subcore 7-D ప్రజా సమాచార కార్యాలయం](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), [Subcore 11-A — §4.5 ఆచరణ లైసెన్సులు, అనుమతులు](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).

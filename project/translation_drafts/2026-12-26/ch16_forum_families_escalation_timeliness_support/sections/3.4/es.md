@@ -22,7 +22,7 @@
 
 **Quién puede ser parte.** Cualquiera puede ser parte de un caso ecológico, no solo los sistemas. Un Foro de Entorno también debe participar en la revisión de todo sistema cuya alineación afecte materialmente al entorno, como exige [§3.5 Foros de Integridad](#35-integrity-forums).
 
-**Presentación representativa.** Un representante publicado — comunidad afectada, titular de continuidad indígena o guardián designado — puede abrir un caso cuyo enjuego primario sea [Legitimación de sistemas naturales](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) o la integridad ecológica, en interés propio del sistema que sostiene la vida. Esto no hace del sistema un sentiente. El texto de implementación indicado para esta subsección cubre nombramiento, recusación y publicación de representantes.
+**Presentación representativa.** Un representante publicado — comunidad afectada, titular de continuidad indígena o guardián designado — puede abrir un caso cuyo enjuego primario sea [Legitimación de sistemas naturales](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i8-natural-systems-standing) o la integridad ecológica, en interés propio del sistema que sostiene la vida. Esto no hace del sistema un sentiente. El texto de implementación indicado para esta subsección cubre nombramiento, recusación y publicación de representantes.
 
 **Asuntos ilustrativos.** Esta familia incluye controversias sobre:
 - líneas de base y violaciones de integridad ecológica o de precondiciones ambientales;

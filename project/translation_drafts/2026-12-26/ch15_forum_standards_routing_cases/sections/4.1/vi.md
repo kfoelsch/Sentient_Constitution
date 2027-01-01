@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 Trong hệ thống, thể chế hay lĩnh vực quyết định đã được cho phép, tranh chấp thông thường qua hai bước:
 
-- Trước hết dùng đường [Sự tham gia của các bên liên quan vào hệ thống](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) đã công bố để phản đối và bảo đảm thủ tục công bằng.
+- Trước hết dùng đường [Sự tham gia của các bên liên quan vào hệ thống](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) đã công bố để phản đối và bảo đảm thủ tục công bằng.
 - Chương này chuyển vụ việc đến diễn đàn phù hợp lợi ích chính theo **mục 4** khi đường đó:
   - để kết quả vẫn bị phản đối;
   - không tồn tại;

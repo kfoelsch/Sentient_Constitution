@@ -7,4 +7,4 @@
 
 #### 7.5 Gayriresmî ve Topluluk Çalışması
 
-Gayriresmî, ücretsiz, karşılıklı yardım, bakım, onarım, öğretim, kooperatif ve topluluk gözetimi işleri, ilgili doğrulama için yayımlanmış yetkiye sahip [bağımsız](definitions/governance_architecture.md#independence) bir dayanak kurumunu kullanabilir. Doğrulama gerçekten bağımsız ve hesap verebilir bir yoldan yürütülüyorsa Anayasa, ölçek ve kaynakların makul olarak destekleyebileceğinden fazla ofis, personel veya resmi usul gerektirmez.
+Gayriresmî, ücretsiz, karşılıklı yardım, bakım, onarım, öğretim, kooperatif ve topluluk gözetimi işleri, ilgili doğrulama için yayımlanmış yetkiye sahip [bağımsız](definitions/subcore_03.accountability_governance_architecture.md#independence) bir dayanak kurumunu kullanabilir. Doğrulama gerçekten bağımsız ve hesap verebilir bir yoldan yürütülüyorsa Anayasa, ölçek ve kaynakların makul olarak destekleyebileceğinden fazla ofis, personel veya resmi usul gerektirmez.

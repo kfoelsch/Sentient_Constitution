@@ -15,13 +15,13 @@ Tam kurallar [Alt Çekirdek 13-A — §3 Benimseyenler Arası Kapı Denetimleri]
 **Soru ve güven düzeyleri:**
 
 - **Aynı dar soru:** bir benimseyendeki denetçi diğerinin kayıt sorumlusuna Benimseme Şartı veya Geçiş Kaydındaki büro bağlantısıyla kendi bünyesinde sorabileceği aynı dar denetimi sorar.
-- **Dört güven düzeyi, varsayılan açık:** her benimseyen diğerine verdiği [Güven Düzeyi](definitions/inter_adopter_relations.md#defc-s114-level-of-trust) düzeyini belirler (açık, bildirim, sorgu veya ortak). Varsayılan açıktır. İki taraf anlaşmadıkça güven tek yönlüdür.
+- **Dört güven düzeyi, varsayılan açık:** her benimseyen diğerine verdiği [Güven Düzeyi](definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s114-level-of-trust) düzeyini belirler (açık, bildirim, sorgu veya ortak). Varsayılan açıktır. İki taraf anlaşmadıkça güven tek yönlüdür.
 - <a id="34-lock-floor"></a>**Kilit tabanı:** güven düzeyi ne olursa olsun her benimseyen, yayımlanmış Benimseme Şartı veya Geçiş Kaydı bulunan herhangi bir benimseyenin denetçisine yalnızca kilidin o yola uygulanıp uygulanmadığını söyler. Doğrulanmış kilit böylece dayanak kayıt olmadan varlığı izler.
 - **Hiçbir düzeyin yapmadığı:** izin verilen yanıtı genişletmez, özel veriyi açık etmez, özneden kayıt göstermesini istemeye izin vermez ve kendi kaydını doğrudan açıklama hakkını bitirmez.
 
 **Güven düzeyi nasıl belirlenir:**
 
-- **Kim ve nasıl karar verir:** benimseyenin Kurumsal Forumu kayıt sorumlusu koltuğundan ayrı olarak yayımlanmış teknik görüşe dayanır. Görüşten ayrılma [Artırılmış İnceleme](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) gerektirir, karar Benimseme Şartında yayımlanır.
+- **Kim ve nasıl karar verir:** benimseyenin Kurumsal Forumu kayıt sorumlusu koltuğundan ayrı olarak yayımlanmış teknik görüşe dayanır. Görüşten ayrılma [Artırılmış İnceleme](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) gerektirir, karar Benimseme Şartında yayımlanır.
 - **Bildirimle düşürme:** düzey yayımlanmış gerekçelerle ve diğer benimseyene bildirimle, acilse hemen, değilse on dört takvim günlük **düşürme bildirim süresi** sonrasında düşürülür. Düşürme mevcut kilidi bitirmez.
 - **Kendi kararı ve denetimleri:** diğer benimseyen düzeye itiraz edemez, ancak karar verenin yetkisindeki bir varlık onun kendi forumlarında itiraz edebilir.
 

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 상위: [제 X-B조](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)(*거버넌스 참여와 투표권*).
-- 함께 읽기: [감각성 비배제](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- 함께 읽기: [감각성 비배제](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 </details>
 
@@ -23,7 +23,7 @@
 
 - **나이 제한 금지:** **달력 나이나 생애 단계만으로** 자격을 박탈해서는 안 된다.
 - **거주는 연령 규칙이 아님:** [§6 유권자 참여](#6-joining-the-electorate)의 거주 기간은 모든 감각 주체에 동일하다.
-- **역량 요건:** 역량, 능력 또는 역할 적합성 요건은 [**실질적 공정성**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**비례성**](definitions/harm_and_proportionality.md#defa-i7-proportionality), [**필요성**](definitions/harm_and_proportionality.md#defa-i6-necessity)을 포함한 **제3장과 하위 코어**를 충족해야 하며 **위장된 연령 차별**이어서는 안 된다.
+- **역량 요건:** 역량, 능력 또는 역할 적합성 요건은 [**실질적 공정성**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**비례성**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality), [**필요성**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)을 포함한 **제3장과 하위 코어**를 충족해야 하며 **위장된 연령 차별**이어서는 안 된다.
 - **중단과 회복:** 이 참여의 중단과 회복은 같은 헌법적 및 편입 기준 아래 **적용 지위 잠금의 부착과 해제를 따른다**.
 
 <a id="6-joining-the-electorate"></a>

@@ -10,5 +10,5 @@
 
 เมื่อระบบหรือทรัพย์สินเดิมที่ไม่เป็นไปตามข้อกำหนดอย่างมีสาระไม่อาจทำให้เป็นไปตามข้อกำหนดได้ หรือผู้ดูแลปฏิเสธร่วมมือ
 
-- **การแก้ไข:** ผู้รับรองส่งต่อไปยัง [การแก้ไขสินทรัพย์](definitions/reopening_and_review.md#defc-i4-asset-remediation) ตาม [มาตรา XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*ทรัพย์สินและระบบที่ไม่เป็นไปตามข้อกำหนด สิ่งจูงใจการโอนโดยสมัครใจ*); และ
+- **การแก้ไข:** ผู้รับรองส่งต่อไปยัง [การแก้ไขสินทรัพย์](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) ตาม [มาตรา XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*ทรัพย์สินและระบบที่ไม่เป็นไปตามข้อกำหนด สิ่งจูงใจการโอนโดยสมัครใจ*); และ
 - **การใช้ผิด:** การใช้ผิดขัดรัฐธรรมนูญอย่างถาวรยังอยู่ภายใต้ [มาตรา XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*การใช้ทรัพย์สินและทรัพยากรที่ขัดรัฐธรรมนูญ*)

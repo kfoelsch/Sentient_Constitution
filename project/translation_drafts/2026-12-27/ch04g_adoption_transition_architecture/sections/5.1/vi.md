@@ -8,7 +8,7 @@
 <a id="51-role-to-qualification-crosswalk"></a>
 #### 5.1 Đối chiếu Vai trò với Năng lực
 
-Bên tiếp nhận đối chiếu giấy phép, chứng nhận nghề, văn bằng tư pháp hoặc hành chính và kinh nghiệm thực tế có tài liệu với các vai trò hiến định và lộ trình có cổng cần [Xác nhận Năng lực](definitions/standing.md#defa33-competency-clearance). Bắt đầu với vai trò tạo điều kiện:
+Bên tiếp nhận đối chiếu giấy phép, chứng nhận nghề, văn bằng tư pháp hoặc hành chính và kinh nghiệm thực tế có tài liệu với các vai trò hiến định và lộ trình có cổng cần [Xác nhận Năng lực](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance). Bắt đầu với vai trò tạo điều kiện:
 
 - thành viên hội đồng diễn đàn và nhân viên văn phòng Chương Bảy;
 - người đánh giá chứng nhận và kiểm toán viên; và

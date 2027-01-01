@@ -29,7 +29,7 @@
   - পুনরাবৃত্তি;
   - অবহেলা;
   - কর্তব্য;
-  - [প্রতিরোধের কর্তব্য](definitions/capture_and_resistance.md#defa-i2-duty-to-resist); অথবা
+  - [প্রতিরোধের কর্তব্য](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist); অথবা
   - এড়িয়ে যাওয়া।
 - **What character may do:**
   - এটি পরিসর, যাচাইয়ের গভীরতা, সুরক্ষা ও পর্যালোচনাকে প্রভাবিত করতে পারে, তবে কেবল এই প্রকৃতি পৃথকভাবে যাচাই করা হলে।

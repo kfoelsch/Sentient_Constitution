@@ -13,12 +13,12 @@
 **Accès :** restreint par défaut ([sous-noyau 4-A §4 Niveaux d’accès](subcore_04.010_data_types.md#4-access-posture-bands) ; [sous-noyau 4-A §7 Classifications des données](subcore_04.010_data_types.md#7-data-classifications)).
 
 **Fondements de confidentialité :**
-- [Vie privée (informationnelle)](definitions/privacy_and_information.md#defc22-privacy-informational) — informations personnelles et d’image
-- [Protection des données d’identité](definitions/privacy_and_information.md#defc21-identity-data-protection) — déductions liées à l’identité
-- [Interface de l’image et de la représentation documentaire](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) et [article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Maîtrise de son image et de sa réputation*) — image et voix
+- [Vie privée (informationnelle)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — informations personnelles et d’image
+- [Protection des données d’identité](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — déductions liées à l’identité
+- [Interface de l’image et de la représentation documentaire](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) et [article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Maîtrise de son image et de sa réputation*) — image et voix
 - [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Maîtrise de son corps*) — dossiers de santé, biométriques et liés au substrat
 - [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Droits sur les données expérientielles et dérivées*) — données propres issues des interactions
-- [Limite de surveillance](definitions/privacy_and_information.md#defc24-surveillance-boundary) — journalisation, suivi et traçage des activités des êtres sensibles
+- [Limite de surveillance](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — journalisation, suivi et traçage des activités des êtres sensibles
 
 **Définition :** informations sur un être sensible identifié ou raisonnablement identifiable, y compris décédé, et informations raisonnablement rattachables à cet être seules ou avec d’autres informations raisonnablement disponibles. Elles comprennent les informations personnelles, relationnelles, comportementales, sanitaires, financières, d’identité, d’attribution et de participation, ainsi que les déductions sur un être sensible. Un pseudonyme, le retrait du nom, une publication antérieure ou un changement de détenteur ne mettent pas fin au traitement de type I tant que la réidentification reste raisonnablement possible. Les éléments d’identité et de vérification, comme les justificatifs, clés, signatures et identifiants, sont **aussi de type K** lorsqu’ils servent à identifier ou authentifier ([§6 Type K](#6-type-k-key--identity-and-verification-data)). Ils comprennent
 

@@ -20,7 +20,7 @@
 
 **环境压力：** 许多单独看来很小的来源共同作用，可能损耗感知者依赖的生命系统。温室气体是该综合负荷的一部分（[第I-D条](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity)（*生存性风险与生态恢复能力*））。对于环境压力和其他由多种来源累积的危险，适用以下规则：
 
-- **计算范围：** 系统计算其[环境压力份额](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share)，或其他此类危险中的相应份额，依照[子核心2-A §3.3 环境压力](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)进行。该数值与系统其他每年处于风险中的LEQU相加，总量决定其在上述区间中的位置。
+- **计算范围：** 系统计算其[环境压力份额](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share)，或其他此类危险中的相应份额，依照[子核心2-A §3.3 环境压力](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)进行。该数值与系统其他每年处于风险中的LEQU相加，总量决定其在上述区间中的位置。
 - **小型与大型来源：** 总量低于L类区间的系统，如果其他检验未将其列为更高等级，可以保持P类。总量达到更高区间的系统至少属于相应等级，最高至A类。
 - **生存性风险路径的适用：** 增加环境压力本身不构成[§5 系统等级检验](#5-the-system-class-tests)中生存性风险路径下的重大贡献。只有系统自身的量足以单独造成该结果或越过临界点时，这些路径才适用。
 

@@ -15,9 +15,9 @@
 - Căn cứ trước: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Chương 16 §5.1 — Biện pháp khẩn cấp và nghĩa vụ chứng minh việc tiếp tục](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [tư thế tạm thời mặc định](core_02.020_interaction_interpretation.md#default-interim-posture).
 - Hạ nguồn: quy trình xử lý sự cố, ngăn chặn, phát hành, tiếp tục và rà soát sau sự kiện trong văn bản triển khai được chỉ định.
 - Đọc cùng:
-  - [Tính Kịp thời](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [Bảo toàn Chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [Thẩm quyền Liên tục Tạm thời](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [Tính Kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [Bảo toàn Chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [Thẩm quyền Liên tục Tạm thời](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — Duy trì quản trị khi các cơ quan quản trị bị xâm hại](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*xâm hại trên diện rộng và người trông nom cuối cùng*);
   - [S6-A §6 — Danh mục Ghế — mẫu vai trò quy trình và ranh giới vận hành](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

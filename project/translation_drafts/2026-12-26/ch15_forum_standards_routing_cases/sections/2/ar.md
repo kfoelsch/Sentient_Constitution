@@ -16,10 +16,10 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): تجتمع الأركان الأربعة في المنتدى:
-    - [المشاركة](definitions/apex_participation_leg.md#participation): يجب سماع الكائن الواعي المتأثر;
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): يجب أن يسأل أحد عن القرار;
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): تتحقق هيئة مستقلة مما جرى;
-    - [حسن التوقيت](definitions/apex_timeliness_leg.md#timeliness): الانتصاف المتأخر جداً ليس انتصافاً;
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يجب سماع الكائن الواعي المتأثر;
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يجب أن يسأل أحد عن القرار;
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): تتحقق هيئة مستقلة مما جرى;
+    - [حسن التوقيت](definitions/subcore_03.apex_timeliness_leg.md#timeliness): الانتصاف المتأخر جداً ليس انتصافاً;
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): [الاستمرارية](core_00.000_preamble.md#continuity), لأن النزاعات المفتوحة تستنزف النظم المشتركة التي تعتمد عليها الكائنات الواعية;
 - مبادئ الفصل الثاني:
   - [§3.1 الإنصاف](core_02.000_values_principles.md#31-fairness): قبل كل شيء يجب أن يكون المنتدى عادلاً وإلا لم يستقم شيء من ذلك;

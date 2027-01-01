@@ -25,9 +25,9 @@
 
 - دیباچه:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): جنبه‌هایی که این فایل در بر دارد:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): شکست گزینش، دستکاری و تسخیر قابل اعتراض‌اند؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): قرعه و قواعدش حسابرسی‌پذیرند؛
-    - [Participation](definitions/apex_participation_leg.md#participation): هر موجود واجد شرایط می‌تواند انتخاب شود و برای خدمت حمایت می‌گیرد؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): شکست گزینش، دستکاری و تسخیر قابل اعتراض‌اند؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): قرعه و قواعدش حسابرسی‌پذیرند؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): هر موجود واجد شرایط می‌تواند انتخاب شود و برای خدمت حمایت می‌گیرد؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این فایل به آنها خدمت می‌کند:
     - [Flourishing](core_00.000_preamble.md#flourishing): نهادهای برگزیده به قرعه به جامعه خدمت می‌کنند نه حامیان صاحب نفوذ؛
     - [Continuity](core_00.000_preamble.md#continuity): قواعد گردش و جایگزینی مانع تثبیت نهادها می‌شوند؛

@@ -9,7 +9,7 @@
 <details>
 コーパス内の位置づけ（非規範的）：ファイル構造と読解規則
 
-> 本ファイルは**センティエント憲法の一部**であり、残りの本体と一つの文章として読んだ場合にのみ**合わせて拘束力を持つ**。**副編9-B — 機関整合性認証**は、機関が運用するシステムとは区別して、[Institution](definitions/systems_institutions_charters.md#defc-s95-institution)を分類、評価、審査、決定、記録、更新し、再審査する方法を示す（本ファイル**§1–§6**、[Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) **§3–§4**、[Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) **§3–§6**）。副編9-Bは[Subcore 8-B System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)の機関向けの対応編であり、**節番号は同じ**である。副編9-B、9-D、9-Fの§Nは副編8-B、8-D、8-Fの§Nに対応する。下表を参照。[CS-8.320](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations)（*システム整合性認証の適用例*）にはシステムの適用例と、[§12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs)に三つの機関の例がある。本ファイルはそれらを繰り返さない。
+> 本ファイルは**センティエント憲法の一部**であり、残りの本体と一つの文章として読んだ場合にのみ**合わせて拘束力を持つ**。**副編9-B — 機関整合性認証**は、機関が運用するシステムとは区別して、[Institution](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution)を分類、評価、審査、決定、記録、更新し、再審査する方法を示す（本ファイル**§1–§6**、[Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) **§3–§4**、[Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) **§3–§6**）。副編9-Bは[Subcore 8-B System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)の機関向けの対応編であり、**節番号は同じ**である。副編9-B、9-D、9-Fの§Nは副編8-B、8-D、8-Fの§Nに対応する。下表を参照。[CS-8.320](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations)（*システム整合性認証の適用例*）にはシステムの適用例と、[§12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs)に三つの機関の例がある。本ファイルはそれらを繰り返さない。
 >
 > | ファイル（機関） | § | 対応（システム） | 機関の節が扱う事項 |
 > |---|---|---|---|
@@ -54,8 +54,8 @@
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (10.020);
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - 併読:
-  - [Institutional Alignment Certification](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) and
-  - [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*第三章の意味*);
+  - [Institutional Alignment Certification](definitions/subcore_03.continuity_institutional_certification.md#defc-i21-institutional-alignment-certification) and
+  - [Institutional Certification Record](definitions/subcore_03.continuity_institutional_certification.md#defc-i22-institutional-certification-record) (*第三章の意味*);
   - **CI-6.205 §6** (*システム・機関憲章の内容、審査、設立様式*);
   - **CF-15.425** (*完全性の保護、取り込み防止措置、自己審判防止の支援*).
 - 適用例（規則を追加しない）: [CS-8.320 §12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*三つの架空の機関への適用例*).

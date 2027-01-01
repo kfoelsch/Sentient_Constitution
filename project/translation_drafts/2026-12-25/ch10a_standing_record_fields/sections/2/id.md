@@ -25,9 +25,9 @@ Catatan Kedudukan berpindah di antara pengadopsi, forum, dan Sistem, dan dampakn
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): setiap catatan menyebut pihak yang memverifikasi dan memegangnya, dan tidak seorang pun memegang catatannya sendiri;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): setiap catatan mencantumkan bahan untuk peninjauan dan cara menggugatnya;
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): pekerjaan tanpa upah dan informal dapat diakui tanpa kelompok, Piagam Sistem atau Institusi, maupun lembaga formal;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): setiap catatan menyebut pihak yang memverifikasi dan memegangnya, dan tidak seorang pun memegang catatannya sendiri;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): setiap catatan mencantumkan bahan untuk peninjauan dan cara menggugatnya;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): pekerjaan tanpa upah dan informal dapat diakui tanpa kelompok, Piagam Sistem atau Institusi, maupun lembaga formal;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Perkembangan](core_00.000_preamble.md#flourishing): perawatan, pengajaran, perbaikan, dan bantuan timbal balik diakui dengan standar setara;
     - [Kesinambungan](core_00.000_preamble.md#continuity): bantuan dan kerugian ekologis serta infrastruktur disebut dalam jenis peristiwa;

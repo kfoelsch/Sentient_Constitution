@@ -25,8 +25,8 @@ Les protections se perdent autant par le choix du décideur que par le texte. Si
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers portés par ce fichier :
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : l’affaiblissement est décidé hors de l’organisme qui propose le changement ou y perdrait ;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : chaque décision est publiée avec ses motifs et peut être révisée ;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : l’affaiblissement est décidé hors de l’organisme qui propose le changement ou y perdrait ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : chaque décision est publiée avec ses motifs et peut être révisée ;
   - [Deux fins constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux fins :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les protections dont dépendent les êtres sensibles ne sont pas sacrifiées au détriment de la classe plus faible ;
     - [Continuité](core_00.000_preamble.md#continuity) : le plancher tient lors des changements de pouvoir ;

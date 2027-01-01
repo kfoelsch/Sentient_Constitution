@@ -34,28 +34,28 @@
 - การจัดส่งตามหัวข้อ (ต้องอ่านร่วม) [บทที่สิบสอง §4.5 ข้อจำกัดพิเศษ](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*การจัดส่งข้อจำกัดช่องทางตามคำถาม 3 สำหรับกลุ่มข้อเท็จจริงเดียวกัน — ข้อจำกัดทั่วไป บริการเวทีเฉพาะเมื่อเข้าเงื่อนไขความสุจริตเวที*); [ซับคอร์ 10-F §4.4 ลำดับการประมวลผล](subcore_10.060_standing_integration.md#44-processing-order) (S10-F §4.4) (*ประตูการทบทวนการประพฤติมิชอบต่อต้านรัฐธรรมนูญ*)
 - อ่านประกอบ:
   - **ความรับผิดและโต้แย้ง:**
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability),
-    - [ความสามารถโต้แย้ง](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [การขัดขวาง](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [ความสามารถโต้แย้ง](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [การขัดขวาง](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **การครอบงำและตรวจสอบ:**
-    - [การครอบงำช่องทางระงับข้อพิพาท](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [ความสามารถตรวจสอบ](definitions/transparency_and_audit.md#defo11-auditability),
+    - [การครอบงำช่องทางระงับข้อพิพาท](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [ความสามารถตรวจสอบ](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **หลักฐานและความทันเวลา:**
-    - [การรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation) และ
-    - [การแก้ไขทันเวลา](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - [การรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) และ
+    - [การแก้ไขทันเวลา](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">คำจำกัดความ (O · M · A · C)</span></strong></summary>
 
-- [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [การขัดขวาง](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [ความสามารถโต้แย้ง](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [การครอบงำช่องทางระงับข้อพิพาท](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [ความสามารถตรวจสอบ](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [การรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [การแก้ไขทันเวลา](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [การขัดขวาง](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [ความสามารถโต้แย้ง](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [การครอบงำช่องทางระงับข้อพิพาท](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [ความสามารถตรวจสอบ](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [การรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [การแก้ไขทันเวลา](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *กล่าวง่าย ๆ การโจมตีกลไกที่ทำให้ความรับผิดเกิดขึ้นจริง เช่น หลักฐาน การยืนยัน เวที บันทึกถาวร ช่วงเวลาเยียวยา หรือทางโต้แย้ง ไม่ใช่เกณฑ์ระบุข้อที่เจ็ด เมื่อผลที่ยืนยันอยู่ในช่องระดับบนแล้ว ผู้ประเมินยังตรวจหกข้อเดิม การขัดขวางทั่วไปที่ต่ำกว่าช่องเหล่านั้นอยู่ในกระบวนการบันทึกปกติ*
 
-**การขัดขวางความรับผิด** ไม่ใช่เกณฑ์ ACMD แยกต่างหาก เป็น **การกระทำ** ที่ยืนยันแล้วซึ่งทำให้กลไกความรับผิดใช้ไม่ได้ เช่น ความสมบูรณ์ของหลักฐาน การยืนยัน กระบวนการเวที บันทึกถาวร ช่วงเวลาเยียวยา หรือทางโต้แย้งและแก้ไข แยกจาก [การครอบงำช่องทางระงับข้อพิพาท](definitions/capture_and_resistance.md#capture-of-resolution-pathways) ซึ่งมักหมายถึงสภาพเชิงโครงสร้าง ส่วนนี้ประเมินการกระทำที่สร้าง รักษา หรือใช้ประโยชน์จากการทำให้ใช้ไม่ได้นั้น
+**การขัดขวางความรับผิด** ไม่ใช่เกณฑ์ ACMD แยกต่างหาก เป็น **การกระทำ** ที่ยืนยันแล้วซึ่งทำให้กลไกความรับผิดใช้ไม่ได้ เช่น ความสมบูรณ์ของหลักฐาน การยืนยัน กระบวนการเวที บันทึกถาวร ช่วงเวลาเยียวยา หรือทางโต้แย้งและแก้ไข แยกจาก [การครอบงำช่องทางระงับข้อพิพาท](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) ซึ่งมักหมายถึงสภาพเชิงโครงสร้าง ส่วนนี้ประเมินการกระทำที่สร้าง รักษา หรือใช้ประโยชน์จากการทำให้ใช้ไม่ได้นั้น
 
 **ความเงียบไม่ใช่การขัดขวาง:** การใช้สิทธินิ่งเงียบของผู้มีความรู้สึกตาม [**มาตรา XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*สิทธิที่จะนิ่งเงียบ*) ไม่เป็นการขัดขวางความรับผิด การทำลาย ซ่อน หรือปลอมบันทึกและหลักฐานเป็นการขัดขวาง
 

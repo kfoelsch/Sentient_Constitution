@@ -16,15 +16,15 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
 
-- [الكائن الحساس المعترف به](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-- [حظر انعدام الصفة](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-- [عدم استبعاد الكائنات الحساسة](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
+- [الكائن الحساس المعترف به](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-c)
+- [حظر انعدام الصفة](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [عدم استبعاد الكائنات الحساسة](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-c)
 </details>
 <br>
 
 *بعبارات بسيطة: لا تحتاج الجماعة إلى السيطرة على أرض لتتبنى هذا الدستور وتعترف بالكائنات الحساسة. أينما أقمت جسديًا أو أيًّا كان الركيزة التي تعمل عليها، لديك سبيل فعلي للاعتراف والمشاركة والمساهمة وبناء الصفة والوصول إلى سبل إنصاف عادلة دون أن تقف الجغرافيا عائقًا.*
 
-[الكائن الحساس المعترف به](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) هو أي كائن حساس يعترف به نظام متبنٍ — إقليمي أو افتراضي أو اتحادي — بوصفه متمتعًا بحماية حد الحقوق الأساسية والفصل في الصفة ومسارات جبر الضرر بموجب هذا الدستور، بصرف النظر عن موقعه المادي أو ركيزته.
+[الكائن الحساس المعترف به](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) هو أي كائن حساس يعترف به نظام متبنٍ — إقليمي أو افتراضي أو اتحادي — بوصفه متمتعًا بحماية حد الحقوق الأساسية والفصل في الصفة ومسارات جبر الضرر بموجب هذا الدستور، بصرف النظر عن موقعه المادي أو ركيزته.
 
 **المشاركة الافتراضية والمستقلة عن الجغرافيا:**
 
@@ -32,7 +32,7 @@
 - **المشاركة والمساهمة من أي مكان:** لكل كائن حساس معترف به سبيل فعلي مستقل عن الجغرافيا كي:
   - يشارك في حياة الجماعة والمداولات والروابط الطوعية غير الإقليمية؛
   - يساهم بالعمل والبحث والرعاية والخبرة، ويكتسب صفة المساهمة وتصاريح الكفاءة بموجب **المادة XXVIII** (*الصفة والمشاركة*)؛ و
-  - يصل إلى منتديات مستقلة وإلى [جبر الضرر والمعالجة](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
+  - يصل إلى منتديات مستقلة وإلى [جبر الضرر والمعالجة](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation).
 
   لا يجوز استخدام الحدود المادية أو مواطنة دولة خارجية أو غياب الإقامة المادية أو الركيزة لمنع كائن حساس من طلب الاعتراف أو المشاركة أو المساهمة في جماعة افتراضية أو غير إقليمية متبنية.
 - **المشاركة غير الإقليمية مقابل حق التصويت الإقليمي المحلي:** يضمن الاعتراف الصفة الأساسية لحد الحقوق ومسارات المساهمة والمشاركة في الجماعة غير الإقليمية. وإذا كان النظام المتبني يحكم أيضًا إقليمًا ماديًا (مثل الأرض أو البنية التحتية المحلية أو الإقامة المادية)، جاز له ربط التصويت الإقليمي المحلي البحت أو الاستضافة المادية بالمصلحة أو الإقامة المحلية وفق **المادة X-B** (*المشاركة في الحكم واستحقاق التصويت*) و[الفصل الفرعي 19-C استحقاق التصويت](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement)، دون خفض الحقوق الأساسية أو رصيد المساهمة أو المشاركة غير الإقليمية للكائن الحساس المعترف به.

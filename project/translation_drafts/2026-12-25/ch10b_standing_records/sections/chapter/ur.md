@@ -53,7 +53,7 @@
       - [آرٹیکل XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*انصاف کی پابندیاں*)؛
       - [آرٹیکل XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*بروقت تصفیہ*)۔
 - مطالعے کی مدد:
-  - ساتھ پڑھیں: [*حیثیتی حالت، شراکت اور خلاف ورزی*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*معیاری تعریف کا حوالہ*)۔
+  - ساتھ پڑھیں: [*حیثیتی حالت، شراکت اور خلاف ورزی*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*معیاری تعریف کا حوالہ*)۔
   - ساتھ پڑھیں: [README.md](README.md) (*پڑھنے کی ترتیب*)؛ [doc_architecture.md](doc_architecture.md) (*اختیار نہ کیے گئے غیر لازم اداری نقشے*)۔
   - *حل شدہ مثالیں (کوئی قاعدہ نہیں بڑھاتیں):* [CJS-14.105 اطلاقی مثالیں](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) کی ہر مکمل مثال سوال ۱ سے شروع ہوتی ہے، مثلاً
     - [CJS-14.105 §1 بچے سے غفلت / نگہداشت کے فرض میں ناکامی (درجہ A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a)؛

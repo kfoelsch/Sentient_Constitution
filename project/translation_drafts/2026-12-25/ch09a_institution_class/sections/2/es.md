@@ -25,9 +25,9 @@ Una institución decide mucho para quienes dependen de ella y tiene motivos para
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los componentes que incorpora este archivo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): toda autoridad se vincula a un cargo responsable;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): cada elemento se prueba frente al funcionamiento observado, sin aceptar una mera declaración;
-    - [Participación](definitions/apex_participation_leg.md#participation): las vías de impugnación y participación de la institución deben funcionar de hecho.
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): toda autoridad se vincula a un cargo responsable;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): cada elemento se prueba frente al funcionamiento observado, sin aceptar una mera declaración;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): las vías de impugnación y participación de la institución deben funcionar de hecho.
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este archivo:
     - [Florecimiento](core_00.000_preamble.md#flourishing): los seres sintientes que dependen de una institución pueden confiar en su estado certificado;
     - [Continuidad](core_00.000_preamble.md#continuity): lo que recompensa una institución se examina por los daños a largo plazo además de los resultados a corto plazo.

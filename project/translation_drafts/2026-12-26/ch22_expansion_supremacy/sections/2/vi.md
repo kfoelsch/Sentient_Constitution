@@ -16,8 +16,8 @@ Các quyền mới và bảo đảm mạnh hơn cần có lối vào thuận ti�
 
 - Lời mở đầu:
   - [Bộ bốn hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành tố chương này thực hiện:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): Hiến pháp không ẩn sau luật khác hay bí mật lấn át luật ấy;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): quan hệ với luật khác được nêu để ai cũng thấy;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): Hiến pháp không ẩn sau luật khác hay bí mật lấn át luật ấy;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): quan hệ với luật khác được nêu để ai cũng thấy;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu chương này phục vụ:
     - [Phồn thịnh](core_00.000_preamble.md#flourishing): các thực thể có cảm nhận giữ bảo vệ ở mọi nơi Hiến pháp áp dụng;
     - [Tính liên tục](core_00.000_preamble.md#continuity): Hiến pháp có thể phát triển mà vẫn toàn vẹn;

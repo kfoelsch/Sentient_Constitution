@@ -7,7 +7,7 @@
 
 #### Giữ tạm thời lối của một thực thể có cảm giác được nêu tên
 
-Tiểu mục này quy định [Giữ tạm thời](definitions/accountability_and_redress.md#defa-s113-interim-hold), biện pháp giữa cáo buộc và kết luận vi phạm đã xác minh. Đây là bảo vệ tạm thời nhắm vào việc một thực thể có cảm giác được nêu tên thực hiện một vai trò, thẩm quyền, lối có kiểm soát hoặc vụ việc cụ thể. Nó không phải kết luận vi phạm, khóa hay hình phạt.
+Tiểu mục này quy định [Giữ tạm thời](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold), biện pháp giữa cáo buộc và kết luận vi phạm đã xác minh. Đây là bảo vệ tạm thời nhắm vào việc một thực thể có cảm giác được nêu tên thực hiện một vai trò, thẩm quyền, lối có kiểm soát hoặc vụ việc cụ thể. Nó không phải kết luận vi phạm, khóa hay hình phạt.
 
 **Khi nào và cách ban hành biện pháp giữ:**
 
@@ -45,13 +45,13 @@ Tiểu mục này quy định [Giữ tạm thời](definitions/accountability_an
 
 **Những gì biện pháp giữ không làm:**
 
-- **Không kết luận vi phạm hay tác động đến vị thế:** Biện pháp giữ không chứng minh cáo buộc và không hỗ trợ suy luận bất lợi. Nó không phải [Hồ sơ quỹ đạo](definitions/standing.md#defa312-standing-record), đầu vào Chương Mười hay chỉ định Chương Mười Bốn, và chỉ quá trình xét nội dung xác minh sự kiện ([Tiểu lõi 10-B §4.7 Ranh giới diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary)).
+- **Không kết luận vi phạm hay tác động đến vị thế:** Biện pháp giữ không chứng minh cáo buộc và không hỗ trợ suy luận bất lợi. Nó không phải [Hồ sơ quỹ đạo](definitions/subcore_03.accountability_standing.md#defa312-standing-record), đầu vào Chương Mười hay chỉ định Chương Mười Bốn, và chỉ quá trình xét nội dung xác minh sự kiện ([Tiểu lõi 10-B §4.7 Ranh giới diễn đàn](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **Không ban hành lại:** Sau khi biện pháp giữ hết hạn hoặc kết thúc, không ban hành biện pháp mới dựa trên cùng hoặc cơ bản cùng sự kiện nếu không có sự kiện mới đã xác minh.
 - **Khóa và thời gian:** Biện pháp giữ không bao giờ chuyển thành khóa vị thế. Nếu quá trình xét nội dung xác minh vi phạm, quy tắc khóa áp dụng từ kết luận, và thời gian giữ trên cùng lối có kiểm soát tính vào giới hạn khóa theo [Chương Mười Hai §4.6 Giữ và khóa tạm thời](core_12.000_violation_consequences.md#46-interim-holds-and-locks).
 
 **Sai sót và công bố:**
 
-- **Nếu biện pháp giữ sai:** Biện pháp hết hiệu lực mà không có kết luận vi phạm hoặc bị hủy được ghi nhận như vậy. Không suy luận bất lợi. Thực thể có quyền được [Khắc phục và sửa chữa](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) cho tổn thất trong thời gian giữ, và mẫu hình giữ sai mở rà soát **Liêm chính**.
+- **Nếu biện pháp giữ sai:** Biện pháp hết hiệu lực mà không có kết luận vi phạm hoặc bị hủy được ghi nhận như vậy. Không suy luận bất lợi. Thực thể có quyền được [Khắc phục và sửa chữa](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) cho tổn thất trong thời gian giữ, và mẫu hình giữ sai mở rà soát **Liêm chính**.
 - **Công bố:** Với mỗi ứng dụng và kỳ, bên thông qua công bố các biện pháp giữ đã ban hành, vụ nội dung đã mở, biện pháp hết hạn không có kết luận vi phạm, biện pháp bị hủy và thời lượng trung vị theo lịch **CF-15.445** (*Hiệu quả Diễn đàn, Yêu cầu Tồn đọng, Tính Kịp thời Công bố và Khả năng Tiếp cận*). Mẫu hình biện pháp hết hạn không dùng hoặc bị hủy, hay lặp lại với cùng thực thể và vụ việc, là chứng cứ cho rà soát **Liêm chính**.
 
 **Nơi có thể dùng biện pháp giữ:**
@@ -61,7 +61,7 @@ Tiểu mục này quy định [Giữ tạm thời](definitions/accountability_an
   - bỏ phiếu quản trị hoặc **Lựa chọn Hiến định Nền tảng**, chỉ khóa sau kết luận vi phạm đã xác minh mới được tác động;
   - phát biểu, hội họp, bất đồng, kiến nghị, đưa tin được bảo vệ hoặc bào chữa;
   - Sàn Quyền hoặc quyền tiếp cận thiết yếu cho sinh tồn;
-  - chính tư cách [Bên liên quan](definitions/collective_choice_and_association.md#defp-s61-stakeholder);
+  - chính tư cách [Bên liên quan](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder);
   - sự tồn tại hoặc hoạt động của toàn bộ Bên có Hiến chương, thay vào đó chỉ định người quản thủ tạm thời nếu bên này sẽ thiếu người nắm giữ hợp pháp và người khác phụ thuộc vào nó;
   - hoạt động của Bên Vận hành do thực thể là người nắm giữ duy nhất thực hiện, chỉ các nấc nhẹ (công bố và theo dõi hoặc người đồng nắm giữ độc lập) được tác động, trừ khi chứng minh được hại cho người khác theo căn cứ trên; hoặc
   - tài sản nói chung, phân biệt với trọng số, tiền hoặc khóa cụ thể đang tranh chấp.

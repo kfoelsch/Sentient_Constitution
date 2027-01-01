@@ -78,10 +78,10 @@ flowchart TB
 
 هر عمل الزام‌آور مادی چهار جایگاه متمایز از نظر کارکرد دارد. فصل سه معانی معیار آن‌ها را فراهم می‌کند؛ این بخش قواعد تخصیص و ناسازگاری میان‌فرایندی را بیان می‌کند:
 
-1. **[جایگاه آغازگر](definitions/governance_architecture.md#defa-s32-initiating-seat)** — عمل را درخواست، پیشنهاد، اجرا، ادعا یا به‌نحوی دیگر آغاز می‌کند.
-2. **[جایگاه راستی‌آزمایی یا مجوزدهی](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — شواهد و اختیار را با معیار حاکم می‌سنجد و عمل را راستی‌آزمایی، مجاز، رد یا مشروط می‌کند.
-3. **[جایگاه ثبت](definitions/governance_architecture.md#defa-s37-record-seat)** — [سابقهٔ عمل](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) از تصمیم جایگاه راستی‌آزمایی یا مجوزدهی را ثبت، نسخه‌بندی، نگهداری و منتشر می‌کند.
-4. **[جایگاه اعتراض](definitions/governance_architecture.md#defa-s31-contest-seat)** — اعتراض را دریافت و بررسی می‌کند، هرجا مجاز باشد دستور اصلاح یا محدودیت می‌دهد، و هر موضوع خارج از اختیار خود را مسیریابی می‌کند.
+1. **[جایگاه آغازگر](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — عمل را درخواست، پیشنهاد، اجرا، ادعا یا به‌نحوی دیگر آغاز می‌کند.
+2. **[جایگاه راستی‌آزمایی یا مجوزدهی](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — شواهد و اختیار را با معیار حاکم می‌سنجد و عمل را راستی‌آزمایی، مجاز، رد یا مشروط می‌کند.
+3. **[جایگاه ثبت](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — [سابقهٔ عمل](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) از تصمیم جایگاه راستی‌آزمایی یا مجوزدهی را ثبت، نسخه‌بندی، نگهداری و منتشر می‌کند.
+4. **[جایگاه اعتراض](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — اعتراض را دریافت و بررسی می‌کند، هرجا مجاز باشد دستور اصلاح یا محدودیت می‌دهد، و هر موضوع خارج از اختیار خود را مسیریابی می‌کند.
 
 این جایگاه‌ها به‌یکسان بر سرپرستان انسانی و هوش مصنوعی اعمال می‌شوند. اگر سامانه‌ای عملی را اجرا کند، آن را تأیید کند و سپس گزارش خودش را به‌عنوان مدرک به‌کار ببرد، هم‌زمان جایگاه آغازگر، راستی‌آزما و ثبت را در اختیار دارد. خودکارسازی فرایند بررسی را مستقل نمی‌کند.
 

@@ -7,7 +7,7 @@
 
 ##### 6.1.3 Thống kê Một chiều
 
-Theo [Quy tắc Thống kê Một chiều](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule), dữ liệu từ mọi nguồn có thể đi vào thống kê và không bao giờ quay lại chống người mà nó mô tả:
+Theo [Quy tắc Thống kê Một chiều](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule), dữ liệu từ mọi nguồn có thể đi vào thống kê và không bao giờ quay lại chống người mà nó mô tả:
 
 - **Luồng dữ liệu:**
   - **Đi vào:** mọi nguồn, kể cả kết luận vi phạm, hồ sơ vụ việc, hành vi thực thi và báo cáo sự cố, đều có thể được tính trong thống kê, nghiên cứu hoặc đo lường;

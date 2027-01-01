@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Hulu: [Pasal XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Tata Kelola Transisi Adopsi, Kesinambungan, dan Penetapan Ulang Dasar*).
-- Baca bersama: [Transisi Adopsi](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- Baca bersama: [Transisi Adopsi](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 Upaya 5: Selaraskan Lembaga dan Sistem Baru sejak Hari Pertama](#8-push-5-align-new-institutions-and-systems-from-day-one): menjaga keselarasan lembaga dan sistem baru sejak awal;
 - **Yang menjaga integritas upaya:**
   - [§9 Kapabilitas Lintas Bidang, Tenaga Kerja, dan Kesiapan Sipil](#9-cross-cutting-capability-workforce-and-civic-readiness): dasar pelatihan, literasi, dan kemudahan penggunaan praktis sebelum kewajiban penyampaian dinyatakan dapat ditegakkan;
-  - [§10 Gerbang Terverifikasi, Jalur Keluar, dan Serah Terima Keadaan Stabil](#10-verified-gates-off-ramps-and-steady-state-handoff): cara lima upaya mendukung keputusan gerbang terverifikasi, memicu jalur keluar saat macet, dan ditutup ke [Piagam Adopsi](definitions/adoption_and_transition.md#defc-i1-adoption-charter);
+  - [§10 Gerbang Terverifikasi, Jalur Keluar, dan Serah Terima Keadaan Stabil](#10-verified-gates-off-ramps-and-steady-state-handoff): cara lima upaya mendukung keputusan gerbang terverifikasi, memicu jalur keluar saat macet, dan ditutup ke [Piagam Adopsi](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter);
   - [§11 Buku Besar Pencapaian Dasar Hak](#11-rights-floor-attainment-ledger): aturan setiap buku besar pencapaian, termasuk yang diukur, cara verifikasi, kapan ranah gagal, dan cara publikasinya; dan
   - [§12 Kesiapan Penegakan dan Perlindungan Sementara](#12-enforcement-readiness-and-interim-protection): cara Dasar Hak dinyatakan dapat ditegakkan dan apa yang melindungi makhluk berindra sampai saat itu.

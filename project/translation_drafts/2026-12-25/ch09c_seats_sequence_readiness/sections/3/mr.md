@@ -20,20 +20,20 @@
 
 *सोप्या शब्दांत, संस्थेचे प्रमाणीकरण करताना चार आसनांवर कोण असते आणि संस्थेने आसन स्वतःच्या नियंत्रणरेषेत ठेवल्यास काय होते.*
 
-हा विभाग संस्थात्मक प्रमाणीकरणात [प्रकरण 6 §3 चार-जागांची घटनात्मक आवश्यकता](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) कसा लागू होतो हे सांगतो आणि या प्रक्रियेसाठी [प्रकरण 6 §10 नंतरच्या प्रक्रियांशी संबंध](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) मागते ते विधान आहे. संस्थात्मक प्रमाणीकरण ही [भौतिकरीत्या बंधनकारक कृत्य](definitions/governance_architecture.md#defa-s33-materially-binding-act) आहे, म्हणून प्रत्येक फेरीत चार आसने असतात. ही फाइल आसन जोडत नाही किंवा सहाव्या प्रकरणाचा नियम शिथिल करत नाही. [उपप्रकरण 8-D §3.1.1 प्रमाणीकरणातील चार आसने](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) पुढील बदलांसह लागू होतो.
+हा विभाग संस्थात्मक प्रमाणीकरणात [प्रकरण 6 §3 चार-जागांची घटनात्मक आवश्यकता](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) कसा लागू होतो हे सांगतो आणि या प्रक्रियेसाठी [प्रकरण 6 §10 नंतरच्या प्रक्रियांशी संबंध](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) मागते ते विधान आहे. संस्थात्मक प्रमाणीकरण ही [भौतिकरीत्या बंधनकारक कृत्य](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) आहे, म्हणून प्रत्येक फेरीत चार आसने असतात. ही फाइल आसन जोडत नाही किंवा सहाव्या प्रकरणाचा नियम शिथिल करत नाही. [उपप्रकरण 8-D §3.1.1 प्रमाणीकरणातील चार आसने](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) पुढील बदलांसह लागू होतो.
 
-- **[प्रारंभक जागा](definitions/governance_architecture.md#defa-s32-initiating-seat):** संस्थेचा प्रशासकीय अधिकार.
+- **[प्रारंभक जागा](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat):** संस्थेचा प्रशासकीय अधिकार.
   - **भूमिका:** तो प्रमाणनाची विनंती करतो किंवा पुरावा सादर करणे आवश्यक असलेला प्रस्तावक असतो.
   - **संकेतावर सुरू झालेली प्रमाणन फेरी:** प्रमुख मंचाच्या आदेशाने ती सुरू होते आणि प्रशासकीय अधिकार प्रस्तावकच राहतो.
-- **[पडताळणी-किंवा-अधिकारप्रदान जागा](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** निष्कर्षासाठी प्रमुख मंच आणि प्रत्येक घटकाचा स्वतःच्या निष्कर्षासाठी अधिकारी [उपप्रकरण 9-D §3.2 मंचाच्या भूमिका आणि क्रम](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) आणि सोळाव्या प्रकरणानुसार नेमले जातात.
-  - **जागेची नियुक्ती:** [सनदा भूमिका-नकाशा](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) या जागेची नियुक्ती करत नाही.
+- **[पडताळणी-किंवा-अधिकारप्रदान जागा](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat):** निष्कर्षासाठी प्रमुख मंच आणि प्रत्येक घटकाचा स्वतःच्या निष्कर्षासाठी अधिकारी [उपप्रकरण 9-D §3.2 मंचाच्या भूमिका आणि क्रम](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) आणि सोळाव्या प्रकरणानुसार नेमले जातात.
+  - **जागेची नियुक्ती:** [सनदा भूमिका-नकाशा](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) या जागेची नियुक्ती करत नाही.
   - **संस्था काय करू शकत नाही:** स्वतःच्या पडताळणी-अधिकारप्रदात्याची निवड, नियुक्ती, स्वतः नियंत्रित करत असलेल्या माध्यमातून निधीपुरवठा किंवा पदावरून दूर करणे.
   - **कोण ही जागा धारण करू शकतो:** संस्थेसाठीच्या प्रमाणनात संस्थेसाठी काम करणारी, तिच्या मालकीची किंवा तिला उत्तरदायी असलेली कोणतीही व्यक्ती ही जागा धारण करू शकत नाही; तसेच ती धारण करणाऱ्या प्रत्येकाचा निकालात कोणताही हितसंबंध नसला पाहिजे.
   - **प्रणाली:** प्रणाली प्रमाणनालाही हाच नियम लागू होतो ([उपप्रकरण 8-D §3.1.1 प्रमाणीकरणातील चार आसने](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification), *चालकाच्या बाहेर*).
-- **[नोंद जागा](definitions/governance_architecture.md#defa-s37-record-seat):** संस्थात्मक सनदेतील सनदा भूमिका-नकाशाने नियुक्त केलेले कार्यालय.
+- **[नोंद जागा](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat):** संस्थात्मक सनदेतील सनदा भूमिका-नकाशाने नियुक्त केलेले कार्यालय.
   - **भूमिका:** ते संस्थात्मक प्रमाणन नोंद सुरू करते, दुरुस्त करते, जतन करते आणि प्रकाशित करते.
-  - **स्थान:** ते संस्थेच्या [भौतिक नियंत्रण रेषे](definitions/governance_architecture.md#defa-s48-material-control-line) बाहेर असते.
-- **[आव्हान जागा](definitions/governance_architecture.md#defa-s31-contest-seat):** सक्षम पुनरावलोकन किंवा पर्यायी मंचासह प्रकाशित नोंद-आव्हान मार्ग.
+  - **स्थान:** ते संस्थेच्या [भौतिक नियंत्रण रेषे](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) बाहेर असते.
+- **[आव्हान जागा](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat):** सक्षम पुनरावलोकन किंवा पर्यायी मंचासह प्रकाशित नोंद-आव्हान मार्ग.
   - **स्थान:** त्याची नियुक्ती त्याच प्रकारे होते आणि तेही त्याच नियंत्रण रेषेबाहेर असते.
 
 **स्वतःच्या जागांची नियुक्ती.** स्वतःच्या प्रमाणनासाठी नोंद-जागा आणि आव्हान-जागा कुठे नियुक्त आहेत, याचा नकाशा संस्था प्रकाशित करते.

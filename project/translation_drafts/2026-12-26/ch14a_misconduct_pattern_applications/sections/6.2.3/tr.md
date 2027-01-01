@@ -11,7 +11,7 @@
 
 Davranış yalnızca aşağıdakilerden biri veya birkaçıyla esaslı biçimde bağlantılıysa kapsamdadır:
 - **Gizleme ve kayırma:**
-  - [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation) kapsamında gizleme, kanıt bastırma, kayıt manipülasyonu veya esaslı kanıtı yok etme ya da korumama;
+  - [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) kapsamında gizleme, kanıt bastırma, kayıt manipülasyonu veya esaslı kanıtı yok etme ya da korumama;
   - Anayasaya aykırı davranışı veya yararlananlarını koruyan seçici uygulamama, kayırma, dokunulmazlık, uzlaşma, gecikme veya vazgeçme;
 - **Misilleme ve ele geçirme:**
   - etkilenen taraflara, tanıklara, korunan bildirim yapanlara, soruşturmacılara, denetçilere, avukatlara veya inceleyenlere misilleme, gözdağı ya da erişim engeli;

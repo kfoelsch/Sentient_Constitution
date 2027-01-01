@@ -32,7 +32,7 @@
         - 実質的に逸脱し、または取り込まれた権限。
         - 平和的継承経路の拒否。
         - **権利最低基準**への脅威。**第四章**と採択された実施手続に従い扱う。
-    - **段階的要件：**指定実施文書は任期の経過につれ低下する要件を定められる。ただし**第二章**と**第三章およびそのサブコア**の[**実質的公正**](definitions/community_and_fairness.md#defp-s35-substantive-fairness)、[**必要性**](definitions/harm_and_proportionality.md#defa-i6-necessity)、[**比例性**](definitions/harm_and_proportionality.md#defa-i7-proportionality)を満たさなければならない。
+    - **段階的要件：**指定実施文書は任期の経過につれ低下する要件を定められる。ただし**第二章**と**第三章およびそのサブコア**の[**実質的公正**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness)、[**必要性**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)、[**比例性**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)を満たさなければならない。
 - **手続的公正：**リコール型手続は次を満たさなければならない。
     - **第XIV条**（*利害関係者システムへの参加、代表、適正手続*）のうち適用される**第四章**の要件。
     - 内部役割の手続が適用される場合は**第XIV-C条**（*内部役割、説明責任、適正手続の要件*）。

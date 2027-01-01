@@ -10,7 +10,7 @@
 
 *En termes simples : un profil est une étiquette facultative pour l’orientation et l’audit. Il ne décide jamais si une définition est satisfaite, s’il y a violation, sa gravité ou ses suites.*
 
-Un constat de non-conformité matérielle peut porter un [Profil de constat de non-conformité](definitions/forums_and_routing.md#defa213-non-compliance-finding-profile). Ce n’est qu’une métadonnée d’orientation et d’acheminement
+Un constat de non-conformité matérielle peut porter un [Profil de constat de non-conformité](definitions/subcore_03.accountability_forums_and_routing.md#defa213-non-compliance-finding-profile). Ce n’est qu’une métadonnée d’orientation et d’acheminement
 
 - il peut nommer le volet de la [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) et l’orientation des [Deux objectifs constitutionnels](core_00.000_preamble.md#two-constitutional-aims) décrivant le mieux le défaut, par exemple surveillance, participation ou responsabilité combinées avec épanouissement ou continuité ;
 - il ne modifie pas la conformité de la définition et ne crée pas de deuxième verdict ;

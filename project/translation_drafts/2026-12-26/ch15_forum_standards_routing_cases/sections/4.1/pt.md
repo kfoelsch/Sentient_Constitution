@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 Dentro de sistema, instituição ou área decisória já autorizada, uma disputa comum segue dois passos:
 
-- Primeiro usa a via publicada de [Participação das partes interessadas no sistema](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) para contestações e devido processo.
+- Primeiro usa a via publicada de [Participação das partes interessadas no sistema](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) para contestações e devido processo.
 - Este capítulo encaminha a questão ao foro adequado ao interesse primário, conforme a **seção 4**, quando a via:
   - deixa o resultado ainda contestado;
   - não existe;

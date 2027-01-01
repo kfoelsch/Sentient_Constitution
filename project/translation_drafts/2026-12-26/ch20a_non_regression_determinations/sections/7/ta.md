@@ -23,7 +23,7 @@
 
 - தீவிர ஆய்வு;
 - கணிசமான தேவை இருந்தால் இடைக்கால இடைநிறுத்தம்;
-- [சான்றுப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation); மற்றும்
+- [சான்றுப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); மற்றும்
 - நிவாரணத்தை வெளியிடுதல்.
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

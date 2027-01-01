@@ -25,9 +25,9 @@
 
 - دیباچه:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): وقتی نهاد مسئول ناتوان است، وظیفه ادامه می‌یابد؛
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): نهاد صاحب کار می‌پردازد و پاسخگوی واگذاری است؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): هیچ طرفی دریافت‌کننده را انتخاب نمی‌کند و او دستور نمی‌گیرد؛
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): وقتی نهاد مسئول ناتوان است، وظیفه ادامه می‌یابد؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): نهاد صاحب کار می‌پردازد و پاسخگوی واگذاری است؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): هیچ طرفی دریافت‌کننده را انتخاب نمی‌کند و او دستور نمی‌گیرد؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity)، زیرا وظایف عمومی با ازکارافتادن نهادهای مسئول باقی می‌مانند؛
 - اصول فصل دوم:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)؛

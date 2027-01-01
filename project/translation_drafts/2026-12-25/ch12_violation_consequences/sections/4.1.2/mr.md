@@ -29,7 +29,7 @@
   - पुनरावृत्ती;
   - दुर्लक्ष;
   - कर्तव्य;
-  - [प्रतिकाराचे कर्तव्य](definitions/capture_and_resistance.md#defa-i2-duty-to-resist); किंवा
+  - [प्रतिकाराचे कर्तव्य](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist); किंवा
   - चुकवेगिरी.
 - **स्वरूप काय करू शकते:**
   - ते स्वतंत्रपणे पडताळले असेल तरच व्याप्ती, छाननी, संरक्षणे व पुनरावलोकन ठरवू शकते.

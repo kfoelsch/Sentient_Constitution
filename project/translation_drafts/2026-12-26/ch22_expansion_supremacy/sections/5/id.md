@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Hulu: [Bab Dua Puluh Satu §10.1 Kesinambungan Supremasi dan Hak Menggugat selama Amendemen](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) kesinambungan supremasi selama amendemen. [Bab Tiga *Tumpukan Kewenangan dan Hierarki Internal*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+- Hulu: [Bab Dua Puluh Satu §10.1 Kesinambungan Supremasi dan Hak Menggugat selama Amendemen](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) kesinambungan supremasi selama amendemen. [Bab Tiga *Tumpukan Kewenangan dan Hierarki Internal*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 - Subbagian: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation).
 - Hilir: [§6](#6-disputes-involving-external-legal-orders) peradilan eksternal dan jalur peninjauan internal yang dipertahankan. [Bab Dua Puluh](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) nonregresi dalam penggunaan hierarki internal.
-- Baca bersama: [Bab Tiga *Tumpukan Kewenangan dan Hierarki Internal*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) sebagaimana dirujuk silang dari teks operatif §4.1.
+- Baca bersama: [Bab Tiga *Tumpukan Kewenangan dan Hierarki Internal*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) sebagaimana dirujuk silang dari teks operatif §4.1.
 </details>
 
 <br>

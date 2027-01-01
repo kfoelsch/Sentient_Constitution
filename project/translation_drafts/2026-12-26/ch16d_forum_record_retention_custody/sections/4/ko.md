@@ -17,7 +17,7 @@
 **비통상.** 나머지 모든 항목은 비통상이며 의심스러우면 비통상으로 처리한다. 등급과 무관하게 다음은 비통상이다.
 
 - 사건을 종결하거나 본안 판단에 영향을 주는 결정, 명령 또는 이유를 명시한 기록.
-- [당사자 적격 기록](definitions/standing.md#defa312-standing-record)을 개시하거나 수정하거나 시스템 또는 기관 인증 기록을 확인, 수정 또는 철회하는 사건.
+- [당사자 적격 기록](definitions/subcore_03.accountability_standing.md#defa312-standing-record)을 개시하거나 수정하거나 시스템 또는 기관 인증 기록을 확인, 수정 또는 철회하는 사건.
 - 당사자를 넘어 구속력이나 선례 효력이 있는 포럼 사건 기록 항목. 판정 질문, 헌법 판단, 정합성 판정, 집단 전체 또는 구조적 구제가 이에 해당한다.
 - 비상, 잠정, 보류 또는 제한 명령과 자유, 안전, 돌이킬 수 없는 손실에 관한 사건. 실존 위험과 생태 회복 역량을 포함한다.
 - 제한 증거 사건과 보호 대상 감각 주체에 관한 포럼 사건 기록 항목.
@@ -30,19 +30,19 @@
 - **시점:** 심사가 계류되지 않은 최종 처분으로 종결할 때 시스템은 각 비통상 포럼 사건 기록 항목의 물리 백업 하나를 만든다. 별도 요청은 없다. 재개되면 이후 추가 항목은 다음 종결 때 백업한다.
 - **조기 사본:** 종결 전에 포럼 디지털 시스템이 손상되거나 **CF-15.450**(*포럼 연속성*)에 따라 연속성이 발동되면 지금까지의 비통상 항목을 즉시 백업한다.
 - **디지털 사본과의 연결:** 각 물리 백업에는 디지털 항목과 연결하는 해시가 있으며 **CF-15.450 §10**(*훈련 및 시험*)의 훈련에서 복원을 시험한다.
-- **보관처:** 공개 부분은 [헌법 도서관](definitions/forums_and_routing.md#defa22-constitutional-library)에, 제한 부분은 [헌법 기록보관소](definitions/forums_and_routing.md#defa21-constitutional-archive)에 보관하며 [§5 헌법 도서관과 헌법 기록보관소](#5-constitutional-library-and-constitutional-archive)에 따른다.
+- **보관처:** 공개 부분은 [헌법 도서관](definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library)에, 제한 부분은 [헌법 기록보관소](definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive)에 보관하며 [§5 헌법 도서관과 헌법 기록보관소](#5-constitutional-library-and-constitutional-archive)에 따른다.
 - **이관 시:** **CF-15.415 §12**(*이관 절차*)에 따른 이관에서 보존 등급은 포럼 사건 기록과 함께 이동하며 사건은 마지막 주관 포럼에서 한 번 종결된다.
 
-**필수 기록.** 다음은 [필수 기록](definitions/forums_and_routing.md#defa24-essential-record)이며 이들 없이는 헌법 질서를 재건할 수 없다.
+**필수 기록.** 다음은 [필수 기록](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)이며 이들 없이는 헌법 질서를 재건할 수 없다.
 
  - 헌법 판단과 일반 법리. 법리를 정하는 정합성 판정과 **헌법** 포럼이 결정한 판정 질문을 포함한다.
  - 시스템 또는 기관 인증 기록을 확인, 수정 또는 철회하는 포럼 결정.
  - 감각 지위 판정 기록과 실존 위험에 관한 판정.
  - 포획, 연속성 발동, 복원 및 대조 기록.
  - 헌법 도서관과 헌법 기록보관소의 등록부와 색인. 각 물리 백업을 디지털 항목에 연결하는 해시를 포함한다.
- - 각 [헌법 충돌 기록](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record)과 필수 요소 및 연결. 적용되는 접근 제한을 보존한다.
+ - 각 [헌법 충돌 기록](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i3-constitutional-collision-record)과 필수 요소 및 연결. 적용되는 접근 제한을 보존한다.
  - 채택 사슬의 채택 기록과 [제23장 §3.2 보관 연계](core_22.000_incorporation.md#32-custody-chain)이 요구하는 보관 기록.
- - 기여 축 또는 위반 축에서 5 이상인 각 [당사자 적격 기록](definitions/standing.md#defa312-standing-record). 물리 백업은 [하위 본문 10-B §8.5 물리 백업과 인증 사본](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)을 따른다.
+ - 기여 축 또는 위반 축에서 5 이상인 각 [당사자 적격 기록](definitions/subcore_03.accountability_standing.md#defa312-standing-record). 물리 백업은 [하위 본문 10-B §8.5 물리 백업과 인증 사본](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)을 따른다.
  - [하위 본문 7-I §7.2 주요 영향자 기록](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)에 따라 공개공시실이 보관하는 각 주요 영향자 기록.
  - [제XXVI-D조](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers)(*예외 권한의 행위 기록*)에 따라 요구되는 각 예외 권한 행위 기록. 적용되는 비밀유지 및 접근 제한을 보존한다.
 

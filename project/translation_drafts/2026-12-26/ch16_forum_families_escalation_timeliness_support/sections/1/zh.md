@@ -15,7 +15,7 @@
 **作用：**本章的位置如下。
  - 本章与[第十五章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)配合。后者监督场所、确定默认管辖、启动场所案件并在场所间移送事项。两章应合并阅读。
 - [§5 及时解决、重要性分级与防延误纪律](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)中的时限表是其他章节引用的唯一时限表。
- - [有约束力的命令](definitions/accountability_and_redress.md#defa-s14-binding-order)的执行方式见[第十八章 执行](core_17.000_enforcement.md#chapter-eighteen-enforcement)。
+ - [有约束力的命令](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)的执行方式见[第十八章 执行](core_17.000_enforcement.md#chapter-eighteen-enforcement)。
 
 **本章范围：**包括以下内容。
 

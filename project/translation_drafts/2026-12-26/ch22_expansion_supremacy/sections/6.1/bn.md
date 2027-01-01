@@ -12,7 +12,7 @@
 
 - পূর্বসূত্র: [§6](#6-disputes-involving-external-legal-orders) বাহ্যিক বিরোধের কাঠামো।
 - নিম্নসূত্র: [§6.2](#62-preserved-internal-review-pathways) বাহ্যিক প্রক্রিয়া ধীর বা অপর্যাপ্ত হলে।
-- একসঙ্গে পড়ুন: প্রযোজ্য ক্ষেত্রে [উপকেন্দ্র 3-A থেকে 3-C](subcore_03.010_definition_structure.md), [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation) ও [অধ্যায় চার](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000)-এ সত্য ও নিরীক্ষাযোগ্যতার দায়।
+- একসঙ্গে পড়ুন: প্রযোজ্য ক্ষেত্রে [উপকেন্দ্র 3-A থেকে 3-C](subcore_03.010_definition_structure.md), [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ও [অধ্যায় চার](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000)-এ সত্য ও নিরীক্ষাযোগ্যতার দায়।
 </details>
 
 <br>

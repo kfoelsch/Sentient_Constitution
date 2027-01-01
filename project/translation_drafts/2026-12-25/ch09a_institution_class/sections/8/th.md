@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">การอ้างอิง</span></strong></summary>
 
-- ต้นทาง: [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- ต้นทาง: [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - อ่านร่วมกับ: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -20,7 +20,7 @@
 
 *กล่าวอย่างง่าย ธุรกิจขนาดเล็กจัดการเรื่องของตนเอง ต้องมีที่นั่งตามรัฐธรรมนูญเฉพาะการกระทำที่ข้ามเส้น และนโยบายที่ใช้ซ้ำให้นับครั้งเดียว*
 
-ธุรกิจขนาดเล็กที่ดำเนินโดยผู้มีสำนึกคนเดียวหรือไม่กี่คนตัดสินใจเรื่องของตนเองโดยไม่จัดที่นั่งตามรัฐธรรมนูญ เว้นแต่การกระทำข้ามเส้นตาม [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+ธุรกิจขนาดเล็กที่ดำเนินโดยผู้มีสำนึกคนเดียวหรือไม่กี่คนตัดสินใจเรื่องของตนเองโดยไม่จัดที่นั่งตามรัฐธรรมนูญ เว้นแต่การกระทำข้ามเส้นตาม [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 - **การตัดสินใจของตน:** เมื่อธุรกิจไม่อาจกำหนดเงื่อนไขตลาดและคู่ค้าปฏิเสธได้ เรื่องต่อไปนี้ไม่ใช่การกระทำที่มีผลผูกพันอย่างมีสาระสำคัญ
   - ผลิตหรือขายอะไร

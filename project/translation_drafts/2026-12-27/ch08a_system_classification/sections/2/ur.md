@@ -26,8 +26,8 @@
 
 - تمہید:
   - [آئینی چار اجزا](core_00.000_preamble.md#constitutional-tetrad): وہ بنیادی اجزا جنہیں یہ فائل اپناتی ہے:
-    - [جوابدہی](definitions/apex_accountability_leg.md#accountability): سب سے بھاری فرائض وہاں ہوتے ہیں جہاں ناکامی سب سے زیادہ نقصان پہنچائے؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): نظام کی جماعت طے کرتی ہے کہ اس کا جائزہ کتنی باریکی سے لیا جائے؛
+    - [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability): سب سے بھاری فرائض وہاں ہوتے ہیں جہاں ناکامی سب سے زیادہ نقصان پہنچائے؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): نظام کی جماعت طے کرتی ہے کہ اس کا جائزہ کتنی باریکی سے لیا جائے؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [فروغ و بہبود](core_00.000_preamble.md#flourishing): جہاں انحصار سب سے زیادہ ہو وہاں باشعور جانداروں کو سب سے زیادہ تحفظ ملتا ہے؛
     - [تسلسل](core_00.000_preamble.md#continuity): اہم مشترکہ نظاموں کو سب سے زیادہ نگہداشت ملتی ہے؛

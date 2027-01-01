@@ -25,9 +25,9 @@ La vitesse de décroissance de la contribution et la fixation du seuil détermin
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les éléments repris par ce fichier :
-    - [Participation](definitions/apex_participation_leg.md#participation) : le travail informel et non rémunéré satisfait aux seuils selon la même norme que les titres formels ;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : chaque poids et résultat d’habilitation indique son fondement et qui peut le contester ;
-    - [Respect des délais](definitions/apex_timeliness_leg.md#timeliness) : les poids sont calculés automatiquement, sans attendre une approbation manuelle ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : le travail informel et non rémunéré satisfait aux seuils selon la même norme que les titres formels ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : chaque poids et résultat d’habilitation indique son fondement et qui peut le contester ;
+    - [Respect des délais](definitions/subcore_03.apex_timeliness_leg.md#timeliness) : les poids sont calculés automatiquement, sans attendre une approbation manuelle ;
   - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims) : les deux buts servis par ce fichier :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les êtres sentients accèdent aux rôles auxquels ils sont prêts sans obstacles inutiles ;
     - [Continuité](core_00.000_preamble.md#continuity) : les rôles dont autrui dépend sont tenus par des êtres sentients qui y sont prêts ;

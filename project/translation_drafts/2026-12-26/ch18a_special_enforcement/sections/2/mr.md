@@ -29,9 +29,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): या फाइलने पाळलेले आधारस्तंभ:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): गोठवणे, जप्ती किंवा बळ केवळ कठोर पुनरावलोकनयोग्य नियमांनुसार वापरले जाते;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): या शक्तिशाली उपायांवर निकट देखरेख असते;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): ती केवळ गरजेपुरती वापरली जातात;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): गोठवणे, जप्ती किंवा बळ केवळ कठोर पुनरावलोकनयोग्य नियमांनुसार वापरले जाते;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): या शक्तिशाली उपायांवर निकट देखरेख असते;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ती केवळ गरजेपुरती वापरली जातात;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): या फाइलची दोन्ही ध्येये:
     - [Flourishing](core_00.000_preamble.md#flourishing): अजूनही धोकादायक असणाऱ्यापासून जीव सुरक्षित राहतात;
     - [Continuity](core_00.000_preamble.md#continuity): देय वसूल केल्याने हानी दुरुस्त करता येते;

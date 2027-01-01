@@ -16,8 +16,8 @@ Hak baru dan perlindungan lebih kuat memerlukan jalan masuk yang mudah agar teks
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa bab ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): Konstitusi tidak bersembunyi di balik hukum lain atau diam-diam mengesampingkannya;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): hubungannya dengan hukum lain dinyatakan agar terlihat oleh siapa pun;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): Konstitusi tidak bersembunyi di balik hukum lain atau diam-diam mengesampingkannya;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): hubungannya dengan hukum lain dinyatakan agar terlihat oleh siapa pun;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani bab ini:
     - [Kesejahteraan](core_00.000_preamble.md#flourishing): makhluk berperasaan tetap memperoleh perlindungan di mana pun Konstitusi berlaku;
     - [Kesinambungan](core_00.000_preamble.md#continuity): Konstitusi dapat berkembang sambil tetap utuh;

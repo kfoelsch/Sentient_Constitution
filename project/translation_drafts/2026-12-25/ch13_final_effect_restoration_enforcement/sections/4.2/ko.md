@@ -13,7 +13,7 @@
 잠금을 설정한 포럼이 검증된 위반 판정에 근거하여 잠금 기록에 두 영구 잠금 근거 중 하나를 기록해야만 영구적이다.
 
 - **광범위한 반헌법적 행위:** 최종 [제14장](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) 지정으로 행위가 대상자의 통제, 운영 또는 목적 전반에 스며들어 어느 부분도 분리해 신뢰할 수 없다는 판정, 또는
-- **미구제 비가역적 피해:** 검증된 [비가역적 피해](definitions/harm_and_proportionality.md#defa16-irreversible-harm)에 대해 제공해야 할 구제가 이루어지지 않았고 반환이나 적법한 대체 복원으로도 제공할 수 없는 경우다. 대상자의 지급불능만으로는 해당하지 않는다. 이 근거는 명령 시점이 아닌 청산 결과가 알려진 최종 정산에서 기록 또는 확인한다.
+- **미구제 비가역적 피해:** 검증된 [비가역적 피해](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)에 대해 제공해야 할 구제가 이루어지지 않았고 반환이나 적법한 대체 복원으로도 제공할 수 없는 경우다. 대상자의 지급불능만으로는 해당하지 않는다. 이 근거는 명령 시점이 아닌 청산 결과가 알려진 최종 정산에서 기록 또는 확인한다.
 
 - **영구적일 수 있는 잠금:**
   - 여기서는 해산 재편 잠금만 영구적일 수 있다고 정의한다.

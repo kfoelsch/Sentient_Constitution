@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*فورم کھول، تازہ، درست یا الگ رکھ سکتے ہیں*)؛
   - **تعریفیں اور ثبوت:**
     - [ذیلی ابواب 3-A تا 3-C](subcore_03.010_definition_structure.md) (*ریکارڈ، تصدیق اور سراغ*)؛
-    - [ثبوت کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*ثبوت کی تحویل کا سلسلہ*)۔
+    - [ثبوت کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*ثبوت کی تحویل کا سلسلہ*)۔
 - چوکڑی کے ستون: **جوابدہی** (ہر اندراج کے لیے نامزد عامل جواب دہ ہے)؛ **نگرانی** (کوئی فریق اپنے دعوے کی خود تصدیق نہیں کرتا)۔ بنیادی مقاصد: **شگفتگی** اور **استمرار**۔
 - ساتھ پڑھیں:
   - **نظام اور ادارے کے چارٹر:**
-    - [*نظام کا چارٹر*](definitions/systems_institutions_charters.md#defc-s911-system-charter) اور
-    - [*ادارے کا چارٹر*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*شائع شدہ دائرے کی دستاویزات جن کا نقشہ چارٹر شدہ دائرے کے لیے کھولنے کا اختیار اور نگران نامزد کرتا ہے*)؛
+    - [*نظام کا چارٹر*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) اور
+    - [*ادارے کا چارٹر*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*شائع شدہ دائرے کی دستاویزات جن کا نقشہ چارٹر شدہ دائرے کے لیے کھولنے کا اختیار اور نگران نامزد کرتا ہے*)؛
     - [پانچواں باب §6 *چارٹر کے کردار کا نقشہ اور حیثیتی ریکارڈ کی تحویل*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6)؛
     - **CI-6.205 §6** (*نظام اور ادارے کے چارٹر کے مندرجات، جائزہ اور تشکیل کا نمونہ*) — حیثیتی ریکارڈ کی تحویل کا خانہ؛
   - **نشستیں اور کردار کے نقشے:**

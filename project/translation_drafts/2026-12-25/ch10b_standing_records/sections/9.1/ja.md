@@ -21,10 +21,10 @@
 
 **登記官の業務。**
 - 役割図と設立確認声明を伴うシステム憲章または機関憲章を受け、版と提出日を記録する。公表を選ぶClass P運営当事者を含め、誰でも提出できる。
-- [章 5 §5 システム憲章および機関憲章の記載事項](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)の最低要件に照らし完全性のみ確認する。必須項目があり、各[Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)が解決でき、提出者が統治権者またはその代理であることを確認する。
+- [章 5 §5 システム憲章および機関憲章の記載事項](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state)の最低要件に照らし完全性のみ確認する。必須項目があり、各[Charter Pointer](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer)が解決でき、提出者が統治権者またはその代理であることを確認する。
 - 完備しているか欠けているものを記した日付入り受領証を出す。
 - 提出物、版、改正、審査日を公開簿に保ち、両種の登記官は同じ書式を使う。
-- [章 5 §3.6 システム憲章・機関憲章がない場合](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing)の依頼と[Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)に基づく内部者の境界超過報告を受け、判断せず**CF-15.415 §4**（*受付振分け機関*）の送付のため受付機関へ渡す。
+- [章 5 §3.6 システム憲章・機関憲章がない場合](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing)の依頼と[Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)に基づく内部者の境界超過報告を受け、判断せず**CF-15.415 §4**（*受付振分け機関*）の送付のため受付機関へ渡す。
 
 **登記官がしないこと。**
 - 設立や運営の許可を与えたり留保したりしない。

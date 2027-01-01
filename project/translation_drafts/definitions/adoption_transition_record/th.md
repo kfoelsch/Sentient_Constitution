@@ -16,41 +16,41 @@
   - [Chapter Fifteen §5.6 Contests of Adoption Transition Records](../../../../core_15.000_forum.md#56-contests-of-adoption-transition-records) (15.000 §5.6) (*วิธีที่เวทีพิจารณาคำโต้แย้งต่อบันทึกการเปลี่ยนผ่าน*).
 - อ่านควบคู่กับ:
   - **การเปลี่ยนผ่านและส่งมอบ:**
-    - [Adoption Transition](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition)
-    - [Adoption Charter](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter)
+    - [Adoption Transition](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition)
+    - [Adoption Charter](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)
   - **จุดตรวจและเริ่มใช้งาน:**
-    - [Adoption Transition Gate](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)
-    - [Adoption Transition Gate Criteria](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
-    - [Go-Live](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live).
-- แยกให้ชัด: บันทึกนี้ไม่ใช่เอกสารที่องค์กรใช้รับรัฐธรรมนูญฉบับนี้ (เอกสารรับเป็นภาคี) และไม่ใช่ [Adoption Charter](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter) ซึ่งระบุข้อตกลงที่ลงตัวหลังการเปลี่ยนผ่านสิ้นสุด
+    - [Adoption Transition Gate](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate)
+    - [Adoption Transition Gate Criteria](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
+    - [Go-Live](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
+- แยกให้ชัด: บันทึกนี้ไม่ใช่เอกสารที่องค์กรใช้รับรัฐธรรมนูญฉบับนี้ (เอกสารรับเป็นภาคี) และไม่ใช่ [Adoption Charter](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) ซึ่งระบุข้อตกลงที่ลงตัวหลังการเปลี่ยนผ่านสิ้นสุด
 
 </details>
 
 <br>
 
-*กล่าวอย่างง่าย **บันทึกการเปลี่ยนผ่านการรับรอง** คือรายงานที่ผู้รับรองเผยแพร่เกี่ยวกับความคืบหน้าของ[การเปลี่ยนผ่านการรับรอง](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition) สถาบันหนึ่งอาจมีจุดตรวจหลายจุดเมื่อเริ่มใช้ระบบและกระบวนการใหม่ สำหรับแต่ละสถาบันจะเห็นจุดที่ผ่านแล้วและที่เหลือ รวมทั้งว่าขั้นตอนกำลังรอตรวจสอบหรือถูกตรวจแล้วและยังไม่ผ่าน*
+*กล่าวอย่างง่าย **บันทึกการเปลี่ยนผ่านการรับรอง** คือรายงานที่ผู้รับรองเผยแพร่เกี่ยวกับความคืบหน้าของ[การเปลี่ยนผ่านการรับรอง](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) สถาบันหนึ่งอาจมีจุดตรวจหลายจุดเมื่อเริ่มใช้ระบบและกระบวนการใหม่ สำหรับแต่ละสถาบันจะเห็นจุดที่ผ่านแล้วและที่เหลือ รวมทั้งว่าขั้นตอนกำลังรอตรวจสอบหรือถูกตรวจแล้วและยังไม่ผ่าน*
 
 *บันทึกยังแสดงแผนเป็นระยะ ความคืบหน้าสู่เกณฑ์ขั้นต่ำของสิทธิแต่ละข้อ ผู้รับผิดชอบ ขอบเขตอำนาจชั่วคราว และทางออกเมื่อไม่สำเร็จหรือการปรับฐาน บางรายการทำเครื่องหมายชั่วคราวจนกฎบัตรการรับรองจะกำหนด เมื่อถึงภาวะคงที่ กฎบัตรรับช่วงต่อและบันทึกถูกปิดและเก็บถาวรโดยรักษาประวัติไว้*
 
 - **ความหมาย**
   - **อยู่ในขอบเขต:**
-    - **ครอบคลุม:** เอกสารเผยแพร่ที่ผู้รับหลักการใช้เก็บบันทึก [Adoption Transition](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition) ตั้งแต่วันที่เอกสารรับเป็นภาคีมีผลจนเริ่มระยะสภาวะปกติ โดยมี:
-      - **แผนและความคืบหน้า:** แผนเป็นระยะและ[เกณฑ์จุดตรวจการเปลี่ยนผ่านการรับรอง](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)ของแผน แต่ละสถาบันมี[จุดตรวจการเปลี่ยนผ่านการรับรอง](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)ที่ผ่านแล้วและเหลืออยู่รวมถึงที่ยังไม่ตรวจ ทุกคำตัดสิน ผลและหลักฐานที่ตรวจสอบแล้ว และบัญชีการบรรลุเกณฑ์ขั้นต่ำของสิทธิพร้อมค่าตั้งต้น ช่องว่างที่ยังเปิดอยู่ และเส้นทางที่ระบุวันที่
+    - **ครอบคลุม:** เอกสารเผยแพร่ที่ผู้รับหลักการใช้เก็บบันทึก [Adoption Transition](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) ตั้งแต่วันที่เอกสารรับเป็นภาคีมีผลจนเริ่มระยะสภาวะปกติ โดยมี:
+      - **แผนและความคืบหน้า:** แผนเป็นระยะและ[เกณฑ์จุดตรวจการเปลี่ยนผ่านการรับรอง](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)ของแผน แต่ละสถาบันมี[จุดตรวจการเปลี่ยนผ่านการรับรอง](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate)ที่ผ่านแล้วและเหลืออยู่รวมถึงที่ยังไม่ตรวจ ทุกคำตัดสิน ผลและหลักฐานที่ตรวจสอบแล้ว และบัญชีการบรรลุเกณฑ์ขั้นต่ำของสิทธิพร้อมค่าตั้งต้น ช่องว่างที่ยังเปิดอยู่ และเส้นทางที่ระบุวันที่
       - **ความรับผิดชอบและอำนาจ:** ผู้รับผิดชอบการเปลี่ยนผ่านและหน่วยงานตรวจสอบ อำนาจชั่วคราว ขอบเขต และการให้อำนาจใหม่หรือปรับฐานแต่ละครั้ง รวมทั้งทางออกเมื่อไม่สำเร็จที่ใช้
-      - **รายการชั่วคราว:** จนกฎบัตรการรับรองจะกำหนด ให้ทำเครื่องหมาย [การมอบหมายอำนาจของเวที](../../../../z_subcore_definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment) ผู้ดูแลบันทึกสถานะและผู้ติดต่อสำหรับ [การตรวจผู้เฝ้าประตู](../../../../z_subcore_definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) และ [ระดับความไว้วางใจ](../../../../z_subcore_definitions/inter_adopter_relations.md#defc-s114-level-of-trust)แต่ละระดับที่ให้ไว้ว่าเป็นชั่วคราว ในขั้นสุดท้ายกฎบัตรยืนยันหรือแทนที่รายการเหล่านี้ และปิดเก็บบันทึก ([Adoption Charter](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter))
+      - **รายการชั่วคราว:** จนกฎบัตรการรับรองจะกำหนด ให้ทำเครื่องหมาย [การมอบหมายอำนาจของเวที](../../../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s111-forum-authority-assignment) ผู้ดูแลบันทึกสถานะและผู้ติดต่อสำหรับ [การตรวจผู้เฝ้าประตู](../../../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s112-gatekeeper-check) และ [ระดับความไว้วางใจ](../../../../z_subcore_definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s114-level-of-trust)แต่ละระดับที่ให้ไว้ว่าเป็นชั่วคราว ในขั้นสุดท้ายกฎบัตรยืนยันหรือแทนที่รายการเหล่านี้ และปิดเก็บบันทึก ([Adoption Charter](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter))
 
     - **กฎ:** เผยแพร่บันทึกการเปลี่ยนผ่านของผู้รับตั้งแต่วันที่เอกสารรับเป็นภาคีมีผล
     - **ไม่ใช่ข้อแก้ตัว:** มี Adoption Charter อย่างเดียวแทน Adoption Transition Record ไม่ได้
   - **อยู่นอกขอบเขต:**
     - เอกสารรับเป็นภาคีที่องค์กรใช้รับรัฐธรรมนูญฉบับนี้;
-    - [Adoption Charter](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i1-adoption-charter) ซึ่งเริ่มเมื่อการเปลี่ยนผ่านสิ้นสุด;
-    - บันทึก [Go-Live](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live) ของระบบใหม่หรือการขยายที่มีสาระสำคัญ; หรือ
+    - [Adoption Charter](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) ซึ่งเริ่มเมื่อการเปลี่ยนผ่านสิ้นสุด;
+    - บันทึก [Go-Live](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live) ของระบบใหม่หรือการขยายที่มีสาระสำคัญ; หรือ
     - คำประกาศการนำหลักผู้ดูแลมาใช้กับตนเอง ซึ่งไม่ใช่การเข้าสู่ระยะ หลักฐานการผ่านประตู หรือการรับเป็นภาคีที่ถูกต้อง
-  - **ขึ้นอยู่กับ:** [Adoption Transition](../../../../z_subcore_definitions/adoption_and_transition.md#defc-i2-adoption-transition)
+  - **ขึ้นอยู่กับ:** [Adoption Transition](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition)
   - กฎปฏิบัติการสำหรับแผน ประตู บัญชี และอำนาจชั่วคราวระบุไว้ใน [Article XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*การกำกับดูแล ความต่อเนื่อง และการปรับฐานใหม่ของการเปลี่ยนผ่านการรับเป็นภาคี*) และข้อย่อย รายการนี้ให้เพียงความหมายของ Chapter Three และไม่สร้างหน้าที่ใหม่
 <a id="adoption-transition-record-a"></a>
 - **วิธีวัดและประเมิน**
-  - **มาตรวัดหลัก:** [Continuity measurement family](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *สิ่งมี sentience และระบบดำรงอยู่ได้หรือไม่ ทั้งทางนิเวศวิทยา อย่างเชื่อถือได้ และแม้เกิดความล้มเหลว?*
+  - **มาตรวัดหลัก:** [Continuity measurement family](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *สิ่งมี sentience และระบบดำรงอยู่ได้หรือไม่ ทั้งทางนิเวศวิทยา อย่างเชื่อถือได้ และแม้เกิดความล้มเหลว?*
 
     **การประเมินหลัก:**
     1. บันทึกเผยแพร่และปรับปรุงตั้งแต่วันที่เอกสารรับรองมีผล.

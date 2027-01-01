@@ -23,8 +23,8 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad) — Составляющие, за которые отвечает эта глава:
-    - [Подотчётность](definitions/apex_accountability_leg.md#accountability): за каждый этап действия отвечает отдельное место;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): одна сторона не может начать, одобрить, записать и рассудить одно действие.
+    - [Подотчётность](definitions/subcore_03.apex_accountability_leg.md#accountability): за каждый этап действия отвечает отдельное место;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): одна сторона не может начать, одобрить, записать и рассудить одно действие.
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims) — Две цели, которым служит глава:
     - [Расцвет](core_00.000_preamble.md#flourishing): ошибки и ложь выявляются до вреда чувствующим существам;
     - [Непрерывности](core_00.000_preamble.md#continuity): раздельные обязанности затрудняют захват и медленное разрушение.

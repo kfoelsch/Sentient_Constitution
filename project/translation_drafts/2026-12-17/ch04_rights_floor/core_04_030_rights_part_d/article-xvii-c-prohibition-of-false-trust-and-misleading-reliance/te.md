@@ -7,15 +7,15 @@
 <summary><strong><span style="color: #2563eb;">ఆధార జాడ</span></strong></summary>
 
 - మూల ఆధారం: సూత్రాలు: అధ్యాయం రెండు [§5 సత్యం](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 నమ్మకం మరియు విశ్వసనీయత](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), మరియు [§12.2 జ్ఞాన సంబంధిత వెల్లడింపు పరిమితులు](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
-- వీటితో కలిపి చదవండి: అధ్యాయం మూడు [నమ్మకం](definitions/stewardship_and_trust.md#defc41-trust), [విశ్వసనీయత](definitions/stewardship_and_trust.md#defc43-trustworthiness); ఏది సమర్థించని నమ్మకమో, విశ్వసనీయతను ఎలా అంచనా వేయాలో ఇవి వివరిస్తాయి.
+- వీటితో కలిపి చదవండి: అధ్యాయం మూడు [నమ్మకం](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust), [విశ్వసనీయత](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness); ఏది సమర్థించని నమ్మకమో, విశ్వసనీయతను ఎలా అంచనా వేయాలో ఇవి వివరిస్తాయి.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు (O · M · A · C)</span></strong></summary>
 
-- [నమ్మకం](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [విశ్వసనీయత](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [నమ్మకం](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [విశ్వసనీయత](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [సత్యం (రాజ్యాంగ పరిమితి)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 

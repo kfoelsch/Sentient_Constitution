@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">المسار</span></strong></summary>
 
 - المصدر الأعلى: [المادة XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*دستور انتقال التبني وحوكمة الهجرة*).
-- اقرأ مع: [انتقال التبني](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- اقرأ مع: [انتقال التبني](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@
 **مبادئ الفصل الثاني**
 
 - المقدمة:
-  - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims) — [الازدهار](definitions/apex_flourishing_aim.md#flourishing-constitutional) and [الاستمرارية](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims) — [الازدهار](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) and [الاستمرارية](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad) — المشاركة والرقابة والمساءلة والتوقيت;
 - مبادئ الفصل الثاني:
   - [§3 الهدف التأسيسي: الرفاه](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); and

@@ -15,7 +15,7 @@
 **Rôle :** place de ce chapitre :
 - Il s'articule avec le [Chapitre quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), qui supervise les forums, fixe le lieu par défaut, ouvre les affaires et les transfère entre forums. Les deux chapitres se lisent ensemble.
 Les délais de [§5 Résolution en temps utile, niveaux de matérialité et discipline contre les retards](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) constituent l'unique tableau des délais auquel renvoient les autres chapitres.
-- L’exécution des [ordres contraignants](definitions/accountability_and_redress.md#defa-s14-binding-order) est traitée dans [Chapitre dix-huit Exécution](core_17.000_enforcement.md#chapter-eighteen-enforcement).
+- L’exécution des [ordres contraignants](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) est traitée dans [Chapitre dix-huit Exécution](core_17.000_enforcement.md#chapter-eighteen-enforcement).
 
 **Portée du chapitre :** le chapitre couvre :
 

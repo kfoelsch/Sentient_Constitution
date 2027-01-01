@@ -40,4 +40,4 @@
   - “การปรับโครงสร้างที่ไม่ใช่สาระ” หรือ
   - “การย่อเชิงบรรณาธิการ”
 
-  **กฎ**ต้านการเลี่ยงใน **[บทที่ยี่สิบ มาตรา 5](core_20.000_non_regression.md#5-anti-evasion-clause)** ใช้บังคับ หากข้อความทำงานเบี่ยงจากฉบับที่รับรองโดยไม่มีการแก้ไขชอบ **ฐานที่รับรองชัดเจน** พร้อม [ผลคุ้มครองสูงสุด](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) ตาม **[บทที่สอง §14.4.3 ชั้นการผนวก](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)** ใช้จนบันทึกทางการแก้ไขตาม**บทที่ยี่สิบและยี่สิบเอ็ด**
+  **กฎ**ต้านการเลี่ยงใน **[บทที่ยี่สิบ มาตรา 5](core_20.000_non_regression.md#5-anti-evasion-clause)** ใช้บังคับ หากข้อความทำงานเบี่ยงจากฉบับที่รับรองโดยไม่มีการแก้ไขชอบ **ฐานที่รับรองชัดเจน** พร้อม [ผลคุ้มครองสูงสุด](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect) ตาม **[บทที่สอง §14.4.3 ชั้นการผนวก](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)** ใช้จนบันทึกทางการแก้ไขตาม**บทที่ยี่สิบและยี่สิบเอ็ด**

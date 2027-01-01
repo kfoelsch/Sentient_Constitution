@@ -10,11 +10,11 @@
 
 *En términos sencillos: si este sistema falla en un plazo pertinente para la supervivencia y no hay sustituto real, los seres sintientes pierden las condiciones de supervivencia. Trátelo como infraestructura fundamental con deberes máximos y no negociables. Lo mismo vale para un sistema que por sí solo podría causar un desastre existencial o que constituye la última barrera ante él.*
 
-Los sistemas de Clase A suelen tener impactos sociales, ambientales o planetarios y fallos que se propagan sin contención viable, incluso como [Fallo en cascada](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure). Un sistema también puede ser de Clase A solo por su riesgo, como un fabricante muy grande cuyo LEQU anual en riesgo alcanza la banda de Clase A, aunque nadie dependa de él.
+Los sistemas de Clase A suelen tener impactos sociales, ambientales o planetarios y fallos que se propagan sin contención viable, incluso como [Fallo en cascada](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure). Un sistema también puede ser de Clase A solo por su riesgo, como un fabricante muy grande cuyo LEQU anual en riesgo alcanza la banda de Clase A, aunque nadie dependa de él.
 
 **Clase A — umbral** (basta una vía)
 - **Vía del riesgo:** el LEQU anual en riesgo alcanza la banda de Clase A de [§4.1 Línea de riesgo](#41-risk-line)
-- **Vía del riesgo existencial:** el sistema contribuye materialmente al [Riesgo existencial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) **creíble**, incluidos escenarios poco probables de gran impacto y consecuencias irreversibles, con independencia de las características iniciales y de si se cumple la vía de supervivencia, y se cumple una de estas condiciones (para el estrés ambiental, véase [§4.1 Línea de riesgo](#41-risk-line)):
+- **Vía del riesgo existencial:** el sistema contribuye materialmente al [Riesgo existencial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) **creíble**, incluidos escenarios poco probables de gran impacto y consecuencias irreversibles, con independencia de las características iniciales y de si se cumple la vía de supervivencia, y se cumple una de estas condiciones (para el estrés ambiental, véase [§4.1 Línea de riesgo](#41-risk-line)):
   - **Podría ser la causa:** su propio fallo, uso indebido u operación ordinaria, junto con los fallos que se deriven, podrían causar el resultado sin otro fallo independiente
   - **Nada más lo detendría:** no se ha demostrado que una salvaguarda independiente del sistema y de su Parte Operadora pueda detener el resultado antes de que el daño sea irreversible
 - **Vía de supervivencia** (deben cumplirse ambas):

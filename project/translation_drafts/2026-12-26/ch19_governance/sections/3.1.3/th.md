@@ -14,7 +14,7 @@
   - ขอบเขต;
   - รอบต่ออายุหรือให้อำนาจใหม่ และ
   - ข้อจำกัดสำคัญของอำนาจที่มอบหมาย
-  การตรวจสอบได้ต้องได้สัดส่วนกับการจำแนกตาม [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*กลไกจำแนกระบบ*) และ [ซับคอร์ 8-A — การจำแนกระบบ](subcore_08.010_system_classification.md#subcore-8-a-system-classification) ตลอดจน **ผลกระทบที่มีนัยสำคัญ** ตามบทที่สาม ([*มีนัยสำคัญ*](definitions/materiality_and_scrutiny.md#defo-s12-material), [*การพึ่งพา*](definitions/efficiency_capacity_dependency.md#defc-s32-dependency), [*ผู้มีส่วนได้เสีย*](definitions/collective_choice_and_association.md#defp-s61-stakeholder))
+  การตรวจสอบได้ต้องได้สัดส่วนกับการจำแนกตาม [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*กลไกจำแนกระบบ*) และ [ซับคอร์ 8-A — การจำแนกระบบ](subcore_08.010_system_classification.md#subcore-8-a-system-classification) ตลอดจน **ผลกระทบที่มีนัยสำคัญ** ตามบทที่สาม ([*มีนัยสำคัญ*](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s12-material), [*การพึ่งพา*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency), [*ผู้มีส่วนได้เสีย*](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder))
 - **ไม่ช่วงชิงอำนาจ:** องค์กรปกครองห้ามถือความเงียบ การใช้เพียงอย่างเดียว หรือ **ความสอดคล้องทางการตลาด** เป็นการให้อำนาจแทน การรับรองโดยเจตนายังอยู่ภายใต้ [**บทที่ยี่สิบเอ็ด §12** (*การให้สัตยาบันและการรับรอง*)](core_20.000_amendment_ratification.md#12-ratification-and-adoption)
 
 <a id="314-contestation-correction-and-pluralism"></a>

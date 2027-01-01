@@ -12,5 +12,5 @@
 
 - অস্থায়ী এন্ট্রি ও অস্থায়ী অনুমোদন নিষ্পত্তি বা প্রতিস্থাপন করা হয়;
 - অন্তর্বর্তী ক্ষমতার মেয়াদ শেষ হয়;
-- [গ্রহণ সনদ](definitions/adoption_and_transition.md#defc-i1-adoption-charter) প্রকাশিত হয়; এবং
-- [গ্রহণকালীন রূপান্তরের নথি](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) সম্পূর্ণ ইতিহাস অক্ষুণ্ণ রেখে সংরক্ষণাগারে রাখা হয়।
+- [গ্রহণ সনদ](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) প্রকাশিত হয়; এবং
+- [গ্রহণকালীন রূপান্তরের নথি](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) সম্পূর্ণ ইতিহাস অক্ষুণ্ণ রেখে সংরক্ষণাগারে রাখা হয়।

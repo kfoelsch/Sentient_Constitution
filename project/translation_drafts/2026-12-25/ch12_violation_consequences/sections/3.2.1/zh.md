@@ -18,7 +18,7 @@
 - 贡献归属路径，即认可谁完成了工作，不涉及金钱或借贷；
 - 监督路径；
 - 认可路径；
-- [影响路径](definitions/standing.md#defa36-influence-pathway)所定义的影响路径；
+- [影响路径](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway)所定义的影响路径；
 - **治理投票**路径；
 - **利益相关者参与**路径；
 - [§4.5.7 照护与管护限制](#457-care-and-stewardship-lock)所列照护与管护路径；

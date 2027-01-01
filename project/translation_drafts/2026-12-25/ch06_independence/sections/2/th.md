@@ -23,8 +23,8 @@
 
 - คำนำ:
   - [จตุรภาคทางรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) — องค์ประกอบที่บทนี้รับผิดชอบ:
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability): แต่ละขั้นของการกระทำมีที่นั่งที่รับผิดชอบ;
-    - [การกำกับดูแลตรวจสอบ](definitions/apex_oversight_leg.md#oversight): ฝ่ายเดียวเริ่ม อนุมัติ บันทึก และตัดสินการกระทำเดียวกันไม่ได้.
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): แต่ละขั้นของการกระทำมีที่นั่งที่รับผิดชอบ;
+    - [การกำกับดูแลตรวจสอบ](definitions/subcore_03.apex_oversight_leg.md#oversight): ฝ่ายเดียวเริ่ม อนุมัติ บันทึก และตัดสินการกระทำเดียวกันไม่ได้.
   - [สองเป้าประสงค์ทางรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims) — จุดมุ่งหมายสองประการที่บทนี้สนับสนุน:
     - [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing): ตรวจพบความผิดพลาดและคำโกหกก่อนทำร้ายสิ่งมีความรู้สึก;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): หน้าที่ที่แยกกันทำให้การครอบงำและการเสื่อมช้าทำได้ยาก.

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Dẫn chiếu</span></strong></summary>
 
 - Văn bản cấp trên: [Điều XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Tính toàn vẹn của không gian thông tin*).
-- Đọc cùng: [Công bố đường cơ sở giám sát công](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- Đọc cùng: [Công bố đường cơ sở giám sát công](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@ Công khai cũng là một biện pháp bảo vệ. Cá nhân cần dữ liệu 
 
 - Lời mở đầu:
   - [Bốn yếu tố hiến định](core_00.000_preamble.md#constitutional-tetrad): các yếu tố mà văn bản này đảm nhiệm:
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): người xem xét và công chúng kiểm tra được cách vận hành hệ thống;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): việc giữ lại dữ liệu mở phải được biện minh và có thể bị khiếu nại;
-    - [Tham gia](definitions/apex_participation_leg.md#participation): cá nhân tiếp cận được dữ liệu cần để tham gia;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): người xem xét và công chúng kiểm tra được cách vận hành hệ thống;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): việc giữ lại dữ liệu mở phải được biện minh và có thể bị khiếu nại;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): cá nhân tiếp cận được dữ liệu cần để tham gia;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà văn bản này phục vụ:
     - [Phát triển thịnh vượng](core_00.000_preamble.md#flourishing): cá nhân nhận kịp thời thông tin thiết yếu cho an toàn;
     - [Tính liên tục](core_00.000_preamble.md#continuity): phối hợp trong tình huống khẩn cấp không chờ cho phép;

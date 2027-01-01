@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">المسار</span></strong></summary>
 
 - المصدر الأعلى: [المادة XXXIII-C](core_04.060_rights_part_g.md#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement) (*مسار بلوغ الحد الأدنى للحقوق وأولوياته وقياسه*) and [المادة XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*التجسدات القائمة والحفظ واستثناء الحوافز غير المتوائمة*).
-- اقرأ مع: [سجل انتقال التبني](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
+- اقرأ مع: [سجل انتقال التبني](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record).
 
 </details>
 
@@ -20,4 +20,4 @@
 
 *بعبارات بسيطة، قبل إصلاح المؤسسات والأنظمة الموروثة أو استبدالها يجب معرفة الموجود ومن يملك السلطة الفعلية وأين تقع أكبر فجوات الحد الأدنى للحقوق وأين تتصل جماعتك بولايات خارجية.*
 
-يبني **الدفع 1** (*رسم خريطة المشهد الموروث*) الخريطة المرجعية المشتركة المنشورة في [سجل انتقال التبني](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
+يبني **الدفع 1** (*رسم خريطة المشهد الموروث*) الخريطة المرجعية المشتركة المنشورة في [سجل انتقال التبني](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record).

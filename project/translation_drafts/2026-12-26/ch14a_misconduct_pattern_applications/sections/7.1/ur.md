@@ -20,7 +20,7 @@
   - **باب چہاردہم:**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*معیارات کا مجموعہ*).
 - زیریں متن: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*خلاف ورزی کے محور کے مقامات 7–9 کا تعین*).
-- ساتھ پڑھیں: [منڈی کے ارتکاز کی دہلیز](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) میں **باب سوم** **§15.1** کے طریقے سے حوالہ کردہ تعریفی بنیاد کے لیے.
+- ساتھ پڑھیں: [منڈی کے ارتکاز کی دہلیز](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold) میں **باب سوم** **§15.1** کے طریقے سے حوالہ کردہ تعریفی بنیاد کے لیے.
 
 </details>
 

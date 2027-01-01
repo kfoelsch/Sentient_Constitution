@@ -19,13 +19,13 @@
   - **Sistem sınıfının sonuçları:** [§7 Her Sistem Sınıfının Görevleri](#7-duties-for-each-system-class); [§8 Yeniden Sınıflandırma](#8-reclassification).
 - **Birlikte okuyun:**
   - **Tanımlar:**
-    - [Maddi Etki](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [Maddilik](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [Sınıflandırmaya Göre Yönetişim](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [Maddi Etki](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [Maddilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [Sınıflandırmaya Göre Yönetişim](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **Uygulama terimleri:**
-      - [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [Bağımlılık](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [Basamaklı Arıza](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [Varoluşsal Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [Sistemsel](definitions/capture_and_resistance.md#defc-s103-systemic); [Sistemsel Maddilik](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [Sistem Sınıflandırma Kaydı](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [Risk](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [Bağımlılık](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [Basamaklı Arıza](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [Varoluşsal Risk](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [Sistemsel](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [Sistemsel Maddilik](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [Sistem Sınıflandırma Kaydı](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **İlgili bölümler:**
     - [Bölüm On Altı §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*forum önem düzeyleri A/B/C/L/P — yalnızca alfabetik eşleme*).
     - [Alt Bölüm 9-A §6 Gözetici Olarak Sınıflandırma](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS etki sınıfını ve Dep-A / Dep-B’yi izler; C sınıfı koşulludur).

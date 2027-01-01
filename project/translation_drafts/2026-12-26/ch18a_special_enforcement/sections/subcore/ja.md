@@ -37,4 +37,4 @@
 
 <br>
 
-サブコア18-Aは**特別執行**の憲法上の担当である。[拘束力ある命令](definitions/accountability_and_redress.md#defa-s14-binding-order)の執行が金銭や資産の凍結・押収を伴う場合、力が用いられるか用いられ得る場合、執行が同じ形で繰り返し失敗する場合の追加保護を定める。
+サブコア18-Aは**特別執行**の憲法上の担当である。[拘束力ある命令](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)の執行が金銭や資産の凍結・押収を伴う場合、力が用いられるか用いられ得る場合、執行が同じ形で繰り返し失敗する場合の追加保護を定める。

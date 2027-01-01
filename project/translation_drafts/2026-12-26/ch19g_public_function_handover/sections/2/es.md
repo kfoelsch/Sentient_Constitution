@@ -25,9 +25,9 @@ Esta Constitución da plazos a muchas instituciones y dice que incumplirlos nunc
 
 - Preámbulo:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): la función continúa si su organismo no puede,
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): la institución titular paga y responde por el traspaso,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ninguna parte elige al receptor y este no recibe instrucciones,
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): la función continúa si su organismo no puede,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): la institución titular paga y responde por el traspaso,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ninguna parte elige al receptor y este no recibe instrucciones,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), porque las funciones sobreviven al fallo de sus organismos,
 - Principios del Capítulo Dos:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate),

@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা (O · M · A · C)</span></strong></summary>
 
-- [ব্যবস্থাগতভাবে আটকে রাখা](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/systems_institutions_charters.md#systemic-lock-in-c)
-- [নির্ভরতা](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [অর্থবহভাবে কাজ করার স্বাধীনতা](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [ব্যবস্থাগতভাবে আটকে রাখা](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#systemic-lock-in-c)
+- [নির্ভরতা](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [অর্থবহভাবে কাজ করার স্বাধীনতা](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -37,4 +37,4 @@
 - বাস্তবে স্থানান্তরের জন্য অত্যন্ত গুরুত্বপূর্ণ তথ্য আটকে রাখা;
 - এমন ক্ষেত্রে উন্মুক্ত বিকল্প প্রয়োজন মেটানো সত্ত্বেও এবং অন্যরা ব্যবস্থাটির ওপর নির্ভরশীল হওয়া সত্ত্বেও, বন্ধ ফরম্যাট, ইন্টারফেস বা প্রোটোকলের ওপর নির্ভর করা—যদি **অনুচ্ছেদ XXIV-D** (*উন্মুক্ত ফরম্যাট ও মানদণ্ড*) অনুসারে তার কোনো যুক্তিসংগত কারণ না থাকে।
 
-এই বিধি আনুপাতিক লেনদেন-ব্যয়ের বাইরেও প্রযোজ্য, এবং যেখানে [ব্যবস্থাগতভাবে আটকে রাখা](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) (**তৃতীয় অধ্যায়**) জড়িত, সেখানেও প্রযোজ্য।
+এই বিধি আনুপাতিক লেনদেন-ব্যয়ের বাইরেও প্রযোজ্য, এবং যেখানে [ব্যবস্থাগতভাবে আটকে রাখা](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s912-systemic-lock-in) (**তৃতীয় অধ্যায়**) জড়িত, সেখানেও প্রযোজ্য।

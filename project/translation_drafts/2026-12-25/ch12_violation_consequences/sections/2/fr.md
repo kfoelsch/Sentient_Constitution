@@ -16,8 +16,8 @@ La seule punition laisse l’être lésé sans réparation et la cause en place.
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les piliers portés par ce chapitre :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : qui a causé un tort vérifié doit le réparer ;
-    - [Respect des délais](definitions/apex_timeliness_leg.md#timeliness) : réparation et prévention passent avant la propagation du tort ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : qui a causé un tort vérifié doit le réparer ;
+    - [Respect des délais](definitions/subcore_03.apex_timeliness_leg.md#timeliness) : réparation et prévention passent avant la propagation du tort ;
   - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims) : les deux buts servis par ce chapitre :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les personnes lésées sont rétablies dans la mesure du possible ;
     - [Continuité](core_00.000_preamble.md#continuity) : empêcher la répétition du tort protège les systèmes partagés ;

@@ -25,8 +25,8 @@ Bảo vệ dễ mất qua người quyết định cũng như qua văn bản. N�
 
 - Lời mở đầu:
   - [Bộ Bốn Hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành phần tệp này đảm nhiệm:
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): việc thay đổi có làm yếu bảo vệ không do bên ngoài cơ quan đề xuất hay bị thiệt quyết định;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mỗi quyết định được công bố cùng lý do và mở cho rà soát;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): việc thay đổi có làm yếu bảo vệ không do bên ngoài cơ quan đề xuất hay bị thiệt quyết định;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mỗi quyết định được công bố cùng lý do và mở cho rà soát;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu:
     - [Phồn thịnh](core_00.000_preamble.md#flourishing): không đánh đổi bảo vệ mà chủ thể có cảm nhận dựa vào để gây thiệt cho nhóm yếu hơn;
     - [Tính liên tục](core_00.000_preamble.md#continuity): sàn giữ vững qua các lần thay đổi quyền lực.

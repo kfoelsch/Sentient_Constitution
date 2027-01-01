@@ -20,7 +20,7 @@
 **Иллюстративные дела.** Это семейство включает оспаривания о:
 - институциональном мандате, дозволенном действии или порученной функции;
 - границы контролируемой сферы и классификация по принятым документам;
-- сфера действия [Институциональный устав](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), полномочия по ее изменению, несоответствие поведения уставу или деятельность вне его пределов;
+- сфера действия [Институциональный устав](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), полномочия по ее изменению, несоответствие поведения уставу или деятельность вне его пределов;
 - соблюдение и исполнение институциональных обязанностей по **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*Устройство институтов, разделение властей и хранение полномочий*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*Институциональные обязанности по классификации*) и смежным уровням;
 - местном принуждении общих межюрисдикционных или межинституциональных стандартов;
 - уровень доверия, который принимающая система предоставляет другой, оспариваемый чувствующим субъектом под ее властью, а не другой системой ([Глава тринадцать §3.4 Проверки между принимающими системами и уровнями доверия](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));

@@ -34,7 +34,7 @@
 
 ఎవరు సంరక్షకులో [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) పాత్ర నిర్దేశిస్తుంది. ఈ విభాగం ఆ పాత్రను నిర్దిష్టం చేసే వ్యవస్థ స్థాయి పరీక్షలను జోడిస్తుంది. విధులు ఎంత కఠినంగా ఉంటాయో [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels) నిర్ణయిస్తుంది.
 
-పరీక్షలు ప్రభావిత వ్యవస్థ [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record)లోని **ప్రభావ వర్గాన్ని** ([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)), **ఆధారితత్వ రకాలను** ([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)) ఉపయోగిస్తాయి. ఇవి వేరొక వ్యవస్థ వర్గ ప్రమాణాన్ని సృష్టించవు. యాజమాన్యం, శ్రేణి నియమాలు [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)లో ఉన్నాయి.
+పరీక్షలు ప్రభావిత వ్యవస్థ [System Classification Record](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record)లోని **ప్రభావ వర్గాన్ని** ([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)), **ఆధారితత్వ రకాలను** ([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)) ఉపయోగిస్తాయి. ఇవి వేరొక వ్యవస్థ వర్గ ప్రమాణాన్ని సృష్టించవు. యాజమాన్యం, శ్రేణి నియమాలు [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)లో ఉన్నాయి.
 
 కింది వాటిలో ఏదైనా నిజమైతే సంస్థ **కీలక వ్యవస్థ సంరక్షకురాలు**.
 

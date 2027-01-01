@@ -14,6 +14,6 @@
 - [corpus_institutions.md](corpus_institutions.md) (*نهادهای قانون اساسی*)
 - [corpus_forum.md](corpus_forum.md) (*نظام‌های قضایی قانون اساسی*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*ساختار مشترک قانون اساسی*)
-- هر فایل دیگر **متن اجرایی** که در مدخل [**پیکره**](definitions/corpus_and_authority.md#defi13-corpus) در [فصل سوم — تعریف‌های بنیادین](core_03.000_definitions_home.md#chapter-three-foundational-definitions) فهرست شده است
+- هر فایل دیگر **متن اجرایی** که در مدخل [**پیکره**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) در [فصل سوم — تعریف‌های بنیادین](core_03.000_definitions_home.md#chapter-three-foundational-definitions) فهرست شده است
 
 هر فایل اجرایی ادغام‌شده فقط **به صورت پذیرفته‌شده** از طریق زنجیره پذیرش ثبت‌شده طبق **فصل بیست و یکم** (*اصلاح و تصویب*) و این فصل الزام‌آور است.

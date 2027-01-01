@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">অনুসরণসূত্র</span></strong></summary>
 
-- ঊর্ধ্বসূত্র: [ক্ষেত্রনির্দিষ্ট গুরুত্ব](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [অধ্যায় 5 §3 কখন সিস্টেম ও প্রাতিষ্ঠানিক সনদ প্রয়োজন](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- ঊর্ধ্বসূত্র: [ক্ষেত্রনির্দিষ্ট গুরুত্ব](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [অধ্যায় 5 §3 কখন সিস্টেম ও প্রাতিষ্ঠানিক সনদ প্রয়োজন](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - সঙ্গে পড়ুন: [অধ্যায় 6 §7 আনুপাতিক মাত্রা ও যৌথ আয়োজন](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -21,7 +21,7 @@
 
 *সহজ কথায়: ছোট ব্যবসা নিজের কাজ চালায়। সীমা অতিক্রমকারী কাজেই সাংবিধানিক আসন প্রয়োজন, আর বারবার প্রয়োগ করা নীতি একবার গণ্য হয়।*
 
-এক বা কয়েকজন সচেতন সত্তা পরিচালিত ছোট ব্যবসা [ক্ষেত্রনির্দিষ্ট গুরুত্ব](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) অনুযায়ী কোনো কাজ সীমা না পেরোলে সাংবিধানিক আসন ছাড়াই নিজের বিষয় নির্ধারণ করে।
+এক বা কয়েকজন সচেতন সত্তা পরিচালিত ছোট ব্যবসা [ক্ষেত্রনির্দিষ্ট গুরুত্ব](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) অনুযায়ী কোনো কাজ সীমা না পেরোলে সাংবিধানিক আসন ছাড়াই নিজের বিষয় নির্ধারণ করে।
 
 - **নিজস্ব সিদ্ধান্ত:** ব্যবসা বাজারের শর্ত গঠন করতে না পারলে এবং তার সঙ্গে লেনদেনকারীরা সরে যেতে পারলে এগুলো গুরুত্বপূর্ণভাবে বাধ্যতামূলক কাজ নয়:
   - কী তৈরি বা বিক্রি করে;

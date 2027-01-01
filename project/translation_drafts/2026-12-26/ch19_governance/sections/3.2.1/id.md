@@ -10,7 +10,7 @@
 
 Pemeriksaan minimum lembaga demokratis dalam [§3.2.3 Pemilihan yang Dipertandingkan, Perlindungan Oposisi, dan Suksesi Damai](#323-contested-selection-opposition-protection-and-peaceful-succession) berlaku bagi setiap otorisasi dan desain:
 
-- Pemeriksaan minimum ini berlaku bagi [**Pilihan Konstitusional Mendasar**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (Bab Tiga (Definisi Dasar)) dan tindakan otorisasi lain dalam cakupan mekanisme.
+- Pemeriksaan minimum ini berlaku bagi [**Pilihan Konstitusional Mendasar**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (Bab Tiga (Definisi Dasar)) dan tindakan otorisasi lain dalam cakupan mekanisme.
 - Pemeriksaan minimum ini **netral terhadap mekanisme**: tidak mewajibkan satu jenis polity, dan berlaku bagi desain perwakilan, sortisi, ratifikasi federatif, **perjanjian, kesepakatan, atau Piagam Konstitusional**, serta desain gabungan.
 - Berbeda pendapat atau memprotes secara damai pemegang kekuasaan, sebagaimana dilindungi **Pasal XII-A** (*Perkumpulan, Perbedaan Pendapat, dan Protes Damai*) ([*Batas Perbedaan Pendapat dan Protes Damai*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)), tidak boleh merugikan peran siapa pun dalam tata kelola. Hal itu tidak boleh:
     - mengurangi hak mereka memilih dalam tata kelola, mencalonkan diri, menjabat, bertugas di forum, atau ikut penarikan mandat; atau

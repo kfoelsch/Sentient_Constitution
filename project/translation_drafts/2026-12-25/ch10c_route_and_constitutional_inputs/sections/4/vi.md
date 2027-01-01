@@ -11,6 +11,6 @@
 
 | **Mô tả tuyến tổn hại** | **Điều đo ở Câu hỏi 2** |
 | --- | --- |
-| **Sai phạm sinh thái** | Mất LEQU được cân theo mất [Khả năng Phục hồi Sinh thái](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity), khả năng hệ sinh thái tái sinh sau tổn hại. Có thể cộng với tuyến bạo lực. |
+| **Sai phạm sinh thái** | Mất LEQU được cân theo mất [Khả năng Phục hồi Sinh thái](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity), khả năng hệ sinh thái tái sinh sau tổn hại. Có thể cộng với tuyến bạo lực. |
 | **Sai phạm do sơ suất** | Nghĩa vụ, khả năng dự liệu và ngăn ngừa được ghi riêng khỏi vị trí tác động. |
 

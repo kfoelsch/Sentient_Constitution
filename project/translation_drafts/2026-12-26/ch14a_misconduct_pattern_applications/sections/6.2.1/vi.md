@@ -50,8 +50,8 @@ bất kỳ việc nào sau đây đối với sai phạm phản hiến pháp đ�
 - **Thực thi và bảo vệ:**
   - thực thi dân sự;
   - hành động bảo vệ;
-  - [Bảo toàn chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Bảo toàn chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **Khắc phục, khóa và tương tự:**
-  - theo đuổi, cung cấp hoặc thực thi biện pháp khắc phục ([Hệ thống khắc phục](definitions/accountability_and_redress.md#remedy-system));
-  - gắn hoặc thực thi [Khóa Tư cách](definitions/standing.md#defa311-standing-lock); hoặc
+  - theo đuổi, cung cấp hoặc thực thi biện pháp khắc phục ([Hệ thống khắc phục](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - gắn hoặc thực thi [Khóa Tư cách](definitions/subcore_03.accountability_standing.md#defa311-standing-lock); hoặc
   - hành động trách nhiệm giải trình tương đương.

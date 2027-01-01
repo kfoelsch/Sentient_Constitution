@@ -20,20 +20,20 @@
 
 *平易に言えば、機関の認証時に四席を誰が担当し、機関が自らの支配内に席を置いた場合に何が起こるかを示す。*
 
-本節は機関認証に[Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)を適用する方法を示し、[Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes)がこの手続に求める説明でもある。機関認証は[Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act)であり、各認証手続には四席がある。本ファイルは席を追加せず、第6章の規則を緩和しない。[Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)は以下の置換を伴って適用される。
+本節は機関認証に[Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)を適用する方法を示し、[Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes)がこの手続に求める説明でもある。機関認証は[Materially Binding Act](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)であり、各認証手続には四席がある。本ファイルは席を追加せず、第6章の規則を緩和しない。[Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)は以下の置換を伴って適用される。
 
-- **[Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat):** 機関の統治権限者。
+- **[Initiating Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat):** 機関の統治権限者。
   - **役割:** 認証を申請するか、証拠を提出すべき提案者となる。
   - **契機により開始される認証手続:** 主導審議機関の命令で開始し、統治権限者が提案者のままとなる。
-- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** 結果を担当する主導審議機関と、各認定事項を担当する構成要素の権限者。[Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence)と第15章に従い割り当てる。
-  - **席の配置:** [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)はこの席を配置しない。
+- **[Verify-or-Authorize Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat):** 結果を担当する主導審議機関と、各認定事項を担当する構成要素の権限者。[Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence)と第15章に従い割り当てる。
+  - **席の配置:** [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)はこの席を配置しない。
   - **機関にできないこと:** 自らの検証権限者を選定、任命、支配する経路で資金提供、または解任すること。
   - **担当できる者:** 機関の職員、機関に所有される者、機関に従属する者はその認証の席を担当できない。担当者は結果により決まる利害を持ってはならない。
   - **システム:** 同じ規則がシステム認証に適用される（[Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)、*運営者の外部*）。
-- **[Record Seat](definitions/governance_architecture.md#defa-s37-record-seat):** 機関憲章の憲章役割図が配置する事務所。
+- **[Record Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat):** 機関憲章の憲章役割図が配置する事務所。
   - **役割:** 機関認証記録を開設、修正、保存、公表する。
-  - **位置:** 機関の[Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)の外に置く。
-- **[Contest Seat](definitions/governance_architecture.md#defa-s31-contest-seat):** 権限ある審査機関または予備審議機関による、公表記録への異議申立て経路。
+  - **位置:** 機関の[Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)の外に置く。
+- **[Contest Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat):** 権限ある審査機関または予備審議機関による、公表記録への異議申立て経路。
   - **位置:** 同じ方法で、同じ境界の外に配置する。
 
 **自己配置。** 機関は自身の認証の記録席と異議申立て席を配置する図を公表する。

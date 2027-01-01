@@ -10,5 +10,5 @@
 
 मूलतः विसंगत जुनी प्रणाली किंवा मालमत्ता अनुरूप करता येत नाही किंवा तिचा जबाबदार सहकार्य नाकारतो तेव्हा:
 
-- **सुधारणा:** स्वीकारकर्ता ती [मालमत्ता सुधारणा](definitions/reopening_and_review.md#defc-i4-asset-remediation) कडे [अनुच्छेद XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*विसंगत मालमत्ता आणि प्रणाली व स्वैच्छिक हस्तांतरण प्रोत्साहन*) नुसार पाठवतो; आणि
+- **सुधारणा:** स्वीकारकर्ता ती [मालमत्ता सुधारणा](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) कडे [अनुच्छेद XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*विसंगत मालमत्ता आणि प्रणाली व स्वैच्छिक हस्तांतरण प्रोत्साहन*) नुसार पाठवतो; आणि
 - **गैरवापर:** कायमस्वरूपी संविधानविरोधी वापर [अनुच्छेद XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) नुसारच चालतो (*मालमत्ता व संसाधनांचा संविधानविरोधी वापर*).

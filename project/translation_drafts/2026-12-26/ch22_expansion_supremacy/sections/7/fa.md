@@ -17,7 +17,7 @@
   - [فصل بیست و سوم §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*قانون اساسی الگو؛ چه کسی می‌پذیرد؛ معنای عدم پذیرش برای اجرا*).
 - زیربخش‌ها: [§7.1](#71-non-displacement-and-limited-binding-effect); [§7.2](#72-alignment-when-used-within-external-legal-frameworks).
 - پایین‌دست: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) فقط در اثر الزام‌آور محدود اینجا اعمال می‌شوند؛ [فصل بیست و یکم §12](core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12) تنها آیین پذیرش می‌ماند.
-- همراه با: [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*برتری در دامنه معتبر منبع، پذیرش و لایه حکمرانی*)؛ [فصل بیست و سوم §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*پذیرش جزئی نباید وظایف زمین، مشورت یا FPIC موجود نهاد را کاهش دهد*).
+- همراه با: [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*برتری در دامنه معتبر منبع، پذیرش و لایه حکمرانی*)؛ [فصل بیست و سوم §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*پذیرش جزئی نباید وظایف زمین، مشورت یا FPIC موجود نهاد را کاهش دهد*).
 </details>
 
 <br>

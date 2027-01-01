@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Essentials Supply Office**, which follows Public Archives Office. It was added on 2026-12-27.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Essentials Supply Office**, which follows Public Archives Office. It was added on 2026-12-27.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Essentials Supply Office*); [Article III](../core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*); [Article IV](../core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*).
 > **Read with:** [Subcore 4-H Securing Essentials](../subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials), for the five measures, the supply ladder, and the needed-work list; [Chapter Eleven §4 What Contribution Brings](../core_11.000_contribution_consequences.md#4-what-contribution-brings), for what listed work brings to those who do it.
@@ -69,7 +69,7 @@ Public Essentials Supply Office is the constitutional owner of the **Public Esse
   - help comes before the fix, under [Subcore 4-H §6 No One Waits for Supply](../subcore_04.080_securing_essentials.md#6-no-one-waits-for-supply); and
   - no single supplier can cut a place off without another way being ready;
 - **Fairness:**
-  - what the office funds is given by need, under a rule published in advance, and never by wealth, status, connections, political favor, or past contribution. The one exception is contribution credit used for [advanced education](../z_subcore_definitions/development_family_care.md#defp-i13-advanced-education) under [Chapter Eleven §4.6 Contribution Credit](../core_11.000_contribution_consequences.md#46-contribution-credit); and
+  - what the office funds is given by need, under a rule published in advance, and never by wealth, status, connections, political favor, or past contribution. The one exception is contribution credit used for [advanced education](../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-i13-advanced-education) under [Chapter Eleven §4.6 Contribution Credit](../core_11.000_contribution_consequences.md#46-contribution-credit); and
   - anyone able to supply may compete for its contracts on the same terms, new entrants included.
 
 <a id="2-why-the-public-essentials-supply-office-exists"></a>
@@ -98,7 +98,7 @@ Rights and payments are not enough by themselves:
 
 - Preamble:
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../core_00.000_preamble.md#flourishing), because sentients whose needs are met can live well and contribute, and [Continuity](../core_00.000_preamble.md#continuity), because supply does not hang on one supplier or one harvest; and
-  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability), because a named office answers for each shortage, and [Timeliness](../z_subcore_definitions/apex_timeliness_leg.md#timeliness), because it acts on early warnings;
+  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability), because a named office answers for each shortage, and [Timeliness](../z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness), because it acts on early warnings;
 - Chapter Two (*Values and Principles*) principles:
   - [Chapter Two §3.1.1 Access and Opportunity](../core_02.000_values_principles.md#311-access-and-opportunity); and
   - [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure);
@@ -266,7 +266,7 @@ The office secures treatment places on these terms:
 The office secures places to learn on these terms:
 
 - **Every age:** it covers early learning, schooling, trades, retraining, and learning later in life.
-- **Any path:** schools, cooperatives, community groups, home learners, and self-paced programs may all be backed. A provider that receives money meets [Article IV-A](../core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*), and charges learners nothing for [foundational education](../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education).
+- **Any path:** schools, cooperatives, community groups, home learners, and self-paced programs may all be backed. A provider that receives money meets [Article IV-A](../core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*), and charges learners nothing for [foundational education](../z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-i12-foundational-education).
 - **Teachers and support:** a place counts only if it has teachers, and the help a disabled learner needs to take part as an equal.
 - **No say in teaching:** money never depends on what is taught beyond the Rights Floor, on the views of a provider, or on test results. [Public Education Office](subcore_07.living_education.md#public-education-office) gives guidance and tests, and does not decide who is funded.
 
@@ -433,7 +433,7 @@ The office watches at least these processes:
 <a id="122-capacity"></a>
 #### 12.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="123-security-incidents"></a>
 #### 12.3 Security Incidents

@@ -25,9 +25,9 @@
 
 - التمهيد:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الركائز التي يحملها الملف:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): تساءل المؤسسة أمام مقاعد لا تتحكم فيها؛
-    - [الإشراف](definitions/apex_oversight_leg.md#oversight): تقود المحافل المستقلة كل جزء من المراجعة وتتحقق منه؛
-    - [المشاركة](definitions/apex_participation_leg.md#participation): يقدم الأعضاء والعمال والمستخدمون والمجتمعات المتأثرون الأدلة، دون كشف الهوية عند الحاجة؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): تساءل المؤسسة أمام مقاعد لا تتحكم فيها؛
+    - [الإشراف](definitions/subcore_03.apex_oversight_leg.md#oversight): تقود المحافل المستقلة كل جزء من المراجعة وتتحقق منه؛
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يقدم الأعضاء والعمال والمستخدمون والمجتمعات المتأثرون الأدلة، دون كشف الهوية عند الحاجة؛
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): يمكن للكائنات الواعية الاعتماد على حالة المؤسسة المعتمدة؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): تكتشف الإخفاقات وتصحح قبل انتشارها إلى أنظمة المؤسسة؛

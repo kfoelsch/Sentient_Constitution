@@ -12,12 +12,12 @@
 
 - முன்னோடி:
   - அடித்தள மூலங்கள்: [அத்தியாயம் இரண்டு](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000) கட்டுப்பாடுகள், [துணைப்பகுதிகள் 3-A முதல் 3-C வரை](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [அத்தியாயம் நான்கு](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), [அத்தியாயம் பத்தொன்பது](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000); ஒருங்கிணைந்த வரையறைகள் —
-  - [பாதுகாப்பு (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [அறிவுசார் நேர்மை](definitions/truth_and_publication.md#defo21-epistemic-integrity) (மூல O/M/A/C இன் கீழ்
-  - [உண்மையும் அறிவுசார் நேர்மையும்](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
-  - [கண்ணியமும் சமமான அறநிலையும்](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [பொருளுள்ள செயலாற்றல்](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) மற்றும் செயலாக்க உரையில் கூறப்பட்ட பிற அடித்தளங்கள் (
+  - [பாதுகாப்பு (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [அறிவுசார் நேர்மை](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) (மூல O/M/A/C இன் கீழ்
+  - [உண்மையும் அறிவுசார் நேர்மையும்](definitions/subcore_03.oversight_truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
+  - [கண்ணியமும் சமமான அறநிலையும்](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [பொருளுள்ள செயலாற்றல்](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) மற்றும் செயலாக்க உரையில் கூறப்பட்ட பிற அடித்தளங்கள் (
   - [அத்தியாயம் மூன்றின் வரையறைகள்](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - பின்தொடர்வது: [§4](#4-substantive-test-1--substantive-non-regression-validity) உள்ளடக்கச் சோதனை 1 பட்டியல்; [§5](#5-anti-evasion-clause) தப்பித்தல் தடுப்பு.
 - இவற்றுடன் படிக்கவும்: உரிமை அடித்தள விவரங்களுக்கு [அத்தியாயம் நான்கு](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000); மறைமுகக் குறுக்கத்திற்கான சாத்திய வழிகளான சரிபார்ப்பு, நிலைத் தகுதி, கண்காணிப்புத்திறனுக்கு [துணைப்பகுதிகள் 3-A முதல் 3-C வரை](subcore_03.010_definition_structure.md).

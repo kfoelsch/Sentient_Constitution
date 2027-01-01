@@ -23,11 +23,11 @@
 
 影響を買う利益：委員、職員は影響目的と合理的に見られる贈答、接待、旅行、非商業的融資などを受けてはならない。
 
-- 案件が係属中または予見可能な利害関係者からは、全参加者に同条件で提供する飲食や資料以外に価値ある物を受けない。 [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- 案件が係属中または予見可能な利害関係者からは、全参加者に同条件で提供する飲食や資料以外に価値ある物を受けない。 [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - 他者からは同一出所の12か月の合計が公表基準を超えてはならない。公表まで地域の日給中央値を用いる。
 - 受けられない利益は拒否、返却または公共に引き渡し記録する。名目的価値を超す受領利益は公的贈答簿に載せる。 [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity)
 
-- 案件が開いている間に当事者と将来の役割、雇用、契約、利益を話すことは相反であり、開示し独立席が承認するまで回避する。 [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- 案件が開いている間に当事者と将来の役割、雇用、契約、利益を話すことは相反であり、開示し独立席が承認するまで回避する。 [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - 機関は実質的利害に応じた退職後規則を公表する。扱った案件に関わる役割や利益は冷却期間終了か独立した公表承認まで受けられない。
 - 標準は最終関与から5年。延長でき、短縮は低い実質的利害に限り理由を公表する。公的主要役割を離れた者は案件を扱わなくてもC級以上の私的機関の有給・無給の主要役割に5年間就けない。両期間の長い方を適用し後者は短縮できない。 [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 

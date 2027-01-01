@@ -25,9 +25,9 @@
 
 - முன்னுரை:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): பொறுப்புள்ள அமைப்பால் முடியாதபோதும் பணி தொடர்கிறது;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): மூல நிறுவனம் செலுத்தி ஒப்படைப்புக்குப் பொறுப்பேற்கிறது;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): எந்தத் தரப்பும் பெறுநரைத் தேர்வதில்லை, பெறுநரும் வழிகாட்டல் பெறுவதில்லை;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): பொறுப்புள்ள அமைப்பால் முடியாதபோதும் பணி தொடர்கிறது;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): மூல நிறுவனம் செலுத்தி ஒப்படைப்புக்குப் பொறுப்பேற்கிறது;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): எந்தத் தரப்பும் பெறுநரைத் தேர்வதில்லை, பெறுநரும் வழிகாட்டல் பெறுவதில்லை;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), ஏனெனில் பொறுப்புள்ள அமைப்புகள் செயலிழந்தாலும் பொதுப்பணிகள் தொடர்கின்றன;
 - இரண்டாம் அத்தியாயக் கொள்கைகள்:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);

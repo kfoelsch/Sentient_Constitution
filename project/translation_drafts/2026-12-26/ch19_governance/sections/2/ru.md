@@ -16,10 +16,10 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): основы, поддерживаемые главой:
-    - [Участие](definitions/apex_participation_leg.md#participation): управляемые имеют голос в выборе того, кто и как ими управляет;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): власть управления нужно заслужить, сохранять и отвечать за нее;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): легитимность открыта для проверки, ее недостаточно просто заявить;
-    - [Своевременность](definitions/apex_timeliness_leg.md#timeliness): полномочия истекают или своевременно возобновляются, а не сохраняются навсегда;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): управляемые имеют голос в выборе того, кто и как ими управляет;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): власть управления нужно заслужить, сохранять и отвечать за нее;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): легитимность открыта для проверки, ее недостаточно просто заявить;
+    - [Своевременность](definitions/subcore_03.apex_timeliness_leg.md#timeliness): полномочия истекают или своевременно возобновляются, а не сохраняются навсегда;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит глава:
     - [Процветание](core_00.000_preamble.md#flourishing): власть управления используется для чувствующих субъектов, а не над ними;
     - [Непрерывность](core_00.000_preamble.md#continuity): легитимное управление сохраняет стабильность общих систем между поколениями;

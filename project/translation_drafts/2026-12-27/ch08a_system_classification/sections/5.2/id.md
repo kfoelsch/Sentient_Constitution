@@ -14,7 +14,7 @@ Sistem Kelas B biasanya berupa infrastruktur, lapisan kendali atau perutean, ata
 
 **Kelas B — ambang** (setidaknya Kelas B melalui salah satu jalur)
 - **Jalur risiko:** LEQU tahunan yang berisiko mencapai rentang Kelas B pada [§4.1 Garis Risiko](#41-risk-line)
-- **Jalur risiko eksistensial:** sistem berkontribusi secara material pada [Risiko Eksistensial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) yang **tepercaya**, betapapun kecil kemungkinan hasilnya (untuk tekanan lingkungan, lihat [§4.1 Garis Risiko](#41-risk-line)). Sistem tetap di Kelas B dan di luar Kelas A hanya selama semua hal berikut berlaku bagi setiap jalur sebab akibat tersebut.
+- **Jalur risiko eksistensial:** sistem berkontribusi secara material pada [Risiko Eksistensial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) yang **tepercaya**, betapapun kecil kemungkinan hasilnya (untuk tekanan lingkungan, lihat [§4.1 Garis Risiko](#41-risk-line)). Sistem tetap di Kelas B dan di luar Kelas A hanya selama semua hal berikut berlaku bagi setiap jalur sebab akibat tersebut.
   - **Diperlukan kegagalan lain:** hasil itu juga memerlukan setidaknya satu kegagalan yang independen dari sistem dan tidak akan timbul dari kegagalan sistem itu sendiri
   - **Pengaman independen dapat menghentikannya:** pengaman di luar kendali Pihak Pengoperasi sistem terbukti mampu menghentikan hasil sebelum dampaknya tidak dapat dipulihkan. Jika pengaman itu hilang atau tak lagi terbukti bekerja, sistem masuk Kelas A
   - **Dinilai bersama:** kedua poin tetap berlaku ketika sistem di bawah kendali bersama, atau sistem yang dapat gagal karena sebab yang sama, dinilai sebagai satu
@@ -36,5 +36,5 @@ Pola umum sistem Kelas B:
 
 **Bukan Kelas B jika:**
 
-- hasil risiko di bawah Kelas B, pihak yang bergantung dapat terus berjalan dalam konfigurasi menurun/alternatif, dan sistem tidak berkontribusi secara material pada risiko tepercaya [Risiko Eksistensial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
-- jalur kritis bagi kelangsungan hidup tanpa pengganti, atau [Risiko Eksistensial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) yang tepercaya dan memenuhi jalur risiko eksistensial dari [§5.1 Kelas A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) → **A**
+- hasil risiko di bawah Kelas B, pihak yang bergantung dapat terus berjalan dalam konfigurasi menurun/alternatif, dan sistem tidak berkontribusi secara material pada risiko tepercaya [Risiko Eksistensial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
+- jalur kritis bagi kelangsungan hidup tanpa pengganti, atau [Risiko Eksistensial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) yang tepercaya dan memenuhi jalur risiko eksistensial dari [§5.1 Kelas A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) → **A**

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">ร่องรอย</span></strong></summary>
 
 - ส่วนก่อนหน้า: [บทที่ยี่สิบสอง](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) กรอบของบท [บทที่ยี่สิบ](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) การไม่ถดถอย (การขยายต้องไม่ละเมิดการทดสอบเชิงเนื้อหา 1)
-- ส่วนถัดไป: [บทที่ยี่สิบเอ็ด มาตรา 10.1 ความต่อเนื่องของความเป็นกฎหมายสูงสุดและสิทธิคัดค้านระหว่างแก้ไข](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) ความต่อเนื่องระหว่างเปลี่ยนแปลง [ลำดับอำนาจและชั้นภายใน](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*รวมการตรวจความสอดคล้องกับบทที่สองและสามในข้อความที่มีผล*)
+- ส่วนถัดไป: [บทที่ยี่สิบเอ็ด มาตรา 10.1 ความต่อเนื่องของความเป็นกฎหมายสูงสุดและสิทธิคัดค้านระหว่างแก้ไข](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) ความต่อเนื่องระหว่างเปลี่ยนแปลง [ลำดับอำนาจและชั้นภายใน](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*รวมการตรวจความสอดคล้องกับบทที่สองและสามในข้อความที่มีผล*)
 - อ่านร่วมกับ: [บทที่สี่](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) เมื่อการเพิ่มเติมเกี่ยวกับสิทธิหรือกลุ่มใหม่
 </details>
 

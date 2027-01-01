@@ -22,26 +22,26 @@
 - زمینه یکپارچگی و حکمرانی: [فصل پانزدهم](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) برای ارجاع خانواده یکپارچگی، وقتی تعیین نهایی فصل چهاردهم موضوع اصلی است، و [فصل نوزدهم](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) وقتی اقتدار حکمرانی، امانت‌داری یا مشروعیت نقش به‌طور مادی تحریف شده است. [فصل چهارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) کف حقوق هنگامی که رفتار فرمان غیرقانونی یا ضد قانون اساسی بر حقوق حفاظت‌شده، اعتراض، بازبینی یا جبران اثر می‌گذارد.
 - همراه بخوانید:
   - **پاسخ‌گویی:**
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability),
-    - [شکست پاسخ‌گویی جمعی](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure),
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [شکست پاسخ‌گویی جمعی](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure),
   - **اجبار و اعتراض:**
-    - [اجبار و دست‌کاری](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-    - [اعتراض‌پذیری](definitions/accountability_and_redress.md#defa-s17-contestability),
+    - [اجبار و دست‌کاری](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+    - [اعتراض‌پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
   - **انصاف و گزارش‌دهی:**
-    - [انصاف رویه‌ای](definitions/community_and_fairness.md#defp-s31-procedural-fairness), و
-    - [گزارش‌دهی حفاظت‌شده (افشاگری)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+    - [انصاف رویه‌ای](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), و
+    - [گزارش‌دهی حفاظت‌شده (افشاگری)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
 
-- [پاسخگویی](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [شکست پاسخ‌گویی جمعی](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [اجبار و دست‌کاری](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [اعتراض‌پذیری](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [انصاف رویه‌ای](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [گزارش‌دهی حفاظت‌شده (افشاگری)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [شکست پاسخ‌گویی جمعی](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [اجبار و دست‌کاری](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [اعتراض‌پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [انصاف رویه‌ای](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [گزارش‌دهی حفاظت‌شده (افشاگری)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@
 رفتار تنها هنگامی در دامنه است که یکی از آثار مادی زیر را داشته باشد:
 
 - **حقوق و نگهداری:**
-  - هدایت یا القای نقض کف حقوق **فصل چهارم**، [قیود قانون اساسی](definitions/corpus_and_authority.md#defi12-constitutional-constraint)، جبران الزام‌آور یا مسیرهای گزارش‌دهی و اعتراض حفاظت‌شده.
-  - تحریف، دور زدن یا سرکوب نگهداری، راستی‌آزمایی، انتشار، ممیزی، افشا، [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation) یا یکپارچگی سابقه قانون اساسی.
+  - هدایت یا القای نقض کف حقوق **فصل چهارم**، [قیود قانون اساسی](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint)، جبران الزام‌آور یا مسیرهای گزارش‌دهی و اعتراض حفاظت‌شده.
+  - تحریف، دور زدن یا سرکوب نگهداری، راستی‌آزمایی، انتشار، ممیزی، افشا، [حفظ شواهد](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) یا یکپارچگی سابقه قانون اساسی.
 - **اعتراض و عقب‌گرد:**
   - مسدود کردن، بازداشتن، تأخیر یا تضعیف گزینشی اعتراض‌پذیری، نظارت، بازبینی، اجرا یا مسیرهای جبران.
   - ایجاد فرسایش کف حقوق، عقب‌گرد مادی، تصرف سامانه یا جایگزین ساختاری معادل.

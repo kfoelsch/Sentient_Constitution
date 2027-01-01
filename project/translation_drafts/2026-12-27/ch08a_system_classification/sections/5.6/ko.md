@@ -8,7 +8,7 @@
 <a id="56-class-p-ordinary-community-activity"></a>
 #### 5.6 P등급 일반 공동체 활동
 
-일반 공동체 집단은 활동이 [영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 모든 기준선 아래인 한 P등급에 남는다. 회원이 많고 자주 만나며 돕는 이들에게 매우 중요해도 그렇다. 예를 들어 새로 도착한 난민에게 이불을 주는 바느질 모임은 P등급이다.
+일반 공동체 집단은 활동이 [영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 모든 기준선 아래인 한 P등급에 남는다. 회원이 많고 자주 만나며 돕는 이들에게 매우 중요해도 그렇다. 예를 들어 새로 도착한 난민에게 이불을 주는 바느질 모임은 P등급이다.
 
 **규모는 검사할 이유이며 답은 아니다.** 회원이 많거나 자주 만나는 것은 집단이 기준선 하나를 넘었는지 검사할 이유다. 그것만으로 시스템 등급이 결정되지는 않는다.
 

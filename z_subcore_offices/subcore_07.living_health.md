@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Health Office**. It was added on 2026-12-21.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Health Office**. It was added on 2026-12-21.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Health Office*); [Article III-B](../core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*).
 > **Read with:** [Article VII-C](../core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) and [Chapter Seventeen §8 Emergencies](../core_17.000_assemblies.md#8-emergencies).
@@ -212,7 +212,7 @@ The office warns on these terms:
 The office handles health data about sentients on these terms:
 
 - **Only what is needed:** it collects identifiable health data only where a published rule shows it is needed for population health, and keeps it no longer than that rule allows;
-- **One way:** it publishes and passes on health data only as statistics, under the [One-Way Statistics Rule](../z_subcore_definitions/transparency_and_audit.md#defo14-one-way-statistics-rule), except to a provider for a sentient's own care under a published rule;
+- **One way:** it publishes and passes on health data only as statistics, under the [One-Way Statistics Rule](../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule), except to a provider for a sentient's own care under a published rule;
 - **Contact tracing:** where contact tracing is used, it rests on consent where possible, uses data only for tracing, and deletes it when the published period ends; and
 - **Never to enforcement:** no health data the office holds reaches enforcement, intelligence, immigration, an employer, or an insurer, and no exceptional-powers body may require it.
 
@@ -599,7 +599,7 @@ The teaching helps and never harms, judges, or silences anyone:
   - **Families and others with power over each other:** before inviting open sharing, the leader asks each sentient alone whether honesty could be punished afterward, at home or elsewhere. Where it could, or where the leader cannot tell, they do not invite it in front of the others, offer separate help, and never reveal why; and
   - **Afterward:** the leader checks privately with those who shared. Where someone was punished for it, the leader stops the joint sharing and helps them reach safety and support;
 - **Never a weapon:** words learned here, such as "denial", "trauma", or "triggered", may not be used to silence someone or avoid answering them:
-  - **What this rules out:** a manager may not answer a complaint about unsafe work by saying the worker is "just anxious". A partner, a teacher, or an official may not wave away a disagreement or a belief by calling it denial or illness. A pattern of this can be [Harassment and Bullying](../z_subcore_definitions/harm_and_proportionality.md#defa14-harassment-and-bullying);
+  - **What this rules out:** a manager may not answer a complaint about unsafe work by saying the worker is "just anxious". A partner, a teacher, or an official may not wave away a disagreement or a belief by calling it denial or illness. A pattern of this can be [Harassment and Bullying](../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa14-harassment-and-bullying);
   - **What is owed instead:** a complaint is answered on its facts, and a disagreement on its reasons. This holds even when the sentient who raised it does have a mental health condition; and
   - **What is still welcome:** anyone may say, with care, that they are worried about someone, and offer help; and
 - **Taught with care:** those who teach it are trained to do so without causing new distress, fit it to the age of the learner, give notice before hard subjects such as assault, and know where to send a learner who needs help.
@@ -716,7 +716,7 @@ For its services:
 <a id="122-capacity"></a>
 #### 12.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="123-security-incidents"></a>
 #### 12.3 Security Incidents

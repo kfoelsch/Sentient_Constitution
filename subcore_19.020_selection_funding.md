@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-B**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §3.2.4 (*Selection-Funding Boundaries*).
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-B**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §3.2.4 (*Selection-Funding Boundaries*).
 >
 > **Upstream:** [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries).
 > **Downstream:** [CI-6.210](z_corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CJS-3.110 §6 Oversight: Integrity Assurance and Resilience Operations](z_corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-3110-6-oversight-integrity-assurance-and-resilience-operations).
@@ -62,9 +62,9 @@ A funding rule protects a selection only if it is hard to get around. If adopter
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every gift is traceable to its real source;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): an independent seat decides protected-identity requests and reviews any higher cap;
-    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): the authorizing community, not outside money, decides who governs;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): every gift is traceable to its real source;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): an independent seat decides protected-identity requests and reviews any higher cap;
+    - [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): the authorizing community, not outside money, decides who governs;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): those who govern answer to the sentients they serve, not to their funders;
     - [Continuity](core_00.000_preamble.md#continuity): outcome review catches new channels of influence before they entrench;
@@ -119,7 +119,7 @@ The eligible-source rules and the cap apply to gifts in every form:
 
 - Gifts from owners, officers, or employees that an institution directs or reimburses count as gifts from that institution.
 - Bundling, reimbursed gifts, and gifts made in another's name are barred.
-  - A gift that a [Political Party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) passes on is not bundling. It is the donor's own gift to the candidate or nominee the donor names. The party forwards it in full within the register entry period of [Electoral Office §7 Selection-Funding Register](z_subcore_offices/subcore_07.services_electoral.md#7-selection-funding-register).
+  - A gift that a [Political Party](z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s28-political-party) passes on is not bundling. It is the donor's own gift to the candidate or nominee the donor names. The party forwards it in full within the register entry period of [Electoral Office §7 Selection-Funding Register](z_subcore_offices/subcore_07.services_electoral.md#7-selection-funding-register).
   - A gift belongs to the party itself only where the donor says so explicitly, as with membership dues. Where the donor names no recipient, the party asks the donor or returns the gift.
   - The party reports to the register the donor of each gift it passes on, and of its own funds that it spends to influence a selection.
 - Loans must be on ordinary commercial terms. Forgiving a loan counts as a gift when it is forgiven.
@@ -169,7 +169,7 @@ The adopter's published mechanism must set a cap on what one donor may give in a
 
 Anyone other than a candidate or nominee who spends to influence the selection must register before spending and identify themselves in what they publish. They must also report their sources and spending, stay within a published limit during the selection period, and not coordinate their spending with a candidate, nominee, or appointer. Every funder of a third party is bound by the eligible-source rules of [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries) and the cap in [§5 Contribution Caps](#5-contribution-caps).
 
-- **Political parties:** A [Political Party](z_subcore_definitions/collective_choice_and_association.md#defp-s28-political-party) that spends with its own candidates or nominees is not a third party, because that spending counts as theirs under [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries). Any other spending it makes to influence a selection follows this section.
+- **Political parties:** A [Political Party](z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s28-political-party) that spends with its own candidates or nominees is not a third party, because that spending counts as theirs under [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries). Any other spending it makes to influence a selection follows this section.
 - **Default limit:** ten percent of the spending limit that applies to the candidate or nominee the spending targets.
 - Where the adopter sets no such spending limit, it must set a third-party limit itself and publish its reasons. There is no default in that case.
 

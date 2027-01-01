@@ -12,8 +12,8 @@
 质疑从收到时起按以下条件处理。
 
 - **状态与转送**
-  - **状态并非暂停。** [*Under challenge*](definitions/accountability_and_redress.md#defa-s124-under-challenge)是一种状态。记录仍可查阅，旧版本仍保留，仅在争议席或论坛下令时才暂停为 10-F 效果而依赖被质疑版本。
-  - **记录、设状态、通知、转送。** [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability)并非始于论坛。受影响方将对记录、版本或所称效果的争议提交保管者、记录开启机关或机构任何部门时，保管者一收到即须：
+  - **状态并非暂停。** [*Under challenge*](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s124-under-challenge)是一种状态。记录仍可查阅，旧版本仍保留，仅在争议席或论坛下令时才暂停为 10-F 效果而依赖被质疑版本。
+  - **记录、设状态、通知、转送。** [Contestability](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)并非始于论坛。受影响方将对记录、版本或所称效果的争议提交保管者、记录开启机关或机构任何部门时，保管者一收到即须：
     - **记录。** 依上述*注明归属的录入*将质疑记入记录。
     - **设状态。** 依**6.1 节**将审查状态设为*受质疑中*。
     - **通知。** 通知对象及任何主张者；并且

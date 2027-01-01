@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Referências</span></strong></summary>
 
 - Origem: [Capítulo Dois §4.1 Lidar com o risco](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- Ler junto com: [Regra unidirecional de estatísticas](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- Ler junto com: [Regra unidirecional de estatísticas](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

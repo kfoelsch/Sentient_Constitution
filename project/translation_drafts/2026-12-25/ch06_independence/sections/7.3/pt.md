@@ -11,9 +11,9 @@ Uma empresa administrada por uma única entidade senciente ou por poucas pode co
 
 **Independência do grupo:**
 
-- **Independência em relação à empresa:** O titular é [independente](definitions/governance_architecture.md#independence) da empresa iniciadora. Está fora da [Linha de Controle Material](definitions/governance_architecture.md#defa-s48-material-control-line) da empresa, e nada decidido no ato lhe confere interesse. Um fornecedor, credor, locador ou cliente de quem a empresa depende não é independente em um ato relativo a essa dependência, como uma disputa sobre o próprio contrato do fornecedor, pois o ato também decide algo que o afeta.
+- **Independência em relação à empresa:** O titular é [independente](definitions/subcore_03.accountability_governance_architecture.md#independence) da empresa iniciadora. Está fora da [Linha de Controle Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) da empresa, e nada decidido no ato lhe confere interesse. Um fornecedor, credor, locador ou cliente de quem a empresa depende não é independente em um ato relativo a essa dependência, como uma disputa sobre o próprio contrato do fornecedor, pois o ato também decide algo que o afeta.
 
-- **Um mapa para o grupo:** O grupo publica um [Mapa de funções da Carta](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) para os assentos que hospeda, e cada membro pode adotá-lo por referência. O mapa próprio de cada membro ainda indica seu substituto e sua via independente.
+- **Um mapa para o grupo:** O grupo publica um [Mapa de funções da Carta](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) para os assentos que hospeda, e cada membro pode adotá-lo por referência. O mapa próprio de cada membro ainda indica seu substituto e sua via independente.
 
 - **Servir uns aos outros:** Os membros podem ocupar os assentos uns dos outros em atos diferentes. Dois membros não podem revisar os atos um do outro como uma dupla fechada, e um rodízio não pode encaminhar um ato a um titular dentro da linha de controle de quem o iniciou.
 
@@ -29,7 +29,7 @@ Uma empresa administrada por uma única entidade senciente ou por poucas pode co
 - **Limites de admissão:** O grupo pode recusar ou adiar um candidato por um motivo ligado ao que consegue atender, para nunca ser obrigado a assumir mais do que comporta. Esses motivos incluem:
   - **Capacidade:** o volume previsto de atos materialmente vinculantes do candidato consumiria a capacidade de que os membros atuais dependem. O grupo pode limitar o volume aceito de qualquer membro ou manter uma lista de espera;
   - **Adequação:** o tipo ou a classe dos atos do candidato está fora das qualificações e da capacidade de pessoal dos titulares do grupo, como um trabalho que exige mais redundância de competência do que o grupo possui ([§7.6](#76-stake-class-and-what-does-not-justify-a-merger));
-  - **Independência:** os titulares do grupo não poderiam atender os atos do candidato com independência, pois o candidato está dentro da [Linha de Controle Material](definitions/governance_architecture.md#defa-s48-material-control-line) de um deles; e
+  - **Independência:** os titulares do grupo não poderiam atender os atos do candidato com independência, pois o candidato está dentro da [Linha de Controle Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) de um deles; e
   - **Conduta:** o candidato já violou as condições publicadas do grupo ou não aceita cumpri-las.
 
 - **Aplicação dos limites:** Todo limite de admissão:
@@ -41,7 +41,7 @@ Uma empresa administrada por uma única entidade senciente ou por poucas pode co
 
 **Custo, saída e dados:**
 
-- **Sem armadilha:** Os termos do grupo não podem tornar o assento um custo que a empresa não consiga suportar ([Ônus Evitável](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+- **Sem armadilha:** Os termos do grupo não podem tornar o assento um custo que a empresa não consiga suportar ([Ônus Evitável](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
 
 - **Saída:** O membro que sai leva seus registros. O grupo não pode retê-los nem condicionar a saída a deixá-los para trás. O grupo:
   - fornece ao membro uma exportação completa de seus Registros de Atos e dos dados neles contidos, em formato utilizável pelo membro ou por um novo anfitrião ([S4-B §7.2](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability)), e informa antecipadamente qualquer limite legal à exportação;

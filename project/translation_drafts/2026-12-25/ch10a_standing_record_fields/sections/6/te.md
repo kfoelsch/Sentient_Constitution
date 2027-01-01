@@ -31,7 +31,7 @@
 అటువంటి స్థితి రికార్డులో
 
 - **ఎవరు కోరవచ్చు:**
-  - ఒంటరిగా పనిచేసే సంవేదనాశీలునికి తన సహకార రికార్డు కోరడానికి బృందం, సంస్థ, [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) లేదా [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) అవసరం లేదు. అప్పుడు
+  - ఒంటరిగా పనిచేసే సంవేదనాశీలునికి తన సహకార రికార్డు కోరడానికి బృందం, సంస్థ, [System Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) లేదా [Institutional Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) అవసరం లేదు. అప్పుడు
     - **స్థానాలు:**
       - **ఎవరు కోరుతారు:** విషయం, హక్కుదారుగా తమ అభ్యర్థనకు తామే ప్రారంభ స్థానంలో ఉంటారు.
       - **స్వంత సామగ్రి:** స్వంత వివరణ, లాగ్‌లు, ఫోటోలు ఇన్‌పుట్లు మాత్రమే, ధ్రువీకరణ కాదు.
@@ -54,12 +54,12 @@
     - **పాల్గొననివారు:** లబ్ధిదారులు, పొరుగువారు, ఇతరులు [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents) ప్రకారం ధ్రువీకరణ సామగ్రిగా సాక్ష్యాలు ఇస్తారు.
     - **బృందం స్వంత లాగ్:** దాన్ని ఉంచిన సంవేదనాశీలుడు [Subcore 10-B §8.1 Recorder Statements Are Inputs](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs) ప్రకారం రికార్డరు, సాక్షి.
   - ఆధారపడే సంస్థ సంరక్షకుడు వేరైన ధ్రువీకరణ అధికారి ధ్రువీకరించిన దాన్ని నమోదు చేసి ఉంచుతాడు
-    - **ఏ స్థానమూ ఎవరు చేపట్టరాదు:** సంరక్షకుడు లేదా ధ్రువీకరణ అధికారి దావాదారు కాకూడదు, దావాదారు [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) లోనూ ఉండకూడదు.
+    - **ఏ స్థానమూ ఎవరు చేపట్టరాదు:** సంరక్షకుడు లేదా ధ్రువీకరణ అధికారి దావాదారు కాకూడదు, దావాదారు [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) లోనూ ఉండకూడదు.
     - **ఒక సంస్థ, రెండు స్థానాలు:** అదే సంస్థ ప్రచురిత చార్టర్ పాత్రల పటం, ఆడిట్ చేయగల, సవాలు చేయగల స్వతంత్రత రక్షణలతో రెండు స్థానాలను ఉంచవచ్చు.
     - **ఒకరే ఎన్నడూ కాదు:** ఏ అధికారి, సంరక్షకుడు లేదా సంవేదనాశీలుడు ఒకే రికార్డుపై రెండు విధులు చేయరాదు.
 - **బృందాలు మరియు ఉల్లంఘనలు:**
   - బృందం స్వంత స్థితి సభ్యుని దావాకు షరతు కాదు.
-    - **అనధికార బృందాలు:** [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) లేదా [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) లేని లేదా అసలు సంస్థ కాని బృందం సభ్యులను అడ్డుకోదు.
+    - **అనధికార బృందాలు:** [System Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) లేదా [Institutional Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) లేని లేదా అసలు సంస్థ కాని బృందం సభ్యులను అడ్డుకోదు.
     - **ప్రతి పాల్గొనేవారు:** బృందంలో లేదా వెలుపల చేసిన పనికి వ్యక్తిగత దావాదారుగా గుర్తింపు కోరవచ్చు.
     - **రికార్డు పరిధి:** ఇది పాల్గొనేవారి సహకారానికి సంబంధించినది, బృంద స్థితికి కాదు.
     - **ఉదాహరణ, క్విల్టింగ్ బృందం:** కొత్తగా వచ్చిన శరణార్థులకు దుప్పట్లు ఇచ్చే బృందంలో ప్రతి తయారీదారు రికార్డు కోరవచ్చు. వాటిని స్వీకరించే ఏజెన్సీ వంటి స్వతంత్ర సంస్థ ధ్రువీకరించవచ్చు. బృందానికి చార్టర్ అవసరం లేదు.
@@ -70,7 +70,7 @@
         - **వీడియో ఇన్‌పుట్:** చిత్రీకరించినవారు సాక్షి. దృశ్యం ఇన్‌పుట్ మాత్రమే, స్వయంగా ధ్రువీకరణ కాదు, దాని ఉనికి ఏదీ తెరవదు ([Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
         - **వీడియోలో సంవేదనాశీలుడు:** వారు విషయం. రికార్డు తెరిచినప్పుడు తెలియజేస్తారు, ఏ స్థానమూ చేపట్టరాదు ([Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody)).
       - **స్థానాలు:**
-        - **ధ్రువీకరణ స్థానం:** రికార్డుపై ఆధారపడేందుకు ప్రచురిత అధికారం ఉన్న స్వతంత్ర సంస్థ, ఉదాహరణకు స్థానిక లైసెన్స్ లేదా భద్రత సంస్థ, లేదా [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) వేదిక. చిత్రీకరించినవారు, బార్ యజమాని దావాదారు అయితే లేదా దావాదారు [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) లో ఉంటే మినహాయించాలి.
+        - **ధ్రువీకరణ స్థానం:** రికార్డుపై ఆధారపడేందుకు ప్రచురిత అధికారం ఉన్న స్వతంత్ర సంస్థ, ఉదాహరణకు స్థానిక లైసెన్స్ లేదా భద్రత సంస్థ, లేదా [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) వేదిక. చిత్రీకరించినవారు, బార్ యజమాని దావాదారు అయితే లేదా దావాదారు [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) లో ఉంటే మినహాయించాలి.
         - **నమోదు, సంరక్షణ, సవాలు:** వేరైన సంరక్షకుడు నమోదు చేసి ఉంచుతాడు. సవాలు [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) ప్రకారం సవాలు స్థానానికి లేదా వేదికకు వెళుతుంది, ధ్రువీకరణ సంస్థకు తిరిగి కాదు.
 - **అడ్డగించడం:**
   - స్వతంత్ర ఆధారపడే సంస్థ ఉన్నప్పుడు అనధికార బృందానికి అందని అధికారిక సంస్థ ధ్రువీకరణను కోరే అడ్డంకి లేదా ప్రక్రియ [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) లోని ఏకపక్ష నిరోధం, విధుల విభజన కాదు.

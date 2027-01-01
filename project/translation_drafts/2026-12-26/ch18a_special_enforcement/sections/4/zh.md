@@ -19,7 +19,7 @@
 
 <br>
 
-冻结、扣押、取得和追回金钱、资金及其他资产旨在[救济](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)，即确保因违规而受害的感知主体获得应得之物，并防止资产被转移或用于造成进一步伤害。全文见[分核心18-B第3节 金钱、资产和扣押](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure)。其保障如下：
+冻结、扣押、取得和追回金钱、资金及其他资产旨在[救济](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)，即确保因违规而受害的感知主体获得应得之物，并防止资产被转移或用于造成进一步伤害。全文见[分核心18-B第3节 金钱、资产和扣押](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure)。其保障如下：
 
 - **冻结及其限制：**
   - **先冻结，且冻结须有终期：** 任何扣押之前均须先冻结，冻结期限不得超过该事项等级的最长时限（[分核心18-B第3.1节 冻结](subcore_18.020_special_enforcement_procedure.md#31-freezes)）。

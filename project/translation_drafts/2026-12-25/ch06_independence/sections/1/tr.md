@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
-- Önceki: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [Gözetim](definitions/apex_oversight_leg.md#oversight-constitutional); [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability).
+- Önceki: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional); [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability).
 - Sonraki: [§3](#3-four-seat-constitutional-requirement) – [§10](#10-relationship-to-later-processes).
 - Birlikte okuyun:
   - [S3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification);
@@ -21,17 +21,17 @@
 
 <br>
 
-*Sade bir ifadeyle: anayasal bir sürece veya önceden yetkilendirilmiş bir sistem, kurum ya da sınırlı karar alanındaki paydaş düzeyinde bir karara güvenilebilmesi için bu süreçteki görevler birbirinden ayrılmalıdır. Bu taban hem [Anayasal Sözleşme Katmanı](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) hem de [Paydaşların Sistem Katılımı](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) için geçerlidir. Bir sonuç elde etmeye çalışan algılayan, makam, yapay zekâ sistemi, paydaş organı veya temsilci; aynı zamanda bağımsız olduğu varsayılan denetimi yapamaz, bu denetimin resmî kaydını kontrol edemez veya denetime itirazı karara bağlayamaz.*
+*Sade bir ifadeyle: anayasal bir sürece veya önceden yetkilendirilmiş bir sistem, kurum ya da sınırlı karar alanındaki paydaş düzeyinde bir karara güvenilebilmesi için bu süreçteki görevler birbirinden ayrılmalıdır. Bu taban hem [Anayasal Sözleşme Katmanı](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) hem de [Paydaşların Sistem Katılımı](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) için geçerlidir. Bir sonuç elde etmeye çalışan algılayan, makam, yapay zekâ sistemi, paydaş organı veya temsilci; aynı zamanda bağımsız olduğu varsayılan denetimi yapamaz, bu denetimin resmî kaydını kontrol edemez veya denetime itirazı karara bağlayamaz.*
 
 **Amaç:** Altıncı Bölüm maddi olarak bağlayıcı bir işlemin görevlerini dört koltuğa ayırır, istemek veya hareket etmek, kontrol etmek, resmi kaydı tutmak ve itirazı dinlemek.
 
 **Rol:**
 
-- Hem [Anayasal Sözleşme Katmanı](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer)na hem de Paydaşların Sisteme Katılımına uygulanır. [Anayasal Sözleşme Katmanı](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [Paydaşların Sistem Katılımı](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
+- Hem [Anayasal Sözleşme Katmanı](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer)na hem de Paydaşların Sisteme Katılımına uygulanır. [Anayasal Sözleşme Katmanı](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [Paydaşların Sistem Katılımı](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
 - [Üçüncü Bölüm](core_03.000_definitions_home.md#chapter-three-foundational-definitions), Maddi Olarak Bağlayıcı İşlem dahil terimleri tanımlar.
 - Sonraki her anayasal süreç dört koltuğu nasıl atayıp kullandığını açıklamalıdır. Sonraki bir bölüm ayrım, çekilme, muhafaza, kurul veya inceleme için daha güçlü şartlar ekleyebilir ve §10 uyarınca bu bölümü daraltamaz.
 
-**Bölüm kapsamı:** Bu bölüm Üçüncü Bölümün tanımladığı her Maddi Olarak Bağlayıcı İşleme uygulanır, bunlara şunlar dahildir [Maddi Açıdan Bağlayıcı Eylem](definitions/governance_architecture.md#defa-s33-materially-binding-act)
+**Bölüm kapsamı:** Bu bölüm Üçüncü Bölümün tanımladığı her Maddi Olarak Bağlayıcı İşleme uygulanır, bunlara şunlar dahildir [Maddi Açıdan Bağlayıcı Eylem](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)
 
 - bir karar;
 - yetkilendirme veya belgelendirme;
@@ -57,4 +57,4 @@ Bu bölümdeki koltuklar, belirli bir eylem için kimin ne yapabileceğini tanı
 
 Bağımsız Organ olarak adlandırılan bir organın genel bağımsızlık gerekleri burada yer alır [Yedinci Bölüm](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
 
-**Kapsam dışı:** Bu bölüm P Sınıfı İşletici Tarafa uygulanmaz. Eylemleri [özel birim](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit)inde, tek bir duyarlı varlıkta, hanede veya tüm üyelerin seçtiği sınırlı özel çevrede kalır. Eylemlerine başkalarının uyması gereken veya kesinleşmiş diye güvenebileceği taraf, CS-8.305 ve Subcore 8-A uyarınca en az L Sınıfıdır. Bilgisayarlı tek bir duyarlı varlığın ikinci koltuk sahibine ihtiyacı yoktur. Gereklilik maddi olarak bağlayıcı işlem yapılan günden itibaren geçerlidir.
+**Kapsam dışı:** Bu bölüm P Sınıfı İşletici Tarafa uygulanmaz. Eylemleri [özel birim](definitions/subcore_03.oversight_materiality_and_scrutiny.md#domain-specific-materiality-private-unit)inde, tek bir duyarlı varlıkta, hanede veya tüm üyelerin seçtiği sınırlı özel çevrede kalır. Eylemlerine başkalarının uyması gereken veya kesinleşmiş diye güvenebileceği taraf, CS-8.305 ve Subcore 8-A uyarınca en az L Sınıfıdır. Bilgisayarlı tek bir duyarlı varlığın ikinci koltuk sahibine ihtiyacı yoktur. Gereklilik maddi olarak bağlayıcı işlem yapılan günden itibaren geçerlidir.

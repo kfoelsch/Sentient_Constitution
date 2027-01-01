@@ -12,5 +12,5 @@
 
 - 临时条目和临时许可得到确定或替换；
 - 临时权力终止；
-- [采纳章程](definitions/adoption_and_transition.md#defc-i1-adoption-charter)公布；以及
-- [采纳转型记录](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)连同完整历史一并归档。
+- [采纳章程](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)公布；以及
+- [采纳转型记录](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record)连同完整历史一并归档。

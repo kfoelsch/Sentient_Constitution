@@ -15,7 +15,7 @@
 **บทบาท:** ตำแหน่งของบทนี้
 - บทนี้ทำงานร่วมกับ [บทที่สิบห้า](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) ซึ่งกำกับเวที กำหนดเขตอำนาจปกติ เปิดคดี และย้ายเรื่องระหว่างเวที ให้อ่านทั้งสองบทร่วมกัน
 - กรอบเวลาใน [§5 การแก้ไขทันเวลา ระดับสาระสำคัญ และวินัยป้องกันความล่าช้า](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) เป็นตารางเวลาเดียวที่บทอื่นอ้างถึง
-- วิธีดำเนินการตาม [คำสั่งที่ผูกพัน](definitions/accountability_and_redress.md#defa-s14-binding-order) อยู่ใน [บทที่สิบแปด การบังคับใช้](core_17.000_enforcement.md#chapter-eighteen-enforcement)
+- วิธีดำเนินการตาม [คำสั่งที่ผูกพัน](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) อยู่ใน [บทที่สิบแปด การบังคับใช้](core_17.000_enforcement.md#chapter-eighteen-enforcement)
 
 **ขอบเขตของบท:** ครอบคลุมเรื่องต่อไปนี้
 

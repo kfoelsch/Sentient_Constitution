@@ -10,12 +10,12 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <summary><strong><span style="color: #2563eb;">سراغ رسانی</span></strong></summary>
 
 - بالائی حوالے: [آرٹیکل XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity).
-- اصل اختیار: قبولیت کی منتقلی کا دروازہ. [قبولیت کی منتقلی کے دروازے کے معیار](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- اصل اختیار: قبولیت کی منتقلی کا دروازہ. [قبولیت کی منتقلی کے دروازے کے معیار](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 - ساتھ پڑھیں:
-  - [قبولیت کی منتقلی کے دروازے کے معیار](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
-  - [آڈٹ پذیری](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [اعتراض پذیری](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [واپسی کی صلاحیت](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [قبولیت کی منتقلی کے دروازے کے معیار](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria),
+  - [آڈٹ پذیری](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [اعتراض پذیری](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [واپسی کی صلاحیت](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -33,7 +33,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - **یہ کیا ہے**
   - **دائرے میں:**
     - **شامل ہے:** یہ آرٹیکل XXXIII-A کے تحت منصوبے کے دو مرحلوں کے بیچ یا قبولیت کا دائرہ بڑھانے سے پہلے کا مقام ہے۔ ایک ادارے کے مختلف مراحل کے الگ دروازے ہو سکتے ہیں۔
-    - **قاعدہ:** ہر دروازے پر منصوبہ اسی مرحلے کے [قبولیت کی منتقلی کے دروازے کے معیار](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) پورے ہونے پر آگے بڑھتا ہے۔ ورنہ رک جاتا ہے۔
+    - **قاعدہ:** ہر دروازے پر منصوبہ اسی مرحلے کے [قبولیت کی منتقلی کے دروازے کے معیار](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) پورے ہونے پر آگے بڑھتا ہے۔ ورنہ رک جاتا ہے۔
   - **دائرے سے باہر:**
     - عام سنگ میل جو آئینی عمل کھولتے یا بڑھاتے نہیں
     - شائع شدہ معیار کے بغیر صوابدیدی منظوری
@@ -44,11 +44,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-a"></a>
 
 - **پیمائش اور جائزہ**
-  - **بنیادی پیمانہ:** [نگرانی کی پیمائش کا خاندان](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **بنیادی پیمانہ:** [نگرانی کی پیمائش کا خاندان](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **بنیادی جائزہ:** عمل کے ریکارڈ سے تصدیق کریں کہ شائع شدہ معیار پر درج فیصلے کے بغیر منصوبہ آگے نہیں بڑھ سکتا تھا اور فیصلہ، شواہد اور تاریخ متاثرین کو نظر آتے ہیں۔
 
-  - **ثانوی پیمانہ:** [قبولیت کی منتقلی کے دروازے کے معیار](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [آڈٹ پذیری](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [اعتراض پذیری](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - **ثانوی پیمانہ:** [قبولیت کی منتقلی کے دروازے کے معیار](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), [آڈٹ پذیری](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability), [اعتراض پذیری](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
 
     **ثانوی جائزہ:** بنیادی جائزے کے ساتھ دیکھیں کہ متاثرین فیصلے کو چیلنج کر سکے اور آیا دروازہ پار کیے بغیر قبولیت کا دائرہ بڑھایا گیا۔
 

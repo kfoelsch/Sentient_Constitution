@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 이미 승인된 시스템, 기관 또는 결정 영역의 일반 분쟁은 두 단계로 진행된다.
 
-- 먼저 이의와 적법 절차를 위한 공표된 [시스템 이해관계자 참여](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) 경로를 이용한다.
+- 먼저 이의와 적법 절차를 위한 공표된 [시스템 이해관계자 참여](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) 경로를 이용한다.
 - 다음 경우 이 장은 **제4절**에 따라 주요 쟁점에 맞는 기관으로 사안을 보낸다.
   - 결과에 여전히 다툼이 있다;
   - 경로가 없다;

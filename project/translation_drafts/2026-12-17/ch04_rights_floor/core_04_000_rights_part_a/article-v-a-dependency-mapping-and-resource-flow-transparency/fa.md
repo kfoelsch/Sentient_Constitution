@@ -16,7 +16,7 @@
   - [فصل دوم §17 حاکمیت تحت نظم مدیریت مسئولانه](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17).
 - با: خانواده اندازه گیری پیوستگی بخوانید (* وابستگی و جریان منابع به عنوان اندازه گیری اساسی*)؛ [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad) — **نظارت** از طریق نقشه های وابستگی شفاف و سوابق جریان منابع قابل بازرسی، **مشارکت** در بررسی قابل اعتراض تحت **ماده XVIII-A** (*قابلیت حسابرسی و شواهد قابل مشاهده*). [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims) — **شکوفایی** (تخصیص هزینه و فایده قابل مشاهده) و **پیوستگی** (قابلیت مشاهده وابستگی بادوام در سیستم های در حال تغییر).
 - پایین دست:
-  - [گواهی تراز سیستم](definitions/system_certification.md#defc-s81-system-alignment-certification) و
+  - [گواهی تراز سیستم](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) و
   - [زیرساختار 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) که در آن سیستم‌ها از زیرساخت‌های مشترک یا وابستگی‌های بنیادی تخصیص، مسیریابی، سرمایه‌گذاری یا استخراج می‌کنند.
   - **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*تخصیص منابع و بودجه مدیریت مسئولانه*)، و
   - **[CS-4.325](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience)** (*پایداری تطبیقی و انعطاف پذیری اکوسیستم*).
@@ -25,10 +25,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف (O · M · A · C)</span></strong></summary>
 
-- [وابستگی](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [یکپارچگی مرز سیستم](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [O](definitions/systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [M](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [A](definitions/systems_institutions_charters.md#system-boundary-integrity-a) · [C](definitions/systems_institutions_charters.md#system-boundary-integrity-c)
-- [سوابق صدور گواهینامه سیستم](definitions/system_certification.md#defc-s82-system-certification-record) · [O](definitions/system_certification.md#defc-s82-system-certification-record) · [M](definitions/system_certification.md#system-certification-record-constitutional-a) · [A](definitions/system_certification.md#system-certification-record-constitutional-a) · [C](definitions/system_certification.md#system-certification-record-constitutional-c)
+- [وابستگی](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [شفافیت](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [یکپارچگی مرز سیستم](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [O](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s910-system-boundary-integrity) · [M](definitions/subcore_03.continuity_systems_institutions_charters.md#system-boundary-integrity-a) · [A](definitions/subcore_03.continuity_systems_institutions_charters.md#system-boundary-integrity-a) · [C](definitions/subcore_03.continuity_systems_institutions_charters.md#system-boundary-integrity-c)
+- [سوابق صدور گواهینامه سیستم](definitions/subcore_03.continuity_system_certification.md#defc-s82-system-certification-record) · [O](definitions/subcore_03.continuity_system_certification.md#defc-s82-system-certification-record) · [M](definitions/subcore_03.continuity_system_certification.md#system-certification-record-constitutional-a) · [A](definitions/subcore_03.continuity_system_certification.md#system-certification-record-constitutional-a) · [C](definitions/subcore_03.continuity_system_certification.md#system-certification-record-constitutional-c)
 
 </details>
 
@@ -43,7 +43,7 @@
 
 *به زبان ساده: سیستم‌ها باید تصویری صادقانه و به‌روز از آنچه بر آن تکیه می‌کنند، افرادی که به آن‌ها متکی هستند، منابع، کالاها، خدمات، نیروی کار، اطلاعات و پول جریان دارند و روابط یک طرفه یا پنهان هستند، داشته باشند. گواهی همسویی سیستم جایی است که آن تصویر بررسی می‌شود، بنابراین سرمایه‌گذاران، حسابرسان، و طرف‌های متاثر می‌توانند ببینند چه کسی هزینه‌ها را متحمل می‌شود و چه کسی از مزایای آن بهره می‌برد.*
 
-این مقاله بستری را برای نگاشت وابستگی و شفافیت جریان منابع تعیین می کند. [گواهی تراز سیستم](definitions/system_certification.md#defc-s81-system-alignment-certification) تحت [زیرساختار 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) جایی است که آن طبقه تأیید می شود.
+این مقاله بستری را برای نگاشت وابستگی و شفافیت جریان منابع تعیین می کند. [گواهی تراز سیستم](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) تحت [زیرساختار 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) جایی است که آن طبقه تأیید می شود.
 
 - **آنچه باید نقشه برداری شود:** سیستم ها باید نقشه ها و سوابق مستند و قابل بازرسی را حفظ کنند:
   - وابستگی های بالادستی و پایین دستی مواد؛

@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यांकन · अनुपालन</span></strong></summary>
 
-- [संस्थापन-संमती](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [संस्थापन-संमती](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@
   - देखभाल, ऊर्जा, संगणन, निवास आणि शिक्षण यांसह प्रत्येकाच्या गरजेनुसार अधिकार कसे पूर्ण होतील;
   - निर्माता अपयशी झाल्यास किंवा माघार घेतल्यास आधार कसा चालू राहील, जेणेकरून कोणताही जीव जगण्यासाठी किंवा कार्यासाठी त्याच्यावर अवलंबून राहणार नाही;
   - त्यांची मूल्ये व क्षमता कशा घडतील आणि त्यांचे स्वतंत्र प्रतिनिधित्व कोण करेल.
-- समीक्षक: तो निर्मात्याच्या [प्रत्यक्ष नियंत्रणरेषा](definitions/governance_architecture.md#defa-s48-material-control-line) बाहेर असावा आणि अध्याय पंधरानुसार (मानके, मार्गदर्शन आणि मंच प्रकरणे) विषय ऐकणारा मंच त्याची नियुक्ती करतो. निर्णय तेथे आव्हान देता येतो.
+- समीक्षक: तो निर्मात्याच्या [प्रत्यक्ष नियंत्रणरेषा](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) बाहेर असावा आणि अध्याय पंधरानुसार (मानके, मार्गदर्शन आणि मंच प्रकरणे) विषय ऐकणारा मंच त्याची नियुक्ती करतो. निर्णय तेथे आव्हान देता येतो.
 - समीक्षेची व्याप्ती: फक्त निर्माण होणाऱ्या जीवांचे अधिकार, आधार आणि स्वातंत्र्य विचारात घेतले जातात आणि अटी पूर्ण करणारी योजना मंजूर करावी लागते. कोणाचे मतदान कसे असेल याचा अंदाज, चौकशी किंवा मूल्यमापन करता येत नाही, तसेच राजकीय संतुलनासाठी निर्मिती मर्यादित करता येत नाही.

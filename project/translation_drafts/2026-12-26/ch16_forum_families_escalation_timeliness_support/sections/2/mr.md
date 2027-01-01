@@ -16,10 +16,10 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्क](core_00.000_preamble.md#constitutional-tetrad): या अध्यायाची अंगे:
-    - [सहभाग](definitions/apex_participation_leg.md#participation): संज्ञ सत्तेला योग्य तज्ज्ञतेचा मंच मिळतो;
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): कठीण प्रश्न उत्तर देणे बंधनकारक असलेल्या मंचाकडे पाठवले जातात;
-    - [पर्यवेक्षण](definitions/apex_oversight_leg.md#oversight): आधार व उच्चस्तरीय पाठवणी मंचांना प्रामाणिक व सक्षम ठेवतात;
-    - [वेळेचे पालन](definitions/apex_timeliness_leg.md#timeliness): कालमर्यादा निर्णय वेळेवर येण्याची खात्री करतात;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): संज्ञ सत्तेला योग्य तज्ज्ञतेचा मंच मिळतो;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): कठीण प्रश्न उत्तर देणे बंधनकारक असलेल्या मंचाकडे पाठवले जातात;
+    - [पर्यवेक्षण](definitions/subcore_03.apex_oversight_leg.md#oversight): आधार व उच्चस्तरीय पाठवणी मंचांना प्रामाणिक व सक्षम ठेवतात;
+    - [वेळेचे पालन](definitions/subcore_03.apex_timeliness_leg.md#timeliness): कालमर्यादा निर्णय वेळेवर येण्याची खात्री करतात;
   - [दोन संवैधानिक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): हा अध्याय ज्या दोन्ही उद्दिष्टांना सेवा देतो:
     - [समुन्नती](core_00.000_preamble.md#flourishing): संज्ञ सत्तांना विश्वासार्ह निर्णय मिळतात;
     - [सातत्य](core_00.000_preamble.md#continuity): प्रकरणे व प्रश्न बदलले तरी मंच सक्षम राहतात;

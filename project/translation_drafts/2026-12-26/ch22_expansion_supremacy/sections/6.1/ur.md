@@ -12,7 +12,7 @@
 
 - سابقہ حوالے: [§6](#6-disputes-involving-external-legal-orders) بیرونی تنازعے کا خاکہ۔
 - بعد میں: [§6.2](#62-preserved-internal-review-pathways) جب بیرونی عمل سست یا ناکافی ہو۔
-- ساتھ پڑھیں: سچائی اور جانچ کے قابل ہونے کی ذمہ داریاں [ذیلی حصے 3-A تا 3-C](subcore_03.010_definition_structure.md)، [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation) اور [باب چہارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) میں جہاں ریکارڈ محفوظ کرنے پر لاگو ہوں۔
+- ساتھ پڑھیں: سچائی اور جانچ کے قابل ہونے کی ذمہ داریاں [ذیلی حصے 3-A تا 3-C](subcore_03.010_definition_structure.md)، [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) اور [باب چہارم](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) میں جہاں ریکارڈ محفوظ کرنے پر لاگو ہوں۔
 </details>
 
 <br>

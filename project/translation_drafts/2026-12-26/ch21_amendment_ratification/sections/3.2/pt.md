@@ -12,7 +12,7 @@
 
 - Referências anteriores:
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) escrutínio elevado;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Teste Procedimental 2 e [Integridade da Publicação da Proposta](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Teste Procedimental 2 e [Integridade da Publicação da Proposta](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [Capítulo Dois §16.7 Dever de Representar Interesses das Partes Interessadas](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7) (dever dos custodiantes para com os afetados pelo sistema);
   - [Capítulo Vinte §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (20.000 §4)Teste Substantivo 1 e quem o decide.
 - Referências posteriores: [§10](#10-provisional-effect-rule) efeito provisório; [§3.3](#33-recorded-effectiveness) vigência registrada.

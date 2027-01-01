@@ -25,9 +25,9 @@ Một thể chế thường mạnh hơn bất kỳ chủ thể có cảm nhận 
 
 - Lời mở đầu:
   - [Bộ tứ hiến định](core_00.000_preamble.md#constitutional-tetrad): các mặt mà tệp này bao quát:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): thể chế chịu trách nhiệm trước các vị trí mà nó không kiểm soát;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): các diễn đàn độc lập chủ trì và xác minh từng phần rà soát;
-    - [Tham gia](definitions/apex_participation_leg.md#participation): thành viên, người lao động, người dùng và cộng đồng bị ảnh hưởng nộp bằng chứng, ẩn danh khi cần;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): thể chế chịu trách nhiệm trước các vị trí mà nó không kiểm soát;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): các diễn đàn độc lập chủ trì và xác minh từng phần rà soát;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): thành viên, người lao động, người dùng và cộng đồng bị ảnh hưởng nộp bằng chứng, ẩn danh khi cần;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà tệp này phục vụ:
     - [Phát triển hưng thịnh](core_00.000_preamble.md#flourishing): các chủ thể có cảm nhận có thể dựa vào địa vị đã được chứng nhận của thể chế;
     - [Tính liên tục](core_00.000_preamble.md#continuity): các thiếu sót được phát hiện và sửa chữa trước khi lan sang các hệ thống của thể chế;

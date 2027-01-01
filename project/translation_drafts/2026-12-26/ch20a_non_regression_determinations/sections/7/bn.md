@@ -23,7 +23,7 @@
 
 - উচ্চতর যাচাই;
 - বাস্তবিকভাবে প্রয়োজন হলে অন্তর্বর্তী স্থগিতাদেশ;
-- [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation); এবং
+- [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); এবং
 - প্রতিকার প্রকাশ।
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

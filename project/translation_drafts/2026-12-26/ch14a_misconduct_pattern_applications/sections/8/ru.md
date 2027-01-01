@@ -34,28 +34,28 @@
 - Тематическое направление (обязательное совместное чтение): [Глава Двенадцать §4.5 Специальные ограничения](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Вопрос 3: направление блокировок обусловленных путей для той же группы фактов, только общие блокировки; служба форума лишь при затрагивании целостности форума*); [Подъядро 10-F §4.4 Порядок обработки](subcore_10.060_standing_integration.md#44-processing-order) (S10-F §4.4) (*вход в проверку антиконституционного проступка*).
 - Читать вместе с:
   - **Подотчетность и оспаривание:**
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability),
-    - [Возможность оспаривания](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [Препятствование](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [Возможность оспаривания](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [Препятствование](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **Захват и аудит:**
-    - [Захват путей разрешения](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [Проверяемость аудитом](definitions/transparency_and_audit.md#defo11-auditability),
+    - [Захват путей разрешения](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [Проверяемость аудитом](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **Доказательства и своевременность:**
-    - [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation), и
-    - [Своевременное разрешение](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), и
+    - [Своевременное разрешение](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Определения (O · M · A · C)</span></strong></summary>
 
-- [Подотчетность](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Препятствование](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [Возможность оспаривания](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Захват путей разрешения](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [Проверяемость аудитом](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [Своевременное разрешение](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Препятствование](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [Возможность оспаривания](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Захват путей разрешения](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [Проверяемость аудитом](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [Своевременное разрешение](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *Проще говоря, атака на механизмы подотчетности — доказательства, проверку, форумы, реестры правоспособности, сроки возмещения или пути оспаривания — не является седьмым критерием. Если подтвержденное воздействие уже занимает высшую позицию, применяются те же шесть проверок. Обычное препятствование ниже этих позиций остается в обычном процессе правоспособности.*
 
-**Препятствование подотчетности** не является отдельным критерием ACMD. Оно обозначает проверенное **деяние**, отключающее механизмы подотчетности: целостность доказательств, проверку, форумный процесс, реестры правоспособности, сроки возмещения или пути оспаривания и защиты. Его следует отличать от [Захват путей разрешения](definitions/capture_and_resistance.md#capture-of-resolution-pathways), часто обозначающего структурное состояние. Этот раздел оценивает деяние, которое создает, поддерживает или использует такое отключение.
+**Препятствование подотчетности** не является отдельным критерием ACMD. Оно обозначает проверенное **деяние**, отключающее механизмы подотчетности: целостность доказательств, проверку, форумный процесс, реестры правоспособности, сроки возмещения или пути оспаривания и защиты. Его следует отличать от [Захват путей разрешения](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways), часто обозначающего структурное состояние. Этот раздел оценивает деяние, которое создает, поддерживает или использует такое отключение.
 
 **Молчание не является препятствованием:** использование чувствующим существом права на молчание по [**Статья XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Право на молчание*) никогда не препятствует подотчетности. Уничтожение, сокрытие или фальсификация записей и доказательств препятствует ей.
 

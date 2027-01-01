@@ -9,5 +9,5 @@
 
 ##### 4.7.1 मंच प्रकरण नोंद
 
-खुल्या वादावरील मंचाची स्वतःची फाइल [**मंच प्रकरण नोंद**](definitions/forums_and_routing.md#defa25-forum-case-record) आहे, तिची व्याख्या [पंधरावे प्रकरण §5 मंच प्रकरणे: प्रवेश, स्थाने, नोंदी व आक्षेप](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) मध्ये आहे. ती **स्थान नोंद नाही**.
+खुल्या वादावरील मंचाची स्वतःची फाइल [**मंच प्रकरण नोंद**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) आहे, तिची व्याख्या [पंधरावे प्रकरण §5 मंच प्रकरणे: प्रवेश, स्थाने, नोंदी व आक्षेप](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) मध्ये आहे. ती **स्थान नोंद नाही**.
 

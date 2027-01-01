@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ (O · M · A · C)</span></strong></summary>
 
-- [मान्यता-प्राप्त चेतन प्राणी](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/living_conditions_and_belonging.md#recognized-sentient-c)
-- [गैर-राज्यहीनता](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
-- [चेतनता के आधार पर बहिष्कार निषेध](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#sentience-non-exclusion-c)
+- [मान्यता-प्राप्त चेतन प्राणी](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#recognized-sentient-c)
+- [गैर-राज्यहीनता](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [चेतनता के आधार पर बहिष्कार निषेध](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *सरल शब्दों में: इस संविधान को अपनाने और चेतन प्राणियों को मान्यता देने के लिए किसी समुदाय को भूमि पर नियंत्रण रखने की जरूरत नहीं है। आप कहीं भी रहते हों या जिस भी आधार-तंत्र पर चलते हों, आपको मान्यता पाने, भाग लेने, योगदान देने, दर्जा बनाने और न्यायपूर्ण उपाय पाने का वास्तविक मार्ग मिलता है; भूगोल रास्ता नहीं रोक सकता।*
 
-[मान्यता-प्राप्त चेतन प्राणी](definitions/living_conditions_and_belonging.md#defp-s53-recognized-sentient) वह कोई भी चेतन प्राणी है जिसे इसे अपनाने वाली व्यवस्था—क्षेत्रीय, आभासी या संघबद्ध—इस संविधान के अधीन आधारभूत अधिकार-तल संरक्षण, दर्जा-निर्णयन और निवारण के मार्गों का धारक मानती है, चाहे उसका भौतिक स्थान या आधार-तंत्र कुछ भी हो।
+[मान्यता-प्राप्त चेतन प्राणी](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s53-recognized-sentient) वह कोई भी चेतन प्राणी है जिसे इसे अपनाने वाली व्यवस्था—क्षेत्रीय, आभासी या संघबद्ध—इस संविधान के अधीन आधारभूत अधिकार-तल संरक्षण, दर्जा-निर्णयन और निवारण के मार्गों का धारक मानती है, चाहे उसका भौतिक स्थान या आधार-तंत्र कुछ भी हो।
 
 **आभासी और भूगोल-स्वतंत्र भागीदारी:**
 
@@ -34,7 +34,7 @@
 - **कहीं से भी भाग लें और योगदान दें:** हर मान्यता-प्राप्त चेतन प्राणी को भूगोल से स्वतंत्र वास्तविक मार्ग प्राप्त है, जिससे वह:
   - गैर-क्षेत्रीय सामुदायिक जीवन, विचार-विमर्श और स्वैच्छिक संघों में भाग ले;
   - **अनुच्छेद XXVIII** (*दर्जा और भागीदारी की स्थिति*) के अधीन काम, अनुसंधान, संरक्षकता और विशेषज्ञता का योगदान दे तथा योगदान-आधारित दर्जा और योग्यता स्वीकृतियाँ अर्जित करे; और
-  - स्वतंत्र मंचों तथा [निवारण और सुधार](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) तक पहुँच पाए।
+  - स्वतंत्र मंचों तथा [निवारण और सुधार](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) तक पहुँच पाए।
 
   भौतिक सीमाओं, किसी बाहरी राज्य की नागरिकता, भौतिक निवास के अभाव या आधार-तंत्र का उपयोग किसी चेतन प्राणी को किसी आभासी या गैर-क्षेत्रीय अंगीकार करने वाले समुदाय में मान्यता माँगने, भाग लेने या योगदान देने से रोकने के लिए नहीं किया जा सकता।
 - **गैर-क्षेत्रीय भागीदारी और स्थानीय क्षेत्रीय मताधिकार:** मान्यता आधारभूत अधिकार-तल दर्जे, योगदान के मार्गों और गैर-क्षेत्रीय सामुदायिक भागीदारी को सुनिश्चित करती है। जहाँ अंगीकार करने वाली व्यवस्था भौतिक क्षेत्र (जैसे भूमि, स्थानीय बुनियादी ढाँचे या भौतिक निवास) का भी शासन करती है, वहाँ वह **अनुच्छेद X-B** (*शासन में भागीदारी और मतदान का अधिकार*) और [उपकोर 19-C मतदान का अधिकार](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) के अधीन केवल स्थानीय क्षेत्रीय मतदान या भौतिक मेजबानी को स्थानीय हित या निवास से जोड़ सकती है, बशर्ते इससे मान्यता-प्राप्त चेतन प्राणी के आधारभूत अधिकार, योगदान-श्रेय या गैर-क्षेत्रीय भागीदारी कम न हों।

@@ -41,4 +41,4 @@
     - قبضہ؛ یا
     - طریقہ کار کی تحریف۔
 
-**آئینی مشاورت میں نوجوان نشست:** آئین کی مجوزہ ترمیم یا [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) پر مشاورت کے لیے قرعے سے چنا ادارہ کم از کم ایک [Youth Seat](definitions/development_family_care.md#defp34-youth-seat) رکھتا ہے، کیونکہ آئینی تبدیلی نوجوانوں کو سب سے طویل مدت باندھتی ہے۔ نشست باقی قرعے کے انہی شائع شدہ قواعد کے تحت اہل افراد کے الگ قرعے سے بھرتی ہے۔
+**آئینی مشاورت میں نوجوان نشست:** آئین کی مجوزہ ترمیم یا [Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) پر مشاورت کے لیے قرعے سے چنا ادارہ کم از کم ایک [Youth Seat](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat) رکھتا ہے، کیونکہ آئینی تبدیلی نوجوانوں کو سب سے طویل مدت باندھتی ہے۔ نشست باقی قرعے کے انہی شائع شدہ قواعد کے تحت اہل افراد کے الگ قرعے سے بھرتی ہے۔

@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ที่มา</span></strong></summary>
 
-- ต้นทาง: [สาระสำคัญเฉพาะด้าน](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [บทที่ห้า §3 เมื่อจำเป็นต้องมีกฎบัตรระบบและสถาบัน](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- ต้นทาง: [สาระสำคัญเฉพาะด้าน](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [บทที่ห้า §3 เมื่อจำเป็นต้องมีกฎบัตรระบบและสถาบัน](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - อ่านร่วมกับ: [CS-8.305 §7.4 โต้แย้งบันทึกการจัดชั้นระบบ](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record); [อนุบท 9-F §5 การโต้แย้งการรับรอง](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
 
 </details>

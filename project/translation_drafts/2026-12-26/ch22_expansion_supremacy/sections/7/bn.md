@@ -17,7 +17,7 @@
   - [অধ্যায় তেইশ §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*আদর্শ সংবিধান, কে গ্রহণ করতে পারে, গ্রহণ না করলে প্রয়োগের অর্থ* )।
 - উপধারাসমূহ: [§7.1](#71-non-displacement-and-limited-binding-effect); [§7.2](#72-alignment-when-used-within-external-legal-frameworks)।
 - নিম্নসূত্র: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) এখানে বলা সীমিত বাধ্যতামূলক প্রভাবের মধ্যেই প্রযোজ্য; [অধ্যায় একুশ §12](core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12) একমাত্র গ্রহণ পদ্ধতি থাকে।
-- একসঙ্গে পড়ুন: [কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ ক্রম](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*বৈধ উৎস, গ্রহণ ও শাসন স্তরের পরিসরে সর্বোচ্চতা*); [অধ্যায় তেইশ §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*আংশিক গ্রহণ সত্তার ইতিমধ্যে বহন করা ভূমি, পরামর্শ বা FPIC দায় কমাবে না*)।
+- একসঙ্গে পড়ুন: [কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ ক্রম](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*বৈধ উৎস, গ্রহণ ও শাসন স্তরের পরিসরে সর্বোচ্চতা*); [অধ্যায় তেইশ §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*আংশিক গ্রহণ সত্তার ইতিমধ্যে বহন করা ভূমি, পরামর্শ বা FPIC দায় কমাবে না*)।
 </details>
 
 <br>

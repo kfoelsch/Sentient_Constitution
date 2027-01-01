@@ -13,8 +13,8 @@
 - بالادست:
   - [§3](#3-authorization-and-legitimacy-of-governing-authority) پیش‌فرض اختیاردهی؛
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) چارچوب‌های تعریف برای
-  - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity)،
-  - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) و تعریف‌های خوشه‌ای مرتبط در زمینه‌های فدرال.
+  - [Epistemic Integrity](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)،
+  - [Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) و تعریف‌های خوشه‌ای مرتبط در زمینه‌های فدرال.
 - پایین‌دست: کفایت مشروعیت به [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) پیوند دارد؛ درستکاری قابل مشاهده در ارزیابی **محور I / II** طبق [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) در موارد کاربرد وارد می‌شود.
 - همراه با: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) ردگیری تعریف‌ها تا نتایج، مشاهده‌پذیری و الزامات راستی‌آزمایی اشاره‌شده در بالا.
 </details>

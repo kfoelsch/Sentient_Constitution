@@ -26,8 +26,8 @@
 
 - - प्रस्तावना:
   - - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलमधील घटक
-    - - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): मदत व हानी सर्वांसाठी समान रीतीने मोजली जातात;
-    - - [देखरेख](definitions/apex_oversight_leg.md#oversight): सामायिक पट्टी माप निष्पक्ष लागू झाले का हे सर्वांना पाहता येऊ देते;
+    - - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): मदत व हानी सर्वांसाठी समान रीतीने मोजली जातात;
+    - - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): सामायिक पट्टी माप निष्पक्ष लागू झाले का हे सर्वांना पाहता येऊ देते;
   - - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): या फाइलची दोन्ही उद्दिष्टे
     - - [समृद्धी](core_00.000_preamble.md#flourishing): समान प्रकरणांना समान माप मिळते, हा निष्पक्षतेचा आधार;
     - - [सातत्य](core_00.000_preamble.md#continuity): स्थिर पट्टी वर्षानुवर्षे मापे तुलनीय ठेवते;

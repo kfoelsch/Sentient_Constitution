@@ -14,6 +14,6 @@
 - [corpus_institutions.md](corpus_institutions.md) (*헌법 기관*)
 - [corpus_forum.md](corpus_forum.md) (*헌법 사법 체계*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*헌법 공동 구조*)
-- [**문헌집**](definitions/corpus_and_authority.md#defi13-corpus) 항목([제3장 — 기초 정의](core_03.000_definitions_home.md#chapter-three-foundational-definitions))에 열거된 그 밖의 **이행 텍스트** 파일
+- [**문헌집**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) 항목([제3장 — 기초 정의](core_03.000_definitions_home.md#chapter-three-foundational-definitions))에 열거된 그 밖의 **이행 텍스트** 파일
 
 각 편입 이행 파일은 **제21장** (*개정과 비준*)과 이 장에 따른 기록된 채택 연쇄를 통해 **채택된 대로만** 구속력을 갖는다.

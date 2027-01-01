@@ -36,5 +36,5 @@
 
 임명 권한자의 구성원도 그들을 임명한 사람이 같은 사유와 절차로 해임할 수 있다.
 
-- **임시 정지:** 정당한 사유에 따른 해임이나 포럼 근무 자격 잠금 판단이 진행 중이면 구성원은 CF-15.410 §17 (*패널 위원 또는 의석 보유자에 대한 임시 정지*) 및 [제16장 §4 지명된 존재의 경로에 대한 임시 정지](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)에 따라서만 [임시 정지](definitions/accountability_and_redress.md#defa-s113-interim-hold)될 수 있다. 정지는 임명 권한자와 본인의 포럼 계열 외부에서 발령된다. 한 사안에서 물러나는 것부터 시작하며 참여하던 검토를 취소하거나 종료하지 않는다.
+- **임시 정지:** 정당한 사유에 따른 해임이나 포럼 근무 자격 잠금 판단이 진행 중이면 구성원은 CF-15.410 §17 (*패널 위원 또는 의석 보유자에 대한 임시 정지*) 및 [제16장 §4 지명된 존재의 경로에 대한 임시 정지](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)에 따라서만 [임시 정지](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)될 수 있다. 정지는 임명 권한자와 본인의 포럼 계열 외부에서 발령된다. 한 사안에서 물러나는 것부터 시작하며 참여하던 검토를 취소하거나 종료하지 않는다.
 - **주기적 재검증:** 대상 기관의 구성, 운영, 이의 제기를 포함한 제도 설계는 [제XXXII-A조](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*권력 고착 방지와 재검토 가능성*)에 따라 주기적으로 재검증해야 한다. 장악 위험이나 이의 제기 권리의 실패가 실질적으로 입증되면 채택 기관은 설계를 수정해야 한다.

@@ -9,5 +9,5 @@
 
 ##### 4.7.1 포럼 사건 기록
 
-열린 분쟁에 관한 포럼 자체 파일은 [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)에 정의된 [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record)이다. 이는 지위 기록이 **아니다**.
+열린 분쟁에 관한 포럼 자체 파일은 [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)에 정의된 [**forum case record**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)이다. 이는 지위 기록이 **아니다**.
 

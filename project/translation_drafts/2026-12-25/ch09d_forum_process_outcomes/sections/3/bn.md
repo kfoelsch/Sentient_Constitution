@@ -20,14 +20,14 @@
     - [অধ্যায় 16 §3.3 প্রাতিষ্ঠানিক ফোরাম](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3);
     - [অধ্যায় 15 §6 স্থানান্তর, একত্রীকরণ ও নিজ বিচারে নিষেধ](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (20.000 §6) (*ফোরামের মধ্যে নিজবিচার নিষেধের নিয়ম*);
   - **কর্মের নথি:**
-    - [গুরুত্বপূর্ণভাবে বাধ্যতামূলক কাজের নথি](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+    - [গুরুত্বপূর্ণভাবে বাধ্যতামূলক কাজের নথি](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record).
 - পরবর্তী সূত্র:
   - [§4](#4-certification-outcomes);
   - [উপ-অধ্যায় 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [উপ-অধ্যায় 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
   - [অধ্যায় 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (20.000).
 - একসঙ্গে পড়ুন:
-  - [সনদের ভূমিকা মানচিত্র](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+  - [সনদের ভূমিকা মানচিত্র](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map);
   - **CF-15.415** (*পথনির্দেশ, স্থানান্তর, সিদ্ধান্তের প্রশ্ন ও প্রতিনিধিদের আচরণ*);
   - **CF-15.425** (*সততার সুরক্ষা, দখল প্রতিরোধ ও নিজবিচার নিষেধে সহায়তা*);
   - [উপ-অধ্যায় 6-A §8 নিজের তদন্ত নয়](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).

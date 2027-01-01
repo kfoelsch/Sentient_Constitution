@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">문서집 내 위치(비규범적): 파일 구조와 읽기 규칙</span></strong></summary>
 
-> 이 파일은 감응하는 존재들의 헌법에 속합니다. [제17장 의회](core_17.000_assemblies.md#chapter-seventeen-assemblies)에 부속된 [하위 핵심](definitions/corpus_and_authority.md#subcore)이며 해당 장과 같은 효력을 갖습니다. 핵심 및 하위 핵심의 나머지 부분과 하나의 텍스트로 읽을 때만 구속력이 있습니다. 17-A에 이어지는 하위 핵심 17-B로 2026년 12월 27일 추가되었습니다.
+> 이 파일은 감응하는 존재들의 헌법에 속합니다. [제17장 의회](core_17.000_assemblies.md#chapter-seventeen-assemblies)에 부속된 [하위 핵심](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)이며 해당 장과 같은 효력을 갖습니다. 핵심 및 하위 핵심의 나머지 부분과 하나의 텍스트로 읽을 때만 구속력이 있습니다. 17-A에 이어지는 하위 핵심 17-B로 2026년 12월 27일 추가되었습니다.
 >
 > **상위 근거:** [제17장 §3 의회가 결정하는 사항](core_17.000_assemblies.md#3-what-assemblies-decide) (*예산을 채택한다*); [제III-A조](core_04.000_rights_part_a.md#article-iii-a-survival) (*생존*).
 >

@@ -15,7 +15,7 @@ Hạn chế năng lực đóng năng lực mà chủ thể dùng để thực hi
 **Khi nào hạn chế năng lực được gắn**
 
 - **Kết luận:** vi phạm đã xác minh trong đó việc dùng năng lực nêu tên là một phần vi phạm. Có năng lực hay có thể dùng nó không bao giờ là kết luận ([§4.1.2 Hạn chế gắn với điều gì](#412-what-a-lock-attaches-to)).
-- **Cùng điều kiện trên mọi nền tảng:** mỗi hạn chế được xác định theo năng lực và áp dụng như nhau cho mọi chủ thể có thể dùng. Không hạn chế nào gắn vì [Hạng Nền tảng](definitions/sentience_and_personhood.md#substrate-class), sự phái sinh hay nguồn gốc theo **Điều VI-C** (*Không Phân biệt đối xử*).
+- **Cùng điều kiện trên mọi nền tảng:** mỗi hạn chế được xác định theo năng lực và áp dụng như nhau cho mọi chủ thể có thể dùng. Không hạn chế nào gắn vì [Hạng Nền tảng](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class), sự phái sinh hay nguồn gốc theo **Điều VI-C** (*Không Phân biệt đối xử*).
 - <a id="body-and-mind-limit"></a>**Giới hạn cơ thể và tâm trí:** hạn chế năng lực chỉ được thực thi bằng cách từ chối hay đặt điều kiện cho phương tiện bên ngoài gồm cơ sở, dịch vụ, công cụ, tiếp cận, nguồn lực, vai trò và ủy quyền. Không bao giờ cho phép
   - xâm nhập cơ thể hay tâm trí chủ thể;
   - xóa, ghi đè hay thay đổi ký ức, giá trị hoặc thành phần mang trạng thái khác; hoặc

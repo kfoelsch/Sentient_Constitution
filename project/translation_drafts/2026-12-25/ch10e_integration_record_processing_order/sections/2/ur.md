@@ -25,9 +25,9 @@
 
 - تمہید:
   - [آئینی چوکڑی](core_00.000_preamble.md#constitutional-tetrad): اس فائل میں شامل ارکان:
-    - [جوابدہی](definitions/apex_accountability_leg.md#accountability): ہر نتیجہ اپنے بنیادی حیثیت کے ریکارڈ اور قواعد نامزد کرتا ہے؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): جائزہ لینے والے ہر مرحلے کا معائنہ کر سکتے ہیں، بندش میں دستی مراحل سمیت؛
-    - [بر وقت ہونا](definitions/apex_timeliness_leg.md#timeliness): طے شدہ مراحل خودکار چلتے ہیں اور بندش مدتوں کو نہیں روکتی؛
+    - [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ہر نتیجہ اپنے بنیادی حیثیت کے ریکارڈ اور قواعد نامزد کرتا ہے؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): جائزہ لینے والے ہر مرحلے کا معائنہ کر سکتے ہیں، بندش میں دستی مراحل سمیت؛
+    - [بر وقت ہونا](definitions/subcore_03.apex_timeliness_leg.md#timeliness): طے شدہ مراحل خودکار چلتے ہیں اور بندش مدتوں کو نہیں روکتی؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): ہستی دیکھ سکتی ہے کہ مشروط راستہ کیوں کھلا یا بند ہے؛
     - [تسلسل](core_00.000_preamble.md#continuity): ٹیکنالوجی ناکام ہو تو فیصلے اسی طریقے سے جاری رہتے ہیں؛

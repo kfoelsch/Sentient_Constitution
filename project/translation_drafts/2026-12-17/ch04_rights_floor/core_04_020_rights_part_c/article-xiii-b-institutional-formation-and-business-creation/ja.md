@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - 併せて読む: 第三章
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [制限](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [制限](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [条 III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [条 XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [条 XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [条 XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [条 XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- 下流: [条 X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [条 XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- 下流: [条 X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [条 XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [システム創設](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [事業創出](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [感覚能力による排除の禁止](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [システム創設](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [事業創出](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [感覚能力による排除の禁止](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@
 
 **権利とその条件:**
 
-- **制度および事業を形成する権利：**すべてのセンティエントは、[感覚能力による排除の禁止](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) の下、新たな制度や事業を創設し、設立し、運営し、発展させる権利を有する。これには次を含む。
+- **制度および事業を形成する権利：**すべてのセンティエントは、[感覚能力による排除の禁止](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) の下、新たな制度や事業を創設し、設立し、運営し、発展させる権利を有する。これには次を含む。
 
-  - [システム創設](definitions/collective_choice_and_association.md#defp-s25-system-creation) の定義に従う非営利制度 — 教育、文化、科学、相互扶助、地域社会、共有資源の統治、および同等の形態。
+  - [システム創設](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) の定義に従う非営利制度 — 教育、文化、科学、相互扶助、地域社会、共有資源の統治、および同等の形態。
 
-  - [事業創出](definitions/collective_choice_and_association.md#defp-s22-business-creation) の定義に従う営利事業 — 個人事業、パートナーシップ、法人、営利協同組合、プラットフォーム型事業および同等の形態。設立・運営に必要な資本へのアクセス、市場参入、許認可の経路も含む。
+  - [事業創出](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) の定義に従う営利事業 — 個人事業、パートナーシップ、法人、営利協同組合、プラットフォーム型事業および同等の形態。設立・運営に必要な資本へのアクセス、市場参入、許認可の経路も含む。
 
   この権利は、既存の制度への参加だけでなく、新しい制度を生み出すことを対象とする。
 
@@ -78,7 +78,7 @@
 
   - 意図は創設者または保有者の検証可能な行動、運営主体の設計と支配、報酬、本人の発言から判断する。他者が害や禁止された差別に値するとの検証済みの声明、呼びかけ、計画は第二章 §7.5 による加害意図の証拠となる。宗教的、政治的、思想的な名称にかかわらず、何を述べ、求め、行うかを判断する。信念や所属だけで不利に扱わず、善意の単なる表明も有利に扱わない。言論の保障は第五章 §7 にある。 [条 VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **制限:** 創設権の限界は、憲法上の制約に違反すること、害や目的・支配・利益に関する欺瞞によって安全または真実を損なうこと、第二章 §11 の市場構造に反して権力を集中することを目的とした機関や事業を除外する。 [制限](definitions/collective_choice_and_association.md#creation-rights-limits) · [制限](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **制限:** 創設権の限界は、憲法上の制約に違反すること、害や目的・支配・利益に関する欺瞞によって安全または真実を損なうこと、第二章 §11 の市場構造に反して権力を集中することを目的とした機関や事業を除外する。 [制限](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [制限](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **迂回的な拒否の禁止：**この権利は、次の方法で妨げてはならない。
 
@@ -110,13 +110,13 @@ XIII-A の障壁は、ロックの及ばない運営主体を他者が設立、�
 
   - 集会および結社は **条 XII-A** が扱う。
 
-  - 既存の生産システム内での労働者の組織化は、**条 III-C** に基づく [集団組織化](definitions/collective_choice_and_association.md#defp-s23-collective-organization) が扱う。
+  - 既存の生産システム内での労働者の組織化は、**条 III-C** に基づく [集団組織化](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization) が扱う。
 
-  - 創設された制度または事業が他者に実質的な影響を与えれば、**条 X-C** および **XIV** の利害関係者の権利が適用される。 [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - 創設された制度または事業が他者に実質的な影響を与えれば、**条 X-C** および **XIV** の利害関係者の権利が適用される。 [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 条 X-C · XIV
 
-**実施:** 登録、システムまたは機関憲章の採択、財政上の扱い、責任、証券規制、解散経路は第二十三章の編入規律に従う実施文書に委ねる。XIII-A の三つの障壁、運営前の準備待機、XIII-C の再認証、XIII-D の実務免許と許可を超えて権利を狭めてはならない。 [システム憲章](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [機関憲章](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**実施:** 登録、システムまたは機関憲章の採択、財政上の扱い、責任、証券規制、解散経路は第二十三章の編入規律に従う実施文書に委ねる。XIII-A の三つの障壁、運営前の準備待機、XIII-C の再認証、XIII-D の実務免許と許可を超えて権利を狭めてはならない。 [システム憲章](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [機関憲章](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - 条 XIII-A · XIII-C · XIII-D
 

@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*ধারাবাহিকতা: ধীর অবনতি ও ব্যর্থতার ধরনের অখণ্ডতার পরিভাষা*),
       - **CJS-3.130 §21** (*ধারাবাহিকতা: প্রতিপক্ষের বিরুদ্ধে স্থিতি ও অপব্যবহার প্রতিরোধের পরিভাষা*).
   - [CS-19.305 §11 সমন্বিত ঝুঁকি শাসন (শ্রেণি A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*গুরুত্বপূর্ণ শ্রেণিবিন্যাস নথির সততা*).
-  - [অস্তিত্বগত ঝুঁকি](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [ধারাবাহিক ব্যর্থতা](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 স্থানীয় “ব্যবস্থাগত”](#cs-local-systemic-classification-language).
+  - [অস্তিত্বগত ঝুঁকি](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [ধারাবাহিক ব্যর্থতা](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 স্থানীয় “ব্যবস্থাগত”](#cs-local-systemic-classification-language).
 
 </details>
 

@@ -12,7 +12,7 @@ Cette sous-section définit la protection provisoire lorsqu’une affaire est en
 
 - Toute famille compétente peut ordonner les mesures provisoires nécessaires pour :
   - prévenir un préjudice irréversible imminent ;
-  - préserver les preuves selon [Préservation de la preuve](definitions/transparency_and_audit.md#defo13-evidence-preservation) ;
+  - préserver les preuves selon [Préservation de la preuve](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ;
   - maintenir la **capacité de récupération écologique** ;
   - arrêter une aggravation matérielle pendant l’orientation, la certification ou le réexamen technique ; ou
   - préserver le **statu quo** dans l’attente de la décision sur le **fond**.

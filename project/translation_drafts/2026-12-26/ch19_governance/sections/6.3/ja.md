@@ -13,12 +13,12 @@
 - 上流：[第6.1節](#61-entitlement-and-eligibility)～[第6.2節](#62-records-gates-and-method-neutrality)の権利、記録、正当性条件の要件。
 - 下流：[第XXX-B条 権利衝突手続と回復的整合](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment)と[第2章 第12.1.5節](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)（2.020 第12.1.5節）の権利衝突の規律。第4章の異議申立てと再開経路。
 - 併読：
-  - [Def.P2 拘束力ある利害関係者選択](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice)、以下を含む。
-  - [拘束力ある利害関係者選択 決定解決要件](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process)、
-  - [利害関係者の代表と重みの限界（拘束力ある利害関係者選択)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice)、および
-  - [利害関係者権利衝突記録（拘束力ある利害関係者選択)](definitions/collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice)も参照。さらに
+  - [Def.P2 拘束力ある利害関係者選択](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice)、以下を含む。
+  - [拘束力ある利害関係者選択 決定解決要件](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process)、
+  - [利害関係者の代表と重みの限界（拘束力ある利害関係者選択)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice)、および
+  - [利害関係者権利衝突記録（拘束力ある利害関係者選択)](definitions/subcore_03.participation_collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice)も参照。さらに
   - [第4章 基礎的権利](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）の権利に重大な影響を与える過程設計、および
-  - [緊急審議前行動（拘束力ある集団選択)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice)。
+  - [緊急審議前行動（拘束力ある集団選択)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice)。
 </details>
 
 <br>

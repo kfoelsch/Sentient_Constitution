@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [Proporsionalitas](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [Proporsionalitas](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [Larangan Tanpa Kewarganegaraan](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [Larangan Tanpa Kewarganegaraan](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Proporsionalitas](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [Proporsionalitas](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [Larangan Tanpa Kewarganegaraan](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [Larangan Tanpa Kewarganegaraan](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@ Pembatasan gerak, migrasi, atau suaka memenuhi kebutuhan, proporsionalitas, caku
 
 - **Darurat:** Bab Enam belas §5.1 menuntut batas waktu, dasar individual, tinjauan proporsional, dan pemulihan. Alasan umum keamanan perbatasan atau kapasitas tidak membenarkan pembatasan lama. Kebutuhan dan proporsionalitas harus dibuktikan dan dicatat secara independen.
 
-- **Larangan penolakan terselubung:** Mekanisme birokrasi, administrasi, atau alokasi dinilai menurut dampak nyata. Penundaan untuk melelahkan, kredensial yang mengecualikan bertentangan dengan non-eksklusi sentien, dan pengalihan ke layanan tak setara tidak sesuai. [Non-eksklusi sentien](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **Larangan penolakan terselubung:** Mekanisme birokrasi, administrasi, atau alokasi dinilai menurut dampak nyata. Penundaan untuk melelahkan, kredensial yang mengecualikan bertentangan dengan non-eksklusi sentien, dan pengalihan ke layanan tak setara tidak sesuai. [Non-eksklusi sentien](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

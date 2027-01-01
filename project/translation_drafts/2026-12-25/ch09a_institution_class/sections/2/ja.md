@@ -25,9 +25,9 @@
 
 - 前文
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)：本ファイルが担う要素
-    - [Accountability](definitions/apex_accountability_leg.md#accountability)：すべての権限は責任を問える職務に遡る。
-    - [Oversight](definitions/apex_oversight_leg.md#oversight)：各項目は宣誓ではなく観察された運用で試験する。
-    - [Participation](definitions/apex_participation_leg.md#participation)：機関の異議申立てと参加の経路は実際に機能しなければならない。
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability)：すべての権限は責任を問える職務に遡る。
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight)：各項目は宣誓ではなく観察された運用で試験する。
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation)：機関の異議申立てと参加の経路は実際に機能しなければならない。
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが資する二つの目的
     - [Flourishing](core_00.000_preamble.md#flourishing)：機関に依存するセンティエントが認証された地位を信頼できるようにする。
     - [Continuity](core_00.000_preamble.md#continuity)：機関が何を報いるかは、短期的結果とともに長期的害についても試験する。

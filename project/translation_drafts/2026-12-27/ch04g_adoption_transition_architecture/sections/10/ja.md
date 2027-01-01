@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">出典</span></strong></summary>
 
 - 上流：[第XXXIII-A条](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（*段階的採用と権利の最低基準の継続性*）と[第XXXIII-F条](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability)（*障害時の退出経路、基準の再設定、追跡可能性*）。
-- 併読：[採用移行の審査基準](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)と[採用憲章](definitions/adoption_and_transition.md#defc-i1-adoption-charter)。
+- 併読：[採用移行の審査基準](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)と[採用憲章](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)。
 
 </details>
 

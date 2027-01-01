@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi (O · M · A · C)</span></strong></summary>
 
-- [Jejak Ekologis](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/ecology_and_sustainability.md#ecological-footprint-c)
-- [Transparansi](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Kebenaran (Kendala Konstitusional)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Jejak Ekologis](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-c)
+- [Transparansi](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [Kebenaran (Kendala Konstitusional)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -37,7 +37,7 @@ Sistem informasi publik dan lembaga yang berdampak material secara eksternal har
 
 Jika pengungkapan dibatasi berdasarkan **Bab Dua §19** (*Penyelarasan Insentif dan Penangkapan Sistem*), batasannya harus tetap sempit cakupannya, terbatas waktunya, dan dapat ditinjau.
 
-- **Data jejak ekologis:** Pelaporan pada subbagian ini menerapkan transparansi untuk [Jejak Ekologis](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) sebagaimana didefinisikan dalam **Bab Tiga**.
+- **Data jejak ekologis:** Pelaporan pada subbagian ini menerapkan transparansi untuk [Jejak Ekologis](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) sebagaimana didefinisikan dalam **Bab Tiga**.
   - Semua makhluk berkesadaran harus mendapat akses ke pelaporan yang transparan dan berguna untuk keputusan.
   - Sistem **Kelas A**, **Kelas B**, dan **Kelas C**, sebagaimana didefinisikan dalam **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Mekanisme klasifikasi sistem*) dan [Subcore 8-A — Klasifikasi Sistem](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, harus menyediakan akses yang sama.
   - Pelaporan harus mencakup konsumsi energi dan sumber daya serta perkiraan dampak pada alam dengan rincian yang cukup untuk perbandingan, audit, dan upaya pengurangan jejak.

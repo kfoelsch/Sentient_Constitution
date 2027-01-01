@@ -8,7 +8,7 @@
 <a id="51-role-to-qualification-crosswalk"></a>
 #### 5.1 Rol ve yeterlilik eşleştirmesi
 
-Benimseyen taraf mevcut lisansları, mesleki sertifikaları, yargısal veya idari belgeleri ve belgelenmiş pratik deneyimi, [Yeterlilik onayı](definitions/standing.md#defa33-competency-clearance) gerektiren belirli anayasal roller ve aşamalı yollarla eşleştirir. Önce olanak sağlayan rollerden başlar:
+Benimseyen taraf mevcut lisansları, mesleki sertifikaları, yargısal veya idari belgeleri ve belgelenmiş pratik deneyimi, [Yeterlilik onayı](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance) gerektiren belirli anayasal roller ve aşamalı yollarla eşleştirir. Önce olanak sağlayan rollerden başlar:
 
 - forum heyeti üyeleri ve yedinci bölüm ofislerinin personeli;
 - sertifikasyon değerlendiricileri ve denetçiler; ve

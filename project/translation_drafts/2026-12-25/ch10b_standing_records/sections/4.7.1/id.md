@@ -9,5 +9,5 @@
 
 ##### 4.7.1 Catatan Perkara Forum
 
-Berkas forum sendiri tentang sengketa terbuka adalah [**catatan perkara forum**](definitions/forums_and_routing.md#defa25-forum-case-record), didefinisikan dalam [Bab Lima belas §5 Perkara Forum: Penerimaan, Posisi, Catatan, dan Gugatan](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). Ini **bukan** Catatan Status.
+Berkas forum sendiri tentang sengketa terbuka adalah [**catatan perkara forum**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record), didefinisikan dalam [Bab Lima belas §5 Perkara Forum: Penerimaan, Posisi, Catatan, dan Gugatan](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). Ini **bukan** Catatan Status.
 

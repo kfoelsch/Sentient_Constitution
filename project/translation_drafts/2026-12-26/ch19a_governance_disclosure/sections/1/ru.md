@@ -13,7 +13,7 @@
 
 - Предшествующее положение: [Глава девятнадцать Конституционный договор, легитимность, авторизация и попечение](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship).
 - См. вместе с:
-  - [Раскрытие базовых сведений публичного надзора](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
+  - [Раскрытие базовых сведений публичного надзора](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [Субкор 4-B §6 Базовый уровень типа O для систем и организаций классов A/B/C](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions); и
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Прозрачность, участие и доступные пути оспаривания и обслуживания*).
 

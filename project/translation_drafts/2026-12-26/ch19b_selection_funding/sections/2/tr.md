@@ -26,9 +26,9 @@ Finansman kuralı seçimi ancak aşılması zorsa korur. Her benimseyen neyin ba
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): dosyanın desteklediği ayaklar:
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): her bağış gerçek kaynağına kadar izlenebilir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): bağımsız bir koltuk korunan kimlik taleplerine karar verir ve yüksek tavanları inceler;
-    - [Katılım](definitions/apex_participation_leg.md#participation): kimin yöneteceğine dış para değil yetkilendiren topluluk karar verir;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): her bağış gerçek kaynağına kadar izlenebilir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): bağımsız bir koltuk korunan kimlik taleplerine karar verir ve yüksek tavanları inceler;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): kimin yöneteceğine dış para değil yetkilendiren topluluk karar verir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): yönetenler finansörlerine değil hizmet ettikleri duyarlı varlıklara hesap verir;
     - [Süreklilik](core_00.000_preamble.md#continuity): sonuç incelemesi yeni nüfuz kanallarını yerleşmeden yakalar;

@@ -19,13 +19,13 @@
   - **آنچه از رده سامانه نتیجه می‌شود:** [§7 وظایف هر رده سامانه](#7-duties-for-each-system-class)؛ [§8 رده‌بندی مجدد](#8-reclassification).
 - **همراه با این بخوانید:**
   - **تعاریف:**
-    - [اثر بااهمیت](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [اهمیت](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [حکمرانی متناسب با رده‌بندی](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [اثر بااهمیت](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [اهمیت](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [حکمرانی متناسب با رده‌بندی](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **اصطلاحات اجرا:**
-      - [خطر](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [وابستگی](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [شکست آبشاری](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [خطر وجودی](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [سیستمی](definitions/capture_and_resistance.md#defc-s103-systemic); [اهمیت سیستمی](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [سابقه رده‌بندی سامانه](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [خطر](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [وابستگی](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [شکست آبشاری](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [خطر وجودی](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [سیستمی](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [اهمیت سیستمی](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [سابقه رده‌بندی سامانه](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **بخش‌های مرتبط:**
     - [فصل شانزدهم §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*سطوح اهمیت در مجمع A/B/C/L/P — تنها همسانی حروف*).
     - [زیرمجموعه 9-A §6 رده‌بندی به‌عنوان امانت‌دار](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS از رده اثر و Dep-A / Dep-B پیروی می‌کند؛ رده C مشروط است).

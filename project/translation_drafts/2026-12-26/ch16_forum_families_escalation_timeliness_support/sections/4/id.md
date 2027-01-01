@@ -23,7 +23,7 @@
 - Within §4: [Cara Perkara Berpindah Antara Forum](#ways-a-matter-moves-between-forums) (*Lima perpindahan antarforum*); [Perlindungan Sementara](#interim-protection) (*Status quo menunggu putusan pokok dan koordinasi konflik perintah sementara multiforum*); [Penahanan Sementara Jalur Makhluk Sadar Bernama](#interim-hold-on-a-named-sentients-pathway) (*Fakta khusus terverifikasi, sempit, berbatas waktu, tanpa dampak pada kedudukan*).
 - Baca bersama:
   - [Pasal VI-B: Batas Minimum Adjudikasi Status Kesadaran](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [Bab Tiga — Adjudikasi Status Kesadaran](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [Bab Tiga — Adjudikasi Status Kesadaran](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [Pasal XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Pertanyaan untuk diputuskan, putusan keselarasan dan doktrin umum*); and
   - [Pasal XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Tujuan dan Cakupan Keadilan*) hingga [Pasal XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Perlindungan peninjauan terkait penetapan Bab Empat Belas (penetapan pelanggaran antikonstitusional)*).
 </details>

@@ -26,8 +26,8 @@
 
 - 前文:
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad): 本ファイルが担う要素：
-    - [説明責任](definitions/apex_accountability_leg.md#accountability): 故障の害が最大となるところに最も重い義務が課される；
-    - [監督](definitions/apex_oversight_leg.md#oversight): クラスが審査の厳しさを定める；
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability): 故障の害が最大となるところに最も重い義務が課される；
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight): クラスが審査の厳しさを定める；
   - [憲法の二つの目的](core_00.000_preamble.md#two-constitutional-aims): 本ファイルが資する両目的：
     - [繁栄](core_00.000_preamble.md#flourishing): 依存が最大のところで最も保護される；
     - [継続性](core_00.000_preamble.md#continuity): 重要な共有システムは最も手厚く管理される；

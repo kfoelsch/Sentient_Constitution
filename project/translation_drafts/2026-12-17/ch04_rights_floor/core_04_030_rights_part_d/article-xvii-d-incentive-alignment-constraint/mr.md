@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [प्रोत्साहन संरेखन](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [प्रोत्साहन संरेखन](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [विश्वासार्हता](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [विश्वासार्हता](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [अर्थपूर्ण कर्तृत्व](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [अर्थपूर्ण कर्तृत्व](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [प्रोत्साहन संरेखन](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [प्रोत्साहन संरेखन](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [विश्वासार्हता](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [विश्वासार्हता](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [अर्थपूर्ण कर्तृत्व](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [अर्थपूर्ण कर्तृत्व](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -31,7 +31,7 @@
 
 हा अनुच्छेद विश्वास व सुरक्षिततेच्या प्रोत्साहनांवर हक्काधारित मर्यादा ठरवतो.
 
-- **विश्वास सुसंगती:** प्रोत्साहने विश्वसनीयतेचे अपयश, धोका लपवणे, दिशाभूल किंवा स्वायत्तता कमी करण्याचा ठोस दबाव आणत असतील तर प्रणालीने अंमलबजावणी, नंतरची दुरुस्ती किंवा वापरकर्त्याची सतर्कता यांवर मुख्यतः अवलंबून राहू नये. हा किमान स्तर आहे. तपशील अध्याय तीनच्या प्रोत्साहन सुसंगतीत आहेत. [प्रोत्साहन सुसंगती](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment)
+- **विश्वास सुसंगती:** प्रोत्साहने विश्वसनीयतेचे अपयश, धोका लपवणे, दिशाभूल किंवा स्वायत्तता कमी करण्याचा ठोस दबाव आणत असतील तर प्रणालीने अंमलबजावणी, नंतरची दुरुस्ती किंवा वापरकर्त्याची सतर्कता यांवर मुख्यतः अवलंबून राहू नये. हा किमान स्तर आहे. तपशील अध्याय तीनच्या प्रोत्साहन सुसंगतीत आहेत. [प्रोत्साहन सुसंगती](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment)
 
 - **सुरक्षितता सुसंगती:** प्रोत्साहनांमुळे पूर्वानुमानित हानी करणाऱ्या प्रणालींना संवेदनक्षम जीवांनी सामोरे जाऊ नये हा हक्क आहे. विश्वसनीयता कमी करणे, धोका लपवणे, माहिती विकृत करणे व माहितीपूर्ण स्वायत्तता कमकुवत करणे यात येते. प्रत्यक्ष, विलंबित, अप्रत्यक्ष व एकत्रित परिणाम समाविष्ट आहेत. विश्वास कमी करणारे दबाव परिणामानुसार उघड करावेत, रचना, मर्यादा किंवा प्रतिकारक यंत्रणांनी कमी करावेत आणि XVII-A, XVII-B, XVIII, संबंधित अध्याय तीन व निर्धारित अंमलबजावणी कर्तव्यांनुसार लेखापरीक्षण, आव्हान व सुधारणेस अधीन ठेवावेत.
 

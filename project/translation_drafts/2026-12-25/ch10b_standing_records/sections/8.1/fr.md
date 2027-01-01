@@ -20,7 +20,7 @@ Les propos ultérieurs d’un rédacteur antérieur sont pesés ainsi.
 
 **Comment peser une déclaration :**
 
-- **Bonne foi et exactitude :** L’autorité lit la déclaration selon [Bonne foi](definitions/truth_and_publication.md#defa-i4-good-faith) sauf indication contraire, mais la bonne foi concerne la franchise, pas l’exactitude, établie par corroboration selon [Sous-noyau 3-C §7 Norme de preuve de conformité](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
+- **Bonne foi et exactitude :** L’autorité lit la déclaration selon [Bonne foi](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) sauf indication contraire, mais la bonne foi concerne la franchise, pas l’exactitude, établie par corroboration selon [Sous-noyau 3-C §7 Norme de preuve de conformité](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 - **Déclarations corroborées :** Une déclaration concordant avec les journaux contemporains, versions antérieures, audits ou validations indépendantes a le poids de ces éléments.
 - **Déclarations isolées :** Une déclaration isolée est une attestation qui ne suffit pas à la charge de la preuve. Celle d’un demandeur, sujet, contestant ou bureau de leur ligne de contrôle est une auto-attestation à cette fin.
 - **Déclarations expliquant une omission :** Si elle explique *pourquoi* le Registre est resté ainsi, par exemple faute de vérification d’un élément, elle prouve son état et ce qui n’était pas vérifié alors. Elle ne tranche pas la vérification ultérieure du fait omis, que le siège de vérification apprécie sur les éléments actuels.

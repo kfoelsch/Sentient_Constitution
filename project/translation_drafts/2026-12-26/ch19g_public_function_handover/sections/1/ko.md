@@ -48,4 +48,4 @@
 - 기구의 해산이나 그에 대한 결과 명령 여부는 해당 사안을 심리하는 포럼의 소관이다.
 - 비상 위원회의 권한은 [제16장 §7 상향 이관 체계, 역량 및 비상 승계](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession)가 정한다.
 
-**재정 주기:** 이 파일에서 재정 주기로 계산하는 모든 기한은 [제19장 §8 공적 기능의 연속성과 인계](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle)의 1년 [재정 주기](core_18.000_governance.md#8-continuity-of-public-functions-and-handover)를 사용한다.
+**재정 주기:** 이 파일에서 재정 주기로 계산하는 모든 기한은 [제19장 §8 공적 기능의 연속성과 인계](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle)의 1년 [재정 주기](core_18.000_governance.md#8-continuity-of-public-functions-and-handover)를 사용한다.

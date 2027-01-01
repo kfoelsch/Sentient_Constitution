@@ -17,7 +17,7 @@ Sistem her Merci Dava Kaydı girişini oluşturulurken **CF-15.465 §4** (*Zorun
 **Olağandışı.** Diğer her giriş olağandışıdır ve kuşku bu yönde çözülür. Düzey ne olursa olsun şunlar olağandışıdır:
 
 - konunun esasını bitiren veya şekillendiren karar, emir ya da gerekçeli kayıt;
-- [Güzergâh kaydı](definitions/standing.md#defa312-standing-record) açan veya düzelten ya da Sistem veya Kurum Sertifikasyon Kaydını onaylayan, düzelten veya geri çeken konu;
+- [Güzergâh kaydı](definitions/subcore_03.accountability_standing.md#defa312-standing-record) açan veya düzelten ya da Sistem veya Kurum Sertifikasyon Kaydını onaylayan, düzelten veya geri çeken konu;
 - tarafların ötesinde bağlayıcı veya emsal etkili giriş, örneğin karar sorusu, anayasal hüküm, uyum kararı ya da sınıf çapında veya yapısal giderim;
 - acil, geçici, kısıtlama veya sınırlama emri ve özgürlük, güvenlik veya geri döndürülemez kaybı içeren her konu, Varoluşsal Risk ve Ekolojik Toparlanma Kapasitesi dahil;
 - kısıtlı kanıt konuları ve korunan duyarlı varlıklara ilişkin girişler;
@@ -30,19 +30,19 @@ Sistem her Merci Dava Kaydı girişini oluşturulurken **CF-15.465 §4** (*Zorun
 - **Ne zaman:** bekleyen inceleme olmadan nihai kapanışta sistem her olağandışı girişin fiziksel yedeğini yapar. Ayrı talep gerekmez. Konu yeniden açılırsa yeni girişler sonraki kapanışta yedeklenir.
 - **Erken kopya:** kapanıştan önce dijital sistemler aksarsa veya **CF-15.450** (*Merci sürekliliği*) uyarınca süreklilik açılırsa mevcut olağandışı girişler hemen yedeklenir.
 - **Dijital bağ:** her fiziksel yedek dijital girişe bağlayan bir karma taşır ve geri yükleme **CF-15.450 §10** (*Tatbikatlar ve Testler*) kapsamındaki tatbikatlarda sınanır.
-- **Muhafaza:** açık kısım [Anayasal Kütüphane](definitions/forums_and_routing.md#defa22-constitutional-library), kısıtlı kısım [Anayasal Arşiv](definitions/forums_and_routing.md#defa21-constitutional-archive) içine gider, [§5 Anayasa Kütüphanesi ve Anayasa Arşivi](#5-constitutional-library-and-constitutional-archive) uyarınca.
+- **Muhafaza:** açık kısım [Anayasal Kütüphane](definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library), kısıtlı kısım [Anayasal Arşiv](definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive) içine gider, [§5 Anayasa Kütüphanesi ve Anayasa Arşivi](#5-constitutional-library-and-constitutional-archive) uyarınca.
 - **Geçişte:** saklama sınıfı **CF-15.415 §12** (*Devir Usulü*) uyarınca devirde Merci Dava Kaydıyla gider ve konu son öncü mercide bir kez kapanır.
 
-**Temel Kayıtlar.** Şunlar [Temel kayıtlar](definitions/forums_and_routing.md#defa24-essential-record) niteliğindedir, çünkü anayasal düzen bunlar olmadan yeniden kurulamaz:
+**Temel Kayıtlar.** Şunlar [Temel kayıtlar](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) niteliğindedir, çünkü anayasal düzen bunlar olmadan yeniden kurulamaz:
 
 - öğreti belirleyen uyum kararları ve **Anayasal** mercilerin karara bağladığı sorular dahil anayasal hükümler ve genel öğreti;
 - Sistem veya Kurum Sertifikasyon Kaydını onaylayan, düzelten veya geri çeken merci kararları;
 - duyarlılık statüsü yargılama kayıtları ve Varoluşsal Risk kararları;
 - ele geçirme, süreklilik etkinleştirmesi, yeniden tesis ve uzlaştırma kayıtları;
 - Anayasal Kütüphane ve Arşiv sicil ve dizinleri, her fiziksel yedeği dijital girişe bağlayan karmalar dahil;
-- uygulanabilir erişim sınırları korunarak zorunlu öğe ve bağlantılarıyla her [Anayasal çatışma kaydı](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record);
+- uygulanabilir erişim sınırları korunarak zorunlu öğe ve bağlantılarıyla her [Anayasal çatışma kaydı](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i3-constitutional-collision-record);
 - [Bölüm Yirmi üç §3.2 Muhafaza zinciri](core_22.000_incorporation.md#32-custody-chain) uyarınca gereken benimseme zinciri ve muhafaza kayıtları;
-- Katkı veya İhlal Ekseninde 5 veya üstündeki her [Güzergâh kaydı](definitions/standing.md#defa312-standing-record), fiziksel yedeği [Alt Çekirdek 10-B §8.5 Fiziksel Yedek ve Onaylı Kopyalar](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies) uyarınca; ve
+- Katkı veya İhlal Ekseninde 5 veya üstündeki her [Güzergâh kaydı](definitions/subcore_03.accountability_standing.md#defa312-standing-record), fiziksel yedeği [Alt Çekirdek 10-B §8.5 Fiziksel Yedek ve Onaylı Kopyalar](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies) uyarınca; ve
 - [Alt çekirdek 7-I §7.2 Büyük etkisi olan kişi kaydı](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) uyarınca Kamuya Açıklama Ofisinin tuttuğu her büyük etkileyici kaydı; ve
 - [Madde XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) uyarınca gereken her istisnai yetki Eylem Kaydı (*İstisnai Yetkiler için Eylem Kayıtları*), gizlilik ve erişim sınırları korunarak.
 

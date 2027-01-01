@@ -11,7 +11,7 @@
 
 *Em termos simples: os capítulos anteriores decidem o que aconteceu e quais as consequências, e o capítulo sobre fóruns diz quem julga disputas. Este capítulo trata do que vem depois: assegurar que alguém execute cada ordem vinculante no prazo e que ela não possa ser evitada.*
 
-**Finalidade:** o Capítulo Dezoito (Execução) estabelece como se executam as [ordens vinculantes](definitions/accountability_and_redress.md#defa-s14-binding-order) do processo de determinação de condição, da revisão por fóruns e da certificação, de modo que uma ordem só conte quando efetivamente cumprida.
+**Finalidade:** o Capítulo Dezoito (Execução) estabelece como se executam as [ordens vinculantes](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) do processo de determinação de condição, da revisão por fóruns e da certificação, de modo que uma ordem só conte quando efetivamente cumprida.
 
 **Função:** lugar deste capítulo:
 

@@ -25,9 +25,9 @@
 
 - تمہید:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): اس فائل میں شامل بنیادیں:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ہر پابند انتخاب قابل جانچ نتیجے کا ریکارڈ چھوڑتا ہے؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): نتائج آزادانہ تصدیق کے لیے کھلے ہیں؛
-    - [Participation](definitions/apex_participation_leg.md#participation): پابند انتخاب سے پہلے متاثرہ افراد کو سنا جاتا ہے؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ہر پابند انتخاب قابل جانچ نتیجے کا ریکارڈ چھوڑتا ہے؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): نتائج آزادانہ تصدیق کے لیے کھلے ہیں؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): پابند انتخاب سے پہلے متاثرہ افراد کو سنا جاتا ہے؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [Flourishing](core_00.000_preamble.md#flourishing): ذی احساس ہستیوں کو پابند کرنے والے انتخاب میں منصفانہ رائے کا حق ہے؛
     - [Continuity](core_00.000_preamble.md#continuity): اختلاف ایسے عمل سے حل ہوتے ہیں جس پر سب فریق بھروسا کر سکیں؛

@@ -19,18 +19,18 @@
 - 併せて読む： **[サブコア 4-A — データの種類](subcore_04.010_data_types.md#subcore-4-a-data-types)**, 特に [サブコア 4-B §7.2 継続性に不可欠な収集とエクスポート可能性](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability); システムデータ型記録は次に従って維持される [CS-4.305 §8 システムデータ型記録の管理](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance).
 - 併せて読む： **CJS-3.130 §17** (*相互運用性、ポータビリティおよび退出の完全性の条件*) · **CJS-3.130 §18** (*データ保持とライフサイクルの完全性の条件*).
 - 併せて読む： [第IX-B条](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*経験データと派生データの権利*) — データ所有権と同じデータにおける他のセンティエントの持分.
-- 併せて読む： **第XVIII条** (*監査、透明性および独立検証*) · [証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation) — 削除によって無効にしてはならない記録.
+- 併せて読む： **第XVIII条** (*監査、透明性および独立検証*) · [証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) — 削除によって無効にしてはならない記録.
 - 併せて読む： **第XXXIII-A条** (*段階的採用と権利の下限の継続性*) ([感覚能力の可能性がある者について削除より保全を優先すること](core_04.060_rights_part_g.md#xxix-a-preservation-over-deletion)).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義 (O · M · A · C)</span></strong></summary>
 
-- [依存](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [重要性](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [プライバシー（情報上）](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [同意](definitions/agency_consent_expression.md#defp-s12-consent) · [O](definitions/agency_consent_expression.md#defp-s12-consent) · [M](definitions/agency_consent_expression.md#consent-constitutional-a) · [A](definitions/agency_consent_expression.md#consent-constitutional-a) · [C](definitions/agency_consent_expression.md#consent-constitutional-c)
+- [依存](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [重要性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [プライバシー（情報上）](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [同意](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent) · [M](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#consent-constitutional-c)
 
 </details>
 
@@ -57,9 +57,9 @@
 削除は実質的でなければならない。データを隠す、フラグ付けする、または停止しても利用可能なままなら、削除ではない。完全削除が技術的に不可能な場合、データを不可逆的に非識別化しなければならない。
 
 運営者は、**必要性**により次のいずれかの理由が求める場合に限り、データを保持できる。
-- **第XVIII条**（*監査、透明性、独立検証*）および[証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)に基づく証拠保全、監査、または適法な保全措置。
+- **第XVIII条**（*監査、透明性、独立検証*）および[証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)に基づく証拠保全、監査、または適法な保全措置。
 - **第IX-B条**（*経験・派生データの権利*）に基づく、同じデータに対する別のセンティエント自身の権利。
-- この憲法が保存を求める公式記録。たとえば[行為記録](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)、[継続記録](definitions/standing.md#defa312-standing-record)、および[帰属の完全性](definitions/accountability_and_redress.md#defa-s13-attribution-integrity)に必要な記録。
+- この憲法が保存を求める公式記録。たとえば[行為記録](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record)、[継続記録](definitions/subcore_03.accountability_standing.md#defa312-standing-record)、および[帰属の完全性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity)に必要な記録。
 - 信頼できる感覚性の指標が記録にある場合の、**第XXXIII-A条**（*段階的採用と権利床の継続性*）に基づく保存義務。
 - センティエントが引き続き望む製品機能。ただし、継続的な**同意**がある場合に限り保持できる。削除請求は対象データに関する同意を撤回する。
 

@@ -13,7 +13,7 @@ Todo órgão independente publica sua capacidade nos seguintes termos.
 
 - **O que publica:**
   - **Números:** trabalho recebido e em curso, pessoal e tempo gasto frente aos prazos, publicados automaticamente dos registros à medida que mudam, sem decisão de publicar, e usados como estão no controle estatístico;
-  - **Limite:** seu [limite de capacidade](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), além do qual não consegue cumprir prazos e padrões; e
+  - **Limite:** seu [limite de capacidade](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), além do qual não consegue cumprir prazos e padrões; e
   - **Limite inferior de alerta:** nível suficientemente abaixo do limite para que pequenas mudanças não iniciem e parem aumentos ou transferências.
 - **Como são fixados:**
   - **Método publicado:** ambos são fixados por método publicado a partir dos números do órgão, usando [Subnúcleo 2-A — Monitoramento de processos e controle estatístico](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control);

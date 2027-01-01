@@ -15,8 +15,8 @@ Jika keputusan pejabat dapat dibatalkan lewat telepon, publik menerima keputusan
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad) — Aspek yang dibahas bab ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): Pejabat badan independen tetap bertanggung jawab atas penggunaan jabatan;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): Badan bebas tekanan dapat memeriksa pemegang kuasa;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): Pejabat badan independen tetap bertanggung jawab atas penggunaan jabatan;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): Badan bebas tekanan dapat memeriksa pemegang kuasa;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims) — Kedua tujuan yang dilayani bab ini:
     - [Berkembang](core_00.000_preamble.md#flourishing): Makhluk sentien mendapat temuan jujur dan uang sehat yang dapat diandalkan;
     - [Kesinambungan](core_00.000_preamble.md#continuity): Independensi menjaga fungsi publik saat kekuasaan berubah;

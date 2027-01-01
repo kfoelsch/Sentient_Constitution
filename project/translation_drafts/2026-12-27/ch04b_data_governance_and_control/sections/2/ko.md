@@ -25,9 +25,9 @@
 
 - 전문:
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad): 이 문서가 담당하는 요소:
-    - [참여](definitions/apex_participation_leg.md#participation): 개인은 자신의 데이터를 열람, 내보내기, 삭제할 수 있다;
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 모든 데이터 사용을 이름이 명시된 행위자에게 귀속할 수 있다;
-    - [감독](definitions/apex_oversight_leg.md#oversight): 영향이 큰 시스템은 누구나 확인할 수 있는 **유형 O** 기준을 공표한다;
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 개인은 자신의 데이터를 열람, 내보내기, 삭제할 수 있다;
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 모든 데이터 사용을 이름이 명시된 행위자에게 귀속할 수 있다;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 영향이 큰 시스템은 누구나 확인할 수 있는 **유형 O** 기준을 공표한다;
   - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims): 이 문서가 담당하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 개인은 자신의 신원과 데이터를 계속 통제한다;
     - [연속성](core_00.000_preamble.md#continuity): 연속성에 중요한 데이터는 서비스 종료나 변경 후에도 남는다;

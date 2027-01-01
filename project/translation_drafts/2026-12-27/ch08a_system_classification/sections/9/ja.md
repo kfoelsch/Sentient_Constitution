@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">出典</span></strong></summary>
 
-- 上流：[領域固有の重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)、[第五章 §3 システムおよび機関の憲章が必要な場合](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required)（5.000 §3）。
+- 上流：[領域固有の重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)、[第五章 §3 システムおよび機関の憲章が必要な場合](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required)（5.000 §3）。
 - 併読：[CS-8.305 §7.4 システム分類記録への異議申立て](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record)、[サブコア9-F §5 認証への異議申立て](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification)。
 
 </details>

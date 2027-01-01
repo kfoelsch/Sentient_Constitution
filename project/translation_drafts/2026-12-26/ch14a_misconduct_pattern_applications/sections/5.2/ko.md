@@ -22,26 +22,26 @@
 - 무결성과 통치 맥락: 제14장 최종 지정이 주된 이해관계이면 무결성 계열 배정은 [제15장](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)(15.000), 통치 권한, 관리 또는 역할 정당성이 실질적으로 왜곡되면 [제19장](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)(19.000), 불법 또는 반헌법 명령이 보호 권리, 이의 제기, 심사 또는 구제에 영향을 주면 [제4장](core_04.000_rights_part_a.md#chapter-four-foundational-rights)(4.000) 권리 최저선이다.
 - 함께 읽기:
   - **책임:**
-    - [책임](definitions/apex_accountability_leg.md#accountability),
-    - [집단 책임 실패](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure),
+    - [책임](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [집단 책임 실패](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure),
   - **강제와 이의 제기:**
-    - [강제와 조작](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-    - [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability),
+    - [강제와 조작](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+    - [다툴 수 있음](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
   - **공정성과 신고:**
-    - [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness), 그리고
-    - [보호되는 신고(내부 고발)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+    - [절차적 공정성](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), 그리고
+    - [보호되는 신고(내부 고발)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">정의(O · M · A · C)</span></strong></summary>
 
-- [책임](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [집단 책임 실패](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [강제와 조작](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [보호되는 신고(내부 고발)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [책임](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [집단 책임 실패](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [강제와 조작](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [다툴 수 있음](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [절차적 공정성](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [보호되는 신고(내부 고발)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@
 다음 중 하나의 중대한 영향이 있을 때만 범위에 든다.
 
 - **권리와 보관:**
-  - **제4장** 권리 최저선, [헌법적 제약](definitions/corpus_and_authority.md#defi12-constitutional-constraint), 구속력 있는 구제 또는 보호되는 신고·이의 경로 위반을 지시하거나 유도함.
-  - 헌법적 보관, 검증, 공표, 감사, 공개, [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation) 또는 기록 온전성의 왜곡, 우회 또는 억압.
+  - **제4장** 권리 최저선, [헌법적 제약](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint), 구속력 있는 구제 또는 보호되는 신고·이의 경로 위반을 지시하거나 유도함.
+  - 헌법적 보관, 검증, 공표, 감사, 공개, [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) 또는 기록 온전성의 왜곡, 우회 또는 억압.
 - **이의와 후퇴:**
   - 이의 제기 가능성, 감독, 심사, 집행 또는 구제 경로 차단, 위축, 지연 또는 선택적 약화.
   - 권리 최저선 저하, 실질적 후퇴, 체계 장악 또는 동등한 구조적 우회를 초래함.

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ที่มา</span></strong></summary>
 
 - ต้นทาง: [บทที่สอง §4.1 การรับมือความเสี่ยง](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1)
-- อ่านร่วมกับ: [กฎสถิติทางเดียว](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)
+- อ่านร่วมกับ: [กฎสถิติทางเดียว](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule)
 
 </details>
 

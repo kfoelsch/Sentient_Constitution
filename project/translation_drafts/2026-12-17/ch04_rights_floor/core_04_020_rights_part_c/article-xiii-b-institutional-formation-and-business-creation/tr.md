@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - Birlikte okuyun: Bölüm Üç
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [Sınırlar](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [Sınırlar](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [Madde III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [Madde XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [Madde XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [Madde XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [Madde XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- Sonraki: [Madde X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [Madde XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- Sonraki: [Madde X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [Madde XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [Sistem oluşturma](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [İş kurma](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [Duyarlılığın dışlanmaması](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [Gereklilik](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Orantılılık](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Sistem oluşturma](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [İş kurma](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [Duyarlılığın dışlanmaması](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [Gereklilik](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Orantılılık](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@ Madde XIII-A · XIII-C · XIII-D
 
 **Hak ve koşulu:**
 
-- **Kurum ve işletme kurma hakkı:** Her algılayan, [Duyarlılığın dışlanmaması](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) uyarınca yeni kurum ve işletmeler oluşturma, kurma, işletme ve geliştirme hakkına sahiptir. Bu hak şunları kapsar:
+- **Kurum ve işletme kurma hakkı:** Her algılayan, [Duyarlılığın dışlanmaması](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) uyarınca yeni kurum ve işletmeler oluşturma, kurma, işletme ve geliştirme hakkına sahiptir. Bu hak şunları kapsar:
 
-  - [Sistem oluşturma](definitions/collective_choice_and_association.md#defp-s25-system-creation) kapsamında tanımlanan ticari olmayan kurumlar — eğitim, kültür, bilim, karşılıklı yardım, topluluk, ortak kaynak yönetişimi ve benzer biçimler; ve
+  - [Sistem oluşturma](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) kapsamında tanımlanan ticari olmayan kurumlar — eğitim, kültür, bilim, karşılıklı yardım, topluluk, ortak kaynak yönetişimi ve benzer biçimler; ve
 
-  - [İş kurma](definitions/collective_choice_and_association.md#defp-s22-business-creation) kapsamında tanımlanan ticari işletmeler — şahıs işletmeleri, ortaklıklar, şirketler, ticari kooperatifler, platform tabanlı işletmeler ve benzer biçimler; bunların kurulması ve işletilmesi için gereken sermayeye erişim, pazara giriş ve lisans yolları dâhil.
+  - [İş kurma](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) kapsamında tanımlanan ticari işletmeler — şahıs işletmeleri, ortaklıklar, şirketler, ticari kooperatifler, platform tabanlı işletmeler ve benzer biçimler; bunların kurulması ve işletilmesi için gereken sermayeye erişim, pazara giriş ve lisans yolları dâhil.
 
   Bu hak, yalnızca mevcut kurumlara katılmayı değil, yeni kurumları var etmeyi kapsar.
 
@@ -78,7 +78,7 @@ Kuruluş ve yönetim, açıklanan amaçla gerçek uyum gerektirir. Amaç, kontro
 
   - Niyet, kurucunun veya yetki sahibinin doğrulanabilir davranışından, İşleten Tarafın tasarım ve kontrolünden, ödüllerinden ve duyarlı varlığın sözlerinden belirlenir. Başkalarının zararı veya yasak ayrımcılığı hak ettiğine dair doğrulanmış beyan, çağrı veya plan, Bölüm İki §7.5 uyarınca zarar verme niyetinin kanıtıdır. Dini, siyasi veya ideolojik etiketi ne olursa olsun sözün ne belirttiği, istediği veya yaptığı değerlendirilir. İnanç veya üyelik tek başına aleyhte, yalın iyi niyet beyanı lehte sayılmaz. Beyan güvenceleri Bölüm Beş §7’dedir. [Madde VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **Sınırlar:** Kurma hakkının sınırları, anayasal kısıtları ihlal etmek, zarar veya amaç, kontrol ya da çıkarlar konusunda aldatmayla Güvenliği veya Hakikati zayıflatmak ya da Bölüm İki §11 piyasa yapısına aykırı güç yoğunlaştırmak için tasarlanan kurum ve işletmeleri dışlar. [Sınırlar](definitions/collective_choice_and_association.md#creation-rights-limits) · [Sınırlar](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **Sınırlar:** Kurma hakkının sınırları, anayasal kısıtları ihlal etmek, zarar veya amaç, kontrol ya da çıkarlar konusunda aldatmayla Güvenliği veya Hakikati zayıflatmak ya da Bölüm İki §11 piyasa yapısına aykırı güç yoğunlaştırmak için tasarlanan kurum ve işletmeleri dışlar. [Sınırlar](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [Sınırlar](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **Dolaylı yoldan reddetme yasağı:** Bu hak şu yollarla etkisiz kılınamaz:
 
@@ -110,13 +110,13 @@ XIII-A engelleri başkalarının kilidin ulaşmadığı bir İşleten Tarafı ku
 
   - toplanma ve birliktelik **Madde XII-A** kapsamındadır;
 
-  - mevcut üretim sistemlerinde çalışanların örgütlenmesi, **Madde III-C** kapsamındaki [Kolektif örgütlenme](definitions/collective_choice_and_association.md#defp-s23-collective-organization) uyarınca ele alınır; ve
+  - mevcut üretim sistemlerinde çalışanların örgütlenmesi, **Madde III-C** kapsamındaki [Kolektif örgütlenme](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization) uyarınca ele alınır; ve
 
-  - kurulan kurum veya işletme başkalarını önemli ölçüde etkilediğinde **Madde X-C** ve **XIV** kapsamındaki paydaş hakları uygulanır. [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - kurulan kurum veya işletme başkalarını önemli ölçüde etkilediğinde **Madde X-C** ve **XIV** kapsamındaki paydaş hakları uygulanır. [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 Madde X-C · XIV
 
-**Uygulama:** Kayıt, Sistem veya Kurum Tüzüğünün kabulü, mali işlem, sorumluluk, menkul kıymet düzenlemesi ve fesih yolu Bölüm Yirmi üç’ün dahil etme disiplini kapsamında uygulama metinlerine bırakılır. Bunlar hakkı XIII-A’nın üç engeli, hazırlık beklemesi, XIII-C’nin yeniden belgelendirmesi ve XIII-D’nin lisans ve izni ötesinde daraltamaz. [Sistem Tüzüğü](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [Kurum Tüzüğü](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**Uygulama:** Kayıt, Sistem veya Kurum Tüzüğünün kabulü, mali işlem, sorumluluk, menkul kıymet düzenlemesi ve fesih yolu Bölüm Yirmi üç’ün dahil etme disiplini kapsamında uygulama metinlerine bırakılır. Bunlar hakkı XIII-A’nın üç engeli, hazırlık beklemesi, XIII-C’nin yeniden belgelendirmesi ve XIII-D’nin lisans ve izni ötesinde daraltamaz. [Sistem Tüzüğü](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [Kurum Tüzüğü](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - Madde XIII-A · XIII-C · XIII-D
 

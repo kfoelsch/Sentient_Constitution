@@ -29,7 +29,7 @@
   - تکرار؛
   - غفلت؛
   - فرض؛
-  - [مزاحمت کا فرض](definitions/capture_and_resistance.md#defa-i2-duty-to-resist)؛ یا
+  - [مزاحمت کا فرض](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist)؛ یا
   - گریز۔
 - **نوعیت کیا کر سکتی ہے۔**
   - یہ دائرہ، جانچ، تحفظات اور جائزے کو صرف تب شکل دے سکتی ہے جب الگ سے تصدیق ہو۔

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Truy vết</span></strong></summary>
 
 - Thượng nguồn: [Điều X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Tham gia Quản trị và Quyền Bỏ phiếu*).
-- Đọc cùng: [Không Loại trừ vì Cảm nhận](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- Đọc cùng: [Không Loại trừ vì Cảm nhận](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 </details>
 
@@ -23,7 +23,7 @@
 
 - **Không rào tuổi:** chỉ **tuổi lịch hoặc giai đoạn sống** không được loại tư cách.
 - **Cư trú không là quy tắc tuổi:** thời gian ở [§6 Gia nhập Cử tri](#6-joining-the-electorate) áp dụng như nhau cho mọi chủ thể.
-- **Yêu cầu năng lực:** năng lực, khả năng hay phù hợp vai trò phải đáp ứng **Chương Ba và lõi phụ** ([**Công bằng Thực chất**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Tương xứng**](definitions/harm_and_proportionality.md#defa-i7-proportionality), [**Cần thiết**](definitions/harm_and_proportionality.md#defa-i6-necessity)) và không được là **phân biệt tuổi trá hình**.
+- **Yêu cầu năng lực:** năng lực, khả năng hay phù hợp vai trò phải đáp ứng **Chương Ba và lõi phụ** ([**Công bằng Thực chất**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**Tương xứng**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality), [**Cần thiết**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)) và không được là **phân biệt tuổi trá hình**.
 - **Đình chỉ và khôi phục:** theo việc áp và gỡ khóa tư cách tương ứng dưới cùng tiêu chí hiến định và hợp nhất.
 
 <a id="6-joining-the-electorate"></a>

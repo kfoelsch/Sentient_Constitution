@@ -15,8 +15,8 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad) — ఈ అధ్యాయం చర్చించే అంశాలు:
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): స్వతంత్ర సంస్థ అధికారులు పదవి వినియోగానికి జవాబుదారీగా ఉంటారు;
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): ఒత్తిడి లేని సంస్థలు అధికారులను తనిఖీ చేయగలవు;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): స్వతంత్ర సంస్థ అధికారులు పదవి వినియోగానికి జవాబుదారీగా ఉంటారు;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): ఒత్తిడి లేని సంస్థలు అధికారులను తనిఖీ చేయగలవు;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims) — ఈ అధ్యాయం సేవ చేసే రెండు లక్ష్యాలు:
     - [సమున్నతి](core_00.000_preamble.md#flourishing): జీవులకు నమ్మదగిన నిజాయితీ ఫలితాలు, స్థిరమైన డబ్బు లభిస్తాయి;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): అధికారం మారినా స్వాతంత్ర్యం ప్రజా విధులను కొనసాగిస్తుంది;

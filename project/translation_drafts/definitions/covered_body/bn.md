@@ -12,11 +12,11 @@
   - [অনুচ্ছেদ XV-A](../../../../core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*দখলমুক্ত কাঠামো*) থেকে [অনুচ্ছেদ XV-C](../../../../core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*কারণবশত অপসারণ ও পুনর্বৈধকরণ*) পর্যন্ত;
   - [অনুচ্ছেদ XVI-A](../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*প্রভাব-যোগাযোগ ও লবিংয়ের সীমা*) থেকে [অনুচ্ছেদ XVI-D](../../../../core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*প্রামাণিক কণ্ঠ ও ব্যবস্থার মাধ্যমে প্রভাব*) পর্যন্ত; এবং
   - [সাবকোর 4-B](../../../../subcore_04.080_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) (*অখণ্ডতার সূচক ও প্রয়োগ*)।
-- গুচ্ছের উপাদান: [শাসন কাঠামো, বিকেন্দ্রীকরণ ও কেন্দ্রীভবন](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)।
+- গুচ্ছের উপাদান: [শাসন কাঠামো, বিকেন্দ্রীকরণ ও কেন্দ্রীভবন](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration)।
 - পাশাপাশি পড়ুন:
-  - [স্বার্থসংশ্লিষ্ট পক্ষ](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
-  - [স্বাধীনতা](../../../../z_subcore_definitions/governance_architecture.md#independence), এবং
-  - [প্রধান ভূমিকা](../../../../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role)।
+  - [স্বার্থসংশ্লিষ্ট পক্ষ](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party),
+  - [স্বাধীনতা](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#independence), এবং
+  - [প্রধান ভূমিকা](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role)।
 - স্তর: [প্রস্তাবনা §3.2](../../../../core_00.000_preamble.md#32-governance-layers) অনুসারে **সাংবিধানিক চুক্তি স্তর (CCL)** এবং **অংশীজন ব্যবস্থা-অংশগ্রহণ (SSP)**—উভয় ক্ষেত্রেই প্রযোজ্য।
 
 </details>
@@ -34,7 +34,7 @@
   - **নির্ভর করে:** [বস্তুগত স্বার্থ](../../../../core_00.000_preamble.md#material-stake)-এর ওপর; আওতাভুক্ত সংস্থার শর্তাবলি সেই অনুযায়ী মাত্রায় নির্ধারিত হয়।
 <a id="covered-body-a"></a>
 - **কীভাবে পরিমাপ ও মূল্যায়ন করবেন**
-  - **প্রধান পরিমাপ:** [জবাবদিহি পরিমাপ পরিবার](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — অন্যদের ওপর সিদ্ধান্তমূলক, বিচারিক বা ব্যাখ্যামূলক কর্তৃত্বপ্রয়োগকারী প্রতিটি সংস্থাকে শনাক্ত করা হয়েছে এবং আওতাভুক্ত সংস্থার জন্য প্রযোজ্য দখলমুক্তি ও প্রভাববিরোধী ন্যূনতম মানে রাখা হয়েছে কি না তা যাচাই করে।
+  - **প্রধান পরিমাপ:** [জবাবদিহি পরিমাপ পরিবার](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) — অন্যদের ওপর সিদ্ধান্তমূলক, বিচারিক বা ব্যাখ্যামূলক কর্তৃত্বপ্রয়োগকারী প্রতিটি সংস্থাকে শনাক্ত করা হয়েছে এবং আওতাভুক্ত সংস্থার জন্য প্রযোজ্য দখলমুক্তি ও প্রভাববিরোধী ন্যূনতম মানে রাখা হয়েছে কি না তা যাচাই করে।
 
     **প্রধান মূল্যায়ন:** যাচাই করুন:
     1. অন্যদের জন্য সিদ্ধান্ত নেওয়া, বিচার করা বা ব্যাখ্যা দেওয়া প্রতিটি সংস্থাকে তার নাম বা আইনি রূপ নির্বিশেষে আওতাভুক্ত হিসেবে শনাক্ত করা হয়েছে কি না; এবং

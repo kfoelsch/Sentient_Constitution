@@ -9,7 +9,7 @@
 
 #### 1.1 Quem é certificado
 
-Uma Instituição de Classe L ou superior está abrangida por este Capítulo, com classe definida nos termos de [§3.1 Classe institucional](#31-institution-class). Isso inclui uma Instituição que não opere Sistema algum: ela não tem Registro de Certificação do Sistema para citar, e sua classe decorre de seu próprio impacto. O **portfólio** de uma Instituição é o conjunto de Sistemas que ela opera, administra de forma responsável ou controla materialmente ([Portfólio](definitions/efficiency_capacity_dependency.md#defc-i33-portfolio)).
+Uma Instituição de Classe L ou superior está abrangida por este Capítulo, com classe definida nos termos de [§3.1 Classe institucional](#31-institution-class). Isso inclui uma Instituição que não opere Sistema algum: ela não tem Registro de Certificação do Sistema para citar, e sua classe decorre de seu próprio impacto. O **portfólio** de uma Instituição é o conjunto de Sistemas que ela opera, administra de forma responsável ou controla materialmente ([Portfólio](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i33-portfolio)).
 
 - **Por classe:**
   - **Classes A, B, C e L:** o processo se aplica, escalado por classe conforme [§3.2 Dimensionamento por classe](#32-scaling-by-class).

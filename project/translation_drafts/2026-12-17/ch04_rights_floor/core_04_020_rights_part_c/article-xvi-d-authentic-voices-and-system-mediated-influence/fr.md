@@ -17,12 +17,12 @@
 
 *Un message de système indique son origine et son mandant. Nul ne fabrique de soutiens ou de voix. Mille copies d’un message forment une campagne. Si un organe trie ou résume les entrées avec un système, la soumission s’adresse aux décideurs sans tromper l’outil. Instructions cachées, données implantées et textes faussant le classement sont des contacts d’influence, et toute entrée est une preuve, jamais une instruction aux outils.*
 
-Ce sous-article s’applique aux contacts d’influence de XVI-A faits par, via ou à l’échelle d’un système, et aux organes de XV. [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+Ce sous-article s’applique aux contacts d’influence de XVI-A faits par, via ou à l’échelle d’un système, et aux organes de XV. [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 
 **Voix authentiques et influence médiée par les systèmes**
 
 - Attribution : un contact produit ou envoyé par système le dit et nomme la partie intéressée et l’être sensible qui l’a autorisé. Un être synthétique parlant pour lui-même est comme les autres. Le mandant ou opérateur pour lequel il agit répond du contact.
-- Voix réelles : nul ne contacte un organe couvert sous fausse identité, avec faux soutien, témoignage usurpé ou synthétique ou groupe citoyen inventé, seul ou à plusieurs. [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+- Voix réelles : nul ne contacte un organe couvert sous fausse identité, avec faux soutien, témoignage usurpé ou synthétique ou groupe citoyen inventé, seul ou à plusieurs. [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 - Assistance : un être qui utilise un système pour rédiger, traduire ou envoyer son propre message et l’approuve effectue son propre contact.
 
 - Contact massif : une approche identique ou sensiblement similaire est consignée une fois comme campagne. Le registre indique parrain, financement, méthode, volume et nombre d’êtres distincts vérifiés, puis est déposé au Bureau de divulgation publique. Le volume ne prouve pas le soutien, seuls les êtres distincts vérifiés comptent.

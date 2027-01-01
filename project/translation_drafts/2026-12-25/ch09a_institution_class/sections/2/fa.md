@@ -22,9 +22,9 @@
 **مبنای آن:**
 - مقدمه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این پرونده بر عهده دارد:
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): هر اختیار به منصبی پاسخگو بازمی‌گردد؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): هر مورد بر اساس عملکرد مشاهده‌شده، نه صرف گواهی، آزموده می‌شود؛
-    - [مشارکت](definitions/apex_participation_leg.md#participation): مسیرهای اعتراض و مشارکت نهاد باید در عمل کار کنند؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر اختیار به منصبی پاسخگو بازمی‌گردد؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): هر مورد بر اساس عملکرد مشاهده‌شده، نه صرف گواهی، آزموده می‌شود؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): مسیرهای اعتراض و مشارکت نهاد باید در عمل کار کنند؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدفی که این پرونده در خدمت آن‌هاست:
     - [شکوفایی](core_00.000_preamble.md#flourishing): موجودات آگاه وابسته به نهاد می‌توانند به وضعیت گواهی‌شده آن اعتماد کنند؛
     - [تداوم](core_00.000_preamble.md#continuity): پاداش‌های نهاد از نظر آسیب بلندمدت و نیز نتایج کوتاه‌مدت آزموده می‌شوند؛

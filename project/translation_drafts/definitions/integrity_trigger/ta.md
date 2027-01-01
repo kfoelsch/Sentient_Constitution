@@ -11,12 +11,12 @@ AI உதவியுடன் உருவாக்கிய மொழிபெ
   - [துணைக்கோர் 4-B §5 ஒரு தூண்டி எப்போது தவறான நடத்தையாகிறது](../../../../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
   - **CI-6.210** (*முரண்பாட்டு நேர்மை, கைப்பற்றல் தடுப்பு மற்றும் ஊழல் தடுப்பு*); மற்றும்
   - **CJS-3.110 §6** (*நேர்மை உறுதிப்பாடு மற்றும் மீள்திறன் செயல்பாடுகள்*).
-- தொகுப்பு கூறு: [ஆளுகைக் கட்டமைப்பு, அதிகாரப் பரவலாக்கம் மற்றும் செறிவு](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- தொகுப்பு கூறு: [ஆளுகைக் கட்டமைப்பு, அதிகாரப் பரவலாக்கம் மற்றும் செறிவு](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - இதனுடன் படிக்கவும்:
-  - [நலன் கொண்ட தரப்பு](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
-  - [சுதந்திரம்](../../../../z_subcore_definitions/governance_architecture.md#independence),
-  - [அமைப்புக் கைப்பற்றல்](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture), மற்றும்
-  - [கைப்பற்றல் தடுப்பு](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s101-anti-capture).
+  - [நலன் கொண்ட தரப்பு](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party),
+  - [சுதந்திரம்](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#independence),
+  - [அமைப்புக் கைப்பற்றல்](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture), மற்றும்
+  - [கைப்பற்றல் தடுப்பு](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture).
 - அடுக்கு: முன்னுரை §3.2-இன்படி, [அரசியலமைப்பு ஒப்பந்த அடுக்கு (CCL) மற்றும் பங்குதாரர் அமைப்பு பங்கேற்பு (SSP)](../../../../core_00.000_preamble.md#32-governance-layers) ஆகிய இரண்டிலும் பொருந்தும்.
 </details>
 
@@ -29,11 +29,11 @@ AI உதவியுடன் உருவாக்கிய மொழிபெ
     - **தற்காப்பு அல்ல:** தூண்டி என்பது சரிபார்க்கப்பட்ட மீறல் முடிவோ தவறான நடத்தைப் பெயரிடலோ அல்ல.
   - **வரம்புக்கு வெளியே:** தூண்டி என்பது சரிபார்க்கப்பட்ட மீறல் முடிவு, மீறலுக்கான நிலையான பதிவு, அல்லது அரசியலமைப்புக்கு எதிரான தவறான நடத்தைப் பெயரிடல் அல்ல. முடிவுடன் கருத்து வேறுபாடு, அடிப்படை குறிப்பிடாத புகார், அல்லது புகார்களின் எண்ணிக்கை ஆகியவை தனியாகத் தூண்டி ஆகாது.
   - **சார்ந்தவை:**
-    - [நலன் கொண்ட தரப்பு](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party)
-    - [சுதந்திரம்](../../../../z_subcore_definitions/governance_architecture.md#independence)
+    - [நலன் கொண்ட தரப்பு](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
+    - [சுதந்திரம்](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#independence)
 <a id="integrity-trigger-a"></a>
 - **அளவிடுதல் மற்றும் மதிப்பீடு**
-  - **முதன்மை அளவீடு:** [பொறுப்புக்கூறல் அளவீட்டுக் குடும்பம்](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) மற்றும் [மேற்பார்வை அளவீட்டுக் குடும்பம்](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) ஆகியவற்றை இணைத்து, தூண்டிகள் அறியப்பட்டனவா, பதிவு செய்யப்பட்டனவா, சுயாதீன இருக்கையால் விசாரிக்கப்பட்டனவா என்பதைச் சோதித்தல்.
+  - **முதன்மை அளவீடு:** [பொறுப்புக்கூறல் அளவீட்டுக் குடும்பம்](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) மற்றும் [மேற்பார்வை அளவீட்டுக் குடும்பம்](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) ஆகியவற்றை இணைத்து, தூண்டிகள் அறியப்பட்டனவா, பதிவு செய்யப்பட்டனவா, சுயாதீன இருக்கையால் விசாரிக்கப்பட்டனவா என்பதைச் சோதித்தல்.
     **முதன்மை மதிப்பீடு:** பின்வருவன நடந்தனவா என மதிப்பிடுக:
     1. அறிக்கை அல்லது அறிகுறி சரியான வகையில் வகைப்படுத்தப்பட்டு, குறிப்பிடப்பட்ட அடிப்படை பதிவு செய்யப்பட்டதா;
     2. தொடர்புடையவர்களிடமிருந்து சுயாதீனமான இருக்கையால் அல்லது நேர்மை மன்றத்தால் விசாரிக்கப்பட்டதா; மற்றும்

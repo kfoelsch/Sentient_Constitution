@@ -12,7 +12,7 @@
 
 - سابقًا: [§6](#6-disputes-involving-external-legal-orders) إطار النزاع الخارجي.
 - لاحقًا: [§6.2](#62-preserved-internal-review-pathways) حين تكون الإجراءات الخارجية بطيئة أو غير كافية.
-- يُقرأ مع: واجبات الحقيقة وقابلية التدقيق في [المتون الفرعية 3-A إلى 3-C](subcore_03.010_definition_structure.md) و[حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation) و[الفصل الرابع](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) حيث تنطبق على حفظ السجلات.
+- يُقرأ مع: واجبات الحقيقة وقابلية التدقيق في [المتون الفرعية 3-A إلى 3-C](subcore_03.010_definition_structure.md) و[حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) و[الفصل الرابع](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) حيث تنطبق على حفظ السجلات.
 </details>
 
 <br>

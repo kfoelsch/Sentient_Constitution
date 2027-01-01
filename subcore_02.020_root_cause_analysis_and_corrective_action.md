@@ -209,7 +209,7 @@ A conflicted sentient may still give evidence and help reconstruct events.
 <a id="73-when-a-class-p-or-l-lead-must-be-independent"></a>
 #### 7.3 When a Class P or L Lead Must Be Independent
 
-The lead must be outside the Operating Party's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) where any of these holds:
+The lead must be outside the Operating Party's [Material Control Line](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) where any of these holds:
 
 - **Harm, recurrence, and institutional involvement:**
   - **Serious harm:** the trigger under §4 (*Mandatory and Discretionary Triggers*) is a death, serious bodily injury, or severe psychological harm, or a near miss of one;

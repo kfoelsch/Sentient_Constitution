@@ -23,11 +23,11 @@ Conflit apparent : membre ou panéliste divulgue et se récuse si un observateur
 
 Avantages achetant l’influence : membres, panélistes, responsables et personnel refusent cadeaux, hospitalité, voyages, prêts non commerciaux et autres avantages raisonnablement perçus comme visant à les influencer.
 
-- D’une partie intéressée dont l’affaire est pendante ou prévisible, rien de valeur sauf rafraîchissements ou matériels offerts à tous aux mêmes conditions. [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- D’une partie intéressée dont l’affaire est pendante ou prévisible, rien de valeur sauf rafraîchissements ou matériels offerts à tous aux mêmes conditions. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - Pour les autres, la valeur cumulée d’une source sur douze mois ne dépasse pas le seuil publié. À défaut, médiane du salaire journalier local.
 - L’avantage interdit est refusé, retourné ou remis au public et le fait consigné. Tout avantage accepté au-delà d’une valeur nominale figure au registre public des cadeaux. [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity)
 
-- Discuter d’un futur rôle, emploi, contrat ou avantage avec une partie dont l’affaire est ouverte crée un conflit. Il faut divulguer et se récuser jusqu’à validation indépendante. [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- Discuter d’un futur rôle, emploi, contrat ou avantage avec une partie dont l’affaire est ouverte crée un conflit. Il faut divulguer et se récuser jusqu’à validation indépendante. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - Les organes publient des règles après service proportionnées à l’enjeu matériel. Elles interdisent rôle ou avantage lié à une affaire traitée avant le délai ou une décision indépendante publiée.
 - Délai par défaut de cinq ans depuis la dernière intervention. Plus long possible, plus court seulement à faible enjeu avec motifs publiés. Après un rôle principal public, aucun rôle principal privé rémunéré ou non en institution C ou supérieure avant cinq ans du départ, même sans affaire traitée. Le délai le plus long prévaut et celui-ci ne peut être réduit. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 

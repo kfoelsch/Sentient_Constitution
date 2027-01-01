@@ -25,9 +25,9 @@
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın taşıdığı ilkeler:
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): her kısıtlama yalnız doğrulanmış tespite bağlanır ve kaldırılma koşulunu belirtir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): her kısıtlama bütünlüğünü koruduğu organın dışında incelenir;
-    - [Katılım](definitions/apex_participation_leg.md#participation): hiçbir kısıtlama konuşmayı, dinlenmeyi veya itiraz ve giderim yollarını kesmez;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): her kısıtlama yalnız doğrulanmış tespite bağlanır ve kaldırılma koşulunu belirtir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): her kısıtlama bütünlüğünü koruduğu organın dışında incelenir;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): hiçbir kısıtlama konuşmayı, dinlenmeyi veya itiraz ve giderim yollarını kesmez;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): bağımlılar, paydaşlar ve kamu aynı zararın tekrarından korunur;
     - [Süreklilik](core_00.000_preamble.md#continuity): ad veya vekil değişikliği forumları, sertifikasyonu ve tasfiye emirlerini boşa çıkaramaz;

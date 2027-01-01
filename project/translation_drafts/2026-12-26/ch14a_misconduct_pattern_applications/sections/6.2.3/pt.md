@@ -11,7 +11,7 @@
 
 A conduta está abrangida apenas quando materialmente ligada a um ou mais dos seguintes elementos:
 - **Ocultação e favorecimento:**
-  - ocultação, supressão de provas, manipulação de registros ou destruição ou não preservação de provas materiais conforme [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - ocultação, supressão de provas, manipulação de registros ou destruição ou não preservação de provas materiais conforme [Preservação de provas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - não execução seletiva, tratamento favorável, imunidade, acordo, atraso ou abandono que proteja conduta anticonstitucional ou seus beneficiários;
 - **Retaliação e captura:**
   - retaliação, intimidação ou interferência no acesso de partes afetadas, testemunhas, denunciantes protegidos, investigadores, auditores, advogados ou revisores;

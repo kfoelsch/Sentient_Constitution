@@ -11,7 +11,7 @@
 
 Un forum travaille avec quatre types de dossiers, dont aucun ne change seul la qualité pour agir :
 
-- Un **[registre d’affaire de forum](definitions/forums_and_routing.md#defa25-forum-case-record)** est le dossier du forum sur le litige. Il suit :
+- Un **[registre d’affaire de forum](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)** est le dossier du forum sur le litige. Il suit :
   - les demandes ;
   - les preuves ;
   - les choix d’orientation ;
@@ -19,7 +19,7 @@ Un forum travaille avec quatre types de dossiers, dont aucun ne change seul la q
   - les questions à trancher ; et
   - les constats finaux de l’affaire.
 - Un **registre de certification de système ou institutionnelle** énonce le résultat et ses limites d’utilisation. Il est tenu selon [Sous-noyau 8-F §3 Registre de certification du système](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) et [Sous-noyau 9-F §3 Registre de certification institutionnelle](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
-- Un **registre de qualité pour agir** est un **registre de contribution** ou de **violation** du chapitre dix, selon [Sous-noyau 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (voir [Registre de position](definitions/standing.md#defa312-standing-record)).
+- Un **registre de qualité pour agir** est un **registre de contribution** ou de **violation** du chapitre dix, selon [Sous-noyau 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (voir [Registre de position](definitions/subcore_03.accountability_standing.md#defa312-standing-record)).
 - Un **registre de transition d’adoption** est le dossier publié et continu de l’adoptant sur sa transition, ses seuils, son registre du Plancher des droits et son autorité provisoire. L’adoptant le tient selon [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adoption progressive et continuité du Plancher des droits*). Le forum l’examine uniquement sur contestation selon la **section 5.6** et ne le tient pas.
 
 Ces deux règles distinguent les types de dossiers :

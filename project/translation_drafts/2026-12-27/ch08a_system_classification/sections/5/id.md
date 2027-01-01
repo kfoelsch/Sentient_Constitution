@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*Kesinambungan: Istilah Degradasi Bertahap dan Integritas Mode Kegagalan*),
       - **CJS-3.130 §21** (*Kesinambungan: Istilah Ketangguhan Adversarial dan Ketahanan Penyalahgunaan*).
   - [CS-19.305 §11 Tata Kelola Risiko Terpadu (Kelas A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*kejujuran catatan klasifikasi material*).
-  - [Risiko Eksistensial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [Kegagalan Berantai](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 “sistemik” setempat](#cs-local-systemic-classification-language).
+  - [Risiko Eksistensial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [Kegagalan Berantai](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 “sistemik” setempat](#cs-local-systemic-classification-language).
 
 </details>
 

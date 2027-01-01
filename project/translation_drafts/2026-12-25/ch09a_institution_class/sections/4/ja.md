@@ -41,7 +41,7 @@
    - [Subcore 8-B §4.3 Time-Consistency Constraint](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint)を適用する。安全、真実または福利への予見可能な中長期的損害が未対応なら、短期指標、局所的遵守、短期効率では足りない。その代償を伴う短期成果に報いる構造は所見となる。
    - インセンティブの健全性に関する機関の義務は**CI-4.215**（*資源管理とインセンティブの健全性*）に置かれ、ここでは引用する。
 5. **役割地図と保管：**
-   - [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)に記載された職務が実在し、記載どおりに担当者または代替者が置かれ、機関が対象となるどの機関認証記録についてもその機関から[independent](definitions/governance_architecture.md#independence)である。
+   - [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)に記載された職務が実在し、記載どおりに担当者または代替者が置かれ、機関が対象となるどの機関認証記録についてもその機関から[independent](definitions/subcore_03.accountability_governance_architecture.md#independence)である。
    - 独立した経路は実際に利用できなければならない。
    - 未配置の席、機能しない職務、機関自身の指揮系統内の記録保管者は所見となる。
 6. **引用された各システム認証の有効性：**
@@ -54,7 +54,7 @@
        - 実際に担当者を指揮する者
        - 報酬や昇進の理由
        - 職務において検証可能な実際の行為
-       - 担当者を含め、[protected report](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)を行った者または違法・違憲の指示を拒否した者（[Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)）が、そのために不利益を受けたか。
+       - 担当者を含め、[protected report](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)を行った者または違法・違憲の指示を拒否した者（[Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)）が、そのために不利益を受けたか。
      - 対象職務に就かない職員は一人ずつ確認しない。[Chapter Five §7.6 Staff Safeguards Check](core_05.000_charters.md#76-staff-safeguards-check)が対象とし、審議機関は同様に観察された運用に照らして試験する。確認するのは、
        - 任命、給与、昇進、解任の規則が、明示した目的に反する仕事を報いていないか
        - 保護された報告経路が存在し、その利用者や違法・違憲の指示を拒否した職員が不利益を受けていないか

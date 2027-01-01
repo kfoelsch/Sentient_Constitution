@@ -10,6 +10,6 @@
 
 El registro se mantiene durante la transición:
 
-- **Cuándo:** Desde la entrada en vigor del documento hasta el inicio de la fase estable, el adoptante mantiene y publica un [Registro de transición de adopción](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) con el contenido exigido por [Artículo XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adopción por fases y continuidad de los mínimos de derechos*).
+- **Cuándo:** Desde la entrada en vigor del documento hasta el inicio de la fase estable, el adoptante mantiene y publica un [Registro de transición de adopción](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) con el contenido exigido por [Artículo XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adopción por fases y continuidad de los mínimos de derechos*).
 - **Entradas provisionales:** Incluye, marcadas como provisionales, la asignación de autoridad del foro, el custodio del registro, el contacto de oficina para comprobaciones de control y los niveles de confianza concedidos.
 - **La confianza requiere un foro:** El adoptante que conceda confianza superior al nivel público debe tener al menos una asignación provisional de autoridad del foro.

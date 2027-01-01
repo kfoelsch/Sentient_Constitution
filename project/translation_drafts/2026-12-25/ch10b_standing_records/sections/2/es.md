@@ -26,8 +26,8 @@ Una sociedad que reconoce ayuda y responde al daño necesita un modo justo de es
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad): componentes que aplica este archivo:
-    - [Responsabilidad](definitions/apex_accountability_leg.md#accountability): la posición se basa en hechos establecidos para atribuir mérito y culpa a quien corresponde;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): los hechos se verifican y escriben antes de que alguien dependa de ellos;
+    - [Responsabilidad](definitions/subcore_03.apex_accountability_leg.md#accountability): la posición se basa en hechos establecidos para atribuir mérito y culpa a quien corresponde;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): los hechos se verifican y escriben antes de que alguien dependa de ellos;
   - [Dos Objetivos Constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este archivo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): ningún ser consciente se juzga por rumores o popularidad;
     - [Continuidad](core_00.000_preamble.md#continuity): los registros fiables mantienen la confianza en el sistema de posición a lo largo del tiempo;

@@ -9,7 +9,7 @@
 
 #### 2. 認証対象
 
-クラスL以上の機関は、[§3.1 Institution Class](#31-institution-class)で分類を決定し、このファイルの対象となる。システムを一つも運営しない機関も含まれる。その場合、引用するシステム認証記録はなく、機関自身の影響から分類が決まる。機関の**ポートフォリオ**は、その機関が運営、管理、または実質的に支配するシステムの集合である（[Portfolio](definitions/efficiency_capacity_dependency.md#defc-i33-portfolio)）。
+クラスL以上の機関は、[§3.1 Institution Class](#31-institution-class)で分類を決定し、このファイルの対象となる。システムを一つも運営しない機関も含まれる。その場合、引用するシステム認証記録はなく、機関自身の影響から分類が決まる。機関の**ポートフォリオ**は、その機関が運営、管理、または実質的に支配するシステムの集合である（[Portfolio](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i33-portfolio)）。
 
 - **分類別：**
 - **クラスA、B、C、およびL：** [§3.2 Scaling by Class](#32-scaling-by-class) に従い、クラスに応じて段階化してプロセスを適用する。

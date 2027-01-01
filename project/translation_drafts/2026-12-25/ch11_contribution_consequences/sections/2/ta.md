@@ -16,8 +16,8 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பின் நான்குமை](core_00.000_preamble.md#constitutional-tetrad): இவ்வத்தியாயம் சாரும் கூறுகள்:
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): பங்களிக்கும் உணர்வுள்ள உயிர்கள் தமது நல்ல பணி மதிக்கப்படுவதைக் காண்கின்றன;
-    - [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability): சரிபார்க்கப்பட்டால் மட்டுமே பங்களிப்பிற்கு அங்கீகாரம் கிடைக்கும்;
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): பங்களிக்கும் உணர்வுள்ள உயிர்கள் தமது நல்ல பணி மதிக்கப்படுவதைக் காண்கின்றன;
+    - [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability): சரிபார்க்கப்பட்டால் மட்டுமே பங்களிப்பிற்கு அங்கீகாரம் கிடைக்கும்;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இவ்வத்தியாயம் சேவைசெய்யும் இரு நோக்கங்கள்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): நல்ல பணி ஊக்குவிக்கப்படுகிறது, ஆனால் அதனால் கடந்த தீங்கை வாங்கி நீக்க முடியாது;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): சரிபார்க்கப்பட்ட பங்களிப்பை மதிப்பது அனைவரும் சார்ந்திருக்கும் பகிர்ந்த அமைப்புகளை உருவாக்குகிறது;

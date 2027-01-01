@@ -18,7 +18,7 @@ Um **bloqueio de posição** é uma medida de prevenção e redução de riscos.
 - vias de crédito, no sentido de reconhecimento da contribuição (quem é reconhecido por ter feito o trabalho), que não é dinheiro nem empréstimo;
 - vias de supervisão;
 - vias de reconhecimento;
-- vias de influência, conforme definidas em [Via de influência](definitions/standing.md#defa36-influence-pathway);
+- vias de influência, conforme definidas em [Via de influência](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway);
 - vias de **votação de governança**;
 - vias de **participação de partes interessadas**;
 - vias de cuidado e tutela, conforme [§4.5.7 Bloqueio de cuidado e tutela](#457-care-and-stewardship-lock);

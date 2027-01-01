@@ -23,7 +23,7 @@
 
 **उद्देश्य:** उपमूल 10-F प्रस्थिति प्रक्रिया के प्रश्न 3 का उत्तर देता है कि सत्यापित प्रस्थिति अभिलेखों से आगे क्या होता है। [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) बताता है कि क्या हुआ (प्रश्न 1)। [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) मापता है कि वह कितना अच्छा या बुरा था (प्रश्न 2)। यह फ़ाइल दोनों को स्थिर मानती है। यह [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) और [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) लागू करते हुए सत्यापित अभिलेखों को परिणामों में बदलती है।
 
-**[gated pathway](definitions/standing.md#defa35-gated-pathway)** वह विशिष्ट भूमिका, विशेषाधिकार या पहुँच है जिसे प्रस्थिति प्रभाव खोल, सीमित या बंद कर सकता है, जैसे शासन पर मतदान, संस्था में अधिकार रखना या मंच में सेवा करना। [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) प्रकारों की सूची देता है।
+**[gated pathway](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)** वह विशिष्ट भूमिका, विशेषाधिकार या पहुँच है जिसे प्रस्थिति प्रभाव खोल, सीमित या बंद कर सकता है, जैसे शासन पर मतदान, संस्था में अधिकार रखना या मंच में सेवा करना। [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) प्रकारों की सूची देता है।
 
 **भूमिका:** इस फ़ाइल का स्थान:
 

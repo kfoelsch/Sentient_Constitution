@@ -25,4 +25,4 @@
     - 에너지, 식량, 주거, 주요 자재, 노동 등 필수 항목의 비용 추세.
     - 경제 주기에서 현재 위치와 경기 하강의 예상 위험, 깊이 및 시점.
     - 자동화가 대신하는 일을 포함한 업무와 고용의 변화.
-    - 기반시설의 노후화와 교체를 포함한 [생산 역량](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)의 상태.
+    - 기반시설의 노후화와 교체를 포함한 [생산 역량](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity)의 상태.

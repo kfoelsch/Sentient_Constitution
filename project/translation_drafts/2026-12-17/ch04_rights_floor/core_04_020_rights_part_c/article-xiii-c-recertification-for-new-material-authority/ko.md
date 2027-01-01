@@ -29,9 +29,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [감각 능력 비배제](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [필요성](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [비례성](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [감각 능력 비배제](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [필요성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [비례성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -45,7 +45,7 @@
 
 **대기 대상:**
 
-- **새롭고 중대함:** 권한은 타인에 대한 것이며 분야별 중대성에 따라 중대하고 기관 헌장과 현행 기관 인증 기록에 포함되지 않는다. 기관은 헌장 개정으로 이를 맡으며 공표만으로 행사가 허용되지는 않는다. [9-E §3.1](subcore_09.050_new_material_authority_system_reopening.md#31-what-counts-as-new-material-authority)이 정의한다. [분야별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) · [기관 헌장](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)
+- **새롭고 중대함:** 권한은 타인에 대한 것이며 분야별 중대성에 따라 중대하고 기관 헌장과 현행 기관 인증 기록에 포함되지 않는다. 기관은 헌장 개정으로 이를 맡으며 공표만으로 행사가 허용되지는 않는다. [9-E §3.1](subcore_09.050_new_material_authority_system_reopening.md#31-what-counts-as-new-material-authority)이 정의한다. [분야별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) · [기관 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)
 - **모든 등급이 대기한다:** 예외 등급은 없고 비상이나 긴급성도 대기를 해제하지 않는다.
 - **그 권한만 대기한다:** 기관은 계속 형성하고 헌장을 공표하며 기존 활동을 수행한다. 대기는 운영 당사자의 설립, 운영, 가입, 근무, 서비스 수령이나 별도 당사자의 설립을 막지 못한다.
 
@@ -53,12 +53,12 @@
 
 - **승인 추정:** 포럼이 기관 인증 기록에 인증 조건으로 통제할 수 없는 여섯 장애 중 하나를 입증할 때만 거부한다. [9-E §3.3](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority)에 따라 규모, 나이, 부, 이전 기록 부재, 경쟁과 기존자 보호는 장애가 아니다.
 - **위험 준비:** 등급과 예상 피해에 비례하여 신뢰할 위험 평가, 계획, 중단 또는 이관 방법과 실행 역량이 필요하다. [9-E §3.4](subcore_09.050_new_material_authority_system_reopening.md#34-risks-of-new-material-authority)에 따른다.
-- **침묵과 중대 위험:** 포럼이 기한을 넘겨 침묵하면 지연은 포럼의 결함이며 신청은 즉시 같은 계열의 다른 포럼으로 간다. 그곳도 침묵하면 권한은 잠정 승인되고 신청은 다시 상향된다. 제2장 §15.7에 따른다. 침묵은 비전통적 위험 계획이나 회복 불가능 또는 재앙적 피해의 신뢰할 위험이 있는 권한을 승인하지 않는다. 계열의 다른 포럼이 A급 기한 내 결정한다. [15.7](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) · [회복 불가능한 피해](definitions/harm_and_proportionality.md#defa16-irreversible-harm)
+- **침묵과 중대 위험:** 포럼이 기한을 넘겨 침묵하면 지연은 포럼의 결함이며 신청은 즉시 같은 계열의 다른 포럼으로 간다. 그곳도 침묵하면 권한은 잠정 승인되고 신청은 다시 상향된다. 제2장 §15.7에 따른다. 침묵은 비전통적 위험 계획이나 회복 불가능 또는 재앙적 피해의 신뢰할 위험이 있는 권한을 승인하지 않는다. 계열의 다른 포럼이 A급 기한 내 결정한다. [15.7](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) · [회복 불가능한 피해](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)
 - **기한:** 재인증은 [조 XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)의 시간을 따르며 수수료와 대기가 장벽이 되어서는 안 된다.
 
 **보장:**
 
 - **입증 책임:** 대기를 유지하는 당사자가 권한의 새로움과 중대성을 입증해야 한다.
-- **동등하고 가벼운 조건:** 같은 등급 모든 기관에 동일하게 적용한다. 비용과 깊이는 회피 가능한 부담과 분류별 통치를 따른다. 새 기관이나 소규모 기관을 배제하거나 기존자를 보호할 수 없다. [회피 가능한 부담](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) · [분류별 통치](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
+- **동등하고 가벼운 조건:** 같은 등급 모든 기관에 동일하게 적용한다. 비용과 깊이는 회피 가능한 부담과 분류별 통치를 따른다. 새 기관이나 소규모 기관을 배제하거나 기존자를 보호할 수 없다. [회피 가능한 부담](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) · [분류별 통치](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
 - **한계:** 대기는 다른 일의 임금, 권리의 최저선, 생존 필수 접근, 발언, 방어 또는 보호된 신고를 막거나 반대자, 신고자, 노동 조직자에게 사용될 수 없다.
 - **보호:** 이 보장은 감지자를 대기에서 보호한다. 기관의 새 권한 조기 행사를 정당화하지 않는다.

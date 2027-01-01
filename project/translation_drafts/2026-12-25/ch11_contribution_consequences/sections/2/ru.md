@@ -16,8 +16,8 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): составляющие, отраженные в главе:
-    - [Участие](definitions/apex_participation_leg.md#participation): чувствующие существа видят признание своего хорошего труда;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): вклад учитывается только после проверки;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): чувствующие существа видят признание своего хорошего труда;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): вклад учитывается только после проверки;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит глава:
     - [Благополучное развитие](core_00.000_preamble.md#flourishing): хороший труд поощряется без возможности откупиться от прежнего вреда;
     - [Непрерывность](core_00.000_preamble.md#continuity): признание проверенного вклада укрепляет общие системы, от которых зависят все;

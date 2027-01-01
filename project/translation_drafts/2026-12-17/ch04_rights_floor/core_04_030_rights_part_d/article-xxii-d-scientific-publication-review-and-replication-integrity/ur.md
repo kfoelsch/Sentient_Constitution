@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · تشخیص · تعمیل</span></strong></summary>
 
-- [سچائی (آئینی رکاوٹ)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [Epstemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [آڈٹ ایبلٹی](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [سچائی (آئینی رکاوٹ)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [Epstemic Integrity](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [آڈٹ ایبلٹی](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 </details>
 
 <br>
@@ -42,7 +42,7 @@
   - طویل مدتی وضاحتی یا پیشین گوئی قابل اعتماد۔
   اسے جرنل برانڈ، امپیکٹ فیکٹر پراکسی، یا بند ادارتی حیثیت کو ٹریک نہیں کرنا چاہیے۔
   - انضباط سے اعتبار بڑھتا ہے۔ افراد اور ادارے اشاعت، ثبوت، تکرار اور اصلاح کے معیار جتنا پورا کریں، عوامی فیصلوں، سلامتی یا حکمرانی میں نتائج کی آئینی ساکھ اور وزن اتنا بڑھتا ہے۔ دفتر اطلاعات عامہ نو درجوں کی اعتماد سیڑھی رکھتا ہے اور دفتر عوامی تحقیقی جائزہ اسے بیرونی سائنسی دعووں پر لاگو کرتا، آزاد تکرار کی ذمہ داری دیتا اور تکرار، صفر نتائج اور اصلاحات کا عوامی رجسٹر رکھتا ہے۔ [7-D §5](subcore_07.040_public_information_office.md#5-the-confidence-ladder) · [7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)
-  - کے ساتھ دعوے کرتا ہے۔ [مواد کا اثر](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) جو پالیسی سے متعلقہ، حفاظت سے متعلقہ، یا انحصار سے متعلق ہیں، انہیں پائیدار ادارہ جاتی احترام حاصل کرنے سے پہلے آزاد نقل، مخالفانہ جائزہ، یا دونوں کے مضبوط قیاس کا سامنا کرنا چاہیے۔
+  - کے ساتھ دعوے کرتا ہے۔ [مواد کا اثر](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) جو پالیسی سے متعلقہ، حفاظت سے متعلقہ، یا انحصار سے متعلق ہیں، انہیں پائیدار ادارہ جاتی احترام حاصل کرنے سے پہلے آزاد نقل، مخالفانہ جائزہ، یا دونوں کے مضبوط قیاس کا سامنا کرنا چاہیے۔
   - نقل، کالعدم نتیجہ، اور تصحیح پر مبنی کام ان شرائط پر قابل اشاعت اور قابل ذکر رہنا چاہیے جو وقار کے اشارے پر منحصر نہ ہوں۔
 - **تصحیح اور مسابقت:** نیک نیتی سے تصحیح، ترمیم اور بالادستی کو چھپانے سے زیادہ آسان رہنا چاہیے۔
   - جائزہ اور ادارتی نظاموں کو قابلِ اعتراض، قابل سماعت، تنازعات سے پاک، اور اہم قبولیت، اصلاح، اور مراجعت کے فیصلوں میں دلیل دینا چاہیے۔

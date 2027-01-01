@@ -12,13 +12,13 @@
   - [فصل دوم §17.9 نقش‌های اصلی خصوصی](../../../../../../../core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9)؛
   - [فصل دوم §17.7 افشا و کناره‌گیری](../../../../../../../core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7)؛ و
   - [فصل هفتم §3 چه چیزی یک نهاد را مستقل می‌کند](../../../../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*نقش دوگانه ممنوع*).
-- مؤلفه گروه: [معماری حکمرانی، تمرکززدایی و تمرکز](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- مؤلفه گروه: [معماری حکمرانی، تمرکززدایی و تمرکز](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - همراه با این موارد خوانده شود:
-  - [جایگاه راستی‌آزمایی یا مجوزدهی](../../../../z_subcore_definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)،
-  - [جایگاه اعتراض](../../../../z_subcore_definitions/governance_architecture.md#defa-s31-contest-seat)،
-  - [طرف ذی‌نفع](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party)،
-  - [حکمرانی](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance)، و
-  - [نهاد](../../../../z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution).
+  - [جایگاه راستی‌آزمایی یا مجوزدهی](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)،
+  - [جایگاه اعتراض](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)،
+  - [طرف ذی‌نفع](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)،
+  - [حکمرانی](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance)، و
+  - [نهاد](../../../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution).
 - لایه: طبق [مقدمه §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers)، هم در **لایه قرارداد قانون اساسی (CCL)** و هم در **مشارکت در سامانه ذی‌نفعان (SSP)** اعمال می‌شود.
 
 </details>
@@ -39,11 +39,11 @@
     - **دفاع محسوب نمی‌شود:** اشتغال معمولی بدون چنین اختیاری، نقش اصلی را ثابت نمی‌کند.
   - **خارج از دامنه:** اشتغال معمولی بدون اعمال چنین اختیاری، کار داوطلبانه و خدمت یک‌باره‌ای که برای یک موضوع با قرعه تعیین شده باشد، نقش اصلی نیستند. نقشی که فقط بخشی از نقش اصلی دیگری در همان نهاد است، مانند جایگاه کمیته در مجمعی که شخص عضو آن است، بخشی از همان نقش است و نقش دوم به‌شمار نمی‌آید.
   - **وابسته به:**
-    - [حکمرانی](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance)
-    - [نهاد](../../../../z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution)
+    - [حکمرانی](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance)
+    - [نهاد](../../../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution)
 <a id="primary-role-a"></a>
 - **چگونگی سنجش و ارزیابی**
-  - **سنجش اصلی:** [خانواده سنجش پاسخ‌گویی](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — برای بررسی این‌که آیا نقشه جایگاه‌های منتشرشده نهاد، جایگاه‌های دارای نقش اصلی را بر پایه اختیارات واقعی هر جایگاه مشخص می‌کند.
+  - **سنجش اصلی:** [خانواده سنجش پاسخ‌گویی](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) — برای بررسی این‌که آیا نقشه جایگاه‌های منتشرشده نهاد، جایگاه‌های دارای نقش اصلی را بر پایه اختیارات واقعی هر جایگاه مشخص می‌کند.
 
     **ارزیابی اصلی:** بررسی کنید که آیا:
     1. هر جایگاه بر اساس اختیار واقعی‌اش بر دیگران طبقه‌بندی شده، نه عنوان، دستمزد یا برچسبی که نهاد به آن می‌دهد؛

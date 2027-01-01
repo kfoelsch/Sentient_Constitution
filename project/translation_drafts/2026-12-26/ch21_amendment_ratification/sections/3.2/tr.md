@@ -12,7 +12,7 @@
 
 - Önceki bağlantılar:
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) sıkı inceleme;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Usul Testi 2 ve [Öneri Yayım Bütünlüğü](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Usul Testi 2 ve [Öneri Yayım Bütünlüğü](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [İkinci Bölüm §16.7 Paydaş Çıkarlarını Temsil Görevi](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7) (sistemden etkilenenlere karşı sorumluların görevi);
   - [Yirminci Bölüm §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (20.000 §4)Esas Testi 1 ve karar vereni.
 - Sonraki bağlantılar: [§10](#10-provisional-effect-rule) geçici yürürlük; [§3.3](#33-recorded-effectiveness) kayıtlı yürürlük.

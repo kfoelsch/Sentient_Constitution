@@ -33,7 +33,7 @@
         - autoridade materialmente desviada ou capturada;
         - negação da via de sucessão pacífica; ou
         - ameaça ao **Piso de Direitos**, tratada segundo o **Capítulo Quatro** e o procedimento de implementação adotado.
-    - **Requisitos graduados:** O texto de implementação designado pode estabelecer requisitos decrescentes ao longo do mandato se atenderem à [**Equidade substantiva**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), à [**Necessidade**](definitions/harm_and_proportionality.md#defa-i6-necessity) e à [**Proporcionalidade**](definitions/harm_and_proportionality.md#defa-i7-proportionality) do **Capítulo Dois** e do **Capítulo Três, incluindo seu subnúcleo**.
+    - **Requisitos graduados:** O texto de implementação designado pode estabelecer requisitos decrescentes ao longo do mandato se atenderem à [**Equidade substantiva**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), à [**Necessidade**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) e à [**Proporcionalidade**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) do **Capítulo Dois** e do **Capítulo Três, incluindo seu subnúcleo**.
 - **Equidade processual:** Os procedimentos de revogação devem atender
     - aos requisitos aplicáveis do **Capítulo Quatro** da família do **Artigo XIV** (*Participação, representação e devido processo de sistemas interessados*); e
     - ao **Artigo XIV-C** (*Funções internas, responsabilização e requisitos de devido processo*) quando se aplicar o processo interno de funções.

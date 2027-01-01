@@ -26,8 +26,8 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): ее составляющие, охваченные этим файлом:
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): самые строгие обязанности возникают там, где отказ причинит больше всего вреда;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): класс определяет тщательность проверки системы;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): самые строгие обязанности возникают там, где отказ причинит больше всего вреда;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): класс определяет тщательность проверки системы;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит этот файл:
     - [Процветание](core_00.000_preamble.md#flourishing): чувствующие существа получают больше защиты там, где сильнее зависят;
     - [Непрерывность](core_00.000_preamble.md#continuity): критически важные общие системы требуют самой серьезной заботы;

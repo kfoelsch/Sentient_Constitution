@@ -20,7 +20,7 @@
   - **Chương Mười Bốn:**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Bộ tiêu chí*).
 - Hạ nguồn: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Xác định vị trí 7–9 Trục Vi phạm*).
-- Đọc cùng: [Ngưỡng Tập trung Thị trường](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) trong **Chương Ba** về cơ sở định nghĩa được cơ chế **§15.1** viện dẫn.
+- Đọc cùng: [Ngưỡng Tập trung Thị trường](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold) trong **Chương Ba** về cơ sở định nghĩa được cơ chế **§15.1** viện dẫn.
 
 </details>
 

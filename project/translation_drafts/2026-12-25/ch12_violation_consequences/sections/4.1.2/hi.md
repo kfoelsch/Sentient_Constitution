@@ -29,7 +29,7 @@
   - पुनरावृत्ति;
   - लापरवाही;
   - कर्तव्य;
-  - [प्रतिरोध का कर्तव्य](definitions/capture_and_resistance.md#defa-i2-duty-to-resist); या
+  - [प्रतिरोध का कर्तव्य](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist); या
   - बच निकलना।
 - **चरित्र क्या कर सकता है:**
   - अलग से सत्यापित होने पर ही यह दायरा, जांच, सुरक्षा उपाय और समीक्षा तय कर सकता है।

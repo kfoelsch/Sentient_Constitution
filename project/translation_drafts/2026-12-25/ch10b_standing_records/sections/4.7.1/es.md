@@ -9,5 +9,5 @@
 
 ##### 4.7.1 Registro de caso de foro
 
-El archivo propio del foro sobre una disputa abierta es el [**registro de caso de foro**](definitions/forums_and_routing.md#defa25-forum-case-record), definido en [Capítulo Quince §5 Casos de foro: ingresos, puestos, registros e impugnaciones](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). **No** es un Registro de Posición.
+El archivo propio del foro sobre una disputa abierta es el [**registro de caso de foro**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record), definido en [Capítulo Quince §5 Casos de foro: ingresos, puestos, registros e impugnaciones](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). **No** es un Registro de Posición.
 

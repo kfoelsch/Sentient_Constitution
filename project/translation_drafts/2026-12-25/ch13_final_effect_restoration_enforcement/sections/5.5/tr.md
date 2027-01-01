@@ -8,7 +8,7 @@
 <a id="55-timely-implementation"></a>
 #### 5.5 Zamanında Uygulama
 
-Giderimin başlaması, düzeltme aşamaları, kilit incelemesi ve yeniden değerlendirme [Zamanındalık](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Bölüm On altı §5 Zamanında çözüm, maddilik düzeyleri ve gecikme karşıtı disiplin](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) ve **Madde XXX-C** (*Zamanında Çözüm ve Gecikme Karşıtı Taban*) koşullarını karşılamalıdır. Zararı artıran, ifasızlığı gizleyen veya incelemeyi engelleyen gecikme Soru 3 için yeni doğrulanmış olgudur ve Alt Çekirdek 10-D’deki ilk düzeyi değiştirmeden güçlendirilmiş güvenceleri haklı çıkarabilir.
+Giderimin başlaması, düzeltme aşamaları, kilit incelemesi ve yeniden değerlendirme [Zamanındalık](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional), [Bölüm On altı §5 Zamanında çözüm, maddilik düzeyleri ve gecikme karşıtı disiplin](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) ve **Madde XXX-C** (*Zamanında Çözüm ve Gecikme Karşıtı Taban*) koşullarını karşılamalıdır. Zararı artıran, ifasızlığı gizleyen veya incelemeyi engelleyen gecikme Soru 3 için yeni doğrulanmış olgudur ve Alt Çekirdek 10-D’deki ilk düzeyi değiştirmeden güçlendirilmiş güvenceleri haklı çıkarabilir.
 
 Haklar ve statü sonuçları ancak duyarlı varlıklar bunlara başvurabildiğinde, doğrulayabildiğinde, pratik onarımı finanse edebildiğinde, zamanında inceleme alabildiğinde ve yükümlülükleri işlevsel olarak sorumlu aktörlere uygulayabildiğinde gerçektir.
 

@@ -25,9 +25,9 @@
 
 - 序言：
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)：本文件承载的支柱：
-    - [Accountability](definitions/apex_accountability_leg.md#accountability)：机构须向其无法控制的席位负责；
-    - [Oversight](definitions/apex_oversight_leg.md#oversight)：独立论坛牵头并核实审查的每个部分；
-    - [Participation](definitions/apex_participation_leg.md#participation)：受影响的成员、工作人员、用户和社区提交证据，必要时匿名；
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability)：机构须向其无法控制的席位负责；
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight)：独立论坛牵头并核实审查的每个部分；
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation)：受影响的成员、工作人员、用户和社区提交证据，必要时匿名；
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两个目标：
     - [Flourishing](core_00.000_preamble.md#flourishing)：感知主体可以依赖机构的认证地位；
     - [Continuity](core_00.000_preamble.md#continuity)：在缺陷扩散到机构的系统之前发现并纠正；

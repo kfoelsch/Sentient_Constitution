@@ -12,12 +12,12 @@
 
 - Предшествующее:
   - Источники предела: ограничения [Глава вторая](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000), [Подразделы 3-A–3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [Глава четвертая](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) и [Глава девятнадцатая](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000); интегрированные определения —
-  - [Безопасность (конституционное ограничение)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [Истина (конституционное ограничение)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [Эпистемическая целостность](definitions/truth_and_publication.md#defo21-epistemic-integrity) (каноническое O/M/A/C по)
-  - [Истина и эпистемическая целостность](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
-  - [Достоинство и равное моральное положение](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [Осмысленная самостоятельность](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) и другие пределы, названные в нормативном тексте (
+  - [Безопасность (конституционное ограничение)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [Истина (конституционное ограничение)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [Эпистемическая целостность](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) (каноническое O/M/A/C по)
+  - [Истина и эпистемическая целостность](definitions/subcore_03.oversight_truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
+  - [Достоинство и равное моральное положение](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [Осмысленная самостоятельность](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) и другие пределы, названные в нормативном тексте (
   - [определения главы третьей](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - Последующее: перечень Материальной проверки 1 [§4](#4-substantive-test-1--substantive-non-regression-validity); противодействие обходу [§5](#5-anti-evasion-clause).
 - См. также: [Глава четвертая](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) о пределах прав; [Подразделы 3-A–3-C](subcore_03.010_definition_structure.md) о проверке, допуске по статусу и наблюдаемости как возможных путях косвенного сужения.

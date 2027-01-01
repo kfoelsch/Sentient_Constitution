@@ -26,10 +26,10 @@ O Subnúcleo 9-B estabelece o que se avalia em uma instituição. Ela tem todo i
 
 - Preâmbulo:
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): as dimensões que este arquivo abrange:
-    - [Participação](definitions/apex_participation_leg.md#participation): seres sencientes afetados pela instituição podem apresentar preocupações e contestar sua certificação;
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): um fórum que a instituição não controla decide, e suas razões são publicadas no Registro de Certificação Institucional;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): uma instituição nunca escolhe seu próprio revisor;
-    - [Tempestividade](definitions/apex_timeliness_leg.md#timeliness): a revisão termina nos prazos estabelecidos;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): seres sencientes afetados pela instituição podem apresentar preocupações e contestar sua certificação;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): um fórum que a instituição não controla decide, e suas razões são publicadas no Registro de Certificação Institucional;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): uma instituição nunca escolhe seu próprio revisor;
+    - [Tempestividade](definitions/subcore_03.apex_timeliness_leg.md#timeliness): a revisão termina nos prazos estabelecidos;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambas as metas a que este arquivo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): seres sencientes podem confiar em uma instituição certificada;
     - [Continuidade](core_00.000_preamble.md#continuity): a revisão independente impede que instituições capturadas detenham poder compartilhado;

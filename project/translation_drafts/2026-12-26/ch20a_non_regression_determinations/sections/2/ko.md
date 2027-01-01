@@ -25,8 +25,8 @@
 
 - 전문:
   - [헌법의 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 담는 요소.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 변경이 보호를 약화하는지는 이를 제안하거나 그로 인해 손해를 볼 기구 밖에서 판단한다.
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 각 결정은 이유와 함께 공표되며 심사받을 수 있다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 변경이 보호를 약화하는지는 이를 제안하거나 그로 인해 손해를 볼 기구 밖에서 판단한다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 각 결정은 이유와 함께 공표되며 심사받을 수 있다.
   - [헌법의 두 목적](core_00.000_preamble.md#two-constitutional-aims): 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 감각주체가 의존하는 보호를 약한 집단의 불이익과 맞바꾸지 않는다.
     - [연속성](core_00.000_preamble.md#continuity): 권력 변화에도 하한은 유지된다.

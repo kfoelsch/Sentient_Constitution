@@ -15,8 +15,8 @@ Os deveres do escritório se baseiam nestas disposições.
 - Preâmbulo:
   - [Duas perguntas fundamentais](core_00.000_preamble.md#two-fundamental-questions): um sistema falha quando revelar ou reduzir risco para outros não é recompensado e quando expor outros a risco não aceito compensa;
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad):
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): o dano é contado fora dos órgãos que o causam;
-    - [Participação](definitions/apex_participation_leg.md#participation): qualquer ser senciente pode relatar perigo e ver o que mostram os números;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): o dano é contado fora dos órgãos que o causam;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): qualquer ser senciente pode relatar perigo e ver o que mostram os números;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): [Continuidade](core_00.000_preamble.md#continuity), pois o dano é visto enquanto ainda pode ser evitado, e [Florescimento](core_00.000_preamble.md#flourishing), pois o perigo alegado é comparado aos fatos antes de restringir alguém;
 - Princípios do Capítulo Dois (*Valores e princípios*):
   - [§4.1 Lidar com o risco](core_02.000_values_principles.md#41-engaging-risk);

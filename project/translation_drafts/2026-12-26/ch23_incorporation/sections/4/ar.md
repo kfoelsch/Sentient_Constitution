@@ -40,4 +40,4 @@
   - «إعادة هيكلة غير موضوعية»؛ أو
   - «اختصار تحريري».
 
-  تسري **قاعدة** منع التحايل في **[الفصل العشرون، القسم 5](core_20.000_non_regression.md#5-anti-evasion-clause)**. إذا انحرف نص العمل لدى المعتمد عن طبعته المعتمدة دون تعديل صحيح، تحكم **القاعدة الأساسية المعتمدة بوضوح** مع [أوسع أثر حمائي](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) بموجب **[الفصل الثاني §14.4.3 طبقة الإدماج](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)** حتى يصحح السجل الرسمي وفق **الفصلين العشرين والحادي والعشرين**.
+  تسري **قاعدة** منع التحايل في **[الفصل العشرون، القسم 5](core_20.000_non_regression.md#5-anti-evasion-clause)**. إذا انحرف نص العمل لدى المعتمد عن طبعته المعتمدة دون تعديل صحيح، تحكم **القاعدة الأساسية المعتمدة بوضوح** مع [أوسع أثر حمائي](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect) بموجب **[الفصل الثاني §14.4.3 طبقة الإدماج](core_02.030_constitutional_interpretation.md#1443-incorporation-layer)** حتى يصحح السجل الرسمي وفق **الفصلين العشرين والحادي والعشرين**.

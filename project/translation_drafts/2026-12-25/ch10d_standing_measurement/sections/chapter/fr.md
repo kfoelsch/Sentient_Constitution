@@ -38,7 +38,7 @@
   - Sous-sections du fichier :
     - [Sous-noyau 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*effets et intégration de la Question 3*) ;
     - [Chapitre Quatorze](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*désignation seule — ne rouvre pas la mesure de la Question 2*).
-  - Lire avec : [*État du statut, contribution et violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*renvoi à la définition canonique*).
+  - Lire avec : [*État du statut, contribution et violation*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*renvoi à la définition canonique*).
   - Exemples traités (sans nouvelle règle), dans [CJS-14.105 Vignettes d’application](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (voir [§10 Illustrations de mesure](#10-measurement-illustrations)) :
     - [CJS-14.105 §8 Restauration riveraine coopérative (mesure de contribution)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) mesure une contribution vérifiée ; et
     - [CJS-14.105 §9 Négligence du gardien de bassin avec résultats dissimulés (mesure de violation)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) mesure une violation vérifiée.

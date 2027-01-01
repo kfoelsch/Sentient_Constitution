@@ -10,9 +10,9 @@
 
 *En termes simples : un écart croissant entre verrous émis et remèdes fournis est un signal d’alerte, non une donnée neutre.*
 
-Le rapport entre verrous émis, remèdes engagés et restaurations décidées est un indicateur de performance constitutionnelle selon la famille de mesures de [famille de mesures de performance constitutionnelle](definitions/apex_constitutional_performance.md#measuring-constitutional-performance). Un rapport qui s’élargit sur des périodes successives témoigne :
+Le rapport entre verrous émis, remèdes engagés et restaurations décidées est un indicateur de performance constitutionnelle selon la famille de mesures de [famille de mesures de performance constitutionnelle](definitions/subcore_03.apex_constitutional_performance.md#measuring-constitutional-performance). Un rapport qui s’élargit sur des périodes successives témoigne :
 
-- [Charge évitable](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) du côté des violations ; et
+- [Charge évitable](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) du côté des violations ; et
 - une défaillance de voie sur papier de [§5 Réalisme de l’application et systèmes de réparation](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) du côté du remède.
 
 Ce rapport n’est pas une mesure opérationnelle neutre.

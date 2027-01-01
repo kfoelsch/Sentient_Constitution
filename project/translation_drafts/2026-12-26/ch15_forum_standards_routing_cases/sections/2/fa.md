@@ -16,10 +16,10 @@
 
 - دیباچه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): هر چهار پایه در یک مرجع به هم می‌رسند:
-    - [مشارکت](definitions/apex_participation_leg.md#participation): باید به موجود دارای احساسِ متأثر گوش داد؛
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): کسی باید پاسخگوی تصمیم باشد؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): نهادی مستقل کار انجام‌شده را بررسی می‌کند؛
-    - [به‌موقع بودن](definitions/apex_timeliness_leg.md#timeliness): جبرانی که دیر برسد جبران نیست؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): باید به موجود دارای احساسِ متأثر گوش داد؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): کسی باید پاسخگوی تصمیم باشد؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): نهادی مستقل کار انجام‌شده را بررسی می‌کند؛
+    - [به‌موقع بودن](definitions/subcore_03.apex_timeliness_leg.md#timeliness): جبرانی که دیر برسد جبران نیست؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): [تداوم](core_00.000_preamble.md#continuity)، زیرا اختلافات حل‌نشده نظام‌های مشترک مورد اتکای موجودات دارای احساس را فرسوده می‌کنند؛
 - اصول فصل دو:
   - [§3.1 انصاف](core_02.000_values_principles.md#31-fairness): مرجع پیش از هر چیز باید منصف باشد، وگرنه هیچ‌یک از اینها برقرار نیست؛

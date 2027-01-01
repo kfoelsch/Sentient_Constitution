@@ -26,10 +26,10 @@
   - [উপ-অধ্যায় 9-D §4](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes);
   - [উপ-অধ্যায় 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening).
 - একসঙ্গে পড়ুন:
-  - [প্রতিষ্ঠান](definitions/systems_institutions_charters.md#defc-s95-institution);
-  - [প্রাতিষ্ঠানিক সনদ](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
-  - [সিস্টেম সনদ](definitions/systems_institutions_charters.md#defc-s911-system-charter);
-  - [ব্যবসা সৃষ্টি](definitions/collective_choice_and_association.md#defp-s22-business-creation).
+  - [প্রতিষ্ঠান](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution);
+  - [প্রাতিষ্ঠানিক সনদ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter);
+  - [সিস্টেম সনদ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter);
+  - [ব্যবসা সৃষ্টি](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation).
 
 </details>
 

@@ -7,4 +7,4 @@
 
 #### 7.5 Travail informel et communautaire
 
-Le travail informel, non rémunéré, d’entraide, de soin, de réparation, d’enseignement, de coopération et de gestion communautaire peut recourir à un organisme [indépendant](definitions/governance_architecture.md#independence) doté d’une autorité publiée pour la vérification pertinente. La Constitution n’exige pas de bureaux, de personnel ou de procédures formelles au-delà de ce que la taille et les moyens permettent raisonnablement, dès lors que la vérification suit une voie véritablement indépendante et responsable.
+Le travail informel, non rémunéré, d’entraide, de soin, de réparation, d’enseignement, de coopération et de gestion communautaire peut recourir à un organisme [indépendant](definitions/subcore_03.accountability_governance_architecture.md#independence) doté d’une autorité publiée pour la vérification pertinente. La Constitution n’exige pas de bureaux, de personnel ou de procédures formelles au-delà de ce que la taille et les moyens permettent raisonnablement, dès lors que la vérification suit une voie véritablement indépendante et responsable.

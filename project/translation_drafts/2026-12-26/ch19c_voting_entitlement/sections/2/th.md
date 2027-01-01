@@ -27,9 +27,9 @@
 
 - อารัมภบท
   - [องค์ประกอบสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่ไฟล์นี้รองรับ
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability): การประพฤติมิชอบร้ายแรงอาจระงับเสียงพื้นฐานจนชดใช้
-    - [การกำกับตรวจสอบ](definitions/apex_oversight_leg.md#oversight): ข้อจำกัดเสียงทุกข้อเป็นรายบุคคลและทบทวนได้
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): ผู้มีความรู้สึกที่พำนักทุกตนลงคะแนนคำถามพื้นฐานด้วยน้ำหนักเท่ากัน
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): การประพฤติมิชอบร้ายแรงอาจระงับเสียงพื้นฐานจนชดใช้
+    - [การกำกับตรวจสอบ](definitions/subcore_03.apex_oversight_leg.md#oversight): ข้อจำกัดเสียงทุกข้อเป็นรายบุคคลและทบทวนได้
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): ผู้มีความรู้สึกที่พำนักทุกตนลงคะแนนคำถามพื้นฐานด้วยน้ำหนักเท่ากัน
   - [เป้าหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims) เป้าหมายทั้งสองที่ไฟล์นี้รับใช้
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing): ผู้มีความรู้สึกมีเสียงจริงในกฎที่ตนอยู่ใต้
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): ห้ามปรับกลุ่มผู้เลือกตั้งเพื่อให้ผู้มีอำนาจฝังแน่น

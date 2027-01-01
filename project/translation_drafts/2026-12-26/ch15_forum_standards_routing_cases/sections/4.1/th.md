@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 ข้อพิพาทปกติในระบบ สถาบัน หรือขอบเขตตัดสินใจที่ได้รับอนุญาตแล้วดำเนินสองขั้น
 
-- ขั้นแรกใช้เส้นทาง [การมีส่วนร่วมของผู้มีส่วนได้เสียในระบบ](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) ที่เผยแพร่เพื่อคัดค้านและกระบวนการที่ชอบ
+- ขั้นแรกใช้เส้นทาง [การมีส่วนร่วมของผู้มีส่วนได้เสียในระบบ](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) ที่เผยแพร่เพื่อคัดค้านและกระบวนการที่ชอบ
 - ในกรณีต่อไปนี้ บทนี้ส่งเรื่องไปเวทีตามประเด็นหลักภายใต้ **ส่วนที่ 4**
   - ผลยังเป็นข้อโต้แย้ง
   - ไม่มีเส้นทาง

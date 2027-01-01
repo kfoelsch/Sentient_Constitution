@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definiciones · Evaluación · Cumplimiento</span></strong></summary>
 
-- [Parte operadora](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [Parte operadora](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 Este subartículo vincula todo cargo público y función de custodia responsable ante otros a la Constitución, sin vincular a nadie a una persona, dueño, partido, facción o gobierno.
 
 - Quién y cuándo: todo titular de cargo público, incluidos puestos de foro o entidad independiente, jura o afirma antes de actuar que sostendrá la Constitución y cumplirá fielmente los deberes.
-- Quien tenga poder de ejecución, incluso delegado, como ejecutar órdenes vinculantes, investigar, aplicar bloqueos, detener, custodiar o usar fuerza, jura antes del primer uso. [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- Antes de actuar juran los custodios: representantes elegidos o sentados para hablar por trabajadores, miembros, usuarios o comunidad en cualquier clase de entidad, titulares de un Rol Primario en institución C o superior y custodios con autoridad significativa en sistemas A, B o C según 8-A. [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- Quien tenga poder de ejecución, incluso delegado, como ejecutar órdenes vinculantes, investigar, aplicar bloqueos, detener, custodiar o usar fuerza, jura antes del primer uso. [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- Antes de actuar juran los custodios: representantes elegidos o sentados para hablar por trabajadores, miembros, usuarios o comunidad en cualquier clase de entidad, titulares de un Rol Primario en institución C o superior y custodios con autoridad significativa en sistemas A, B o C según 8-A. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - Quien deba ambos juramentos los toma juntos.
 - Sin juramento o afirmación no hay cargo, poder ni función. El acto previo no obliga y se revierte de inmediato toda fuerza o restricción en su nombre. Infringen tanto quien actúa como quien lo permitió, y la confianza de buena fe conserva la protección ordinaria de las reglas de autoridad.
 
@@ -44,6 +44,6 @@ Naturaleza del juramento: estas reglas rigen ambos juramentos.
 - El representante también promete representar intereses de sus constituyentes, sin favorecerse ni servir al dueño o una facción.
 
 - Promesas del ejecutor: respetar los derechos de cada ser afectado, incluido silencio bajo XI-D, y usar la mínima fuerza y restricción eficaz según 2 §12.1.5. [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- Un sistema no sintiente no puede jurar. El ser que lo dirige en una ejecución y la Parte Operadora que lo despliega ya han jurado y responden por lo que hace. [Parte operadora](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- Un sistema no sintiente no puede jurar. El ser que lo dirige en una ejecución y la Parte Operadora que lo despliega ya han jurado y responden por lo que hace. [Parte operadora](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 El custodio de IA sintiente jura como los demás. El sistema no sintiente no jura, su director y la Parte Operadora responden por sus actos.

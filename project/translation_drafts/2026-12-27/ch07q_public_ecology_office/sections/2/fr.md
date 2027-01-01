@@ -25,7 +25,7 @@ La restauration est un complément contracyclique naturel aux infrastructures lo
 **Fondements:**
 
 - Préambule:
-  - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): [Responsabilité](definitions/apex_accountability_leg.md#accountability) and [Surveillance](definitions/apex_oversight_leg.md#oversight), car les états écologiques et résultats sont mesurés et audités publiquement;
+  - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) and [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight), car les états écologiques et résultats sont mesurés et audités publiquement;
   - [Deux fins constitutionnelles](core_00.000_preamble.md#two-constitutional-aims): [Continuité](core_00.000_preamble.md#continuity) and [Épanouissement](core_00.000_preamble.md#flourishing), car les systèmes vivants se rétablissent et les êtres sensibles trouvent un travail digne en période creuse;
 - Chapitre Deux:
   - [§4 Sécurité](core_02.000_values_principles.md#4-safety-harm-constraint);

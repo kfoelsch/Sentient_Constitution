@@ -13,10 +13,10 @@
 - مكون المجموعة: لا يوجد. هذا المدخل مستقل في نطاق الاستمرارية.
 - المراجع اللاحقة: [المادة XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (الاعتماد المرحلي واستمرارية الحدود الدنيا للحقوق)؛ [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (دستور الانتقال إلى الاعتماد وحوكمة الترحيل)؛ [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (حوكمة الانتقال إلى الاعتماد والتطور المؤسسي).
 - يُقرأ مع:
-  - [بدء التشغيل](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live)،
-  - [بوابة الانتقال إلى الاعتماد](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)،
-  - [معايير بوابات الانتقال إلى الاعتماد](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)، و
-  - [قابلية العكس](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [بدء التشغيل](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live)،
+  - [بوابة الانتقال إلى الاعتماد](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate)،
+  - [معايير بوابات الانتقال إلى الاعتماد](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)، و
+  - [قابلية العكس](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -38,20 +38,20 @@
       - **السلطة والإجراءات التصحيحية:**
         - السلطة المؤقتة وحدودها وإعادة الترخيص لها؛
         - مسارات الخروج عند الإخفاق وإعادة ضبط الأساس؛ و
-        - [معالجة الأصول](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation) في نطاق الانتقال إلى الاعتماد.
+        - [معالجة الأصول](../../../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) في نطاق الانتقال إلى الاعتماد.
     - **القاعدة:** تتبع الانتقال من التشغيل الموروث إلى التشغيل الدستوري منذ تاريخ نفاذ وثيقة الاعتماد وفق [المادة XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (حوكمة الانتقال إلى الاعتماد والاستمرارية وإعادة ضبط الأساس).
     - **ليس دفاعاً:** التغيير التشغيلي العادي لا يثبت وجود انتقال إلى الاعتماد.
   - **خارج النطاق:**
     - انتقال نظام إلى فئة أعلى أثراً، تحكمه المادة XXIII-C (الانتقال إلى أنظمة ذات التزامات أعلى)؛
-    - بدء تشغيل نظام جديد أو توسع جوهري، ويحكمه [بدء التشغيل](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live)؛
+    - بدء تشغيل نظام جديد أو توسع جوهري، ويحكمه [بدء التشغيل](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live)؛
     - تغير النمط أو الحالة في عمليات الاستمرارية، والترحيل العادي بين الموردين أو الصيغ، وتغير السلطة بين المشغلين؛ و
     - إزاحة العمل وتغير المسار المهني الفردي —
     لكل منها أحكامه الخاصة.
-  - **يعتمد على:** [معايير بوابات الانتقال إلى الاعتماد](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+  - **يعتمد على:** [معايير بوابات الانتقال إلى الاعتماد](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
   - ترد القواعد التشغيلية في [المادة XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (حوكمة الانتقال إلى الاعتماد والاستمرارية وإعادة ضبط الأساس) وموادها الفرعية. يبين هذا المدخل معنى الفصل الثالث (التعريفات الأساسية) فقط. ترد كلمة «الانتقال» وحدها في النص بمعناها العادي، ويُكتب المصطلح المحدد دائماً الانتقال إلى الاعتماد.
 <a id="adoption-transition-a"></a>
 - **كيفية القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة قياس الاستمرارية](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — هل تستطيع الكائنات ذات الإحساس والنظم الاستمرار بيئياً وبموثوقية وعبر حالات الإخفاق؟
+  - **المقياس الأساسي:** [عائلة قياس الاستمرارية](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — هل تستطيع الكائنات ذات الإحساس والنظم الاستمرار بيئياً وبموثوقية وعبر حالات الإخفاق؟
 
     **التقييم الأساسي:** قيّم ما إذا كان:
     1. الانتقال إلى الاعتماد يسير وفق خطة مرحلية منشورة، وتُفتح بواباتها عند استيفاء المعايير المنشورة بأدلة متحقق منها، لا بانقضاء الوقت أو الملاءمة أو الضغط؛

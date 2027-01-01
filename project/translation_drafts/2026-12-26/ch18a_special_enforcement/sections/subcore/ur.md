@@ -37,4 +37,4 @@
 
 <br>
 
-ذیلی متن 18-A **خصوصی نفاذ** کا آئینی مقام ہے، یعنی [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order) کے نفاذ میں رقم یا اثاثے منجمد یا ضبط کرنے، طاقت استعمال ہونے یا ہو سکنے، اور نفاذ کے ایک ہی طرح بار بار ناکام ہونے پر اضافی تحفظات۔
+ذیلی متن 18-A **خصوصی نفاذ** کا آئینی مقام ہے، یعنی [binding order](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) کے نفاذ میں رقم یا اثاثے منجمد یا ضبط کرنے، طاقت استعمال ہونے یا ہو سکنے، اور نفاذ کے ایک ہی طرح بار بار ناکام ہونے پر اضافی تحفظات۔

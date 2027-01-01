@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">脉络</span></strong></summary>
 
-- 上游： [权力结构与内部层级](definitions/corpus_and_authority.md#owner-non-relocation).
+- 上游： [权力结构与内部层级](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 - 参阅： [第一章——宪法归属登记](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 </details>
@@ -19,7 +19,7 @@
 
 *第二十章不分类违法行为、不评分地位，也不设制裁。地位数值测量属于子核心10-D第8节统一比例LEQU量表，且第十四章仅在符合条件的违规轴第7至9档添加相应反宪法不当行为认定。*
 
-依[权力结构与内部层级](definitions/corpus_and_authority.md#owner-non-relocation)，第二十章及本文件不得吸收、复述或转移其他宪法归属层负责的义务，包括：
+依[权力结构与内部层级](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation)，第二十章及本文件不得吸收、复述或转移其他宪法归属层负责的义务，包括：
 
 - **分类与制裁：**
   - **最终违法分类：**
@@ -41,7 +41,7 @@
   - 被赋予规范效力的读者指南；或
   - 从审查触发措辞作出的推论。
 
-今后涉及违法、制裁或分类措辞的新增内容须明确指向[第一章——宪法归属登记](core_01.000_constitutional_map.md#6-principles-definitions-and-rights)中的规范归属并声明不得转移，结合[权力结构与内部层级](definitions/corpus_and_authority.md#owner-non-relocation)阅读。
+今后涉及违法、制裁或分类措辞的新增内容须明确指向[第一章——宪法归属登记](core_01.000_constitutional_map.md#6-principles-definitions-and-rights)中的规范归属并声明不得转移，结合[权力结构与内部层级](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation)阅读。
 
 <details>
 <summary><strong><span style="color: #2563eb;">读者指南（非规范性）：第二十章层级归口索引</span></strong></summary>

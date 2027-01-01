@@ -16,9 +16,9 @@
 
 - تمہید:
   - [آئینی چوکڑی](core_00.000_preamble.md#constitutional-tetrad): وہ اجزا جن کی یہ باب تائید کرتا ہے:
-    - [شرکت](definitions/apex_participation_leg.md#participation): حس رکھنے والی ہستیاں اپنی اسمبلیاں چنتی، سوال رائے دہی کے لیے رکھ سکتی اور ہر ووٹ دیکھ سکتی ہیں؛
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): ارکان اور انتظامیہ ہر عملی ریکارڈ میں اپنے اعمال کے جواب دہ ہیں اور بدلے جا سکتے ہیں؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): اسمبلیاں انتظامیہ سے سوال کرتی اور اسے ہٹاتی ہیں، اور فورم اسمبلی کے ہر عمل کا جائزہ لیتے ہیں؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): حس رکھنے والی ہستیاں اپنی اسمبلیاں چنتی، سوال رائے دہی کے لیے رکھ سکتی اور ہر ووٹ دیکھ سکتی ہیں؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ارکان اور انتظامیہ ہر عملی ریکارڈ میں اپنے اعمال کے جواب دہ ہیں اور بدلے جا سکتے ہیں؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): اسمبلیاں انتظامیہ سے سوال کرتی اور اسے ہٹاتی ہیں، اور فورم اسمبلی کے ہر عمل کا جائزہ لیتے ہیں؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ باب خدمت کرتا ہے:
     - [شگفتگی](core_00.000_preamble.md#flourishing): عمومی قواعد اور بجٹ ان برادریوں کے قریب بنائے جاتے ہیں جو ان کے تحت رہتی ہیں؛
     - [استمرار](core_00.000_preamble.md#continuity): قسم وار ہنگامی حالات وقت پر ختم ہوتے ہیں اور انتخابات بحال ہوتے ہیں، یوں خود حکمرانی بحران میں قائم رہتی ہے؛

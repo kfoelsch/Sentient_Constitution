@@ -13,12 +13,12 @@
 **प्रवेशस्थिती:** मूलतः प्रतिबंधित ([Subcore 4-A §4 प्रवेशस्थितीचे वर्ग](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 माहितीचे वर्गीकरण](subcore_04.010_data_types.md#7-data-classifications)).
 
 **गोपनीयतेचे संबंधित आधार:**
-- [माहितीविषयक गोपनीयता](definitions/privacy_and_information.md#defc22-privacy-informational) — वैयक्तिक आणि प्रतिरूपाची माहिती
-- [ओळख माहितीचे संरक्षण](definitions/privacy_and_information.md#defc21-identity-data-protection) — ओळखीशी जोडलेले अनुमान
-- [प्रतिरूप आणि दस्तऐवजी चित्रण व्यवस्था](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) आणि [अनुच्छेद IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*प्रतिरूप आणि प्रतिष्ठेची स्वमालकी*) — प्रतिरूप आणि आवाज
+- [माहितीविषयक गोपनीयता](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — वैयक्तिक आणि प्रतिरूपाची माहिती
+- [ओळख माहितीचे संरक्षण](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — ओळखीशी जोडलेले अनुमान
+- [प्रतिरूप आणि दस्तऐवजी चित्रण व्यवस्था](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) आणि [अनुच्छेद IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*प्रतिरूप आणि प्रतिष्ठेची स्वमालकी*) — प्रतिरूप आणि आवाज
 - [अनुच्छेद VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*शरीराची स्वमालकी*) — आरोग्य, जैवमापन आणि आधाराशी संबंधित नोंदी
 - [अनुच्छेद IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*अनुभवाधारित आणि व्युत्पन्न माहितीचे हक्क*) — जीवाची स्वतःच्या परस्परक्रियांतून आलेली माहिती
-- [पाळतीची मर्यादा](definitions/privacy_and_information.md#defc24-surveillance-boundary) — जीवांची नोंद, निरीक्षण आणि कृतींचा मागोवा
+- [पाळतीची मर्यादा](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — जीवांची नोंद, निरीक्षण आणि कृतींचा मागोवा
 
 **व्याख्या:** ओळख पटलेल्या किंवा वाजवीपणे पटू शकणाऱ्या जीवाविषयीची माहिती, मृत जीवासह, आणि एकटी किंवा अन्य वाजवीपणे उपलब्ध माहितीबरोबर त्याच्याशी जोडता येणारी माहिती. यात वैयक्तिक, संबंध, वर्तन, आरोग्य, आर्थिक, ओळख, कर्त्याची ओळख आणि सहभागाची माहिती तसेच जीवाविषयीची अनुमाने येतात. टोपणनाव, नाव काढणे, पूर्वप्रकाशन किंवा धारक बदलणे यामुळे प्रकार I चे नियम संपत नाहीत, जोपर्यंत पुन्हा ओळख पटवणे वाजवीपणे शक्य आहे. ओळख व पडताळणीची सामग्री, जसे प्रमाणपत्रे, किल्ल्या, सह्या आणि ओळखचिन्हे, ओळख किंवा प्रमाणीकरणाचे काम करत असल्यास **प्रकार K देखील** आहे ([§6 प्रकार K](#6-type-k-key--identity-and-verification-data)). उदाहरणे:
 - **प्रमाणपत्रे आणि ओळखचिन्हे:**

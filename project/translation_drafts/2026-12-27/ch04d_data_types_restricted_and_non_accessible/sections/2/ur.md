@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ماخذ کا تعلق</span></strong></summary>
 
 - بنیادی ماخذ: [آرٹیکل VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*ذہن کی خود ملکیت*).
-- ساتھ پڑھیں: [**Def.C2** (*معلوماتی رازداری* — ہم سطح مجموعے کا عنوان)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- ساتھ پڑھیں: [**Def.C2** (*معلوماتی رازداری* — ہم سطح مجموعے کا عنوان)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -26,9 +26,9 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس فائل کے زیر خدمت ستون:
-    - [شرکت](definitions/apex_participation_leg.md#participation): شرکت.
-    - [جوابدہی](definitions/apex_accountability_leg.md#accountability): ڈیٹا کا ہر استعمال ایک نامزد فاعل سے منسوب کیا جا سکتا ہے.
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): پابندیاں مدت بند اور قابل آڈٹ ہیں.
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): شرکت.
+    - [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ڈیٹا کا ہر استعمال ایک نامزد فاعل سے منسوب کیا جا سکتا ہے.
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): پابندیاں مدت بند اور قابل آڈٹ ہیں.
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): ہستیاں اپنی شناخت اور ڈیٹا پر اختیار رکھتی ہیں.
     - [تسلسل](core_00.000_preamble.md#continuity): خدمت ختم یا تبدیل ہونے کے بعد بھی تسلسل کے لیے ضروری ڈیٹا باقی رہتا ہے.

@@ -34,6 +34,6 @@
 - 함께 읽기: **기준 1–4**(*고의적 기만 의도*, *알면서 하는 위조 또는 은폐*, *실질적 후퇴 효과*, *인과적으로 중요한 행위*)에 관한 기록, 보관 및 검증 요건은 [하위핵심 3-A부터 3-C](subcore_03.010_definition_structure.md), [§3.2](#32-exclusive-authority-to-issue-a-final-acmd)(*최종 ACMD 발행 전속 권한*).
 </details>
 
-<strong><span style="color: #2563eb;">정의:</span></strong> [필요성](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
+<strong><span style="color: #2563eb;">정의:</span></strong> [필요성](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
 
 *쉽게 말해 평가자는 먼저 제10장 (지위 평가)의 영향 단계를 받아들이고 하나의 사건, 지속된 활동 또는 다른 통합 사건으로 일어난 일을 일관되게 파악한다. 의도, 기록, 후퇴, 현실의 차단, 무력 장악, 구제의 실질적 무효화라는 여섯 검토로 지정 적용 여부를 판단한다. 일부 변경 또는 기록 사례에서 신속히 수정한 진정한 초안 오류는 지정을 막을 수 있으나 실제 정변을 면책하지 않는다. 후퇴나 현실 차단만 충족하면 정직한 실패로는 부족하다. 지위 기록에는 목적, 인식, 위험의 무모한 무시 또는 가능했던 시정의 거부도 나타나야 한다. 이견, 시위, 언론 활동, 내부 고발은 반헌법적 위법행위가 아니다. 지정을 조작하려고 하나의 계획을 나눌 수 없다.*

@@ -11,7 +11,7 @@
 Aşağıdaki kurallar iki belgeye de uygulanır:
 
 - **Değişiklikler:** iki belgeden birinin değişikliği yayımlanmış yeni tarihli sürüm olarak yürürlüğe girer, önceki sürümler erişilebilir kalır.
-- **Beklenmedik boşluk:** kayıt sorumlusu veya daire teması boşalır ya da görev yapamazsa [Altıncı Bölüm §6.3 Haritanın Yerleştirmediği Koltuk veya Görev Yapamayan Kişi](core_06.000_functional_independence_separation_of_duties.md#63-general-seat-vacancy-rule) uyarınca koltuk boşluğudur. Benimseyen [Sınıf Düzeltme Süresi](definitions/accountability_and_redress.md#defa-s15-class-repair-window) içinde yenisini adlandıran tarihli sürüm yayımlar. Bu sırada Yedek Kayıt Sorumlusu ([Alt Külliyat 10-B §9.4 Yedek Kayıt Sorumlusu](subcore_10.020_standing_assessment.md#94-backup-record-custodian)) kontrolleri yanıtlar.
+- **Beklenmedik boşluk:** kayıt sorumlusu veya daire teması boşalır ya da görev yapamazsa [Altıncı Bölüm §6.3 Haritanın Yerleştirmediği Koltuk veya Görev Yapamayan Kişi](core_06.000_functional_independence_separation_of_duties.md#63-general-seat-vacancy-rule) uyarınca koltuk boşluğudur. Benimseyen [Sınıf Düzeltme Süresi](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s15-class-repair-window) içinde yenisini adlandıran tarihli sürüm yayımlar. Bu sırada Yedek Kayıt Sorumlusu ([Alt Külliyat 10-B §9.4 Yedek Kayıt Sorumlusu](subcore_10.020_standing_assessment.md#94-backup-record-custodian)) kontrolleri yanıtlar.
 - **İnceleme:** Şart yayımlandıktan sonra benimseyen, kayıt sorumlusu ve daire temasıyla onu her **Şart inceleme aralığında** en az bir kez doğrular. Aralık on iki aydır, doğrulamayı yeni tarihli sürüm olarak yayımlar.
 
 ---

@@ -16,10 +16,10 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): все четыре опоры сходятся в форуме:
-    - [Участие](definitions/apex_participation_leg.md#participation): затронутое чувствующее существо должно быть услышано;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): кто-то должен отвечать за решение;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): независимый орган проверяет сделанное;
-    - [Своевременность](definitions/apex_timeliness_leg.md#timeliness): слишком позднее возмещение не является возмещением;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): затронутое чувствующее существо должно быть услышано;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): кто-то должен отвечать за решение;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): независимый орган проверяет сделанное;
+    - [Своевременность](definitions/subcore_03.apex_timeliness_leg.md#timeliness): слишком позднее возмещение не является возмещением;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): [Непрерывность](core_00.000_preamble.md#continuity), поскольку открытые споры истощают общие системы, от которых зависят чувствующие существа;
 - Принципы главы второй:
   - [§3.1 Справедливость](core_02.000_values_principles.md#31-fairness): прежде всего форум должен быть справедливым, иначе все теряет силу;

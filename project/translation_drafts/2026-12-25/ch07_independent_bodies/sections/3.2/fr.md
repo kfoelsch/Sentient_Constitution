@@ -11,7 +11,7 @@
 
 Un organisme indépendant se situe hors du contrôle de ceux avec lesquels il travaille.
 
-- Hors contrôle : il se tient hors de la [Ligne de contrôle matériel](definitions/governance_architecture.md#defa-s48-material-control-line) de tout organisme ou partie qu’il sert, finance, vérifie, mesure ou juge, ainsi que de l’autorité gouvernante, sauf pour les pouvoirs budgétaires expressément accordés.
+- Hors contrôle : il se tient hors de la [Ligne de contrôle matériel](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) de tout organisme ou partie qu’il sert, finance, vérifie, mesure ou juge, ainsi que de l’autorité gouvernante, sauf pour les pouvoirs budgétaires expressément accordés.
 - Aucune dérogation : nul ne peut diriger l’exercice de ses devoirs et aucun acte de l’autorité gouvernante ou d’autrui ne peut suspendre les exigences standard, même dans une urgence de [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action). Tout pouvoir d’urgence accordé à l’organisme lui appartient et relève de sa décision.
 
 Preuve de récurrence : une révocation, réaffectation ou modification de rémunération ou de financement suivant une décision, constatation ou donnée défavorable à son auteur témoigne d’une ingérence. Cet auteur doit établir un motif légal, publié et sans rapport avec le résultat.

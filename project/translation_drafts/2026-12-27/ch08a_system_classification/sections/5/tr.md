@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*Süreklilik: Kademeli Bozulma ve Arıza Biçimi Bütünlüğü Terimleri*),
       - **CJS-3.130 §21** (*Süreklilik: Hasmane Koşullara Dayanıklılık ve Kötüye Kullanıma Direnç Terimleri*).
   - [CS-19.305 §11 Bütünleşik Risk Yönetişimi (A/B Sınıfı)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*önemli sınıflandırma kaydı dürüstlüğü*).
-  - [Varoluşsal Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [Zincirleme Arıza](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 yerel “sistemik”](#cs-local-systemic-classification-language).
+  - [Varoluşsal Risk](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [Zincirleme Arıza](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 yerel “sistemik”](#cs-local-systemic-classification-language).
 
 </details>
 

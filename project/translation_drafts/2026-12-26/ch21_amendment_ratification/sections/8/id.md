@@ -12,14 +12,14 @@
 
 - Sebelumnya: [§4](#4-high-scrutiny-for-rights-affecting-changes) harapan peninjauan independen; [§7](#7-procedural-test-3--authority-chain-and-custody-validity) dasar penguasaan.
 - Selanjutnya: [§9](#9-review-triggers) pengawasan ketat otomatis; [§10](#10-provisional-effect-rule) waktu akibat yang tak dapat dipulihkan.
-- Baca bersama: [Kemampuan Menggugat](definitions/accountability_and_redress.md#defa-s17-contestability) (*uji umum yang diterapkan bagian ini*); jalur gugatan [Pasal XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline); peninjauan konstitusi independen [Pasal XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards).
+- Baca bersama: [Kemampuan Menggugat](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) (*uji umum yang diterapkan bagian ini*); jalur gugatan [Pasal XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline); peninjauan konstitusi independen [Pasal XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards).
 </details>
 
 <br>
 
 *Secara sederhana, Uji Prosedural 4 menghalangi amendemen yang meniadakan gugatan bermakna. Konsultasi palsu, pemaksaan **pemangku kepentingan** untuk melepas hak audit atau kedudukan, dan melewati peninjauan independen yang diwajibkan bab ini tidak diperbolehkan.*
 
-Usulan amendemen tidak sah kecuali proses pembuatannya memenuhi [Kemampuan Menggugat](definitions/accountability_and_redress.md#defa-s17-contestability). Untuk amendemen, proses tidak boleh:
+Usulan amendemen tidak sah kecuali proses pembuatannya memenuhi [Kemampuan Menggugat](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability). Untuk amendemen, proses tidak boleh:
 
 - menutup kemungkinan gugatan bermakna atas usulan;
 - melewati atau menekan peninjauan independen yang diwajibkan **bagian 4** untuk pengawasan ketat; atau

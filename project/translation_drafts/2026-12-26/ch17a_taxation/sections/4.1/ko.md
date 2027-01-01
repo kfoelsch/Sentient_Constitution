@@ -24,7 +24,7 @@
     - **공유 시스템 위험:** 대형 금융기관의 과도한 차입처럼 공유 시스템을 위험에 빠뜨리는 활동.
     - **유해 제품:** 제품 해악 중 구매자 외 감응 존재에게 미치는 몫.
     - **억제 활동:** 성인이 적법하게 선택할 수 있으나 의회가 억제하기로 한 활동은 [§4.3 해악에 대한 세금](#43-taxes-on-harm)의 억제 규칙으로 과세한다.
-      - **도박:** [제2장 §19.5 조건부 청구, 우연 게임과 사건계약 시장](definitions/markets_incentives_innovation.md#defa-s63-game-of-chance)에 따른 [우연 게임](definitions/markets_incentives_innovation.md#defa-s62-event-contract-market), 내기, [사건계약 시장](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets)은 운영자가 받은 판돈에서 지급한 당첨금을 뺀 금액에 과세한다.
+      - **도박:** [제2장 §19.5 조건부 청구, 우연 게임과 사건계약 시장](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s63-game-of-chance)에 따른 [우연 게임](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s62-event-contract-market), 내기, [사건계약 시장](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets)은 운영자가 받은 판돈에서 지급한 당첨금을 뺀 금액에 과세한다.
       - **취하게 하는 물질:** 술, 담배·니코틴, 대마와 합법 판매 가능한 기타 취하게 하는 물질은 가격이 아닌 알코올·니코틴 함량 등 활성 물질 양으로 과세한다.
 - **공유 이익과 소득:**
   - **셋째: 공유 또는 희소 자산의 불로 이익**([제2장 §11 시장 구조](core_02.010_values_principles_continuity_aim.md#11-market-structure)와 [§3.1 공정](core_02.000_values_principles.md#31-fairness)):

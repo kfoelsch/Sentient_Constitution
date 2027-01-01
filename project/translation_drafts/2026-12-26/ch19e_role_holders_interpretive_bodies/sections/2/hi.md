@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल से संबंधित पक्ष:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): भूमिका धारकों को प्रकाशित मार्ग से उचित प्रक्रिया के साथ हटाया जा सकता है;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): कोई एक नियुक्तिकर्ता गुट लगातार चक्रों में व्याख्यात्मक निकाय को नियंत्रित नहीं करता;
-    - [Participation](definitions/apex_participation_leg.md#participation): कोई भी भूमिका की आवश्यकताएँ और अपनी पात्रता देख सकता है;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): भूमिका धारकों को प्रकाशित मार्ग से उचित प्रक्रिया के साथ हटाया जा सकता है;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): कोई एक नियुक्तिकर्ता गुट लगातार चक्रों में व्याख्यात्मक निकाय को नियंत्रित नहीं करता;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): कोई भी भूमिका की आवश्यकताएँ और अपनी पात्रता देख सकता है;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह फ़ाइल सेवा करती है:
     - [Flourishing](core_00.000_preamble.md#flourishing): भूमिकाएँ प्रकाशित योग्यता पर भरती हैं, संरक्षण पर नहीं;
     - [Continuity](core_00.000_preamble.md#continuity): उत्तराधिकार व्यवस्था और आवर्तन निकायों को कार्यशील और कब्जे से मुक्त रखते हैं;

@@ -53,7 +53,7 @@
       - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*contraintes de justice*);
       - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*résolution en temps utile*).
 - **Aides de lecture :**
-  - Lire avec: [*État du statut, contribution et violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*renvoi à la définition canonique*).
+  - Lire avec: [*État du statut, contribution et violation*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*renvoi à la définition canonique*).
   - Lire avec: [README.md](README.md) (*ordre de lecture*); [doc_architecture.md](doc_architecture.md) (*cartes éditoriales non contraignantes sauf adoption*).
   - Exemples traités (sans règle nouvelle) : chaque vignette complète de [CJS-14.105 Vignettes d’application](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) commence à la Question 1, par exemple :
     - [CJS-14.105 §1 Négligence envers un enfant / Manquement au devoir de soin (Niveau A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

@@ -10,8 +10,8 @@
 
 প্রতিটি পরিমাপক অর্থনীতি তার স্বাভাবিক অবস্থা থেকে কত দূরে তা ধারাবাহিকভাবে মাপে।
 
-- **জাতীয়:** [জাতীয় অর্থনৈতিক পরিমাপক](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) পুরো গ্রহণকারী সত্তাকে মাপে, সে নিজেকে জাতি বলুক বা না বলুক।
-- **আঞ্চলিক:** [আঞ্চলিক অর্থনৈতিক পরিমাপক](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) একটি অঞ্চলকে তার নিজস্ব স্বাভাবিক অবস্থার সঙ্গে তুলনা করে। অঞ্চল আছে এমন প্রতিটি সত্তা প্রতি অঞ্চলের জন্য একটি রাখে।
+- **জাতীয়:** [জাতীয় অর্থনৈতিক পরিমাপক](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) পুরো গ্রহণকারী সত্তাকে মাপে, সে নিজেকে জাতি বলুক বা না বলুক।
+- **আঞ্চলিক:** [আঞ্চলিক অর্থনৈতিক পরিমাপক](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) একটি অঞ্চলকে তার নিজস্ব স্বাভাবিক অবস্থার সঙ্গে তুলনা করে। অঞ্চল আছে এমন প্রতিটি সত্তা প্রতি অঞ্চলের জন্য একটি রাখে।
 
 একই তিনটি চিহ্ন প্রতিটি পরিমাপকের স্কেল নির্ধারণ করে।
 

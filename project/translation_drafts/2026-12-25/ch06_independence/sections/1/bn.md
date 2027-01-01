@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">অনুসরণ</span></strong></summary>
 
-- পূর্বসূত্র: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [তদারকি](definitions/apex_oversight_leg.md#oversight-constitutional); [জবাবদিহি](definitions/apex_accountability_leg.md#accountability).
+- পূর্বসূত্র: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional); [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability).
 - পরবর্তী: [§3](#3-four-seat-constitutional-requirement) – [§10](#10-relationship-to-later-processes).
 - একসঙ্গে পড়ুন:
   - [S3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification);
@@ -21,17 +21,17 @@
 
 <br>
 
-*সহজ ভাষায়: কোনো সাংবিধানিক প্রক্রিয়া—অথবা ইতোমধ্যে অনুমোদিত কোনো সিস্টেম, প্রতিষ্ঠান বা সীমাবদ্ধ সিদ্ধান্ত-পরিসরের ভেতরে অংশীজন-স্তরের সিদ্ধান্ত—বিশ্বাসযোগ্য হওয়ার আগে এর ভেতরের কাজগুলো আলাদা করতে হবে। এই ন্যূনতম মান [সাংবিধানিক চুক্তি স্তর](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) এবং [সিস্টেমে অংশীজনের অংশগ্রহণ](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) উভয়ের ক্ষেত্রেই প্রযোজ্য। কোনো সংবেদনশীল সত্তা, পদ, AI সিস্টেম, অংশীজন সংস্থা বা প্রতিনিধি কোনো ফল চাইলে সে একই সঙ্গে কথিত স্বাধীন যাচাই করতে, সেই যাচাইয়ের সরকারি নথি নিয়ন্ত্রণ করতে, বা তার বিরুদ্ধে আপত্তির সিদ্ধান্ত নিতে পারে না।*
+*সহজ ভাষায়: কোনো সাংবিধানিক প্রক্রিয়া—অথবা ইতোমধ্যে অনুমোদিত কোনো সিস্টেম, প্রতিষ্ঠান বা সীমাবদ্ধ সিদ্ধান্ত-পরিসরের ভেতরে অংশীজন-স্তরের সিদ্ধান্ত—বিশ্বাসযোগ্য হওয়ার আগে এর ভেতরের কাজগুলো আলাদা করতে হবে। এই ন্যূনতম মান [সাংবিধানিক চুক্তি স্তর](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) এবং [সিস্টেমে অংশীজনের অংশগ্রহণ](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) উভয়ের ক্ষেত্রেই প্রযোজ্য। কোনো সংবেদনশীল সত্তা, পদ, AI সিস্টেম, অংশীজন সংস্থা বা প্রতিনিধি কোনো ফল চাইলে সে একই সঙ্গে কথিত স্বাধীন যাচাই করতে, সেই যাচাইয়ের সরকারি নথি নিয়ন্ত্রণ করতে, বা তার বিরুদ্ধে আপত্তির সিদ্ধান্ত নিতে পারে না।*
 
 **উদ্দেশ্য:** ষষ্ঠ অধ্যায় বস্তুগতভাবে বাধ্যতামূলক কাজের মধ্যে চারটি আসনের মাধ্যমে দায়িত্ব আলাদা করে, অনুরোধ বা কাজ, যাচাই, সরকারি নথি রাখা এবং আপত্তি শোনা।
 
 **ভূমিকা:**
 
-- এটি [সাংবিধানিক চুক্তি স্তর](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) এবং অংশীজনের সিস্টেম অংশগ্রহণ উভয়ের ক্ষেত্রে প্রযোজ্য। [সাংবিধানিক চুক্তি স্তর](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [সিস্টেমে অংশীজনের অংশগ্রহণ](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
+- এটি [সাংবিধানিক চুক্তি স্তর](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) এবং অংশীজনের সিস্টেম অংশগ্রহণ উভয়ের ক্ষেত্রে প্রযোজ্য। [সাংবিধানিক চুক্তি স্তর](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [সিস্টেমে অংশীজনের অংশগ্রহণ](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
 - তৃতীয় অধ্যায় বস্তুগতভাবে বাধ্যতামূলক কাজসহ ব্যবহৃত পরিভাষা সংজ্ঞায়িত করে। [অধ্যায় তিন](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
 - প্রতিটি পরবর্তী সাংবিধানিক প্রক্রিয়াকে চারটি আসন কীভাবে বরাদ্দ ও ব্যবহার করে তা ব্যাখ্যা করতে হবে। পরবর্তী অধ্যায় আরও কঠোর পৃথকীকরণ, নিজেকে প্রত্যাহার, হেফাজত, প্যানেল বা পর্যালোচনার শর্ত যোগ করতে পারে, কিন্তু §10 অনুযায়ী এই অধ্যায়কে সংকুচিত করতে পারে না।
 
-**অধ্যায়ের পরিধি:** তৃতীয় অধ্যায়ের সংজ্ঞা অনুযায়ী প্রতিটি [বস্তুগতভাবে বাধ্যতামূলক কাজ](definitions/governance_architecture.md#defa-s33-materially-binding-act)ে এই অধ্যায় প্রযোজ্য, যেমন
+**অধ্যায়ের পরিধি:** তৃতীয় অধ্যায়ের সংজ্ঞা অনুযায়ী প্রতিটি [বস্তুগতভাবে বাধ্যতামূলক কাজ](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)ে এই অধ্যায় প্রযোজ্য, যেমন
 
 - একটি সিদ্ধান্ত;
 - অনুমোদন বা প্রত্যয়ন;
@@ -57,4 +57,4 @@
 
 স্বাধীন সংস্থা নামে অভিহিত সংস্থার সাধারণ স্বাধীনতার শর্ত রয়েছে [অধ্যায় সাত](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
 
-**পরিধির বাইরে:** এই অধ্যায় শ্রেণি P পরিচালনাকারী পক্ষের ক্ষেত্রে প্রযোজ্য নয়। তার কাজ [ব্যক্তিগত একক](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit), এক ব্যক্তি, পরিবার বা সকল সদস্যের স্বেচ্ছায় বেছে নেওয়া সীমিত ব্যক্তিগত বৃত্তের মধ্যে থাকে। যার কাজ অন্যরা মানতে বাধ্য বা চূড়ান্ত বলে নির্ভর করতে পারে, সেই পক্ষ CS-8.305 ও Subcore 8-A অনুযায়ী অন্তত শ্রেণি L। কম্পিউটারসহ এক ব্যক্তির দ্বিতীয় আসনধারী লাগে না। পক্ষটি বস্তুগতভাবে বাধ্যতামূলক কাজ করার দিন থেকে শর্ত প্রযোজ্য।
+**পরিধির বাইরে:** এই অধ্যায় শ্রেণি P পরিচালনাকারী পক্ষের ক্ষেত্রে প্রযোজ্য নয়। তার কাজ [ব্যক্তিগত একক](definitions/subcore_03.oversight_materiality_and_scrutiny.md#domain-specific-materiality-private-unit), এক ব্যক্তি, পরিবার বা সকল সদস্যের স্বেচ্ছায় বেছে নেওয়া সীমিত ব্যক্তিগত বৃত্তের মধ্যে থাকে। যার কাজ অন্যরা মানতে বাধ্য বা চূড়ান্ত বলে নির্ভর করতে পারে, সেই পক্ষ CS-8.305 ও Subcore 8-A অনুযায়ী অন্তত শ্রেণি L। কম্পিউটারসহ এক ব্যক্তির দ্বিতীয় আসনধারী লাগে না। পক্ষটি বস্তুগতভাবে বাধ্যতামূলক কাজ করার দিন থেকে শর্ত প্রযোজ্য।

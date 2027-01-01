@@ -26,9 +26,9 @@
 
 - تمہید:
   - [شرکت](core_00.000_preamble.md#constitutional-tetrad): اس فائل کے زیر خدمت ستون:
-    - [جوابدہی](definitions/apex_participation_leg.md#participation): تخلیق کار طے کرتے ہیں کہ کام جاری ہو یا نہیں، کیسے اور کس کے لیے.
-    - [نگرانی](definitions/apex_accountability_leg.md#accountability): ہر اجازت درج ہوتی ہے اور اس کی شرائط نافذ ہو سکتی ہیں.
-    - [دو آئینی مقاصد](definitions/apex_oversight_leg.md#oversight): اجازت نامے کے ریکارڈ جانچے جا سکتے ہیں.
+    - [جوابدہی](definitions/subcore_03.apex_participation_leg.md#participation): تخلیق کار طے کرتے ہیں کہ کام جاری ہو یا نہیں، کیسے اور کس کے لیے.
+    - [نگرانی](definitions/subcore_03.apex_accountability_leg.md#accountability): ہر اجازت درج ہوتی ہے اور اس کی شرائط نافذ ہو سکتی ہیں.
+    - [دو آئینی مقاصد](definitions/subcore_03.apex_oversight_leg.md#oversight): اجازت نامے کے ریکارڈ جانچے جا سکتے ہیں.
   - [خوش حالی](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [تسلسل](core_00.000_preamble.md#flourishing): ہستیاں آزادانہ تخلیق کرتی ہیں اور اپنے کام کی آمدنی میں حصہ پاتی ہیں.
     - [باب دوم §12.2.3 رازداری اور معلوماتی خود اختیاری](core_00.000_preamble.md#continuity): حامل کی ناکامی پر بھی کام دستیاب رہتے ہیں اور غائب نہیں ہوتے.

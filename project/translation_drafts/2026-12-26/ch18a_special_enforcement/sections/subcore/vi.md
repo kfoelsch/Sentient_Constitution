@@ -37,4 +37,4 @@
 
 <br>
 
-Tiểu lõi 18-A chịu trách nhiệm hiến định về **thi hành đặc biệt**: các bảo vệ bổ sung khi thi hành [lệnh ràng buộc](definitions/accountability_and_redress.md#defa-s14-binding-order) đòi phong tỏa hay thu giữ tiền hoặc tài sản, khi vũ lực được hoặc có thể được dùng, và khi thi hành liên tục thất bại theo cùng một cách.
+Tiểu lõi 18-A chịu trách nhiệm hiến định về **thi hành đặc biệt**: các bảo vệ bổ sung khi thi hành [lệnh ràng buộc](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) đòi phong tỏa hay thu giữ tiền hoặc tài sản, khi vũ lực được hoặc có thể được dùng, và khi thi hành liên tục thất bại theo cùng một cách.

@@ -26,9 +26,9 @@
 
 - دیباچه:
   - [مشارکت](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این پرونده پوشش می‌دهد:
-    - [پاسخ‌گویی](definitions/apex_participation_leg.md#participation): پدیدآورندگان تعیین می‌کنند اثر منتشر شود یا نه، چگونه و برای چه کسی.
-    - [نظارت](definitions/apex_accountability_leg.md#accountability): هر امتیاز ثبت می‌شود و شرایطش قابل اجراست.
-    - [دو هدف قانون اساسی](definitions/apex_oversight_leg.md#oversight): سوابق امتیاز قابل بررسی است.
+    - [پاسخ‌گویی](definitions/subcore_03.apex_participation_leg.md#participation): پدیدآورندگان تعیین می‌کنند اثر منتشر شود یا نه، چگونه و برای چه کسی.
+    - [نظارت](definitions/subcore_03.apex_accountability_leg.md#accountability): هر امتیاز ثبت می‌شود و شرایطش قابل اجراست.
+    - [دو هدف قانون اساسی](definitions/subcore_03.apex_oversight_leg.md#oversight): سوابق امتیاز قابل بررسی است.
   - [شکوفایی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدفی که پرونده به آن‌ها خدمت می‌کند:
     - [تداوم](core_00.000_preamble.md#flourishing): موجودات آزادانه خلق می‌کنند و در درآمد آثار خود سهیم‌اند.
     - [فصل دوم §12.2.3 حریم خصوصی و خودتعیین‌گری اطلاعاتی](core_00.000_preamble.md#continuity): آثار در دسترس می‌مانند و با شکست دارنده ناپدید نمی‌شوند.

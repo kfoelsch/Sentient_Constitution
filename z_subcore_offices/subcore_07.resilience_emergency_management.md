@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Emergency Management Office**, which follows Public Refuge and Civil Registry Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Emergency Management Office**, which follows Public Refuge and Civil Registry Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Emergency Management Office*); [Chapter Six §8 Emergency and Urgent Action](../core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8).
 > **Read with:** [Public Risk Office](subcore_07.technical_risk.md#public-risk-office), [Public Backup Office](subcore_07.planning_backup.md#public-backup-office), and [Public Infrastructure Office](subcore_07.resilience_infrastructure.md#public-infrastructure-office).
@@ -92,7 +92,7 @@ Civil disasters test every public institution at once. Placing disaster prepared
 **Grounded in:**
 
 - Preamble:
-  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Timeliness](../z_subcore_definitions/apex_timeliness_leg.md#timeliness) and [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability), because disaster relief must arrive quickly and answer openly for shortfalls; and
+  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Timeliness](../z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness) and [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability), because disaster relief must arrive quickly and answer openly for shortfalls; and
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Continuity](../core_00.000_preamble.md#continuity), because prepared civilian systems keep life and constitutional order intact through severe shocks.
 - Principles:
   - [Chapter Two §4.1 Engaging Risk](../core_02.000_values_principles.md#41-engaging-risk); and
@@ -275,7 +275,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

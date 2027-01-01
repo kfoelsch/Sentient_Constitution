@@ -16,9 +16,9 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই অধ্যায় যে স্তম্ভগুলো বহন করে:
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): প্রতিটি পরিবর্তন কার্যকর হওয়ার আগে প্রকাশিত হয় এবং চ্যালেঞ্জের জন্য উন্মুক্ত থাকে;
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রতিটি পরিবর্তনের প্রস্তাবক ও অনুমোদনকারীকে শনাক্ত করা যায়;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): পরিবর্তন প্রকাশ্যে পর্যালোচিত হয়, গোপনে করা হয় না;
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): প্রতিটি পরিবর্তন কার্যকর হওয়ার আগে প্রকাশিত হয় এবং চ্যালেঞ্জের জন্য উন্মুক্ত থাকে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রতিটি পরিবর্তনের প্রস্তাবক ও অনুমোদনকারীকে শনাক্ত করা যায়;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): পরিবর্তন প্রকাশ্যে পর্যালোচিত হয়, গোপনে করা হয় না;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): উভয় লক্ষ্যই এই অধ্যায় পূরণ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সেন্টিয়েন্টদের আস্থা না হারিয়ে সংবিধান তাদের জন্য উন্নত হতে পারে;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): পরিবর্তনের ন্যায্য পদ্ধতি পাঠ অক্ষুণ্ণ রেখে তাকে সজীব রাখে;

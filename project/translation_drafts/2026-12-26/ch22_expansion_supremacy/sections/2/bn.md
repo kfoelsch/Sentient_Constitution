@@ -16,8 +16,8 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই অধ্যায় যে স্তম্ভগুলি বহন করে:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): সংবিধান অন্য আইনের আড়ালে লুকায় না বা গোপনে তা অগ্রাহ্য করে না;
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): অন্য আইনের সঙ্গে সম্পর্ক এমনভাবে বলা হয় যাতে সবাই দেখতে পারে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): সংবিধান অন্য আইনের আড়ালে লুকায় না বা গোপনে তা অগ্রাহ্য করে না;
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): অন্য আইনের সঙ্গে সম্পর্ক এমনভাবে বলা হয় যাতে সবাই দেখতে পারে;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই অধ্যায় উভয় লক্ষ্য পূরণ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সংবিধান যেখানেই প্রযোজ্য সংবেদী সত্তারা সুরক্ষা বজায় রাখে;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): সংবিধান অখণ্ড থেকে বেড়ে উঠতে পারে;

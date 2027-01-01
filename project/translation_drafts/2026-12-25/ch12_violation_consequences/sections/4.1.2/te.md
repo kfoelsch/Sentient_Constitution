@@ -29,7 +29,7 @@
   - పునరావృతం;
   - నిర్లక్ష్యం;
   - బాధ్యత;
-  - [ప్రతిఘటించే బాధ్యత](definitions/capture_and_resistance.md#defa-i2-duty-to-resist); లేదా
+  - [ప్రతిఘటించే బాధ్యత](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist); లేదా
   - తప్పించుకోవడం.
 - **స్వభావం చేయగలిగేది:**
   - ఆ స్వభావం విడిగా ధృవీకరించినప్పుడే పరిధి, పరిశీలన, రక్షణలు, సమీక్షను ప్రభావితం చేయవచ్చు.

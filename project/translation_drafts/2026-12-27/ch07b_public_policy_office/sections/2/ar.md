@@ -26,9 +26,9 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الأركان التي يحملها هذا الملف:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): تسجل آثار السياسة الموعودة وتقارن بما حدث؛
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): يجري التقييم خارج الهيئة التي تقترح وتقرر؛
-    - [المشاركة](definitions/apex_participation_leg.md#participation): يستطيع المتأثرون قراءة التقييم قبل القرار؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): تسجل آثار السياسة الموعودة وتقارن بما حدث؛
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): يجري التقييم خارج الهيئة التي تقترح وتقرر؛
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يستطيع المتأثرون قراءة التقييم قبل القرار؛
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): كلا الهدفين:
     - [الازدهار](core_00.000_preamble.md#flourishing): تحكم السياسات بما تفعله للرفاه لا بما تدعيه؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): تُكتشف السياسات الفاشلة وتُصحح؛

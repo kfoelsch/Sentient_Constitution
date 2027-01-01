@@ -48,4 +48,4 @@
 - حل هيئة أو فرض عاقبة عليها، فذلك من اختصاص المنتدى الذي يسمع الأمر؛ و
 - صلاحيات لجنة الطوارئ التي يحددها [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
 
-**دورة التمويل:** كل مهلة تحسب بدورات التمويل في هذا الملف تستخدم [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) ذات السنة الواحدة في [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover).
+**دورة التمويل:** كل مهلة تحسب بدورات التمويل في هذا الملف تستخدم [funding cycle](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) ذات السنة الواحدة في [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover).

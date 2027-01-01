@@ -53,7 +53,7 @@
       - [المادة XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*قيود العدالة*);
       - [المادة XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*الحل في الوقت المناسب*).
 - **مساعدات القراءة:**
-  - يُقرأ مع: [*حالة المكانة والمساهمة والانتهاك*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*توجيه التعريف المرجعي*).
+  - يُقرأ مع: [*حالة المكانة والمساهمة والانتهاك*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*توجيه التعريف المرجعي*).
   - يُقرأ مع: [README.md](README.md) (*ترتيب القراءة*); [doc_architecture.md](doc_architecture.md) (*خرائط تحريرية غير ملزمة ما لم تعتمد*).
   - أمثلة محلولة (لا تضيف قاعدة): كل مثال كامل في [أمثلة تطبيق CJS-14.105](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) يبدأ عند السؤال 1، مثلًا:
     - [CJS-14.105 §1 إهمال الطفل / إخفاق واجب الرعاية (الفئة أ)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

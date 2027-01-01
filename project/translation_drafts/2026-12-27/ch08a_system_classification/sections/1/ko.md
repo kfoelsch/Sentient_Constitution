@@ -13,9 +13,9 @@
 
 - 상위: [제8장 시스템 정합 인증](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [하위 핵심 8-B 시스템 정합 인증 평가](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - 함께 읽기:
-  - [위험](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [중대한 영향](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [의존](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); 및
+  - [위험](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [중대한 영향](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [의존](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency); 및
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*시스템 분류 체계*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [제8장 시스템 정합 인증](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) 및 [하위 핵심 8-B — 시스템 정합 인증 — 평가](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) 분류를 인증과 검토에 적용한다.
 - [제3장 기초 정의](core_03.000_definitions_home.md#chapter-three-foundational-definitions) 정식 정의를 규정한다: *위험*, *중대한 영향*, 및 *의존*; 이 하위 핵심은 그 의미를 사용하는 시스템 분류 방법을 규정한다.
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*시스템 분류 체계*) 분류의 기록, 공개, 감사, 이의 제기 절차를 규정한다. §9 (*간이 분류 이의 절차*) 관련 이의 절차를 정한다: [영역별 중대성](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) 는 해당 경로를 따른다.
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*시스템 분류 체계*) 분류의 기록, 공개, 감사, 이의 제기 절차를 규정한다. §9 (*간이 분류 이의 절차*) 관련 이의 절차를 정한다: [영역별 중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) 는 해당 경로를 따른다.
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*중요 시스템 관리*) 관리자의 의무를 규정한다. [하위 핵심 9-A §6 관리자로서 분류](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) 누가 관리자인지 결정한다.
 
 **하위 핵심 범위:** 이 하위 핵심은 다음을 다룬다:

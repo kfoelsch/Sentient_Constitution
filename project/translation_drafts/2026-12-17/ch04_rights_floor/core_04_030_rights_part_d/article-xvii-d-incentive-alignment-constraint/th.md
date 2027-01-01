@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [การจัดแรงจูงใจให้สอดคล้อง](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [การจัดแรงจูงใจให้สอดคล้อง](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [ความน่าเชื่อถือ](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [ความน่าเชื่อถือ](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [ความเป็นตัวของตัวเองอย่างมีความหมาย](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [ความเป็นตัวของตัวเองอย่างมีความหมาย](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [การจัดแรงจูงใจให้สอดคล้อง](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [การจัดแรงจูงใจให้สอดคล้อง](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [ความน่าเชื่อถือ](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [ความน่าเชื่อถือ](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [ความเป็นตัวของตัวเองอย่างมีความหมาย](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [ความเป็นตัวของตัวเองอย่างมีความหมาย](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -31,7 +31,7 @@
 
 มาตรานี้กำหนดข้อจำกัดระดับสิทธิของแรงจูงใจด้านความไว้วางใจและความปลอดภัย
 
-- **การจัดแนวความไว้วางใจ:** ระบบต้องไม่พึ่งการบังคับใช้ การแก้ไขภายหลัง หรือความระวังของผู้ใช้เป็นหลัก หากแรงจูงใจกดดันอย่างมีนัยสำคัญให้เกิดความล้มเหลวด้านความน่าเชื่อถือ การปกปิดความเสี่ยง การหลอกลวง หรือการบั่นทอนความเป็นอิสระ นี่คือขั้นต่ำ รายละเอียดอยู่ในบทที่สามเรื่องการจัดแนวแรงจูงใจ [การจัดแนวแรงจูงใจ](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment)
+- **การจัดแนวความไว้วางใจ:** ระบบต้องไม่พึ่งการบังคับใช้ การแก้ไขภายหลัง หรือความระวังของผู้ใช้เป็นหลัก หากแรงจูงใจกดดันอย่างมีนัยสำคัญให้เกิดความล้มเหลวด้านความน่าเชื่อถือ การปกปิดความเสี่ยง การหลอกลวง หรือการบั่นทอนความเป็นอิสระ นี่คือขั้นต่ำ รายละเอียดอยู่ในบทที่สามเรื่องการจัดแนวแรงจูงใจ [การจัดแนวแรงจูงใจ](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment)
 
 - **การจัดแนวความปลอดภัย:** สิ่งมีความรู้สึกมีสิทธิไม่อยู่ภายใต้ระบบที่แรงจูงใจสร้างอันตรายที่คาดหมายได้ รวมถึงลดความน่าเชื่อถือ บดบังความเสี่ยง บิดเบือนข้อมูล และบั่นทอนการตัดสินใจโดยรู้ข้อมูล ครอบคลุมผลโดยตรง ล่าช้า ทางอ้อม และสะสม ต้องเปิดเผยแรงกดดันที่ลดความไว้วางใจตามสัดส่วนผลกระทบ บรรเทาด้วยการออกแบบ ข้อจำกัด หรือกลไกถ่วงดุล และให้ตรวจสอบ คัดค้าน แก้ไขได้ตาม XVII-A, XVII-B, XVIII บทที่สามเมื่อเกี่ยวข้อง และหน้าที่ดำเนินการที่กำหนด
 

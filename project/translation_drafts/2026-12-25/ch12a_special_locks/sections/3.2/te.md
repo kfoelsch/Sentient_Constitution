@@ -19,9 +19,9 @@
   - వాటా బరువు ఆధారిత ఓటు,
   - బంధనకరమైన వాటాదారుల ఎంపికలో భాగస్వామ్యం,
   - వాటాదారుల ప్రాతినిధ్య అధికారం, మరియు
-  - [భాగస్వామి బరువు](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) మరియు [బంధించే భాగస్వాముల ఎంపిక](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) కింద ప్రభావిత వ్యవస్థ, సంస్థ లేదా పరిమిత నిర్ణయ పరిధిలో పోల్చదగిన వాటాదారుల వ్యవస్థ భాగస్వామ్య మార్గాలు.
+  - [భాగస్వామి బరువు](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) మరియు [బంధించే భాగస్వాముల ఎంపిక](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice) కింద ప్రభావిత వ్యవస్థ, సంస్థ లేదా పరిమిత నిర్ణయ పరిధిలో పోల్చదగిన వాటాదారుల వ్యవస్థ భాగస్వామ్య మార్గాలు.
 - **దీనివల్ల మాత్రమే పరిమితం కానివి:**
-  - [భాగస్వామి](definitions/collective_choice_and_association.md#defp-s61-stakeholder) హోదా లేదా వ్యక్తిపై గణనీయ ప్రభావం ఉందనే గుర్తింపు,
+  - [భాగస్వామి](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) హోదా లేదా వ్యక్తిపై గణనీయ ప్రభావం ఉందనే గుర్తింపు,
   - [అధ్యాయం పంతొమ్మిది §6.1 హక్కు, అర్హత](core_18.000_governance.md#61-entitlement-and-eligibility) కింద **పాలన ఓటింగ్** మార్గం, **పునాది రాజ్యాంగ ఎంపిక** లేదా పోల్చదగిన చట్టబద్ధత యంత్రాంగం బంధనకరమైన సామూహిక ఎంపిక,
   - హక్కుల కనీసాలు, జీవనానికి కీలకమైన ప్రాప్యత లేదా రాజ్యాంగం కోరే ఆడిట్, సవాలు, పరిహార మార్గాలు.
 

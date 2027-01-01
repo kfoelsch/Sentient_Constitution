@@ -16,8 +16,8 @@
 
 ప్రస్తావన:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ అధ్యాయం మోసే అంశాలు:
-    - [భాగస్వామ్యం](definitions/apex_participation_leg.md#participation): సహకరించే సెంటియెంట్లు తమ మంచి పనికి విలువ ఉందని చూస్తారు;
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): ధృవీకరించిన సహకారానికే గుర్తింపు లభిస్తుంది;
+    - [భాగస్వామ్యం](definitions/subcore_03.apex_participation_leg.md#participation): సహకరించే సెంటియెంట్లు తమ మంచి పనికి విలువ ఉందని చూస్తారు;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): ధృవీకరించిన సహకారానికే గుర్తింపు లభిస్తుంది;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ అధ్యాయం సేవ చేసే రెండు లక్ష్యాలు:
     - [వికాసం](core_00.000_preamble.md#flourishing): మంచి పనిని ప్రోత్సహించినా గత హానిని కొనివేయనివ్వదు;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): ధృవీకరించిన సహకారానికి గుర్తింపు అందరూ ఆధారపడే ఉమ్మడి వ్యవస్థలను నిర్మిస్తుంది.

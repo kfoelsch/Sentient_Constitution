@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Определения · оценка · соблюдение</span></strong></summary>
 
-- [Операционная сторона](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [Операционная сторона](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 Подстатья связывает каждую публичную должность и подотчетную другим попечительскую роль с Конституцией, а не лицом, владельцем, партией, фракцией или правительством.
 
 - Кто и когда: каждый публичный должностной, включая место в форуме или независимом органе, до действия клянется или подтверждает соблюдение Конституции и верное исполнение обязанностей.
-- Обладатель исполнительной власти, включая делегированную, например для исполнения обязательных приказов, расследования, блокировки, задержания, охраны или силы, присягает до первого применения. [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- Попечители присягают до роли: избранные представители работников, членов, пользователей или сообщества любого класса, обладатели первичной роли в учреждении C или выше и попечители с существенной властью над системами A, B, C по 8-A. [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- Обладатель исполнительной власти, включая делегированную, например для исполнения обязательных приказов, расследования, блокировки, задержания, охраны или силы, присягает до первого применения. [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- Попечители присягают до роли: избранные представители работников, членов, пользователей или сообщества любого класса, обладатели первичной роли в учреждении C или выше и попечители с существенной властью над системами A, B, C по 8-A. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - Кто должен обе присяги, принимает их вместе.
 - До присяги нет должности, власти или роли. Предыдущее действие никого не связывает, силу и ограничения от его имени сразу отменяют. Действующий и допустивший нарушают норму, добросовестно полагавшиеся защищены обычными правилами полномочий.
 
@@ -44,6 +44,6 @@
 - Представитель также обещает представлять интересы своих избирателей, не себя, владельца или фракции.
 
 - Исполнитель обещает уважать права каждого затронутого, включая молчание по XI-D, и применять минимум действенной силы и ограничений по 2 §12.1.5. [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- Нечувствующая система не может присягать. Направляющее ее существо и развернувшая ее Операционная сторона присягнули и отвечают за ее действия. [Операционная сторона](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- Нечувствующая система не может присягать. Направляющее ее существо и развернувшая ее Операционная сторона присягнули и отвечают за ее действия. [Операционная сторона](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 Чувствующий ИИ-попечитель присягает как другие. Нечувствующая система не присягает, ее руководитель и Операционная сторона отвечают.

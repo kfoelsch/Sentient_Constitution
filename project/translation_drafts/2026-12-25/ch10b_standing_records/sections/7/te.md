@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*వేదికలు తెరవవచ్చు, నవీకరించవచ్చు, సరిచేయవచ్చు, పక్కన పెట్టవచ్చు*);
   - **నిర్వచనాలు, సాక్ష్యం:**
     - [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*రికార్డు, ధ్రువీకరణ, గుర్తించగలగడం*);
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*సాక్ష్య సంరక్షణ శ్రేణి*).
+    - [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*సాక్ష్య సంరక్షణ శ్రేణి*).
 - - చతుష్టయం అంశాలు: **జవాబుదారీతనం** (ప్రతి నమోదుకు పేర్కొన్న బాధ్యుడు), **పర్యవేక్షణ** (ఎవరూ తమ వాదనను తామే ధ్రువీకరించరు). ప్రధాన లక్ష్యాలు **సమృద్ధి**, **కొనసాగింపు**.
 - కలిపి చదవండి:
   - **వ్యవస్థ, సంస్థ చార్టర్లు:**
-    - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) and
-    - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*చార్టర్ పాత్ర పటం తెరిచే అధికారి, సంరక్షకుడిని పేర్కొనే ప్రచురిత పరిధి పత్రాలు*);
+    - [*System Charter*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) and
+    - [*Institutional Charter*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*చార్టర్ పాత్ర పటం తెరిచే అధికారి, సంరక్షకుడిని పేర్కొనే ప్రచురిత పరిధి పత్రాలు*);
     - [అధ్యాయం 5 §6 చార్టర్ రోల్ మ్యాప్ మరియు స్టాండింగ్-రికార్డ్ కస్టడీ](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*వ్యవస్థ, సంస్థ చార్టర్ విషయాలు, సమీక్ష, ఏర్పాటు నమూనా*) — స్థితి రికార్డు సంరక్షణ క్షేత్రం;
   - **స్థానాలు, పాత్ర పటాలు:**

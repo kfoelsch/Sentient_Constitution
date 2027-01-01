@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Dẫn chiếu</span></strong></summary>
 
 - Nguồn: [Điều XXXIII-C](core_04.060_rights_part_g.md#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement) (*Lộ trình Đạt Sàn Quyền, Ưu tiên và Đo lường*) và [Điều XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Hiện thể, Bảo tồn và Ngoại lệ Phần thưởng Lệch*) .
-- Đọc cùng: [Hồ sơ Chuyển tiếp Tiếp nhận](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
+- Đọc cùng: [Hồ sơ Chuyển tiếp Tiếp nhận](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record).
 
 </details>
 
@@ -20,4 +20,4 @@
 
 *Nói đơn giản, trước khi sửa hay thay tổ chức và hệ thống cũ, cần thấy rõ cái gì tồn tại, ai nắm quyền thực, khoảng trống Sàn Quyền lớn nhất ở đâu và cộng đồng tiếp giáp thẩm quyền bên ngoài ở đâu.*
 
-**Nỗ lực 1** (*Lập bản đồ Hiện trạng Cũ*) xây bản đồ cơ sở chung công bố trong [Hồ sơ Chuyển tiếp Tiếp nhận](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
+**Nỗ lực 1** (*Lập bản đồ Hiện trạng Cũ*) xây bản đồ cơ sở chung công bố trong [Hồ sơ Chuyển tiếp Tiếp nhận](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record).

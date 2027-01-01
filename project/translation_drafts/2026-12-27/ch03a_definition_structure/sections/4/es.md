@@ -20,7 +20,7 @@
     - [Subnúcleo 3-B, sección 3 — Integridad de las definiciones y restricciones contra la evasión](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [Subnúcleo 3-C, sección 3 — Aplicación exclusiva y asignación de cargas](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [Subnúcleo 3-C, sección 7 — Estándar de pruebas de cumplimiento](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- Leer con: [Subnúcleo 3-N — Previsibilidad y razonablemente previsible](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — sentido operativo de cada «razonablemente previsible» en los Subnúcleos 3-A a 3-C.
+- Leer con: [Subnúcleo 3-N — Previsibilidad y razonablemente previsible](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — sentido operativo de cada «razonablemente previsible» en los Subnúcleos 3-A a 3-C.
 
 </details>
 

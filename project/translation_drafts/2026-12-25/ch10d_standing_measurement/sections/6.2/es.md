@@ -49,9 +49,9 @@ No cuente ese peligro como daño ya ocurrido (pérdida LEQU). Cuenta como **LEQU
 
 - **Qué mide:** peligro para otros creado por conducta verificada o no controlado cuando existía el deber de controlarlo. Un intento de violencia que no causó daño se mide igual.
 - **Cuánto es:** probabilidad del daño multiplicada por el número de afectados y por el LEQU que cada uno habría perdido. Se juzga según lo conocido o que debió conocerse entonces, indicando la incertidumbre.
-- **Resultados irreversibles o catastróficos:** si la conducta fue consciente o temeraria y un resultado realista, más allá de lo meramente concebible, era [Daño irreversible](definitions/harm_and_proportionality.md#defa16-irreversible-harm) o daño catastrófico, el LEQU en riesgo no es menor que el LEQU perdido en el peor resultado de ese tipo. La negligencia ordinaria se mide solo por la pérdida esperada.
+- **Resultados irreversibles o catastróficos:** si la conducta fue consciente o temeraria y un resultado realista, más allá de lo meramente concebible, era [Daño irreversible](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) o daño catastrófico, el LEQU en riesgo no es menor que el LEQU perdido en el peor resultado de ese tipo. La negligencia ordinaria se mide solo por la pérdida esperada.
 - **Para un proceso:** el **LEQU anual en riesgo** es el mismo producto para cada modo en que el proceso puede fallar o causar daño, calculado por año y sumado entre esos modos.
-  - **Peor resultado:** si un resultado realista del proceso es [Daño irreversible](definitions/harm_and_proportionality.md#defa16-irreversible-harm) o daño catastrófico, no es menor que el LEQU perdido en el peor resultado de ese tipo.
+  - **Peor resultado:** si un resultado realista del proceso es [Daño irreversible](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) o daño catastrófico, no es menor que el LEQU perdido en el peor resultado de ese tipo.
   - **Dónde se aplica:** [Subnúcleo 2-A §3 Medición del riesgo de un proceso](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) lo aplica y señala sus dos excepciones, para vías causales existenciales compartidas y estrés ambiental.
 
 **Cómo cuenta:**

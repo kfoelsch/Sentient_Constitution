@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">উৎসের সূত্র</span></strong></summary>
 
 - মূল সূত্র: [অনুচ্ছেদ XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*সংযমের দায়, সেবা প্রদানের দায় ও প্রয়োগের প্রস্তুতি*) ও [অনুচ্ছেদ XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*অবদান, দক্ষতার ন্যূনতম মান ও শর্তসাপেক্ষ পথের যোগ্যতা*).
-- সঙ্গে পড়ুন: [দক্ষতার ন্যূনতম মান](definitions/standing.md#defa32-competency-bar) ও [দক্ষতার অনুমোদন](definitions/standing.md#defa33-competency-clearance).
+- সঙ্গে পড়ুন: [দক্ষতার ন্যূনতম মান](definitions/subcore_03.accountability_standing.md#defa32-competency-bar) ও [দক্ষতার অনুমোদন](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance).
 
 </details>
 
@@ -20,4 +20,4 @@
 
 *সহজ কথায়: একটি সমাজে ইতিমধ্যে চিকিৎসক, বিচারক, প্রকৌশলী, নিরীক্ষক, মধ্যস্থতাকারী ও নিরাপত্তার তত্ত্বাবধায়ক আছেন। সেখানে এমন সক্ষম অনুভূতিসম্পন্ন সত্তাও আছেন যাঁদের পুরোনো মানবিক ডিপ্লোমা ছিল না। উদ্যোগ 2 (সাংবিধানিক ভূমিকার সঙ্গে যোগ্যতার মিল ও সংযোগ স্থাপন) বিদ্যমান যোগ্যতার সঙ্গে সাংবিধানিক ভূমিকার মিল ঘটায়, সংক্ষিপ্ত সমন্বয় মডিউল ও সময়সীমাবদ্ধ অস্থায়ী অনুমোদনের মাধ্যমে ঘাটতি পূরণ করে এবং সমতুল্যতা স্বীকারের ন্যায্য পথ খুলে দেয়, যাতে সমাজ স্থবির না হয় এবং পুরোনো পেশাজীবী গোষ্ঠীগুলো অন্যদের বাদ দিতে না পারে।*
 
-**উদ্যোগ 2** (*সাংবিধানিক ভূমিকার সঙ্গে যোগ্যতার মিল ও সংযোগ স্থাপন*) [দক্ষতার ন্যূনতম মান](definitions/standing.md#defa32-competency-bar)-এর মান না কমিয়ে [অনুচ্ছেদ XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) অনুযায়ী **উদ্যোগ 3** (*সাংবিধানিক সরকারি প্রতিষ্ঠান গঠন*), **উদ্যোগ 4** (*পুরোনো প্রতিষ্ঠান ও ব্যবস্থার রূপান্তর*) এবং **উদ্যোগ 5** (*প্রথম দিন থেকেই নতুন প্রতিষ্ঠান ও ব্যবস্থার সামঞ্জস্য নিশ্চিত*)-এর কর্মী নিয়োগের বাধা দূর করে।
+**উদ্যোগ 2** (*সাংবিধানিক ভূমিকার সঙ্গে যোগ্যতার মিল ও সংযোগ স্থাপন*) [দক্ষতার ন্যূনতম মান](definitions/subcore_03.accountability_standing.md#defa32-competency-bar)-এর মান না কমিয়ে [অনুচ্ছেদ XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) অনুযায়ী **উদ্যোগ 3** (*সাংবিধানিক সরকারি প্রতিষ্ঠান গঠন*), **উদ্যোগ 4** (*পুরোনো প্রতিষ্ঠান ও ব্যবস্থার রূপান্তর*) এবং **উদ্যোগ 5** (*প্রথম দিন থেকেই নতুন প্রতিষ্ঠান ও ব্যবস্থার সামঞ্জস্য নিশ্চিত*)-এর কর্মী নিয়োগের বাধা দূর করে।

@@ -15,21 +15,21 @@
   - [5.1](#51-stewardship-direction),
   - [5.2](#52-ecosystem-value-orientation), మరియు
   - [5.3](#53-public-institutions-supporting-stewardship). సంరక్షణ అవసరాల ప్రామాణిక నిర్వచనాలు
-  - [*Strategic Stewardship Obligation*](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
-  - [*Review and Correction Duty*](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty),
-  - [*Burden-Reduction Duty*](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), మరియు
-  - [*Stewardship Failure*](definitions/stewardship_and_trust.md#defc37-stewardship-failure). వీటిని
-  - [**Def.C3** stewardship compound cluster](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) ద్వారా చదవాలి.
+  - [*Strategic Stewardship Obligation*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
+  - [*Review and Correction Duty*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty),
+  - [*Burden-Reduction Duty*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), మరియు
+  - [*Stewardship Failure*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure). వీటిని
+  - [**Def.C3** stewardship compound cluster](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) ద్వారా చదవాలి.
   - [Chapter Two §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) మరియు వర్తించే చోట
-  - [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden),
-  - [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity),
-  - [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) కు పరస్పర సూచనలు ఉన్నాయి.
+  - [*Avoidable Burden*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden),
+  - [*Productive Capacity*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity),
+  - [*Constitutional Efficiency*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) కు పరస్పర సూచనలు ఉన్నాయి.
 - కలిపి చదవాలి:
   - [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) హక్కుల కనీస హామీ;
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) లోని
-  - [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity),
-  - [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
-  - [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden), పాఠంలో పేర్కొన్న సంరక్షణ విధి నిర్వచనాల కోసం.
+  - [*Productive Capacity*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity),
+  - [*Constitutional Efficiency*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
+  - [*Avoidable Burden*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden), పాఠంలో పేర్కొన్న సంరక్షణ విధి నిర్వచనాల కోసం.
 </details>
 
 <br>
@@ -42,9 +42,9 @@
 
 ఆ అనుగుణత కాలం, వర్గీకరణ స్థాయులు, సమాఖ్య సరిహద్దుల అంతటా వర్తిస్తుంది. ఇది ఈ అధ్యాయంలోని 3వ విభాగం ప్రకారం **అనుమతించిన నియమ నిర్మాణ పరిధిలో** జరగాలి.
 
-ఈ విభాగపు సంరక్షణ అవసరాలు **మూడవ అధ్యాయం** లో కింది శీర్షికల కింద ఉన్నాయి. అనుమతించిన పరిధిలో సంరక్షకులకు అవి బంధనకరం. **వ్యూహాత్మక సంరక్షణ బాధ్యత**, **సంరక్షణ వైఫల్యం** రెండింటినీ [Stewardship, Governance Discipline, and Shared-System Capacity](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) ద్వారా కలిపి చదవాలి.
+ఈ విభాగపు సంరక్షణ అవసరాలు **మూడవ అధ్యాయం** లో కింది శీర్షికల కింద ఉన్నాయి. అనుమతించిన పరిధిలో సంరక్షకులకు అవి బంధనకరం. **వ్యూహాత్మక సంరక్షణ బాధ్యత**, **సంరక్షణ వైఫల్యం** రెండింటినీ [Stewardship, Governance Discipline, and Shared-System Capacity](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) ద్వారా కలిపి చదవాలి.
 
-- [**Strategic Stewardship Obligation**](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
-- [**Review and Correction Duty**](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
-- [**Burden-Reduction Duty**](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
-- [**Stewardship Failure**](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
+- [**Strategic Stewardship Obligation**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [**Review and Correction Duty**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [**Burden-Reduction Duty**](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [**Stewardship Failure**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)

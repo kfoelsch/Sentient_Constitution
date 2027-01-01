@@ -50,8 +50,8 @@ esaslı biçimde doğrulanmış anayasa karşıtı suistimal için şu işlemler
 - **Uygulama ve koruma:**
   - hukuki uygulama;
   - koruyucu işlem;
-  - [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **Giderim, kilitler ve benzerleri:**
-  - giderimin aranması, sağlanması veya uygulanması ([Telafi Sistemi](definitions/accountability_and_redress.md#remedy-system));
-  - bir [Dava Ehliyeti Kilidi](definitions/standing.md#defa311-standing-lock) uygulanması veya yürürlüğe konması; veya
+  - giderimin aranması, sağlanması veya uygulanması ([Telafi Sistemi](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - bir [Dava Ehliyeti Kilidi](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) uygulanması veya yürürlüğe konması; veya
   - benzer bir hesap verebilirlik işlemi.

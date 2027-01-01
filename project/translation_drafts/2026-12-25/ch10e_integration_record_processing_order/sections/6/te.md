@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">సూచన మార్గం</span></strong></summary>
 
 - ఎగువ సంబంధాలు: [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
-- కలిపి చదవండి: [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- కలిపి చదవండి: [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 
 </details>
 

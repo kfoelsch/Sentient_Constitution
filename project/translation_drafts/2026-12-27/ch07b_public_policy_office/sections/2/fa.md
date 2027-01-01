@@ -26,9 +26,9 @@
 
 - دیباچه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌های این پرونده:
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): آثار وعده‌داده‌شده سیاست ثبت و با رخدادها مقایسه می‌شوند؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): ارزیابی بیرون از نهاد پیشنهاددهنده و تصمیم‌گیر انجام می‌شود؛
-    - [مشارکت](definitions/apex_participation_leg.md#participation): افراد آگاه متأثر پیش از تصمیم ارزیابی را می‌خوانند؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): آثار وعده‌داده‌شده سیاست ثبت و با رخدادها مقایسه می‌شوند؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): ارزیابی بیرون از نهاد پیشنهاددهنده و تصمیم‌گیر انجام می‌شود؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): افراد آگاه متأثر پیش از تصمیم ارزیابی را می‌خوانند؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف:
     - [شکوفایی](core_00.000_preamble.md#flourishing): سیاست با اثرش بر رفاه سنجیده می‌شود، نه ادعایش؛
     - [تداوم](core_00.000_preamble.md#continuity): سیاست ناکام شناسایی و اصلاح می‌شود؛

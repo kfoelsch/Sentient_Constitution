@@ -14,6 +14,6 @@
 - [corpus_institutions.md](corpus_institutions.md) (*สถาบันตามรัฐธรรมนูญ*)
 - [corpus_forum.md](corpus_forum.md) (*ระบบตุลาการตามรัฐธรรมนูญ*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*โครงสร้างร่วมตามรัฐธรรมนูญ*)
-- ไฟล์**ข้อความการดำเนินการ**เพิ่มเติมใด ๆ ที่ระบุในรายการ [**ประมวล**](definitions/corpus_and_authority.md#defi13-corpus) ของ [บทที่สาม — คำนิยามพื้นฐาน](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
+- ไฟล์**ข้อความการดำเนินการ**เพิ่มเติมใด ๆ ที่ระบุในรายการ [**ประมวล**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) ของ [บทที่สาม — คำนิยามพื้นฐาน](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
 
 ไฟล์การดำเนินการที่ผนวกแต่ละไฟล์ผูกพัน**เฉพาะตามที่รับรอง**ผ่านสายการรับรองที่บันทึกตาม**บทที่ยี่สิบเอ็ด** (*การแก้ไขและการให้สัตยาบัน*)และบทนี้

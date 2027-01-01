@@ -21,10 +21,10 @@ Un dépôt auprès du mauvais registraire est transmis en conservant sa date. Il
 
 **Ce que fait un registraire :**
 - Il reçoit la Charte avec sa Carte des rôles et la déclaration du contrôle de formation et consigne version et date de dépôt. Tous peuvent déposer, y compris une Partie opérante de classe P choisissant de publier.
-- Il vérifie seulement la complétude selon le minimum de [Chapitre Cinq §5 Ce que doivent énoncer les Chartes du système et institutionnelles](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) : chaque élément est présent, chaque [Renvoi de Charte](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) aboutit et le déposant est l’autorité gouvernante ou agit pour elle.
+- Il vérifie seulement la complétude selon le minimum de [Chapitre Cinq §5 Ce que doivent énoncer les Chartes du système et institutionnelles](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) : chaque élément est présent, chaque [Renvoi de Charte](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) aboutit et le déposant est l’autorité gouvernante ou agit pour elle.
 - Il donne un reçu daté indiquant la complétude ou les éléments manquants.
 - Il tient un registre public des dépôts, versions, modifications et dates de révision. Les deux types partagent un format.
-- Il reçoit une demande selon [Chapitre Cinq §3.6 Si une Charte du système ou institutionnelle manque](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) et un signalement interne de franchissement selon [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), et les transmet au triage selon **CF-15.415 §4** (*Organisme de triage à l’accueil*) sans les juger.
+- Il reçoit une demande selon [Chapitre Cinq §3.6 Si une Charte du système ou institutionnelle manque](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) et un signalement interne de franchissement selon [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), et les transmet au triage selon **CF-15.415 §4** (*Organisme de triage à l’accueil*) sans les juger.
 
 **Ce qu’il ne fait pas :**
 - Il n’accorde ni ne refuse la permission de former ou d’opérer.

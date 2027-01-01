@@ -7,7 +7,7 @@
 
 ### 제32조: 헌법의 진화와 고착 방지
 
-<strong><span style="color: #2563eb;">정의:</span></strong> [거버넌스](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">정의:</span></strong> [거버넌스](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *쉽게 말해, **제32조**(*헌법의 진화와 고착 방지*)는 우리를 통치하는 방식이 영구히 고착되지 않도록 하는 기준선입니다. 누가 결정하는지, 지성체가 어떻게 참여하는지, 투표에 어떤 가중치를 두는지, 자금이 어떻게 흐르는지를 정한 규칙은 여전히 헌법에 봉사하는지 계속 입증해야 합니다. 오래되거나 익숙하거나 현 권력자에게 편리하다는 이유만으로 고정되어서는 안 됩니다. 헌법 자체가 진화할 때에는 비상사태의 지름길이나 숨겨진 이행상의 편법이 아니라 공개적으로 이유를 밝혀 변경해야 합니다. 포획, 배제 또는 실패의 징후가 나타나면 검토를 앞당겨야 합니다.*
 

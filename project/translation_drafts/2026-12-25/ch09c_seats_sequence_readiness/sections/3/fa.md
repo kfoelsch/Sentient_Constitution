@@ -20,20 +20,20 @@
 
 *به زبان ساده، چه کسی در گواهی نهاد هر یک از چهار کرسی را دارد و اگر نهاد کرسی را در خط کنترل خود بگذارد چه می‌شود.*
 
-این بخش نحوه اعمال الزام [فصل 6 §3 الزام قانون اساسیِ چهار جایگاه](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) بر گواهی نهادی و بیانی را که [فصل 6 §10 رابطه با فرایندهای بعدی](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) برای این فرایند می‌خواهد مشخص می‌کند. گواهی نهادی یک [عمل الزام‌آور مادی](definitions/governance_architecture.md#defa-s33-materially-binding-act) است، پس هر دور گواهی چهار کرسی دارد. این پرونده کرسی نمی‌افزاید و قاعده فصل ششم را سست نمی‌کند. [زیربخش 8-D §3.1.1 چهار کرسی در گواهی](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) با جایگزینی‌های زیر اعمال می‌شود:
+این بخش نحوه اعمال الزام [فصل 6 §3 الزام قانون اساسیِ چهار جایگاه](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) بر گواهی نهادی و بیانی را که [فصل 6 §10 رابطه با فرایندهای بعدی](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) برای این فرایند می‌خواهد مشخص می‌کند. گواهی نهادی یک [عمل الزام‌آور مادی](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) است، پس هر دور گواهی چهار کرسی دارد. این پرونده کرسی نمی‌افزاید و قاعده فصل ششم را سست نمی‌کند. [زیربخش 8-D §3.1.1 چهار کرسی در گواهی](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) با جایگزینی‌های زیر اعمال می‌شود:
 
-- **[جایگاه آغازگر](definitions/governance_architecture.md#defa-s32-initiating-seat):** مرجع حاکم نهاد.
+- **[جایگاه آغازگر](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat):** مرجع حاکم نهاد.
   - **نقش:** درخواست گواهی می‌کند یا طرف پیشنهاددهنده‌ای است که باید شواهد ارائه کند.
   - **دوری که با یک محرک گشوده می‌شود:** با دستور مجمع اصلی باز می‌شود و مرجع حاکم همچنان طرف پیشنهاددهنده می‌ماند.
-- **[جایگاه تأیید یا اجازه‌دهی](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** مجمع راهبر برای نتیجه و هر صاحب اختیار جزء برای یافته خود، طبق [زیربخش 9-D §3.2 نقش‌ها و توالی مجمع](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) و فصل پانزدهم تعیین می‌شوند.
-  - **جانمایی جایگاه:** [نقشهٔ نقش‌های منشور](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) این جایگاه را تعیین نمی‌کند.
+- **[جایگاه تأیید یا اجازه‌دهی](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat):** مجمع راهبر برای نتیجه و هر صاحب اختیار جزء برای یافته خود، طبق [زیربخش 9-D §3.2 نقش‌ها و توالی مجمع](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) و فصل پانزدهم تعیین می‌شوند.
+  - **جانمایی جایگاه:** [نقشهٔ نقش‌های منشور](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) این جایگاه را تعیین نمی‌کند.
   - **کاری که نهاد نمی‌تواند انجام دهد:** انتخاب یا انتصاب مرجع راستی‌آزمای خود، تأمین مالی آن از مجرایی که کنترل می‌کند، یا برکناری آن.
   - **چه کسی می‌تواند آن را در اختیار داشته باشد:** هیچ‌کس که برای نهاد کار می‌کند، تحت تملک آن است یا به آن پاسخگوست نمی‌تواند این جایگاه را برای گواهی نهاد داشته باشد؛ هر دارندهٔ این جایگاه نیز نباید هیچ نفعی در نتیجه‌ای داشته باشد که گواهی تعیین می‌کند.
   - **سیستم‌ها:** همین قاعده بر گواهی سیستم نیز اعمال می‌شود ([زیربخش 8-D §3.1.1 چهار کرسی در گواهی](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)، *بیرون از گرداننده*).
-- **[جایگاه ثبت](definitions/governance_architecture.md#defa-s37-record-seat):** منصبی که نقشهٔ نقش‌های منشورِ منشور نهادی تعیین می‌کند.
+- **[جایگاه ثبت](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat):** منصبی که نقشهٔ نقش‌های منشورِ منشور نهادی تعیین می‌کند.
   - **نقش:** پروندهٔ گواهی نهادی را می‌گشاید، اصلاح می‌کند، نگه می‌دارد و منتشر می‌سازد.
-  - **جایگاه:** بیرون از [خط کنترل مادی](definitions/governance_architecture.md#defa-s48-material-control-line) نهاد قرار دارد.
-- **[جایگاه اعتراض](definitions/governance_architecture.md#defa-s31-contest-seat):** مسیر منتشرشدهٔ اعتراض به پرونده همراه با مجمع بازبین یا پشتیبانِ ذی‌صلاح.
+  - **جایگاه:** بیرون از [خط کنترل مادی](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) نهاد قرار دارد.
+- **[جایگاه اعتراض](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat):** مسیر منتشرشدهٔ اعتراض به پرونده همراه با مجمع بازبین یا پشتیبانِ ذی‌صلاح.
   - **جایگاه:** به همان شیوه و بیرون از همان خط کنترل قرار می‌گیرد.
 
 **جانمایی به‌دست خود نهاد.** نهاد نقشه‌ای را منتشر می‌کند که جایگاه ثبت و جایگاه اعتراضِ گواهی خودش را تعیین می‌کند.

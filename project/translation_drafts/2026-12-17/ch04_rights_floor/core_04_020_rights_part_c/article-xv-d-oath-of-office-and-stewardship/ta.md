@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [இயக்கும் தரப்பு](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [இயக்கும் தரப்பு](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 இத்துணைப் பிரிவு பொதுப் பதவியையும் பிறருக்குப் பொறுப்பான காப்புப் பங்கையும் அரசியலமைப்புடன் இணைக்கிறது, தனிநபர், உரிமையாளர், கட்சி, குழு அல்லது அரசுடன் அல்ல.
 
 - யார் எப்போது: மன்றம் அல்லது சுயாதீன அமைப்பின் இடம் உட்பட ஒவ்வொரு பொதுப் பதவியாளரும் செயலுக்கு முன் அரசியலமைப்பைக் காத்து கடமையை உண்மையாகச் செய்வதாக உறுதி செய்கிறார்.
-- பிணைப்பாணை செயல்படுத்தல், விசாரணை, பூட்டு, தடுப்பு, காவல், வலு உட்பட அமலாக்க அதிகாரம் பெற்றவர், ஒப்படைக்கப்பட்டிருந்தாலும், முதல் பயன்பாட்டுக்கு முன் உறுதி செய்கிறார். [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- காப்பாளர் பங்குக்கு முன் உறுதி எடுப்போர் எந்த வகையிலும் பணியாளர், உறுப்பினர், பயனர், சமூகத்தின் தேர்ந்த பிரதிநிதிகள், C அல்லது மேல் நிறுவனத்தின் முதன்மைப் பங்கினர், 8-A படி A, B, C அமைப்புகளின் குறிப்பிடத்தக்க அதிகாரம் கொண்டோர். [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- பிணைப்பாணை செயல்படுத்தல், விசாரணை, பூட்டு, தடுப்பு, காவல், வலு உட்பட அமலாக்க அதிகாரம் பெற்றவர், ஒப்படைக்கப்பட்டிருந்தாலும், முதல் பயன்பாட்டுக்கு முன் உறுதி செய்கிறார். [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- காப்பாளர் பங்குக்கு முன் உறுதி எடுப்போர் எந்த வகையிலும் பணியாளர், உறுப்பினர், பயனர், சமூகத்தின் தேர்ந்த பிரதிநிதிகள், C அல்லது மேல் நிறுவனத்தின் முதன்மைப் பங்கினர், 8-A படி A, B, C அமைப்புகளின் குறிப்பிடத்தக்க அதிகாரம் கொண்டோர். [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - இரு உறுதிகளும் தேவையானவர் அவற்றை ஒன்றாக எடுப்பார்.
 - உறுதிக்கு முன் பதவி, அதிகாரம், பங்கு இல்லை. முந்தைய செயல் யாரையும் கட்டுப்படுத்தாது, அதன் பெயரிலான வலு, கட்டுப்பாடு உடனே நீக்கப்படும். செய்பவரும் அனுமதித்தவரும் மீறுவர், நல்ல நம்பிக்கையில் சார்ந்தோர் வழக்கமான அதிகார விதிகளால் காக்கப்படுவர்.
 
@@ -44,6 +44,6 @@
 - பிரதிநிதி தன்னை, உரிமையாளரை, குழுவை அல்ல தன் தொகுதியின் நலனைப் பிரதிநிதித்துவம் செய்வார்.
 
 - அமலாக்குபவர் பாதிக்கப்படும் ஒவ்வொரு உயிரின் உரிமையையும் XI-D மௌனம் உட்பட மதித்து 2 §12.1.5 படி மிகக் குறைந்த பயனுள்ள வலு, கட்டுப்பாட்டைப் பயன்படுத்த உறுதி செய்கிறார். [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- உணர்வற்ற அமைப்பு உறுதி எடுக்க முடியாது. அமலாக்கத்தில் வழிநடத்தும் உயிரும் அதைப் பயன்படுத்தும் இயக்குநரும் உறுதி எடுத்துள்ளனர், அதன் செயல்களுக்குப் பொறுப்பு. [இயக்கும் தரப்பு](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- உணர்வற்ற அமைப்பு உறுதி எடுக்க முடியாது. அமலாக்கத்தில் வழிநடத்தும் உயிரும் அதைப் பயன்படுத்தும் இயக்குநரும் உறுதி எடுத்துள்ளனர், அதன் செயல்களுக்குப் பொறுப்பு. [இயக்கும் தரப்பு](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 உணர்வுள்ள AI காப்பாளர் பிறரைப்போல் உறுதி எடுக்கிறார். உணர்வற்ற அமைப்பு எடுக்காது, வழிநடத்துபவரும் இயக்குநரும் பொறுப்பு.

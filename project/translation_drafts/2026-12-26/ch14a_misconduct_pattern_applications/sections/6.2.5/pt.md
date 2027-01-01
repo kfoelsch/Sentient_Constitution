@@ -12,7 +12,7 @@
 Uma decisão contestada de não perseguir ou executar sob [§6.2 Recusa de execução, supressão ou não persecução](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) não pode constitucionalmente encerrar nenhuma das seguintes vias:
 - **Investigação e provas:**
   - investigação independente;
-  - [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Preservação de provas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - relatos protegidos;
 - **Auditoria e legitimidade:**
   - auditoria;

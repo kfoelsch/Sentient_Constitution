@@ -11,7 +11,7 @@
 
 Bağımsız Organ ilişki kurduğu kişilerin kontrolü dışında durur.
 
-- Kontrol dışında: hizmet ettiği, finanse ettiği, denetlediği, ölçtüğü veya karara bağladığı her organ ve tarafın [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line) dışındadır. Metnin açıkça verdiği bütçe yetkileri dışında yönetim makamının da kontrolü dışındadır.
+- Kontrol dışında: hizmet ettiği, finanse ettiği, denetlediği, ölçtüğü veya karara bağladığı her organ ve tarafın [Maddi Kontrol Hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) dışındadır. Metnin açıkça verdiği bütçe yetkileri dışında yönetim makamının da kontrolü dışındadır.
 - Üstün gelme yok: kimse görevlerin nasıl yürütüleceğini yönlendiremez ve [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) acil durumunda dahi yönetim makamı veya başkasının eylemi standart koşulları askıya alamaz. Verilen acil yetki organın kendisine aittir ve kendi kararıyla kullanılır.
 
 Örüntü kanıtı: değişikliği yapana olumsuz bir karar, bulgu veya rakamdan sonra görevden alma, yeniden görevlendirme, ücret ya da fon değişikliği müdahale kanıtıdır. Değiştiren taraf hukuka uygun, yayımlanmış ve sonuçtan bağımsız bir neden göstermelidir.

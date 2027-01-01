@@ -26,9 +26,9 @@ Vergi, siyasal topluluğun hizmet ettiği duyarlı varlıklardan bireysel onayla
 
 - Başlangıç:
   - [Anayasal dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın taşıdığı bileşenler:
-    - [Katılım](definitions/apex_participation_leg.md#participation): topluluğun seçtiği meclisler vergiyi açıkça koyar ve her mükellef isteneni anlayıp itiraz edebilir;
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): her vergi ve vergi indirimi yasalaşır, kaydedilir, maliyeti hesaplanır ve hesabı verilir;
-    - [Denetim](definitions/apex_oversight_leg.md#oversight): tahsilat denetlenir, uygulama incelenebilir ve sonuçlar ölçülüp yayımlanır;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): topluluğun seçtiği meclisler vergiyi açıkça koyar ve her mükellef isteneni anlayıp itiraz edebilir;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): her vergi ve vergi indirimi yasalaşır, kaydedilir, maliyeti hesaplanır ve hesabı verilir;
+    - [Denetim](definitions/subcore_03.apex_oversight_leg.md#oversight): tahsilat denetlenir, uygulama incelenebilir ve sonuçlar ölçülüp yayımlanır;
   - [İki anayasal amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Gelişip serpilme](core_00.000_preamble.md#flourishing): vergiler yaşamak için gerekenlere asla dokunmaz ve uyum maliyeti düşük tutulur;
     - [Süreklilik](core_00.000_preamble.md#continuity): istikrarlı, yeterli ve geniş tabana yayılan gelir kamu kurumlarını işletir;

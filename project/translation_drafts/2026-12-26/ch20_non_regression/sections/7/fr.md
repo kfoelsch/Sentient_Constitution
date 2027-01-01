@@ -16,7 +16,7 @@
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) et [Chapitre Quatorze](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) responsables canoniques.
 - En aval : texte de mise en œuvre pour la conduite des révisions.
 - À lire avec :
-  - [Échelle d’autorité et hiérarchie interne](definitions/corpus_and_authority.md#owner-non-relocation) ;
+  - [Échelle d’autorité et hiérarchie interne](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) ;
   - le [Chapitre Un — registre des responsables constitutionnels](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000) ;
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) sur le parcours de modification et l’incorporation ;
   - [Chapitre Vingt et un](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) pour les tests procéduraux sans duplication de la taxonomie des cases.

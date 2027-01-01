@@ -28,7 +28,7 @@
 
 公共职能绝不因持有机构无法履职而中断。此处**公共机构**指依本宪法或已采纳实施文本代表公众承担义务或权力的任何机构，包括治理机关、公共机构、独立机构（含论坛）及最后保障公共发行者。无法及时或公正履职时，须依本节移交。完整规则见[子核心19-G 公共职能移交](subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover)，[子核心7-M 公共后备办公室](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)的公共后备办公室为此保持一般储备能力。
 
-**资金周期：**每个公共机构的[资金周期](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle)为一年，即采纳者的财政年度，依[第十六章第5节 及时解决、重大性层级与反拖延规范](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence)（*月份和年份计算*）计算。本章及其他地方凡按资金周期计数的规则均使用该年度。
+**资金周期：**每个公共机构的[资金周期](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle)为一年，即采纳者的财政年度，依[第十六章第5节 及时解决、重大性层级与反拖延规范](core_15.000_forum_families_escalation_timeliness_support.md#review-cadence)（*月份和年份计算*）计算。本章及其他地方凡按资金周期计数的规则均使用该年度。
 
 **移交何时发生：**公共机构错过[第二章第15.7节 错过期限须上报](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)规定的时限、超过公布容量、因回避、冲突或可信的被控制指控而无法行动，或因解散、暂停或失去采纳者而在工作完成前停止时，移交自动发生，无需命令。
 

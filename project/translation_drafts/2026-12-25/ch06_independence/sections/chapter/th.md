@@ -12,7 +12,7 @@
 
 > ไฟล์นี้เป็นส่วนหนึ่งของรัฐธรรมนูญของสิ่งมีความรู้สึกและมีผลผูกพันเมื่ออ่านร่วมกับแกนหลักที่เหลือเป็นข้อความเดียว บทที่หกกำหนดความเป็นอิสระเชิงหน้าที่และการแยกหน้าที่ข้ามกระบวนการ อยู่หลังบทที่ห้าว่าด้วยกฎบัตรที่มีแผนผังตำแหน่งเผยแพร่ และก่อนกระบวนการรัฐธรรมนูญที่เริ่มจากการรับรองความสอดคล้องของระบบ [กฎบัตรระบบหรือกฎบัตรสถาบัน](core_05.000_charters.md#chapter-five-system-and-institutional-charters) · [S8-B — การรับรองความสอดคล้องของระบบ](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 >
-> - ความรับผิดชอบตามรัฐธรรมนูญ ได้แก่ การแยกหน้าที่ของการกระทำที่ผูกพันอย่างมีสาระด้วยตำแหน่งต่างกัน เนื้อหาขั้นต่ำของบันทึก ความเป็นอิสระจากผู้กระทำและสายควบคุมเชิงสาระ การจัดวางที่เผยแพร่ เส้นทางข้อขัดแย้ง ตำแหน่งว่าง การแทน และตำแหน่งผิด การอยู่ร่วมตามสัดส่วน การส่งมอบที่ระบุผู้รับผิดชอบได้ และความเป็นอิสระขั้นต่ำของกระบวนการถัดไป ข้อกำหนดมาตรฐานของหน่วยอิสระย้ายไปบทที่เจ็ดเมื่อ 2026-11-20 [บันทึกการกระทำที่มีผลผูกพันในสาระสำคัญ](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [สายการควบคุมสาระสำคัญ](definitions/governance_architecture.md#defa-s48-material-control-line)
+> - ความรับผิดชอบตามรัฐธรรมนูญ ได้แก่ การแยกหน้าที่ของการกระทำที่ผูกพันอย่างมีสาระด้วยตำแหน่งต่างกัน เนื้อหาขั้นต่ำของบันทึก ความเป็นอิสระจากผู้กระทำและสายควบคุมเชิงสาระ การจัดวางที่เผยแพร่ เส้นทางข้อขัดแย้ง ตำแหน่งว่าง การแทน และตำแหน่งผิด การอยู่ร่วมตามสัดส่วน การส่งมอบที่ระบุผู้รับผิดชอบได้ และความเป็นอิสระขั้นต่ำของกระบวนการถัดไป ข้อกำหนดมาตรฐานของหน่วยอิสระย้ายไปบทที่เจ็ดเมื่อ 2026-11-20 [บันทึกการกระทำที่มีผลผูกพันในสาระสำคัญ](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [สายการควบคุมสาระสำคัญ](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
 > - แหล่งหลักการกำหนดให้รักษาความเป็นอิสระเชิงหน้าที่และชี้มายังโครงสร้างตำแหน่งนี้ [2 §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties)
 > - กำหนดตำแหน่งสถาบันในแผนผังบทบาทกฎบัตร จำนวนบุคลากรขั้นต่ำ ตำแหน่งเก้าชนิด องค์ประกอบหน่วยรับมอบอำนาจ และการแยกการสอบสวน [6-A](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation)
 > - ข้อความดำเนินการจัดวางและทำให้ตำแหน่งปฏิบัติได้ อาจเข้มงวดกว่าและเพิ่มประเภทอำนาจพิเศษที่จำกัด แต่ห้ามจำกัดบทนี้ [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) · [6-A §6](subcore_06.010_constitutional_lanes.md#6-seat-catalog--process-role-archetypes-and-operational-boundaries)
@@ -48,11 +48,11 @@
   - [20](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship);
 - อ่านร่วมกับ:
   - [2 §19.3](core_02.050_governance_incentive_application.md#193-misalignment-detection);
-  - [การกระทำที่ระบุผู้รับผิดชอบได้](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [ความครบถ้วนของการระบุผู้รับผิดชอบ](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#defo11-auditability);
-  - [ความสามารถในการโต้แย้ง](definitions/accountability_and_redress.md#defa-s17-contestability);
-  - [ความได้สัดส่วน](definitions/harm_and_proportionality.md#defa-i7-proportionality);
+  - [การกระทำที่ระบุผู้รับผิดชอบได้](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [ความครบถ้วนของการระบุผู้รับผิดชอบ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [ความสามารถในการตรวจสอบ](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability);
+  - [ความสามารถในการโต้แย้ง](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
+  - [ความได้สัดส่วน](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality);
 </details>
 
 <br>

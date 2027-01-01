@@ -14,6 +14,6 @@ Bunlarla sınırlı olmaksızın madde şunları kapsar:
 - [corpus_institutions.md](corpus_institutions.md) (*Anayasal Kurumlar*)
 - [corpus_forum.md](corpus_forum.md) (*Anayasal Yargı Sistemleri*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*Anayasal Ortak Yapı*)
-- [**Metin külliyatı**](definitions/corpus_and_authority.md#defi13-corpus) maddesinde [Üçüncü Bölüm — Temel Tanımlar](core_03.000_definitions_home.md#chapter-three-foundational-definitions) içinde listelenen diğer **uygulama metni** dosyaları.
+- [**Metin külliyatı**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) maddesinde [Üçüncü Bölüm — Temel Tanımlar](core_03.000_definitions_home.md#chapter-three-foundational-definitions) içinde listelenen diğer **uygulama metni** dosyaları.
 
 Dahil edilen her uygulama dosyası **yalnızca benimsendiği biçimiyle**, **Yirmi Birinci Bölüm** (*Değişiklik ve Onaylama*) ve bu bölüm uyarınca kayıtlı benimseme zinciriyle bağlayıcıdır.

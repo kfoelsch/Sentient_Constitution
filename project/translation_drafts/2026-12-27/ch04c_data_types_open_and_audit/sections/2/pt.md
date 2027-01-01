@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Origem: [Artigo XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Integridade da infosfera*).
-- Ler com: [Divulgação da base de supervisão pública](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- Ler com: [Divulgação da base de supervisão pública](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@ A abertura também protege. Os sencientes precisam de dados ambientais e de emer
 
 - Preâmbulo:
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): componentes deste arquivo:
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): revisores e público podem verificar a gestão dos sistemas;
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): reter dados abertos exige justificativa e pode ser contestado;
-    - [Participação](definitions/apex_participation_leg.md#participation): os sencientes podem acessar os dados necessários para participar;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): revisores e público podem verificar a gestão dos sistemas;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): reter dados abertos exige justificativa e pode ser contestado;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): os sencientes podem acessar os dados necessários para participar;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os fins atendidos por este arquivo:
     - [Florescimento](core_00.000_preamble.md#flourishing): os sencientes recebem a tempo informações críticas para a segurança;
     - [Continuidade](core_00.000_preamble.md#continuity): a coordenação em emergências não espera permissão;

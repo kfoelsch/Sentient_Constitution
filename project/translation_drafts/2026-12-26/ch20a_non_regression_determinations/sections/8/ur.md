@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
-- سابقہ حوالہ: [اختیار کی ترتیب اور داخلی درجہ بندی](definitions/corpus_and_authority.md#owner-non-relocation).
+- سابقہ حوالہ: [اختیار کی ترتیب اور داخلی درجہ بندی](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 - ساتھ پڑھیں: [باب اول — آئینی ذمہ داریوں کا رجسٹر](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 </details>
@@ -19,7 +19,7 @@
 
 *سادہ الفاظ میں: باب بیسویں جرائم کی درجہ بندی، مقام کی اسکورنگ یا پابندیوں کا تعین نہیں کرتا۔ مقام کی عددی پیمائش ذیلی حصہ 10-D §8 کے متحد پیمانے کی ہے۔ باب چودہ صرف اہل خلاف ورزی محور کے خانوں 7–9 میں آئین مخالف بدعملی کا نام شامل کرتا ہے۔*
 
-[اختیار کی ترتیب اور داخلی درجہ بندی](definitions/corpus_and_authority.md#owner-non-relocation) کے تحت باب بیسویں اور یہ فائل دوسرے آئینی ذمہ داری کے درجے کے فرائض جذب، دوبارہ بیان یا منتقل نہیں کر سکتے، جن میں شامل ہیں:
+[اختیار کی ترتیب اور داخلی درجہ بندی](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) کے تحت باب بیسویں اور یہ فائل دوسرے آئینی ذمہ داری کے درجے کے فرائض جذب، دوبارہ بیان یا منتقل نہیں کر سکتے، جن میں شامل ہیں:
 
 - **درجہ بندی اور پابندیاں:**
   - **جرم کی حتمی درجہ بندی:**
@@ -41,7 +41,7 @@
   - قاری کی رہنمائی کو عملی اثر دینا؛ یا
   - جائزے کے اشاروں کی زبان سے استنباط۔
 
-جرم، پابندی یا درجہ بندی کی زبان سے متعلق آئندہ اضافوں میں [باب اول — آئینی ذمہ داریوں کا رجسٹر](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) میں اصل ذمہ دار کے مقام کی عدم منتقلی کا واضح حوالہ ہونا چاہیے اور انہیں [اختیار کی ترتیب اور داخلی درجہ بندی](definitions/corpus_and_authority.md#owner-non-relocation) کے ساتھ پڑھا جائے۔
+جرم، پابندی یا درجہ بندی کی زبان سے متعلق آئندہ اضافوں میں [باب اول — آئینی ذمہ داریوں کا رجسٹر](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) میں اصل ذمہ دار کے مقام کی عدم منتقلی کا واضح حوالہ ہونا چاہیے اور انہیں [اختیار کی ترتیب اور داخلی درجہ بندی](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) کے ساتھ پڑھا جائے۔
 
 <details>
 <summary><strong><span style="color: #2563eb;">قاری کی رہنمائی (غیر عملی): باب بیسویں کی سطحوں کا حوالہ جاتی اشاریہ</span></strong></summary>

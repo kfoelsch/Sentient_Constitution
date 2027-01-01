@@ -20,9 +20,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
-- Öncesi: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [Şeffaflık](definitions/transparency_and_audit.md#defo17-transparency); [Denetlenebilirlik](definitions/transparency_and_audit.md#defo11-auditability).
+- Öncesi: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [Şeffaflık](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency); [Denetlenebilirlik](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability).
 - Sonrası: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*İşlevsel Ayrım ve Koltuk Yerleştirme*); [CI-19.205 §5](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-5-authorized-roles-and-accountability-chains) (*Yetkili Roller ve Hesap Verebilirlik Zincirleri*); Sekizinci ve On Dördüncü Bölüm kayıtları.
-- Birlikte okuyun: [Sistem Şartı](definitions/systems_institutions_charters.md#defc-s911-system-charter); [Kurumsal Tüzük](definitions/systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 Şartın Rol Haritası ve Daimi Kayıtlı Saklama](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
+- Birlikte okuyun: [Sistem Şartı](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter); [Kurumsal Tüzük](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 Şartın Rol Haritası ve Daimi Kayıtlı Saklama](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
 
 </details>
 

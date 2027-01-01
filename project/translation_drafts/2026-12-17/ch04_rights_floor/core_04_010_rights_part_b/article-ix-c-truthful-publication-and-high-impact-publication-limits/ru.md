@@ -17,10 +17,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Определения · Оценка · Соблюдение</span></strong></summary>
 
-- [Добросовестность](definitions/truth_and_publication.md#defa-i4-good-faith) · [O](definitions/truth_and_publication.md#defa-i4-good-faith) · [M](definitions/truth_and_publication.md#good-faith-a) · [A](definitions/truth_and_publication.md#good-faith-a) · [C](definitions/truth_and_publication.md#good-faith-c)
-- [Истина (конституционное ограничение)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [Информационная конфиденциальность](definitions/privacy_and_information.md#defc22-privacy-informational) · [O](definitions/privacy_and_information.md#defc22-privacy-informational) · [M](definitions/privacy_and_information.md#privacy-informational-a) · [A](definitions/privacy_and_information.md#privacy-informational-a) · [C](definitions/privacy_and_information.md#privacy-informational-c)
-- [Эпистемическая целостность](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [Добросовестность](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [O](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) · [M](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#good-faith-c)
+- [Истина (конституционное ограничение)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [Информационная конфиденциальность](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) · [M](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#privacy-informational-c)
+- [Эпистемическая целостность](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 
 </details>
 
@@ -31,12 +31,12 @@
 Настоящая Статья устанавливает свободу добросовестной публикации и её пределы:
 
 - **Свобода публикации (добросовестность):** разумные субъекты могут публиковать и сообщать информацию, которую они обоснованно считают истинной.
-  - Публикация должна соответствовать требованию [Добросовестности](definitions/truth_and_publication.md#defa-i4-good-faith) из **Главы пятой**.
+  - Публикация должна соответствовать требованию [Добросовестности](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) из **Главы пятой**.
   - Узнаваемая **внешность** — включая голос и синтетическое изображение, достоверно приписываемое субъекту, — по-прежнему подпадает под правила по умолчанию **Статьи IX-A** (*Самостоятельное право на образ и репутацию*) и предусмотренное там исключение для **фактического освещения**.
   - Осуществление этой свободы должно сохранять эпистемическую целостность, включая точное представление неопределённости, ограничений и контекста.
   - Оно должно соответствовать требованиям прозрачности и целостности принятого текста реализации, включённого посредством [Глава двадцать третья](core_22.000_incorporation.md).
   - Разумные субъекты могут распространять наблюдения, доказательства и добросовестные интерпретации, не выдавая выведенные внутренние состояния за факты.
-- **Ограничения (комплексные):** Публикация за пределами этой свободы ограничена следующим [Публикация и коммуникация с высоким воздействием](definitions/truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · Истина и эпистемическая целостность).
+- **Ограничения (комплексные):** Публикация за пределами этой свободы ограничена следующим [Публикация и коммуникация с высоким воздействием](definitions/subcore_03.oversight_truth_and_publication.md#publication-and-high-impact-communication) (Def.O2 · Истина и эпистемическая целостность).
   - правдивость и безрассудство;
   - защищённые данные и ограничения на внутренние состояния;
   - интерфейс внешности;

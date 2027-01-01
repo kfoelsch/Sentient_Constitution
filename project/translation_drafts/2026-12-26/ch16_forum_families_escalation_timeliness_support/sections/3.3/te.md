@@ -20,7 +20,7 @@
 **ఉదాహరణ విషయాలు.** ఈ కుటుంబం కింది వివాదాలను కలిగి ఉంటుంది:
 - సంస్థ అధికార బాధ్యత, అనుమతించిన చర్య లేదా అప్పగించిన విధి;
 - పర్యవేక్షిత పరిధి సరిహద్దులు, స్వీకరించిన పత్రాల కింద వర్గీకరణ;
-- [సంస్థ చార్టర్](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) పరిధి, సంస్థ చార్టర్ సవరణ అధికారం, సంస్థ చార్టర్–ప్రవర్తన అసమతుల్యత లేదా చార్టర్ పరిధికి వెలుపల నిర్వహణ;
+- [సంస్థ చార్టర్](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) పరిధి, సంస్థ చార్టర్ సవరణ అధికారం, సంస్థ చార్టర్–ప్రవర్తన అసమతుల్యత లేదా చార్టర్ పరిధికి వెలుపల నిర్వహణ;
 - **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*సంస్థాగత రూపకల్పన, అధికార విభజన, అధికార సంరక్షణ*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*వర్గీకరణతో ముడిపడిన సంస్థ బాధ్యతలు*), సంబంధిత స్థాయిల కింద సంస్థ బాధ్యతల అనుసరణ, పనితీరు;
 - అధికార పరిధులు లేదా సంస్థల మధ్య ఉమ్మడి ప్రమాణాల స్థానిక అమలు;
  ఒక స్వీకర్త మరొక స్వీకర్తకు ఇచ్చే విశ్వాస స్థాయిని ఆ స్వీకర్త అధికారం కింద ఉన్న స్పృహగల జీవి సవాలు చేయడం, ఇతర స్వీకర్త కాదు ([13వ అధ్యాయం §3.4 స్వీకర్తల మధ్య, విశ్వాస స్థాయిల్లో ద్వారపాలక తనిఖీలు](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));

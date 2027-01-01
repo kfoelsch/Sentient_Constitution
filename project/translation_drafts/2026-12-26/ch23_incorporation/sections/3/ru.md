@@ -13,7 +13,7 @@
 - Вышестоящие ссылки:
   - [§1](#1-purpose-role-and-scope) (*роль механизма и применение в пределах принятия*);
   - [Глава двадцать первая](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) (*записанная цепочка принятия*);
-  - [**Корпус**](definitions/corpus_and_authority.md#defi13-corpus) (*перечень текста реализации и идентичность действующего корпуса*)
+  - [**Корпус**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*перечень текста реализации и идентичность действующего корпуса*)
   - [Глава третья](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 - Нижестоящие ссылки: [§4 Гарантии](#4-safeguards) (*правила против изменений и обхода*); [§5 Порядок принятия и пределы полномочий](#5-adoption-framing-and-scope-of-authority) (*когда принятие действует и как описывается*); назначенные файлы **текста реализации** в закреплённых изданиях; ссылки [evidence/](evidence) из §3.4.
 - Читайте с [Подкорпуса 3-A–3-C](subcore_03.010_definition_structure.md) (*ожидания прослеживаемости и проверки, поддерживающие хранение*); [doc_architecture.md](doc_architecture.md) (*карта и сведения об издании необязательны без принятия*).

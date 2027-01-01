@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সূত্র</span></strong></summary>
 
-- মূল সূত্র: [ক্ষেত্রবিশেষের গুরুত্ব](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [পঞ্চম অধ্যায় §3 কখন ব্যবস্থা ও প্রাতিষ্ঠানিক সনদ দরকার](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3)।
+- মূল সূত্র: [ক্ষেত্রবিশেষের গুরুত্ব](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [পঞ্চম অধ্যায় §3 কখন ব্যবস্থা ও প্রাতিষ্ঠানিক সনদ দরকার](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3)।
 - সঙ্গে পড়ুন: [CS-8.305 §7.4 ব্যবস্থা শ্রেণিবিন্যাস নথি চ্যালেঞ্জ](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record); [উপমূল 9-F §5 প্রত্যয়ন চ্যালেঞ্জ](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification)।
 
 </details>

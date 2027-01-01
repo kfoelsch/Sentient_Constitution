@@ -13,12 +13,12 @@
 **Erişim:** varsayılan olarak kısıtlı ([Alt Çekirdek 4-A §4 Erişim Düzeyleri](subcore_04.010_data_types.md#4-access-posture-bands); [Alt Çekirdek 4-A §7 Veri Sınıflandırmaları](subcore_04.010_data_types.md#7-data-classifications)).
 
 **Mahremiyet dayanakları:**
-- [Mahremiyet (bilgisel)](definitions/privacy_and_information.md#defc22-privacy-informational) — kişisel ve görüntü bilgileri
-- [Kimlik Verilerinin Korunması](definitions/privacy_and_information.md#defc21-identity-data-protection) — kimliğe bağlı çıkarımlar
-- [Görüntü ve Belgesel Betimleme Arayüzü](definitions/labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) ve [IX-A Maddesi](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Görüntü ve İtibarın Kendine Aitliği*) — görüntü ve ses
+- [Mahremiyet (bilgisel)](definitions/subcore_03.continuity_privacy_and_information.md#defc22-privacy-informational) — kişisel ve görüntü bilgileri
+- [Kimlik Verilerinin Korunması](definitions/subcore_03.continuity_privacy_and_information.md#defc21-identity-data-protection) — kimliğe bağlı çıkarımlar
+- [Görüntü ve Belgesel Betimleme Arayüzü](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc15-likeness-and-documentary-depiction-interface) ve [IX-A Maddesi](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Görüntü ve İtibarın Kendine Aitliği*) — görüntü ve ses
 - [VII-A Maddesi](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Bedenin Kendine Aitliği*) — sağlık, biyometrik ve alt tabakaya bağlı kayıtlar
 - [IX-B Maddesi](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Deneyimsel ve Türetilmiş Veri Hakları*) — varlığın etkileşimlerinden türeyen kendi verileri
-- [Gözetim Sınırı](definitions/privacy_and_information.md#defc24-surveillance-boundary) — duyarlı varlıkların faaliyetlerinin kaydı, izlenmesi ve takibi
+- [Gözetim Sınırı](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) — duyarlı varlıkların faaliyetlerinin kaydı, izlenmesi ve takibi
 
 **Tanım:** kimliği belirlenmiş veya makul biçimde belirlenebilir, ölmüş olanlar dahil, duyarlı varlık hakkındaki bilgiler ve tek başına ya da makul biçimde mevcut diğer bilgilerle ona bağlanabilen bilgiler. Kişisel, ilişkisel, davranışsal, sağlık, mali, kimlik, atıf ve katılım bilgileri ile varlık hakkındaki çıkarımları kapsar. Takma ad, adın kaldırılması, önceki yayımlama veya tutanın değişmesi, yeniden kimlik belirleme makul biçimde mümkünken I türü işlemesini sona erdirmez. Kimlik ve doğrulama malzemesi, örneğin belgeler, anahtarlar, imzalar ve tanımlayıcılar, kimlik belirleme veya doğrulama işlevi gördüğünde **aynı zamanda K türüdür** ([§6 K Türü](#6-type-k-key--identity-and-verification-data)). Örnekler
 

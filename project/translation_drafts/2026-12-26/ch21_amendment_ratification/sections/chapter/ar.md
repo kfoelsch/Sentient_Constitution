@@ -34,8 +34,8 @@
   - [الفصل التاسع عشر](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) سياق الشرعية للتغيير الجماعي.
 - الأقسام الفرعية: [§§ 3–12](#3-amendment-procedure-requirements) إجراءات التعديل ومجموعة صحة الإجراءات والحفظ (الاختبارات ٢–٤) والتصديق.
 - المراجع اللاحقة:
-  - تتصل وثائق الاعتماد وحفظ الطبعة بتعريف الفصل الثالث لـ [*المتن الجامع*](definitions/corpus_and_authority.md#defi13-corpus).
-  - الـ [مجموعة المتن والسلطة](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) يحدد مجموعة السلطة ذات الصلة (Def.I1).
+  - تتصل وثائق الاعتماد وحفظ الطبعة بتعريف الفصل الثالث لـ [*المتن الجامع*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
+  - الـ [مجموعة المتن والسلطة](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) يحدد مجموعة السلطة ذات الصلة (Def.I1).
   - ترتبط معالجة البطلان بطبقات التنفيذ المختصة.
 - يُقرأ مع: [المتون الفرعية 3-A إلى 3-C](subcore_03.010_definition_structure.md) متطلبات النشر والعبء وإمكان التتبع في الاختبار الإجرائي ٢ والقسم ٣.
 </details>

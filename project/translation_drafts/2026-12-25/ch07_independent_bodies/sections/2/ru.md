@@ -15,8 +15,8 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad) — Аспекты, рассматриваемые в этой главе:
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): Должностные лица независимого органа отвечают за использование должности;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): Органы без давления могут проверять обладателей власти;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): Должностные лица независимого органа отвечают за использование должности;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): Органы без давления могут проверять обладателей власти;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims) — Обе цели, которым служит эта глава:
     - [Расцвет](core_00.000_preamble.md#flourishing): Чувствующие существа получают честные выводы и надежные деньги;
     - [Непрерывности](core_00.000_preamble.md#continuity): Независимость сохраняет публичные функции при смене власти;

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">தொடர்பு</span></strong></summary>
 
 - முந்தைய தொடர்புகள்: [துணைப்பிரிவு 10-F நிலை ஒருங்கிணைப்பு](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
-- உடன் படிக்கவும்: [சான்றுப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- உடன் படிக்கவும்: [சான்றுப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 
 </details>
 

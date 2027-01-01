@@ -16,8 +16,8 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பின் நான்குமை](core_00.000_preamble.md#constitutional-tetrad): இவ்வத்தியாயம் தாங்கும் கூறுகள்
-    - [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability): ஒவ்வொரு விளைவும் வெளிப்படையானது, மீள்வழியும் கூறப்பட்டுள்ளது
-    - [காலத்தன்மை](definitions/apex_timeliness_leg.md#timeliness): மீட்டமைப்பு மறைந்த நிரந்தரக் குறியின்றித் தெளிவான வழியில் நடக்கிறது
+    - [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability): ஒவ்வொரு விளைவும் வெளிப்படையானது, மீள்வழியும் கூறப்பட்டுள்ளது
+    - [காலத்தன்மை](definitions/subcore_03.apex_timeliness_leg.md#timeliness): மீட்டமைப்பு மறைந்த நிரந்தரக் குறியின்றித் தெளிவான வழியில் நடக்கிறது
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இவ்வத்தியாயம் சேவையாற்றும் இரு நோக்கங்கள்
     - [செழிப்பு](core_00.000_preamble.md#flourishing): தனக்கு எது திறந்தது, மூடியது என்பதை உயிர் எப்போதும் காண முடியும்
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): நிலை மீட்டமைப்பு உயிர்களைப் பகிர்ந்த வாழ்வில் முழுமையாகப் பங்கேற்கச் செய்கிறது

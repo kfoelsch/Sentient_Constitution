@@ -24,7 +24,7 @@
 **인계 개시 시점:** 기관이 다음에 해당하면 규칙에 따라 자동으로 시작된다.
 
 - **기한 경과:** [제2장 §15.7 기한 경과 시 상향 이관](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)의 기한이 업무 미완료 상태로 지난다.
-- **역량 초과:** 공표된 [역량 기준치](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold)를 넘고 자체 예비나 아래 *예비 사무소 우선 지원*에 따른 파견 인력으로도 제때 역량을 회복할 수 없다.
+- **역량 초과:** 공표된 [역량 기준치](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold)를 넘고 자체 예비나 아래 *예비 사무소 우선 지원*에 따른 파견 인력으로도 제때 역량을 회복할 수 없다.
 - **공정한 행동 불가:** 회피, 충돌 또는 신빙성 있는 포획 의혹으로 기관 내 사안을 다룰 수 있는 사람이 없다.
 - **중단:** 업무 완료 전에 해산, 정지되거나 철회 또는 연방 탈퇴로 채택자를 잃는다.
 

@@ -20,7 +20,7 @@
   - **अध्याय चौदह:**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*मानदंड समूह*)।
 - नीचे: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*उल्लंघन अक्ष के स्थान 7–9 का नामकरण*)।
-- साथ पढ़ें: परिभाषा के आधार के लिए **अध्याय तीन** में [बाजार संकेंद्रण सीमा](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold), जिसका संदर्भ **§15.1** तंत्र में है।
+- साथ पढ़ें: परिभाषा के आधार के लिए **अध्याय तीन** में [बाजार संकेंद्रण सीमा](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold), जिसका संदर्भ **§15.1** तंत्र में है।
 
 </details>
 

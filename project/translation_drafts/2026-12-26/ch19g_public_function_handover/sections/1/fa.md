@@ -48,4 +48,4 @@
 - انحلال نهاد یا اعمال پیامد علیه آن در صلاحیت مرجعی است که موضوع را می‌شنود؛ و
 - اختیارات هیئت اضطراری که [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) تعیین می‌کند.
 
-**چرخه تأمین مالی:** هر مهلت شمرده‌شده با چرخه در این فایل از [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) یک‌ساله [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) استفاده می‌کند.
+**چرخه تأمین مالی:** هر مهلت شمرده‌شده با چرخه در این فایل از [funding cycle](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) یک‌ساله [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_18.000_governance.md#8-continuity-of-public-functions-and-handover) استفاده می‌کند.

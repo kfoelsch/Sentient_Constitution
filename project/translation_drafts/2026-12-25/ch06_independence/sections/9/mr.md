@@ -14,17 +14,17 @@
 
 - पूर्वाधार:
   - [§3](#3-four-seat-constitutional-requirement) – [§8](#8-emergency-and-urgent-action);
-  - [वस्तुनिष्ठरीत्या बंधनकारक कृती-अभिलेख](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - [श्रेय देता येणारी कृती](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [श्रेय-निश्चितीची अखंडता](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [नोंदीची अखंडता](definitions/accountability_and_redress.md#defa-s118-record-integrity).
+  - [वस्तुनिष्ठरीत्या बंधनकारक कृती-अभिलेख](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record);
+  - [श्रेय देता येणारी कृती](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [श्रेय-निश्चितीची अखंडता](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [नोंदीची अखंडता](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 - पुढील उपयोग: [CS-19.305 §10 तपासता येणारी श्रेय-निश्चित कृती](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — सामायिक आसन नियम](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*यंत्राने तपासता येणारे मूलभूत स्वरूप, प्रक्रियेला आधार, दुसरी व्याख्या नव्हे*).
 - सोबत वाचा: [§5 चुकीच्या आसनाकडे पाठवणे](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 
 *सोप्या शब्दांत: प्रत्येक वस्तुनिष्ठरीत्या बंधनकारक कृतीचा कृती-अभिलेख असतो. त्यात काय घडले, प्रत्येक आसनावर कोण होते, काय ठरले आणि आक्षेप कुठे न्यावा हे दिसते.*
 
-प्रत्येक वस्तुनिष्ठरीत्या बंधनकारक कृतीसाठी ओळखता येण्याजोगा [वस्तुनिष्ठरीत्या बंधनकारक कृती-अभिलेख](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) (**कृती-अभिलेख**) असणे आवश्यक आहे. कृती-अभिलेख एका लागू प्रक्रिया-विशिष्ट अधिकृत नोंदीत समाविष्ट असू शकतो किंवा श्रेय-निश्चित करता येणाऱ्या व अखंडता जपणाऱ्या परस्पर-संबंधित अधिकृत नोंदींच्या संचात असू शकतो. विद्यमान अधिकृत नोंद किंवा संलग्न संच सर्व आवश्यक घटक स्पष्टपणे दाखवत असेल, त्यांचे दुवे आणि आवृत्ती-इतिहास जपत असेल आणि अधिकृत नोंद-मार्गाने उपलब्ध असेल, तर स्वतंत्र डुप्लिकेट दस्तऐवज आवश्यक नाही.
+प्रत्येक वस्तुनिष्ठरीत्या बंधनकारक कृतीसाठी ओळखता येण्याजोगा [वस्तुनिष्ठरीत्या बंधनकारक कृती-अभिलेख](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) (**कृती-अभिलेख**) असणे आवश्यक आहे. कृती-अभिलेख एका लागू प्रक्रिया-विशिष्ट अधिकृत नोंदीत समाविष्ट असू शकतो किंवा श्रेय-निश्चित करता येणाऱ्या व अखंडता जपणाऱ्या परस्पर-संबंधित अधिकृत नोंदींच्या संचात असू शकतो. विद्यमान अधिकृत नोंद किंवा संलग्न संच सर्व आवश्यक घटक स्पष्टपणे दाखवत असेल, त्यांचे दुवे आणि आवृत्ती-इतिहास जपत असेल आणि अधिकृत नोंद-मार्गाने उपलब्ध असेल, तर स्वतंत्र डुप्लिकेट दस्तऐवज आवश्यक नाही.
 
 कृती-अभिलेखात किमान पुढील बाबी असाव्यात:
 

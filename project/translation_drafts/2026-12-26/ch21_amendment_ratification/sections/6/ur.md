@@ -12,14 +12,14 @@
 
 - سابقہ حوالے: [§1](#validity-floor) صحت کی کم از کم حد کا قاعدہ; [§5](#5-burden-of-justification-and-public-traceability) جواز کے مندرجات.
 - بعد کے حوالے: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) طریقہ کار کی آزمائش 3 تحویل; [§3.2](#32-proposal-hearing-and-comment-window) تجویز اور تبصرے کی مدت.
-- ساتھ پڑھیں: [اشاعتِ تجویز کی دیانت](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*عمومی آزمائش جو یہ دفعہ لاگو کرتی ہے*); [ذیلی متن 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) نافذ متن میں مذکور بار اور سراغ رسانی کے تقاضے.
+- ساتھ پڑھیں: [اشاعتِ تجویز کی دیانت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*عمومی آزمائش جو یہ دفعہ لاگو کرتی ہے*); [ذیلی متن 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) نافذ متن میں مذکور بار اور سراغ رسانی کے تقاضے.
 </details>
 
 <br>
 
 *سادہ الفاظ میں: طریقہ کار کی آزمائش 2 پوچھتی ہے کہ کیا **متاثرہ** **فریقوں** کے جواب کے لیے کافی تفصیل اور وقت کے ساتھ واقعی تجویز شائع کی گئی؟ خفیہ مسودے اور آخری لمحے کی ایسی تبدیلیاں جن کا کوئی جائزہ نہ لے سکے، کامیاب نہیں ہوتیں۔*
 
-مجوزہ ترمیم باطل ہے جب تک اس کی اشاعت [اشاعتِ تجویز کی دیانت](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity) کو پورا نہ کرے۔ ترمیم کے لیے
+مجوزہ ترمیم باطل ہے جب تک اس کی اشاعت [اشاعتِ تجویز کی دیانت](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity) کو پورا نہ کرے۔ ترمیم کے لیے
 
 - **عناصر:** اشاعت میں عین مجوزہ متن، ترمیم کا دائرہ، متاثرہ دفعات، متوقع اثرات، **دفعہ 5** کے تحت مطلوبہ جواز اور اعتراض کے راستے شامل ہیں۔
 - **جواب کی مدت:** یہ **دفعہ 3.2** میں ترمیم پر تبصرے کی مدت ہے اور الفاظ میں تبدیلی اس ذیلی دفعہ کے مطابق اسے دوبارہ شروع کرتی ہے۔

@@ -13,8 +13,8 @@
 - Referencias anteriores:
   - [§3](#3-authorization-and-legitimacy-of-governing-authority) premisa de autorización,
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) lentes definitorias para
-  - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity),
-  - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) y definiciones agrupadas relacionadas en contextos federados.
+  - [Epistemic Integrity](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
+  - [Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) y definiciones agrupadas relacionadas en contextos federados.
 - Referencias posteriores: la suficiencia de legitimidad se vincula a [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate). La integridad observable alimenta la evaluación de los **Ejes I / II** según [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B), cuando corresponda.
 - Leer con: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) sobre trazabilidad de definiciones a resultados, observabilidad y requisitos de verificación citados arriba.
 </details>

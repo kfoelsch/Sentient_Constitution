@@ -18,16 +18,16 @@
     - [Madde VI-C: Ayrımcılık Yasağı](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - Mahrem çıkarım bedensel bütünlüğe dokunduğunda [Madde VII-A: Kendi Bedeni Üzerinde Mülkiyet](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)
     - Mahrem sinyal iş akışlarına bağlı kanıt ve gözlemlenebilirlik yolları için [Madde XVIII-A: Denetlenebilirlik ve Gözlemlenebilir Kanıt](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence).
-- Küme bileşeni: [Ayrımcılık Yasağı, Korunan Özellikler, Onur, Mahrem Sinyal Kısıtlaması ve Madde VII-E Statüsü bağımlı kümesi](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- Küme bileşeni: [Ayrımcılık Yasağı, Korunan Özellikler, Onur, Mahrem Sinyal Kısıtlaması ve Madde VII-E Statüsü bağımlı kümesi](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - Birlikte okuyun:
-  - [Korunan Özellikler](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-  - [Korunan Özelliklerin Vekil Olarak Kullanılması ve Eşitsiz Etki](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
-  - [Rıza](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent),
-  - [Cinsel Rıza](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual),
-  - [Zorlama ve Manipülasyon](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-  - [Onur ve Eşit Ahlaki Statü](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [Maddi Hakkaniyet](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness) ve
-  - [Korunan İç Durum Sınırı ve Tür N Dolanma Yasağı](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+  - [Korunan Özellikler](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics),
+  - [Korunan Özelliklerin Vekil Olarak Kullanılması ve Eşitsiz Etki](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
+  - [Rıza](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent),
+  - [Cinsel Rıza](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s13-consent-sexual),
+  - [Zorlama ve Manipülasyon](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+  - [Onur ve Eşit Ahlaki Statü](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [Maddi Hakkaniyet](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) ve
+  - [Korunan İç Durum Sınırı ve Tür N Dolanma Yasağı](../../../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 </details>
 
 <br>
@@ -60,7 +60,7 @@ Yalın ifadeyle mahrem medya, cinsel geçmiş ve benzer mahrem çıkarımlar iş
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **Nasıl ölçülür ve değerlendirilir**
-  - **Birincil ölçüm:** [Katılım ölçüm ailesi](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Etkilenen duyarlı varlıklar söz hakkı, erişim, dürüst müzakere, öğrenme ve mahremiyetle adil biçimde katılabilir mi? Şu durumların gerekli dar gerekçe veya ön koşullar olmadan gerçekleşip gerçekleşmediğini sorun:
+  - **Birincil ölçüm:** [Katılım ölçüm ailesi](../../../../z_subcore_definitions/subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Etkilenen duyarlı varlıklar söz hakkı, erişim, dürüst müzakere, öğrenme ve mahremiyetle adil biçimde katılabilir mi? Şu durumların gerekli dar gerekçe veya ön koşullar olmadan gerçekleşip gerçekleşmediğini sorun:
     - mahrem medya, cinsel geçmiş sinyalleri, benzer çıkarımlar veya ticari cinsel hizmetlerin gerçek ya da algılanan statüsüyle erişimi kısıtlama:
       - istihdam;
       - konut;
@@ -71,13 +71,13 @@ Yalın ifadeyle mahrem medya, cinsel geçmiş ve benzer mahrem çıkarımlar iş
       - benzer erişim ya da
     - öncelikle Madde VII-E korumalı davranışa yük getiren “tarafsız” kurallar.
 
-    **Birincil değerlendirme:** mahrem medya veya cinsel geçmiş sinyallerini toplayan, dizinleyen, bunlardan çıkarım yapan ya da puanlayan süreçleri, istihdam, statü, itibar veya benzer seçimler dahil, ayrımcılık ve bilgi kötüye kullanımından zarar açısından yüksek riskli kullanımlar olarak ele alın. [Gereklilik](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) ve [Orantılılık](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) uyarınca dar gerekçe gerekir. Süreçler şunlarla uyumlu kalmalıdır:
+    **Birincil değerlendirme:** mahrem medya veya cinsel geçmiş sinyallerini toplayan, dizinleyen, bunlardan çıkarım yapan ya da puanlayan süreçleri, istihdam, statü, itibar veya benzer seçimler dahil, ayrımcılık ve bilgi kötüye kullanımından zarar açısından yüksek riskli kullanımlar olarak ele alın. [Gereklilik](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) ve [Orantılılık](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) uyarınca dar gerekçe gerekir. Süreçler şunlarla uyumlu kalmalıdır:
     - Madde VII-A (Kendi Bedeni Üzerinde Mülkiyet);
     - Madde XVIII-A (Denetlenebilirlik ve Gözlemlenebilir Kanıt);
     - [Alt Çekirdek 4-A — Veri Türleri](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) ve [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (bilgi türleri ve işlenmesi);
-    - [Onur ve Eşit Ahlaki Statü](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
-    - [İtiraz Edilebilirlik](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability);
-    - [Şeffaflık](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency) ve
+    - [Onur ve Eşit Ahlaki Statü](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
+    - [İtiraz Edilebilirlik](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
+    - [Şeffaflık](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) ve
     - Madde VI-C (Ayrımcılık Yasağı).
 
     Madde VII-E kapsamındaki ticari cinsel hizmet çalışmasının gerçek veya algılanan statüsü şu alanlara erişimi şekillendirirken özellikle dikkat edin:

@@ -55,9 +55,9 @@ flowchart TB
 
 - التمهيد:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): ركائز هذا الملف:
-    - [المشاركة](definitions/apex_participation_leg.md#participation): يستطيع المتأثرون بالمؤسسة إثارة المخاوف في تقييمها؛
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): تحكم المؤسسة بما تقرره وتحوزه فعلاً؛
-    - [الإشراف](definitions/apex_oversight_leg.md#oversight): كلما ارتفعت الفئة ازدادت استقلالية المراجعة؛
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): يستطيع المتأثرون بالمؤسسة إثارة المخاوف في تقييمها؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): تحكم المؤسسة بما تقرره وتحوزه فعلاً؛
+    - [الإشراف](definitions/subcore_03.apex_oversight_leg.md#oversight): كلما ارتفعت الفئة ازدادت استقلالية المراجعة؛
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): لا يمنح الاعتماد إلا للمؤسسات التي تخدم قراراتها الكائنات الواعية المتأثرة بها؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): يكشف التقييم مواطن الضعف قبل تهديد الأنظمة المشتركة؛

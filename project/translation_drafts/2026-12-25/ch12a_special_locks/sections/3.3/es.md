@@ -32,7 +32,7 @@
       - superar la verificación de constitución o una certificación;
   - tomar represalias, por cualquier medio, contra quien informó bajo protección o el sintiente que rechazó instrucción ilícita o anticonstitucional, si el informe o negativa concernía a esa institución o empresa.
 - **Supresión y recompensas:**
-  - suprimir, enterrar o negarse a recibir un informe de [Denuncia protegida](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) hecho por la institución o empresa, incluido el informe interno de superar el límite de [Materialidad específica del ámbito](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); o
+  - suprimir, enterrar o negarse a recibir un informe de [Denuncia protegida](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) hecho por la institución o empresa, incluido el informe interno de superar el límite de [Materialidad específica del ámbito](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); o
   - conservar a sabiendas una recompensa desalineada recibida mediante la institución o empresa tras aviso según [Capítulo Doce §4.4.2 Recompensas desalineadas](core_12.000_violation_consequences.md#442-misaligned-rewards).
 
 **Lo que cierra el bloqueo:**
@@ -47,7 +47,7 @@
 - **Por sí solo no restringe:**
   - **Otras instituciones y participación:**
     - formar o dirigir una institución o empresa fuera de la vía restringida;
-    - incorporarse, trabajar en ella, recibir sus servicios o ser [Parte interesada](definitions/collective_choice_and_association.md#defp-s61-stakeholder) de cualquier institución o empresa, incluida la afectada, en un papel sin autoridad de gobierno, control o propiedad;
+    - incorporarse, trabajar en ella, recibir sus servicios o ser [Parte interesada](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) de cualquier institución o empresa, incluida la afectada, en un papel sin autoridad de gobierno, control o propiedad;
   - **La institución, las tenencias y los mínimos:**
     - la existencia o actividad de la institución o empresa, que otro titular legítimo puede dirigir;
     - tenencias pasivas sin control, voto ni voz en nombramientos, aunque la reparación debida de ellas sigue siendo cobrable; ni

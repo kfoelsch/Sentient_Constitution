@@ -13,10 +13,10 @@
 - Componente do grupo: nenhum. Esta entrada é independente na faixa de Continuidade.
 - Fontes a jusante: [Artigo XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (Adoção em fases e continuidade dos pisos de direitos); [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (Constituição e governança da migração da transição de adoção); [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (Governança da transição de adoção e evolução institucional).
 - Ler com:
-  - [Entrada em operação](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live),
-  - [Portão da transição de adoção](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [Critérios dos portões da transição de adoção](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), e
-  - [Reversibilidade](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [Entrada em operação](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live),
+  - [Portão da transição de adoção](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate),
+  - [Critérios dos portões da transição de adoção](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), e
+  - [Reversibilidade](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -38,20 +38,20 @@ Em termos simples, a **transição de adoção** é o período em que uma comuni
       - **Autoridade e ação corretiva:**
         - a autoridade provisória, seus limites e sua nova autorização;
         - as saídas em caso de falha e o reajuste; e
-        - a [Remediação de ativos](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation) limitada à transição de adoção.
+        - a [Remediação de ativos](../../../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) limitada à transição de adoção.
     - **Regra:** acompanhar a passagem da operação legada à constitucional desde a data de vigência do documento de adoção conforme o [Artigo XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (Governança, continuidade e reajuste da transição de adoção).
     - **Não é defesa:** uma mudança operacional comum não estabelece uma transição de adoção.
   - **Fora do âmbito:**
     - a passagem de um sistema a uma classe de maior impacto, regida pelo Artigo XXIII-C (Passagem a regimes de maior obrigação), fora desta entrada;
-    - a entrada em operação de sistema novo ou uma expansão material, regida pela [Entrada em operação](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live);
+    - a entrada em operação de sistema novo ou uma expansão material, regida pela [Entrada em operação](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live);
     - mudanças de modo ou estado nas operações de continuidade, migração comum entre fornecedores ou formatos e mudança de autoridade entre operadores; e
     - o deslocamento laboral e a mudança individual de carreira —
     têm suas próprias disposições.
-  - **Depende de:** [Critérios dos portões da transição de adoção](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+  - **Depende de:** [Critérios dos portões da transição de adoção](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
   - As regras operacionais estão no [Artigo XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (Governança, continuidade e reajuste da transição de adoção) e seus subartigos. Esta entrada dá apenas o sentido do capítulo três (Definições fundamentais). A palavra isolada “transição” tem sentido comum no corpus e o termo definido é sempre escrito transição de adoção.
 <a id="adoption-transition-a"></a>
 - **Como medir e avaliar**
-  - **Medida principal:** [Família de medição de continuidade](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — Seres sencientes e sistemas conseguem perdurar ecologicamente, de modo confiável e através de falhas?
+  - **Medida principal:** [Família de medição de continuidade](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — Seres sencientes e sistemas conseguem perdurar ecologicamente, de modo confiável e através de falhas?
 
     **Avaliação principal:** avaliar se:
     1. a transição de adoção segue um plano publicado e dividido em fases, cujos portões se abrem quando os critérios publicados são cumpridos com evidências verificadas, sem depender do tempo decorrido, da conveniência ou da pressão;

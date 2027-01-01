@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
 
 - மூல விதி: [உறுப்புரை XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*படிநிலை ஏற்பும் உரிமைக் குறைந்தபட்சத் தொடர்ச்சியும்*) and [உறுப்புரை XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*தோல்வி மாற்று வழிகள், புதிய அடித்தளம் மற்றும் தடமறிதல்*).
-- இணைந்து படிக்கவும்: [ஏற்பு மாற்றக் கட்ட அளவுகோல்கள்](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) and [ஏற்புச் சாசனம்](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- இணைந்து படிக்கவும்: [ஏற்பு மாற்றக் கட்ட அளவுகோல்கள்](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) and [ஏற்புச் சாசனம்](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 
 </details>
 

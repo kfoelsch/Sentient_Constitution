@@ -10,5 +10,5 @@
 
 اگر سامانه یا ملک پیشین به‌طور اساسی نامنطبق است و انطباق‌پذیر نیست یا مسئول آن همکاری نمی‌کند:
 
-- **اصلاح:** پذیرنده آن را به [اصلاح دارایی](definitions/reopening_and_review.md#defc-i4-asset-remediation) طبق [ماده XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*اموال و سامانه‌های نامنطبق و مشوق‌های واگذاری داوطلبانه*) ارجاع می‌دهد؛ و
+- **اصلاح:** پذیرنده آن را به [اصلاح دارایی](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) طبق [ماده XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*اموال و سامانه‌های نامنطبق و مشوق‌های واگذاری داوطلبانه*) ارجاع می‌دهد؛ و
 - **سوءاستفاده:** سوءاستفاده دائمی ضد قانون اساسی تابع [ماده XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*استفاده ضد قانون اساسی از اموال و منابع*) می‌ماند.

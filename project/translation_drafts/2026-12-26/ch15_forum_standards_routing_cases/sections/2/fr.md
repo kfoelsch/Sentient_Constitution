@@ -16,10 +16,10 @@ Fondements :
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les quatre piliers se retrouvent dans un forum :
-    - [Participation](definitions/apex_participation_leg.md#participation) : l’être sensible concerné doit être entendu ;
-    - [Redevabilité](definitions/apex_accountability_leg.md#accountability) : quelqu’un doit répondre de la décision ;
-    - [Supervision](definitions/apex_oversight_leg.md#oversight) : un organe indépendant vérifie ce qui a été fait ;
-    - [Célérité](definitions/apex_timeliness_leg.md#timeliness) : une réparation trop tardive n’en est pas une ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : l’être sensible concerné doit être entendu ;
+    - [Redevabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : quelqu’un doit répondre de la décision ;
+    - [Supervision](definitions/subcore_03.apex_oversight_leg.md#oversight) : un organe indépendant vérifie ce qui a été fait ;
+    - [Célérité](definitions/subcore_03.apex_timeliness_leg.md#timeliness) : une réparation trop tardive n’en est pas une ;
   - [Deux finalités constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : [Continuité](core_00.000_preamble.md#continuity), car les litiges non résolus usent les systèmes partagés dont dépendent les êtres sensibles ;
 - Principes du chapitre deux :
   - [§3.1 Équité](core_02.000_values_principles.md#31-fairness) : avant tout, le forum doit être équitable, sinon rien ne tient ;

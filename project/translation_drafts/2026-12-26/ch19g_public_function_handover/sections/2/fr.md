@@ -25,9 +25,9 @@ Cette Constitution fixe des délais et précise qu’une échéance manquée ne 
 
 - Préambule :
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) :
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness) : une fonction continue lorsque son organisme ne le peut plus,
-    - [Accountability](definitions/apex_accountability_leg.md#accountability) : l’institution titulaire paie et répond du transfert,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight) : aucune partie ne choisit le destinataire et celui-ci ne reçoit pas de directives,
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness) : une fonction continue lorsque son organisme ne le peut plus,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability) : l’institution titulaire paie et répond du transfert,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight) : aucune partie ne choisit le destinataire et celui-ci ne reçoit pas de directives,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) : [Continuity](core_00.000_preamble.md#continuity), car les fonctions survivent à la défaillance de leurs organismes,
 - Principes du chapitre deux :
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate),

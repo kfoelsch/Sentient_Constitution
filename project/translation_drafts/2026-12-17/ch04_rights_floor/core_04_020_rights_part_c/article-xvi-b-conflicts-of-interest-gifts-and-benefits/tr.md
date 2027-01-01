@@ -23,11 +23,11 @@ Görünür çatışma: adil ve bilgili gözlemci tarafsızlıktan makul şüphe 
 
 Nüfuz satın alan yararlar: üyeler, görevliler ve personel nüfuz için verildiği makul görülen hediyeleri, ağırlama, seyahat, ticari olmayan kredi veya yararları kabul edemez.
 
-- Bekleyen veya öngörülebilir işi olan ilgili taraftan herkese eşit sunulan ikram veya malzeme dışında değerli şey alınmaz. [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- Bekleyen veya öngörülebilir işi olan ilgili taraftan herkese eşit sunulan ikram veya malzeme dışında değerli şey alınmaz. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - Başkalarından tek kaynağın on iki aylık toplamı yayımlanmış eşiği aşamaz. Yayımlanana dek yerel günlük ücret medyanı geçerlidir.
 - Yasak yarar reddedilir, iade edilir veya kamuya teslim edilir ve kaydedilir. Nominal değeri aşan her kabul edilmiş yarar kamu hediye siciline girer. [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity)
 
-- İşi açık olan tarafla sonraki rol, iş, sözleşme veya yarar görüşmek çatışmadır. Açıklanır ve bağımsız izin gelene dek çekilinir. [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- İşi açık olan tarafla sonraki rol, iş, sözleşme veya yarar görüşmek çatışmadır. Açıklanır ve bağımsız izin gelene dek çekilinir. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - Organlar maddi paya göre hizmet sonrası kuralları yayımlar. Ele alınan işle ilgili rol veya yarar bekleme süresi bitene veya yayımlanmış bağımsız izne dek yasaktır.
 - Varsayılan son katılımdan beş yıldır. Uzatılabilir, yalnız düşük payda yayımlanmış gerekçeyle kısalır. Kamu Birincil Rolünden ayrılan, bir işini ele almasa da C veya üstü özel kurumda ücretli ya da ücretsiz Birincil Rolü beş yıl alamaz. Uzun süre geçerli ve ikinci kısaltılamaz. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 

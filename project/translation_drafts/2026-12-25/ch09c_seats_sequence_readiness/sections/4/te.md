@@ -41,7 +41,7 @@
     - **రాజ్యాంగ ఫోరంలు:** అర్థం, చెల్లుబాటు, నిర్మాణాత్మక పరిష్కార ప్రశ్నలను చూస్తాయి.
 - **వ్యవస్థ ప్రశ్నలు పంపించబడతాయి**
   - **ఎక్కడికి:** ఒక వ్యవస్థకు చెందిన అంశ ప్రశ్న ఆ వ్యవస్థ సొంత ధ్రువీకరణ ప్రక్రియకు వెళుతుంది, సంస్థ ప్రక్రియకు కాదు.
-  - **నాయకత్వ ఫోరం చేయగలది:** [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) ప్రకారం ప్రశ్నను పంపవచ్చు, నిర్ణయానికి నివేదించవచ్చు లేదా [freeze](definitions/accountability_and_redress.md#defa-s112-freeze) చేయవచ్చు.
+  - **నాయకత్వ ఫోరం చేయగలది:** [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) ప్రకారం ప్రశ్నను పంపవచ్చు, నిర్ణయానికి నివేదించవచ్చు లేదా [freeze](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) చేయవచ్చు.
     - **పంపడం:** ప్రశ్నకు సంబంధించిన ఫోరం వర్గానికి అప్పగించాలి.
     - **నిర్ణయానికి పంపడం:** మరో ఫోరంకు నిర్ణయ ప్రశ్నగా పంపి సమాధానం కోసం వేచి ఉండాలి. విషయం నాయకత్వ ఫోరం వద్దే ఉంటుంది.
     - **నిలిపివేయడం:** తాత్కాలికంగా ఆపాలి.

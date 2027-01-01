@@ -38,7 +38,7 @@
   - - بعد کے حوالے:
     - - [ذیلی باب 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*سوال ۳ کے اثرات اور انضمام*)؛
     - - [چودھواں باب](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*صرف تعیین، سوال ۲ کی پیمائش دوبارہ نہیں کھولتی*)۔
-  - - ساتھ پڑھیں: [*حیثیتی حالت، شراکت اور خلاف ورزی*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*معیاری تعریف کا حوالہ*)۔
+  - - ساتھ پڑھیں: [*حیثیتی حالت، شراکت اور خلاف ورزی*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*معیاری تعریف کا حوالہ*)۔
   - - حل شدہ مثالیں (کوئی قاعدہ نہیں بڑھاتیں) [CJS-14.105 اطلاقی مثالیں](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) میں، دیکھیے [§10 پیمائش کی مثالیں](#10-measurement-illustrations)
     - - [CJS-14.105 §8 دریائی کنارے کی تعاونی بحالی (شراکت کی پیمائش)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) تصدیق شدہ شراکت ناپتا ہے؛ اور
     - - [CJS-14.105 §9 پوشیدہ ٹیسٹ نتائج کے ساتھ آبی علاقے کے نگہبان کی غفلت (خلاف ورزی کی پیمائش)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) تصدیق شدہ خلاف ورزی ناپتا ہے۔

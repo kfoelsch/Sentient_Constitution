@@ -23,7 +23,7 @@
 - Trong §4: [Các cách chuyển một vấn đề giữa các diễn đàn](#ways-a-matter-moves-between-forums) (*năm cách chuyển giữa các diễn đàn*); [Bảo vệ Tạm thời](#interim-protection) (*nguyên trạng chờ xét nội dung và điều phối xung đột lệnh tạm thời giữa nhiều diễn đàn*); [Giữ tạm thời lối của một thực thể có cảm giác được nêu tên](#interim-hold-on-a-named-sentients-pathway) (*sự kiện cụ thể đã xác minh, phạm vi hẹp, có thời hạn, không ảnh hưởng vị thế*).
 - Đọc cùng:
   - [Điều V-E: Sàn phân xử trạng thái hữu tri](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [Chương Ba — Phán xét Tình trạng Có cảm giác](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [Chương Ba — Phán xét Tình trạng Có cảm giác](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [Điều XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*câu hỏi cần phán quyết — phán quyết nhất quán và học thuyết chung*); và
   - Từ [Điều XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Mục tiêu và Phạm vi Công lý*) đến [Điều XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*biện pháp bảo đảm rà soát được dẫn cùng chỉ định Chương Mười Bốn (xác định hành vi sai trái phản hiến pháp)*).
 </details>

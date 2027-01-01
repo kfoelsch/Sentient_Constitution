@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">সূত্র</span></strong></summary>
 
 - মূল সূত্র: [উপমূল 8-B ব্যবস্থা সামঞ্জস্য প্রত্যয়ন মূল্যায়ন](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- সঙ্গে পড়ুন: [ব্যবস্থা শ্রেণিবিন্যাস নথি](definitions/system_certification.md#defc-s83-system-classification-record).
+- সঙ্গে পড়ুন: [ব্যবস্থা শ্রেণিবিন্যাস নথি](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@
 এভাবে নির্ভরতার ধরন নির্ধারণ ও নথিভুক্ত করুন:
 
 - **পাওয়া সবচেয়ে শক্তিশালী নির্ভরতা নিন:** স্বাভাবিক, অবনত ও প্রতিপক্ষপূর্ণ পরিস্থিতি দেখুন। নির্ভরতার শৃঙ্খল, একসঙ্গে কাজ করা ব্যবস্থা বা বহু ব্যবস্থায় জমা হওয়া নির্ভরতাও ধরুন।
-- **ব্যবস্থার শ্রেণির পাশে লিখুন:** এই [ব্যবস্থা শ্রেণিবিন্যাস নথি](definitions/system_certification.md#defc-s83-system-classification-record) দুটিই জানাতে হবে। অক্ষর প্রায়ই মেলে, তবে একটি ফল কখনো অন্যটির বিকল্প নয়। যেমন, খুব বড় উৎপাদক শুধু ঝুঁকির কারণে শ্রেণি A হতে পারে, অথচ ক্রেতারা কেবল Dep-L পর্যায়ে তার ওপর নির্ভর করে।
+- **ব্যবস্থার শ্রেণির পাশে লিখুন:** এই [ব্যবস্থা শ্রেণিবিন্যাস নথি](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) দুটিই জানাতে হবে। অক্ষর প্রায়ই মেলে, তবে একটি ফল কখনো অন্যটির বিকল্প নয়। যেমন, খুব বড় উৎপাদক শুধু ঝুঁকির কারণে শ্রেণি A হতে পারে, অথচ ক্রেতারা কেবল Dep-L পর্যায়ে তার ওপর নির্ভর করে।
 - **যেখানে ব্যবহৃত হয়:** নির্ভরতার ধরন কে অত্যাবশ্যক ব্যবস্থার অভিভাবক তা নির্ধারণে সহায়তা করে ([উপমূল 9-A §6 অভিভাবক হিসেবে শ্রেণিবিন্যাস](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) এবং কোনো উপাদানের ওপর হালকা কর্তব্য প্রযোজ্য হতে পারে কি না ([CS-8.305 §7 শ্রেণিবিন্যাস শাসন, প্রকাশ ও চ্যালেঞ্জ](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).

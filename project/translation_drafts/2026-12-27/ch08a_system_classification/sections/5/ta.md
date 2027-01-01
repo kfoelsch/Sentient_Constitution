@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*தொடர்ச்சி: படிப்படியான செயல்திறன் குறைவு மற்றும் செயலிழப்பு வகைகளின் ஒருமைப்பாடு குறித்த சொற்கள்*),
       - **CJS-3.130 §21** (*தொடர்ச்சி: எதிர்ப்பைத் தாங்கும் திறன் மற்றும் தவறான பயன்பாட்டை எதிர்க்கும் திறன் குறித்த சொற்கள்*).
   - [CS-19.305 §11 ஒருங்கிணைந்த அபாய ஆளுகை (வகுப்பு A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*கணிசமான வகைப்பாட்டுப் பதிவின் நேர்மை*).
-  - [இருப்புக்கான அபாயம்](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [தொடர் செயலிழப்பு](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 உள்ளூர் “அமைப்புசார்”](#cs-local-systemic-classification-language).
+  - [இருப்புக்கான அபாயம்](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [தொடர் செயலிழப்பு](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 உள்ளூர் “அமைப்புசார்”](#cs-local-systemic-classification-language).
 
 </details>
 

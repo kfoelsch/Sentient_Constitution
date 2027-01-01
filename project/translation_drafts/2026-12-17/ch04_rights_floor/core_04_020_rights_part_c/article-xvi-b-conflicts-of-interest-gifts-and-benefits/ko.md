@@ -23,11 +23,11 @@
 
 영향력 구매 혜택: 위원과 직원은 영향 목적으로 볼 합리적 이유가 있는 선물, 접대, 여행, 비상업 대출 등 혜택을 받아서는 안 된다.
 
-- 계류 중이거나 예상되는 사건의 이해관계자로부터는 모두에게 같은 조건으로 제공되는 다과나 자료 외에 가치 있는 것을 받지 않는다. [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- 계류 중이거나 예상되는 사건의 이해관계자로부터는 모두에게 같은 조건으로 제공되는 다과나 자료 외에 가치 있는 것을 받지 않는다. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - 다른 이에게서 한 출처의 12개월 합계가 공개 기준을 넘으면 안 된다. 공개 전에는 지역 일급 중간값이 기본이다.
 - 금지 혜택은 거절, 반환 또는 공공에 넘기고 기록한다. 명목가 이상 수락 혜택은 공적 선물 등록부에 넣는다. [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity)
 
-- 사건이 열린 동안 당사자와 향후 직책, 고용, 계약, 혜택을 논의하면 충돌이다. 공개하고 독립 자리의 승인까지 회피한다. [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- 사건이 열린 동안 당사자와 향후 직책, 고용, 계약, 혜택을 논의하면 충돌이다. 공개하고 독립 자리의 승인까지 회피한다. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - 기구는 실질 이해에 비례한 퇴임 후 규칙을 공개한다. 맡은 사건에 관련된 역할이나 혜택은 냉각 기간 종료 또는 독립적 공개 승인 전 받지 못한다.
 - 기본은 마지막 관여부터 5년이다. 연장 가능하며 낮은 실질 이해에서만 사유 공개 후 단축한다. 공적 주요 역할을 떠나면 사건을 맡지 않았어도 C급 이상 사적 기관의 유급·무급 주요 역할에 5년간 갈 수 없다. 둘 중 긴 기간이 적용되고 후자는 단축하지 못한다. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 

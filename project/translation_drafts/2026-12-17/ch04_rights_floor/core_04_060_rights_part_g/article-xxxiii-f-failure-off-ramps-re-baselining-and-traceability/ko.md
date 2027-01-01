@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [감사 가능성](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [책임성](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [가역성](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [감사 가능성](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [가역성](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
 
 </details>
 
@@ -38,6 +38,6 @@
 
 중대한 기준선 재설정은 게이트가 실패하거나 채택 전환이 정체될 때 전환 이정표, 위험 가정, 책임자 및 운영 계획을 갱신한다. 유효한 헌법상 권한과 기록된 공개 이유가 필요하다. 권리 바닥의 최소 기준을 보존해야 하며 헌법을 적법하게 변경하는 규칙을 대체해서는 안 된다. 날짜, 책임자, 자원은 변경할 수 있지만 목표 기준을 낮추거나 시작 측정값을 더 유리한 값으로 바꾸거나 기록된 격차를 지울 수 없다. 시작 측정값은 기록된 측정 오류가 있을 때만 정정할 수 있으며 원본을 보존하고 정정을 공개해야 한다.
 
-하위 코어 8-B에 따른 시스템 정렬 인증이나 장 10부터 장 17의 적격성 심사 절차가 구조적으로 신뢰할 수 없다면, 채택 전환 수정 기준선을 재설정하거나 그에 따라 계속하는 것은 비준수다. 지표는 CI-4.275 §4 및 CS-4.350 §5에 있다. 신뢰성이 없다면 겉치레식 재계획보다 검증·측정 체계의 수리를 우선해야 한다. · [시스템 정렬 인증](definitions/system_certification.md#defc-s81-system-alignment-certification) · [8-B 시스템 정렬 인증](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [장 10–17 적격성 절차와 포럼 감독](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)
+하위 코어 8-B에 따른 시스템 정렬 인증이나 장 10부터 장 17의 적격성 심사 절차가 구조적으로 신뢰할 수 없다면, 채택 전환 수정 기준선을 재설정하거나 그에 따라 계속하는 것은 비준수다. 지표는 CI-4.275 §4 및 CS-4.350 §5에 있다. 신뢰성이 없다면 겉치레식 재계획보다 검증·측정 체계의 수리를 우선해야 한다. · [시스템 정렬 인증](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [8-B 시스템 정렬 인증](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [장 10–17 적격성 절차와 포럼 감독](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)
 
 채택 전환의 중대한 결정, 지연, 번복 및 기준선 재설정 결정은 이유와 위험 영향을 포함해 감사 가능하게 유지되어야 한다. 문서에는 좁고 정당한 기밀 제한만 적용되며, 지연·번복·지속이 헌법상 정당한지 평가하기에 충분한 공개 설명을 보존해야 한다. 공개 형식과 증거 보관 구현은 CI-6.215 및 CI-4.275에 따른다. · [CI-6.215](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence)

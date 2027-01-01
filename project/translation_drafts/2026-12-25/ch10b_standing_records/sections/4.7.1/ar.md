@@ -9,5 +9,5 @@
 
 ##### 4.7.1 سجل قضية المنتدى
 
-ملف المنتدى نفسه بشأن نزاع مفتوح هو [**forum case record**](definitions/forums_and_routing.md#defa25-forum-case-record)، المعرف في [الفصل الخامس عشر §5 قضايا المنتدى: الاستقبال والمقاعد والسجلات والطعون](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). وهو **ليس** سجل مكانة.
+ملف المنتدى نفسه بشأن نزاع مفتوح هو [**forum case record**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)، المعرف في [الفصل الخامس عشر §5 قضايا المنتدى: الاستقبال والمقاعد والسجلات والطعون](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests). وهو **ليس** سجل مكانة.
 

@@ -38,7 +38,7 @@
   - - पुढील संदर्भ:
     - - [उपप्रकरण 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*प्रश्न ३ चे परिणाम व एकत्रीकरण*);
     - - [चौदावे प्रकरण](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*केवळ निर्धारण, प्रश्न २ मापन पुन्हा उघडत नाही*).
-  - - सोबत वाचा: [*स्थान स्थिती, योगदान व उल्लंघन*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*प्रमाणित व्याख्येचा संदर्भ*).
+  - - सोबत वाचा: [*स्थान स्थिती, योगदान व उल्लंघन*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*प्रमाणित व्याख्येचा संदर्भ*).
   - - सोडवलेली उदाहरणे (नवा नियम नाही) [CJS-14.105 अनुप्रयोग उदाहरणे](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) मध्ये, [§10 मापन उदाहरणे](#10-measurement-illustrations) पहा
     - - [CJS-14.105 §8 नदीकाठ सहकारी पुनर्स्थापना (योगदान मापन)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) सत्यापित योगदान मोजते; आणि
     - - [CJS-14.105 §9 लपवलेल्या चाचणी निकालांसह जलक्षेत्र पालकाचा निष्काळजीपणा (उल्लंघन मापन)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) सत्यापित उल्लंघन मोजते.

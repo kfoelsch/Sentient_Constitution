@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Electoral Office**. It was added on 2026-11-23.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Electoral Office**. It was added on 2026-11-23.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Electoral Office*); [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
 > **Downstream:** [Subcore 19-B §3 Disclosure Register and Protected-Identity Route](../subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route); [Subcore 19-D §7 Lot Drawn from an Elected Pool](../subcore_19.040_sortition_integrity.md#7-lot-drawn-from-an-elected-pool); adopted implementation text that sets an adopter's roll format, ballot and count procedures, and audit method.
@@ -100,9 +100,9 @@ Those rules must apply equally to every kind of sentient and stay open to public
 
 - Preamble:
   - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Participation](../z_subcore_definitions/apex_participation_leg.md#participation): every entitled sentient is on the roll and can vote;
-    - [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight): the roll, the count, and the draws are run outside those who compete;
-    - [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability): every result and every correction is published and can be checked;
+    - [Participation](../z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): every entitled sentient is on the roll and can vote;
+    - [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): the roll, the count, and the draws are run outside those who compete;
+    - [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): every result and every correction is published and can be checked;
 - Chapter Nineteen (*Governance and Legitimacy*):
   - [§6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility), whose entitlement, residence, and one-subject rules the roll applies;
   - [§6.2 Records, Gates, and Method Neutrality](../core_19.000_governance.md#62-records-gates-and-method-neutrality), which requires rules in advance and verifiable outcomes;
@@ -358,7 +358,7 @@ The office's duties under the register are:
   - **Late gifts:** a gift that arrives in the no-gift period is returned to the donor within the **gift return period**, which is twenty-four hours, and the register shows the gift and its return.
 - **Protected-identity panel:** the "independent seat" of Subcore 19-B §3 *Disclosure Register and Protected-Identity Route* is a panel of the office drawn separately from its other seats. Its members see the donor's identity and the risk, never a campaign's plans, and do not sit on decisions about that campaign's other filings.
 - **Apparent violations:** the office publishes each apparent violation of a cap or limit and refers it to the forum that hears it. It does not itself impose a sanction.
-- **Filed with the Public Disclosure Office:** the office files each entry that concerns an [interested party](../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party) with the Public Disclosure Office, under [Public Disclosure Office §4 What It Collects](subcore_07.records_disclosure.md#4-what-it-collects), keeping the protected-identity route.
+- **Filed with the Public Disclosure Office:** the office files each entry that concerns an [interested party](../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party) with the Public Disclosure Office, under [Public Disclosure Office §4 What It Collects](subcore_07.records_disclosure.md#4-what-it-collects), keeping the protected-identity route.
 
 <a id="8-public-draws"></a>
 
@@ -451,7 +451,7 @@ The office watches at least these processes:
 
 A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](../subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](../subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why sentients in some places or groups vote less, and which ballot designs lead to the fewest mistakes.
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+**Capacity:** the office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="112-security-incidents-that-could-compromise-the-vote"></a>
 #### 11.2 Security Incidents That Could Compromise the Vote

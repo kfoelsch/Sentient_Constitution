@@ -23,8 +23,8 @@
 
 - تمہید:
   - [آئینی چوکڑی](core_00.000_preamble.md#constitutional-tetrad) — اس باب کے اجزا:
-    - [جوابدہی](definitions/apex_accountability_leg.md#accountability): عمل کے ہر مرحلے کا ایک جواب دہ نشست دار ہے;
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): ایک فریق اسی عمل کو شروع، منظور، درج اور اس کا فیصلہ نہیں کر سکتا.
+    - [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability): عمل کے ہر مرحلے کا ایک جواب دہ نشست دار ہے;
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): ایک فریق اسی عمل کو شروع، منظور، درج اور اس کا فیصلہ نہیں کر سکتا.
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims) — اس باب کے دو مقاصد:
     - [شگفتگی](core_00.000_preamble.md#flourishing): غلطیاں اور جھوٹ حساس مخلوق کو نقصان سے پہلے پکڑے جاتے ہیں;
     - [تسلسل](core_00.000_preamble.md#continuity): الگ فرائض قبضے اور سست زوال کو مشکل بناتے ہیں.

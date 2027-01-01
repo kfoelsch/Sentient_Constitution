@@ -15,9 +15,9 @@
 - سابقہ بنیادیں: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [باب 16 §5.1 — ہنگامی اقدامات اور تسلسل کا بوجھ](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [طے شدہ عبوری طرز عمل](core_02.020_interaction_interpretation.md#default-interim-posture).
 - مابعد: نامزد نفاذی متن میں واقعے، روک تھام، اجرا، تسلسل اور بعد از واقعہ جائزے کے طریقے۔
 - ساتھ پڑھیں:
-  - [بروقت ہونا](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [ثبوت کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [عارضی تسلسل کا اختیار](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [بروقت ہونا](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [ثبوت کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [عارضی تسلسل کا اختیار](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — حکمرانی کے اداروں کے متاثر ہونے پر حکمرانی کا تسلسل](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*وسیع پیمانے پر سمجھوتہ اور آخری چارہ کا نگہبان*);
   - [S6-A §6 — نشستوں کی فہرست — عمل کے کرداروں کی اقسام اور عملی حدود](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

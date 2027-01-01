@@ -10,7 +10,7 @@
 Organ, ödeyenin mali aksaklıklarına karşı koruyan ve iş artışlarını karşılayan tek rezerv tutar.
 
 - **Miktar:**
-  - **Asgari:** rezerv en az bir [finansman döngüsü](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) için organın tabanını içerir. Asgariye ilk kez ulaşıldıktan sonra altına düşmesi finansman açığıdır;
+  - **Asgari:** rezerv en az bir [finansman döngüsü](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) için organın tabanını içerir. Asgariye ilk kez ulaşıldıktan sonra altına düşmesi finansman açığıdır;
   - **Hedef:** yayımlanan hedef varsayılan olarak üç döngülük tabandır. Belirleyen metin daha yüksek hedef koyabilir, daha düşük koyamaz; ve
   - **Hedefte:** hedefe ulaşınca planlı katkılar durur. Yalnız çekiş sonrası rezervi onarmak veya taban yükseldiğinde yeni hedefe ulaşmak için yeniden başlar. Rezerv getirileri içinde kalır.
 - **Oluşturma ve yenileme:**

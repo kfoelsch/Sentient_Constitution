@@ -27,20 +27,20 @@
   - [§7 Rantai Eskalasi, Kapasitas, dan Suksesi Darurat](#7-escalation-chain-capacity-and-emergency-succession) (*rantai yang diikuti jangka terlewat sampai putusan*).
 - Kaki Tetrad: **ketepatan waktu** (penegakan lintas-potong); **partisipasi** dan **pengawasan** (penerimaan yang dapat diakses dan tonggak terbit). Tujuan primer: **Berkembang** dan **Kesinambungan**.
 - Baca bersama: keluarga pengukuran ketepatan waktu (*penyelesaian tepat waktu dan disiplin antipenundaan serta jalur penyelesaian*);
-  - [Penentuan materialitas](definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-  - [Penyelesaian tepat waktu](definitions/accountability_and_redress.md#defa-s123-timely-resolution);
-  - [Penguasaan jalur resolusi](definitions/capture_and_resistance.md#capture-of-resolution-pathways);
-  - [Efisiensi konstitusional](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
+  - [Penentuan materialitas](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality);
+  - [Penyelesaian tepat waktu](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution);
+  - [Penguasaan jalur resolusi](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways);
+  - [Efisiensi konstitusional](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
 - Pintu pengelolaan bertanggung jawab (nonoperatif): kartu langkah berikutnya: [Pernyataan pengelola operatif (Pasal XXV-C)](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi (O · M · A · C)</span></strong></summary>
 
-- [Penyelesaian tepat waktu](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [Penentuan materialitas](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [Penguasaan jalur resolusi](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [Efisiensi konstitusional](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-c)
+- [Penyelesaian tepat waktu](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
+- [Penentuan materialitas](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [Penguasaan jalur resolusi](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [Efisiensi konstitusional](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-c)
 
 </details>
 

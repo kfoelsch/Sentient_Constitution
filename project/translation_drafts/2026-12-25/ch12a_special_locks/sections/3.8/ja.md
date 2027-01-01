@@ -16,7 +16,7 @@
 - 違反認定が検証されている。
 - 違反認定が未解決、または害が実質的に修復されていない。
 - 認定が以下のいずれかの種類の承知した、または意図的な行為を示す。さらに、
-- 行為が[重大性](definitions/materiality_and_scrutiny.md#defo-s16-materiality)の定義で重大であった。
+- 行為が[重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality)の定義で重大であった。
 
 **該当する行為の種類:**
 

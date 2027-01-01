@@ -12,7 +12,7 @@
 
 - ก่อนหน้า [§12.2](#122-adoption-document) เอกสารรับรอง
 - ขั้นต่อไป [มาตรา XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*การรับรองเป็นระยะและความต่อเนื่องของฐานสิทธิ*) (เนื้อหาบันทึกการเปลี่ยนผ่านและด่านสุดท้าย) และ [บทที่ 13 §3.4 การตรวจผู้เฝ้าประตูระหว่างผู้รับรองและระดับความไว้วางใจ](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4)
-- อ่านร่วมกับ [บันทึกการเปลี่ยนผ่านการรับรอง](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) และ [กฎบัตรการรับรอง](definitions/adoption_and_transition.md#defc-i1-adoption-charter)
+- อ่านร่วมกับ [บันทึกการเปลี่ยนผ่านการรับรอง](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) และ [กฎบัตรการรับรอง](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)
 </details>
 
 <br>

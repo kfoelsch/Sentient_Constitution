@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [감사가능성](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [잔혹행위](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [구제와 시정](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [감사가능성](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [잔혹행위](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
+- [구제와 시정](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
 
 </details>
 
@@ -53,7 +53,7 @@
   - 시정
 
   중대한 헌법 위반이 입증된 경우 비밀을 구제를 무력화하는 데 사용해서는 안 된다.
-- **잔혹행위 가능성의 의무 보고:** 비밀, 정보 또는 보안 작전과 관련하여 [잔혹행위](definitions/harm_and_proportionality.md#defa13-cruelty), 고문 또는 강압적 학대를 목격하거나 신빙성 있는 의심 사유가 있는 모든 구성원, 공무원, 계약자, 운영자 또는 감독 심사자는 작전 지휘 계통 밖의 독립 감독 기관이나 심사 기구에 잠재적 위반으로 즉시 보고해야 한다. 기밀 지정이나 비밀 명령은 보고 보류를 정당화하지 않으며, 보고하는 지각체는 [보호된 보고(내부고발)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)에 따라 보호된다.
+- **잔혹행위 가능성의 의무 보고:** 비밀, 정보 또는 보안 작전과 관련하여 [잔혹행위](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty), 고문 또는 강압적 학대를 목격하거나 신빙성 있는 의심 사유가 있는 모든 구성원, 공무원, 계약자, 운영자 또는 감독 심사자는 작전 지휘 계통 밖의 독립 감독 기관이나 심사 기구에 잠재적 위반으로 즉시 보고해야 한다. 기밀 지정이나 비밀 명령은 보고 보류를 정당화하지 않으며, 보고하는 지각체는 [보호된 보고(내부고발)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)에 따라 보호된다.
 
 ---
 

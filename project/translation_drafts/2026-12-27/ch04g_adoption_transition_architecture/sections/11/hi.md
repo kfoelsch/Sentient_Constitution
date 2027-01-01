@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - मूल संदर्भ: [अनुच्छेद XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*चरणबद्ध अंगीकरण और अधिकारों के न्यूनतम स्तर की निरंतरता*), [अनुच्छेद XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*संयम के कर्तव्य, सेवा प्रदान करने के कर्तव्य और प्रवर्तन की तैयारी*), और [अनुच्छेद XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*विफलता के वैध निकास मार्ग, आधार का पुनर्निर्धारण और अनुसरणीयता*).
-- इसके साथ पढ़ें: [अंगीकरण संक्रमण अभिलेख](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) और [अंगीकरण संक्रमण के चरण मानदंड](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- इसके साथ पढ़ें: [अंगीकरण संक्रमण अभिलेख](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) और [अंगीकरण संक्रमण के चरण मानदंड](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 

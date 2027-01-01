@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संग्रहातील स्थान (अकार्यकारी): फाइल रचना आणि वाचन नियम</span></strong></summary>
 
-> ही फाइल **संज्ञ प्राण्यांच्या संविधानाचा भाग** आहे. ही [उपमूल](definitions/corpus_and_authority.md#subcore) फाइल [अध्याय सोळा मंच कुटुंबे, उच्चस्तरीय पाठवणी, वेळेवर निराकरण आणि आधार](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) ला जोडलेली आहे. तिचे बळ त्या अध्यायाइतके आहे आणि मुख्य मजकूर व उर्वरित उपमूल एकत्र एक मजकूर म्हणून वाचल्यावरच ती बंधनकारक आहे. हे **उपमूल 16-A** आहे. ते 2026-12-15 रोजी जोडले गेले. तोपर्यंत त्याचे §3 ते §6 हे **CF-15.440** चे अनुक्रमे §8, §11, §12 आणि §15 होते (*तांत्रिक विशेषज्ञ मंच व विशेषज्ञ कक्ष*).
+> ही फाइल **संज्ञ प्राण्यांच्या संविधानाचा भाग** आहे. ही [उपमूल](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) फाइल [अध्याय सोळा मंच कुटुंबे, उच्चस्तरीय पाठवणी, वेळेवर निराकरण आणि आधार](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) ला जोडलेली आहे. तिचे बळ त्या अध्यायाइतके आहे आणि मुख्य मजकूर व उर्वरित उपमूल एकत्र एक मजकूर म्हणून वाचल्यावरच ती बंधनकारक आहे. हे **उपमूल 16-A** आहे. ते 2026-12-15 रोजी जोडले गेले. तोपर्यंत त्याचे §3 ते §6 हे **CF-15.440** चे अनुक्रमे §8, §11, §12 आणि §15 होते (*तांत्रिक विशेषज्ञ मंच व विशेषज्ञ कक्ष*).
 >
 > **पूर्वस्रोत:** [अध्याय सोळा §3.2 तांत्रिक मंच क्षेत्रे](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 > **सोबत वाचा:** [अध्याय पंधरा §4 पूर्वनिर्धारित स्थळ व प्रमुख दावे](core_15.000_forum.md#4-default-venue-and-primary-stakes).

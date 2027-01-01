@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्क](core_00.000_preamble.md#constitutional-tetrad): या फाइलमधील अंगे:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): प्रत्येक स्थान नोंदीत सत्यापनकर्ता व नोंदपालाचे नाव असते आणि कोणी स्वतःची नोंद सांभाळत नाही;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): प्रत्येक नोंद पुनरावलोकनासाठीचे साहित्य आणि आव्हानाचा मार्ग दर्शवते;
-    - [सहभाग](definitions/apex_participation_leg.md#participation): विनामूल्य व अनौपचारिक काम गट, प्रणालीची किंवा संस्थेची सनद, अथवा औपचारिक संस्था नसतानाही ओळखता येते;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रत्येक स्थान नोंदीत सत्यापनकर्ता व नोंदपालाचे नाव असते आणि कोणी स्वतःची नोंद सांभाळत नाही;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): प्रत्येक नोंद पुनरावलोकनासाठीचे साहित्य आणि आव्हानाचा मार्ग दर्शवते;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): विनामूल्य व अनौपचारिक काम गट, प्रणालीची किंवा संस्थेची सनद, अथवा औपचारिक संस्था नसतानाही ओळखता येते;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांची पूर्तता करते:
     - [समृद्धी](core_00.000_preamble.md#flourishing): काळजी, शिक्षण, दुरुस्ती व परस्पर मदत समान मानकांवर ओळखली जाते;
     - [सातत्य](core_00.000_preamble.md#continuity): पर्यावरणीय व पायाभूत मदत आणि हानी घटना प्रकारांत नमूद आहेत;

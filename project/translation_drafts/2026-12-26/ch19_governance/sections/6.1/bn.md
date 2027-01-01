@@ -15,7 +15,7 @@
 - পরবর্তী সূত্র: শাসনে অংশগ্রহণ ও অবস্থা রয়েছে
   - [অনুচ্ছেদ X-B: শাসনে অংশগ্রহণ ও ভোটাধিকার](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
   - [অনুচ্ছেদ XXVIII: মর্যাদা ও অংশগ্রহণের অবস্থা](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status); মৌলিক সাংবিধানিক নির্বাচন ও অংশীজন ব্যবস্থা রয়েছে
-  - [তৃতীয় অধ্যায় — মৌলিক সাংবিধানিক নির্বাচন](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) এবং সংশ্লিষ্ট
+  - [তৃতীয় অধ্যায় — মৌলিক সাংবিধানিক নির্বাচন](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) এবং সংশ্লিষ্ট
   - [তৃতীয় অধ্যায়](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) এন্ট্রি, কার্যকর পাঠের পথ হিসেবে;
   - **চতুর্দশ অধ্যায়** (*সংবিধানবিরোধী অসদাচরণ*), যোগ্য **লঙ্ঘন অক্ষের 7, 8 বা 9 ঘরের** সিদ্ধান্তে **চূড়ান্ত সংবিধানবিরোধী অসদাচরণ ঘোষণা (ACMD)** এবং এই উপধারার **সংবিধানবিরোধী অসদাচরণ — প্রতিকারের পূর্বশর্ত** বিধির সঙ্গে যুক্ত যথাযথ প্রক্রিয়ার সুরক্ষা।
 - সঙ্গে পড়ুন:

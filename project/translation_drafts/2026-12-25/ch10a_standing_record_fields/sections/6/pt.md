@@ -31,7 +31,7 @@ A separação de deveres é proporcional ao interesse material em jogo, não à 
 Em tal Registro de Status:
 
 - **Quem pode pedir:**
-  - um ser consciente agindo sozinho não precisa de grupo, instituição, [Carta de Sistema](definitions/systems_institutions_charters.md#defc-s911-system-charter) ou [Carta Institucional](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) para pedir registro da própria contribuição. Nesse caso:
+  - um ser consciente agindo sozinho não precisa de grupo, instituição, [Carta de Sistema](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) ou [Carta Institucional](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) para pedir registro da própria contribuição. Nesse caso:
     - **Assentos:**
       - **Quem pede:** Ocupa o assento iniciador no próprio pedido, como sujeito e requerente.
       - **Seus próprios materiais:** Seu relato, registros e fotos são entradas, nunca verificação.
@@ -54,12 +54,12 @@ Em tal Registro de Status:
     - **Não participantes:** Beneficiários, vizinhos e outros fornecem declarações como materiais de verificação sob [Subnúcleo 10-B §6.1 Conteúdo mínimo do registro](subcore_10.020_standing_assessment.md#61-minimum-record-contents).
     - **Log do próprio grupo:** O ser consciente que o manteve é registrador e testemunha sob [Subnúcleo 10-B §8.1 Declarações do registrador são entradas](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs).
   - o custodiante do órgão que se baseia no Registro insere e guarda o que uma autoridade verificadora separada verificou:
-    - **Quem não pode ocupar nenhum:** Nem custodiante nem autoridade verificadora podem ser requerentes ou estar na [Linha de Controle Material](definitions/governance_architecture.md#defa-s48-material-control-line) de um requerente.
+    - **Quem não pode ocupar nenhum:** Nem custodiante nem autoridade verificadora podem ser requerentes ou estar na [Linha de Controle Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) de um requerente.
     - **Um órgão, dois assentos:** O mesmo órgão pode abrigar ambos sob Mapa de Funções de Carta publicado com salvaguardas de independência auditáveis e contestáveis.
     - **Nunca o mesmo:** Nenhuma autoridade, custodiante ou ser consciente pode executar ambos os deveres no mesmo Registro.
 - **Grupos e violações:**
   - o status do grupo não condiciona o pedido de um membro:
-    - **Grupos informais:** Grupo sem [Carta de Sistema](definitions/systems_institutions_charters.md#defc-s911-system-charter) ou [Carta Institucional](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), ou que não é Instituição, não bloqueia seus membros.
+    - **Grupos informais:** Grupo sem [Carta de Sistema](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) ou [Carta Institucional](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), ou que não é Instituição, não bloqueia seus membros.
     - **Cada participante:** Pode pedir reconhecimento como requerente individual pelo trabalho no grupo ou fora dele.
     - **O que o Registro cobre:** Trata da contribuição do participante e não do status do grupo.
     - **Exemplo, grupo de colchas:** Um grupo que dá colchas a refugiados recém-chegados é o modelo. Cada pessoa pode pedir um Registro verificado por órgão independente que nele se baseie, como a agência que recebe as colchas. O grupo não precisa de Carta de Sistema ou Institucional.
@@ -70,7 +70,7 @@ Em tal Registro de Status:
         - **O vídeo é entrada:** Quem filmou é testemunha. A filmagem é entrada e nunca verificação por si só, e sua existência não abre nada sozinha ([Subnúcleo 10-B §4.2 O silêncio é a regra padrão](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
         - **O ser no vídeo:** É o sujeito. É notificado quando um Registro abre e não pode ocupar assento algum ([Subnúcleo 10-B §7.4 Sem autocustódia](subcore_10.020_standing_assessment.md#74-no-self-custody)).
       - **Assentos:**
-        - **Assento de verificação:** Órgão independente com autoridade publicada para se basear no Registro, como órgão local de licenças ou segurança, ou fórum sob [Subnúcleo 10-B §4.7 Limite do fórum](subcore_10.020_standing_assessment.md#47-forum-boundary). Quem filmou e o dono do bar são excluídos se forem requerentes ou estiverem na [Linha de Controle Material](definitions/governance_architecture.md#defa-s48-material-control-line) de requerente.
+        - **Assento de verificação:** Órgão independente com autoridade publicada para se basear no Registro, como órgão local de licenças ou segurança, ou fórum sob [Subnúcleo 10-B §4.7 Limite do fórum](subcore_10.020_standing_assessment.md#47-forum-boundary). Quem filmou e o dono do bar são excluídos se forem requerentes ou estiverem na [Linha de Controle Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) de requerente.
         - **Entrada, custódia e contestação:** Custodiante separado insere e guarda o Registro, e contestação vai ao Assento de Contestação ou fórum sob [Subnúcleo 10-B §4.7 Limite do fórum](subcore_10.020_standing_assessment.md#47-forum-boundary), não ao órgão verificador.
 - **Barreira arbitrária:**
   - Exigir verificação por instituição formal inacessível a grupo informal, havendo órgão independente capaz de se basear no Registro, é o padrão de barreira arbitrária de [Capítulo Onze §3.2 Barreiras e liberações de competência](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), não separação de deveres.

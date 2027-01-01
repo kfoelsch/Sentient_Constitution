@@ -15,9 +15,9 @@
 - Hulu: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [Bab 16 §5.1 — Tindakan darurat dan beban kelanjutan](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [postur sementara bawaan](core_02.020_interaction_interpretation.md#default-interim-posture).
 - Hilir: proses insiden, pembatasan, pelepasan, kelanjutan, dan tinjauan pascakejadian dalam teks implementasi yang ditetapkan.
 - Baca bersama:
-  - [Ketepatan waktu](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [Pelestarian bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [Wewenang Kelangsungan Sementara](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [Ketepatan waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [Pelestarian bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [Wewenang Kelangsungan Sementara](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — Kelangsungan tata kelola ketika badan tata kelola terganggu](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*kompromi berskala luas dan wali terakhir*);
   - [S6-A §6 — Katalog Kursi — arketipe peran proses dan batas operasional](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

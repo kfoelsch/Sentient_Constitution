@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف · ارزیابی · انطباق</span></strong></summary>
 
-- [طرف بهره‌بردار](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [طرف بهره‌بردار](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 این بند همه مناصب عمومی و نقش‌های سرپرستی پاسخگو به دیگران را به قانون اساسی پیوند می‌دهد، نه فرد، مالک، حزب، جناح یا دولت.
 
 - چه کسی و چه وقت: هر صاحب منصب عمومی، از جمله کرسی انجمن یا نهاد مستقل، پیش از اقدام به حفظ قانون اساسی و انجام وفادارانه وظایف سوگند یا تأیید می‌کند.
-- دارنده قدرت اجرا، از جمله اختیار تفویضی، مانند اجرای دستور الزام‌آور، تحقیق، قفل، بازداشت، نگهداری یا زور، پیش از نخستین استفاده سوگند می‌خورد. [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- پیش از نقش، نماینده منتخب یا نشانده‌شده برای کارگران، اعضا، کاربران یا جامعه در هر نوع نهاد، دارنده نقش اصلی در نهاد کلاس C یا بالاتر و سرپرست دارای اختیار مؤثر در سامانه کلاس A، B یا C طبق 8-A سوگند سرپرستی می‌خورد. [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- دارنده قدرت اجرا، از جمله اختیار تفویضی، مانند اجرای دستور الزام‌آور، تحقیق، قفل، بازداشت، نگهداری یا زور، پیش از نخستین استفاده سوگند می‌خورد. [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- پیش از نقش، نماینده منتخب یا نشانده‌شده برای کارگران، اعضا، کاربران یا جامعه در هر نوع نهاد، دارنده نقش اصلی در نهاد کلاس C یا بالاتر و سرپرست دارای اختیار مؤثر در سامانه کلاس A، B یا C طبق 8-A سوگند سرپرستی می‌خورد. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - هر که هر دو سوگند را لازم دارد آنها را هم‌زمان می‌خورد.
 - پیش از سوگند منصب، اختیار یا نقش وجود ندارد. اقدام پیشین الزام‌آور نیست و زور و محدودیت به نام آن فوراً لغو می‌شود. اقدام‌کننده و اجازه‌دهنده هر دو ناقض‌اند و اعتماد با حسن نیت از قواعد عادی اختیار حمایت می‌شود.
 
@@ -44,6 +44,6 @@
 - نماینده منافع موکلان را نمایندگی می‌کند نه خود، مالک یا جناح را.
 
 - مجری حقوق هر موجود از جمله سکوت XI-D را رعایت و طبق 2 §12.1.5 کمترین زور و محدودیت مؤثر را اعمال می‌کند. [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- سامانه بی‌احساس سوگند نمی‌خورد. موجود هدایت‌کننده و طرف بهره‌برداری که آن را به کار می‌گیرد هر دو سوگند خورده و پاسخگوی عمل آن‌اند. [طرف بهره‌بردار](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- سامانه بی‌احساس سوگند نمی‌خورد. موجود هدایت‌کننده و طرف بهره‌برداری که آن را به کار می‌گیرد هر دو سوگند خورده و پاسخگوی عمل آن‌اند. [طرف بهره‌بردار](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 سرپرست هوش مصنوعی دارای احساس مانند دیگران سوگند می‌خورد. سامانه بی‌احساس سوگند ندارد و هدایتگر و طرف بهره‌بردار پاسخگو هستند.

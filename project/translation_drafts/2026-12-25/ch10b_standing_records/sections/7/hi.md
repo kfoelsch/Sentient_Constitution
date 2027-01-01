@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*मंच खोल, अद्यतन, सुधार या अलग रख सकते हैं*);
   - **परिभाषाएँ और साक्ष्य:**
     - [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*अभिलेख, सत्यापन और पता लगाने की क्षमता*);
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*साक्ष्य अभिरक्षा शृंखला*).
+    - [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*साक्ष्य अभिरक्षा शृंखला*).
 - - चतुष्टय के अंग: **जवाबदेही** (हर प्रविष्टि का नामित उत्तरदायी); **निगरानी** (कोई पक्ष अपना दावा सत्यापित नहीं करता)। मुख्य लक्ष्य: **समृद्धि** और **निरंतरता**।
 - साथ पढ़ें:
   - **प्रणाली और संस्थागत चार्टर:**
-    - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) and
-    - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*प्रकाशित दायरा दस्तावेज़ जिनका भूमिका मानचित्र चार्टर दायरे के खोलने वाले प्राधिकारी और अभिरक्षक का नाम देता है*);
+    - [*System Charter*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) and
+    - [*Institutional Charter*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*प्रकाशित दायरा दस्तावेज़ जिनका भूमिका मानचित्र चार्टर दायरे के खोलने वाले प्राधिकारी और अभिरक्षक का नाम देता है*);
     - [अध्याय 5 §6 चार्टर भूमिका मानचित्र और प्रस्थिति-अभिलेख अभिरक्षा](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*सिस्टम और संस्थागत चार्टर सामग्री, समीक्षा और गठन नमूना*) — प्रस्थिति अभिलेख अभिरक्षा का क्षेत्र;
   - **सीट और भूमिका मानचित्र:**

@@ -13,7 +13,7 @@
 
 - **公布内容：**
   - **能力指标：**流入工作、手头工作、人员配置和相对于期限的耗时，随工作记录变化自动公布，无须另行决定，并原样用于统计过程控制；
-  - **能力阈值：**其[能力阈值](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold)，即这些指标超过后机构便无法按期限和标准完成工作的水平；以及
+  - **能力阈值：**其[能力阈值](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold)，即这些指标超过后机构便无法按期限和标准完成工作的水平；以及
   - **较低警戒阈值：**设在能力阈值足够低处，避免小幅变化导致激增或移交反复启动和停止。
 - **确定方式：**
   - **公开方法：**两个阈值均以机构自身指标，按公开方法并采用[第2-A分章 — 过程监测与统计过程控制](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control)的方法确定；

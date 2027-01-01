@@ -24,10 +24,10 @@
 
 - প্রস্তাবনা:
     - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): সংবেদনশীল সত্তা কোনো প্রতিষ্ঠানের সাহায্য ছাড়াই মামলা দাখিল করেন এবং প্রতিটি আপত্তি কোথায় যাবে তা জানেন।
-    - [অংশগ্রহণ](definitions/apex_participation_leg.md#participation): কেউ নিজের সিদ্ধান্তের বিরুদ্ধে আপত্তি শোনেন না।
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): প্রভাবাধীনতা ও প্রক্রিয়াগত ব্যর্থতা বিকল্প ফোরামসহ সততা ফোরামে যায়।
-    - [তদারকি](definitions/apex_oversight_leg.md#oversight): প্রতিটি আপত্তি পাওয়া থেকে স্তরভিত্তিক সময়সীমা শুরু হয়।
-  - [সময়োপযোগিতা](definitions/apex_timeliness_leg.md#timeliness): এই ফাইলের দুটি লক্ষ্য
+    - [অংশগ্রহণ](definitions/subcore_03.apex_participation_leg.md#participation): কেউ নিজের সিদ্ধান্তের বিরুদ্ধে আপত্তি শোনেন না।
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): প্রভাবাধীনতা ও প্রক্রিয়াগত ব্যর্থতা বিকল্প ফোরামসহ সততা ফোরামে যায়।
+    - [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight): প্রতিটি আপত্তি পাওয়া থেকে স্তরভিত্তিক সময়সীমা শুরু হয়।
+  - [সময়োপযোগিতা](definitions/subcore_03.apex_timeliness_leg.md#timeliness): এই ফাইলের দুটি লক্ষ্য
     - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): ভুল বা অপব্যবহৃত অবস্থান রেকর্ড সংশোধন করা যায়।
     - [বিকাশ](core_00.000_preamble.md#flourishing): গ্রহণ রূপান্তর পুনরায় না চালিয়েও তার সততা রক্ষা করা হয়।
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): গ্রহণ রূপান্তর পুনরায় না চালিয়েও তার সততা রক্ষা করা হয়।

@@ -16,10 +16,10 @@
 
 - دیباچه:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ستون‌هایی که این فصل دنبال می‌کند:
-    - [Participation](definitions/apex_participation_leg.md#participation): کسانی که حکومت می‌شوند درباره اینکه چه کسی و چگونه حکومت کند حق نظر دارند؛
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): قدرت حکمرانی باید به دست آید، حفظ شود و پاسخگوی آن باشند؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): مشروعیت در معرض بازبینی است و صرف ادعا کافی نیست؛
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): اختیار به‌موقع پایان می‌یابد یا تمدید می‌شود و همیشگی نیست؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): کسانی که حکومت می‌شوند درباره اینکه چه کسی و چگونه حکومت کند حق نظر دارند؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): قدرت حکمرانی باید به دست آید، حفظ شود و پاسخگوی آن باشند؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): مشروعیت در معرض بازبینی است و صرف ادعا کافی نیست؛
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): اختیار به‌موقع پایان می‌یابد یا تمدید می‌شود و همیشگی نیست؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف این فصل:
     - [Flourishing](core_00.000_preamble.md#flourishing): قدرت حکمرانی برای موجودات به کار می‌رود نه بر آنان؛
     - [Continuity](core_00.000_preamble.md#continuity): حکمرانی مشروع سامانه‌های مشترک را در نسل‌ها پایدار نگه می‌دارد؛

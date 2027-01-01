@@ -11,7 +11,7 @@
 
 يتعامل المنتدى مع أربعة أنواع من السجلات، ولا يغير أي منها وحده مكانة أحد:
 
-- [**سجل قضية المنتدى**](definitions/forums_and_routing.md#defa25-forum-case-record) هو ملف المنتدى عن النزاع المعروض عليه. ويتتبع سجل قضية المنتدى:
+- [**سجل قضية المنتدى**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) هو ملف المنتدى عن النزاع المعروض عليه. ويتتبع سجل قضية المنتدى:
   - الدعاوى؛
   - الأدلة؛
   - خيارات التوجيه؛
@@ -19,7 +19,7 @@
   - أسئلة البت؛ و
   - النتائج النهائية في القضية.
 - يبين **سجل اعتماد النظام أو المؤسسة** نتيجة الاعتماد وحدود التعويل عليه. ويحفظ بموجب [المتن الفرعي 8-F §3 سجل اعتماد النظام](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) و[المتن الفرعي 9-F §3 سجل اعتماد المؤسسة](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
-- **سجل المكانة** هو **سجل مكانة المساهمة** أو **سجل مكانة المخالفة** في الفصل العاشر، كما يتطلب [المتن الفرعي 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (انظر [سجل المكانة](definitions/standing.md#defa312-standing-record)).
+- **سجل المكانة** هو **سجل مكانة المساهمة** أو **سجل مكانة المخالفة** في الفصل العاشر، كما يتطلب [المتن الفرعي 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (انظر [سجل المكانة](definitions/subcore_03.accountability_standing.md#defa312-standing-record)).
 - **سجل انتقال التبني** هو سجل الناشر المستمر المنشور لانتقال التبني، بما فيه بواباته ودفتر أرضية الحقوق والسلطة المؤقتة. يحفظه المتبني بموجب [المادة XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*التبني المرحلي واستمرارية أرضية الحقوق*). يراجعه المنتدى عند الطعن فقط بموجب **القسم 5.6** ولا يحتفظ به.
 
 تفصل قاعدتان أنواع السجلات:

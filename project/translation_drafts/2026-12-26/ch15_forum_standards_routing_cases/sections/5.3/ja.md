@@ -11,7 +11,7 @@
 
 審理の場は四種類の記録を扱うが、どれもそれだけで誰の常設地位も変えない。
 
-- [**審理事件記録**](definitions/forums_and_routing.md#defa25-forum-case-record)は審理の場が扱う争いの文書である。その事件記録は次を追跡する。
+- [**審理事件記録**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)は審理の場が扱う争いの文書である。その事件記録は次を追跡する。
   - 請求。
   - 証拠。
   - 振り分けの選択。
@@ -19,7 +19,7 @@
   - 裁定事項。および
   - 当該事件の最終認定。
 - **システムまたは機関の認証記録**は認証結果と依拠の限界を示す。[副中核8-F §3 制度認証記録](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record)と[副中核9-F §3 制度認証記録](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record)に従って保管する。
-- **常設記録**は[副中核10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened)が求める第10章の**貢献常設記録**または**違反常設記録**である（[資格評価記録](definitions/standing.md#defa312-standing-record)参照）。
+- **常設記録**は[副中核10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened)が求める第10章の**貢献常設記録**または**違反常設記録**である（[資格評価記録](definitions/subcore_03.accountability_standing.md#defa312-standing-record)参照）。
 - **採用移行記録**は、採用者が公表し継続して記す移行の記録で、審査段階、権利最低基準台帳、暫定権限を含む。採用者が[第XXXIII-A条](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（*段階的採用と権利最低基準の継続*）に従い保管する。審理の場は**第5.6節**の異議の場合のみ審査し、保管しない。
 
 次の二規則は記録の種類を区別する。

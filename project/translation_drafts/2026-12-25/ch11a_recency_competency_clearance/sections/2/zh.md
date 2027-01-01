@@ -25,9 +25,9 @@
 
  - 序言：
   - [宪法四支柱](core_00.000_preamble.md#constitutional-tetrad)：本文件承载的支柱：
-    - [参与](definitions/apex_participation_leg.md#participation)：非正式和无偿工作与正式资质适用同等门槛；
-    - [问责](definitions/apex_accountability_leg.md#accountability)：每项权重和许可结果显示依据及谁可质疑；
-    - [及时性](definitions/apex_timeliness_leg.md#timeliness)：权重自动计算，无须等待人工批准；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：非正式和无偿工作与正式资质适用同等门槛；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：每项权重和许可结果显示依据及谁可质疑；
+    - [及时性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：权重自动计算，无须等待人工批准；
   - [宪法两项目标](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两项目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：有感知者无须面对不必要障碍即可承担已准备好的角色；
     - [连续性](core_00.000_preamble.md#continuity)：他人依赖的角色由具备准备度的有感知者承担；

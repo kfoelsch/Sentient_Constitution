@@ -11,6 +11,6 @@
 
 | **Descritor de via de dano** | **O que mede na Questão 2** |
 | --- | --- |
-| **Má conduta ecológica** | A perda LEQU é ponderada pela perda de [Capacidade de recuperação ecológica](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity), a capacidade de ecossistema se regenerar após dano. Pode acumular-se com a via violenta. |
+| **Má conduta ecológica** | A perda LEQU é ponderada pela perda de [Capacidade de recuperação ecológica](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity), a capacidade de ecossistema se regenerar após dano. Pode acumular-se com a via violenta. |
 | **Má conduta negligente** | Dever, previsibilidade e possibilidade de prevenção são registrados à parte da posição de impacto. |
 

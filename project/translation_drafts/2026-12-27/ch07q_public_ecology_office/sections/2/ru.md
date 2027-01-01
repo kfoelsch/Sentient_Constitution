@@ -25,7 +25,7 @@
 **Основания:**
 
 - Преамбула:
-  - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): [Подотчетность](definitions/apex_accountability_leg.md#accountability) and [Надзор](definitions/apex_oversight_leg.md#oversight), поскольку состояние природы и результаты восстановления публично измеряются и проверяются;
+  - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability) and [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight), поскольку состояние природы и результаты восстановления публично измеряются и проверяются;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): [Преемственность](core_00.000_preamble.md#continuity) and [Процветание](core_00.000_preamble.md#flourishing), поскольку живые системы восстанавливаются, а чувствующие существа получают достойную работу в спаде;
 - Глава вторая:
   - [§4 Безопасность](core_02.000_values_principles.md#4-safety-harm-constraint);

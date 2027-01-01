@@ -14,17 +14,17 @@
   - действительность правила, акта или изменения по этой Конституции;
   - фактическая работа конституционных процессов, включая проверку, публикацию и надзор;
 - **Минимумы и оспаривание:**
-  - минимальный уровень прав **главы четвертой** или иные [Конституционные ограничения](definitions/corpus_and_authority.md#defi12-constitutional-constraint);
-  - [Возможность оспаривания](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - минимальный уровень прав **главы четвертой** или иные [Конституционные ограничения](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint);
+  - [Возможность оспаривания](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
 - **Возмещение, записи и сила:**
-  - доступ к средствам защиты ([Система возмещения](definitions/accountability_and_redress.md#remedy-system));
-  - [Целостность записей](definitions/accountability_and_redress.md#defa-s118-record-integrity) или [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation); либо
-  - [Применение силы](definitions/force_and_coercion.md#defa45-use-of-force) или [Принуждение и манипуляция](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) против конституционной власти.
+  - доступ к средствам защиты ([Система возмещения](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [Целостность записей](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) или [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); либо
+  - [Применение силы](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) или [Принуждение и манипуляция](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) против конституционной власти.
 
 В таком случае применяется все следующее:
 
 - Дело направляется на проверку антиконституционного проступка.
-- Применяются обязанности по [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- Применяются обязанности по [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 - Применяются гарантии защищенного сообщения.
 - При необходимости для предотвращения дальнейшего вреда вводятся временные меры сдерживания.
 

@@ -18,16 +18,16 @@
     - [अनुच्छेद VI-C: भेदभाव निषेध](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - अंतरंग अनुमान शारीरिक अखंडतेशी संबंधित असेल तेव्हा [अनुच्छेद VII-A: स्वतःच्या शरीरावरील मालकी](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)
     - अंतरंग संकेत प्रक्रियेशी संबंधित पुरावे व निरीक्षणाच्या मार्गांसाठी [अनुच्छेद XVIII-A: लेखापरीक्षणक्षमता आणि निरीक्षणयोग्य पुरावे](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence).
-- समूह घटक: [भेदभाव निषेध, संरक्षित वैशिष्ट्ये, प्रतिष्ठा, अंतरंग संकेत नियंत्रण आणि अनुच्छेद VII-E स्थितीचा अवलंबित समूह](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- समूह घटक: [भेदभाव निषेध, संरक्षित वैशिष्ट्ये, प्रतिष्ठा, अंतरंग संकेत नियंत्रण आणि अनुच्छेद VII-E स्थितीचा अवलंबित समूह](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - सोबत वाचा:
-  - [संरक्षित वैशिष्ट्ये](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-  - [संरक्षित वैशिष्ट्यांचा पर्यायी संकेत म्हणून वापर आणि असमान परिणाम](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
-  - [संमती](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent),
-  - [लैंगिक संमती](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual),
-  - [बळजबरी आणि हाताळणी](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-  - [प्रतिष्ठा आणि समान नैतिक स्थान](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [सारभूत न्याय्यता](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), आणि
-  - [संरक्षित अंतर्गत स्थितीची सीमा आणि प्रकार N ला वळसा घालण्यास मनाई](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+  - [संरक्षित वैशिष्ट्ये](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics),
+  - [संरक्षित वैशिष्ट्यांचा पर्यायी संकेत म्हणून वापर आणि असमान परिणाम](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
+  - [संमती](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent),
+  - [लैंगिक संमती](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s13-consent-sexual),
+  - [बळजबरी आणि हाताळणी](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+  - [प्रतिष्ठा आणि समान नैतिक स्थान](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [सारभूत न्याय्यता](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), आणि
+  - [संरक्षित अंतर्गत स्थितीची सीमा आणि प्रकार N ला वळसा घालण्यास मनाई](../../../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 </details>
 
 <br>
@@ -60,7 +60,7 @@
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **मोजमाप आणि मूल्यांकन कसे करावे**
-  - **मुख्य मोजमाप:** [सहभाग मापन समूह](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — प्रभावित संवेदनशील जीव आवाज, प्रवेश, प्रामाणिक चर्चा, शिक्षण व गोपनीयतेसह न्याय्य सहभाग घेऊ शकतात का? आवश्यक मर्यादित समर्थन किंवा पूर्वअटींशिवाय पुढील गोष्टी घडतात का ते तपासा:
+  - **मुख्य मोजमाप:** [सहभाग मापन समूह](../../../../z_subcore_definitions/subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family) — प्रभावित संवेदनशील जीव आवाज, प्रवेश, प्रामाणिक चर्चा, शिक्षण व गोपनीयतेसह न्याय्य सहभाग घेऊ शकतात का? आवश्यक मर्यादित समर्थन किंवा पूर्वअटींशिवाय पुढील गोष्टी घडतात का ते तपासा:
     - अंतरंग माध्यमे, लैंगिक इतिहासाचे संकेत, तत्सम अनुमाने किंवा व्यावसायिक लैंगिक सेवांची वास्तविक किंवा गृहीत स्थिती वापरून प्रवेश नियंत्रित करणे:
       - रोजगार;
       - निवास;
@@ -71,13 +71,13 @@
       - तत्सम प्रवेश; किंवा
     - मुख्यतः अनुच्छेद VII-E संरक्षित वर्तनावर भार टाकणारे “तटस्थ” नियम.
 
-    **मुख्य मूल्यांकन:** अंतरंग माध्यमे किंवा लैंगिक इतिहासाचे संकेत गोळा करणे, सूचीबद्ध करणे, त्यांवरून अनुमान काढणे किंवा गुण देणे या प्रक्रिया, रोजगार, स्थान, प्रतिष्ठा वा तत्सम नियंत्रणासह, भेदभाव आणि माहितीच्या गैरवापरातून हानीच्या उच्च जोखमीचे वापर समजा. [आवश्यकता](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) व [प्रमाणबद्धता](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) यांनुसार मर्यादित समर्थन आवश्यक आहे. या प्रक्रिया सुसंगत असाव्यात:
+    **मुख्य मूल्यांकन:** अंतरंग माध्यमे किंवा लैंगिक इतिहासाचे संकेत गोळा करणे, सूचीबद्ध करणे, त्यांवरून अनुमान काढणे किंवा गुण देणे या प्रक्रिया, रोजगार, स्थान, प्रतिष्ठा वा तत्सम नियंत्रणासह, भेदभाव आणि माहितीच्या गैरवापरातून हानीच्या उच्च जोखमीचे वापर समजा. [आवश्यकता](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) व [प्रमाणबद्धता](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) यांनुसार मर्यादित समर्थन आवश्यक आहे. या प्रक्रिया सुसंगत असाव्यात:
     - अनुच्छेद VII-A (स्वतःच्या शरीरावरील मालकी);
     - अनुच्छेद XVIII-A (लेखापरीक्षणक्षमता आणि निरीक्षणयोग्य पुरावे);
     - [उपप्रकरण 4-A — डेटा प्रकार](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) आणि [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (माहितीचे प्रकार व हाताळणी);
-    - [प्रतिष्ठा आणि समान नैतिक स्थान](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
-    - [आक्षेप घेण्याची क्षमता](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability);
-    - [पारदर्शकता](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency); आणि
+    - [प्रतिष्ठा आणि समान नैतिक स्थान](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
+    - [आक्षेप घेण्याची क्षमता](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
+    - [पारदर्शकता](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency); आणि
     - अनुच्छेद VI-C (भेदभाव निषेध).
 
     अनुच्छेद VII-E अंतर्गत व्यावसायिक लैंगिक सेवा कामाची वास्तविक किंवा गृहीत स्थिती पुढील प्रवेश ठरवताना विशेष काळजी घ्या:

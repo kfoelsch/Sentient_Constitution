@@ -25,9 +25,9 @@ Aturan pendanaan melindungi seleksi hanya bila sulit dielakkan. Bila tiap pengad
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dimuat berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): setiap sumbangan dapat ditelusuri ke sumber sebenarnya;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): posisi independen memutus permintaan identitas terlindungi dan meninjau batas yang lebih tinggi;
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): komunitas pemberi otorisasi, bukan uang luar, memutus siapa memerintah;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): setiap sumbangan dapat ditelusuri ke sumber sebenarnya;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): posisi independen memutus permintaan identitas terlindungi dan meninjau batas yang lebih tinggi;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): komunitas pemberi otorisasi, bukan uang luar, memutus siapa memerintah;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Kemakmuran](core_00.000_preamble.md#flourishing): penguasa bertanggung jawab kepada makhluk berperasaan yang dilayani, bukan penyandang dana;
     - [Kesinambungan](core_00.000_preamble.md#continuity): peninjauan hasil menangkap jalur pengaruh baru sebelum mengakar;

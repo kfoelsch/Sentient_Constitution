@@ -26,7 +26,7 @@ Her harcama kurumu kendi alım kurallarını yürüttüğünde şartnameler göz
 
 - Başlangıç:
   - [İki temel soru](core_00.000_preamble.md#two-fundamental-questions): çünkü kamu parası dürüst teslimatı ödüllendirmeli, maliyet aşımına veya kusura ödeme yapmamalıdır;
-  - [Anayasal dörtlü](core_00.000_preamble.md#constitutional-tetrad): [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability) ve [Gözetim](definitions/apex_oversight_leg.md#oversight), çünkü her teklif puanı, değişiklik emri ve kalite sonucu açık kalır;
+  - [Anayasal dörtlü](core_00.000_preamble.md#constitutional-tetrad): [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability) ve [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight), çünkü her teklif puanı, değişiklik emri ve kalite sonucu açık kalır;
 - İkinci Bölüm İlkeleri:
   - [Piyasa yapısı](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [İkinci Bölüm §19.1.1 Teşviklerin yapması gerekenler](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

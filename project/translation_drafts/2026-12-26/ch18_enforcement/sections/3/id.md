@@ -10,9 +10,9 @@
 
 *Sederhananya: apa pun yang diperintahkan forum atau alur penetapan kedudukan untuk dilakukan wajib dikerjakan sejak saat yang dinyatakan. Permintaan peninjauan tidak menundanya kecuali forum memerintahkan demikian.*
 
-Bagian ini menyatakan [perintah mengikat](definitions/accountability_and_redress.md#defa-s14-binding-order) mana yang harus dilaksanakan dan sejak kapan perintah itu mengikat.
+Bagian ini menyatakan [perintah mengikat](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) mana yang harus dilaksanakan dan sejak kapan perintah itu mengikat.
 
-- **Yang termasuk perintah mengikat:** [perintah mengikat](definitions/accountability_and_redress.md#defa-s14-binding-order) adalah salah satu hal berikut yang mengharuskan seseorang bertindak atau berhenti bertindak:
+- **Yang termasuk perintah mengikat:** [perintah mengikat](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) adalah salah satu hal berikut yang mengharuskan seseorang bertindak atau berhenti bertindak:
   - **Arahan kedudukan dan pelanggaran:**
     - dampak kedudukan final ([Bab Tiga Belas §3 Dampak Kedudukan Final](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect));
     - perintah pemulihan atau koreksi ([Bab Dua Belas §3.1 Pemulihan dan Koreksi](core_12.000_violation_consequences.md#31-remedy-and-correction)); dan
@@ -21,4 +21,4 @@ Bagian ini menyatakan [perintah mengikat](definitions/accountability_and_redress
     - perintah forum, termasuk tindakan sementara atau darurat ([Bab Enam belas §6 Tindakan Darurat dan Beban Kelanjutan](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)); dan
     - hasil sertifikasi yang mengharuskan sistem atau lembaga bertindak.
 - **Sejak kapan:** tindakan sementara atau darurat mengikat saat diterbitkan. Perintah lain mengikat sejak tanggal yang dinyatakan, atau jika tidak ada, sejak menjadi final.
-- **Peninjauan tidak menunda:** gugatan, banding, atau peninjauan sekunder yang tertunda tidak menangguhkan perintah kecuali forum yang memeriksanya memerintahkan [Pembekuan](definitions/accountability_and_redress.md#defa-s112-freeze) dengan alasan dan syarat pencabutan yang jelas, dibatasi ketentuan antipenundaan dalam [Pasal XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Batas Minimum Penyelesaian Tepat Waktu dan Antipenundaan*).
+- **Peninjauan tidak menunda:** gugatan, banding, atau peninjauan sekunder yang tertunda tidak menangguhkan perintah kecuali forum yang memeriksanya memerintahkan [Pembekuan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) dengan alasan dan syarat pencabutan yang jelas, dibatasi ketentuan antipenundaan dalam [Pasal XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Batas Minimum Penyelesaian Tepat Waktu dan Antipenundaan*).

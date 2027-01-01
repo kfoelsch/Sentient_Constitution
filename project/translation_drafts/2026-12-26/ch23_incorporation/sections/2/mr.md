@@ -16,9 +16,9 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या प्रकरणाचे आधारस्तंभ:
-    - [सहभाग](definitions/apex_participation_leg.md#participation): स्वीकारकर्ता कोणत्या मजकुराने बांधला आहे हे सर्वांना कळते;
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): स्वीकारकर्ता नेमक्या स्वीकारलेल्या मजकुरासाठी जबाबदार असतो;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): स्वीकारलेला मजकूर प्रकाशित होतो व याच्याशी तुलना करता येते;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): स्वीकारकर्ता कोणत्या मजकुराने बांधला आहे हे सर्वांना कळते;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): स्वीकारकर्ता नेमक्या स्वीकारलेल्या मजकुरासाठी जबाबदार असतो;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): स्वीकारलेला मजकूर प्रकाशित होतो व याच्याशी तुलना करता येते;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): या प्रकरणाने साधलेली दोन्ही उद्दिष्टे:
     - [भरभराट](core_00.000_preamble.md#flourishing): संवेदनक्षम जीवांना कोणते संरक्षण लागू आहे ते कळते;
     - [सातत्य](core_00.000_preamble.md#continuity): स्वीकाराची स्पष्ट नोंद मजकूर कालांतराने स्थिर ठेवते;

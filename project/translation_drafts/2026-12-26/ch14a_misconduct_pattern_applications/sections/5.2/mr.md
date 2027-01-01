@@ -22,26 +22,26 @@
 - अखंडता व शासन संदर्भ: चौदाव्या प्रकरणाचा अंतिम दर्जा मुख्य हित असताना अखंडता कुटुंब मार्गीकरणासाठी [पंधरावे प्रकरण](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000), शासन अधिकार, विश्वस्तपद किंवा भूमिका वैधता महत्त्वपूर्णरीत्या विकृत असताना [प्रकरण एकोणीस](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000), आणि बेकायदा किंवा संविधानविरोधी आदेश संरक्षित हक्क, आव्हान, समीक्षा किंवा भरपाईवर परिणाम करतो तेव्हा अधिकार किमान पातळीसाठी [प्रकरण चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000).
 - सोबत वाचा:
   - **उत्तरदायित्व:**
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability),
-    - [सामूहिक उत्तरदायित्व अपयश](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure),
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [सामूहिक उत्तरदायित्व अपयश](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure),
   - **जबरदस्ती व आव्हान:**
-    - [जबरदस्ती व हाताळणी](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-    - [आव्हानक्षमता](definitions/accountability_and_redress.md#defa-s17-contestability),
+    - [जबरदस्ती व हाताळणी](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+    - [आव्हानक्षमता](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
   - **न्याय्यता व अहवाल:**
-    - [प्रक्रियात्मक न्याय्यता](definitions/community_and_fairness.md#defp-s31-procedural-fairness), आणि
-    - [संरक्षित अहवाल (गैरप्रकार उघड करणे)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+    - [प्रक्रियात्मक न्याय्यता](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), आणि
+    - [संरक्षित अहवाल (गैरप्रकार उघड करणे)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या (O · M · A · C)</span></strong></summary>
 
-- [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [सामूहिक उत्तरदायित्व अपयश](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [जबरदस्ती व हाताळणी](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [आव्हानक्षमता](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [प्रक्रियात्मक न्याय्यता](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [संरक्षित अहवाल (गैरप्रकार उघड करणे)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [सामूहिक उत्तरदायित्व अपयश](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [जबरदस्ती व हाताळणी](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [आव्हानक्षमता](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [प्रक्रियात्मक न्याय्यता](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [संरक्षित अहवाल (गैरप्रकार उघड करणे)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@
 पुढीलपैकी एक महत्त्वपूर्ण परिणाम असेल तेव्हाच वर्तन व्याप्तीत येते.
 
 - **हक्क व अभिरक्षा:**
-  - **चौथ्या प्रकरणातील** अधिकार किमान पातळी, [संवैधानिक बंधने](definitions/corpus_and_authority.md#defi12-constitutional-constraint), बंधनकारक भरपाई किंवा संरक्षित अहवाल व आव्हान मार्गांचा भंग करण्याचे निर्देश किंवा प्रेरणा.
-  - संवैधानिक अभिरक्षा, पडताळणी, प्रकाशन, लेखापरीक्षण, प्रकटीकरण, [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation) किंवा अभिलेख अखंडता विकृत करणे, वळसा घालणे किंवा दडपणे.
+  - **चौथ्या प्रकरणातील** अधिकार किमान पातळी, [संवैधानिक बंधने](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint), बंधनकारक भरपाई किंवा संरक्षित अहवाल व आव्हान मार्गांचा भंग करण्याचे निर्देश किंवा प्रेरणा.
+  - संवैधानिक अभिरक्षा, पडताळणी, प्रकाशन, लेखापरीक्षण, प्रकटीकरण, [पुरावा जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) किंवा अभिलेख अखंडता विकृत करणे, वळसा घालणे किंवा दडपणे.
 - **आव्हान व मागे जाणे:**
   - आव्हानक्षमता, देखरेख, समीक्षा, अंमलबजावणी किंवा भरपाई मार्ग रोखणे, थंडावणे, लांबवणे किंवा निवडकपणे कमकुवत करणे.
   - अधिकार किमान पातळीचा ऱ्हास, महत्त्वपूर्ण मागे जाणे, प्रणालीचा ताबा किंवा समतुल्य संरचनात्मक वळसा घडवणे.

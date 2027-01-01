@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">উৎসের সূত্র</span></strong></summary>
 
 - মূল সূত্র: [অনুচ্ছেদ XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*গ্রহণকালীন রূপান্তরের শাসন, ধারাবাহিকতা ও ভিত্তিমাত্রা পুনর্নির্ধারণ*).
-- সঙ্গে পড়ুন: [গ্রহণকালীন রূপান্তর](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- সঙ্গে পড়ুন: [গ্রহণকালীন রূপান্তর](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@
 **ভিত্তি:**
 
 - প্রস্তাবনা:
-  - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims) — [বিকাশ](definitions/apex_flourishing_aim.md#flourishing-constitutional) ও [ধারাবাহিকতা](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims) — [বিকাশ](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) ও [ধারাবাহিকতা](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad) — অংশগ্রহণ, তদারকি, জবাবদিহি ও সময়ানুবর্তিতা;
 - দ্বিতীয় অধ্যায়ের নীতিসমূহ:
   - [§3 মৌলিক লক্ষ্য: কল্যাণ](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); ও

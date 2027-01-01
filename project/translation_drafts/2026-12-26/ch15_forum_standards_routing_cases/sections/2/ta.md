@@ -16,10 +16,10 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பு நாற்கூறு](core_00.000_preamble.md#constitutional-tetrad): நான்கு கூறுகளும் ஒரு மன்றத்தில் சந்திக்கின்றன:
-    - [பங்கேற்பு](definitions/apex_participation_leg.md#participation): பாதிக்கப்பட்ட உணர்வுடையோர் கூறுவதைக் கேட்க வேண்டும்;
-    - [பொறுப்புடைமை](definitions/apex_accountability_leg.md#accountability): முடிவுக்குக் கண்டிப்பாக ஒருவர் பொறுப்பேற்க வேண்டும்;
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): சுயாதீன அமைப்பு நடந்ததைச் சரிபார்க்கிறது;
-    - [காலத்தன்மை](definitions/apex_timeliness_leg.md#timeliness): மிகவும் தாமதமாகும் நிவாரணம் நிவாரணம் ஆகாது;
+    - [பங்கேற்பு](definitions/subcore_03.apex_participation_leg.md#participation): பாதிக்கப்பட்ட உணர்வுடையோர் கூறுவதைக் கேட்க வேண்டும்;
+    - [பொறுப்புடைமை](definitions/subcore_03.apex_accountability_leg.md#accountability): முடிவுக்குக் கண்டிப்பாக ஒருவர் பொறுப்பேற்க வேண்டும்;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): சுயாதீன அமைப்பு நடந்ததைச் சரிபார்க்கிறது;
+    - [காலத்தன்மை](definitions/subcore_03.apex_timeliness_leg.md#timeliness): மிகவும் தாமதமாகும் நிவாரணம் நிவாரணம் ஆகாது;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): [தொடர்ச்சி](core_00.000_preamble.md#continuity), ஏனெனில் தீராத சர்ச்சைகள் உணர்வுடையோர் சார்ந்த பொதுஅமைப்புகளைச் சிதைக்கின்றன;
 - அத்தியாயம் இரண்டின் கோட்பாடுகள்:
   - [§3.1 நியாயம்](core_02.000_values_principles.md#31-fairness): எல்லாவற்றுக்கும் மேலாக மன்றம் நியாயமாக இருக்க வேண்டும், இல்லையெனில் இவை நிலைக்காது;

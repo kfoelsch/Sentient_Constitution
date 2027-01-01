@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [無国籍化の禁止](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [無国籍化の禁止](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [無国籍化の禁止](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [無国籍化の禁止](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,4 +38,4 @@
 
 - **緊急措置：** 第十六章§5.1に従い期限、個別的根拠、比例的審査、復旧を要する。一般的な国境安全保障や収容能力の主張は恒久的制限を正当化しない。必要性と比例性は独立して立証し記録する。
 
-- **間接的拒否の禁止：** 官僚的、行政的、配分上の仕組みは実際の効果で評価する。申立人を疲弊させる遅延、感覚ある存在の非排除に反する資格による排除、同等でないサービスへの誘導は認められない。 [感覚ある存在の非排除](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- **間接的拒否の禁止：** 官僚的、行政的、配分上の仕組みは実際の効果で評価する。申立人を疲弊させる遅延、感覚ある存在の非排除に反する資格による排除、同等でないサービスへの誘導は認められない。 [感覚ある存在の非排除](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)

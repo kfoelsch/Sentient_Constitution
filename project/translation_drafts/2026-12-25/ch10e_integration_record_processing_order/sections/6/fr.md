@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - En amont: [Sous-noyau 10-F Intégration du statut](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
-- Lire avec: [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- Lire avec: [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 
 </details>
 

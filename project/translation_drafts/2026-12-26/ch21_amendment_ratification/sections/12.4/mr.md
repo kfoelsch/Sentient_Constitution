@@ -12,7 +12,7 @@
 
 - आधीचे संदर्भ: [§12.2](#122-adoption-document) स्वीकार दस्तऐवज.
 - [अनुच्छेद XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*टप्प्याटप्प्याने स्वीकार आणि हक्कांच्या किमान पातळ्यांचे सातत्य*) (स्वीकार संक्रमण नोंदीचा मजकूर आणि अंतिम द्वार); [प्रकरण तेरा §3.4 स्वीकारकर्ते आणि विश्वास पातळ्यांमधील द्वारपाल तपासण्या](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
-- सोबत वाचा: [स्वीकार संक्रमण नोंद](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) आणि [स्वीकार सनद](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- सोबत वाचा: [स्वीकार संक्रमण नोंद](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) आणि [स्वीकार सनद](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 </details>
 
 <br>

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Fontes anteriores: [Subnúcleo 10-F Integração do status](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
-- Ler com: [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- Ler com: [Preservação de provas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 
 </details>
 

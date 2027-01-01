@@ -16,8 +16,8 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): أضلاعها التي يحملها الفصل:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): كل عاقبة ظاهرة ولها طريق عودة محدد؛
-    - [الوقتية](definitions/apex_timeliness_leg.md#timeliness): تتبع الاستعادة مسارًا واضحًا دون وصمة خفية دائمة؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): كل عاقبة ظاهرة ولها طريق عودة محدد؛
+    - [الوقتية](definitions/subcore_03.apex_timeliness_leg.md#timeliness): تتبع الاستعادة مسارًا واضحًا دون وصمة خفية دائمة؛
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): يخدم الفصل الهدفين:
     - [الازدهار](core_00.000_preamble.md#flourishing): يستطيع الكائن الواعي دائمًا رؤية ما هو مفتوح ومغلق أمامه؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): تعيد استعادة المكانة للكائنات الواعية المشاركة الكاملة في الحياة المشتركة؛

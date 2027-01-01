@@ -16,7 +16,7 @@
   - [ซับคอร์ 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) และ [บทที่สิบสี่](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) เป็นเจ้าของหลัก
 - ปลายทาง: ข้อความดำเนินการสำหรับวิธีดำเนินการทบทวน
 - อ่านร่วมกับ
-  - [ลำดับอำนาจและชั้นภายใน](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [ลำดับอำนาจและชั้นภายใน](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [บทที่ 1 — ทะเบียนเจ้าของอำนาจตามรัฐธรรมนูญ](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000);
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) ว่าด้วยเส้นทางการเปลี่ยนและการผนวก;
   - [บทที่ยี่สิบเอ็ด](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) สำหรับการทดสอบเชิงกระบวนการที่ไม่ซ้ำหมวดจัดช่อง

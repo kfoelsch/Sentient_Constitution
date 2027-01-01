@@ -11,19 +11,19 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Referencias anteriores:
-  - [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) (*enumeración del corpus de implementación y marco de custodia*);
-  - [**Materialidad**](definitions/materiality_and_scrutiny.md#defo-s16-materiality) y
-  - [**Impacto material**](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) en
+  - [**Corpus**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*enumeración del corpus de implementación y marco de custodia*);
+  - [**Materialidad**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) y
+  - [**Impacto material**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) en
   - [Capítulo Tres](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*citado en §3*);
   - [Capítulo Dos](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (
-  - [**Seguridad (restricción constitucional)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [**Verdad (restricción constitucional)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), proporcionalidad, necesidad y evaluación sistémica).
+  - [**Seguridad (restricción constitucional)**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [**Verdad (restricción constitucional)**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), proporcionalidad, necesidad y evaluación sistémica).
 - Referencias posteriores: [§3 Custodia, ediciones y efecto operativo](#3-custody-editions-and-operative-effect) (*qué se implementa, qué edición se fija y quién la custodia*); [§4 Salvaguardias](#4-safeguards) (*reglas contra cambios silenciosos y evasión*); [§5 Marco de adopción y alcance de la autoridad](#5-adoption-framing-and-scope-of-authority) (*cómo se describen la adopción y la jurisdicción*).
 - Leer con:
   - [Capítulo Cuatro](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*límites interpretativos de los mínimos de derechos*);
-  - [Pila de autoridad y jerarquía interna](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [Confianza](definitions/stewardship_and_trust.md#defc41-trust), y
-  - [Fiabilidad](definitions/stewardship_and_trust.md#defc43-trustworthiness) en
+  - [Pila de autoridad y jerarquía interna](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Confianza](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust), y
+  - [Fiabilidad](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) en
   - [Capítulo Tres](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000);
   - [Capítulo Dos §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*procedimiento de conflicto, aquí no reiterado*);
   - [Subcentro 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) y
@@ -42,11 +42,11 @@
 
 **Función:** este capítulo da efecto a los archivos de implementación. Cuando la adopción es válida:
 
-- Los archivos designados de **texto de implementación** enumerados en la entrada [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) de [Capítulo Tres](core_03.000_definitions_home.md#chapter-three-foundational-definitions) vinculan como **texto de implementación autorizado** para las obligaciones que cubren.
+- Los archivos designados de **texto de implementación** enumerados en la entrada [**Corpus**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) de [Capítulo Tres](core_03.000_definitions_home.md#chapter-three-foundational-definitions) vinculan como **texto de implementación autorizado** para las obligaciones que cubren.
 - Esos archivos detallan cómo llevar a cabo esta Constitución. Se leen conforme al **Capítulo Dos** y no sustituyen la Constitución.
 - Reunir los archivos en un documento para su presentación **no** cambia su estado mientras sigan en esa lista.
 - Una referencia al **Capítulo Veintitrés** o a un archivo incorporado, en cualquier lugar de estos volúmenes, invoca las obligaciones **adoptadas** correspondientes, pero solo **donde se aplican** y **dentro del alcance declarado de adopción**.
-- El [subcentro](definitions/corpus_and_authority.md#subcore) **no** es texto de implementación. Forma parte de esta Constitución, vincula a todo adoptante sin incorporación separada y se fija por la misma edición que los capítulos a los que pertenece.
+- El [subcentro](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) **no** es texto de implementación. Forma parte de esta Constitución, vincula a todo adoptante sin incorporación separada y se fija por la misma edición que los capítulos a los que pertenece.
 
 **Alcance del capítulo:** comprende:
 

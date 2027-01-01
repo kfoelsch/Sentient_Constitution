@@ -15,11 +15,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [책임성](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [적법 절차](definitions/accountability_and_redress.md#defa-s18-due-process) · [O](definitions/accountability_and_redress.md#defa-s18-due-process) · [M](definitions/accountability_and_redress.md#due-process-constitutional-a) · [A](definitions/accountability_and_redress.md#due-process-constitutional-a) · [C](definitions/accountability_and_redress.md#due-process-constitutional-c)
-- [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [의미 있는 행위주체성](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
-- [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [적법 절차](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s18-due-process) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s18-due-process) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#due-process-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#due-process-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#due-process-constitutional-c)
+- [절차적 공정성](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [의미 있는 행위주체성](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
+- [다툴 수 있음](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -43,7 +43,7 @@
     - 이해관계의 중대성에 맞는 역량;
     - 중요한 결정에 실질적으로 발언할 권한.
   - 이 규칙은 제XIV-B조(가중 참여와 형식적 참여 방지 제약)의 형식적 참여 금지 및 제3장의 의미 있는 행위 능력과 함께 적용된다.
-- **적법절차 요건:** 중대한 영향을 미치는 결과에 대해서는 [적법 절차](definitions/accountability_and_redress.md#defa-s18-due-process)와 [절차적 공정성](definitions/community_and_fairness.md#defp-s31-procedural-fairness)에 따라 다음 보호가 유지되어야 합니다.
+- **적법절차 요건:** 중대한 영향을 미치는 결과에 대해서는 [적법 절차](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s18-due-process)와 [절차적 공정성](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness)에 따라 다음 보호가 유지되어야 합니다.
   - 시의적절한 통지;
   - 실질적으로 의견을 진술할 기회;
   - 위해 위험에 비례한 결정 시기;

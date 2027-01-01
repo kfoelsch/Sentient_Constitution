@@ -9,7 +9,7 @@
 
 #### 5.5 Impugnaciones de Registros de Legitimación
 
-La impugnación de un Registro de Legitimación es un [Caso en revisión](definitions/forums_and_routing.md#defa215-review-case). Las reglas completas están en [Subnúcleo 15-B §6 Impugnaciones de Registros de Posición](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests). Sus garantías son:
+La impugnación de un Registro de Legitimación es un [Caso en revisión](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Las reglas completas están en [Subnúcleo 15-B §6 Impugnaciones de Registros de Posición](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests). Sus garantías son:
 
 - **En cualquier momento, desde la recepción:** el Registro puede impugnarse antes o después de una presentación. Se anota la impugnación y el Registro queda *bajo impugnación*; los plazos por nivel corren desde la recepción.
 - **Nunca a su autor:** la impugnación de un Registro abierto por una Autoridad de Registro de Respaldo va a un foro competente, nunca a esa autoridad.

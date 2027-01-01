@@ -25,7 +25,7 @@
 **مبنای آن:**
 
 - دیباچه:
-  - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): [پاسخگویی](definitions/apex_accountability_leg.md#accountability) و [نظارت](definitions/apex_oversight_leg.md#oversight), زیرا تعهدات الزام‌آور خارجی عمومی و قابل بررسی می‌مانند;
+  - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability) و [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight), زیرا تعهدات الزام‌آور خارجی عمومی و قابل بررسی می‌مانند;
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): [شکوفایی](core_00.000_preamble.md#flourishing) و [تداوم](core_00.000_preamble.md#continuity), زیرا موجودات آگاه در گذر از مرزها و تغییر حکومت‌ها حمایت و حقوق رفت‌وآمد را حفظ می‌کنند;
 - اصول فصل دوم:
   - [جدایی وظایف](core_02.050_governance_incentive_application.md#173-separation-of-duties);

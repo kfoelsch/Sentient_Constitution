@@ -12,7 +12,7 @@
 
 - पूर्ववर्ती: [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate); [Chapter Two §9.1](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (*उत्पादक क्षमता* एक साधनात्मक हित के रूप में)।
 - उत्तरवर्ती: परिणाम और प्रतिनिधि संकेतकों का अनुशासन [§6](#6-voting-and-binding-collective-choice-protocols)–[§7](#7-authorized-roles-competency-development-and-contribution) में जारी है; अध्याय तीन (*प्रतिनिधि संकेतक विचलन*; *संवैधानिक दक्षता*; *टाला जा सकने वाला बोझ*) जैसा प्रवर्तक पाठ में नामित है।
-- साथ पढ़ें: [*Productive Capacity*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) और [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) में संबंधित सीमाबद्ध परिभाषाएँ।
+- साथ पढ़ें: [*Productive Capacity*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity) और [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) में संबंधित सीमाबद्ध परिभाषाएँ।
 </details>
 
 <br>
@@ -21,6 +21,6 @@
 
 **मूल्य** संवैधानिक परिणामों का टिकाऊ सृजन और रखरखाव है। इन परिणामों में जीवन रक्षा से जुड़ी और गरिमा का सम्मान करने वाली परिस्थितियाँ, भरोसेमंद समन्वय, पारिस्थितिक और सूचनात्मक अखंडता, सार्थक स्वायत्तता तथा **उत्पादक क्षमता का संरक्षण और टिकाऊ विस्तार** शामिल हैं, जैसा **अध्याय तीन** (*उत्पादक क्षमता*) और **अध्याय दो**, खंड 7.1 में परिभाषित है।
 
-उत्पादक क्षमता पारितंत्र मूल्य में **साधनात्मक हित** के रूप में आती है जो इस उपखंड के अन्य परिणामों का समर्थन करती है। इसका दर्जा सुरक्षा, सत्य या **अध्याय चार** में अधिकारों के न्यूनतम स्तर के बराबर नहीं है। कच्ची उत्पादन मात्रा, उपयोग, व्यक्तियों की संख्या, राजस्व या मूल परिणामों से भिन्न अन्य संकेतक इसे पूरा नहीं करते ([*Proxy Divergence*](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence); [*Constitutional Efficiency*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency); [*Avoidable Burden*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden))।
+उत्पादक क्षमता पारितंत्र मूल्य में **साधनात्मक हित** के रूप में आती है जो इस उपखंड के अन्य परिणामों का समर्थन करती है। इसका दर्जा सुरक्षा, सत्य या **अध्याय चार** में अधिकारों के न्यूनतम स्तर के बराबर नहीं है। कच्ची उत्पादन मात्रा, उपयोग, व्यक्तियों की संख्या, राजस्व या मूल परिणामों से भिन्न अन्य संकेतक इसे पूरा नहीं करते ([*Proxy Divergence*](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence); [*Constitutional Efficiency*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency); [*Avoidable Burden*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden))।
 
 वित्तीय या अन्य प्रतिनिधि संकेतक निर्णयों का मार्गदर्शन तभी कर सकते हैं जब वे इन परिणामों तक अनुरेखण योग्य रहें और उनका स्थान न लें।

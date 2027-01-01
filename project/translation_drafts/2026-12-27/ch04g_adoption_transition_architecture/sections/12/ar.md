@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">المسار</span></strong></summary>
 
 - المصدر الأعلى: [المادة XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), [المادة XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), and [المادة XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
-- اقرأ مع: [§11 سجل بلوغ الحد الأدنى للحقوق](#11-rights-floor-attainment-ledger) and [سجل التقييد](definitions/adoption_and_transition.md#defc-i45-restraint-record).
+- اقرأ مع: [§11 سجل بلوغ الحد الأدنى للحقوق](#11-rights-floor-attainment-ledger) and [سجل التقييد](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record).
 
 </details>
 

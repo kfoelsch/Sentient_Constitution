@@ -55,9 +55,9 @@ flowchart TB
 
 - บทนำ:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): หลักที่ไฟล์นี้รองรับ
-    - [Participation](definitions/apex_participation_leg.md#participation): ผู้ได้รับผลกระทบจากสถาบันสามารถยกข้อกังวลในการประเมินสถาบันได้
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): สถาบันถูกประเมินจากสิ่งที่ตัดสินใจจริงและอำนาจที่ถืออยู่
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ยิ่งระดับสูง การทบทวนยิ่งเป็นอิสระ
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): ผู้ได้รับผลกระทบจากสถาบันสามารถยกข้อกังวลในการประเมินสถาบันได้
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): สถาบันถูกประเมินจากสิ่งที่ตัดสินใจจริงและอำนาจที่ถืออยู่
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ยิ่งระดับสูง การทบทวนยิ่งเป็นอิสระ
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสองที่ไฟล์นี้สนับสนุน
     - [Flourishing](core_00.000_preamble.md#flourishing): รับรองเฉพาะสถาบันที่การตัดสินใจรับใช้ผู้มีความรู้สึกนึกคิดที่ได้รับผลกระทบ
     - [Continuity](core_00.000_preamble.md#continuity): การประเมินค้นหาจุดอ่อนก่อนที่จะคุกคามระบบร่วม

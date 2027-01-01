@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Связи</span></strong></summary>
 
 - Основание: [Глава Семь §3 Что делает орган независимым](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Читать вместе с: [Правило однонаправленной статистики](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- Читать вместе с: [Правило однонаправленной статистики](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 
@@ -20,6 +20,6 @@
 
 *Проще говоря, все гарантии конфиденциальности и однонаправленной статистики независимых органов применяются к переписи и остальной работе управления, а ответы переписи никогда не используются для изменения чьей-либо записи в списке избирателей.*
 
-[Глава Семь §6.1 Обработка информации и конфиденциальность](core_07.000_independent_bodies.md#61-information-handling-and-privacy) (включая [Подглава 4-A Типы данных](subcore_04.010_data_types.md#subcore-4-a-data-types) и [Правило однонаправленной статистики](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)) полностью применяется к переписи и остальной работе управления. Кроме того:
+[Глава Семь §6.1 Обработка информации и конфиденциальность](core_07.000_independent_bodies.md#61-information-handling-and-privacy) (включая [Подглава 4-A Типы данных](subcore_04.010_data_types.md#subcore-4-a-data-types) и [Правило однонаправленной статистики](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule)) полностью применяется к переписи и остальной работе управления. Кроме того:
 
 - **Это не список избирателей:** перепись не является списком избирателей, и ответы переписи не используются для создания или изменения записи в списке.

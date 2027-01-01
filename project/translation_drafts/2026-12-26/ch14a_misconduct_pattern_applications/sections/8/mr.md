@@ -34,28 +34,28 @@
 - विषय मार्गनिर्देशन (सोबत वाचन अनिवार्य): [बारावे प्रकरण §4.5 विशेष कुलपे](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*त्याच तथ्यगटासाठी प्रश्न 3 चे नियंत्रित मार्ग कुलूप मार्गनिर्देशन — सामान्य कुलपे; मंच अखंडतेची अट लागू झाल्यावरच मंच सेवा*); [उपमूल 10-F §4.4 प्रक्रिया क्रम](subcore_10.060_standing_integration.md#44-processing-order) (S10-F §4.4) (*संविधानविरोधी गैरवर्तन पुनरावलोकन प्रवेशद्वार*).
 - सोबत वाचा:
   - **उत्तरदायित्व व आक्षेप:**
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability),
-    - [आव्हानक्षमता](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [अडथळा](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [आव्हानक्षमता](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [अडथळा](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **ताबा व लेखापरीक्षण:**
-    - [निराकरण मार्गांचा ताबा](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [लेखापरीक्षणक्षमता](definitions/transparency_and_audit.md#defo11-auditability),
+    - [निराकरण मार्गांचा ताबा](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [लेखापरीक्षणक्षमता](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **पुरावा व वेळेचे पालन:**
-    - [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation), आणि
-    - [वेळेवर निराकरण](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - [पुरावा जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), आणि
+    - [वेळेवर निराकरण](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या (O · M · A · C)</span></strong></summary>
 
-- [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [अडथळा](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [आव्हानक्षमता](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [निराकरण मार्गांचा ताबा](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [लेखापरीक्षणक्षमता](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [वेळेवर निराकरण](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [अडथळा](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [आव्हानक्षमता](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [निराकरण मार्गांचा ताबा](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [लेखापरीक्षणक्षमता](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [पुरावा जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [वेळेवर निराकरण](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *सोप्या शब्दांत: उत्तरदायित्व प्रत्यक्ष करणारे पुरावे, पडताळणी, मंच, उभे राहण्याच्या नोंदी, उपायाची कालमर्यादा किंवा आक्षेपमार्ग यांवर हल्ला हा सातवा निर्धारण निकष नाही. पडताळलेला परिणाम आधीच वरच्या स्थानात असेल तर तेच सहा तपास केले जातात. त्या स्थानांखालील सामान्य अडथळा नेहमीच्या उभे राहण्याच्या प्रक्रियेत राहतो.*
 
-**उत्तरदायित्वातील अडथळा** हा स्वतंत्र ACMD निकष नाही. तो उत्तरदायित्वाची साधने, म्हणजे पुराव्याची अखंडता, पडताळणी, मंच प्रक्रिया, उभे राहण्याच्या नोंदी, उपायाच्या कालमर्यादा किंवा आक्षेप व निवारण मार्ग निष्क्रिय करणारे पडताळलेले **वर्तन** दर्शवतो. अनेकदा संरचनात्मक स्थिती दर्शवणाऱ्या [निराकरण मार्गांचा ताबा](definitions/capture_and_resistance.md#capture-of-resolution-pathways) पासून ते वेगळे समजावे. हा विभाग ती निष्क्रियता निर्माण करणारे, टिकवणारे किंवा वापरणारे वर्तन तपासतो.
+**उत्तरदायित्वातील अडथळा** हा स्वतंत्र ACMD निकष नाही. तो उत्तरदायित्वाची साधने, म्हणजे पुराव्याची अखंडता, पडताळणी, मंच प्रक्रिया, उभे राहण्याच्या नोंदी, उपायाच्या कालमर्यादा किंवा आक्षेप व निवारण मार्ग निष्क्रिय करणारे पडताळलेले **वर्तन** दर्शवतो. अनेकदा संरचनात्मक स्थिती दर्शवणाऱ्या [निराकरण मार्गांचा ताबा](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) पासून ते वेगळे समजावे. हा विभाग ती निष्क्रियता निर्माण करणारे, टिकवणारे किंवा वापरणारे वर्तन तपासतो.
 
 **मौन हा अडथळा नाही:** [**अनुच्छेद XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*मौनाचा अधिकार*) अंतर्गत संवेदनाक्षम जीवाने मौनाचा अधिकार वापरणे कधीही उत्तरदायित्वातील अडथळा ठरत नाही. अभिलेख व पुरावे नष्ट करणे, लपवणे किंवा बनावट करणे मात्र अडथळा आहे.
 

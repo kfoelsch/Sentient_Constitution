@@ -26,8 +26,8 @@ Ortak ölçek olmadan aynı zarar bir yerde küçük, diğerinde ağır sayılab
 
 - Önsöz:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın taşıdığı bileşenler:
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): yardım ve zarar herkes için aynı ölçülür;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): ortak ölçek ölçünün adil uygulanıp uygulanmadığını gösterir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): yardım ve zarar herkes için aynı ölçülür;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): ortak ölçek ölçünün adil uygulanıp uygulanmadığını gösterir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): dosyanın hizmet ettiği iki amaç:
     - [Gelişip Serpilme](core_00.000_preamble.md#flourishing): benzer vakalar benzer ölçüler alır, adil muamelenin temelidir;
     - [Süreklilik](core_00.000_preamble.md#continuity): sabit ölçek ölçümleri yıllar arasında karşılaştırılabilir kılar;

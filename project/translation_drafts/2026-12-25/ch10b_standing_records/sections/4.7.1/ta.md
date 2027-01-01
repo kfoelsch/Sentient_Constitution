@@ -9,5 +9,5 @@
 
 ##### 4.7.1 மன்ற வழக்குப் பதிவு
 
-திறந்த சர்ச்சை குறித்த மன்றத்தின் சொந்தக் கோப்பு [**மன்ற வழக்குப் பதிவு**](definitions/forums_and_routing.md#defa25-forum-case-record), இது [பதினைந்தாம் அத்தியாயம் §5 மன்ற வழக்குகள்: பெறுதல், பொறுப்பிடங்கள், பதிவுகள், சவால்கள்](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) இல் வரையறுக்கப்பட்டுள்ளது. அது **நிலைப் பதிவு அல்ல**.
+திறந்த சர்ச்சை குறித்த மன்றத்தின் சொந்தக் கோப்பு [**மன்ற வழக்குப் பதிவு**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record), இது [பதினைந்தாம் அத்தியாயம் §5 மன்ற வழக்குகள்: பெறுதல், பொறுப்பிடங்கள், பதிவுகள், சவால்கள்](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) இல் வரையறுக்கப்பட்டுள்ளது. அது **நிலைப் பதிவு அல்ல**.
 

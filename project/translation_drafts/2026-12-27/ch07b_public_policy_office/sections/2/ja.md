@@ -26,9 +26,9 @@
 
 - 前文:
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad): 本文書が担う要素。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability): 政策が約束する効果を記録し、実際の出来事と照合する。
-    - [監督](definitions/apex_oversight_leg.md#oversight): 提案し決定する機関の外部で評価する。
-    - [参加](definitions/apex_participation_leg.md#participation): 影響を受ける意識ある存在が決定前に評価を読める。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability): 政策が約束する効果を記録し、実際の出来事と照合する。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight): 提案し決定する機関の外部で評価する。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation): 影響を受ける意識ある存在が決定前に評価を読める。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims): 両方の目的。
     - [繁栄](core_00.000_preamble.md#flourishing): 政策は主張でなく福祉への実際の影響で評価する。
     - [継続](core_00.000_preamble.md#continuity): 失敗した政策を発見し修正する。

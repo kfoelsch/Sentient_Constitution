@@ -20,7 +20,7 @@
   - **চতুর্দশ অধ্যায়:**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*মানদণ্ডের সমষ্টি*).
 - পরবর্তী উৎস: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*লঙ্ঘন অক্ষের 7–9 ঘরের নির্ধারণ*).
-- সঙ্গে পড়ুন: **তৃতীয় অধ্যায়ের** [বাজার কেন্দ্রীকরণের সীমা](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold), **§15.1** ব্যবস্থায় উল্লিখিত সংজ্ঞার ভিত্তির জন্য।
+- সঙ্গে পড়ুন: **তৃতীয় অধ্যায়ের** [বাজার কেন্দ্রীকরণের সীমা](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s52-market-concentration-threshold), **§15.1** ব্যবস্থায় উল্লিখিত সংজ্ঞার ভিত্তির জন্য।
 
 </details>
 

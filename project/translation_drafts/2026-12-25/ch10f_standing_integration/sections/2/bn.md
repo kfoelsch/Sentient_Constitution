@@ -26,8 +26,8 @@
 
 - প্রস্তাবনা:
   - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): এই ফাইলের বহন করা স্তম্ভগুলো:
-    - [জবাবদিহি](definitions/apex_accountability_leg.md#accountability): পরিমাপের পরিণতি ন্যায্য, সুশৃঙ্খল ও পরিমাপে অনুসরণযোগ্য;
-    - [সময়ানুবর্তিতা](definitions/apex_timeliness_leg.md#timeliness): পরিণতি নির্দিষ্ট ক্রমে অনির্দিষ্ট বিলম্ব ছাড়া ঘটে;
+    - [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability): পরিমাপের পরিণতি ন্যায্য, সুশৃঙ্খল ও পরিমাপে অনুসরণযোগ্য;
+    - [সময়ানুবর্তিতা](definitions/subcore_03.apex_timeliness_leg.md#timeliness): পরিণতি নির্দিষ্ট ক্রমে অনির্দিষ্ট বিলম্ব ছাড়া ঘটে;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): ফাইলটি যে দুই লক্ষ্য পূরণ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সহায়তা ও ক্ষতি পৃথক থাকে, ফলে কেউ কৃতিত্বের আড়ালে ক্ষতি লুকাতে পারেন না;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): পূর্বানুমেয় ক্রম সময়ের সঙ্গে অবস্থানের বিচ্যুতি রোধ করে;

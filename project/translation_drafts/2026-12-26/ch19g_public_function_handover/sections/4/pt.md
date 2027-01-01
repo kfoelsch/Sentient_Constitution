@@ -24,7 +24,7 @@
 **Quando começa a transferência:** ela começa automaticamente, por regra, quando a instituição:
 
 - **Perde um prazo:** passa um prazo sob [Capítulo Dois §15.7 Escalonamento de prazos perdidos](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) sem conclusão do trabalho;
-- **Excede a capacidade:** ultrapassa seu [limiar de capacidade](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) publicado, e nem sua reserva nem o pessoal emprestado sob *Ajuda do Escritório de Reserva primeiro* abaixo podem restaurar a capacidade a tempo;
+- **Excede a capacidade:** ultrapassa seu [limiar de capacidade](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) publicado, e nem sua reserva nem o pessoal emprestado sob *Ajuda do Escritório de Reserva primeiro* abaixo podem restaurar a capacidade a tempo;
 - **Não pode agir com justiça:** impedimento, conflito ou alegação crível de captura deixa ninguém na instituição autorizado a agir no assunto; ou
 - **Cessa:** é dissolvida, suspensa ou perde seu adotante por retirada ou saída de uma federação antes de terminar o trabalho.
 

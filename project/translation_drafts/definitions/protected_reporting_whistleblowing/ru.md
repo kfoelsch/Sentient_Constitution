@@ -1,6 +1,6 @@
 # Def.A-S2.1 Защищённое сообщение (разоблачение нарушений)
 
-<!-- AI-assisted draft, unreviewed. Source: definitions/accountability_and_redress.md, definition SHA-256 d055d3f71a497f0611adae3635d162f0530c7f2b2ae51e84c8d9d5f8dbea3646. -->
+<!-- AI-assisted draft, unreviewed. Source: definitions/accountability_and_redress.md, definition SHA-256 6f44ea8923e2d31f4068318c4a1aa0e1511cc48dc436ebbc95466b73907e407c. -->
 
 <a id="protected-reporting-whistleblowing"></a>
 
@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Нижестоящие источники: [2.1 Непереговорные ограничения: безопасность и истина](../../../../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [S8-B §4 Оценка сертификации всей системы](../../../../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation); [S8-B §6 Оценки правового минимума и областей](../../../../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — когда сообщение дает доказательства безопасности, истины, подотчётности или существенного риска.
-- Компонент группы: [Защищённое сообщение и противодействие репрессалиям](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- Компонент группы: [Защищённое сообщение и противодействие репрессалиям](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - Читайте вместе с:
-  - [Подотчётность](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
-  - [Возможность оспаривания](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Аудируемость](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
-  - [Сохранение доказательств](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [Прозрачность](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency),
-  - [Возмещение и исправление](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [Репрессалии за защищённое сообщение и препятствия доступу](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+  - [Подотчётность](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability),
+  - [Возможность оспаривания](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+  - [Аудируемость](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
+  - [Сохранение доказательств](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation),
+  - [Прозрачность](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency),
+  - [Возмещение и исправление](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [Репрессалии за защищённое сообщение и препятствия доступу](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -34,10 +34,10 @@
   - **Вне рамок:** Обычные рабочие отзывы, ящик предложений или личная жалоба без требования конституционной защиты сообщения.
 <a id="protected-reporting-whistleblowing-a"></a>
 - **Измерение и оценка**
-  - **Основной показатель:** [Семейство показателей подотчётности](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — Проверяет, могут ли чувствующие существа безопасно сообщать о серьезных опасениях и принимаются ли сообщения, сохраняются и рассматриваются ли они.
+  - **Основной показатель:** [Семейство показателей подотчётности](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) — Проверяет, могут ли чувствующие существа безопасно сообщать о серьезных опасениях и принимаются ли сообщения, сохраняются и рассматриваются ли они.
 
-    **Основная оценка:** Оценивайте функцию сообщения, а не только название. Включает внутреннюю передачу, внешнее сообщение по разрешенным каналам надзора или форума, сохранение доказательств и добросовестное участие в аудите или проверке. [Сохранение доказательств](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
-  - **Дополнительный показатель:** [Подотчётность](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability), [Возможность оспаривания](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [Сохранение доказательств](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), [Аудируемость](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) — Сопутствующие меры, способные сорвать сообщение даже при наличии формальных каналов.
+    **Основная оценка:** Оценивайте функцию сообщения, а не только название. Включает внутреннюю передачу, внешнее сообщение по разрешенным каналам надзора или форума, сохранение доказательств и добросовестное участие в аудите или проверке. [Сохранение доказательств](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)
+  - **Дополнительный показатель:** [Подотчётность](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability), [Возможность оспаривания](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability), [Сохранение доказательств](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), [Аудируемость](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) — Сопутствующие меры, способные сорвать сообщение даже при наличии формальных каналов.
 
     **Дополнительная оценка:** Заявитель не обязан идеально формулировать правовой вопрос. Защита действует при разумном основании и использовании канала, соразмерного обстоятельствам.
 <a id="protected-reporting-whistleblowing-c"></a>

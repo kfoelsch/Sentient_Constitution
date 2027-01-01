@@ -26,7 +26,7 @@
 
 - Преамбула:
   - [Два основных вопроса](core_00.000_preamble.md#two-fundamental-questions): поскольку общественные деньги должны вознаграждать честную сдачу и не оплачивать перерасход или дефекты;
-  - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): [Подотчетность](definitions/apex_accountability_leg.md#accountability) и [Надзор](definitions/apex_oversight_leg.md#oversight), поскольку каждая оценка заявки, изменение заказа и результат качества остаются публичными;
+  - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability) и [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight), поскольку каждая оценка заявки, изменение заказа и результат качества остаются публичными;
 - Принципы главы второй:
   - [Структура рынка](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [Глава два §19.1.1 Что должны делать стимулы](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

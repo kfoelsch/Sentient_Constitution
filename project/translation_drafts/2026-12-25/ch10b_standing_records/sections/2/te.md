@@ -26,8 +26,8 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైల్ వర్తించే స్తంభాలు:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): స్థితి నిర్ధారించిన వాస్తవాలపై ఆధారపడుతుంది కనుక ఘనత, నింద సరైన పక్షానికి చెందుతాయి;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ఎవరైనా ఆధారపడే ముందు వాస్తవాలను ధ్రువీకరించి రాస్తారు;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): స్థితి నిర్ధారించిన వాస్తవాలపై ఆధారపడుతుంది కనుక ఘనత, నింద సరైన పక్షానికి చెందుతాయి;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ఎవరైనా ఆధారపడే ముందు వాస్తవాలను ధ్రువీకరించి రాస్తారు;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైల్ సేవ చేసే రెండు లక్ష్యాలు:
     - [Flourishing](core_00.000_preamble.md#flourishing): వదంతి లేదా ప్రజాదరణతో సంవేదనాశీలుని నిర్ణయించరు;
     - [Continuity](core_00.000_preamble.md#continuity): విశ్వసనీయ రికార్డులు కాలంతో స్థితి వ్యవస్థ నమ్మకాన్ని కాపాడతాయి;

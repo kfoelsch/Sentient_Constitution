@@ -25,9 +25,9 @@
 
 - 전문:
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 담당하는 요소들.
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 모든 구속력 있는 선택은 확인 가능한 결과 기록을 남긴다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 결과는 독립적 검증에 개방된다.
-    - [참여](definitions/apex_participation_leg.md#participation): 영향을 받는 이들은 구속력 있는 선택 전에 의견을 제시한다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 모든 구속력 있는 선택은 확인 가능한 결과 기록을 남긴다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 결과는 독립적 검증에 개방된다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 영향을 받는 이들은 구속력 있는 선택 전에 의견을 제시한다.
   - [두 헌법적 목적](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목적.
     - [번영](core_00.000_preamble.md#flourishing): 감응 주체는 자신을 구속하는 선택에 공정하게 발언한다.
     - [연속성](core_00.000_preamble.md#continuity): 모든 측이 신뢰할 수 있는 절차로 분쟁을 해결한다.

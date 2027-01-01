@@ -27,20 +27,20 @@
   - [§7 மேலனுப்பல் சங்கிலி, திறன் மற்றும் அவசர வாரிசுரிமை](#7-escalation-chain-capacity-and-emergency-succession) (*தவறிய காலச்சாளரம் தீர்ப்புவரை பின்பற்றும் சங்கிலி*).
 - நான்மக் கால்(கள்): **காலந்தவறாமை** (குறுக்கு-வெட்டு அமலாக்கம்); **பங்கேற்பு** மற்றும் **மேற்பார்வை** (அணுகத்தக்க நுழைவும் வெளியிடப்பட்ட மைல்கற்களும்). முதன்மை நோக்கம்(கள்): **செழிப்பு** மற்றும் **தொடர்ச்சி**.
 - உடன் வாசிக்க: காலத்தன்மை அளவீட்டுக் குடும்பம் (*சரியான நேரத் தீர்வும் தாமத எதிர்ப்பு ஒழுங்கும் தீர்வுப் பாதையும்*);
-  - [பொருண்மைத் தீர்மானம்](definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-  - [காலந்தவறாத் தீர்வு](definitions/accountability_and_redress.md#defa-s123-timely-resolution);
-  - [தீர்வுப் பாதைகளின் கைப்பற்றுதல்](definitions/capture_and_resistance.md#capture-of-resolution-pathways);
-  - [அரசியலமைப்புத் திறன்](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
+  - [பொருண்மைத் தீர்மானம்](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality);
+  - [காலந்தவறாத் தீர்வு](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution);
+  - [தீர்வுப் பாதைகளின் கைப்பற்றுதல்](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways);
+  - [அரசியலமைப்புத் திறன்](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
 - பொறுப்பாளர் வாயில் (செயலாக்கமற்றது): அடுத்த படி அட்டை: [செயல் பொறுப்பான நிர்வாகக் கூற்று (சரத்து XXV-C)](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [காலந்தவறாத் தீர்வு](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [பொருண்மைத் தீர்மானம்](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [தீர்வுப் பாதைகளின் கைப்பற்றுதல்](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [அரசியலமைப்புத் திறன்](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-c)
+- [காலந்தவறாத் தீர்வு](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
+- [பொருண்மைத் தீர்மானம்](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [தீர்வுப் பாதைகளின் கைப்பற்றுதல்](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [அரசியலமைப்புத் திறன்](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-c)
 
 </details>
 

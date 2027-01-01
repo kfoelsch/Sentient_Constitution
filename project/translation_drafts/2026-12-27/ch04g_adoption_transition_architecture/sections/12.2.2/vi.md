@@ -8,7 +8,7 @@
 <a id="1222-restraint-records"></a>
 ##### 12.2.2 Hồ sơ Kiềm chế
 
-Mỗi khiếu nại vi phạm nghĩa vụ kiềm chế có [Hồ sơ Kiềm chế](definitions/adoption_and_transition.md#defc-i45-restraint-record) riêng:
+Mỗi khiếu nại vi phạm nghĩa vụ kiềm chế có [Hồ sơ Kiềm chế](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record) riêng:
 
 - **Ai mở:** Người được kế hoạch nêu để nhận khiếu nại mở Hồ sơ Kiềm chế khi nhận được.
 - **Nội dung:**
@@ -17,4 +17,4 @@ Mỗi khiếu nại vi phạm nghĩa vụ kiềm chế có [Hồ sơ Kiềm ch�
   - việc đã làm trong lúc đó, như dừng hành vi, ngăn chặn tạm thời hoặc bảo tồn; và
   - kết quả.
 - **Đếm trong sổ:** Sổ đếm mọi Hồ sơ Kiềm chế. Quy tắc riêng tư trong [§11.2.3 Cách Đánh giá và Công bố Kết quả](#1123-how-results-are-judged-and-published) áp dụng cho số đếm và thông tin về mọi chủ thể.
-- **Không phải kết luận vi phạm:** Hồ sơ Kiềm chế cho thấy cáo buộc và việc đã làm. Tự nó không chứng minh vi phạm và không phải [Hồ sơ Tư cách](definitions/standing.md#defa312-standing-record).
+- **Không phải kết luận vi phạm:** Hồ sơ Kiềm chế cho thấy cáo buộc và việc đã làm. Tự nó không chứng minh vi phạm và không phải [Hồ sơ Tư cách](definitions/subcore_03.accountability_standing.md#defa312-standing-record).

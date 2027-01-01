@@ -31,7 +31,7 @@
     - Zarar gerçek ama daha azsa, örneğin kozmetolojide kimyasal yanık veya enfeksiyon ya da gıda işlemede gıda kaynaklı hastalık varsa onay belirtir.
 - **Sınamalar ve inceleme:**
   - **Önlenebilir Yük sınaması (daha hafifi korumaz):**
-    - Lisans veya onay, onu alması gereken duyarlı varlığa uyum maliyeti getirir; bu nedenle ancak [Önlenebilir Yük](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) değilse geçerlidir.
+    - Lisans veya onay, onu alması gereken duyarlı varlığa uyum maliyeti getirir; bu nedenle ancak [Önlenebilir Yük](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) değilse geçerlidir.
     - Gerekliliği benimseyen organ, Kamu Risk Ofisinin bulgusuna dayanarak bunun gerekli ve zararla orantılı olduğunu gösterir; çünkü açıklama, kayıt, korunan unvan, ev sahipliği yapan veya işe alan İşleten Tarafın görevi ve öğrencilerin gözetimi risk altındakileri korumaz.
     - Sınama listelenen her eylem ve uygulama düzeyine uygulanır.
     - Bulgudaki zarar ne kadar küçükse daha hafif önlemin yeterli olma olasılığı o kadar yüksektir.
@@ -72,7 +72,7 @@
     - Öğrenci lisans veya onay sahibi gözetiminde hareket edebilir.
     - Acil eylem veya sahibine zamanında ulaşılamayan eylem engellenmez.
   - **Zamanlama ve yenileme:**
-    - Karar [Madde XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Zamanında Çözüm ve Gecikme Karşıtı Taban*) süresine uyar; ücret ve bekleme engel olamaz ([Önlenebilir Yük](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+    - Karar [Madde XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Zamanında Çözüm ve Gecikme Karşıtı Taban*) süresine uyar; ücret ve bekleme engel olamaz ([Önlenebilir Yük](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
     - Her incelemede gereklilik ancak ofis bulguyu yeniler ve Önlenebilir Yük gerekçesi yeniden gösterilirse sürer; kaçırılan inceleme üst hatta gider ve gerekliliği bitirmez (*Düzenli inceleme*). Sonuçlar yayımlanır.
 
 **Güvenceler:**

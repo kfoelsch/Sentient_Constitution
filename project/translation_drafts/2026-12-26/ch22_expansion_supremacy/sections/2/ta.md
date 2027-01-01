@@ -16,8 +16,8 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பு நாற்கூறு](core_00.000_preamble.md#constitutional-tetrad): இவ்வத்தியாயம் தாங்கும் கூறுகள்:
-    - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): அரசியலமைப்பு பிற சட்டத்தின் பின்னால் மறைவதோ அதை இரகசியமாக மீறுவதோ இல்லை;
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): பிற சட்டத்துடனான உறவு அனைவரும் காணும்படி கூறப்படுகிறது;
+    - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): அரசியலமைப்பு பிற சட்டத்தின் பின்னால் மறைவதோ அதை இரகசியமாக மீறுவதோ இல்லை;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): பிற சட்டத்துடனான உறவு அனைவரும் காணும்படி கூறப்படுகிறது;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இவ்வத்தியாயம் சேவையாற்றும் இரு நோக்கங்களும்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): அரசியலமைப்பு பொருந்துமிடமெல்லாம் உணர்வுடைய உயிர்கள் தம் பாதுகாப்பைப் பெறுகின்றன;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): அரசியலமைப்பு முழுமையாக இருந்தபடியே வளர முடியும்;

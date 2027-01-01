@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">অনুসরণযোগ্যতা</span></strong></summary>
 
-- পূর্বসূত্র: [অধ্যায় একুশ §10.1 সংশোধনের সময় সর্বোচ্চতা ও চ্যালেঞ্জের অধিকারের ধারাবাহিকতা](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) সংশোধনের সময় সর্বোচ্চতার ধারাবাহিকতা; [অধ্যায় তিন *কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ ক্রম*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)।
+- পূর্বসূত্র: [অধ্যায় একুশ §10.1 সংশোধনের সময় সর্বোচ্চতা ও চ্যালেঞ্জের অধিকারের ধারাবাহিকতা](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) সংশোধনের সময় সর্বোচ্চতার ধারাবাহিকতা; [অধ্যায় তিন *কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ ক্রম*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)।
 - উপধারাসমূহ: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation)।
 - নিম্নসূত্র: [§6](#6-disputes-involving-external-legal-orders) বাহ্যিক ট্রাইব্যুনাল ও সংরক্ষিত অভ্যন্তরীণ পর্যালোচনার পথ; [অধ্যায় বিশ](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) অভ্যন্তরীণ ক্রমের কৌশলে পশ্চাদপসরণ নিষেধ।
-- একসঙ্গে পড়ুন: §4.1-এর কার্যকর পাঠে সংযুক্ত [অধ্যায় তিন *কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ ক্রম*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)।
+- একসঙ্গে পড়ুন: §4.1-এর কার্যকর পাঠে সংযুক্ত [অধ্যায় তিন *কর্তৃত্বের স্তরবিন্যাস ও অভ্যন্তরীণ ক্রম*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)।
 </details>
 
 <br>

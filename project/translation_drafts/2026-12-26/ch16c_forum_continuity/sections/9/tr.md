@@ -13,7 +13,7 @@
 Kapasite olağan işleyişe yetmiyorsa merciler şunları önceliklendirmelidir:
 
 - yakın yaşam kaybı veya geri döndürülemez zarar konularını;
-- gecikirse muhtemelen olanaksızlaşacak [Kanıt Koruma](definitions/transparency_and_audit.md#defo13-evidence-preservation) ihtiyaçlarını;
+- gecikirse muhtemelen olanaksızlaşacak [Kanıt Koruma](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ihtiyaçlarını;
 - **süratli inceleme aralığında** incelenmesi gereken gözaltı, el koyma, dışlama veya benzer zorlayıcı önlemleri ([On altıncı Bölüm §5 Zamanında Çözüm, Maddilik Düzeyleri ve Gecikmeyi Önleme Disiplini](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Süratli inceleme*));
 - yasal esas yargılamasını engelleyen heyet kurulamaması ve kendi kendini yargılama konularını;
 - gecikmenin fiilî giderimi öngörülebilir biçimde yok edeceği konuları.

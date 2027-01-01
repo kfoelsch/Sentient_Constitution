@@ -25,9 +25,9 @@
 
 - 序言：
   - [宪制四要素](core_00.000_preamble.md#constitutional-tetrad)：
-    - [及时性](definitions/apex_timeliness_leg.md#timeliness)：主管机构无法履行时，职能仍继续；
-    - [问责](definitions/apex_accountability_leg.md#accountability)：工作所属机构支付移交费用并承担责任；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：任何一方均不选择接收者，接收者不接受指示；
+    - [及时性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：主管机构无法履行时，职能仍继续；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：工作所属机构支付移交费用并承担责任；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：任何一方均不选择接收者，接收者不接受指示；
   - [两项宪制目标](core_00.000_preamble.md#two-constitutional-aims)：[连续性](core_00.000_preamble.md#continuity)，因为公共职能在主管机构失效后仍然存在；
 - 第二章原则：
   - [§15.7 错过时限时升级处理](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)；

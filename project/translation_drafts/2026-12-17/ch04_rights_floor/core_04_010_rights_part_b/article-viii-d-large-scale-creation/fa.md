@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف · ارزیابی · انطباق</span></strong></summary>
 
-- [رضایت برای نمونه‌سازی](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [رضایت برای نمونه‌سازی](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@
   - چگونگی تأمین کف حقوق هر یک، از جمله مراقبت، انرژی، رایانش، مسکن و آموزش بر حسب نیاز؛
   - چگونگی تداوم حمایت در صورت شکست یا کناره‌گیری آفریننده، تا هیچ موجودی برای بقا یا ادامه کار به او وابسته نباشد؛
   - چگونگی شکل‌گیری ارزش‌ها و توانایی‌هایشان و اینکه چه کسی مستقلانه نمایندگی‌شان می‌کند.
-- بررسی‌کننده: بیرون از [خط کنترل مادی](definitions/governance_architecture.md#defa-s48-material-control-line) آفریننده است و مرجع رسیدگی‌کننده طبق فصل پانزدهم (استانداردها، ارجاع و پرونده‌های مراجع) او را منصوب می‌کند. تصمیم در همان مرجع قابل اعتراض است.
+- بررسی‌کننده: بیرون از [خط کنترل مادی](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) آفریننده است و مرجع رسیدگی‌کننده طبق فصل پانزدهم (استانداردها، ارجاع و پرونده‌های مراجع) او را منصوب می‌کند. تصمیم در همان مرجع قابل اعتراض است.
 - دامنه بررسی: تنها حقوق، حمایت و استقلال آفریدگان را می‌سنجد و باید برنامه واجد شرایط را تأیید کند. پیش‌بینی، پرسش یا سنجش نحوه رأی دادن کسی یا محدود کردن آفرینش برای حفظ توازن سیاسی مجاز نیست.

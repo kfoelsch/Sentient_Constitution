@@ -16,8 +16,8 @@ Yeni haklar ve daha güçlü güvenceler, anlayış geliştikçe metnin iyileşe
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu bölümün taşıdığı dayanaklar:
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): Anayasa başka hukukun arkasına saklanmaz veya onu gizlice geçersiz kılmaz;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): başka hukukla ilişkisi herkesin görebileceği biçimde belirtilir;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): Anayasa başka hukukun arkasına saklanmaz veya onu gizlice geçersiz kılmaz;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): başka hukukla ilişkisi herkesin görebileceği biçimde belirtilir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bölümün hizmet ettiği iki amaç:
     - [Gelişip Serpilme](core_00.000_preamble.md#flourishing): Anayasanın uygulandığı her yerde duyarlı varlıklar korumalarını sürdürür;
     - [Süreklilik](core_00.000_preamble.md#continuity): Anayasa bütünlüğünü koruyarak büyüyebilir;

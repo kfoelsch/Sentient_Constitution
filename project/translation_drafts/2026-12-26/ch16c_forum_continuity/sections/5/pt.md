@@ -14,7 +14,7 @@ Em todo modo degradado ou de emergência, o sistema deve preservar no mínimo:
 
 - a entrada de assuntos urgentes;
 - a autoridade de alívio provisório de emergência;
-- encaminhamento ou triagem suficiente para identificar casos do Piso de Direitos, de [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation) e críticos à segurança;
-- preservação de registros e cadeia de custódia conforme [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- encaminhamento ou triagem suficiente para identificar casos do Piso de Direitos, de [Preservação de provas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) e críticos à segurança;
+- preservação de registros e cadeia de custódia conforme [Preservação de provas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - uma via para contestar ordens de emergência;
 uma via para restaurar a revisão ordinária quando viável.

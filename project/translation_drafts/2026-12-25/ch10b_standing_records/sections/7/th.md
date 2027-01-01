@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*เวทีเปิด ปรับ แก้ หรือพักได้*);
   - **นิยามและหลักฐาน:**
     - [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*บันทึก ยืนยัน และสืบได้*);
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*สายการดูแลหลักฐาน*).
+    - [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*สายการดูแลหลักฐาน*).
 - - องค์ประกอบสี่: **ความรับผิดชอบ** (ผู้รับผิดแต่ละรายการ) **การกำกับ** (ไม่ตรวจข้ออ้างตนเอง) เป้าหมายหลัก **ความรุ่งเรือง** และ **ความต่อเนื่อง**
 - อ่านร่วมกับ:
   - **กฎบัตรระบบและสถาบัน:**
-    - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) and
-    - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*เอกสารขอบเขตเผยแพร่ที่แผนบทบาทระบุผู้เปิดและผู้ดูแล*);
+    - [*System Charter*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) and
+    - [*Institutional Charter*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*เอกสารขอบเขตเผยแพร่ที่แผนบทบาทระบุผู้เปิดและผู้ดูแล*);
     - [บท 5 §6 แผนที่บทบาทกฎบัตรและการดูแลบันทึกยืน](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*เนื้อหา การทบทวน และแบบจัดตั้งกฎบัตร*) — ช่องการเก็บบันทึกสถานะ
   - **ที่นั่งและแผนบทบาท:**

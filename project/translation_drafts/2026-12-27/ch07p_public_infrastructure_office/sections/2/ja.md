@@ -25,7 +25,7 @@
 **根拠:**
 
 - 前文:
-  - [憲法四要素](core_00.000_preamble.md#constitutional-tetrad): [説明責任](definitions/apex_accountability_leg.md#accountability) and [監督](definitions/apex_oversight_leg.md#oversight), 資産状態、事業費、準備金の引出しが公表され監査されるため;
+  - [憲法四要素](core_00.000_preamble.md#constitutional-tetrad): [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability) and [監督](definitions/subcore_03.apex_oversight_leg.md#oversight), 資産状態、事業費、準備金の引出しが公表され監査されるため;
   - [二つの憲法目的](core_00.000_preamble.md#two-constitutional-aims): [継続性](core_00.000_preamble.md#continuity) and [繁栄](core_00.000_preamble.md#flourishing), 共有インフラが維持され、低迷期に持続的な生産能力が生まれるため;
 - 第2章:
   - [第2章 §9.1 生産能力](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

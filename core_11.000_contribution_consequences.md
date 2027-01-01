@@ -67,8 +67,8 @@ Recognition alone is thin. Work that ends a shortage should also leave the one w
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): sentients who contribute see that their good work counts;
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): contribution is credited only when verified;
+    - [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): sentients who contribute see that their good work counts;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): contribution is credited only when verified;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): good work is encouraged without letting it buy past harm;
     - [Continuity](core_00.000_preamble.md#continuity): rewarding verified contribution builds the shared systems everyone depends on;
@@ -201,7 +201,7 @@ Contribution benefits attach to work on these terms:
 
 Each needed-work list says which of these it offers for each entry, and always offers the first. The seventh follows any verified contribution, whatever a list offers:
 
-1. **Fair pay:** money for the work, at a rate that meets [Fair Compensation](z_subcore_definitions/labor_and_economic_floor.md#defc13-fair-compensation) and is published before the work starts. This includes care, repair, and upkeep of shared places that have often gone unpaid. A contributor may choose to volunteer, and is never asked to. <!-- structure-density: keep -->
+1. **Fair pay:** money for the work, at a rate that meets [Fair Compensation](z_subcore_definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) and is published before the work starts. This includes care, repair, and upkeep of shared places that have often gone unpaid. A contributor may choose to volunteer, and is never asked to. <!-- structure-density: keep -->
 2. **A gain share:** where the work saves or improves more than was asked, part of that gain under section 4.3.
 3. **Paid learning:** training for listed work is free, with living costs paid while it lasts. Work done under a sub-license counts toward the full license or clearance under [Subcore 11-A §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
 4. **Help to start:** grants, tools, premises, or a lease of public land for those who will supply what is missing, and a fair chance at a first contract under [Public Contracting Office §5 Past-Performance Ledger and New-Entrant Fairness](z_subcore_offices/subcore_07.finance_contracting.md#5-past-performance-ledger-and-new-entrant-fairness).
@@ -220,7 +220,7 @@ A gain share rewards work that leaves more behind than it was paid for, on these
   - **Counting in money:** a gain counted in money is compared with 25 LEQU by valuing sentient time at a fair wage, as [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*) does.
   - **No paying twice:** where a fee under that Article already pays for the same gain, only the difference is paid.
 - **How it is paid and checked:**
-  - **Paid when it lasts:** by default, half is paid when the gain is verified. The other half is paid once the gain has lasted a full [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and is held until then as [Public Compensation Office §6 Deferred Rewards](z_subcore_offices/subcore_07.finance_compensation.md#6-deferred-rewards) holds deferred rewards. It is reduced if the gain fades.
+  - **Paid when it lasts:** by default, half is paid when the gain is verified. The other half is paid once the gain has lasted a full [funding cycle](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle), and is held until then as [Public Compensation Office §6 Deferred Rewards](z_subcore_offices/subcore_07.finance_compensation.md#6-deferred-rewards) holds deferred rewards. It is reduced if the gain fades.
   - **Shared by all who made it:** a team agrees in advance how to divide the gain share, and those who did support, care, or upkeep work are counted.
   - **Measured by others:** neither the contributor nor the program that pays verifies the gain. Where it is measured in LEQU, [Subcore 10-D §3.2 Limits on Using LEQU](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ) applies.
   - **Nothing for harm or hiding:** a gain made by cutting safety, pay, or supply, or by hiding a problem, earns nothing, under [Chapter Two §3.2.7 Anti-Reward for Anti-Constitutional Conduct](core_02.000_values_principles.md#327-anti-reward-for-anti-constitutional-conduct).
@@ -290,8 +290,8 @@ The cost of a use is the wellbeing it takes from others, in LEQU. It is the sum 
 Credit buys an earlier turn, on terms that keep every line fair:
 
 - **Where it may be used:**
-  - **Need goes first:** credit is used only after urgent need is met, and only for [publicly supplied](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i48-publicly-supplied) goods and services beyond what [Article III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*) and [Article IV](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*) owe to everyone.
-  - **Never for treatment or school:** it is never used for treatment or [foundational education](z_subcore_definitions/development_family_care.md#defp-i12-foundational-education). It may be used for [advanced education](z_subcore_definitions/development_family_care.md#defp-i13-advanced-education) among those who meet the entry standard.
+  - **Need goes first:** credit is used only after urgent need is met, and only for [publicly supplied](z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i48-publicly-supplied) goods and services beyond what [Article III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*) and [Article IV](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*) owe to everyone.
+  - **Never for treatment or school:** it is never used for treatment or [foundational education](z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-i12-foundational-education). It may be used for [advanced education](z_subcore_definitions/subcore_03.participation_development_family_care.md#defp-i13-advanced-education) among those who meet the entry standard.
   - **Places kept open:** by default, at least half of the places in each line are given without regard to credit.
 - **How a turn is bought:**
   - **A set cost, not a bid:** a sentient whose credit covers the cost may use priority. Among those who do, the longest wait goes first, and no one gains by offering more.
@@ -306,7 +306,7 @@ The whole balance is kept and fades together, so no one has to track the age of 
 
 - **One number:** credit earned is added to the balance when the contribution is verified, and credit spent is taken off. No record of how old each part is needs to be kept.
 - **One yearly step:** on one published day each year, every balance is multiplied by 0.933. Unused credit then loses half its value about every ten years, the half-life of section 3.1, and there is no separate cutoff for old contributions.
-- **Works on paper:** a [record custodian](z_subcore_definitions/governance_architecture.md#defa-s36-record-custodian) keeps an up-to-date offline copy of each balance. If the Standing Network fails, the custodian keeps the account by hand with the same three steps, and enters the changes when the network returns.
+- **Works on paper:** a [record custodian](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s36-record-custodian) keeps an up-to-date offline copy of each balance. If the Standing Network fails, the custodian keeps the account by hand with the same three steps, and enters the changes when the network returns.
 
 <a id="465-limits-on-credit"></a>
 ##### 4.6.5 Limits on Credit

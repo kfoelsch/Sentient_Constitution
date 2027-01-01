@@ -16,21 +16,21 @@
   - [5.1](#51-stewardship-direction),
   - [5.2](#52-ecosystem-value-orientation), и
   - [5.3](#53-public-institutions-supporting-stewardship); канонические определения требований попечения в
-  - [*Обязанность стратегического попечения*](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
-  - [*Обязанность проверки и исправления*](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty),
-  - [*Обязанность снижения бремени*](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), и
-  - [*Сбой попечения*](definitions/stewardship_and_trust.md#defc37-stewardship-failure), рассматриваемая через
-  - [**Def.C3** группа составных определений попечения](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), включая перекрестные ссылки на
+  - [*Обязанность стратегического попечения*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation),
+  - [*Обязанность проверки и исправления*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty),
+  - [*Обязанность снижения бремени*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty), и
+  - [*Сбой попечения*](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure), рассматриваемая через
+  - [**Def.C3** группа составных определений попечения](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity), включая перекрестные ссылки на
   - [Глава вторая §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) и (
-  - [*Устранимое бремя*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
-  - [*Производственный потенциал*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity);
-  - [*Конституционная эффективность*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) где применимо.
+  - [*Устранимое бремя*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
+  - [*Производственный потенциал*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity);
+  - [*Конституционная эффективность*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)) где применимо.
 - См. вместе с:
   - [Глава четвертая](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Минимум прав;
   - [Глава третья](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) for
-  - [*Производственный потенциал*](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity),
-  - [*Конституционная эффективность*](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
-  - [*Устранимое бремя*](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden), и определения обязанностей попечения, названные в тексте.
+  - [*Производственный потенциал*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity),
+  - [*Конституционная эффективность*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency),
+  - [*Устранимое бремя*](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden), и определения обязанностей попечения, названные в тексте.
 </details>
 
 <br>
@@ -43,9 +43,9 @@
 
 Такое согласование действует во времени, на разных уровнях классификации и через федеративные границы, **в пределах полномочий по созданию правил** согласно разделу 3 этой главы.
 
-Требования попечения для этого раздела изложены в **Главе третьей** под следующими названиями и обязательны здесь для попечителей в пределах полномочий. **Обязанность стратегического попечения** и **Сбой попечения** читаются вместе через группу [**Попечение, дисциплина управления и потенциал общих систем**](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity).
+Требования попечения для этого раздела изложены в **Главе третьей** под следующими названиями и обязательны здесь для попечителей в пределах полномочий. **Обязанность стратегического попечения** и **Сбой попечения** читаются вместе через группу [**Попечение, дисциплина управления и потенциал общих систем**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity).
 
-- [**Обязанность стратегического попечения**](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
-- [**Обязанность проверки и исправления**](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
-- [**Обязанность снижения бремени**](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
-- [**Сбой попечения**](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
+- [**Обязанность стратегического попечения**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [**Обязанность проверки и исправления**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [**Обязанность снижения бремени**](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [**Сбой попечения**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)

@@ -25,7 +25,7 @@
 **근거:**
 
 - 전문:
-  - [헌법 사중체](core_00.000_preamble.md#constitutional-tetrad): [책임성](definitions/apex_accountability_leg.md#accountability) and [감독](definitions/apex_oversight_leg.md#oversight), 자산 상태, 사업 비용, 준비금 인출을 공개하고 감사하기 때문에;
+  - [헌법 사중체](core_00.000_preamble.md#constitutional-tetrad): [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability) and [감독](definitions/subcore_03.apex_oversight_leg.md#oversight), 자산 상태, 사업 비용, 준비금 인출을 공개하고 감사하기 때문에;
   - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims): [연속성](core_00.000_preamble.md#continuity) and [번영](core_00.000_preamble.md#flourishing), 공유 시설을 유지하고 침체기에 지속적인 생산 역량을 만들기 때문에;
 - 제2장:
   - [제2장 §9.1 생산 역량](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">సంబంధిత సూచనలు</span></strong></summary>
 
-- ఎగువ సంబంధం: [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- ఎగువ సంబంధం: [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - కలిపి చదవాలి: [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -20,7 +20,7 @@
 
 *సరళంగా చెప్పాలంటే, చిన్న వ్యాపారం తన వ్యవహారాలను తానే నడుపుతుంది. రేఖ దాటే చర్యకు మాత్రమే రాజ్యాంగ స్థానాలు అవసరం. పదేపదే వర్తించే విధానాన్ని ఒక్కసారే లెక్కిస్తారు.*
 
-ఒకరు లేదా కొద్దిమంది సెంటియెంట్లు నడిపే చిన్న వ్యాపారం [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ప్రకారం చర్య రేఖను దాటనంత వరకు రాజ్యాంగ స్థానాలు పెట్టకుండా తన వ్యవహారాలను నిర్ణయిస్తుంది.
+ఒకరు లేదా కొద్దిమంది సెంటియెంట్లు నడిపే చిన్న వ్యాపారం [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ప్రకారం చర్య రేఖను దాటనంత వరకు రాజ్యాంగ స్థానాలు పెట్టకుండా తన వ్యవహారాలను నిర్ణయిస్తుంది.
 
 - **సొంత నిర్ణయాలు:** వ్యాపారం మార్కెట్ నిబంధనలను రూపొందించలేక, దానితో వ్యవహరించేవారు తప్పుకోగలిగితే కిందివి ముఖ్యమైన కట్టుబాటు చర్యలు కావు.
   - ఏమి తయారు చేస్తుంది లేదా విక్రయిస్తుంది

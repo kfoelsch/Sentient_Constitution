@@ -26,8 +26,8 @@
 
 - முன்னுரை:
   - [அரசியலமைப்பு நான்மை](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு ஏற்கும் கூறுகள்:
-    - [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability): நிலை உறுதிசெய்த உண்மைகளைச் சார்வதால் அங்கீகாரமும் பழியும் சரியான தரப்பைச் சேர்கின்றன;
-    - [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight): எவரும் சாருமுன் உண்மைகள் சரிபார்க்கப்பட்டுப் பதிவாகின்றன;
+    - [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability): நிலை உறுதிசெய்த உண்மைகளைச் சார்வதால் அங்கீகாரமும் பழியும் சரியான தரப்பைச் சேர்கின்றன;
+    - [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight): எவரும் சாருமுன் உண்மைகள் சரிபார்க்கப்பட்டுப் பதிவாகின்றன;
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு சேவைசெய்யும் இரு நோக்கங்கள்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): எந்த உயிரியும் வதந்தி அல்லது புகழால் மதிப்பிடப்படுவதில்லை;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): நம்பகமான பதிவுகள் நிலை அமைப்பைக் காலப்போக்கில் நம்பத்தகுந்ததாக வைத்திருக்கின்றன;

@@ -17,7 +17,7 @@
   - [باب تئیسواں §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*نمونہ آئین؛ کون اختیار کر سکتا ہے؛ اختیار نہ کرنے کا نفاذ کے لیے مطلب*)۔
 - ذیلی حصے: [§7.1](#71-non-displacement-and-limited-binding-effect); [§7.2](#72-alignment-when-used-within-external-legal-frameworks).
 - بعد میں: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) صرف یہاں بیان کردہ محدود پابند اثر کے اندر لاگو ہیں؛ [باب اکیس §12](core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12) اختیار کا واحد طریقہ ہے۔
-- ساتھ پڑھیں: [اختیار کی ترتیب اور داخلی درجہ بندی](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*درست ماخذ، اختیار اور حکمرانی کی سطح کے دائرے میں بالادستی*)؛ [باب تئیسواں §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*جزوی اختیار ادارے کی موجودہ زمین، مشاورت یا FPIC ذمہ داریاں نہ گھٹائے*)۔
+- ساتھ پڑھیں: [اختیار کی ترتیب اور داخلی درجہ بندی](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*درست ماخذ، اختیار اور حکمرانی کی سطح کے دائرے میں بالادستی*)؛ [باب تئیسواں §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5)(*جزوی اختیار ادارے کی موجودہ زمین، مشاورت یا FPIC ذمہ داریاں نہ گھٹائے*)۔
 </details>
 
 <br>

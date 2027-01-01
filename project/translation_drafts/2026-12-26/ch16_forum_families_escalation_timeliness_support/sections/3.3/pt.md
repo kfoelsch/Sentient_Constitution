@@ -20,7 +20,7 @@
 **Matérias ilustrativas.** Esta família inclui impugnações sobre:
 - mandato institucional, ação permitida ou função encarregada;
 - limites do âmbito supervisionado e classificação conforme documentos adotados;
-- âmbito da [Carta Institucional](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), autoridade para emendá-la, divergência entre a Carta Institucional e a conduta, ou operação fora do âmbito autorizado;
+- âmbito da [Carta Institucional](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), autoridade para emendá-la, divergência entre a Carta Institucional e a conduta, ou operação fora do âmbito autorizado;
 - cumprimento e desempenho de deveres institucionais conforme **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*Desenho institucional, separação de poderes e custódia da autoridade*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*Obrigações institucionais ligadas à classificação*) e as camadas afins;
 - execução local de padrões compartilhados transjurisdicionais ou transinstitucionais;
 - o nível de confiança que um adotante estende a outro, contestado por um ser senciente sob sua autoridade e não pelo outro adotante ([Capítulo Treze §3.4 Verificações entre adotantes e níveis de confiança](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));

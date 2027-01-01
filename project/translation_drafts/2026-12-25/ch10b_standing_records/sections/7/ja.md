@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*フォーラムは開設、更新、訂正、取り置きが可能*);
   - **定義と証拠:**
     - [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) (*記録、検証、追跡可能性*);
-    - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*証拠保管連鎖*).
+    - [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*証拠保管連鎖*).
 - - 四要素：**説明責任**（各記入に責任者）、**監督**（自分の主張を自ら検証しない）。主な目的：**繁栄**と**継続性**。
 - 併読:
   - **システム・制度憲章:**
-    - [*System Charter*](definitions/systems_institutions_charters.md#defc-s911-system-charter) and
-    - [*Institutional Charter*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*憲章役割図が範囲の開設権限者と保管者を指定する公表文書*);
+    - [*System Charter*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) and
+    - [*Institutional Charter*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*憲章役割図が範囲の開設権限者と保管者を指定する公表文書*);
     - [章 5 §6 憲章役割図と地位記録の保管](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6**（*システム・機関憲章の内容、審査、形成様式*）— 地位記録保管欄；
   - **席と役割図:**

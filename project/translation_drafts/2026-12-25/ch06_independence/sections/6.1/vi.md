@@ -7,7 +7,7 @@
 
 #### 6.1 Những gì bản đồ phải nêu
 
-Mỗi bên áp dụng thuộc Lớp L trở lên thực hiện hành vi ràng buộc trọng yếu phải duy trì [Sơ đồ vai trò của Hiến chương](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) đã công bố, có thể kiểm toán và bị phản đối, trong đó nêu:
+Mỗi bên áp dụng thuộc Lớp L trở lên thực hiện hành vi ràng buộc trọng yếu phải duy trì [Sơ đồ vai trò của Hiến chương](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) đã công bố, có thể kiểm toán và bị phản đối, trong đó nêu:
 
 - chức vụ, vai trò hoặc quy trình nào đảm nhiệm từng vị trí;
 - các hành vi và phạm vi mà phân công đó áp dụng;

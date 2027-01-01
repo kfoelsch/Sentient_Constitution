@@ -25,9 +25,9 @@
 
 - Преамбула:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): элементы, которые поддерживает этот файл:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): каждый дар прослеживается до реального источника,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): независимый орган решает запросы о защите личности и проверяет повышенные пределы,
-    - [Participation](definitions/apex_participation_leg.md#participation): разрешающее сообщество решает, кто управляет, без внешних денег,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): каждый дар прослеживается до реального источника,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): независимый орган решает запросы о защите личности и проверяет повышенные пределы,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): разрешающее сообщество решает, кто управляет, без внешних денег,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит файл:
     - [Flourishing](core_00.000_preamble.md#flourishing): управляющие отвечают перед чувствующими существами, которым служат, а не перед спонсорами,
     - [Continuity](core_00.000_preamble.md#continuity): проверка выявляет новые каналы влияния до их закрепления,

@@ -39,7 +39,7 @@
 
 **گواهی سامانه‌های منابع مشترک:**
 
-- وقتی نظام‌های اثرگذار مادی زیرساخت مشترک یا وابستگی‌های بنیادینی را که نظام‌ها یا حس‌مندان دیگر به آن‌ها اتکا دارند تخصیص، مسیر، تأمین، یا از آن استخراج کنند، [گواهی هم‌راستایی نظام](definitions/system_certification.md#defc-s81-system-alignment-certification) زیر [زیرهسته 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) اعمال می‌شود.
+- وقتی نظام‌های اثرگذار مادی زیرساخت مشترک یا وابستگی‌های بنیادینی را که نظام‌ها یا حس‌مندان دیگر به آن‌ها اتکا دارند تخصیص، مسیر، تأمین، یا از آن استخراج کنند، [گواهی هم‌راستایی نظام](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) زیر [زیرهسته 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) اعمال می‌شود.
   - **رده، عمق بررسی را تعیین می‌کند:** میزان بررسی به [زیرهسته 8-B — رده سامانه](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) بستگی دارد؛ رده بر پایهٔ کارکرد واقعی نظام، میزان اتکای دیگران به آن، و پیامدهای احتمالی تعیین می‌شود، نه نامی که گرداننده بر آن می‌گذارد.
   - **ردهٔ بالاتر، شاهد قوی‌تر:** هرچه رده بالاتر باشد، نظام باید شواهد قوی‌تری ارائه کند که [زیرهسته 8-B — بازگرداندن سهم منصفانه](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation)، و بررسی‌ها نیز باید پرتکرارتر باشند.
   - **رشد، بازرده‌بندی می‌خواهد:** اگر اتکای دیگران به نظام بیشتر شود، نظام باید در ردهٔ بالاتر بازرده‌بندی و دوباره گواهی شود.

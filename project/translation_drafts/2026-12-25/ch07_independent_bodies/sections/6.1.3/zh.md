@@ -7,7 +7,7 @@
 
 ##### 6.1.3 单向统计
 
-依 [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)，数据可从任何来源流入统计，但绝不反向用于对付数据所描述的主体。
+依 [One-Way Statistics Rule](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule)，数据可从任何来源流入统计，但绝不反向用于对付数据所描述的主体。
 
 - **数据流向：**
   - **流入：** 任何来源，包括违规认定、案件档案、执法行为和事件报告，均可计入统计、研究或衡量。

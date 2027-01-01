@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">İzlenebilirlik</span></strong></summary>
 
 - Kaynak: [Madde XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Aşamalı benimseme ve haklar tabanının sürekliliği*) ve [Madde XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Başarısızlıkta çıkış yolları, temelin yeniden belirlenmesi ve izlenebilirlik*).
-- Birlikte okuyun: [Benimseme geçişi aşama ölçütleri](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) ve [Benimseme Şartı](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- Birlikte okuyun: [Benimseme geçişi aşama ölçütleri](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) ve [Benimseme Şartı](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 
 </details>
 

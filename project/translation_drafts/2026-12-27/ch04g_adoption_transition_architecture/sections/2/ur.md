@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بالائی ماخذ: [آرٹیکل XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*قبولیت کی منتقلی کا آئین اور ہجرت کی حکمرانی*).
-- ساتھ پڑھیں: [قبولیت کی منتقلی](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- ساتھ پڑھیں: [قبولیت کی منتقلی](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@
 **باب دوم کے اصول**
 
 - تمہید:
-  - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims) — [فروغ](definitions/apex_flourishing_aim.md#flourishing-constitutional) and [تسلسل](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims) — [فروغ](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) and [تسلسل](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad) — شرکت، نگرانی، جواب دہی اور بروقتی;
 - باب دوم کے اصول:
   - [§3 بنیادی مقصد: بہبود](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); and

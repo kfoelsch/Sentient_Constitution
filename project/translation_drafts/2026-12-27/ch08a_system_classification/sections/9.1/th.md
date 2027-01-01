@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 ส่งข้อโต้แย้งที่ใด
 
-ข้อวินิจฉัยการจัดชั้นตาม [สาระสำคัญเฉพาะด้าน](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) โต้แย้งผ่านเส้นทางเดิมโดยไม่เพิ่มสำนักงาน เวที หรือค่าธรรมเนียม:
+ข้อวินิจฉัยการจัดชั้นตาม [สาระสำคัญเฉพาะด้าน](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) โต้แย้งผ่านเส้นทางเดิมโดยไม่เพิ่มสำนักงาน เวที หรือค่าธรรมเนียม:
 
 - **สำหรับระบบ:** [CS-8.305 §7.4 โต้แย้งบันทึกการจัดชั้นระบบ](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
 - **สำหรับสถาบัน:**

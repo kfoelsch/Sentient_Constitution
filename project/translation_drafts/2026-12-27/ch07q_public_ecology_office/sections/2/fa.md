@@ -25,7 +25,7 @@
 **مبانی:**
 
 - دیباچه:
-  - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): [پاسخگویی](definitions/apex_accountability_leg.md#accountability) and [نظارت](definitions/apex_oversight_leg.md#oversight), زیرا وضعیت و نتایج بوم‌شناختی علنی سنجش و حسابرسی می‌شوند;
+  - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability) and [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight), زیرا وضعیت و نتایج بوم‌شناختی علنی سنجش و حسابرسی می‌شوند;
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): [تداوم](core_00.000_preamble.md#continuity) and [شکوفایی](core_00.000_preamble.md#flourishing), زیرا سامانه‌های زنده بهبود می‌یابند و موجودات در رکود کار شایسته می‌گیرند;
 - فصل دوم:
   - [§4 ایمنی](core_02.000_values_principles.md#4-safety-harm-constraint);

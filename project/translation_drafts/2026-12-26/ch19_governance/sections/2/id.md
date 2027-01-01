@@ -16,10 +16,10 @@ Setiap sistem aturan bergantung pada wewenang seseorang untuk membuatnya. Jika w
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa bab ini:
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): mereka yang diperintah ikut menentukan siapa dan bagaimana mereka diperintah;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): kekuasaan memerintah harus diperoleh, dipertahankan secara sah, dan dipertanggungjawabkan;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): legitimasi terbuka untuk ditinjau, bukan sekadar diklaim;
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): wewenang berakhir atau diperbarui tepat waktu, tidak dipegang selamanya;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): mereka yang diperintah ikut menentukan siapa dan bagaimana mereka diperintah;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): kekuasaan memerintah harus diperoleh, dipertahankan secara sah, dan dipertanggungjawabkan;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): legitimasi terbuka untuk ditinjau, bukan sekadar diklaim;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): wewenang berakhir atau diperbarui tepat waktu, tidak dipegang selamanya;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani bab ini:
     - [Kesejahteraan](core_00.000_preamble.md#flourishing): kekuasaan memerintah digunakan untuk pihak berkesadaran, bukan untuk menguasai mereka;
     - [Kesinambungan](core_00.000_preamble.md#continuity): tata kelola yang sah menjaga sistem bersama tetap stabil lintas generasi;

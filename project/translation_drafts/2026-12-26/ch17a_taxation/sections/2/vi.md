@@ -26,9 +26,9 @@ Thuế là cách phổ biến nhất để một thể chế lấy thứ gì đ�
 
 - Lời mở đầu:
   - [Bộ tứ hiến pháp](core_00.000_preamble.md#constitutional-tetrad): các thành tố tệp này thể hiện:
-    - [Sự tham gia](definitions/apex_participation_leg.md#participation): hội đồng do cộng đồng chọn đặt thuế công khai và mọi người nộp thuế có thể hiểu, khiếu kiện yêu cầu;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mọi thuế và ưu đãi được ban hành, ghi nhận, tính chi phí và giải trình;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): việc thu được kiểm toán, thực thi có thể xem xét, kết quả được đo và công bố;
+    - [Sự tham gia](definitions/subcore_03.apex_participation_leg.md#participation): hội đồng do cộng đồng chọn đặt thuế công khai và mọi người nộp thuế có thể hiểu, khiếu kiện yêu cầu;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mọi thuế và ưu đãi được ban hành, ghi nhận, tính chi phí và giải trình;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): việc thu được kiểm toán, thực thi có thể xem xét, kết quả được đo và công bố;
   - [Hai mục tiêu hiến pháp](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu tệp này phục vụ:
     - [Phát triển thịnh vượng](core_00.000_preamble.md#flourishing): thuế không đụng đến thứ cần để sống và chi phí tuân thủ được giữ thấp;
     - [Tính liên tục](core_00.000_preamble.md#continuity): nguồn thu ổn định, đủ và được chia sẻ rộng giữ các thiết chế công hoạt động;

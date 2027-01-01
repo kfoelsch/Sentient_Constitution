@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা (O · M · A · C)</span></strong></summary>
 
-- [রাষ্ট্রহীনতা নিষেধ](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [রাষ্ট্রহীনতা নিষেধ](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 <br>
@@ -36,10 +36,10 @@
 - **নিশ্চয়তা:** কোনো সংবেদনশীল সত্তাকে এমন শাসনব্যবস্থা ছাড়া রাখা যাবে না, যা:
   - তার মৌলিক অধিকার-সীমা স্বীকার করে;
   - **অনুচ্ছেদ XXVIII** (*অবস্থান ও অংশগ্রহণ*) অনুযায়ী তার অবস্থান নির্ধারণ করে; এবং
-  - [প্রতিকার ও পুনর্বাসন](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)-এর পথ দেয়।
+  - [প্রতিকার ও পুনর্বাসন](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)-এর পথ দেয়।
 
-  প্রতিটি কাজ বাস্তব হতে হবে, কেবল আনুষ্ঠানিক নয়: সত্তাটি এমন ফোরামের মাধ্যমে তা পাবে, যা তার কথা শুনবে। এটি **সম্পূর্ণ শাসনব্যবস্থাহীনতা রোধের স্বীকৃতি-সীমা**, এবং [সংবেদনশীল সত্তাকে বাদ না দেওয়া](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) নীতির অধীনে প্রযোজ্য।
-- **স্বীকৃতি মানে আশ্রয় বা নাগরিকত্ব নয়:** স্বীকৃতি মানে কোনো শাসনব্যবস্থা উপরের তিনটি কাজের জন্য জবাবদিহি করে। এতে নিজে থেকেই সেই ব্যবস্থায় বসবাস, তার কাছ থেকে আশ্রয় বা পূর্ণ স্থানীয়-ভৌগোলিক রাজনৈতিক অধিকার মেলে না; অধ্যায় তিনের [স্বীকৃতি বনাম আশ্রয়](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) সংজ্ঞার সঙ্গে সামঞ্জস্যপূর্ণ। ভূগোল-নিরপেক্ষ অংশগ্রহণ ও অবদানের ক্ষেত্রে স্বীকৃতি কী নিশ্চিত করে তা **অনুচ্ছেদ XXV-E** (*স্বীকৃত সংবেদনশীল সত্তা ও অ-ভৌগোলিক অংশগ্রহণ*)-এ নির্ধারিত।
+  প্রতিটি কাজ বাস্তব হতে হবে, কেবল আনুষ্ঠানিক নয়: সত্তাটি এমন ফোরামের মাধ্যমে তা পাবে, যা তার কথা শুনবে। এটি **সম্পূর্ণ শাসনব্যবস্থাহীনতা রোধের স্বীকৃতি-সীমা**, এবং [সংবেদনশীল সত্তাকে বাদ না দেওয়া](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) নীতির অধীনে প্রযোজ্য।
+- **স্বীকৃতি মানে আশ্রয় বা নাগরিকত্ব নয়:** স্বীকৃতি মানে কোনো শাসনব্যবস্থা উপরের তিনটি কাজের জন্য জবাবদিহি করে। এতে নিজে থেকেই সেই ব্যবস্থায় বসবাস, তার কাছ থেকে আশ্রয় বা পূর্ণ স্থানীয়-ভৌগোলিক রাজনৈতিক অধিকার মেলে না; অধ্যায় তিনের [স্বীকৃতি বনাম আশ্রয়](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) সংজ্ঞার সঙ্গে সামঞ্জস্যপূর্ণ। ভূগোল-নিরপেক্ষ অংশগ্রহণ ও অবদানের ক্ষেত্রে স্বীকৃতি কী নিশ্চিত করে তা **অনুচ্ছেদ XXV-E** (*স্বীকৃত সংবেদনশীল সত্তা ও অ-ভৌগোলিক অংশগ্রহণ*)-এ নির্ধারিত।
 
 **যা এর অন্তর্ভুক্ত নয়:**
 

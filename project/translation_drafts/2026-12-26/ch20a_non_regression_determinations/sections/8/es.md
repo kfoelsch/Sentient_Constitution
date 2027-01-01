@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
-- Referencia anterior: [Escala de autoridad y jerarquía interna](definitions/corpus_and_authority.md#owner-non-relocation).
+- Referencia anterior: [Escala de autoridad y jerarquía interna](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 - Leer con: [Capítulo Uno — registro de responsables constitucionales](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 </details>
@@ -19,7 +19,7 @@
 
 *En términos sencillos: el Capítulo Veinte no clasifica infracciones, puntúa posiciones ni fija sanciones. La escala unificada del Subcentro 10-D §8 mide las posiciones numéricas, y el Capítulo Catorce solo añade la designación correspondiente de conducta anticonstitucional a las posiciones 7–9 del eje de Violación que cumplan los requisitos.*
 
-Según [Escala de autoridad y jerarquía interna](definitions/corpus_and_authority.md#owner-non-relocation), el Capítulo Veinte y este archivo no deben absorber, repetir ni trasladar obligaciones de otro nivel constitucional, incluidas:
+Según [Escala de autoridad y jerarquía interna](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation), el Capítulo Veinte y este archivo no deben absorber, repetir ni trasladar obligaciones de otro nivel constitucional, incluidas:
 
 - **Clasificación y sanciones:**
   - **Clasificación final de infracciones:**
@@ -41,7 +41,7 @@ La desviación entre niveles es **incumplimiento** de esta sección:
   - texto orientativo elevado a efecto operativo; o
   - inferencia del lenguaje que activa una revisión.
 
-Las futuras adiciones con lenguaje de infracción, sanción o clasificación deben indicar explícitamente que no se trasladan responsabilidades y señalar al responsable canónico en el [Capítulo Uno — registro de responsables constitucionales](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), leído con [Escala de autoridad y jerarquía interna](definitions/corpus_and_authority.md#owner-non-relocation).
+Las futuras adiciones con lenguaje de infracción, sanción o clasificación deben indicar explícitamente que no se trasladan responsabilidades y señalar al responsable canónico en el [Capítulo Uno — registro de responsables constitucionales](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), leído con [Escala de autoridad y jerarquía interna](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Guía de lectura (sin efecto operativo): índice de responsabilidades del Capítulo Veinte</span></strong></summary>

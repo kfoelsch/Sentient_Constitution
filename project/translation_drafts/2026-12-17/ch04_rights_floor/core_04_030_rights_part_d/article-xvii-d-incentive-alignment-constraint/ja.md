@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [インセンティブ整合](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [インセンティブ整合](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [信頼性](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [信頼性](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [意味ある主体性](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [意味ある主体性](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [インセンティブ整合](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [インセンティブ整合](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [信頼性](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [信頼性](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [意味ある主体性](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [意味ある主体性](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -31,7 +31,7 @@
 
 本条は信頼と安全の誘因に権利上の制約を定める。
 
-- **信頼の整合：** 誘因が信頼性の失敗、リスク隠蔽、欺瞞、主体性の侵害を実質的に促す場合、制度は執行、事後修正、利用者の警戒に主として依存してはならない。これは最低基準であり、詳細は第三章の誘因整合に定める。 [誘因整合](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment)
+- **信頼の整合：** 誘因が信頼性の失敗、リスク隠蔽、欺瞞、主体性の侵害を実質的に促す場合、制度は執行、事後修正、利用者の警戒に主として依存してはならない。これは最低基準であり、詳細は第三章の誘因整合に定める。 [誘因整合](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment)
 
 - **安全の整合：** 感覚ある存在には、信頼性低下、リスクの不明瞭化、情報の歪曲、十分な情報に基づく主体性の侵害など、誘因が予見可能な害を生む制度にさらされない権利がある。直接、遅延、間接、集積の効果も含む。信頼を損なう圧力は影響に比例して開示し、設計、制約、対抗措置で緩和し、XVII-A、XVII-B、XVIII、該当する第三章と指定の実施義務に従い監査、異議申立て、是正を可能にする。
 

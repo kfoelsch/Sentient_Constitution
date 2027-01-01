@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*ফোরাম খুলতে, হালনাগাদ, সংশোধন বা বাতিল করতে পারে*);
   - **সংজ্ঞা ও প্রমাণ:**
     - [উপমূল 3-A থেকে 3-C](subcore_03.010_definition_structure.md) (*নথি, যাচাই ও অনুসরণযোগ্যতা*);
-    - [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*প্রমাণের হেফাজতধারা*)।
+    - [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*প্রমাণের হেফাজতধারা*)।
 - স্তম্ভগুলো **জবাবদিহি** (প্রতিটি এন্ট্রির জন্য নির্দিষ্ট কর্তা জবাব দেন) ও **তদারকি** (কেউ নিজের দাবি যাচাই করেন না)। প্রধান লক্ষ্য **সমৃদ্ধি** ও **ধারাবাহিকতা**।
 - সঙ্গে পড়ুন:
   - **ব্যবস্থা ও প্রতিষ্ঠানের সনদ:**
-    - [*ব্যবস্থা সনদ*](definitions/systems_institutions_charters.md#defc-s911-system-charter) ও
-    - [*প্রতিষ্ঠানের সনদ*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*প্রকাশিত পরিসর নথি যার ভূমিকা মানচিত্রে সনদভুক্ত পরিসরের নথি খোলার কর্তৃপক্ষ ও হেফাজতকারী নির্দিষ্ট থাকে*);
+    - [*ব্যবস্থা সনদ*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) ও
+    - [*প্রতিষ্ঠানের সনদ*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*প্রকাশিত পরিসর নথি যার ভূমিকা মানচিত্রে সনদভুক্ত পরিসরের নথি খোলার কর্তৃপক্ষ ও হেফাজতকারী নির্দিষ্ট থাকে*);
     - [পঞ্চম অধ্যায় §6 *সনদের ভূমিকা মানচিত্র ও অবস্থান নথির হেফাজত*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*ব্যবস্থা ও প্রতিষ্ঠানের সনদের বিষয়বস্তু, পর্যালোচনা ও গঠন ছক*) — অবস্থান নথির হেফাজত ক্ষেত্র;
   - **আসন ও ভূমিকা মানচিত্র:**

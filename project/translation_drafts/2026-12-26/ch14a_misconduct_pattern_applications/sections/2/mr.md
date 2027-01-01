@@ -25,8 +25,8 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलमधील घटक
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): पुनरावृत्त हल्ल्यांना सातत्याने उत्तर दिले जाते;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): समीक्षक तोच नमुना त्याच प्रकारे ओळखतात;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): पुनरावृत्त हल्ल्यांना सातत्याने उत्तर दिले जाते;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): समीक्षक तोच नमुना त्याच प्रकारे ओळखतात;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांची सेवा करते ती
     - [भरभराट](core_00.000_preamble.md#flourishing): अन्यथा पुन्हा वापरल्या जाणाऱ्या डावांपासून संवेदनक्षम जीवांचे संरक्षण होते;
     - [सातत्य](core_00.000_preamble.md#continuity): नमुने लवकर ओळखल्याने संरक्षणांचा ऱ्हास टळतो;

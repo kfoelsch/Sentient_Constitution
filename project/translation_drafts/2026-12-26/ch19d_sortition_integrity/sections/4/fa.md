@@ -41,4 +41,4 @@
     - تسخیر؛ یا
     - تحریف رویه.
 
-**کرسی جوانان در گفت‌وگوی قانون اساسی:** نهادی که با قرعه برای بررسی اصلاح پیشنهادی قانون اساسی یا [Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) تشکیل می‌شود دست‌کم یک [Youth Seat](definitions/development_family_care.md#defp34-youth-seat) دارد، زیرا تغییر قانون اساسی جوانان را طولانی‌تر مقید می‌کند. کرسی با قرعه جداگانه از واجدان آن طبق همان قواعد منتشرشده بقیه قرعه پر می‌شود.
+**کرسی جوانان در گفت‌وگوی قانون اساسی:** نهادی که با قرعه برای بررسی اصلاح پیشنهادی قانون اساسی یا [Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) تشکیل می‌شود دست‌کم یک [Youth Seat](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat) دارد، زیرا تغییر قانون اساسی جوانان را طولانی‌تر مقید می‌کند. کرسی با قرعه جداگانه از واجدان آن طبق همان قواعد منتشرشده بقیه قرعه پر می‌شود.

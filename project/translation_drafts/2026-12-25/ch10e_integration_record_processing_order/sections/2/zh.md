@@ -25,9 +25,9 @@
 
 - 序言：
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)：本文件体现的支柱：
-    - [Accountability](definitions/apex_accountability_leg.md#accountability)：每项结果说明所依据的记录和规则；
-    - [Oversight](definitions/apex_oversight_leg.md#oversight)：审查者可检查每一步，包括故障期间手动执行的步骤；
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness)：已确定的步骤自动运行，故障不停止时限；
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability)：每项结果说明所依据的记录和规则；
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight)：审查者可检查每一步，包括故障期间手动执行的步骤；
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：已确定的步骤自动运行，故障不停止时限；
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两项目标：
     - [Flourishing](core_00.000_preamble.md#flourishing)：有感知者可确知受限路径为何开放或关闭；
     - [Continuity](core_00.000_preamble.md#continuity)：技术失效时决定仍以相同方式进行；

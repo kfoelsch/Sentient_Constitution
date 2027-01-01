@@ -26,9 +26,9 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)：本文件承担的要素：
-    - [问责](definitions/apex_accountability_leg.md#accountability)：记录政策承诺的效果，并与实际情况核对；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：评估在提案和决策机构之外进行；
-    - [参与](definitions/apex_participation_leg.md#participation)：受影响的有感知存在可在决策前阅读评估；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：记录政策承诺的效果，并与实际情况核对；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：评估在提案和决策机构之外进行；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：受影响的有感知存在可在决策前阅读评估；
   - [宪法两项目标](core_00.000_preamble.md#two-constitutional-aims)：两项目标：
     - [繁荣](core_00.000_preamble.md#flourishing)：按政策对福祉的实际作用而非其声称的效果评判；
     - [延续](core_00.000_preamble.md#continuity)：发现并纠正失败的政策；

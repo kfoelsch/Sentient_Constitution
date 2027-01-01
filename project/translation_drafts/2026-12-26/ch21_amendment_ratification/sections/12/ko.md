@@ -13,7 +13,7 @@
 - 선행 사항은 [§7](#7-procedural-test-3--authority-chain-and-custody-validity) 보관 유효성과 [제22장 §5.1](core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (22.000 §5.1) 채택자 내부 위계다.
 - 하위 절은 [§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties)이다.
 - 후속 사항은 [§3](#3-amendment-procedure-requirements) 통지와 기록된 발효다.
-- 함께 읽을 사항은 **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*시스템 분류 체계*) 및 [하위 핵심 문서 8-A — 시스템 분류](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**의 §12.1에서 참조한 분류와 [제3장 *문헌집*](definitions/corpus_and_authority.md#defi13-corpus)이다.
+- 함께 읽을 사항은 **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*시스템 분류 체계*) 및 [하위 핵심 문서 8-A — 시스템 분류](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**의 §12.1에서 참조한 분류와 [제3장 *문헌집*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)이다.
 </details>
 
 <br>

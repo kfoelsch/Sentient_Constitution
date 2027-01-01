@@ -34,8 +34,8 @@
   - [Capítulo Diecinueve](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) contexto de legitimidad del cambio colectivo.
 - Subsecciones: [§§ 3–12](#3-amendment-procedure-requirements) procedimiento de reforma, pruebas de validez procesal y de custodia (Pruebas Procesales 2–4) y ratificación.
 - Referencias posteriores:
-  - Los documentos de adopción y la custodia de ediciones se vinculan a la definición de [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) del Capítulo Tres.
-  - La [Corpus y jerarquía de autoridad](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) define el conjunto relacionado de autoridad (Def.I1).
+  - Los documentos de adopción y la custodia de ediciones se vinculan a la definición de [*Corpus*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) del Capítulo Tres.
+  - La [Corpus y jerarquía de autoridad](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) define el conjunto relacionado de autoridad (Def.I1).
   - La reparación de invalidez se relaciona con las capas de implementación responsables.
 - Leer con: [Subcentros 3-A a 3-C](subcore_03.010_definition_structure.md) requisitos de publicación, carga y trazabilidad de la Prueba Procesal 2 y §3.
 </details>

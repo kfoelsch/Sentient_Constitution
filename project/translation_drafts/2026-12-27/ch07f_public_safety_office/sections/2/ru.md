@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Ссылки</span></strong></summary>
 
 - Источник: [Глава Два §4.1 Работа с риском](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- Читать вместе с: [Правило односторонней статистики](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- Читать вместе с: [Правило односторонней статистики](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

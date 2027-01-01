@@ -7,7 +7,7 @@
 
 #### Adı Belirtilen Duyarlı Varlığın Yoluna Geçici Kısıtlama
 
-Bu kısım iddia ile doğrulanmış ihlal bulgusu arasındaki [Geçici tutma](definitions/accountability_and_redress.md#defa-s113-interim-hold) önlemini belirler. Adı belirtilen bir duyarlı varlığın belirli rol, yetki, denetimli yol veya konuyu kullanmasına yönelik geçici korumadır. İhlal bulgusu, kilit veya ceza değildir.
+Bu kısım iddia ile doğrulanmış ihlal bulgusu arasındaki [Geçici tutma](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) önlemini belirler. Adı belirtilen bir duyarlı varlığın belirli rol, yetki, denetimli yol veya konuyu kullanmasına yönelik geçici korumadır. İhlal bulgusu, kilit veya ceza değildir.
 
 **Kısıtlamanın ne zaman ve nasıl verildiği:**
 
@@ -45,13 +45,13 @@ Bu kısım iddia ile doğrulanmış ihlal bulgusu arasındaki [Geçici tutma](de
 
 **Kısıtlamanın yapmadıkları:**
 
-- **İhlal bulgusu veya konum etkisi yoktur:** Kısıtlama iddianın doğruluğunu kanıtlamaz ve aleyhe çıkarımı desteklemez. [Güzergâh kaydı](definitions/standing.md#defa312-standing-record), Onuncu Bölüm girdisi veya On Dördüncü Bölüm tanımı değildir ve olguları yalnızca esas süreci doğrular ([Alt Çekirdek 10-B §4.7 Merci Sınırı](subcore_10.020_standing_assessment.md#47-forum-boundary)).
+- **İhlal bulgusu veya konum etkisi yoktur:** Kısıtlama iddianın doğruluğunu kanıtlamaz ve aleyhe çıkarımı desteklemez. [Güzergâh kaydı](definitions/subcore_03.accountability_standing.md#defa312-standing-record), Onuncu Bölüm girdisi veya On Dördüncü Bölüm tanımı değildir ve olguları yalnızca esas süreci doğrular ([Alt Çekirdek 10-B §4.7 Merci Sınırı](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **Yeniden verme yok:** Kısıtlama sona erdikten sonra yeni doğrulanmış olgular olmadan aynı veya esasen aynı olgularla yenisi verilmez.
 - **Kilit ve süre:** Kısıtlama hiçbir zaman konum kilidine dönüşmez. Esas süreci ihlali doğrularsa kilit kuralları bulgudan itibaren uygulanır ve aynı denetimli yolda kısıtlama altında geçen süre [Bölüm On İki §4.6 Geçici Tutmalar ve Kilitler](core_12.000_violation_consequences.md#46-interim-holds-and-locks) uyarınca kilit süresine sayılır.
 
 **Hatalar ve yayımlama:**
 
-- **Kısıtlama hatalıysa:** İhlal bulgusu olmadan sona eren veya kaldırılan kısıtlama bu şekilde kaydedilir. Aleyhe çıkarım yapılmaz. Duyarlı varlık kısıtlama sırasındaki kayıp için [Giderim ve Düzeltme](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) hakkına sahiptir ve hatalı kısıtlamalar örüntüsü **Bütünlük** incelemesi açar.
+- **Kısıtlama hatalıysa:** İhlal bulgusu olmadan sona eren veya kaldırılan kısıtlama bu şekilde kaydedilir. Aleyhe çıkarım yapılmaz. Duyarlı varlık kısıtlama sırasındaki kayıp için [Giderim ve Düzeltme](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) hakkına sahiptir ve hatalı kısıtlamalar örüntüsü **Bütünlük** incelemesi açar.
 - **Yayımlama:** Her uygulama ve dönem için benimseyen taraf verilen kısıtlamaları, açılan esas konularını, ihlal bulgusu olmadan biten ve kaldırılan kısıtlamaları ve medyan süreyi **CF-15.445** (*Merci Performansı, Birikim Gereklilikleri, Yayım Zamanındalığı ve Erişilebilirlik*) takviminde yayımlar. Kullanılmadan biten veya kaldırılan ya da aynı varlık ve konu için yinelenen kısıtlamalar örüntüsü **Bütünlük** incelemesi için kanıttır.
 
 **Kısıtlamanın kullanılabileceği yerler:**
@@ -61,7 +61,7 @@ Bu kısım iddia ile doğrulanmış ihlal bulgusu arasındaki [Geçici tutma](de
   - yönetişim oylaması veya yalnızca doğrulanmış ihlal bulgusu sonrası kilidin etkileyebileceği **Temel Anayasal Seçim**;
   - konuşma, toplanma, muhalefet, dilekçe, korunan bildirim veya savunma;
   - Haklar Tabanı veya hayatta kalma açısından kritik erişim;
-  - [Paydaş](definitions/collective_choice_and_association.md#defp-s61-stakeholder) statüsünün kendisi;
+  - [Paydaş](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) statüsünün kendisi;
   - bir bütün olarak Yetkilendirilmiş Tarafın varlığı veya işleyişi; yasal yetkilisiz kalacak ve başkaları ona bağlı olacaksa geçici yönetici atanır;
   - tek yetkilisi olan duyarlı varlığın İşletim Tarafını işletmesi; başkalarına zarar yukarıdaki dayanakla gösterilmedikçe yalnızca hafif basamaklar (açıklama ve izleme veya bağımsız ortak yetkili) uygulanabilir; veya
   - itiraz konusu belirli ağırlık, fon veya anahtarlardan ayrı genel mülkiyet.

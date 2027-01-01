@@ -25,9 +25,9 @@
 
 - บทนำ:
   - [หลักสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): หลักที่ไฟล์นี้ครอบคลุม
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability): ข้อจำกัดและการเยียวยาที่ตรวจสอบแล้วติดตามผู้รับผิดชอบข้ามเขต
-    - [กำกับดูแล](definitions/apex_oversight_leg.md#oversight): เผยแพร่คำตัดสินความไว้วางใจและตรวจเข้มเมื่อเบี่ยงจากคำแนะนำเทคนิค
-    - [ความทันท่วงที](definitions/apex_timeliness_leg.md#timeliness): ระบบเยียวยามีคนและทุนพอให้ทันกรอบเวลาแต่ละระดับ
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): ข้อจำกัดและการเยียวยาที่ตรวจสอบแล้วติดตามผู้รับผิดชอบข้ามเขต
+    - [กำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): เผยแพร่คำตัดสินความไว้วางใจและตรวจเข้มเมื่อเบี่ยงจากคำแนะนำเทคนิค
+    - [ความทันท่วงที](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ระบบเยียวยามีคนและทุนพอให้ทันกรอบเวลาแต่ละระดับ
   - [จุดมุ่งหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสองที่ไฟล์นี้รับใช้
     - [ความงอกงาม](core_00.000_preamble.md#flourishing): อันตรายได้รับการซ่อมแซมควบคู่การลงโทษ และข้อมูลส่วนตัวยังคงเป็นส่วนตัว
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): ความสามารถเยียวยาคงอยู่ ผู้รับร่วมมือและรวมกันภายหลังได้

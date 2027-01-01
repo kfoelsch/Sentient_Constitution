@@ -57,8 +57,8 @@ Une fois appliquée :
 
 Une ACMD définitive exige :
 
-- examen au titre de [contrôle le plus strict](definitions/materiality_and_scrutiny.md#highest-scrutiny);
-- [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- examen au titre de [contrôle le plus strict](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny);
+- [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - des contrôles de remédiation publiés ;
 - des sanctions ou une réparation proportionnées là où c’est confirmé ; et
 - les conséquences correspondantes de situation du chapitre dix.

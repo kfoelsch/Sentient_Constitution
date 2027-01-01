@@ -12,14 +12,14 @@
 
 - ก่อนหน้า [§4](#4-high-scrutiny-for-rights-affecting-changes) ข้อคาดหวังการทบทวนอิสระ และ [§7](#7-procedural-test-3--authority-chain-and-custody-validity) ฐานการเก็บรักษา
 - ขั้นต่อไป [§9](#9-review-triggers) การตรวจสอบระดับสูงอัตโนมัติ และ [§10](#10-provisional-effect-rule) เวลาที่เกิดผลย้อนคืนไม่ได้
-- อ่านร่วมกับ [ความสามารถในการคัดค้าน](definitions/accountability_and_redress.md#defa-s17-contestability) (*การทดสอบทั่วไปที่ส่วนนี้ใช้*) ช่องทางโต้แย้ง [มาตรา XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) และการทบทวนรัฐธรรมนูญอิสระ [มาตรา XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards)
+- อ่านร่วมกับ [ความสามารถในการคัดค้าน](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) (*การทดสอบทั่วไปที่ส่วนนี้ใช้*) ช่องทางโต้แย้ง [มาตรา XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) และการทบทวนรัฐธรรมนูญอิสระ [มาตรา XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards)
 </details>
 
 <br>
 
 *กล่าวง่าย ๆ การทดสอบเชิงกระบวนการ 4 กันการแก้ไขที่ปิดกั้นการโต้แย้งอย่างมีความหมาย ห้ามการปรึกษาปลอม การบีบให้**ผู้มีส่วนได้เสีย**สละการตรวจสอบหรือสิทธิเข้าร้อง และการข้ามการทบทวนอิสระที่บทนี้กำหนด*
 
-ข้อเสนอแก้ไขเป็นโมฆะเว้นแต่กระบวนการจัดทำเข้า [ความสามารถในการคัดค้าน](definitions/accountability_and_redress.md#defa-s17-contestability) สำหรับการแก้ไข กระบวนการต้องไม่:
+ข้อเสนอแก้ไขเป็นโมฆะเว้นแต่กระบวนการจัดทำเข้า [ความสามารถในการคัดค้าน](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) สำหรับการแก้ไข กระบวนการต้องไม่:
 
 - ปิดกั้นการโต้แย้งข้อเสนออย่างมีความหมาย;
 - ข้ามหรือระงับการทบทวนอิสระที่ **ส่วนที่ 4** กำหนดสำหรับการตรวจสอบระดับสูง หรือ

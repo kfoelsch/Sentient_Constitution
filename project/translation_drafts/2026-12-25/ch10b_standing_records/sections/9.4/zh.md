@@ -16,7 +16,7 @@
 
 **何时行动及接收什么。**
 - **章程有缺口。** 自缺口登记日起，对受影响范围的运营者记录，录入并持有开启机关授权的每个版本。每份记录完整地由一名保管者持有。
-  - 论坛、登记员或备用机关收到缺口通知当日，章程方[Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line)内部门持有的任何运营者记录连同完整审计轨迹移交本机构，因为这些部门已被排除在所有运营者记录之外。
+  - 论坛、登记员或备用机关收到缺口通知当日，章程方[Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)内部门持有的任何运营者记录连同完整审计轨迹移交本机构，因为这些部门已被排除在所有运营者记录之外。
   - 移交前，该部门仅以只读方式持有，不录入版本，须立即向本机构提供含完整审计轨迹的副本。
   - 线外保管者继续持有记录，缺口期间录入备用机关或论坛授权的每个版本。
   - 论坛认定保管者在线内时，记录连同完整审计轨迹移交本机构，适用线内部门的处理方式。
@@ -27,7 +27,7 @@
 
 **职责。**
 - 收到请求当日记录并转送。
-- 录入每个授权版本，依[Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)连同完整审计轨迹持有，并公布质疑路径。
+- 录入每个授权版本，依[Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)连同完整审计轨迹持有，并公布质疑路径。
 - 在记录上注明自身为开启机关、行动理由及有效章程版本。
 - 收到质疑即记录，将状态设为*受质疑中*，通知对象和主张者并送至争议席；若未指定争议席或该席存在缺口，则依[子编 10-B §4.7 论坛边界](subcore_10.020_standing_assessment.md#47-forum-boundary)送监督论坛。
 - 冲突或缺口结束时，通过有记录的移交归还保管。

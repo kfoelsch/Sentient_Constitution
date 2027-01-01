@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
-- 上游：[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)；[第五章 §3 何时需要系统与机构章程](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required)（5.000 §3）。
+- 上游：[领域特定重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)；[第五章 §3 何时需要系统与机构章程](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required)（5.000 §3）。
 - 参照阅读：[CS-8.305 §7.4 质疑系统分类记录](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record)；[子核心9-F §5 质疑认证](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification)。
 
 </details>

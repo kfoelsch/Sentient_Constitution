@@ -15,7 +15,7 @@
 - **독립 심사:** 인가 당사자의 통제선과 발령 패널 밖의 포럼이 임시 보류와 같이 **신속 심사 기간** 안에 각 명령 심사를 시작한다([제16장 §5 적시 해결·중대성 단계·지연 방지 규율](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review) *신속 심사*).
 - **통지·이유·기록:** 인가 당사자와 영향받는 이해관계자는 좁은 적법 제한 아래 조치의 근거·증거·이유를 본다([제XXIX-B조](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) *제한 하한*, 상향과 심사).
 - **관점 중립:** 믿음·이념·종교·정당·집단 소속·보호된 반대·신고·조직화를 근거로 한 단계는 없다. 관점이나 정치적 표적을 따르는 명령 패턴은 **청렴** 심사 증거다.
-- **명령이 잘못된 경우:** 취소되거나 사전 판단 없이 만료된 명령은 그렇게 기록하고 불리한 추정을 하지 않으며 당사자와 영향받는 감각 주체에게 기간 중 손실에 대한 [배상과 시정](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) 권리를 준다. 해산 명령 취소는 재형성 잠금도 해제한다. 잘못된 명령 패턴은 **청렴** 심사를 연다.
+- **명령이 잘못된 경우:** 취소되거나 사전 판단 없이 만료된 명령은 그렇게 기록하고 불리한 추정을 하지 않으며 당사자와 영향받는 감각 주체에게 기간 중 손실에 대한 [배상과 시정](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) 권리를 준다. 해산 명령 취소는 재형성 잠금도 해제한다. 잘못된 명령 패턴은 **청렴** 심사를 연다.
 - **포럼 독립:** 주관 포럼 자체가 대상·자금 제공자·인가 당사자의 경쟁자이면 [제16장 §4 자기심사 방지 규칙에 따른 예비 경로](core_15.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule)에 따른 대체 경로를 적용한다.
 
 **집행:**

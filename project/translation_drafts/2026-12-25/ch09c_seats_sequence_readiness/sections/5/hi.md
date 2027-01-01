@@ -32,7 +32,7 @@
     - अपनी पुरस्कार संरचना बदलना, जहाँ उसी संरचना से निष्कर्ष उत्पन्न हुआ;
     - [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (मद 7) के अंतर्गत अप्रामाणिक पाए गए पदधारक को बदलना या उसका खुलासा करना, जैसे अघोषित नियंत्रक के लिए मुखौटा बना धारक;
   - **सीटें, संस्थागत चार्टर और प्रणालियाँ**
-    - अपने [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) पर स्वतंत्र सीट स्थान बहाल करना;
+    - अपने [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) पर स्वतंत्र सीट स्थान बहाल करना;
     - अपना संस्थागत चार्टर या प्रणालियों का पोर्टफोलियो सुधारना; और
     - उस हर प्रणाली का उत्तर देना जिसका कारण निष्कर्ष संस्था तक पहुँचा ([Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications))।
 - **क्षमता:** [Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity) के कारकों के अतिरिक्त मंच देखते हैं कि क्या

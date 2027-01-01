@@ -11,19 +11,19 @@
 <summary><strong><span style="color: #2563eb;">संदर्भ-क्रम</span></strong></summary>
 
 - पूर्व संदर्भ:
-  - [**पाठ-संग्रह**](definitions/corpus_and_authority.md#defi13-corpus) (*कार्यान्वयन संग्रह की सूची और अभिरक्षा रूपरेखा*);
-  - [**तात्त्विक महत्व**](definitions/materiality_and_scrutiny.md#defo-s16-materiality) और
-  - [**तात्त्विक प्रभाव**](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) in
+  - [**पाठ-संग्रह**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*कार्यान्वयन संग्रह की सूची और अभिरक्षा रूपरेखा*);
+  - [**तात्त्विक महत्व**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) और
+  - [**तात्त्विक प्रभाव**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) in
   - [अध्याय तीन](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*§3 में संदर्भित*);
   - [अध्याय दो](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (
-  - [**सुरक्षा (संवैधानिक बाध्यता)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [**सत्य (संवैधानिक बाध्यता)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), आनुपातिकता, आवश्यकता, प्रणालीगत मूल्यांकन).
+  - [**सुरक्षा (संवैधानिक बाध्यता)**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [**सत्य (संवैधानिक बाध्यता)**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), आनुपातिकता, आवश्यकता, प्रणालीगत मूल्यांकन).
 - आगामी संदर्भ: [§3 अभिरक्षा, संस्करण और प्रवर्तक प्रभाव](#3-custody-editions-and-operative-effect) (*क्या लागू है, कौन-सा संस्करण निर्धारित है और उसका अभिरक्षक कौन है*); [§4 सुरक्षा उपाय](#4-safeguards) (*मौन बदलाव और बच निकलने के विरुद्ध नियम*); [§5 अंगीकरण की रूपरेखा और प्राधिकार का दायरा](#5-adoption-framing-and-scope-of-authority) (*अंगीकरण और अधिकार-क्षेत्र का वर्णन*).
 - साथ पढ़ें:
   - [अध्याय चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*अधिकारों के न्यूनतम स्तर की व्याख्या सीमाएँ*);
-  - [अधिकारों का क्रम और आंतरिक पदानुक्रम](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [विश्वास](definitions/stewardship_and_trust.md#defc41-trust), और
-  - [विश्वसनीयता](definitions/stewardship_and_trust.md#defc43-trustworthiness) in
+  - [अधिकारों का क्रम और आंतरिक पदानुक्रम](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [विश्वास](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust), और
+  - [विश्वसनीयता](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) in
   - [अध्याय तीन](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000);
   - [अध्याय दो §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*टकराव प्रक्रिया — यहाँ नहीं दोहराई गई*);
   - [उपखंड 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) और
@@ -42,11 +42,11 @@
 
 **भूमिका:** यह अध्याय कार्यान्वयन फ़ाइलों को प्रभाव देता है। जहाँ अंगीकरण वैध है:
 
-- [**पाठ-संग्रह**](definitions/corpus_and_authority.md#defi13-corpus) की उस प्रविष्टि में जो [अध्याय तीन](core_03.000_definitions_home.md#chapter-three-foundational-definitions) में है, सूचीबद्ध निर्दिष्ट **कार्यान्वयन पाठ** फ़ाइलें अपने दायित्वों के लिए **प्रामाणिक कार्यान्वयन पाठ** के रूप में बाध्यकारी हैं।
+- [**पाठ-संग्रह**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) की उस प्रविष्टि में जो [अध्याय तीन](core_03.000_definitions_home.md#chapter-three-foundational-definitions) में है, सूचीबद्ध निर्दिष्ट **कार्यान्वयन पाठ** फ़ाइलें अपने दायित्वों के लिए **प्रामाणिक कार्यान्वयन पाठ** के रूप में बाध्यकारी हैं।
 - वे फ़ाइलें संविधान लागू करने का विवरण देती हैं। उन्हें **अध्याय दो** के अधीन पढ़ा जाता है और वे संविधान का स्थान नहीं लेतीं।
 - पैकेजिंग के लिए फ़ाइलों को एक दस्तावेज़ में मिलाने से उनकी स्थिति **नहीं** बदलती, जब तक वे उस सूची में हैं।
 - इन खंडों में कहीं भी **अध्याय तेईस** या समाविष्ट फ़ाइल का संदर्भ संबंधित **अंगीकार किए गए** दायित्व लागू करता है, पर केवल **जहाँ वे लागू हों** और **घोषित अंगीकरण दायरे में**।
-- [उपखंड](definitions/corpus_and_authority.md#subcore) **कार्यान्वयन पाठ नहीं** है। यह संविधान का भाग है, अलग समावेशन के बिना हर अंगीकारकर्ता को बाध्य करता है और संबंधित अध्यायों के उसी संस्करण से निर्धारित है।
+- [उपखंड](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) **कार्यान्वयन पाठ नहीं** है। यह संविधान का भाग है, अलग समावेशन के बिना हर अंगीकारकर्ता को बाध्य करता है और संबंधित अध्यायों के उसी संस्करण से निर्धारित है।
 
 **अध्याय का दायरा:** अध्याय में शामिल हैं:
 

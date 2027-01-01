@@ -23,11 +23,11 @@ Conflictos aparentes: miembro o panelista revela y se recusa si un observador ju
 
 Beneficios que compran influencia: miembros, panelistas, funcionarios y personal no aceptan regalos, hospitalidad, viajes, préstamos no comerciales u otros beneficios que razonablemente parezcan dirigidos a influirles.
 
-- De una parte interesada con asunto pendiente o previsible no aceptan nada de valor salvo refrigerios o materiales en igualdad para todos. [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- De una parte interesada con asunto pendiente o previsible no aceptan nada de valor salvo refrigerios o materiales en igualdad para todos. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - De otros, la suma de una fuente en doce meses no excede el umbral publicado. Hasta publicarlo rige la mediana del salario diario local.
 - Se rechaza, devuelve o entrega al público el beneficio prohibido y se registra. Todo beneficio aceptado superior a valor nominal entra en el registro público de regalos. [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity)
 
-- Hablar de futuro puesto, empleo, contrato o beneficio con una parte mientras su asunto está abierto es conflicto. Debe revelarse y el miembro, panelista o empleado se recusa hasta autorización independiente. [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- Hablar de futuro puesto, empleo, contrato o beneficio con una parte mientras su asunto está abierto es conflicto. Debe revelarse y el miembro, panelista o empleado se recusa hasta autorización independiente. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - Los órganos publican reglas posteriores al servicio según el interés material. Prohíben rol o beneficio vinculado a un asunto tratado hasta vencer el período o autorización independiente publicada.
 - El período ordinario es cinco años desde la última intervención. Puede ser mayor, y menor solo con interés bajo y razones publicadas. Tras un Rol Primario público, ningún Rol Primario privado, pagado o no, en institución C o superior durante cinco años desde la salida, aunque no tratara asuntos suyos. Rige el mayor plazo y el segundo no se acorta. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 

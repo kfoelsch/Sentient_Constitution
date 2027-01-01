@@ -26,8 +26,8 @@ Tanpa skala bersama, kerugian yang sama bisa disebut ringan di satu tempat dan b
 
 - - Preambul:
   - - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa berkas ini
-    - - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): bantuan dan kerugian diukur sama bagi semua;
-    - - [Pengawasan](definitions/apex_oversight_leg.md#oversight): skala bersama memungkinkan siapa pun melihat penerapan yang adil;
+    - - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): bantuan dan kerugian diukur sama bagi semua;
+    - - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): skala bersama memungkinkan siapa pun melihat penerapan yang adil;
   - - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini
     - - [Perkembangan](core_00.000_preamble.md#flourishing): perkara serupa mendapat ukuran serupa sebagai dasar perlakuan adil;
     - - [Kesinambungan](core_00.000_preamble.md#continuity): skala stabil menjaga perbandingan dari tahun ke tahun;

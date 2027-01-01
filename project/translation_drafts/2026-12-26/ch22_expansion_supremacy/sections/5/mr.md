@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संदर्भक्रम</span></strong></summary>
 
-- आधीचे संदर्भ: [प्रकरण एकवीस §10.1 दुरुस्तीतील सर्वोच्चता आणि आव्हान हक्कांचे सातत्य](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) दुरुस्तीवेळी सर्वोच्चतेचे सातत्य; [प्रकरण तीन *अधिकार स्तर आणि अंतर्गत अधिकारक्रम*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+- आधीचे संदर्भ: [प्रकरण एकवीस §10.1 दुरुस्तीतील सर्वोच्चता आणि आव्हान हक्कांचे सातत्य](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) दुरुस्तीवेळी सर्वोच्चतेचे सातत्य; [प्रकरण तीन *अधिकार स्तर आणि अंतर्गत अधिकारक्रम*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 - उपविभाग: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation).
 - पुढील: [§6](#6-disputes-involving-external-legal-orders) बाह्य न्यायाधिकरणे आणि जतन केलेले अंतर्गत पुनरावलोकन मार्ग; [प्रकरण वीस](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) अंतर्गत अधिकारक्रमातील हाताळणीवर अधोगती प्रतिबंध.
-- सोबत वाचा: [प्रकरण तीन *अधिकार स्तर आणि अंतर्गत अधिकारक्रम*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) जसा §4.1 च्या कार्यकारी मजकुरात जोडला आहे.
+- सोबत वाचा: [प्रकरण तीन *अधिकार स्तर आणि अंतर्गत अधिकारक्रम*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) जसा §4.1 च्या कार्यकारी मजकुरात जोडला आहे.
 </details>
 
 <br>

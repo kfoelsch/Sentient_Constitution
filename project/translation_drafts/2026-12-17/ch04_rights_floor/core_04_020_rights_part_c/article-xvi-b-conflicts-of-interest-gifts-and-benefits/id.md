@@ -23,11 +23,11 @@ Konflik semu: anggota atau panelis mengungkap dan menarik diri bila pengamat adi
 
 Manfaat pembeli pengaruh: anggota, panelis, pejabat dan staf tidak menerima hadiah, jamuan, perjalanan, pinjaman nonkomersial atau manfaat lain yang wajar dipandang sebagai pengaruh.
 
-- Dari pihak berkepentingan dengan perkara tertunda atau terduga, tiada nilai kecuali jamuan atau bahan yang ditawarkan setara kepada semua peserta. [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- Dari pihak berkepentingan dengan perkara tertunda atau terduga, tiada nilai kecuali jamuan atau bahan yang ditawarkan setara kepada semua peserta. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - Dari pihak lain, total satu sumber dalam dua belas bulan tidak boleh melampaui ambang terbit. Sebelum diterbitkan, median upah harian setempat berlaku.
 - Manfaat terlarang ditolak, dikembalikan atau diserahkan ke publik dan dicatat. Setiap manfaat diterima di atas nilai nominal masuk daftar hadiah publik. [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity)
 
-- Membahas peran, kerja, kontrak atau manfaat kelak dengan pihak yang perkaranya terbuka adalah konflik. Ungkap dan tarik diri sampai pihak independen memberi izin. [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- Membahas peran, kerja, kontrak atau manfaat kelak dengan pihak yang perkaranya terbuka adalah konflik. Ungkap dan tarik diri sampai pihak independen memberi izin. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - Badan menerbitkan aturan pascapelayanan sesuai kepentingan material. Peran atau manfaat terkait perkara yang ditangani dilarang sampai masa jeda lewat atau ada izin independen terbit.
 - Baku lima tahun sejak keterlibatan terakhir. Dapat lebih lama, lebih singkat hanya untuk kepentingan rendah dengan alasan terbit. Setelah Peran Utama publik, tiada Peran Utama privat berbayar atau tidak di lembaga C atau lebih selama lima tahun sejak keluar, walau tak menangani perkaranya. Masa lebih lama berlaku dan yang kedua tak dapat dipersingkat. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 

@@ -19,7 +19,7 @@ Không hội đồng, hành pháp hay văn phòng thu nào được:
 - **Gây hại điều được bảo vệ:**
   - **Đánh vào sinh tồn:** thu khiến hữu thể có cảm giác dưới sàn [Điều III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Sinh tồn*).
   - **Đánh thuế quyền:** đánh vào bỏ phiếu, ứng cử, kiến nghị, thờ cúng, phát biểu, hội họp ôn hòa hay đưa vụ đến diễn đàn, hoặc buộc chúng phụ thuộc việc đã trả thuế.
-  - **Thuế theo danh tính:** đặt thuế, suất hay ưu đãi theo đặc điểm được [Điều VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Không phân biệt đối xử*) bảo vệ, gồm [Lớp nền](definitions/sentience_and_personhood.md#substrate-class), hay theo quan điểm hoặc đảng phái.
+  - **Thuế theo danh tính:** đặt thuế, suất hay ưu đãi theo đặc điểm được [Điều VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Không phân biệt đối xử*) bảo vệ, gồm [Lớp nền](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class), hay theo quan điểm hoặc đảng phái.
   - **Tạo ngưỡng vượt một trăm phần trăm:** thiết kế thuế và rút trợ cấp khiến hữu thể kiếm thêm một đơn vị lại nghèo đi.
 - **Che giấu hay bẻ lệch hệ thống:**
   - **Thuế và thỏa thuận ẩn:**

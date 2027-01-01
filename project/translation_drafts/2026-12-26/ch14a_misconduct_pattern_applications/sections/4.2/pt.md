@@ -16,7 +16,7 @@
   - Posterior: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Designação de posições 7–9 do Eixo de Violação*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*Autoridade exclusiva para emitir ACMD final*).
 - **Encaminhamento e leitura:**
   - Encaminhamento temático (leitura conjunta obrigatória): [Capítulo Doze §4.5 Bloqueios especiais](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Encaminhamento de bloqueios de vias controladas da Pergunta 3 para inundação de vias de contestação ou da infosfera — apenas bloqueios gerais*).
-  - Leia com: [Contestabilidade](definitions/accountability_and_redress.md#defa-s17-contestability) e [Transparência](definitions/transparency_and_audit.md#defo17-transparency) no **Capítulo Três** quando a utilidade das vias de contestação e a publicação forem materiais.
+  - Leia com: [Contestabilidade](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) e [Transparência](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) no **Capítulo Três** quando a utilidade das vias de contestação e a publicação forem materiais.
   - Operações de fórum: de [Capítulo Quinze §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) a [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) para triagem de entrada, consolidação e tratamento representativo.
 - **Padrão distinto:**
   - Padrão distinto: [§4.3](#43-info-sphere-zone-flooding) abrange a inundação da infosfera.
@@ -26,8 +26,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definições (O · M · A · C)</span></strong></summary>
 
-- [Contestabilidade](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Equidade processual](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Contestabilidade](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Equidade processual](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 

@@ -35,7 +35,7 @@
 
 نقش [متولی سامانه حیاتی](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) تعیین می‌کند چه کسی متولی محسوب می‌شود. این بخش آزمون‌های سطح سامانه را برای تعیین جزئیات آن نقش می‌افزاید. میزان وظایف در [سطوح اهمیت تولیت](#7-stewardship-criticality-levels) تعیین می‌شود.
 
-آزمون‌ها از [سابقه طبقه‌بندی سامانه](definitions/system_certification.md#defc-s83-system-classification-record) سامانه متأثر، یعنی **طبقه اثر** آن ([تعیین طبقه سامانه](subcore_08.010_system_classification.md#4-finding-the-system-class)) و **انواع وابستگی** آن ([انواع وابستگی](subcore_08.010_system_classification.md#6-dependency-types-dep-ap))، استفاده می‌کنند. این‌ها مقیاس جداگانه‌ای برای طبقه سامانه نمی‌سازند. قواعد مالکیت و زنجیره در [رابطه با طبقات سامانه](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes) است.
+آزمون‌ها از [سابقه طبقه‌بندی سامانه](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) سامانه متأثر، یعنی **طبقه اثر** آن ([تعیین طبقه سامانه](subcore_08.010_system_classification.md#4-finding-the-system-class)) و **انواع وابستگی** آن ([انواع وابستگی](subcore_08.010_system_classification.md#6-dependency-types-dep-ap))، استفاده می‌کنند. این‌ها مقیاس جداگانه‌ای برای طبقه سامانه نمی‌سازند. قواعد مالکیت و زنجیره در [رابطه با طبقات سامانه](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes) است.
 
 سازمان در صورت درستی هر یک از موارد زیر **متولی سامانه حیاتی** است:
 

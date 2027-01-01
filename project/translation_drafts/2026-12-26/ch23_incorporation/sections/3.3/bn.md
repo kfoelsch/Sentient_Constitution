@@ -14,6 +14,6 @@
 - [corpus_institutions.md](corpus_institutions.md) (*সাংবিধানিক প্রতিষ্ঠান*)
 - [corpus_forum.md](corpus_forum.md) (*সাংবিধানিক বিচারব্যবস্থা*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*সাংবিধানিক যৌথ কাঠামো*)
-- [**মূলপাঠসমষ্টি**](definitions/corpus_and_authority.md#defi13-corpus) নিবন্ধে [অধ্যায় তিন — মৌলিক সংজ্ঞা](core_03.000_definitions_home.md#chapter-three-foundational-definitions)-এ তালিকাভুক্ত আরও যেকোনো **বাস্তবায়ন পাঠের** ফাইল।
+- [**মূলপাঠসমষ্টি**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) নিবন্ধে [অধ্যায় তিন — মৌলিক সংজ্ঞা](core_03.000_definitions_home.md#chapter-three-foundational-definitions)-এ তালিকাভুক্ত আরও যেকোনো **বাস্তবায়ন পাঠের** ফাইল।
 
 অন্তর্ভুক্ত প্রতিটি বাস্তবায়ন ফাইল **কেবল গৃহীত অবস্থায়** বাধ্যতামূলক, **অধ্যায় একুশ** (*সংশোধন ও অনুসমর্থন*) ও এই অধ্যায় অনুযায়ী নথিভুক্ত গ্রহণ শৃঙ্খলের মাধ্যমে।

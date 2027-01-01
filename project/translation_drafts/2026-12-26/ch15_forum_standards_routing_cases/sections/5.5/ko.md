@@ -9,7 +9,7 @@
 
 #### 5.5 상시 기록 이의
 
-상시 기록 이의는 [심사 사건](definitions/forums_and_routing.md#defa215-review-case)이다. 전체 규칙은 [서브코어 15-B §6 지위 기록 이의](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests)에 있다. 보장은 다음과 같다.
+상시 기록 이의는 [심사 사건](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)이다. 전체 규칙은 [서브코어 15-B §6 지위 기록 이의](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests)에 있다. 보장은 다음과 같다.
 
 - **언제나, 접수부터.** 접수 전후에 상시 기록을 다툴 수 있다. 이의를 기록하고 기록을 *이의 중*으로 두며 등급별 기간은 접수부터 시작한다.
 - **작성자에게 돌려보내지 않는다.** 예비 기록 권한 기관이 개설한 상시 기록 이의는 관할 기관에 가며 해당 권한 기관으로 돌아가지 않는다.

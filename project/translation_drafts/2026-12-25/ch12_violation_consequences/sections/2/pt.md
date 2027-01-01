@@ -16,8 +16,8 @@ A punição por si só deixa o ser prejudicado sem reparação e a causa no luga
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os pilares que este capítulo incorpora:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): quem causou dano verificado deve repará-lo;
-    - [Tempestividade](definitions/apex_timeliness_leg.md#timeliness): reparar e prevenir vêm primeiro, antes que o dano se espalhe;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): quem causou dano verificado deve repará-lo;
+    - [Tempestividade](definitions/subcore_03.apex_timeliness_leg.md#timeliness): reparar e prevenir vêm primeiro, antes que o dano se espalhe;
   - [Dois Fins Constitucionais](core_00.000_preamble.md#two-constitutional-aims): os dois objetivos atendidos pelo capítulo:
     - [Florescimento](core_00.000_preamble.md#flourishing): os prejudicados são reparados quando possível;
     - [Continuidade](core_00.000_preamble.md#continuity): impedir a repetição do dano protege os sistemas compartilhados;

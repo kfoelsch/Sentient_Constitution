@@ -7,4 +7,4 @@
 
 #### 6.2 图的保存位置
 
-图应保存在采纳者的[系统章程](definitions/systems_institutions_charters.md#defc-s911-system-charter)或[机构章程](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)内或与之一起保存。团体为其承载的席位公布共享图时，成员可以通过引用采纳该图（[§7.3 共同承担的席位](#73-seats-held-in-common)），同时仍须列明自己的替代者和独立路径。P类采纳者不在本章范围内（[§1](#1-purpose-role-and-scope)），无需公布图。它仍可单独公布，或与自愿的系统章程或机构章程一同公布（[5.000 §6 章程角色图与地位记录保管](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)）。
+图应保存在采纳者的[系统章程](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter)或[机构章程](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)内或与之一起保存。团体为其承载的席位公布共享图时，成员可以通过引用采纳该图（[§7.3 共同承担的席位](#73-seats-held-in-common)），同时仍须列明自己的替代者和独立路径。P类采纳者不在本章范围内（[§1](#1-purpose-role-and-scope)），无需公布图。它仍可单独公布，或与自愿的系统章程或机构章程一同公布（[5.000 §6 章程角色图与地位记录保管](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)）。

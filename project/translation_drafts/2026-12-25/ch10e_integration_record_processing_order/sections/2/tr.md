@@ -25,9 +25,9 @@ Alt öz 10-F güvenceleri adımların sırasına ve bütünleştirme kaydının 
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın kapsadığı unsurlar:
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): her sonuç dayandığı Kayıtları ve kuralları adlandırır;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): incelemeciler kesintide elle yapılanlar dahil her adımı inceleyebilir;
-    - [Zamanlılık](definitions/apex_timeliness_leg.md#timeliness): belirlenmiş adımlar otomatik işler ve kesinti süreleri durdurmaz;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): her sonuç dayandığı Kayıtları ve kuralları adlandırır;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): incelemeciler kesintide elle yapılanlar dahil her adımı inceleyebilir;
+    - [Zamanlılık](definitions/subcore_03.apex_timeliness_leg.md#timeliness): belirlenmiş adımlar otomatik işler ve kesinti süreleri durdurmaz;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): dosyanın hizmet ettiği iki amaç:
     - [Gelişip Serpilme](core_00.000_preamble.md#flourishing): duyarlı varlık koşullu yolun neden açık ya da kapalı olduğunu görebilir;
     - [Süreklilik](core_00.000_preamble.md#continuity): teknoloji bozulduğunda kararlar aynı biçimde sürer;

@@ -20,7 +20,7 @@
 **เรื่องที่เป็นตัวอย่าง.** ครอบครัวนี้รวมการท้าทายเรื่อง:
 - อาณัติสถาบัน การกระทำที่ได้รับอนุญาต หรือหน้าที่ที่ถูกมอบหมาย;
 - ขอบเขตที่อยู่ภายใต้การกำกับและการจำแนกตามเอกสารที่รับรอง;
-ขอบเขตของ[กฎบัตรสถาบัน](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) อำนาจแก้ไขกฎบัตรสถาบัน ความไม่ตรงกันระหว่างกฎบัตรกับพฤติกรรม หรือการดำเนินงานนอกขอบเขตกฎบัตร;
+ขอบเขตของ[กฎบัตรสถาบัน](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) อำนาจแก้ไขกฎบัตรสถาบัน ความไม่ตรงกันระหว่างกฎบัตรกับพฤติกรรม หรือการดำเนินงานนอกขอบเขตกฎบัตร;
 การปฏิบัติตามและการดำเนินหน้าที่สถาบันตาม **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*การออกแบบสถาบัน การแบ่งแยกอำนาจ และการดูแลอำนาจหน้าที่*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*พันธกรณีสถาบันที่เชื่อมกับการจำแนก*) และชั้นที่เกี่ยวข้อง;
 - การบังคับใช้ท้องถิ่นของมาตรฐานข้ามเขตอำนาจหรือข้ามสถาบันร่วม;
  ระดับความไว้วางใจที่ผู้รับรองรายหนึ่งให้แก่อีกราย เมื่อผู้มีความรู้สึกภายใต้อำนาจของผู้รับรองรายแรกคัดค้าน มิใช่ผู้รับรองอีกราย ([บทที่สิบสาม §3.4 การตรวจของผู้คัดกรองข้ามผู้รับรองและระดับความไว้วางใจ](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));

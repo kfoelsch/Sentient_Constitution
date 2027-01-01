@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
 - Origen: [Evaluación de certificación de alineación del sistema del Subnúcleo 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
-- Leer junto con: [Registro de clasificación del sistema](definitions/system_certification.md#defc-s83-system-classification-record).
+- Leer junto con: [Registro de clasificación del sistema](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
 
 </details>
 
@@ -33,5 +33,5 @@ Cada sistema recibe uno o más de estos tipos de dependencia:
 Determine y registre el tipo de dependencia así:
 
 - **Use la mayor dependencia hallada:** examine las condiciones normales, degradadas y adversariales. Incluya la dependencia a través de cadenas, la que surge de sistemas que actúan juntos y la que se acumula entre muchos sistemas.
-- **Regístrelo junto a la clase del sistema:** el [Registro de clasificación del sistema](definitions/system_certification.md#defc-s83-system-classification-record) debe indicar ambos. Las letras suelen coincidir, pero un resultado nunca sustituye al otro. Por ejemplo, un fabricante muy grande puede ser de Clase A solo por su riesgo, mientras sus compradores dependen de él solo en Dep-L.
+- **Regístrelo junto a la clase del sistema:** el [Registro de clasificación del sistema](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) debe indicar ambos. Las letras suelen coincidir, pero un resultado nunca sustituye al otro. Por ejemplo, un fabricante muy grande puede ser de Clase A solo por su riesgo, mientras sus compradores dependen de él solo en Dep-L.
 - **Dónde se usa:** el tipo de dependencia ayuda a decidir quién es custodio de un sistema crítico ([Subnúcleo 9-A §6 Clasificación como custodio](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward)) y si un componente puede estar sujeto a deberes más leves ([CS-8.305 §7 Gobernanza, divulgación e impugnación de la clasificación](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-7-classification-governance-disclosure-and-challenge)).

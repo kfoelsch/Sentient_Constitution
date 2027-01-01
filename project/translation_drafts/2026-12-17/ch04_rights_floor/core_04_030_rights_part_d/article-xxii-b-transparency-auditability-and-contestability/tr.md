@@ -15,9 +15,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
 
-- [Şeffaflık](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Denetlenebilirlik](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [İtiraz edilebilirlik](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [Şeffaflık](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [Denetlenebilirlik](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [İtiraz edilebilirlik](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -27,7 +27,7 @@
 
 Tüm sentientler, paylaşılan bilgilerin alternatif yorumlarını karşılaştırma hakkına sahiptir. Kritik bilgi altyapıları, birden çok modelin, çerçevenin ve analiz yönteminin anlamlı biçimde erişilebilir kalmasını sağlayarak yorum çeşitliliğini korumalıdır.
 
-- **Şeffaflık ve kaynak geçmişi:** [Maddi Etki](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) doğuran dağıtım veya kurumsal dayanma öncesinde aşağıdakiler belgelenmelidir:
+- **Şeffaflık ve kaynak geçmişi:** [Maddi Etki](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) doğuran dağıtım veya kurumsal dayanma öncesinde aşağıdakiler belgelenmelidir:
   - maddi kaynaklar;
   - yöntemler;
   - kapsam;

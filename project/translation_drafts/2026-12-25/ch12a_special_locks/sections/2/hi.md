@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल में शामिल स्तंभ।
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): हर प्रतिबंध केवल सत्यापित उल्लंघन निष्कर्ष पर लागू होता है और हटने की शर्तें बताता है।
-    - [निरीक्षण](definitions/apex_oversight_leg.md#oversight): हर प्रतिबंध की समीक्षा उस निकाय से बाहर होती है जिसकी सत्यनिष्ठा की वह रक्षा करता है।
-    - [सहभागिता](definitions/apex_participation_leg.md#participation): कोई प्रतिबंध बोलना, सुना जाना या चुनौती और प्रतिकार मार्ग बंद नहीं करता।
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): हर प्रतिबंध केवल सत्यापित उल्लंघन निष्कर्ष पर लागू होता है और हटने की शर्तें बताता है।
+    - [निरीक्षण](definitions/subcore_03.apex_oversight_leg.md#oversight): हर प्रतिबंध की समीक्षा उस निकाय से बाहर होती है जिसकी सत्यनिष्ठा की वह रक्षा करता है।
+    - [सहभागिता](definitions/subcore_03.apex_participation_leg.md#participation): कोई प्रतिबंध बोलना, सुना जाना या चुनौती और प्रतिकार मार्ग बंद नहीं करता।
   - [दो संवैधानिक लक्ष्य](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य, जिनकी पूर्ति यह फ़ाइल करती है।
     - [समृद्धि](core_00.000_preamble.md#flourishing): आश्रितों, हितधारकों और जनता को वही हानि दोहरने से बचाया जाता है।
     - [निरंतरता](core_00.000_preamble.md#continuity): नाम बदलकर या प्रतिनिधि द्वारा मंच, प्रमाणन और विघटन आदेशों को विफल नहीं किया जा सकता।

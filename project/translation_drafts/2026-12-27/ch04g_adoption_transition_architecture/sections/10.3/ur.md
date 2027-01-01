@@ -12,5 +12,5 @@
 
 - عارضی اندراجات اور منظوری طے یا تبدیل ہو جائیں؛
 - عبوری اختیارات ختم ہوں؛
-- [قبولیت کا منشور](definitions/adoption_and_transition.md#defc-i1-adoption-charter) شائع ہو؛ اور
-- [قبولیت کی منتقلی کا ریکارڈ](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) مکمل تاریخ سمیت محفوظ ہو۔
+- [قبولیت کا منشور](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) شائع ہو؛ اور
+- [قبولیت کی منتقلی کا ریکارڈ](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) مکمل تاریخ سمیت محفوظ ہو۔

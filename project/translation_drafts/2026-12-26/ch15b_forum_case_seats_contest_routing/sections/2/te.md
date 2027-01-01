@@ -24,10 +24,10 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ పత్రం వహించే అంశాలు:
-    - [పాల్గొనడం](definitions/apex_participation_leg.md#participation): సంవేదనశీలుడు సంస్థ లేకుండా దాఖలు చేసి ప్రతి అభ్యంతరం ఎక్కడికి వెళుతుందో తెలుసుకుంటాడు.
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): తమ నిర్ధారణపై అభ్యంతరాన్ని ఎవరూ విచారించరు.
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): ఆధీనత, ప్రక్రియ వైఫల్యాలు ప్రత్యామ్నాయంతో కూడిన సమగ్రత వేదికకు వెళతాయి.
-    - [సమయపాలన](definitions/apex_timeliness_leg.md#timeliness): ప్రతి అభ్యంతరం అందినప్పటి నుంచి స్థాయిల గడువులు మొదలవుతాయి.
+    - [పాల్గొనడం](definitions/subcore_03.apex_participation_leg.md#participation): సంవేదనశీలుడు సంస్థ లేకుండా దాఖలు చేసి ప్రతి అభ్యంతరం ఎక్కడికి వెళుతుందో తెలుసుకుంటాడు.
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): తమ నిర్ధారణపై అభ్యంతరాన్ని ఎవరూ విచారించరు.
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): ఆధీనత, ప్రక్రియ వైఫల్యాలు ప్రత్యామ్నాయంతో కూడిన సమగ్రత వేదికకు వెళతాయి.
+    - [సమయపాలన](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ప్రతి అభ్యంతరం అందినప్పటి నుంచి స్థాయిల గడువులు మొదలవుతాయి.
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ పత్రం సేవించే రెండు లక్ష్యాలు:
     - [వర్ధిల్లడం](core_00.000_preamble.md#flourishing): తప్పు లేదా దుర్వినియోగమైన స్థితి రికార్డులను సరిచేయవచ్చు.
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): స్వీకరణ పరివర్తనను మళ్లీ నడపకుండానే దాని నిజాయితీని కాపాడతారు.

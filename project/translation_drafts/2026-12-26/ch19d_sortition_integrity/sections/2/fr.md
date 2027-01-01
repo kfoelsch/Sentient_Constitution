@@ -25,9 +25,9 @@ Le tirage protège de la captation tant qu’il est vérifiable et que les membr
 
 - Préambule :
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) : éléments portés par ce fichier :
-    - [Accountability](definitions/apex_accountability_leg.md#accountability) : les échecs, manipulations et captations sont contestables,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight) : le tirage et ses règles sont auditables,
-    - [Participation](definitions/apex_participation_leg.md#participation) : tout être admissible peut être tiré au sort avec un soutien pour servir,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability) : les échecs, manipulations et captations sont contestables,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight) : le tirage et ses règles sont auditables,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : tout être admissible peut être tiré au sort avec un soutien pour servir,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) : les deux objectifs :
     - [Flourishing](core_00.000_preamble.md#flourishing) : les organismes tirés au sort servent la communauté,
     - [Continuity](core_00.000_preamble.md#continuity) : rotation et remplacement empêchent l’enracinement,

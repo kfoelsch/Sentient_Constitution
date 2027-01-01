@@ -29,7 +29,7 @@
 
 <br>
 
-Subcore 18-A is the constitutional owner of **special enforcement**: the added safeguards that apply when carrying out a [binding order](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) means freezing or seizing money or assets, when force is used or could be, and when enforcement keeps failing in the same way.
+Subcore 18-A is the constitutional owner of **special enforcement**: the added safeguards that apply when carrying out a [binding order](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) means freezing or seizing money or assets, when force is used or could be, and when enforcement keeps failing in the same way.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
@@ -92,9 +92,9 @@ The same logic applies to failure. When the same kind of binding order repeatedl
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): freezing, seizing, or force is used only under strict, reviewable rules;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): these strong measures are watched closely because they are so strong;
-    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): they are used only for as long as needed;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): freezing, seizing, or force is used only under strict, reviewable rules;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): these strong measures are watched closely because they are so strong;
+    - [Timeliness](z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness): they are used only for as long as needed;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients are kept safe from someone still dangerous;
     - [Continuity](core_00.000_preamble.md#continuity): recovering what is owed lets harm be repaired;
@@ -137,7 +137,7 @@ No step is taken without an Enforcement Record, a named enforcement body, and a 
 Every step under this file starts from an Enforcement Record.
 
 - **Who issues it:** the issuing forum issues it and enters it on the Forum Case Record of the matter.
-- **What it names:** the [binding order](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) being carried out, the Standing Record on which that binding order rests, the enforcement body that carries it out, the steps it authorizes and their limits, and the material facts on which it rests, such as the forum's determination that a sentient is an active safety threat, a refusal to surrender, or evidence that assets are about to be moved.
+- **What it names:** the [binding order](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) being carried out, the Standing Record on which that binding order rests, the enforcement body that carries it out, the steps it authorizes and their limits, and the material facts on which it rests, such as the forum's determination that a sentient is an active safety threat, a refusal to surrender, or evidence that assets are about to be moved.
 
 <a id="312-acting-on-the-enforcement-record-and-pausing-a-step"></a>
 ##### 3.1.2 Acting on the Enforcement Record and Pausing a Step
@@ -245,7 +245,7 @@ The Special Enforcement Office (SEO) must continually evaluate each kind of enfo
 
 The SEO evaluates both the intended results and any unintended harm.
 
-- **Who was affected:** assess known deaths from all causes, violence, injuries, repeat harm, retaliation, and [Wellbeing](z_subcore_definitions/safety_resilience_emergency.md#defc-s69-wellbeing). Include those seeking enforcement, those subject to it, dependents, bystanders, and responders. Distinguish harm that followed contact from harm the intervention caused or worsened.
+- **Who was affected:** assess known deaths from all causes, violence, injuries, repeat harm, retaliation, and [Wellbeing](z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing). Include those seeking enforcement, those subject to it, dependents, bystanders, and responders. Distinguish harm that followed contact from harm the intervention caused or worsened.
 - **Access and fairness:** measure delays in receiving help, carrying out orders, and correcting errors. Examine confidentiality failures, near misses, and unequal access or outcomes across groups and service areas.
 - **Effectiveness:** compare measures used in similar circumstances and at similar starting risks. Check whether each measure achieved its purpose, whether a gentler step worked as well, and whether harm recurred or shifted to others. State what the evidence cannot establish.
 - **Training:** apply [Subcore 18-B §5.2 Training Evaluation](subcore_18.020_special_enforcement_procedure.md#52-training-evaluation) to routine practice. Compare exercises and field performance before and after training and check whether improvements last.
@@ -279,7 +279,7 @@ The SEO must follow [Subcore 18-C §6.4 Safe Follow-Up and Independent Checks](s
 
 *In plain terms: money and property are frozen or taken so that harm can be repaired. Before taking anything, freeze it. A freeze has an end date. What a sentient needs to live is not taken, unless they threaten violence and refuse to surrender. Anyone else with a claim gets heard. Anything taken goes to fixing the harm, never to the enforcement body that took it, and anything taken in excess is given back.*
 
-Freezing, seizing, taking, and recovering money, funds, and other assets serve [remediation](z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm. The full text is in [Subcore 18-B §3 Money, Assets, and Seizure](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Its guarantees are set out in the subsections below.
+Freezing, seizing, taking, and recovering money, funds, and other assets serve [remediation](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm. The full text is in [Subcore 18-B §3 Money, Assets, and Seizure](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Its guarantees are set out in the subsections below.
 
 <a id="41-freezes-and-limits"></a>
 #### 4.1 Freezes and Limits

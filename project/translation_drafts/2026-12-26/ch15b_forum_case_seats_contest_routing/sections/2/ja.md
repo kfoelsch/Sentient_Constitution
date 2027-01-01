@@ -24,10 +24,10 @@
 
 - 前文：
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad): 本書が担う要素：
-    - [参加](definitions/apex_participation_leg.md#participation): 感覚主体は機関なしで申し立て、各異議の行き先を知る。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability): 自らの認定への異議は自ら審理しない。
-    - [監督](definitions/apex_oversight_leg.md#oversight): 支配と手続の失敗は予備のある廉潔性の場へ送る。
-    - [適時性](definitions/apex_timeliness_leg.md#timeliness): 各異議の受領から段階別期間が始まる。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation): 感覚主体は機関なしで申し立て、各異議の行き先を知る。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability): 自らの認定への異議は自ら審理しない。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight): 支配と手続の失敗は予備のある廉潔性の場へ送る。
+    - [適時性](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 各異議の受領から段階別期間が始まる。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims): 本書が担う二つの目的：
     - [繁栄](core_00.000_preamble.md#flourishing): 誤った、または誤用された地位記録は訂正できる。
     - [継続性](core_00.000_preamble.md#continuity): 採用移行をやり直さずにその誠実性を保つ。

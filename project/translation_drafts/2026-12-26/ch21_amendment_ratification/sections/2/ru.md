@@ -16,9 +16,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): опоры, которые несет эта глава:
-    - [Участие](definitions/apex_participation_leg.md#participation): каждое изменение публикуется и открыто для оспаривания до вступления в силу;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): каждое изменение прослеживается до предложивших и одобривших его;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): изменения открыто рассматриваются, без тайного внесения;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): каждое изменение публикуется и открыто для оспаривания до вступления в силу;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): каждое изменение прослеживается до предложивших и одобривших его;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): изменения открыто рассматриваются, без тайного внесения;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит эта глава:
     - [Благополучное развитие](core_00.000_preamble.md#flourishing): Конституция может улучшаться для чувствующих существ без потери их доверия;
     - [Непрерывность](core_00.000_preamble.md#continuity): справедливый способ изменения сохраняет текст живым и целым;

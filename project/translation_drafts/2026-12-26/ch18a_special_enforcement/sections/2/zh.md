@@ -29,9 +29,9 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)中本文件承担的部分：
-    - [问责](definitions/apex_accountability_leg.md#accountability)：冻结、扣押或使用力量仅可依严格且可审查的规则进行；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：这些措施力量强大，因此须严密监督；
-    - [及时性](definitions/apex_timeliness_leg.md#timeliness)：仅在必要期间使用；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：冻结、扣押或使用力量仅可依严格且可审查的规则进行；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：这些措施力量强大，因此须严密监督；
+    - [及时性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：仅在必要期间使用；
   - [宪法两大目标](core_00.000_preamble.md#two-constitutional-aims)均由本文件服务：
     - [福祉繁荣](core_00.000_preamble.md#flourishing)：保护有感者免受仍有危险者伤害；
     - [延续性](core_00.000_preamble.md#continuity)：追回应得之物使损害得以修复；

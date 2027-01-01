@@ -26,10 +26,10 @@ El Subnúcleo 9-B establece qué se evalúa en una institución. Esta tiene todo
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): las dimensiones que abarca este archivo:
-    - [Participación](definitions/apex_participation_leg.md#participation): los seres sintientes afectados por la institución pueden plantear inquietudes e impugnar su certificación;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): decide un foro que la institución no controla y sus razones se publican en el Registro de Certificación Institucional;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): una institución nunca elige a su propio revisor;
-    - [Oportunidad](definitions/apex_timeliness_leg.md#timeliness): la revisión termina dentro de los plazos establecidos;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): los seres sintientes afectados por la institución pueden plantear inquietudes e impugnar su certificación;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): decide un foro que la institución no controla y sus razones se publican en el Registro de Certificación Institucional;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): una institución nunca elige a su propio revisor;
+    - [Oportunidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness): la revisión termina dentro de los plazos establecidos;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambas metas, a las que sirve este archivo:
     - [Florecimiento](core_00.000_preamble.md#flourishing): los seres sintientes pueden confiar en una institución certificada;
     - [Continuidad](core_00.000_preamble.md#continuity): la revisión independiente impide que instituciones capturadas posean poder compartido;

@@ -12,7 +12,7 @@
 [§6.2 अंमलबजावणी नाकारणे, दडपणे किंवा खटला न चालवणे](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) अंतर्गत खटला न चालवण्याचा किंवा अंमलबजावणी न करण्याचा विवादित निर्णय घटनात्मकदृष्ट्या पुढीलपैकी कोणतीही बाब बंद करू शकत नाही:
 - **चौकशी व पुरावा:**
   - स्वतंत्र चौकशी;
-  - [पुरावा जतन](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [पुरावा जतन](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - संरक्षित अहवाल;
 - **लेखापरीक्षण व उभे राहण्याचा अधिकार:**
   - लेखापरीक्षण;

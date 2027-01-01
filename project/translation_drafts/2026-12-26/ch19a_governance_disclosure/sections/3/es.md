@@ -12,7 +12,7 @@
 
 - Referencia anterior: [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship).
 - Leer con:
-  - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure),
+  - [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure),
   - [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) y
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparencia, participación y vías accesibles de impugnación y servicio*).
 
@@ -36,7 +36,7 @@ Cada institución publica un informe estándar de gobernanza según un calendari
   - los resultados del aseguramiento externo y
   - las sanciones y acciones de supervisión.
 
-**Publicación (Tipo O):** para instituciones de **Clase A**, **Clase B** y **Clase C**, el informe forma parte de [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure):
+**Publicación (Tipo O):** para instituciones de **Clase A**, **Clase B** y **Clase C**, el informe forma parte de [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure):
 
 - **Publicación Tipo O:** se publica como datos **Tipo O** según [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) y [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data), disponibles gratuitamente en línea sin muro de pago donde exista infraestructura lícita de publicación,
 - **Sustitutos lícitos:** cuando los registros brutos protegidos o ajenos a la base sigan restringidos, la institución publica el sustituto lícito **Tipo O** más sólido posible, y

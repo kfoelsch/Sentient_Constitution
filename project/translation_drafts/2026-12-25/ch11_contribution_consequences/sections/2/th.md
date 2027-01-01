@@ -16,8 +16,8 @@
 
 คำนำ
   - [หลักสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่บทนี้รองรับ
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation) ผู้มีประสบการณ์ที่มีส่วนร่วมเห็นว่างานดีของตนมีความหมาย
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) ให้เครดิตการมีส่วนร่วมเมื่อยืนยันแล้วเท่านั้น
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation) ผู้มีประสบการณ์ที่มีส่วนร่วมเห็นว่างานดีของตนมีความหมาย
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) ให้เครดิตการมีส่วนร่วมเมื่อยืนยันแล้วเท่านั้น
   - [เป้าหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims) เป้าหมายทั้งสองที่บทนี้สนับสนุน
     - [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing) ส่งเสริมงานดีโดยไม่ให้ซื้อการลบความเสียหายในอดีต
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity) การให้คุณค่าการมีส่วนร่วมที่ยืนยันแล้วสร้างระบบร่วมที่ทุกคนพึ่งพา

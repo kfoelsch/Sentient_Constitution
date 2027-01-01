@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreio</span></strong></summary>
 
 - Referências anteriores: [§11.1](#111-effect-of-an-invalidity-finding) efeito da constatação.
-- Referências posteriores: [Preservação de Evidências](definitions/transparency_and_audit.md#defo13-evidence-preservation); [Contestabilidade](definitions/accountability_and_redress.md#defa-s17-contestability) vias de reparação.
+- Referências posteriores: [Preservação de Evidências](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); [Contestabilidade](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) vias de reparação.
 </details>
 
 <br>
@@ -20,5 +20,5 @@
 
 Após a decisão de invalidade, os adotantes devem publicar plano de remediação com prazo que:
 - restaure as proteções anteriores aplicáveis ou proteções lícitas mais rigorosas
-- preserve provas sob [Preservação de Evidências](definitions/transparency_and_audit.md#defo13-evidence-preservation) e trilhas de auditoria
+- preserve provas sob [Preservação de Evidências](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) e trilhas de auditoria
 - ofereça vias contestáveis de reparação proporcionais ao impacto e à dependência

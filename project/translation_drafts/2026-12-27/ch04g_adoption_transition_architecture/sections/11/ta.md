@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
 - மூலக் குறிப்பு: [உறுப்பு XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*படிப்படியான ஏற்பும் உரிமைகளின் குறைந்தபட்ச நிலையின் தொடர்ச்சியும்*), [உறுப்பு XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*கட்டுப்பாட்டுக் கடமைகள், வழங்கல் கடமைகள் மற்றும் செயலாக்க ஆயத்தம்*), மற்றும் [உறுப்பு XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*தோல்விக்கான வெளியேறும் வழிகள், அடிப்படையை மறுநிர்ணயித்தல் மற்றும் தடமறிதல்*).
-- இதனுடன் படிக்கவும்: [ஏற்பு மாற்றப் பதிவு](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) மற்றும் [ஏற்பு மாற்றக் கட்ட அளவுகோல்கள்](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- இதனுடன் படிக்கவும்: [ஏற்பு மாற்றப் பதிவு](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) மற்றும் [ஏற்பு மாற்றக் கட்ட அளவுகோல்கள்](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 

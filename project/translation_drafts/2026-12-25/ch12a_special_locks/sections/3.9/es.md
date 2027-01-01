@@ -14,7 +14,7 @@
 **Activación:** deben cumplirse todas las condiciones siguientes:
 
 - se ha verificado un hallazgo de infracción;
-- el hallazgo muestra uno o más fallos de los tipos siguientes al gestionar un riesgo para otros material según [Materialidad específica del ámbito](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
+- el hallazgo muestra uno o más fallos de los tipos siguientes al gestionar un riesgo para otros material según [Materialidad específica del ámbito](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality);
 - el fallo dañó materialmente a otros o los puso en peligro material; y
 - el hallazgo sigue abierto, el daño no se ha reparado sustancialmente o el plazo no ha transcurrido.
 
@@ -31,7 +31,7 @@ El bloqueo es obligatorio al cumplirse su activación y se aplica igual a todo s
 
 **Lo que cierra el bloqueo:**
 
-- **A escala:** un riesgo está *a escala* cuando es material para otros según [Materialidad específica del ámbito](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) y lo que lo conlleva es de Clase C o superior, o podría causar [Daño irreversible](definitions/harm_and_proportionality.md#defa16-irreversible-harm) a alguien.
+- **A escala:** un riesgo está *a escala* cuando es material para otros según [Materialidad específica del ámbito](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) y lo que lo conlleva es de Clase C o superior, o podría causar [Daño irreversible](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) a alguien.
 - **Vía restringida:**
   - **Puestos:** todo cargo, puesto, función, contrato o arreglo, en cualquier ámbito, mediante el cual el sujeto pueda decidir, aprobar, dirigir, fijar condiciones, asesorar, auditar o influir de otro modo en cómo se asume o gestiona un riesgo material a escala para otros;
   - **Expansión:** iniciar o ampliar la asunción de riesgos materiales a escala, en cualquier ámbito, mediante nueva autoridad, formación, dirección, control o propiedad de una Parte Operadora que lo haga, o mayor alcance, usuarios, automatización, velocidad o influencia;

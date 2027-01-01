@@ -25,9 +25,9 @@
 
 **就职宣誓。**各公共职位的角色标准包括依**[第XV-D条](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship)**（*就职宣誓与管护*）宣誓：使用职位权力前，任职者须宣誓或确认维护本宪法并忠实履职。宣誓前无人持有职位，故此前行为不属于职务行为。拒绝宣誓的感知主体不获任命，无其他处罚。执法角色包括受委托者须在首次使用执法权前宣誓，并作该条要求的额外承诺。该分条所列各管护角色同样须纳入管护誓言。
 
-**免职路径中的临时暂缓：**因故免职待决时，仅有管辖权的论坛可依[第十六章第4节 指定感知主体路径上的临时暂缓](definitions/accountability_and_redress.md#defa-s113-interim-hold)施加[临时暂缓](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)。机构自身治理机关、任命机关或控制线不得凭自身判断排除角色持有者，须将事实提交论坛。第一步是退出单一事项。暂缓依自身期限终止，不产生资格效力，不得用于报复举报者或拒绝违法、违宪指令者。
+**免职路径中的临时暂缓：**因故免职待决时，仅有管辖权的论坛可依[第十六章第4节 指定感知主体路径上的临时暂缓](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)施加[临时暂缓](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)。机构自身治理机关、任命机关或控制线不得凭自身判断排除角色持有者，须将事实提交论坛。第一步是退出单一事项。暂缓依自身期限终止，不产生资格效力，不得用于报复举报者或拒绝违法、违宪指令者。
 
-**离职后及未来角色规则：**角色就[利益当事方](definitions/governance_architecture.md#defa-s46-interested-party)有重大利益的事项作决定、审查、审计、采购或支持决定时，机构须公布：
+**离职后及未来角色规则：**角色就[利益当事方](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)有重大利益的事项作决定、审查、审计、采购或支持决定时，机构须公布：
 
 - 依[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)（*冲突诚信、反控制与反腐败*）作为冲突披露事项开放期间与该方关于未来角色、就业、合同或利益的任何讨论，并回避直至独立席位批准；
 - 就所处理事项接受该方角色或利益前的冷却期，默认从最后参与结束起五年，可更长，仅在重大利益较低且机构公布理由时可缩短；

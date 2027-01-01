@@ -25,7 +25,7 @@
 **आधार:**
 
 - प्रस्तावना:
-  - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): [जवाबदेही](definitions/apex_accountability_leg.md#accountability) and [निगरानी](definitions/apex_oversight_leg.md#oversight), क्योंकि संपत्ति की दशा, लागत और आरक्षित निधि से निकासी प्रकाशित व लेखापरीक्षित होती हैं;
+  - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability) and [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight), क्योंकि संपत्ति की दशा, लागत और आरक्षित निधि से निकासी प्रकाशित व लेखापरीक्षित होती हैं;
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): [निरंतरता](core_00.000_preamble.md#continuity) and [समृद्धि](core_00.000_preamble.md#flourishing), क्योंकि साझा ढांचे का रखरखाव होता है और मंदी टिकाऊ उत्पादन क्षमता बनाती है;
 - अध्याय दो:
   - [अध्याय दो §9.1 उत्पादक क्षमता](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

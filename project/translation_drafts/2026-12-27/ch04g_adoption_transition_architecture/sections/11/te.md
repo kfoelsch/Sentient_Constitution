@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">సంబంధాలు</span></strong></summary>
 
 - పైస్థాయి: [ఆర్టికల్ XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*దశలవారీ స్వీకరణ, హక్కుల కనీస స్థాయి కొనసాగింపు*), [ఆర్టికల్ XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*నియంత్రణ విధులు, సేవల విధులు, అమలు సంసిద్ధత*), [ఆర్టికల్ XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*వైఫల్య ప్రత్యామ్నాయ మార్గాలు, పునఃప్రామాణీకరణ, అనుసరణ సామర్థ్యం*).
-- చదవవలసినవి: [స్వీకరణ మార్పు రికార్డు](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) మరియు [స్వీకరణ మార్పు దశ ప్రమాణాలు](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- చదవవలసినవి: [స్వీకరణ మార్పు రికార్డు](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) మరియు [స్వీకరణ మార్పు దశ ప్రమాణాలు](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 

@@ -16,8 +16,8 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ అధ్యాయం మోసే భాగాలు:
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): అందరూ ఆధారపడే రక్షణలపై దాడి చేసినవారు జవాబు చెప్పాలి;
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): రాజ్యాంగవిరుద్ధ దుష్ప్రవర్తన నిర్ధారణ పరిమితమైనది, దుర్వినియోగానికి వ్యతిరేకంగా అదనపు రక్షణలు కలిగి ఉంటుంది;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): అందరూ ఆధారపడే రక్షణలపై దాడి చేసినవారు జవాబు చెప్పాలి;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): రాజ్యాంగవిరుద్ధ దుష్ప్రవర్తన నిర్ధారణ పరిమితమైనది, దుర్వినియోగానికి వ్యతిరేకంగా అదనపు రక్షణలు కలిగి ఉంటుంది;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ అధ్యాయం సేవించే రెండు లక్ష్యాలు:
     - [వికాసం](core_00.000_preamble.md#flourishing): ప్రతి స్పృహగల జీవి ఆధారపడే రక్షణలను కాపాడతారు;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): అత్యంత తీవ్రమైన హానిని గుర్తించడం కాలక్రమంలో రాజ్యాంగ వ్యవస్థను కాపాడుతుంది;

@@ -10,6 +10,6 @@
 
 O Registro de Transição é mantido durante a transição:
 
-- **Quando:** da entrada em vigor do documento de adoção até a fase estável, o adotante mantém e publica [Registro de Transição de Adoção](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) com o conteúdo exigido por [Artigo XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adoção Faseada e Continuidade dos Pisos de Direitos*).
+- **Quando:** da entrada em vigor do documento de adoção até a fase estável, o adotante mantém e publica [Registro de Transição de Adoção](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) com o conteúdo exigido por [Artigo XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adoção Faseada e Continuidade dos Pisos de Direitos*).
 - **Entradas provisórias:** registra, como provisórios, a atribuição de autoridade do fórum, o custodiante e o contato do gabinete para verificações, e os níveis de confiança estendidos.
 - **Confiança requer fórum:** quem estende confiança acima do nível público deve ter ao menos atribuição provisória de autoridade de fórum.

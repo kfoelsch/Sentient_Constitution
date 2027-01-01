@@ -16,8 +16,8 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): опоры, которые несет эта глава:
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): всякое изменение, ослабляющее гарантию, выявляется и требует обоснования;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): каждое изменение сопоставляется с гарантиями Конституции;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): всякое изменение, ослабляющее гарантию, выявляется и требует обоснования;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): каждое изменение сопоставляется с гарантиями Конституции;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит эта глава:
     - [Благополучное развитие](core_00.000_preamble.md#flourishing): защиты, на которые полагаются чувствующие существа, нельзя тихо отменить;
     - [Непрерывность](core_00.000_preamble.md#continuity): гарантии сохраняются со временем и при смене власти;

@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*場の形成、構造の対応付け、部門構造*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*健全性の保障、取り込み防止運用、自己審判防止支援*) 整合性の裁定;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*制度設計、権力分立、権限の管理*) 制度類型にも反映される機関の義務と監督範囲の文言について;
-  - [第3章 — 本文集](definitions/corpus_and_authority.md#defi13-corpus) (*組み込まれた制度規則の実施ファイル指定と保管用語*).
+  - [第3章 — 本文集](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*組み込まれた制度規則の実施ファイル指定と保管用語*).
 - 第3節内：
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

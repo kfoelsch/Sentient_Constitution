@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">参照路径</span></strong></summary>
 
 - 上游文档： [第VII-B条](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*心智自我所有权*).
-- 参阅： [**Def.C2**（*隐私（信息）*——同级定义组首项）](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- 参阅： [**Def.C2**（*隐私（信息）*——同级定义组首项）](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -26,9 +26,9 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad): 本文承担的要素：
-    - [参与](definitions/apex_participation_leg.md#participation): sentients decide who reaches data about them;
-    - [问责](definitions/apex_accountability_leg.md#accountability): every override is justified, recorded, and open to challenge;
-    - [监督](definitions/apex_oversight_leg.md#oversight): restrictions are time-bound and auditable;
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation): sentients decide who reaches data about them;
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability): every override is justified, recorded, and open to challenge;
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight): restrictions are time-bound and auditable;
   - [宪法两项目标](core_00.000_preamble.md#two-constitutional-aims): 本文服务的两项目标：
     - [繁荣发展](core_00.000_preamble.md#flourishing): sentients are protected from exposure and manipulation;
     - [连续性](core_00.000_preamble.md#continuity): security-sensitive material does not expose systems to attack;

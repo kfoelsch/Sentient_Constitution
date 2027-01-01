@@ -16,7 +16,7 @@
   - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B), [అధ్యాయం పద్నాలుగు](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) ప్రామాణిక బాధ్యతదారులు.
 - దిగువ సూచన: సమీక్షల నిర్వహణకు అమలు పాఠం.
 - కలిపి చదవాలి:
-  - [అధికార క్రమం, అంతర్గత శ్రేణి](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [అధికార క్రమం, అంతర్గత శ్రేణి](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [అధ్యాయం ఒకటి — రాజ్యాంగ బాధ్యతదారుల నమోదు](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000);
   - మార్పు మార్గం, చేర్పుపై [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md);
   - స్థాన వర్గీకరణను పునరావృతం చేయని ప్రక్రియ పరీక్షలకు [అధ్యాయం ఇరవై ఒకటి](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000).

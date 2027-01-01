@@ -13,9 +13,9 @@
 
 - بالادست: [فصل هشتم گواهی هم‌راستایی سامانه](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000)؛ [زیرمجموعه 8-B ارزیابی گواهی هم‌راستایی سامانه](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - همراه با این بخوانید:
-  - [خطر](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [اثر بااهمیت](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [وابستگی](definitions/efficiency_capacity_dependency.md#defc-s32-dependency)؛ و
+  - [خطر](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [اثر بااهمیت](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [وابستگی](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency)؛ و
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*سازوکار رده‌بندی سامانه*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [فصل هشتم گواهی هم‌راستایی سامانه](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) و [زیرمجموعه 8-B — گواهی هم‌راستایی سامانه — ارزیابی](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) رده‌بندی سامانه را در گواهی‌دهی و بازبینی به کار می‌برند.
 - [تعاریف بنیادین فصل سوم](core_03.000_definitions_home.md#chapter-three-foundational-definitions) مرجع تعاریف رسمی *خطر*، *اثر بااهمیت* و *وابستگی* است؛ این زیرمجموعه تعیین می‌کند سامانه‌ها با استفاده از آن معانی چگونه رده‌بندی شوند.
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*سازوکار رده‌بندی سامانه*) مرجع رویه‌های ثبت، افشا، حسابرسی و اعتراض به رده‌بندی است. §9 (*رویه ساده اعتراض به رده‌بندی*) نحوه رسیدگی به اعتراض درباره [اهمیت خاص حوزه](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) را در این مسیر تعیین می‌کند.
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*سازوکار رده‌بندی سامانه*) مرجع رویه‌های ثبت، افشا، حسابرسی و اعتراض به رده‌بندی است. §9 (*رویه ساده اعتراض به رده‌بندی*) نحوه رسیدگی به اعتراض درباره [اهمیت خاص حوزه](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) را در این مسیر تعیین می‌کند.
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*امانت‌داری سامانه حیاتی*) وظایف امانت‌دار را تعیین می‌کند. [زیرمجموعه 9-A §6 رده‌بندی به‌عنوان امانت‌دار](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) مشخص می‌کند چه کسی امانت‌دار است.
 
 **دامنه زیرمجموعه:** این زیرمجموعه شامل موارد زیر است:

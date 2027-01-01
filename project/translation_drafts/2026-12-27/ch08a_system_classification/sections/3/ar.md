@@ -13,10 +13,10 @@
 
 - في المنبع: [القسم الفرعي 8-B تقييم مواءمة النظام واعتماده](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - يُقرأ مع:
-  - [المخاطر](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [الإخفاق المتسلسل](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-  - [الأثر الجوهري](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)؛ و
-  - [الاعتماد](definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
+  - [المخاطر](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [الإخفاق المتسلسل](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [الأثر الجوهري](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)؛ و
+  - [الاعتماد](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency).
 
 </details>
 

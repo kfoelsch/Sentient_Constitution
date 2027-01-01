@@ -13,7 +13,7 @@
 - Sumber: Prinsip, Bab 2 · [§3 Tujuan mendasar: kesejahteraan](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) · [§4 Keselamatan](core_02.000_values_principles.md#4-safety-harm-constraint) · [§5 Kebenaran](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§12 Penyelesaian Benturan Konstitusional](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) · [§17 Tata Kelola dalam Disiplin Penatalayanan](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)
 </details>
 
-<strong><span style="color: #2563eb;">Definisi:</span></strong> [Prasyarat Lingkungan](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
+<strong><span style="color: #2563eb;">Definisi:</span></strong> [Prasyarat Lingkungan](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#environmental-preconditions-constitutional-c)
 
 *Pasal I adalah Batas Minimum Hak yang mengutamakan planet. Sistem penopang kehidupan Bumi harus bertahan agar perkembangan dan kesinambungan tetap mungkin bagi setiap sentien.*
 
@@ -29,4 +29,4 @@ Pengejaran yang sah berjalan melalui [Tetrad Konstitusional](core_00.000_preambl
 - **Pertanggungjawaban:** yang bertanggung jawab atas bahaya lingkungan harus menjawab atas kerusakan material dan upaya mengelak pemulihan.
 - **Ketepatan waktu:** dalam deteksi dan pemulihan.
 
-Bab Tiga mendefinisikan kondisi itu sebagai [Prasyarat Lingkungan](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions). Jika definisi relevan, Subinti 3-A sampai 3-C juga berlaku untuk catatan yang dapat ditelusuri, verifikasi independen, definisi stabil, dan pencegahan pengelakan.
+Bab Tiga mendefinisikan kondisi itu sebagai [Prasyarat Lingkungan](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions). Jika definisi relevan, Subinti 3-A sampai 3-C juga berlaku untuk catatan yang dapat ditelusuri, verifikasi independen, definisi stabil, dan pencegahan pengelakan.

@@ -19,7 +19,7 @@
 
 *平たく言えば、採用移行の何を争え、誰が審理し、場に何ができるかを示す。*
 
-[採用移行記録](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)への異議は[審査事件](definitions/forums_and_routing.md#defa215-review-case)である。採用者は[第XXXIII-A条](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（*段階的採用と権利最低基準の継続*）に従い移行記録を保管・公表し、本節はその義務を変えない。影響を受ける感覚主体、機関、共同体、監督機関は次を争える。
+[採用移行記録](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record)への異議は[審査事件](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)である。採用者は[第XXXIII-A条](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（*段階的採用と権利最低基準の継続*）に従い移行記録を保管・公表し、本節はその義務を変えない。影響を受ける感覚主体、機関、共同体、監督機関は次を争える。
 
 - **審査段階と準備：**
   - 段階判断、その基準または根拠証拠。
@@ -56,4 +56,4 @@
 
 場は計画、段階基準、目標を**定めず**、固定権利最低基準を下げず、採用移行を再実施しない。係属中も発効日から拘束する抑制義務を停止せず、**第16章第5節**（*適時の解決、重要性階層、遅延防止規律*）の期間は受領から起算する。
 
-**採用憲章の記載。**採用者の[採用憲章](definitions/adoption_and_transition.md#defc-i1-adoption-charter)の記載（記録管理者、段階確認窓口、場の権限指定など）への異議には、担当と場の権限を含め本節を同様に適用する。採用者が与える信頼水準への異議には本節を適用せず、[第13章§3.4 採用者と信頼水準をまたぐ門番の確認](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)に従う。
+**採用憲章の記載。**採用者の[採用憲章](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter)の記載（記録管理者、段階確認窓口、場の権限指定など）への異議には、担当と場の権限を含め本節を同様に適用する。採用者が与える信頼水準への異議には本節を適用せず、[第13章§3.4 採用者と信頼水準をまたぐ門番の確認](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust)に従う。

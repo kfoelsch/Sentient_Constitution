@@ -26,9 +26,9 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad): 本文承担的要素：
-    - [参与](definitions/apex_participation_leg.md#participation): 创作者决定是否、如何以及向谁发布作品；
-    - [问责](definitions/apex_accountability_leg.md#accountability): 每项商业授权均有记录且条款可执行；
-    - [监督](definitions/apex_oversight_leg.md#oversight): 授权记录可核查；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation): 创作者决定是否、如何以及向谁发布作品；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability): 每项商业授权均有记录且条款可执行；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight): 授权记录可核查；
   - [宪法两项目标](core_00.000_preamble.md#two-constitutional-aims): 本文服务的两项目标：
     - [繁荣发展](core_00.000_preamble.md#flourishing): 个体自由创作并分享作品收益；
     - [连续性](core_00.000_preamble.md#continuity): 作品持续可用，不因持有者失效而消失；

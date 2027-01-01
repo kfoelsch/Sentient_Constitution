@@ -7,7 +7,7 @@
 
 ##### 6.1.3 一方向の統計
 
-[一方向統計の規則](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) に基づき、データはどこからでも統計に流入できるが、記述対象者に不利な形で流出することはない。
+[一方向統計の規則](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule) に基づき、データはどこからでも統計に流入できるが、記述対象者に不利な形で流出することはない。
 
 - **データの流れ：**
   - **流入：** 違反認定、事件記録、執行行為、事故報告を含むあらゆる情報源を統計、研究、測定に算入できる。

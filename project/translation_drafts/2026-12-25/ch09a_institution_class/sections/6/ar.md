@@ -35,7 +35,7 @@
 
 يحدد دور [راعي النظام الحرج](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) من يُعد راعياً. يضيف هذا القسم الاختبارات على مستوى النظام التي تخصص ذلك الدور. ويحدد [مستويات حرجية الرعاية](#7-stewardship-criticality-levels) مدى صعوبة الواجبات.
 
-تستخدم الاختبارات [سجل تصنيف النظام](definitions/system_certification.md#defc-s83-system-classification-record) للنظام المتأثر، أي **فئة أثره** ([تحديد فئة النظام](subcore_08.010_system_classification.md#4-finding-the-system-class)) و**أنواع تبعيته** ([أنواع التبعية](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). ولا تنشئ مقياساً منفصلاً لفئات الأنظمة. وترد قواعد الملكية والسلسلة في [العلاقة بفئات الأنظمة](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
+تستخدم الاختبارات [سجل تصنيف النظام](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) للنظام المتأثر، أي **فئة أثره** ([تحديد فئة النظام](subcore_08.010_system_classification.md#4-finding-the-system-class)) و**أنواع تبعيته** ([أنواع التبعية](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)). ولا تنشئ مقياساً منفصلاً لفئات الأنظمة. وترد قواعد الملكية والسلسلة في [العلاقة بفئات الأنظمة](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes).
 
 تكون المنظمة **راعية لنظام حرج** إذا صح أي مما يلي:
 

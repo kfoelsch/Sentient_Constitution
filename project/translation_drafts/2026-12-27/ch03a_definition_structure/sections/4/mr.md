@@ -20,7 +20,7 @@
     - [उपमूल 3-B, विभाग 3 — व्याख्येची अखंडता व टाळण्याविरोधी अटी](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [उपमूल 3-C, विभाग 3 — विशिष्ट अंमलबजावणी आणि भारवाटप](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [उपमूल 3-C, विभाग 7 — अनुपालन पुरावा मानक](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- सोबत वाचा: [उपमूल 3-N — पूर्वानुमेयता आणि वाजवीपणे पूर्वानुमेय](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — उपमूल 3-A ते 3-C मधील प्रत्येक ‘वाजवीपणे पूर्वानुमेय’चा कार्यकारी अर्थ.
+- सोबत वाचा: [उपमूल 3-N — पूर्वानुमेयता आणि वाजवीपणे पूर्वानुमेय](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — उपमूल 3-A ते 3-C मधील प्रत्येक ‘वाजवीपणे पूर्वानुमेय’चा कार्यकारी अर्थ.
 
 </details>
 

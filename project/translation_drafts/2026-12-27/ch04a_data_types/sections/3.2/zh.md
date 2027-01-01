@@ -8,7 +8,7 @@
 <a id="32-when-it-is-unclear"></a>
 #### 3.2 无法确定时
 
-如果数据可能符合多种类型，应适用其中**保护程度最高**的措施。应选择仍然符合数据情况且保护程度最高的类型，并依据[重大影响](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)和[相称性](definitions/harm_and_proportionality.md#defa-i7-proportionality)调整保护程度。
+如果数据可能符合多种类型，应适用其中**保护程度最高**的措施。应选择仍然符合数据情况且保护程度最高的类型，并依据[重大影响](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)和[相称性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)调整保护程度。
 
 只有根据 **CJS-3.125 §12**（*论证责任和约束条款*）作出**有正当理由且已记录的例外决定**，才允许降低保护。系统**不得**选择性地采用限制较少的分类，以允许原本禁止的访问、处理或披露。
 

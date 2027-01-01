@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Registry and Licensing Office**, which follows Public Advocate Office. It was added on 2026-12-26.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums). It has the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Registry and Licensing Office**, which follows Public Advocate Office. It was added on 2026-12-26.
 >
 > **Upstream:** [Chapter Seven §8.3 The Offices](../core_07.000_independent_bodies.md#83-the-offices) (7.000 §8.3) (*Public Registry and Licensing Office*); [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*); [Article XIII-D](../core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*).
 > **Read with:** [Public Risk Office](subcore_07.technical_risk.md#public-risk-office), [Public Contracting Office](subcore_07.finance_contracting.md#public-contracting-office), and [Subcore 11-A §4.2 Guarding against Gatekeeping](../subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping).
@@ -92,7 +92,7 @@ Neutral registration and fair licensing protect both economic opportunity and pu
 **Grounded in:**
 
 - Preamble:
-  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability) and [Participation](../z_subcore_definitions/apex_participation_leg.md#participation), because transparent ownership makes entities accountable and fair licensing keeps livelihoods open; and
+  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability) and [Participation](../z_subcore_definitions/subcore_03.apex_participation_leg.md#participation), because transparent ownership makes entities accountable and fair licensing keeps livelihoods open; and
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Flourishing](../core_00.000_preamble.md#flourishing), because sentients thrive when they can freely form enterprises and practice skills they have mastered.
 - Principles:
   - [Chapter Two §7 Freedom (Bounded Agency)](../core_02.000_values_principles.md#7-freedom-bounded-agency); and
@@ -275,7 +275,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

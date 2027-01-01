@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*Merci Oluşumu, Yapı Haritası ve Daire Yapısı*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*bütünlük güvenceleri, ele geçirmeyi önleme işlemleri ve kendi davasını yargılamayı önleme desteği*) uyum kararları;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*kurumsal tasarım, kuvvetler ayrılığı ve yetki muhafazası*) kurumsal ailede yansıtılan kurum görevleri ve gözetilen kapsam ifadeleri için;
-  - [Üçüncü Bölüm — Derlem](definitions/corpus_and_authority.md#defi13-corpus) (*dahil edilen kurum kuralları için uygulama dosyası tanımı ve muhafaza koşulları*).
+  - [Üçüncü Bölüm — Derlem](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*dahil edilen kurum kuralları için uygulama dosyası tanımı ve muhafaza koşulları*).
 - §3 içinde:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

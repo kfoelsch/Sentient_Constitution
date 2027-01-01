@@ -13,8 +13,8 @@
 - Hulu:
   - otorisasi [§3](#3-authorization-and-legitimacy-of-governing-authority);
   - lensa definisi [Bab Tiga](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) untuk
-  - [Integritas Epistemik](definitions/truth_and_publication.md#defo21-epistemic-integrity),
-  - [Materialitas](definitions/materiality_and_scrutiny.md#defo-s16-materiality), dan definisi terkait lainnya dalam konteks federatif.
+  - [Integritas Epistemik](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
+  - [Materialitas](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality), dan definisi terkait lainnya dalam konteks federatif.
 - Hilir: Kecukupan legitimasi terkait dengan [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate); integritas yang dapat diamati menjadi masukan evaluasi **Sumbu I / II** menurut [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B), bila berlaku.
 - Baca bersama: keterlacakan definisi dalam [Subcore 3-A hingga 3-C](subcore_03.010_definition_structure.md) terhadap hasil, keteramatan, dan persyaratan verifikasi yang dirujuk di atas.
 </details>

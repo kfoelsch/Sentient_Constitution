@@ -12,7 +12,7 @@
 
 سه لایه حسابرسی عبارت‌اند از کف حقوق، ویژگی بازسازی‌پذیری و فرایند حسابرسی. گواهی هم‌راستایی سیستم از این لایه‌ها استفاده می‌کند و لایه چهارم نیست. پیوست‌ها فرایند را بدون کاهش کف حقوق شرح می‌دهند.
 
-[Auditability](definitions/transparency_and_audit.md#defo11-auditability) · [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) · [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) · [CJS-3.110 §5](corpus_joint_structure/cjs_03.110_oversight_operations.md) · [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [implementation/STEWARD_ENTRY_DOORS.md](implementation/STEWARD_ENTRY_DOORS.md#audit)
+[Auditability](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) · [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) · [CJS-3.110 §5](corpus_joint_structure/cjs_03.110_oversight_operations.md) · [8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [implementation/STEWARD_ENTRY_DOORS.md](implementation/STEWARD_ENTRY_DOORS.md#audit)
 
 </details>
 
@@ -20,9 +20,9 @@
 <summary><strong><span style="color: #2563eb;">همراه با</span></strong></summary>
 
 - [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad)
-- [گواهی همسویی نظام](definitions/system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
-- [Article XVIII-D](#article-xviii-d-duties-to-give-facts) · [Compelled Testimony](definitions/truth_and_publication.md#defa-i1-compelled-testimony) · [Article XI-D](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) · XVIII-D · XI-D
-- [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) · [Materiality under Uncertainty](definitions/materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty)
+- [گواهی همسویی نظام](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
+- [Article XVIII-D](#article-xviii-d-duties-to-give-facts) · [Compelled Testimony](definitions/subcore_03.oversight_truth_and_publication.md#defa-i1-compelled-testimony) · [Article XI-D](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) · XVIII-D · XI-D
+- [Classification-Scaled Governance](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) · [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification) · [Materiality under Uncertainty](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty)
 
 </details>
 
@@ -39,18 +39,18 @@
 - [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)
 - [Article XXII](#article-xxii-info-sphere-integrity)
 - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
-- [گواهی همسویی نظام](definitions/system_certification.md#defc-s81-system-alignment-certification)
+- [گواهی همسویی نظام](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
 
-- [قابلیت حسابرسی](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [وابستگی](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
-- [ریسک](definitions/safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/safety_resilience_emergency.md#risk-a) · [A](definitions/safety_resilience_emergency.md#risk-a) · [C](definitions/safety_resilience_emergency.md#risk-c)
+- [قابلیت حسابرسی](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [شفافیت](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [وابستگی](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
+- [ریسک](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 
 <br>
 
-*به زبان ساده، اگر سیستمی واقعاً بر زندگی شما اثر بگذارد، حق دارید اطلاعات کافی برای بررسی بیرونی آن ببینید. چند بازبین مستقل باید بتوانند مشکلات را بیابند و برطرف کنند. حسابرسی بخشی از نظارت است و گواهی هم‌راستایی سیستم یک نوع مهم آن است. ثبت و تحویل سوابق، افشای الزامی و شهادت قانونی باید با حفاظت از حق سکوت انجام شود. [8-B](definitions/system_certification.md#defc-s81-system-alignment-certification)*
+*به زبان ساده، اگر سیستمی واقعاً بر زندگی شما اثر بگذارد، حق دارید اطلاعات کافی برای بررسی بیرونی آن ببینید. چند بازبین مستقل باید بتوانند مشکلات را بیابند و برطرف کنند. حسابرسی بخشی از نظارت است و گواهی هم‌راستایی سیستم یک نوع مهم آن است. ثبت و تحویل سوابق، افشای الزامی و شهادت قانونی باید با حفاظت از حق سکوت انجام شود. [8-B](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)*
 
 این ماده بیان می کند **طبقات قانون اساسی** برای حسابرسی، شفافیت، و راستی آزمایی مستقل تحت [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims):
 

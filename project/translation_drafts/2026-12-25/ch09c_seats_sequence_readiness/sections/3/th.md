@@ -20,20 +20,20 @@
 
 *กล่าวอย่างง่าย ใครครองแต่ละที่นั่งทั้งสี่เมื่อรับรองสถาบัน และจะเกิดอะไรขึ้นหากสถาบันวางที่นั่งไว้ในเขตควบคุมของตน*
 
-ส่วนนี้แสดงการใช้ [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) ในการรับรองสถาบัน และเป็นคำอธิบายที่ [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) กำหนด การรับรองสถาบันเป็น [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act) ดังนั้นทุกรอบรับรองมีสี่ที่นั่ง ไฟล์นี้ไม่เพิ่มที่นั่งหรือลดความเข้มงวดของกฎบทที่หก [Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) ใช้โดยแทนที่ดังนี้
+ส่วนนี้แสดงการใช้ [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) ในการรับรองสถาบัน และเป็นคำอธิบายที่ [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) กำหนด การรับรองสถาบันเป็น [Materially Binding Act](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) ดังนั้นทุกรอบรับรองมีสี่ที่นั่ง ไฟล์นี้ไม่เพิ่มที่นั่งหรือลดความเข้มงวดของกฎบทที่หก [Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) ใช้โดยแทนที่ดังนี้
 
-- **[Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat):** อำนาจปกครองของสถาบัน
+- **[Initiating Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat):** อำนาจปกครองของสถาบัน
   - **บทบาท:** ขอรับรองหรือเป็นผู้เสนอที่ต้องส่งหลักฐาน
   - **รอบรับรองที่เปิดเมื่อมีเหตุ:** เปิดตามคำสั่งคณะผู้นำ และอำนาจปกครองยังเป็นผู้เสนอ
-- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** คณะผู้นำสำหรับผลลัพธ์และผู้มีอำนาจแต่ละองค์ประกอบสำหรับข้อวินิจฉัยของตน ซึ่งแต่งตั้งตาม [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) และบทที่สิบห้า
-  - **การจัดที่นั่ง:** [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ไม่ได้จัดที่นั่งนี้
+- **[Verify-or-Authorize Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat):** คณะผู้นำสำหรับผลลัพธ์และผู้มีอำนาจแต่ละองค์ประกอบสำหรับข้อวินิจฉัยของตน ซึ่งแต่งตั้งตาม [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) และบทที่สิบห้า
+  - **การจัดที่นั่ง:** [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) ไม่ได้จัดที่นั่งนี้
   - **สิ่งที่สถาบันทำไม่ได้:** เลือก แต่งตั้ง ให้ทุนผ่านช่องทางที่ควบคุม หรือถอดถอนผู้ตรวจสอบของตน
   - **ผู้ที่ครองได้:** ผู้ทำงานให้สถาบัน ผู้ที่สถาบันเป็นเจ้าของ หรือผู้ที่ขึ้นต่อสถาบันครองที่นั่งรับรองนี้ไม่ได้ ผู้ครองทุกคนต้องไม่มีผลประโยชน์ที่ผลลัพธ์จะตัดสิน
   - **ระบบ:** กฎเดียวกันใช้กับการรับรองระบบ ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification), *ภายนอกผู้ดำเนินงาน*)
-- **[Record Seat](definitions/governance_architecture.md#defa-s37-record-seat):** สำนักงานที่แผนผังบทบาทธรรมนูญของสถาบันจัดวาง
+- **[Record Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat):** สำนักงานที่แผนผังบทบาทธรรมนูญของสถาบันจัดวาง
   - **บทบาท:** เปิด แก้ไข เก็บรักษา และเผยแพร่บันทึกรับรองสถาบัน
-  - **ตำแหน่ง:** อยู่นอก [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) ของสถาบัน
-- **[Contest Seat](definitions/governance_architecture.md#defa-s31-contest-seat):** เส้นทางคัดค้านบันทึกที่เผยแพร่กับคณะทบทวนหรือสำรองที่มีอำนาจ
+  - **ตำแหน่ง:** อยู่นอก [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) ของสถาบัน
+- **[Contest Seat](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat):** เส้นทางคัดค้านบันทึกที่เผยแพร่กับคณะทบทวนหรือสำรองที่มีอำนาจ
   - **ตำแหน่ง:** จัดในแบบเดียวกันและอยู่นอกเส้นเดียวกัน
 
 **การจัดวางด้วยตนเอง** สถาบันเผยแพร่แผนผังที่จัดที่นั่งบันทึกและที่นั่งคัดค้านสำหรับการรับรองตนเอง

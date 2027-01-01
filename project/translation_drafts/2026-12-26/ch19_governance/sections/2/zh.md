@@ -16,10 +16,10 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)中本章承担的部分：
-    - [参与](definitions/apex_participation_leg.md#participation)：受治理者可参与决定由谁以及如何治理；
-    - [问责](definitions/apex_accountability_leg.md#accountability)：治理权须正当取得、持续维持并承担责任；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：正当性须接受审查，不能仅凭声称；
-    - [及时性](definitions/apex_timeliness_leg.md#timeliness)：权力须按时终止或续期，不得永久持有；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：受治理者可参与决定由谁以及如何治理；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：治理权须正当取得、持续维持并承担责任；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：正当性须接受审查，不能仅凭声称；
+    - [及时性](definitions/subcore_03.apex_timeliness_leg.md#timeliness)：权力须按时终止或续期，不得永久持有；
   - [宪法两大目标](core_00.000_preamble.md#two-constitutional-aims)均由本章服务：
     - [福祉繁荣](core_00.000_preamble.md#flourishing)：治理权为有感者服务；
     - [延续性](core_00.000_preamble.md#continuity)：正当治理使共同系统跨代保持稳定；

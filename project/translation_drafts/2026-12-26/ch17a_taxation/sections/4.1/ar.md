@@ -24,7 +24,7 @@
     - **خطر الأنظمة المشتركة:** نشاط يعرضها للخطر، كالإفراط في اقتراض المؤسسات المالية الكبيرة.
     - **منتجات ضارة:** الحصة من ضرر المنتج التي تقع على غير المشتري من الكائنات الحساسة.
     - **أنشطة غير مشجعة:** أنشطة يجوز للبالغين اختيارها قانوناً لكن يقرر المجلس تثبيطها، وتفرض عليها الضريبة وفق قاعدة التثبيط في [§4.3 ضرائب الضرر](#43-taxes-on-harm):
-      - **المقامرة:** [ألعاب الحظ](definitions/markets_incentives_innovation.md#defa-s63-game-of-chance) والرهان و[أسواق عقود الأحداث](definitions/markets_incentives_innovation.md#defa-s62-event-contract-market) وفق [الفصل الثاني §19.5 المطالبات المشروطة وألعاب الحظ وأسواق عقود الأحداث](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets)، على ما يبقيه المشغلون من الرهانات المقبوضة بعد طرح الأرباح المدفوعة.
+      - **المقامرة:** [ألعاب الحظ](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s63-game-of-chance) والرهان و[أسواق عقود الأحداث](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s62-event-contract-market) وفق [الفصل الثاني §19.5 المطالبات المشروطة وألعاب الحظ وأسواق عقود الأحداث](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets)، على ما يبقيه المشغلون من الرهانات المقبوضة بعد طرح الأرباح المدفوعة.
       - **المسكرات:** الكحول والتبغ والنيكوتين والقنب وغيرها من المواد المسكرة المباح بيعها، وتفرض الضريبة بكمية المادة الفعالة كالكحول أو النيكوتين لا بالسعر.
 - **المكاسب المشتركة والدخل:**
   - **ثالثاً: مكاسب غير مكتسبة من المشترك أو النادر** ([الفصل الثاني §11 بنية السوق](core_02.010_values_principles_continuity_aim.md#11-market-structure) و[§3.1 الإنصاف](core_02.000_values_principles.md#31-fairness)):

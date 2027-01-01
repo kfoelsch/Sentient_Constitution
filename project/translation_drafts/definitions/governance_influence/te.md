@@ -4,15 +4,15 @@
 
 ### Def.A-S4 పాలన, పరిధిలోకి వచ్చే సంస్థలు, ప్రభావం
 
-[సామూహిక పాలనా నియమం](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) ఈ గుంపు పరిధిని, ఇందులోని మూడు భాగాలన్నింటికీ సంయుక్తంగా వర్తించే పరిస్థితులను నిర్దేశిస్తుంది.
+[సామూహిక పాలనా నియమం](../../../definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration) ఈ గుంపు పరిధిని, ఇందులోని మూడు భాగాలన్నింటికీ సంయుక్తంగా వర్తించే పరిస్థితులను నిర్దేశిస్తుంది.
 
-- [పరిధిలోకి వచ్చే సంస్థ](../../../definitions/governance_architecture.md#defa-s41-covered-body)
-- [వికేంద్రీకరణ](../../../definitions/governance_architecture.md#defa-s42-decentralization)
-- [పాలన](../../../definitions/governance_architecture.md#defa-s43-governance)
-- [స్వతంత్రత](../../../definitions/governance_architecture.md#defa-s44-independence)
-- [సమగ్రత ప్రేరకం](../../../definitions/governance_architecture.md#defa-s45-integrity-trigger)
-- [ఆసక్తి గల పక్షం](../../../definitions/governance_architecture.md#defa-s46-interested-party)
-- [ప్రధాన ప్రభావశీలి](../../../definitions/governance_architecture.md#defa-s47-major-influencer)
-- [భౌతిక నియంత్రణ రేఖ](../../../definitions/governance_architecture.md#defa-s48-material-control-line)
-- [ప్రజా వ్యక్తి](../../../definitions/governance_architecture.md#defa-s49-public-figure)
-- [ప్రామాణీకరణ](../../../definitions/governance_architecture.md#defa-s410-standardization)
+- [పరిధిలోకి వచ్చే సంస్థ](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
+- [వికేంద్రీకరణ](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s42-decentralization)
+- [పాలన](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance)
+- [స్వతంత్రత](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s44-independence)
+- [సమగ్రత ప్రేరకం](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s45-integrity-trigger)
+- [ఆసక్తి గల పక్షం](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
+- [ప్రధాన ప్రభావశీలి](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s47-major-influencer)
+- [భౌతిక నియంత్రణ రేఖ](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)
+- [ప్రజా వ్యక్తి](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s49-public-figure)
+- [ప్రామాణీకరణ](../../../definitions/subcore_03.accountability_governance_architecture.md#defa-s410-standardization)

@@ -11,9 +11,9 @@
 
 *กล่าวอย่างง่าย หน่วยงานรับรองก็เป็นสถาบัน จึงรับรองกันเป็นวงไม่ได้ หน่วยงานที่ไม่รับรองเองต้องสละที่นั่งในการรับรองผู้อื่น*
 
-ผู้ดำเนินคณะ หน่วยรับรอง สำนักงานบันทึกรับรองสถาบัน ผู้มีอำนาจตรวจสอบ หรือหน่วยอื่นที่ร่วมรับรองเป็น [Institution](definitions/systems_institutions_charters.md#defc-s95-institution) เมื่อเข้าเกณฑ์นิยาม และไฟล์นี้ใช้เช่นเดียวกับสถาบันอื่นในระดับเดียวกัน
+ผู้ดำเนินคณะ หน่วยรับรอง สำนักงานบันทึกรับรองสถาบัน ผู้มีอำนาจตรวจสอบ หรือหน่วยอื่นที่ร่วมรับรองเป็น [Institution](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution) เมื่อเข้าเกณฑ์นิยาม และไฟล์นี้ใช้เช่นเดียวกับสถาบันอื่นในระดับเดียวกัน
 
-- **ไม่ตัดสินตนเอง:** คณะภายนอกสถาบันและนอก [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) เป็นผู้นำและทบทวนรอบของตน หากเป็นอคติ การครอบงำ ความขัดแย้ง หรือการใช้กระบวนการมิชอบของกลุ่มคณะเอง ให้ใช้กฎระหว่างคณะป้องกันการตัดสินตนเองของ [Chapter Fifteen §6 Transfer, consolidation, and anti-self-judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) และเส้นทางสำรองของ [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation)
+- **ไม่ตัดสินตนเอง:** คณะภายนอกสถาบันและนอก [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) เป็นผู้นำและทบทวนรอบของตน หากเป็นอคติ การครอบงำ ความขัดแย้ง หรือการใช้กระบวนการมิชอบของกลุ่มคณะเอง ให้ใช้กฎระหว่างคณะป้องกันการตัดสินตนเองของ [Chapter Fifteen §6 Transfer, consolidation, and anti-self-judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) และเส้นทางสำรองของ [Subcore 6-A §8 No Self-Investigation](subcore_06.010_constitutional_lanes.md#8-no-self-investigation)
 - **ไม่มีวงจร:** หน่วยงานไม่ครองที่นั่งในการรับรองหน่วยงานที่ครองที่นั่งในการรับรองตน ทั้งโดยตรงและผ่านสายที่ย้อนกลับภายในรอบรับรองใหม่เดียวกัน รอบที่ปิดวงจรส่งไปหน่วยงานภายนอกวง
 - **แยกที่นั่ง:** การร่วมรับรองหน่วยงานอื่น รวมถึงการครองที่นั่ง ไม่ให้ข้อได้เปรียบแก่ตน
   - **ไม่ควบคุมหน่วยอื่น:** ไม่ให้อำนาจควบคุมคำตอบต่อข้อวินิจฉัย เงื่อนไขรับรอง หรือคำคัดค้านของหน่วยงานนั้น

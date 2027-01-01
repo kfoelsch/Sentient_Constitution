@@ -12,7 +12,7 @@
 
 **Nội dung lệnh:** lệnh thu hẹp:
 
-1. liệt kê mỗi lĩnh vực tại [Tính trọng yếu theo lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) mà Bên vượt cùng hoạt động, tài sản hay quyền đằng sau;
+1. liệt kê mỗi lĩnh vực tại [Tính trọng yếu theo lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) mà Bên vượt cùng hoạt động, tài sản hay quyền đằng sau;
 2. nêu cho mỗi việc **dừng**, **bàn giao** cho bên nhận độc lập được nêu, **giảm** đến giới hạn hay **chuyển đổi** sang dạng không còn tác động người khác;
 3. đặt hạn cho mỗi việc theo người phụ thuộc, cho thời gian dài nhất với sinh tồn, giam giữ, phụ thuộc và rời đi;
 4. nêu bên nhận hay thay thế cho mọi dịch vụ người khác phụ thuộc, không cho dừng trước khi bên nhận sẵn sàng;
@@ -23,14 +23,14 @@
 
 **Hoàn tất và xác minh:**
 
-- Bên được thành lập nộp tuyên bố ngắn bằng văn bản có lý do rằng mình dưới mọi ngưỡng theo đánh giá chính tại [Tính trọng yếu theo lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Tuyên bố là chứng minh và chịu gánh nặng quy định ở đó.
+- Bên được thành lập nộp tuyên bố ngắn bằng văn bản có lý do rằng mình dưới mọi ngưỡng theo đánh giá chính tại [Tính trọng yếu theo lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Tuyên bố là chứng minh và chịu gánh nặng quy định ở đó.
 - Cơ quan xác minh độc lập ngoài tuyến kiểm soát của Bên đối chiếu tuyên bố với điều Bên thực sự làm, quyết định, nắm giữ và tác động, rồi kiểm tra thứ cấp về chia tách, kiểm soát chung và tải hệ thống chung. Diễn đàn chủ trì chấp nhận, bác hay gửi lại kết quả.
 - Bên vận hành vượt kiểm tra được ghi Loại P cho hoạt động trong lệnh. An toàn, Sự thật và Sàn Quyền ràng buộc đầy đủ.
 
 **Chống né tránh:**
 
-- Lệnh đi theo hoạt động thay vì hình thức pháp lý. Lệnh ràng buộc Bên được thành lập, bên kế nhiệm và các Bên vận hành là một hoạt động với bên đó theo phép thử kiểm soát chung tại [Tính trọng yếu theo lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), với kiểm tra xuyên qua theo [Chương Mười ba §5.4 Thẩm quyền chống né tránh và xem xét quyền kiểm soát](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). Bên vận hành mới do cùng trung tâm quyền lực điều hành nhận hoạt động thì nhận cả lệnh.
-- Bên không dưới ngưỡng chỉ vì chia hoạt động giữa các Bên, chuyển sang vỏ bọc hay người đứng tên hoặc đặt vào hệ thống chung vẫn kiểm soát. Đó là lách ranh giới theo [Ràng buộc Toàn vẹn Tính trọng yếu](definitions/materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) và sự kiện mới theo [§3 Mở vụ việc hậu quả](#3-opening-a-consequence-matter) mục 1.
+- Lệnh đi theo hoạt động thay vì hình thức pháp lý. Lệnh ràng buộc Bên được thành lập, bên kế nhiệm và các Bên vận hành là một hoạt động với bên đó theo phép thử kiểm soát chung tại [Tính trọng yếu theo lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), với kiểm tra xuyên qua theo [Chương Mười ba §5.4 Thẩm quyền chống né tránh và xem xét quyền kiểm soát](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). Bên vận hành mới do cùng trung tâm quyền lực điều hành nhận hoạt động thì nhận cả lệnh.
+- Bên không dưới ngưỡng chỉ vì chia hoạt động giữa các Bên, chuyển sang vỏ bọc hay người đứng tên hoặc đặt vào hệ thống chung vẫn kiểm soát. Đó là lách ranh giới theo [Ràng buộc Toàn vẹn Tính trọng yếu](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) và sự kiện mới theo [§3 Mở vụ việc hậu quả](#3-opening-a-consequence-matter) mục 1.
 - Các Bên chỉ chung tài trợ, địa điểm, nhà cung cấp hay thành viên không là một hoạt động và không thuộc lệnh.
 
 **Thời hạn, xem xét và mở rộng lại:**

@@ -409,32 +409,32 @@
     },
     "19.2": {
       "title": "Convenient Proxies and Proxy Divergence",
-      "line": 966,
+      "line": 967,
       "file": "core_02.050_governance_incentive_application.md"
     },
     "19.3": {
       "title": "Misalignment Detection",
-      "line": 1019,
+      "line": 1020,
       "file": "core_02.050_governance_incentive_application.md"
     },
     "19.4": {
       "title": "Misalignment Correction and Capture Response",
-      "line": 1109,
+      "line": 1110,
       "file": "core_02.050_governance_incentive_application.md"
     },
     "19.5": {
       "title": "Contingent Claims, Games of Chance, and Event-Contract Markets",
-      "line": 1176,
+      "line": 1177,
       "file": "core_02.050_governance_incentive_application.md"
     },
     "19.6": {
       "title": "Keeping Responsibility When Ownership or Structure Changes",
-      "line": 1363,
+      "line": 1364,
       "file": "core_02.050_governance_incentive_application.md"
     },
     "20": {
       "title": "Integrated Application",
-      "line": 1444,
+      "line": 1445,
       "file": "core_02.050_governance_incentive_application.md"
     }
   },
@@ -2481,7 +2481,7 @@
           ]
         },
         {
-          "label": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../z_subcore_definitions/timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../z_subcore_definitions/collective_choice_and_association.md#defp-s24-commercial-compliance).",
+          "label": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance).",
           "line": 1262,
           "has_what_it_is": false,
           "has_how_to_measure": true,
@@ -3809,7 +3809,7 @@
         "title": "Accountability: Structural Review, Correction Urgency, and Disclosure Terms",
         "file": "z_corpus_joint_structure/cjs_03.125_accountability_operations.md",
         "line": 1262,
-        "rule": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../z_subcore_definitions/timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../z_subcore_definitions/collective_choice_and_association.md#defp-s24-commercial-compliance).",
+        "rule": "The unsafe product or wrong information must be contained inside the containment window and corrected inside the correction window of the matching category (CU-1 to CU-4 of [Correction Urgency](../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i13-correction-urgency)). [Article III-F](../core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) sets the floor; this entry states the working terms. These duties are conditions of offering and are judged as [Commercial Compliance](../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance).",
         "missing": [
           "What it is"
         ]

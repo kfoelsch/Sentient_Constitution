@@ -18,9 +18,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa · Đánh giá · Tuân thủ</span></strong></summary>
 
-- [Phần thưởng đổi mới và chống độc chiếm](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [Đơn vị tuổi thọ tương đương](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
-- [Thù lao công bằng](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
+- [Phần thưởng đổi mới và chống độc chiếm](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [Đơn vị tuổi thọ tương đương](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
+- [Thù lao công bằng](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-c)
 
 </details>
 
@@ -28,12 +28,12 @@
 
 *Trong giai đoạn cấp phép mở, phí được tính như tiền công công bằng cho thời gian mà phát minh tiết kiệm hoặc lợi ích nó mang lại. Phát minh tăng năng suất được thưởng nhiều hơn. Phí tối đa bằng nửa lợi ích đã xác minh và tỷ phần giảm khi sử dụng rộng hơn, nhưng không dưới 1% trừ khi nhà phát minh tự nguyện giảm hoặc miễn phí. Phí không phụ thuộc vào mức thị trường sẵn lòng trả. Bên áp dụng có thể đặt trần thấp hơn một nửa. Mức sàn 1% áp dụng khi thu phí, tùy lựa chọn của nhà phát minh.*
 
-Trong giai đoạn cấp phép mở theo Điều XXIII-F, phí phải tỷ lệ với lợi ích hiến định đã xác minh của phát minh, đo bằng [Đơn vị tuổi thọ tương đương](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) trên Trục Đóng góp theo [Thang LEQU tỷ lệ thống nhất — Trục Đóng góp và Vi phạm](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
+Trong giai đoạn cấp phép mở theo Điều XXIII-F, phí phải tỷ lệ với lợi ích hiến định đã xác minh của phát minh, đo bằng [Đơn vị tuổi thọ tương đương](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) trên Trục Đóng góp theo [Thang LEQU tỷ lệ thống nhất — Trục Đóng góp và Vi phạm](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
 
 - **Tiền công công bằng cho thời gian. Lợi ích đã xác minh được đổi thành phí bằng cách định giá thời gian của chủ thể có cảm nhận theo mức công bằng.**
   - Với tăng năng suất, tính thời gian làm việc tiết kiệm được hoặc thời gian hữu ích được bổ sung cho người dùng.
   - Với lợi ích khác, tính thời gian sống tương đương theo phép đo LEQU.
-  - Thời gian đó được định giá theo mức lương đáp ứng [Thù lao công bằng](definitions/labor_and_economic_floor.md#defc13-fair-compensation).
+  - Thời gian đó được định giá theo mức lương đáp ứng [Thù lao công bằng](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation).
 
   Phát minh càng tăng năng suất hoặc phúc lợi một cách có thể xác minh thì phần thưởng càng lớn.
 

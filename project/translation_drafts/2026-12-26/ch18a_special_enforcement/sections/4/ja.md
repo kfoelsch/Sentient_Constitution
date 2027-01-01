@@ -19,7 +19,7 @@
 
 <br>
 
-金銭、資金その他の資産の凍結、差押え、取得および回収は、[救済](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)を目的とする。違反により害を受けた存在に支払われるべきものを確保し、資産の移動やさらなる害への使用を防ぐためである。全文は[サブコア18-B第3節 金銭、資産および差押え](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure)にある。その保障は次のとおりである。
+金銭、資金その他の資産の凍結、差押え、取得および回収は、[救済](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)を目的とする。違反により害を受けた存在に支払われるべきものを確保し、資産の移動やさらなる害への使用を防ぐためである。全文は[サブコア18-B第3節 金銭、資産および差押え](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure)にある。その保障は次のとおりである。
 
 - **凍結とその限度：**
   - **凍結が先であり、凍結には終期がある：** 差押えに先立って凍結し、その期間は当該事案の区分の上限を超えない（[サブコア18-B第3.1節 凍結](subcore_18.020_special_enforcement_procedure.md#31-freezes)）。

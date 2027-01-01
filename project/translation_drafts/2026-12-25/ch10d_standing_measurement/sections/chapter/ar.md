@@ -38,7 +38,7 @@
   - المراجع اللاحقة:
     - [المتن الفرعي 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*آثار السؤال 3 ودمجها*);
     - [الفصل الرابع عشر](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*التسمية فقط ولا تعيد فتح قياس السؤال 2*).
-  - يُقرأ مع: [*حالة المكانة والمساهمة والانتهاك*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*توجيه التعريف المرجعي*).
+  - يُقرأ مع: [*حالة المكانة والمساهمة والانتهاك*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*توجيه التعريف المرجعي*).
   - أمثلة محلولة لا تضيف قاعدة، ضمن [أمثلة تطبيق CJS-14.105](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (see [§10 أمثلة القياس](#10-measurement-illustrations)):
     - [CJS-14.105 §8 ترميم ضفاف الأنهار التعاوني (قياس المساهمة)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) يقيس مساهمة متحققًا منها; و
     - [CJS-14.105 §9 إهمال مسؤول حوض المياه مع إخفاء نتائج الفحص (قياس الانتهاك)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) يقيس انتهاكًا متحققًا منه.

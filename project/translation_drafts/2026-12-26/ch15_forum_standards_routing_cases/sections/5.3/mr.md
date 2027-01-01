@@ -11,7 +11,7 @@
 
 मंच चार प्रकारच्या अभिलेखांशी काम करतो आणि त्यांपैकी एकही स्वतःहून कोणाची स्थिती बदलत नाही:
 
-- [**मंच प्रकरण नोंद**](definitions/forums_and_routing.md#defa25-forum-case-record) ही मंचासमोरील वादाची फाइल आहे. ती पुढील बाबी नोंदते:
+- [**मंच प्रकरण नोंद**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) ही मंचासमोरील वादाची फाइल आहे. ती पुढील बाबी नोंदते:
   - दावे;
   - पुरावे;
   - मार्गनिर्देशन निवडी;
@@ -19,7 +19,7 @@
   - निर्णयासाठी प्रश्न; आणि
   - त्या प्रकरणातील अंतिम निष्कर्ष.
 - **प्रणाली किंवा संस्थेचा प्रमाणन अभिलेख** प्रमाणन निकाल व त्यावरील अवलंबनाच्या मर्यादा सांगतो. तो [उपमूल 8-F §3 प्रणाली प्रमाणन नोंद](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) व [उपमूल 9-F §3 संस्थात्मक प्रमाणन नोंद](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record) नुसार ठेवला जातो.
-- **उभे राहण्याचा अभिलेख** हा [उपगाभा 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) नुसार दहाव्या प्रकरणातील योगदान किंवा उल्लंघनाचा अभिलेख आहे (पाहा [स्थान नोंद](definitions/standing.md#defa312-standing-record)).
+- **उभे राहण्याचा अभिलेख** हा [उपगाभा 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) नुसार दहाव्या प्रकरणातील योगदान किंवा उल्लंघनाचा अभिलेख आहे (पाहा [स्थान नोंद](definitions/subcore_03.accountability_standing.md#defa312-standing-record)).
 - **स्वीकार संक्रमण अभिलेख** हा स्वीकारकर्त्याच्या संक्रमणाचा, त्याच्या प्रवेश अटींचा, हक्क किमान पातळी नोंदवहीचा व अंतरिम अधिकाराचा प्रकाशित चालू अभिलेख आहे. स्वीकारकर्ता तो [अनुच्छेद XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) नुसार ठेवतो (*टप्प्याटप्प्याने स्वीकार व हक्क किमान पातळीचे सातत्य*). मंच फक्त **विभाग 5.6** च्या आक्षेपावर पुनरावलोकन करतो, तो ठेवत नाही.
 
 हे दोन नियम अभिलेखांचे प्रकार वेगळे ठेवतात:

@@ -34,28 +34,28 @@
 - توجيه الموضوع (القراءة المشتركة الإلزامية): [الفصل الثاني عشر §4.5 القيود الخاصة](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*توجيه قفل المسار المشروط للسؤال 3 لعائلة الوقائع نفسها، الأقفال العامة؛ خدمة المنتدى فقط عند تحقق سبب نزاهة المنتدى*)؛ [المتن الفرعي 10-F §4.4 ترتيب المعالجة](subcore_10.060_standing_integration.md#44-processing-order) (S10-F §4.4) (*بوابة مراجعة سوء السلوك المضاد للدستور*).
 - يُقرأ مع:
   - **المساءلة والطعن:**
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability),
-    - [قابلية الطعن](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [العرقلة](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [قابلية الطعن](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [العرقلة](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **الاستحواذ والتدقيق:**
-    - [الاستحواذ على مسارات الحل](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [قابلية التدقيق](definitions/transparency_and_audit.md#defo11-auditability),
+    - [الاستحواذ على مسارات الحل](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [قابلية التدقيق](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **الأدلة والتوقيت:**
-    - [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation), and
-    - [الحل في الوقت المناسب](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), and
+    - [الحل في الوقت المناسب](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
 
-- [المساءلة](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [العرقلة](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [قابلية الطعن](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [الاستحواذ على مسارات الحل](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [قابلية التدقيق](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [الحل في الوقت المناسب](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [العرقلة](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [قابلية الطعن](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [الاستحواذ على مسارات الحل](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [قابلية التدقيق](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [الحل في الوقت المناسب](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *بعبارة واضحة: مهاجمة الآليات التي تجعل المساءلة فعلية، من الأدلة والتحقق إلى إجراءات المنتدى وسجلات المكانة ومهل العلاج ومسارات الطعن والإنصاف، ليست معيار توصيف سابعًا. وحين يقع الأثر المتحقق منه بالفعل في إحدى الخانات العليا، يطبق المقيمون الفحوص الستة نفسها. أما العرقلة العادية دون تلك الخانات فتبقى ضمن مسار المكانة العادي.*
 
-**عرقلة المساءلة** ليست معيار ACMD منفصلًا. وهي تسمي **السلوك** المتحقق منه الذي يعطل آليات المساءلة، أي سلامة الأدلة أو التحقق أو إجراءات المنتدى أو سجلات المكانة أو مهل العلاج أو مسارات الطعن والإنصاف. ويجب تمييزها عن [الاستحواذ على مسارات الحل](definitions/capture_and_resistance.md#capture-of-resolution-pathways) الذي يسمي غالبًا حالة بنيوية، بينما يقيّم هذا القسم السلوك الذي ينتج ذلك التعطيل أو يبقيه أو يستغله.
+**عرقلة المساءلة** ليست معيار ACMD منفصلًا. وهي تسمي **السلوك** المتحقق منه الذي يعطل آليات المساءلة، أي سلامة الأدلة أو التحقق أو إجراءات المنتدى أو سجلات المكانة أو مهل العلاج أو مسارات الطعن والإنصاف. ويجب تمييزها عن [الاستحواذ على مسارات الحل](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) الذي يسمي غالبًا حالة بنيوية، بينما يقيّم هذا القسم السلوك الذي ينتج ذلك التعطيل أو يبقيه أو يستغله.
 
 **الصمت ليس عرقلة:** استخدام الكائن الواعي حق الصمت بموجب [**المادة XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*حق الصمت*) ليس أبدًا عرقلة للمساءلة. أما تدمير السجلات والأدلة أو إخفاؤها أو تزويرها فهو كذلك.
 

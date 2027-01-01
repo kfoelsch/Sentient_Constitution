@@ -16,8 +16,8 @@ Hukuman saja membiarkan pihak yang dirugikan tanpa pemulihan dan penyebabnya tet
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang ditangani bab ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): siapa pun penyebab kerugian terverifikasi wajib memperbaikinya;
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): perbaikan dan pencegahan didahulukan sebelum kerugian meluas;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): siapa pun penyebab kerugian terverifikasi wajib memperbaikinya;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): perbaikan dan pencegahan didahulukan sebelum kerugian meluas;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani bab ini:
     - [Perkembangan Sejahtera](core_00.000_preamble.md#flourishing): pihak yang dirugikan dipulihkan sejauh mungkin;
     - [Keberlanjutan](core_00.000_preamble.md#continuity): mencegah kerugian berulang melindungi sistem bersama;

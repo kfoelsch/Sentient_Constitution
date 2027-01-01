@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">حوالوں کا سراغ</span></strong></summary>
 
-- سابقہ حوالے: [باب اکیس §10.1 ترمیم کے دوران بالادستی اور اعتراض کے حقوق کا تسلسل](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) ترمیم کے دوران بالادستی کا تسلسل؛ [باب سوم *اختیار کا سلسلہ اور داخلی درجہ بندی*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)۔
+- سابقہ حوالے: [باب اکیس §10.1 ترمیم کے دوران بالادستی اور اعتراض کے حقوق کا تسلسل](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) ترمیم کے دوران بالادستی کا تسلسل؛ [باب سوم *اختیار کا سلسلہ اور داخلی درجہ بندی*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)۔
 - ذیلی حصے: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation).
 - بعد میں: [§6](#6-disputes-involving-external-legal-orders) بیرونی عدالتیں اور محفوظ داخلی جائزے کے راستے؛ [باب بیستم](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) داخلی درجہ بندی کی چالوں پر عدم پسپائی۔
-- ساتھ پڑھیں: [باب سوم *اختیار کا سلسلہ اور داخلی درجہ بندی*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) جیسا §4.1 کے عملی متن میں منسلک ہے۔
+- ساتھ پڑھیں: [باب سوم *اختیار کا سلسلہ اور داخلی درجہ بندی*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) جیسا §4.1 کے عملی متن میں منسلک ہے۔
 </details>
 
 <br>

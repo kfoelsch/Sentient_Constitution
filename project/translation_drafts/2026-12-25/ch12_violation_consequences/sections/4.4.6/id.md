@@ -14,7 +14,7 @@ Aturan ini mengisi kolom penautan sebagai berikut.
 
 **Apa yang ditutup kunci dan kapan:**
 
-- **Jalur terbatas:** [Jalur Pengaruh](definitions/standing.md#defa36-influence-pathway), ditutup dalam salah satu dari dua bentuk.
+- **Jalur terbatas:** [Jalur Pengaruh](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway), ditutup dalam salah satu dari dua bentuk.
   - **Kunci hanya kontak tercatat** adalah bawaan. Semua jalur ditutup kecuali Catatan Perkara Forum terbuka dan kontak yang dicatat serta diungkapkan menurut [Pasal XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Batas Kontak Pengaruh dan Lobi*). Kunci melarang saluran pribadi, kursi akses, pertukaran manfaat, dukungan buatan, dan tekanan.
   - **Kunci tanpa kontak:** juga menutup kontak tercatat dengan badan, pemegang jabatan, atau sistem yang disebutnya. Makhluk itu tetap dapat mengajukan sesuatu pada Catatan Perkara Forum terbuka, dan perlindungan [§4.1.4 Hal yang Tidak Dibatasi Kunci Itu Sendiri](#414-what-a-lock-does-not-itself-restrict) tetap berlaku.
 - **Temuan:** temuan pelanggaran terverifikasi ketika penggunaan jalur pengaruh oleh makhluk merupakan bagian pelanggaran.

@@ -26,8 +26,8 @@ Xã hội ghi nhận trợ giúp và đáp ứng tổn hại cần cách công b
 
 - Lời nói đầu:
   - [Bộ Tứ Hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành phần tệp đảm trách:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): địa vị dựa trên sự kiện đã xác lập để ghi công và quy lỗi đúng bên;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): sự kiện được xác minh và ghi trước khi ai dựa vào;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): địa vị dựa trên sự kiện đã xác lập để ghi công và quy lỗi đúng bên;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): sự kiện được xác minh và ghi trước khi ai dựa vào;
   - [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu tệp phục vụ:
     - [Phồn vinh](core_00.000_preamble.md#flourishing): không sinh thể có ý thức nào bị xét theo tin đồn hay sự nổi tiếng;
     - [Tính liên tục](core_00.000_preamble.md#continuity): hồ sơ đáng tin giữ hệ thống địa vị đáng tin theo thời gian;

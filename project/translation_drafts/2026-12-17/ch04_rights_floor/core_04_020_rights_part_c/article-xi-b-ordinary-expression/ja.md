@@ -10,17 +10,17 @@
 <details>
 <summary><strong><span style="color: #2563eb;">根拠</span></strong></summary>
 
-- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§7](core_02.000_values_principles.md#7-freedom-bounded-agency) · [§7.1](core_02.000_values_principles.md#71-limitation-discipline) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§12.1.1](core_02.020_interaction_interpretation.md#1211-necessity) · [§12.2.1](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity) · [3 §3.8](definitions/agency_consent_expression.md#defp4-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- [§5](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) · [§7](core_02.000_values_principles.md#7-freedom-bounded-agency) · [§7.1](core_02.000_values_principles.md#71-limitation-discipline) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§12.1.1](core_02.020_interaction_interpretation.md#1211-necessity) · [§12.2.1](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity) · [3 §3.8](definitions/subcore_03.participation_agency_consent_expression.md#defp4-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [表現](definitions/agency_consent_expression.md#defp42-expression) · [O](definitions/agency_consent_expression.md#defp42-expression) · [M](definitions/agency_consent_expression.md#expression-constitutional-a) · [A](definitions/agency_consent_expression.md#expression-constitutional-a) · [C](definitions/agency_consent_expression.md#expression-constitutional-c)
-- [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [保護特性](definitions/community_and_fairness.md#defp-s33-protected-characteristics) · [O](definitions/community_and_fairness.md#defp-s33-protected-characteristics) · [M](definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [A](definitions/community_and_fairness.md#protected-characteristics-constitutional-a) · [C](definitions/community_and_fairness.md#protected-characteristics-constitutional-c)
-- [強化審査](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/materiality_and_scrutiny.md#heightened-scrutiny-c)
+- [表現](definitions/subcore_03.participation_agency_consent_expression.md#defp42-expression) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp42-expression) · [M](definitions/subcore_03.participation_agency_consent_expression.md#expression-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#expression-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#expression-constitutional-c)
+- [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [保護特性](definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics) · [M](definitions/subcore_03.participation_community_and_fairness.md#protected-characteristics-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#protected-characteristics-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#protected-characteristics-constitutional-c)
+- [強化審査](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#heightened-scrutiny-c)
 </details>
 
 <br>
@@ -29,12 +29,12 @@
 
 本条は表現の最低保障と制限、萎縮防止、範囲の規律を定め、報道と集会にも適用される。
 
-- 言論、執筆、出版、創作、象徴的・身体的表現、XXIIに沿う情報環境への参加、XVIII-Aに沿う観察可能な証拠の監査可能性を含む。基盤による排除は感受性ある存在の非排除に反する。 [XI-C](definitions/agency_consent_expression.md#defp43-hard-content) · [3 §14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- 言論、執筆、出版、創作、象徴的・身体的表現、XXIIに沿う情報環境への参加、XVIII-Aに沿う観察可能な証拠の監査可能性を含む。基盤による排除は感受性ある存在の非排除に反する。 [XI-C](definitions/subcore_03.participation_agency_consent_expression.md#defp43-hard-content) · [3 §14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
 - 本条、XI-C、XI-E、XII-Aのいずれでも、表現、報道、集会の制限は2 §7.1の審査に合格する。必要で、問題に比例し、対象を絞り、有効な手段のうち最も制限的でないものである。
-  - 主題や内容による制限は最高審査を受け、明確な検証済み証拠がない限り無効と推定する。 [§](definitions/materiality_and_scrutiny.md#highest-scrutiny)
+  - 主題や内容による制限は最高審査を受け、明確な検証済み証拠がない限り無効と推定する。 [§](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny)
   - 一方の発言を許し他方を黙らせることは禁止される。他者の権利との真の衝突でもVI-Cにより差別せず、2 §12.1.5により最小限で有効、期限付き、異議申立て可能な措置とする。
   - 話者の保護特性や、集団を狙うための名前、住所、所属などの代替指標に基づき制限してはならない。
-- 意見、信条、身元、所属の表明、支持、伝達を強いることは内容制限である。XI-Dは沈黙と自己負罪の強制からの自由を守る。XVIII-Dは強制発言と商業的遵守の境界を定める。 [XI-D](#article-xi-d-right-of-silence) · [XVIII-D](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) · [§](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)
+- 意見、信条、身元、所属の表明、支持、伝達を強いることは内容制限である。XI-Dは沈黙と自己負罪の強制からの自由を守る。XVIII-Dは強制発言と商業的遵守の境界を定める。 [XI-D](#article-xi-d-right-of-silence) · [XVIII-D](core_04.030_rights_part_d.md#article-xviii-d-duties-to-give-facts) · [§](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance)
 - 形式上禁止せずとも表現、報道、集会を実質的に萎縮させる措置は、2 §7とX-Aにより実際の効果で評価する。過剰監視、重い許可制、報復、保護表現による後続アクセス制限を含む。
 
 通常の制限審査を満たさない高影響や安定の主張は保護活動の萎縮を正当化しない。

@@ -25,9 +25,9 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس فائل کے ستون:
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): ادارہ ان نشستوں کو جواب دیتا ہے جنہیں وہ کنٹرول نہیں کرتا؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): آزاد فورم جائزے کے ہر حصے کی قیادت اور تصدیق کرتے ہیں؛
-    - [شرکت](definitions/apex_participation_leg.md#participation): متاثرہ ارکان، کارکن، صارفین اور برادریاں ضرورت پر بے نام رہ کر ثبوت دیتے ہیں؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ادارہ ان نشستوں کو جواب دیتا ہے جنہیں وہ کنٹرول نہیں کرتا؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): آزاد فورم جائزے کے ہر حصے کی قیادت اور تصدیق کرتے ہیں؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): متاثرہ ارکان، کارکن، صارفین اور برادریاں ضرورت پر بے نام رہ کر ثبوت دیتے ہیں؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [فروغ](core_00.000_preamble.md#flourishing): صاحب شعور ہستیاں ادارے کی توثیق شدہ حیثیت پر بھروسا کر سکتی ہیں؛
     - [تسلسل](core_00.000_preamble.md#continuity): ناکامیاں ادارے کے نظاموں تک پھیلنے سے پہلے ملتی اور درست ہوتی ہیں؛

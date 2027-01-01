@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संग्रह में स्थान (गैर-बाध्यकारी): फ़ाइल की संरचना और पढ़ने के नियम</span></strong></summary>
 
-> यह फ़ाइल संवेदनशील सत्ताओं के संविधान का भाग है। यह [अध्याय सत्रह सभाएँ](core_17.000_assemblies.md#chapter-seventeen-assemblies) से जुड़ा [उपमूल](definitions/corpus_and_authority.md#subcore) है और उस अध्याय के समान बल रखता है। यह मूल पाठ और शेष उपमूल के साथ एक पाठ के रूप में पढ़े जाने पर ही बाध्यकारी है। यह 17-A के बाद आने वाला उपमूल 17-B है। इसे 27 दिसंबर 2026 को जोड़ा गया।
+> यह फ़ाइल संवेदनशील सत्ताओं के संविधान का भाग है। यह [अध्याय सत्रह सभाएँ](core_17.000_assemblies.md#chapter-seventeen-assemblies) से जुड़ा [उपमूल](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) है और उस अध्याय के समान बल रखता है। यह मूल पाठ और शेष उपमूल के साथ एक पाठ के रूप में पढ़े जाने पर ही बाध्यकारी है। यह 17-A के बाद आने वाला उपमूल 17-B है। इसे 27 दिसंबर 2026 को जोड़ा गया।
 >
 > **पूर्ववर्ती:** [अध्याय सत्रह §3 सभाएँ क्या तय करती हैं](core_17.000_assemblies.md#3-what-assemblies-decide) (*बजट अपनाती हैं*); [अनुच्छेद III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*अस्तित्व*).
 >

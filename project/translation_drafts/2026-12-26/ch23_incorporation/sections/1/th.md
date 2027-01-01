@@ -11,19 +11,19 @@
 <summary><strong><span style="color: #2563eb;">ร่องรอย</span></strong></summary>
 
 - ต้นทาง
-  - [**ประมวล**](definitions/corpus_and_authority.md#defi13-corpus) (*การแจกแจงประมวลการดำเนินการและกรอบการเก็บรักษา*);
-  - [**ความมีนัยสำคัญ**](definitions/materiality_and_scrutiny.md#defo-s16-materiality) และ
-  - [**ผลกระทบที่มีนัยสำคัญ**](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) ใน
+  - [**ประมวล**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*การแจกแจงประมวลการดำเนินการและกรอบการเก็บรักษา*);
+  - [**ความมีนัยสำคัญ**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) และ
+  - [**ผลกระทบที่มีนัยสำคัญ**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) ใน
   - [บทที่สาม](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*อ้างใน §3*);
   - [บทที่สอง](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (
-  - [**ความปลอดภัย (ข้อจำกัดตามรัฐธรรมนูญ)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [**ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), ความได้สัดส่วน ความจำเป็น การประเมินเชิงระบบ).
+  - [**ความปลอดภัย (ข้อจำกัดตามรัฐธรรมนูญ)**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [**ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), ความได้สัดส่วน ความจำเป็น การประเมินเชิงระบบ).
 - การอ้างอิงปลายทาง: [§3 การเก็บรักษา ฉบับ และผลในการดำเนินงาน](#3-custody-editions-and-operative-effect) (*สิ่งที่ดำเนินการ ฉบับที่ตรึง และผู้เก็บรักษา*); [§4 มาตรการคุ้มครอง](#4-safeguards) (*กฎต้านการเปลี่ยนเงียบและการเลี่ยง*); [§5 กรอบการรับรองและขอบเขตอำนาจ](#5-adoption-framing-and-scope-of-authority) (*วิธีอธิบายการรับรองและเขตอำนาจ*).
 - อ่านร่วมกับ
   - [บทที่สี่](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*ขอบเขตการตีความเกณฑ์ขั้นต่ำสิทธิ*);
-  - [ลำดับอำนาจและชั้นภายใน](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [ความไว้วางใจ](definitions/stewardship_and_trust.md#defc41-trust), และ
-  - [ความน่าไว้วางใจ](definitions/stewardship_and_trust.md#defc43-trustworthiness) ใน
+  - [ลำดับอำนาจและชั้นภายใน](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [ความไว้วางใจ](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust), และ
+  - [ความน่าไว้วางใจ](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) ใน
   - [บทที่สาม](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000);
   - [บทที่สอง §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*กระบวนการข้อขัดแย้ง ไม่กล่าวซ้ำที่นี่*);
   - [ซับคอร์ 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) และ
@@ -42,11 +42,11 @@
 
 **บทบาท:** บทนี้ทำให้ไฟล์การดำเนินการมีผล เมื่อการรับรองชอบด้วยกฎ:
 
-- ไฟล์**ข้อความการดำเนินการ**ที่กำหนดในรายการ [**ประมวล**](definitions/corpus_and_authority.md#defi13-corpus) ของ [บทที่สาม](core_03.000_definitions_home.md#chapter-three-foundational-definitions) ผูกพันในฐานะ**ข้อความการดำเนินการที่มีอำนาจ**สำหรับภาระที่ครอบคลุม
+- ไฟล์**ข้อความการดำเนินการ**ที่กำหนดในรายการ [**ประมวล**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) ของ [บทที่สาม](core_03.000_definitions_home.md#chapter-three-foundational-definitions) ผูกพันในฐานะ**ข้อความการดำเนินการที่มีอำนาจ**สำหรับภาระที่ครอบคลุม
 - ไฟล์เหล่านี้ให้รายละเอียดการปฏิบัติตามรัฐธรรมนูญ อ่านภายใต้**บทที่สอง**และไม่แทนที่รัฐธรรมนูญ
 - การรวมไฟล์เป็นเอกสารเดียวเพื่อจัดรูปแบบ**ไม่**เปลี่ยนสถานะ ตราบใดที่ยังอยู่ในรายการ
 - การอ้าง**บทที่ยี่สิบสาม**หรือไฟล์ที่ผนวกในส่วนใดของเล่มเหล่านี้เรียกใช้ภาระ**ที่รับรองแล้ว**ที่ตรงกัน เฉพาะ**เมื่อใช้บังคับ**และ**ในขอบเขตการรับรองที่ระบุ**
-- [แกนย่อย](definitions/corpus_and_authority.md#subcore) **ไม่ใช่**ข้อความการดำเนินการ แต่เป็นส่วนหนึ่งของรัฐธรรมนูญ ผูกพันผู้รับรองทุกคนโดยไม่ต้องผนวกแยก และตรึงไว้กับฉบับเดียวกับบทที่สังกัด
+- [แกนย่อย](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) **ไม่ใช่**ข้อความการดำเนินการ แต่เป็นส่วนหนึ่งของรัฐธรรมนูญ ผูกพันผู้รับรองทุกคนโดยไม่ต้องผนวกแยก และตรึงไว้กับฉบับเดียวกับบทที่สังกัด
 
 **ขอบเขตบท:** บทนี้ครอบคลุม:
 

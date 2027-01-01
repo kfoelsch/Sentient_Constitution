@@ -12,11 +12,11 @@
 
 - Referências anteriores: [§5](#5-supremacy-relative-to-other-binding-norms) enquadramento da supremacia.
 - Referências posteriores: [§5.2](#52-stricter-external-protections) aplicação da proteção externa mais estrita; [§5.3](#53-conflict-disclosure-and-mitigation) deveres em conflito irreconciliável.
-- Leia junto com: [Estrutura de Autoridade e Hierarquia Interna](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) para a fronteira entre a autoridade da camada de origem e a hierarquia de último recurso de [Capítulo Dois](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040).
+- Leia junto com: [Estrutura de Autoridade e Hierarquia Interna](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) para a fronteira entre a autoridade da camada de origem e a hierarquia de último recurso de [Capítulo Dois](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040).
 </details>
 
 <br>
 
 *Em termos simples: para adotantes, o corpus vinculante e suas definições controlam a leitura da conformidade, junto ao texto de implementação adotado em seu âmbito. Nada nessa hierarquia pode reduzir os pisos do Capítulo Vinte ou as regras de supremacia do Capítulo Três.*
 
-Para entidades adotantes, [Estrutura de Autoridade e Hierarquia Interna](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) no Capítulo Três rege a relação entre esta Constituição, suas definições integradas e o texto de implementação adotado, sujeito aos requisitos de não regressão do **Capítulo Vinte**. O texto adotado rege sistemas, supervisão, relações institucionais designadas, operações de fóruns e estrutura conjunta entre implementações no escopo declarado da adoção.
+Para entidades adotantes, [Estrutura de Autoridade e Hierarquia Interna](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) no Capítulo Três rege a relação entre esta Constituição, suas definições integradas e o texto de implementação adotado, sujeito aos requisitos de não regressão do **Capítulo Vinte**. O texto adotado rege sistemas, supervisão, relações institucionais designadas, operações de fóruns e estrutura conjunta entre implementações no escopo declarado da adoção.

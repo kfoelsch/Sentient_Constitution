@@ -39,7 +39,7 @@
 
 **공유 자원 체계의 인증:**
 
-- 실질 영향 체계가 다른 체계나 감지자가 의지하는 공유 기반시설이나 기초 의존에서 배분, 라우팅, 자금, 또는 추출할 때, [체계 정합 인증](definitions/system_certification.md#defc-s81-system-alignment-certification)이 [하위 코어 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) 아래에서 적용된다.
+- 실질 영향 체계가 다른 체계나 감지자가 의지하는 공유 기반시설이나 기초 의존에서 배분, 라우팅, 자금, 또는 추출할 때, [체계 정합 인증](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)이 [하위 코어 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) 아래에서 적용된다.
   - **등급이 검토 깊이를 결정한다:** 검토의 깊이는 [하위 코어 8-B — 체계 등급](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)에 달려 있다. 등급은 운영자의 명칭이 아니라 실제 기능, 타인의 의존도, 실패 위험으로 정한다.
   - **높은 등급에는 더 강한 증거:** 등급이 높을수록 [하위 코어 8-B — 공정한 몫을 돌려줌](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation)를 입증할 더 강한 증거와 더 잦은 재검토가 필요하다.
   - **성장하면 재분류:** 타인의 의존이 커지면 더 높은 등급으로 재분류하고 다시 인증해야 한다.

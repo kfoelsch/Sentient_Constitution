@@ -14,7 +14,7 @@
 
 - پذیرش امور فوری؛
 - اختیار جبران موقت اضطراری؛
-- مسیرگذاری یا غربال کافی برای شناسایی امور کف حقوق، [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation) و امور حیاتی ایمنی؛
-- حفظ سابقه و زنجیرهٔ امانت‌داری طبق [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation)؛
+- مسیرگذاری یا غربال کافی برای شناسایی امور کف حقوق، [حفظ شواهد](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) و امور حیاتی ایمنی؛
+- حفظ سابقه و زنجیرهٔ امانت‌داری طبق [حفظ شواهد](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)؛
 - راه اعتراض به احکام اضطراری؛
 - مسیر بازگرداندن بازبینی عادی مجمع در صورت امکان.

@@ -16,8 +16,8 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)中本章承担的部分：
-    - [问责](definitions/apex_accountability_leg.md#accountability)：宪法不以其他法律为掩护，也不秘密凌驾于其上；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：宪法与其他法律的关系公开说明，供所有人查阅；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：宪法不以其他法律为掩护，也不秘密凌驾于其上；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：宪法与其他法律的关系公开说明，供所有人查阅；
   - [宪法两大目标](core_00.000_preamble.md#two-constitutional-aims)均由本章服务：
     - [福祉繁荣](core_00.000_preamble.md#flourishing)：凡宪法适用之处，有感知能力者均保有保护；
     - [延续性](core_00.000_preamble.md#continuity)：宪法可在保持完整的同时发展；

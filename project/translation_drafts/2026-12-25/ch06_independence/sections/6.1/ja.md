@@ -7,7 +7,7 @@
 
 #### 6.1 地図に記載すべき事項
 
-重大な拘束力を持つ行為を行うクラスL以上の採用主体は、公表され監査と異議申立てが可能な[憲章役割マップ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)を維持し、次を明示しなければならない。
+重大な拘束力を持つ行為を行うクラスL以上の採用主体は、公表され監査と異議申立てが可能な[憲章役割マップ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)を維持し、次を明示しなければならない。
 
 - 各席を担う役職、役割またはプロセス；
 - その配置が適用される行為と範囲；

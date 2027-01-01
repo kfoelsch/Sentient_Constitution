@@ -17,7 +17,7 @@
   - [అధ్యాయం ఇరవై మూడు §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*నమూనా రాజ్యాంగం, ఎవరు స్వీకరించవచ్చు, స్వీకరించకపోవడం అమలుకు ఏమి సూచిస్తుంది*).
 - ఉపవిభాగాలు: [§7.1](#71-non-displacement-and-limited-binding-effect); [§7.2](#72-alignment-when-used-within-external-legal-frameworks).
 - దిగువ సూచనలు: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) ఇక్కడ పేర్కొన్న పరిమిత కట్టుబాటు ప్రభావంలోనే వర్తిస్తాయి. [అధ్యాయం ఇరవై ఒకటి §12](core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12) ఏకైక స్వీకరణ ప్రక్రియగా ఉంటుంది.
-- ఇవితో చదవాలి: [అధికార శ్రేణి మరియు అంతర్గత క్రమం](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*చెల్లుబాటు అయ్యే మూలం, స్వీకరణ, పాలనా స్థాయి పరిధిలో ఆధిక్యత*); [అధ్యాయం ఇరవై మూడు §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*పాక్షిక స్వీకరణ సంస్థకు ఇప్పటికే ఉన్న భూమి, సంప్రదింపు లేదా FPIC బాధ్యతలను తగ్గించకూడదు*).
+- ఇవితో చదవాలి: [అధికార శ్రేణి మరియు అంతర్గత క్రమం](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*చెల్లుబాటు అయ్యే మూలం, స్వీకరణ, పాలనా స్థాయి పరిధిలో ఆధిక్యత*); [అధ్యాయం ఇరవై మూడు §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*పాక్షిక స్వీకరణ సంస్థకు ఇప్పటికే ఉన్న భూమి, సంప్రదింపు లేదా FPIC బాధ్యతలను తగ్గించకూడదు*).
 </details>
 
 <br>

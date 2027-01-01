@@ -25,9 +25,9 @@ Obras são fáceis de copiar e difíceis de recolher. Sem tipos claros, um siste
 
 - Preâmbulo:
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): componentes deste arquivo:
-    - [Participação](definitions/apex_participation_leg.md#participation): criadores decidem se, como e a quem uma obra é divulgada;
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): cada concessão comercial é registrada e seus termos são exigíveis;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): os registros de concessão podem ser verificados;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): criadores decidem se, como e a quem uma obra é divulgada;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): cada concessão comercial é registrada e seus termos são exigíveis;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): os registros de concessão podem ser verificados;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os fins atendidos por este arquivo:
     - [Florescimento](core_00.000_preamble.md#flourishing): os sencientes criam livremente e participam dos ganhos de suas obras;
     - [Continuidade](core_00.000_preamble.md#continuity): as obras permanecem disponíveis e não somem se o titular falhar;

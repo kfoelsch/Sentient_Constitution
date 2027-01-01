@@ -25,9 +25,9 @@
 
 - 전문
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 다루는 기둥
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): 각 지위 기록은 검증자와 보관자를 명시하며 누구도 자신의 기록을 보관하지 않는다.
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): 각 지위 기록은 심사에 필요한 자료와 이의 제기 방법을 열거한다.
-    - [Participation](definitions/apex_participation_leg.md#participation): 무급·비공식 업무는 집단, 시스템 헌장, 기관 헌장이나 공식 기관 없이도 인정될 수 있다.
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): 각 지위 기록은 검증자와 보관자를 명시하며 누구도 자신의 기록을 보관하지 않는다.
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): 각 지위 기록은 심사에 필요한 자료와 이의 제기 방법을 열거한다.
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): 무급·비공식 업무는 집단, 시스템 헌장, 기관 헌장이나 공식 기관 없이도 인정될 수 있다.
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목적
     - [Flourishing](core_00.000_preamble.md#flourishing): 돌봄, 교육, 수리, 상호부조는 동등한 기준으로 인정된다.
     - [Continuity](core_00.000_preamble.md#continuity): 생태계와 기반시설에 대한 도움과 피해를 사건 유형에 명시한다.

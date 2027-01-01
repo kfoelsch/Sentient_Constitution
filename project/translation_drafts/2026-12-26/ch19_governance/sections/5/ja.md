@@ -15,21 +15,21 @@
   - [5.1](#51-stewardship-direction)、
   - [5.2](#52-ecosystem-value-orientation)、および
   - [5.3](#53-public-institutions-supporting-stewardship)。受託管理要件の正規の定義は次のとおり。
-  - [戦略的受託管理義務](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)、
-  - [審査・是正義務](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)、
-  - [負担軽減義務](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)、および
-  - [受託管理の失敗](definitions/stewardship_and_trust.md#defc37-stewardship-failure)。次の複合クラスターを通じて読む。
-  - [**Def.C3** 受託管理、統治規律、共有システム能力の複合クラスター](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)。次への相互参照を含む。
+  - [戦略的受託管理義務](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)、
+  - [審査・是正義務](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)、
+  - [負担軽減義務](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)、および
+  - [受託管理の失敗](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)。次の複合クラスターを通じて読む。
+  - [**Def.C3** 受託管理、統治規律、共有システム能力の複合クラスター](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)。次への相互参照を含む。
   - [第2章 第12.3節](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden)（2.020 第12.3節）および（
-  - [回避可能な負担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)、
-  - [生産能力](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)、
-  - [憲法上の効率性](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)））。該当する場合に適用。
+  - [回避可能な負担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)、
+  - [生産能力](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity)、
+  - [憲法上の効率性](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)））。該当する場合に適用。
 - 併読：
   - [第4章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）の権利の最低保障。
   - [第3章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)（3.000）の次の定義。
-  - [生産能力](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)、
-  - [憲法上の効率性](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)、
-  - [回避可能な負担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)および本文で示す受託管理義務の定義。
+  - [生産能力](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity)、
+  - [憲法上の効率性](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)、
+  - [回避可能な負担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)および本文で示す受託管理義務の定義。
 </details>
 
 <br>
@@ -42,9 +42,9 @@
 
 この整合は時間、分類水準、連邦の境界を越えて、**権限を与えられた規則制定の範囲内**で本章第3節に従い適用される。
 
-本節の受託管理要件は**第3章**の次の項目に示され、その権限範囲内で管理者を拘束する。**戦略的受託管理義務**と**受託管理の失敗**は複合クラスター[受託管理、統治規律、共有システム能力](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)を通じて併読する。
+本節の受託管理要件は**第3章**の次の項目に示され、その権限範囲内で管理者を拘束する。**戦略的受託管理義務**と**受託管理の失敗**は複合クラスター[受託管理、統治規律、共有システム能力](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)を通じて併読する。
 
-- [**戦略的受託管理義務**](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
-- [**審査・是正義務**](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
-- [**負担軽減義務**](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
-- [**受託管理の失敗**](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
+- [**戦略的受託管理義務**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [**審査・是正義務**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [**負担軽減義務**](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [**受託管理の失敗**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)

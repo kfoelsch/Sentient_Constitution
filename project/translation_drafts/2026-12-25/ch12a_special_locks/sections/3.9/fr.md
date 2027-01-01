@@ -14,7 +14,7 @@
 **Déclenchement :** toutes les conditions suivantes doivent être remplies :
 
 - un constat de violation a été vérifié ;
-- le constat montre un ou plusieurs des échecs suivants dans la gestion d’un risque pour autrui matériel selon [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ;
+- le constat montre un ou plusieurs des échecs suivants dans la gestion d’un risque pour autrui matériel selon [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ;
 - l’échec a matériellement lésé autrui ou l’a mis en danger matériel ; et
 - le constat reste ouvert, le préjudice n’a pas été réparé de manière significative ou le terme du verrou n’est pas écoulé.
 
@@ -31,7 +31,7 @@ Le verrou est obligatoire dès son déclenchement et s’applique pareillement �
 
 **Ce que ferme le verrou :**
 
-- **À grande échelle :** un risque est *à grande échelle* s’il est matériel pour autrui selon [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) et si son support est de classe C ou supérieure, ou s’il pourrait causer un [Préjudice irréversible](definitions/harm_and_proportionality.md#defa16-irreversible-harm) à quiconque.
+- **À grande échelle :** un risque est *à grande échelle* s’il est matériel pour autrui selon [Matérialité propre au domaine](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) et si son support est de classe C ou supérieure, ou s’il pourrait causer un [Préjudice irréversible](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) à quiconque.
 - **Voie restreinte :**
   - **Postes :** tout office, siège, rôle, contrat ou arrangement, dans tout domaine, permettant au sujet de décider, approuver, diriger, fixer les conditions, conseiller, auditer ou autrement influer sur la prise ou la gestion d’un risque matériel à grande échelle pour autrui ;
   - **Expansion :** commencer ou élargir la prise de risques matériels à grande échelle, dans tout domaine, par une nouvelle autorité, la formation, la direction, le contrôle ou la propriété d’une Partie opératrice qui le fait, ou davantage de portée, d’utilisateurs, d’automatisation, de vitesse ou de levier ;

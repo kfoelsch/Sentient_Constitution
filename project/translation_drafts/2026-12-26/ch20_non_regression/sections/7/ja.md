@@ -16,7 +16,7 @@
   - [サブコア10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)（S10-B）と[第十四章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)（14.000）が正規所管。
 - 下流：審査実行の仕組みに関する実施文書。
 - 併読：
-  - [権限の積層と内部階層](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [権限の積層と内部階層](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [第1章 — 憲法上の所管登録簿](core_01.000_constitutional_map.md#6-principles-definitions-and-rights)（1.000）；
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) は変更経路と編入について；
   - [第二十一章](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)（21.000）は枠分類体系を重複させない手続審査について定める。

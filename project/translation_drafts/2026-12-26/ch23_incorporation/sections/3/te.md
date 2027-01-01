@@ -13,7 +13,7 @@
 - ఎగువ సూచనలు:
   - [§1](#1-purpose-role-and-scope) (*సంబంధ పాత్ర, స్వీకరణ పరిధిలో ప్రస్తావన*);
   - [అధ్యాయం ఇరవై ఒకటి](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000)(*నమోదైన స్వీకరణ శ్రేణి*);
-  - [**మూలపాఠ్య సముదాయం**](definitions/corpus_and_authority.md#defi13-corpus) (*అమలు పాఠ్య జాబితా, అమలు మూలపాఠ్య గుర్తింపు*) ఇందులో
+  - [**మూలపాఠ్య సముదాయం**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*అమలు పాఠ్య జాబితా, అమలు మూలపాఠ్య గుర్తింపు*) ఇందులో
   - [మూడవ అధ్యాయం](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 - దిగువ సూచనలు: [§4 రక్షణలు](#4-safeguards) (*మౌన మార్పులు, తప్పించుకోవడంపై నియమాలు*); [§5 స్వీకరణ స్వరూపం మరియు అధికార పరిధి](#5-adoption-framing-and-scope-of-authority) (*స్వీకరణ ఎప్పుడు అమలవుతుంది, ఎలా వివరిస్తారు*); నిర్దేశిత **అమలు పాఠ్య** ఫైళ్లు, స్థిరీకరించిన సంచికలుగా; §3.4లో పేర్కొన్న [evidence/](evidence) సూచనలు.
 - ఇవితో చదవాలి: [ఉపకేంద్రాలు 3-A నుంచి 3-C](subcore_03.010_definition_structure.md) (*పరిరక్షణకు మద్దతిచ్చే జాడ, ధ్రువీకరణ అంచనాలు*); [doc_architecture.md](doc_architecture.md) (*స్వీకరించకపోతే కట్టుబాటు లేని పటాలు, సంచిక మెటాడేటా*).

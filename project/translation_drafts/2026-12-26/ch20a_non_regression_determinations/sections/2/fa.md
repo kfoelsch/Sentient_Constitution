@@ -25,8 +25,8 @@
 
 - مقدمه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): وجوه این فایل:
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): تضعیف حمایت با تغییر بیرون از نهاد پیشنهاددهنده یا متضرر از آن تعیین می‌شود؛
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): هر تصمیم با دلایل منتشر و قابل بازبینی است؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): تضعیف حمایت با تغییر بیرون از نهاد پیشنهاددهنده یا متضرر از آن تعیین می‌شود؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر تصمیم با دلایل منتشر و قابل بازبینی است؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف:
     - [شکوفایی](core_00.000_preamble.md#flourishing): حمایت‌های مورد اتکای موجودات دارای احساس به زیان طبقه ضعیف‌تر معامله نمی‌شوند؛
     - [تداوم](core_00.000_preamble.md#continuity): کف در تغییر قدرت پابرجاست؛

@@ -12,7 +12,7 @@
 
 - ارجاعات بالادست: [§12.2](#122-adoption-document) سند پذیرش.
 - [اصل XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*پذیرش مرحله‌ای و تداوم کف حقوق*) (محتوای سابقه گذار پذیرش و دروازه نهایی)؛ [فصل سیزدهم §3.4 بررسی‌های نگهبان در میان پذیرندگان و سطوح اعتماد](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
-- همراه با: [سابقه گذار پذیرش](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) و [منشور پذیرش](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- همراه با: [سابقه گذار پذیرش](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) و [منشور پذیرش](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 </details>
 
 <br>

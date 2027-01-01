@@ -30,9 +30,9 @@
 
 - Önceki başvurular:
   - [Yirminci Bölüm](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) gerilememe ve Maddi Test 1;
-  - [Yetki Yapısı ve İç Hiyerarşi](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [Yetki Yapısı ve İç Hiyerarşi](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) ve ilgili
-  - [Metin külliyatı](definitions/corpus_and_authority.md#defi13-corpus) sınır kavramları.
+  - [Yetki Yapısı ve İç Hiyerarşi](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Yetki Yapısı ve İç Hiyerarşi](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) ve ilgili
+  - [Metin külliyatı](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) sınır kavramları.
 - Alt bölümler:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - Birlikte okuyun:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*Adalet Güvenceleri, Tazmin ve Rehabilitasyon*) bu bölümün kuralları bunlara yargı alanları arasında kararların icrası için başvurduğunda;
   - [On Üçüncü Bölüm §5 — *Uygulama gerçekçiliği*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5), On Beşinci Bölüm §4.3 içinde anıldığında;
-  - [Metin Külliyatı ve Yetki Yapısı](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** kümesi — muhafaza ve kabul için
-  - [Metin külliyatı](definitions/corpus_and_authority.md#defi13-corpus) ile).
+  - [Metin Külliyatı ve Yetki Yapısı](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** kümesi — muhafaza ve kabul için
+  - [Metin külliyatı](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) ile).
 </details>
 
 <br>

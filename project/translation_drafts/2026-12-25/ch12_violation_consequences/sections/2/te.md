@@ -16,8 +16,8 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ అధ్యాయం చేపట్టే స్తంభాలు:
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): ధృవీకరించిన హాని కలిగించినవారు దాన్ని సరిచేయాలి;
-    - [సమయపాలన](definitions/apex_timeliness_leg.md#timeliness): హాని వ్యాపించకముందే మరమ్మతు, నివారణకు ప్రాధాన్యం;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): ధృవీకరించిన హాని కలిగించినవారు దాన్ని సరిచేయాలి;
+    - [సమయపాలన](definitions/subcore_03.apex_timeliness_leg.md#timeliness): హాని వ్యాపించకముందే మరమ్మతు, నివారణకు ప్రాధాన్యం;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ అధ్యాయం సేవించే రెండు లక్ష్యాలు:
     - [సమృద్ధి](core_00.000_preamble.md#flourishing): సాధ్యమైనంతవరకు హాని పొందిన వారికి పూర్తి పరిహారం అందుతుంది;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): హాని పునరావృతిని ఆపడం ఉమ్మడి వ్యవస్థలను రక్షిస్తుంది.

@@ -12,5 +12,5 @@
 
 - รายการและการรับรองชั่วคราวได้รับการสรุปหรือแทนที่;
 - อำนาจชั่วคราวสิ้นสุด;
-- มีการเผยแพร่ [กฎบัตรการรับรอง](definitions/adoption_and_transition.md#defc-i1-adoption-charter); และ
-- [บันทึกการเปลี่ยนผ่านการรับรอง](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) ถูกเก็บถาวรโดยประวัติครบถ้วน
+- มีการเผยแพร่ [กฎบัตรการรับรอง](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter); และ
+- [บันทึกการเปลี่ยนผ่านการรับรอง](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) ถูกเก็บถาวรโดยประวัติครบถ้วน

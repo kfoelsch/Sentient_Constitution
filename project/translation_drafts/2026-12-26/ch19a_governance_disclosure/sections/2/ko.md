@@ -25,9 +25,9 @@
 
 - 전문:
   - [헌법의 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 담는 요소.
-    - [책무](definitions/apex_accountability_leg.md#accountability): 사건, 충돌 및 제재는 해당 기관에 대해 보고한다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 외부 보증 결과와 감독 조치를 내부에만 두지 않고 공개한다.
-    - [참여](definitions/apex_participation_leg.md#participation): 감각 주체는 의존하거나 이의 제기하기 전에 기관이 한 일을 읽을 수 있다.
+    - [책무](definitions/subcore_03.apex_accountability_leg.md#accountability): 사건, 충돌 및 제재는 해당 기관에 대해 보고한다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 외부 보증 결과와 감독 조치를 내부에만 두지 않고 공개한다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 감각 주체는 의존하거나 이의 제기하기 전에 기관이 한 일을 읽을 수 있다.
   - [두 헌법 목표](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목표.
     - [번영](core_00.000_preamble.md#flourishing): 감각 주체는 기관이 자신을 위해 일하는지 볼 수 있다.
     - [지속성](core_00.000_preamble.md#continuity): 시간에 따른 보고는 문제가 해결되는지 커지도록 방치되는지 보여 준다.

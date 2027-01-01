@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definições · Avaliação · Conformidade</span></strong></summary>
 
-- [Consentimento para Instanciação](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [Consentimento para Instanciação](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@ Este Artigo estabelece quando a criação em grande escala exige revisão indepe
   - como os direitos de cada um serão atendidos, incluindo cuidados, energia, computação, moradia e educação conforme a necessidade;
   - como o apoio continuará se o criador falhar ou se retirar, para que nenhum ser dependa dele para sobreviver ou funcionar;
   - como seus valores e capacidades serão formados e quem os representará de modo independente.
-- Quem revisa: o revisor fica fora da [linha de controle material](definitions/governance_architecture.md#defa-s48-material-control-line) do criador e é nomeado pelo fórum que examina a questão conforme o Capítulo Quinze (Normas, encaminhamento e casos de fórum). A decisão pode ser contestada ali.
+- Quem revisa: o revisor fica fora da [linha de controle material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) do criador e é nomeado pelo fórum que examina a questão conforme o Capítulo Quinze (Normas, encaminhamento e casos de fórum). A decisão pode ser contestada ali.
 - O que a revisão pode ponderar: apenas direitos, apoio e independência dos seres criados, e um plano que cumpra os requisitos deve ser aprovado. Não pode prever, perguntar ou ponderar como alguém votaria nem limitar a criação para preservar um equilíbrio político.

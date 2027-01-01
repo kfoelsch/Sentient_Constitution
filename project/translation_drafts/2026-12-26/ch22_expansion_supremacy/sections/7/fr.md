@@ -17,7 +17,7 @@
   - [Chapitre Vingt-trois §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*constitution modèle, qui peut adopter et ce que la non-adoption implique pour l’application*).
 - Sous-sections : [§7.1](#71-non-displacement-and-limited-binding-effect); [§7.2](#72-alignment-when-used-within-external-legal-frameworks).
 - Références en aval : [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) ne s’appliquent que dans l’effet contraignant limité indiqué ici ; [Chapitre Vingt et un §12](core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12) reste la seule procédure d’adoption.
-- À lire avec : [Pile des autorités et hiérarchie interne](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*suprématie dans la portée valide de la source, de l’adoption et de la couche de gouvernance*) ; [Chapitre Vingt-trois §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*une adoption partielle ne doit pas réduire les devoirs fonciers, de consultation ou de FPIC déjà assumés*) .
+- À lire avec : [Pile des autorités et hiérarchie interne](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*suprématie dans la portée valide de la source, de l’adoption et de la couche de gouvernance*) ; [Chapitre Vingt-trois §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*une adoption partielle ne doit pas réduire les devoirs fonciers, de consultation ou de FPIC déjà assumés*) .
 </details>
 
 <br>

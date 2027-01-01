@@ -43,7 +43,7 @@
 | 欺骗、隐瞒、规避、收到通知后重复行为、鲁莽漠视、结构性促成（设置成使伤害容易或很可能发生），或滥用重大依赖失衡（利用严重依赖自己的人） | 每一项都作为独立行为事实记录。 |
 | 暴力、强制、操纵或自由危险 | 单独记录，无论槽位如何均可能需要更强保障。 |
 | 疏忽、明知或鲁莽地未处理他人风险 | 单独记录，无论槽位如何均可能需要更强保障。危险本身作为[LEQU at risk](#lequ-at-risk)衡量。 |
-| [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty)（经核实以痛苦本身为目的，或超出必要且相称范围的无谓或侮辱性伤害） | 单独记录行为事实。依[Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)可能需要更强保障并限制侮辱性救济。 |
+| [Cruelty](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty)（经核实以痛苦本身为目的，或超出必要且相称范围的无谓或侮辱性伤害） | 单独记录行为事实。依[Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)可能需要更强保障并限制侮辱性救济。 |
 
 **责任与归责：**
 

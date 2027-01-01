@@ -11,6 +11,6 @@
 
 | **Descriptor de vía de daño** | **Qué mide en la Pregunta 2** |
 | --- | --- |
-| **Conducta indebida ecológica** | La pérdida LEQU se pondera por la pérdida de [Capacidad de recuperación ecológica](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity), la capacidad de un ecosistema de regenerarse tras el daño. Puede acumularse con la vía violenta. |
+| **Conducta indebida ecológica** | La pérdida LEQU se pondera por la pérdida de [Capacidad de recuperación ecológica](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity), la capacidad de un ecosistema de regenerarse tras el daño. Puede acumularse con la vía violenta. |
 | **Conducta indebida negligente** | Deber, previsibilidad y posibilidad de prevención se registran aparte del puesto de impacto. |
 

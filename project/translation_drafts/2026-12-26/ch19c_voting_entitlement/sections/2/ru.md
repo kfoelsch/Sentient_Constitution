@@ -28,9 +28,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): опоры, которые поддерживает файл:
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): тяжкий проступок может лишить основополагающего голоса до реституции;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): каждое ограничение голоса индивидуально и проверяемо;
-    - [Участие](definitions/apex_participation_leg.md#participation): каждое проживающее разумное существо голосует с равным весом по основополагающим вопросам;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): тяжкий проступок может лишить основополагающего голоса до реституции;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): каждое ограничение голоса индивидуально и проверяемо;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): каждое проживающее разумное существо голосует с равным весом по основополагающим вопросам;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит файл:
     - [Расцвет](core_00.000_preamble.md#flourishing): разумные существа реально влияют на правила своей жизни;
     - [Непрерывность](core_00.000_preamble.md#continuity): электорат нельзя менять для закрепления власти;

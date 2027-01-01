@@ -12,7 +12,7 @@
 [§6.2 প্রয়োগ প্রত্যাখ্যান, দমন বা মামলা না চালানোর আচরণ](#62-enforcement-refusal-suppression-or-non-prosecution-conduct)-এর অধীনে মামলা না চালানো বা প্রয়োগ না করার বিতর্কিত সিদ্ধান্ত সাংবিধানিকভাবে নিচের কোনোটি বন্ধ করতে পারে না
 - **তদন্ত ও প্রমাণ:**
   - স্বাধীন তদন্ত;
-  - [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - সুরক্ষিত প্রতিবেদন;
 - **নিরীক্ষা ও অবস্থান:**
   - নিরীক্ষা;

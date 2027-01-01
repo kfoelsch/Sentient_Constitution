@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Place dans le corpus (sans effet normatif) : structure du fichier et règles de lecture</span></strong></summary>
 
-> Ce fichier fait partie de la Constitution des êtres sentients. C’est un [sous-noyau](definitions/corpus_and_authority.md#subcore) rattaché au [Chapitre Dix-sept Assemblées](core_17.000_assemblies.md#chapter-seventeen-assemblies), de même force que ce chapitre. Il ne lie qu’avec le noyau et le reste du sous-noyau, lus comme un seul texte. Il s’agit du sous-noyau 17-B, qui suit le 17-A. Il a été ajouté le 27 décembre 2026.
+> Ce fichier fait partie de la Constitution des êtres sentients. C’est un [sous-noyau](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) rattaché au [Chapitre Dix-sept Assemblées](core_17.000_assemblies.md#chapter-seventeen-assemblies), de même force que ce chapitre. Il ne lie qu’avec le noyau et le reste du sous-noyau, lus comme un seul texte. Il s’agit du sous-noyau 17-B, qui suit le 17-A. Il a été ajouté le 27 décembre 2026.
 >
 > **En amont:** [Chapitre Dix-sept §3 Ce que décident les assemblées](core_17.000_assemblies.md#3-what-assemblies-decide) (*Adopte le budget*); [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survie*).
 >

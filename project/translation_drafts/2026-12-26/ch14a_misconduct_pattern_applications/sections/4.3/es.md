@@ -22,11 +22,11 @@
   - Remisión temática (lectura conjunta obligatoria): [Capítulo Doce §4.5 Bloqueos especiales](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Remisión de bloqueos de vías restringidas de la Pregunta 3 para saturación de vías de impugnación o de la infoesfera — solo bloqueos generales*).
   - Leer con:
     - **Infoesfera e integridad:**
-      - [Infoesfera](definitions/privacy_and_information.md#defp-i5-info-sphere),
-      - [Integridad epistémica](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+      - [Infoesfera](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere),
+      - [Integridad epistémica](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
     - **Verdad, transparencia y definiciones:**
-      - [Verdad (restricción constitucional)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) y
-      - [Transparencia](definitions/transparency_and_audit.md#defo17-transparency) en
+      - [Verdad (restricción constitucional)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) y
+      - [Transparencia](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) en
       - **Capítulo Tres**.
 - **Contexto de derechos e implementación:**
   - Derechos y verificación: [Artículo XI-B: Expresión ordinaria](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) y [Artículo XVIII: Auditoría, transparencia y verificación independiente](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) en el **Capítulo Cuatro**. Aportan Pisos de Derechos y disciplina de verificación sin trasladar la revisión de designación.
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definiciones (O · M · A · C)</span></strong></summary>
 
-- [Integridad epistémica](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [Infoesfera](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [Verdad (restricción constitucional)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [Transparencia](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [Integridad epistémica](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [Infoesfera](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [Verdad (restricción constitucional)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [Transparencia](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@ Esos medios se incluyen cuando sobrecargan las siguientes vías de **la infoesfe
 La conducta se incluye solo cuando tiene uno de los siguientes efectos materiales:
 
 - **Integridad y claridad:**
-  - Degradar las condiciones de **[Integridad epistémica](definitions/truth_and_publication.md#defo21-epistemic-integrity)** o **[Verdad](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)**.
+  - Degradar las condiciones de **[Integridad epistémica](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)** o **[Verdad](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)**.
   - Sepultar bajo volumen u oscuridad la claridad pertinente para decidir.
 - **Impugnación y corrección:**
   - Impedir la impugnabilidad práctica de afirmaciones materiales a escala poblacional.
@@ -83,7 +83,7 @@ Los siguientes son ejemplos no exhaustivos de medios incluidos:
 - **Correo basura, saturación y sustitución:**
   - Discurso sintético o correo basura diseñado para agotar la moderación humana, la comprobación de hechos o la auditoría.
   - Saturación de canales usados para avisos de gobernanza, publicación constitucional o comunicaciones del Piso de Derechos.
-  - Sustituir la claridad pertinente para decidir por volumen, formato o captura de atención de modo que frustre las obligaciones materiales de **[Transparencia](definitions/transparency_and_audit.md#defo17-transparency)**.
+  - Sustituir la claridad pertinente para decidir por volumen, formato o captura de atención de modo que frustre las obligaciones materiales de **[Transparencia](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)**.
 
 **Exclusiones.** Esta subsección **no** trata lo siguiente como saturación de la infoesfera:
 

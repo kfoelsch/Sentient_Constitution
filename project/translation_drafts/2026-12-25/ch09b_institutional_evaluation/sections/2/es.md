@@ -55,9 +55,9 @@ Fundamentos
 
 - Preámbulo
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): las dimensiones que abarca este archivo:
-    - [Participación](definitions/apex_participation_leg.md#participation): las personas afectadas por una institución pueden plantear inquietudes en su evaluación;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): una institución se juzga por lo que realmente decide y posee;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): cuanto más alta es la clase, más independiente es la revisión;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): las personas afectadas por una institución pueden plantear inquietudes en su evaluación;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): una institución se juzga por lo que realmente decide y posee;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): cuanto más alta es la clase, más independiente es la revisión;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambas metas, a las que sirve este archivo:
     - [Florecimiento](core_00.000_preamble.md#flourishing): la certificación solo se concede a instituciones cuyas decisiones sirven a los seres sintientes afectados;
     - [Continuidad](core_00.000_preamble.md#continuity): la evaluación detecta debilidades antes de que amenacen los sistemas compartidos;

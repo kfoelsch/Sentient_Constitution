@@ -50,8 +50,8 @@
 - **执法与保护：**
   - 民事执法；
   - 保护行动；
-  - [证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)；
+  - [证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)；
 - **救济、锁定及类似事项：**
-  - 寻求、提供或执行救济（[救济系统](definitions/accountability_and_redress.md#remedy-system)）；
-  - 附加或执行[地位锁定](definitions/standing.md#defa311-standing-lock)；或
+  - 寻求、提供或执行救济（[救济系统](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system)）；
+  - 附加或执行[地位锁定](definitions/subcore_03.accountability_standing.md#defa311-standing-lock)；或
   - 可比的问责行动。

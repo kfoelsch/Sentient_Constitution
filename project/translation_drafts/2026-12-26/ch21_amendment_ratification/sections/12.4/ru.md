@@ -12,7 +12,7 @@
 
 - Предшествующие положения: [§12.2](#122-adoption-document) документ принятия.
 - Последующие положения: [Статья XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Поэтапное принятие и непрерывность минимума прав*) (содержание записи перехода к принятию и конечный этап); [Глава тринадцатая §3.4 Проверки между сторонами и уровнями доверия](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
-- Читать вместе с: [Запись перехода к принятию](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) и [Хартия принятия](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- Читать вместе с: [Запись перехода к принятию](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) и [Хартия принятия](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 </details>
 
 <br>

@@ -13,7 +13,7 @@
 只有设定锁定的论坛依据经核实的违规认定，在锁定记录中记载两项永久锁定依据之一，锁定才可永久有效。
 
 - **全面反宪制行为：** 最终的[第十四章](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)指定认定该行为遍及对象的控制、运作或目的，无法分离出任何可予信任的部分；或
-- **未获救济的不可逆伤害：** 经核实的[不可逆伤害](definitions/harm_and_proportionality.md#defa16-irreversible-harm)所欠救济尚未提供，且无法通过返还或合法替代恢复提供。对象资不抵债本身不构成此依据。此依据须在清算结果已知的最终结算时记录或确认，不在下令时确认。
+- **未获救济的不可逆伤害：** 经核实的[不可逆伤害](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)所欠救济尚未提供，且无法通过返还或合法替代恢复提供。对象资不抵债本身不构成此依据。此依据须在清算结果已知的最终结算时记录或确认，不在下令时确认。
 
 - **哪些锁定可永久有效：**
   - 此处仅解散重组锁定可永久有效。

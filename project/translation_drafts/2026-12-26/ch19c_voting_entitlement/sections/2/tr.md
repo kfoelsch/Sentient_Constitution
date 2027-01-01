@@ -28,9 +28,9 @@ Benimseyenin ayarlayabildiği tek kısım [§7.2 Hızlı büyüme sonrası ikinc
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): dosyanın desteklediği ayaklar:
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): ağır ihlal giderime kadar kurucu sesi alıkoyabilir;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): her ses kısıtlaması bireysel ve incelenebilirdir;
-    - [Katılım](definitions/apex_participation_leg.md#participation): her yerleşik duyarlı varlık kurucu sorularda eşit ağırlıkla oy verir;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): ağır ihlal giderime kadar kurucu sesi alıkoyabilir;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): her ses kısıtlaması bireysel ve incelenebilirdir;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): her yerleşik duyarlı varlık kurucu sorularda eşit ağırlıkla oy verir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): duyarlı varlıklar yaşadıkları kurallarda gerçek söz sahibidir;
     - [Süreklilik](core_00.000_preamble.md#continuity): seçmen kitlesi iktidarı kalıcılaştırmak için değiştirilemez;

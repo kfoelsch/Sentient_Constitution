@@ -11,12 +11,12 @@ AI 보조 번역 초안, 미검토. 영어 원문: `definitions/governance_archi
   - [서브코어 4-B §5 트리거가 위법 행위가 되는 경우](../../../../subcore_04.080_integrity_triggers_enforcement.md#5-when-a-trigger-becomes-misconduct) (S4-B §5);
   - **CI-6.210** (*이해충돌 무결성, 포획 방지 및 부패 방지*); 및
   - **CJS-3.110 §6** (*무결성 보장 및 회복탄력성 운영*).
-- 클러스터 구성요소: [거버넌스 아키텍처, 분권화 및 집중](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- 클러스터 구성요소: [거버넌스 아키텍처, 분권화 및 집중](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - 함께 읽기:
-  - [이해관계자](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
-  - [독립성](../../../../z_subcore_definitions/governance_architecture.md#independence),
-  - [시스템 포획](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture), 및
-  - [포획 방지](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s101-anti-capture).
+  - [이해관계자](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party),
+  - [독립성](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#independence),
+  - [시스템 포획](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s102-system-capture), 및
+  - [포획 방지](../../../../z_subcore_definitions/subcore_03.continuity_capture_and_resistance.md#defc-s101-anti-capture).
 - 적용 계층: 서문 §3.2에 따라 [헌법 계약 계층(CCL) 및 이해관계자 시스템 참여(SSP)](../../../../core_00.000_preamble.md#32-governance-layers) 모두에 적용.
 </details>
 
@@ -29,11 +29,11 @@ AI 보조 번역 초안, 미검토. 영어 원문: `definitions/governance_archi
     - **항변이 되지 않음:** 트리거는 검증된 위반 판정이나 위법 행위 지정이 아니다.
   - **범위 밖:** 트리거는 검증된 위반 판정, 위반 상설 기록 또는 반헌법적 위법 행위 지정이 아니다. 결정에 대한 이견, 근거를 밝히지 않은 불만 또는 불만의 건수만으로는 그 자체가 트리거가 되지 않는다.
   - **의존 항목:**
-    - [이해관계자](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party)
-    - [독립성](../../../../z_subcore_definitions/governance_architecture.md#independence)
+    - [이해관계자](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
+    - [독립성](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#independence)
 <a id="integrity-trigger-a"></a>
 - **측정 및 평가 방법**
-  - **주요 측정:** [책임성 측정군](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability)과 [감독 측정군](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)을 함께 사용하여 트리거가 인지되고 기록되었으며 독립된 자리에서 조사되었는지 확인한다.
+  - **주요 측정:** [책임성 측정군](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability)과 [감독 측정군](../../../../z_subcore_definitions/subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)을 함께 사용하여 트리거가 인지되고 기록되었으며 독립된 자리에서 조사되었는지 확인한다.
     **주요 평가:** 다음을 평가한다.
     1. 보고 또는 징후가 올바른 범주로 분류되고 명시된 근거가 기록되었는가;
     2. 관련 당사자와 독립된 자리 또는 무결성 포럼이 조사했는가; 및

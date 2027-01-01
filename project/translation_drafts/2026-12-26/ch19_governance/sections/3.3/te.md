@@ -32,7 +32,7 @@
         - గణనీయంగా దారి తప్పిన లేదా స్వాధీనమైన అధికారం;
         - శాంతియుత వారసత్వ మార్గాన్ని నిరాకరించడం; లేదా
         - **హక్కుల కనీస హామీకి** ముప్పు. దీనికి **నాలుగవ అధ్యాయం**, స్వీకరించిన అమలు విధానం వర్తిస్తాయి.
-    - **దశలవారీ అవసరాలు:** [**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness) లోని **సారభూత న్యాయం**, [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity) లోని **అవసరం**, [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) లోని **అనుపాతికత** ప్రమాణాలను పాటిస్తే, **రెండవ అధ్యాయం**, ఉపమూలపాఠంతో సహా **మూడవ అధ్యాయం** ప్రకారం పదవీకాలం గడిచేకొద్దీ తగ్గే అవసరాలను అమలు పాఠం నిర్దేశించవచ్చు.
+    - **దశలవారీ అవసరాలు:** [**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness) లోని **సారభూత న్యాయం**, [**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) లోని **అవసరం**, [**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) లోని **అనుపాతికత** ప్రమాణాలను పాటిస్తే, **రెండవ అధ్యాయం**, ఉపమూలపాఠంతో సహా **మూడవ అధ్యాయం** ప్రకారం పదవీకాలం గడిచేకొద్దీ తగ్గే అవసరాలను అమలు పాఠం నిర్దేశించవచ్చు.
 - **విధాన న్యాయం:** రీకాల్ తరహా విధానాలు కింది వాటిని పాటించాలి
     - **అధికరణం XIV** కుటుంబంలోని వర్తించే **నాలుగవ అధ్యాయం** అవసరాలు (*భాగస్వాముల వ్యవస్థలో పాల్గొనడం, ప్రాతినిధ్యం, న్యాయ ప్రక్రియ*); మరియు
     - అంతర్గత పాత్ర ప్రక్రియ వర్తించే చోట **అధికరణం XIV-C** (*అంతర్గత పాత్రలు, జవాబుదారీతనం, న్యాయ ప్రక్రియ అవసరాలు*).

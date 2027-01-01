@@ -23,7 +23,7 @@
 
 **ఉద్దేశం:** 10-F స్థితి ప్రక్రియలో ప్రశ్న 3కు, ధ్రువీకరించిన రికార్డుల నుంచి ఏమి అనుసరిస్తుందో సమాధానం ఇస్తుంది. [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) ఏమి జరిగిందో (ప్రశ్న 1) నిర్ధారిస్తుంది. [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) అది ఎంత మంచిదో చెడ్డదో (ప్రశ్న 2) కొలుస్తుంది. ఈ ఫైల్ రెండింటినీ స్థిరంగా తీసుకుని [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) వర్తింపజేసి ధ్రువీకరించిన రికార్డుల ఫలితాలను నిర్ణయిస్తుంది.
 
-**[gated pathway](definitions/standing.md#defa35-gated-pathway)** అనేది స్థితి ప్రభావం తెరవగల, పరిమితం చేయగల లేదా మూసివేయగల నిర్దిష్ట పాత్ర, ప్రత్యేక హక్కు లేదా ప్రవేశం. పాలనపై ఓటు, సంస్థలో అధికారం, వేదికలో సేవ ఉదాహరణలు. [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) రకాలను పేర్కొంటుంది.
+**[gated pathway](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)** అనేది స్థితి ప్రభావం తెరవగల, పరిమితం చేయగల లేదా మూసివేయగల నిర్దిష్ట పాత్ర, ప్రత్యేక హక్కు లేదా ప్రవేశం. పాలనపై ఓటు, సంస్థలో అధికారం, వేదికలో సేవ ఉదాహరణలు. [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) రకాలను పేర్కొంటుంది.
 
 **పాత్ర:** ఈ ఫైల్ స్థానం
 

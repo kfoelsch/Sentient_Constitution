@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義（O・M・A・C）</span></strong></summary>
 
-- [無国籍化の禁止](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [無国籍化の禁止](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,10 +38,10 @@
 - **保障の内容：** いかなるsentientも、次を行う体制なしの状態にしてはならない。
   - 基準となる権利の最低基準を承認する。
   - **第XXVIII条**（*地位および参加状況*）に基づき地位を裁定する。
-  - [救済と是正](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)への経路を提供する。
+  - [救済と是正](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)への経路を提供する。
 
-  各機能は形式だけでなく実効的でなければならない。sentientが到達でき、訴えを聴くフォーラムを通じて利用できること。これは**責任主体ゼロを認めない最低基準**であり、[Sentienceの非排除](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)に基づき適用される。
-- **承認は受入れや市民権ではない：** 承認とは、体制が上記三機能に責任を負うことをいう。それ自体で、その体制の領域に居住し、受け入れられ、または完全な地域領域フランチャイズを持つ権利を与えるものではなく、第三章の[承認と受入れの区別](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)に従う。地理に左右されない参加と貢献について承認が保障する内容は**第XXV-E条**（*承認されたsentientと非領域的参加*）に定める。
+  各機能は形式だけでなく実効的でなければならない。sentientが到達でき、訴えを聴くフォーラムを通じて利用できること。これは**責任主体ゼロを認めない最低基準**であり、[Sentienceの非排除](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)に基づき適用される。
+- **承認は受入れや市民権ではない：** 承認とは、体制が上記三機能に責任を負うことをいう。それ自体で、その体制の領域に居住し、受け入れられ、または完全な地域領域フランチャイズを持つ権利を与えるものではなく、第三章の[承認と受入れの区別](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)に従う。地理に左右されない参加と貢献について承認が保障する内容は**第XXV-E条**（*承認されたsentientと非領域的参加*）に定める。
 
 **保障に含まれないこと：**
 

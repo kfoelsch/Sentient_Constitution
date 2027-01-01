@@ -17,12 +17,12 @@
 
 *Sistem mesajı kaynağını ve kimin adına konuştuğunu belirtmelidir. Destekçiler veya sesler uydurulamaz. Tek mesajın bin kopyası tek kampanyadır. Organ girdileri sıralamak veya özetlemek için sistem kullanıyorsa ileti karar vericilere yönelmeli, aracı aldatmamalıdır. Gizli talimatlar, yerleştirilmiş veri ve sıralamayı oynayan metin nüfuz temasıdır. Tüm girdiler kanıttır, araçlara talimat değildir.*
 
-Bu hüküm XVI-A kapsamında sistemce, sistem üzerinden veya onun ölçeğinde yapılan nüfuz temasına ve XV organlarına uygulanır. [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+Bu hüküm XVI-A kapsamında sistemce, sistem üzerinden veya onun ölçeğinde yapılan nüfuz temasına ve XV organlarına uygulanır. [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 
 **Gerçek Sesler ve Sistem Aracılı Nüfuz**
 
 - Atıf: sistemin ürettiği veya gönderdiği temas bunu belirtmeli, ilgili tarafı ve izin veren duyarlı varlığı adlandırmalıdır. Kendisi adına konuşan sentetik duyarlı varlık diğerleri gibidir. Operatör ya da başka bir asıl adına ise asıl sorumludur.
-- Yalnız gerçek sesler: sahte kimlik, uydurma destekçi, taklit veya sentetik tanıklık ya da hayali halk grubu ile organa yaklaşmak yasaktır. Tek başına veya birlikte yapılması fark etmez. [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+- Yalnız gerçek sesler: sahte kimlik, uydurma destekçi, taklit veya sentetik tanıklık ya da hayali halk grubu ile organa yaklaşmak yasaktır. Tek başına veya birlikte yapılması fark etmez. [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 - Yardımcı kullanım: kendi mesajını sistemle yazan, çeviren veya gönderen ve onaylayan varlık kendi temasını yapar.
 
 - Toplu temas: aynı veya büyük ölçüde benzer yaklaşım bir kampanya olarak bir kez kaydedilir. Sponsor, finansman, yöntem, hacim ve doğrulanmış ayrı varlıkların sayısı yazılır ve Kamu Açıklama Ofisine sunulur. Hacim destek kanıtı değildir, yalnız doğrulanmış ayrı varlıklara dayanılır.

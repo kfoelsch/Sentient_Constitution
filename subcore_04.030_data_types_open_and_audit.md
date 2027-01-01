@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-C**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.1–12.3 (with the §12 overview, now Subcore 4-A §7). It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-C**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.1–12.3 (with the §12 overview, now Subcore 4-A §7). It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
 >
 > **Upstream:** [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 > **Downstream:** [CS-4.305](z_corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
@@ -42,7 +42,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*).
-- Read with: [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- Read with: [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -56,9 +56,9 @@ Openness is a protection too. Sentients need environmental and emergency data in
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): reviewers and the public can check how systems are run;
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): holding back open data must be justified and can be challenged;
-    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): sentients can reach the data they need to take part;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): reviewers and the public can check how systems are run;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): holding back open data must be justified and can be challenged;
+    - [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): sentients can reach the data they need to take part;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients get safety-critical information in time;
     - [Continuity](core_00.000_preamble.md#continuity): coordination in an emergency does not wait on permission;
@@ -87,9 +87,9 @@ Openness is a protection too. Sentients need environmental and emergency data in
   - **where environmental harm comes from and how heavy its load is** on the living world and the shared life-support systems sentients depend on
 
 **Relationship to Type O:**
-- **Type E** is the **content domain** for survival- and coordination-critical data — not [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- **Type E** is the **content domain** for survival- and coordination-critical data — not [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 - Published Public Oversight Baseline Disclosure artifacts drawn from **Type E** — including aggregated public environmental or hazard summaries, published emergency notices at public-baseline fidelity, and other baseline disclosure artifacts — must be classified and handled as **Type O**.
-- Where a **Type O** baseline applies, systems must still release sufficient [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) even when the underlying streams remain **Type E**.
+- Where a **Type O** baseline applies, systems must still release sufficient [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) even when the underlying streams remain **Type E**.
 - A **Type O** notice must leave the underlying coordination stream’s **Type E** accessibility, timeliness, and anti-suppression duties fully in force.
 
 **Disclosure posture:** **Presumptive accessibility** under the **open / accessible by default** band ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands)). Narrow hold-backs require justification under **CJS-3.125 §12** (*burden-of-justification and constraint terms*) and **CJS-3.110 §5** (*independent verification and claim-integrity terms*). Shared timeliness, presentation, fidelity, and restriction-discipline rules are in [Subcore 4-B §3 Proportional access and handling](subcore_04.020_data_governance_and_control.md#3-proportional-access-and-handling)–[Subcore 4-B §4.2 Transparency levels and audit access](subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access).
@@ -144,9 +144,9 @@ Openness is a protection too. Sentients need environmental and emergency data in
   - **challenge, review, and corrective-action** source dockets not themselves released as **Type O**
 
 **Relationship to Type O:**
-- **Type G** is **not** [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- **Type G** is **not** [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 - Public Oversight Baseline Disclosure publication — including summaries, aggregates, de-identified releases, delayed releases, and other lawful substitutes drawn from **Type G** source — must be classified and handled as **Type O**.
-- When [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) is required, systems must still publish a usable Type O disclosure — even if the **Type G** source records stay non-public.
+- When [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) is required, systems must still publish a usable Type O disclosure — even if the **Type G** source records stay non-public.
 
 **Disclosure posture:** **Not public by default** under the **audit-accessible, not public** band ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands)). Access is through **structured or qualified audit access** under **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*) and **CJS-3.110 §4** (*transparency levels and audit-access terms*), with public-facing accountability carried by **Type O**.
 
@@ -172,7 +172,7 @@ Openness is a protection too. Sentients need environmental and emergency data in
 **Access.** Systems must:
 - provide **Type G** data to authorized auditors, oversight bodies, and other qualified reviewers in a manner that is **understandable**, **documented**, **attributable**, **versioned** where material changes occur, and **retained** for a duration proportional to system impact and dependency
 - publish access gates, eligibility rules, and qualification routes for audit as **Type O** where they govern who may reach **Type G** source
-- preserve audit sufficiency and publish the strongest feasible **Type O** substitute where [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) applies, when raw **Type G** disclosure is inappropriate under [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) or more-restrictive applicable typing under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification)
+- preserve audit sufficiency and publish the strongest feasible **Type O** substitute where [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) applies, when raw **Type G** disclosure is inappropriate under [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) or more-restrictive applicable typing under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification)
 - **limit further restriction of audit access** so that:
   - [Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands): it does **not** defeat Disclosure posture or the **audit-accessible, not public** band
   - further restriction is permitted only where more-restrictive applicable typing under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification) or [Subcore 4-B §4.2 Transparency levels and audit access](subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access) requires it
@@ -180,7 +180,7 @@ Openness is a protection too. Sentients need environmental and emergency data in
 
 **Handling — prohibited.** Systems managing **Type G** data must **not:**
 - classify governance-relevant or operationally material information as secret **merely** for convenience, reputational protection, or power preservation
-- treat non-public **Type G** status as a substitute for [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)
+- treat non-public **Type G** status as a substitute for [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)
 - provide **performative summaries** while withholding information necessary for meaningful qualified audit
 - use **complexity, opacity, or format fragmentation** to defeat auditability, contrary to:
   - **CJS-3.120 §8** (*comprehensibility and cognitive accessibility terms*)
@@ -190,13 +190,13 @@ Openness is a protection too. Sentients need environmental and emergency data in
 
 ### 5. Type O: Open Public Oversight Baseline Disclosure Data
 
-*In plain terms: [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) — what must be published so sentients can understand high-impact systems and institutions, including a strong public substitute when Type G, Type E, or other raw private or non-baseline records cannot be released as that disclosure.*
+*In plain terms: [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) — what must be published so sentients can understand high-impact systems and institutions, including a strong public substitute when Type G, Type E, or other raw private or non-baseline records cannot be released as that disclosure.*
 
 **Accessibility posture:** Open / accessible by default (strong presumption for Public Oversight Baseline Disclosure release) ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands); [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications)).
 
-**Definition:** Data released or required to be released as [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) for transparency, oversight, and contestability — including lawful substitutes where **Type G**, **Type E**, or other source records remain non-public, non-baseline, or otherwise restricted. It also includes **certification data** for every system class and every Institution (see below). Canonical meaning is in Chapter Three (*Foundational Definitions*); this type owns systems-layer typing and handling.
+**Definition:** Data released or required to be released as [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) for transparency, oversight, and contestability — including lawful substitutes where **Type G**, **Type E**, or other source records remain non-public, non-baseline, or otherwise restricted. It also includes **certification data** for every system class and every Institution (see below). Canonical meaning is in Chapter Three (*Foundational Definitions*); this type owns systems-layer typing and handling.
 
-**Class A/B/C public-baseline content.** Where the [Type O baseline for Class A/B/C](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) applies, **Type O** carries [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) — the **public explanation** of chartered and certified scope — mapped under [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) from the governing [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter), assigned system class or institution class, and observed [System Boundaries](z_subcore_definitions/systems_institutions_charters.md#defc-s99-system-boundaries) or institutional scope — not a second taxonomy. It includes information sentients need to understand:
+**Class A/B/C public-baseline content.** Where the [Type O baseline for Class A/B/C](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) applies, **Type O** carries [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) — the **public explanation** of chartered and certified scope — mapped under [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) from the governing [System Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), assigned system class or institution class, and observed [System Boundaries](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s99-system-boundaries) or institutional scope — not a second taxonomy. It includes information sentients need to understand:
 - **Purpose, classification, and dependencies:**
   - purpose and what the system or institution does
   - how it is classified
@@ -212,24 +212,24 @@ Openness is a protection too. Sentients need environmental and emergency data in
 
 Where that baseline applies, **Type O** also carries — at public-baseline fidelity, including lawful substitutes — publication or a usable public view of:
 - **For systems:**
-  - the governing [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter)
-  - the [System Classification Record](z_subcore_definitions/system_certification.md#defc-s83-system-classification-record)
-  - the [System Data Types Record](z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record)
-  - the [System Certification Record](z_subcore_definitions/system_certification.md#defc-s82-system-certification-record) produced by [System Alignment Certification](z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification), including material governance and audit outcomes required for baseline visibility
+  - the governing [System Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter)
+  - the [System Classification Record](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record)
+  - the [System Data Types Record](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record)
+  - the [System Certification Record](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s82-system-certification-record) produced by [System Alignment Certification](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification), including material governance and audit outcomes required for baseline visibility
 - **For institutions:**
-  - the governing [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter)
-  - the [Institutional Certification Record](z_subcore_definitions/institutional_certification.md#defc-i22-institutional-certification-record) (including institution class and institutional data-types handling under [Subcore 9-F §3.1 Minimum Record Contents](subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents))
+  - the governing [Institutional Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)
+  - the [Institutional Certification Record](z_subcore_definitions/subcore_03.continuity_institutional_certification.md#defc-i22-institutional-certification-record) (including institution class and institutional data-types handling under [Subcore 9-F §3.1 Minimum Record Contents](subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents))
   - the recurring Governance Disclosure Report under [Subcore 19-A — Governance Disclosure](subcore_19.010_governance_disclosure.md#subcore-19-a-governance-disclosure)
 
-Baseline visibility into purpose, operational status, material risk, performance, failures, and stakeholder effects may be satisfied through those System Classification, System Data Types, and System Certification Records, or the Institutional Certification Record and Governance Disclosure Report, [Risk Disclosure](z_subcore_definitions/transparency_and_audit.md#defo16-risk-disclosure) where systemic risk is in scope, and other lawful **Type O** summaries or substitutes — not by omitting the topics.
+Baseline visibility into purpose, operational status, material risk, performance, failures, and stakeholder effects may be satisfied through those System Classification, System Data Types, and System Certification Records, or the Institutional Certification Record and Governance Disclosure Report, [Risk Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo16-risk-disclosure) where systemic risk is in scope, and other lawful **Type O** summaries or substitutes — not by omitting the topics.
 
-**Certification data (all classes).** Certification data is **Type O** for every system class and every institution class, including Class L and Class P. It is the published content of a [System Certification Record](z_subcore_definitions/system_certification.md#defc-s82-system-certification-record) or an [Institutional Certification Record](z_subcore_definitions/institutional_certification.md#defc-i22-institutional-certification-record):
+**Certification data (all classes).** Certification data is **Type O** for every system class and every institution class, including Class L and Class P. It is the published content of a [System Certification Record](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s82-system-certification-record) or an [Institutional Certification Record](z_subcore_definitions/subcore_03.continuity_institutional_certification.md#defc-i22-institutional-certification-record):
 - scope, assumptions, evidence basis, and uncertainty
 - findings, including the governance, incentive, and contestability facts established under [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline)
 - outcome and status
 - certification conditions and reliance limits
 
-It is published at public-baseline fidelity under the substitute and holding-back rules of [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions). The underlying evidence keeps its original type unless lawfully reclassified, and personal content keeps its **I** handling and internal-state content keeps its **N** handling. Typing certification data as **Type O** does not extend the full [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) to Class L or Class P systems or institutions. That stays Class A/B/C.
+It is published at public-baseline fidelity under the substitute and holding-back rules of [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions). The underlying evidence keeps its original type unless lawfully reclassified, and personal content keeps its **I** handling and internal-state content keeps its **N** handling. Typing certification data as **Type O** does not extend the full [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) to Class L or Class P systems or institutions. That stays Class A/B/C.
 
 **Other examples include:**
 - **Rules and public substitutes:**
@@ -242,11 +242,11 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 
 **Relationship to other types:**
 - **Type G** holds sensitive governance and operational **source** that is audit-accessible but not public by default.
-- **Type E** holds survival- and coordination-critical **content streams** that are accessible by default under Type E duties and are **not** themselves [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- **Type E** holds survival- and coordination-critical **content streams** that are accessible by default under Type E duties and are **not** themselves [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 - **Type O** governs the **publication posture** of Public Oversight Baseline Disclosure artifacts, including substitutes derived from **Type G** or **Type E**.
 - Neither **Type E** nor **Type G** is the public floor; published baseline artifacts drawn from them are **Type O**, while underlying streams may remain under their original type.
 
-**Disclosure posture:** **Baseline public accessibility** under the **open / accessible by default** band ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands)). Deeper structured or qualified audit access to **Type G** (or other non-public source) may run in parallel but must not replace [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) where **Type O** applies.
+**Disclosure posture:** **Baseline public accessibility** under the **open / accessible by default** band ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands)). Deeper structured or qualified audit access to **Type G** (or other non-public source) may run in parallel but must not replace [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) where **Type O** applies.
 
 #### 5.1 Type O Access and Handling Duties
 
@@ -262,18 +262,18 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 - **Related material:**
   - Read with:
     - **Public disclosure and system scope:**
-      - [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
-      - [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter);
-      - [System Boundaries](z_subcore_definitions/systems_institutions_charters.md#defc-s99-system-boundaries);
+      - [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
+      - [System Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter);
+      - [System Boundaries](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s99-system-boundaries);
     - **Certification and records:**
-      - [System Alignment Certification](z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification);
-      - [System Certification Record](z_subcore_definitions/system_certification.md#defc-s82-system-certification-record);
-      - [System Classification Record](z_subcore_definitions/system_certification.md#defc-s83-system-classification-record);
-      - [System Data Types Record](z_subcore_definitions/system_certification.md#defc-s84-system-data-types-record);
+      - [System Alignment Certification](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification);
+      - [System Certification Record](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s82-system-certification-record);
+      - [System Classification Record](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record);
+      - [System Data Types Record](z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-s84-system-data-types-record);
     - **Evaluation and transparency:**
       - [Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) (S8-B §4.4) (*Data Types and Handling Evaluation*);
       - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) (S8-F §3) (*System Certification Record*);
-      - [Transparency](z_subcore_definitions/transparency_and_audit.md#defo17-transparency); **Article XVIII** (*Audit, Transparency, and Independent Verification*).
+      - [Transparency](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency); **Article XVIII** (*Audit, Transparency, and Independent Verification*).
 
 </details>
 
@@ -285,16 +285,16 @@ It is published at public-baseline fidelity under the substitute and holding-bac
 
 **Access.** Systems must:
 - provide **Type O** data in a manner that is **understandable**, **documented**, **attributable**, **versioned** where material changes occur, and **retained** for a duration proportional to system impact and dependency
-- where lawful online publication infrastructure exists to support class-appropriate access, make **Type O** data **freely available online** — without paywalls or insider-only substitutes for [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)
+- where lawful online publication infrastructure exists to support class-appropriate access, make **Type O** data **freely available online** — without paywalls or insider-only substitutes for [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)
 - **limit redaction** so it does **not** prevent meaningful accountability at the Public Oversight Baseline Disclosure level; limited redaction is permitted only where a lawful **Type O** substitute still preserves meaningful accountability, and only where more-restrictive applicable typing requires it under either of:
   - [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification)
   - [Subcore 4-B §4.2 Transparency levels and audit access](subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access) / [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions)
 
 **Handling — prohibited.** Systems managing **Type O** data must **not:**
 - **Access and disclosure:**
-  - withhold **Type O** material behind paywalls, account barriers beyond reasonable identity verification for restricted levels, or insider-only distribution substitutes for [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)
+  - withhold **Type O** material behind paywalls, account barriers beyond reasonable identity verification for restricted levels, or insider-only distribution substitutes for [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)
   - treat **Type O** publication as satisfied by performative summaries while withholding decision-relevant baseline material
-  - treat non-public **Type G** audit access as a substitute for [Public Oversight Baseline Disclosure](z_subcore_definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)
+  - treat non-public **Type G** audit access as a substitute for [Public Oversight Baseline Disclosure](z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)
 - **Opacity and misclassification:**
   - use **complexity, opacity, or format fragmentation** to defeat Public Oversight Baseline Disclosure auditability or contestability
   - label restricted source data **Type O** without lawful substitute, reclassification, or release discipline

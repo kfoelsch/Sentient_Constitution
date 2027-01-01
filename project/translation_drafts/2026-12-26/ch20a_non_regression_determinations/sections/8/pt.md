@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastreio</span></strong></summary>
 
-- A montante: [Estrutura de Autoridade e Hierarquia Interna](definitions/corpus_and_authority.md#owner-non-relocation).
+- A montante: [Estrutura de Autoridade e Hierarquia Interna](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 - Ler com: [Capítulo Um — registro de responsáveis constitucionais](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 </details>
@@ -19,7 +19,7 @@
 
 *Em termos simples: o Capítulo Vinte não classifica infrações, pontua posição ou fixa sanções. A medição numérica pertence à escala unificada do Subnúcleo 10-D §8, e o Capítulo Catorze só acrescenta a designação de conduta anticonstitucional às posições qualificadas 7–9 do Eixo de Violação.*
 
-Sob [Estrutura de Autoridade e Hierarquia Interna](definitions/corpus_and_authority.md#owner-non-relocation), o Capítulo Vinte e este arquivo não devem absorver, reiterar ou realocar obrigações de outra camada constitucional, incluindo:
+Sob [Estrutura de Autoridade e Hierarquia Interna](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation), o Capítulo Vinte e este arquivo não devem absorver, reiterar ou realocar obrigações de outra camada constitucional, incluindo:
 
 - **Classificação e sanções:**
   - **Classificação final de infrações:**
@@ -41,7 +41,7 @@ O desvio entre camadas é **não conforme** nesta seção:
   - prosa de orientação ao leitor elevada a efeito operativo; ou
   - inferência da linguagem de gatilho de revisão.
 
-Adições futuras sobre linguagem de infrações, sanções ou classificação devem apontar explicitamente, sem realocação, para a sede canônica em [Capítulo Um — registro de responsáveis constitucionais](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), lida com [Estrutura de Autoridade e Hierarquia Interna](definitions/corpus_and_authority.md#owner-non-relocation).
+Adições futuras sobre linguagem de infrações, sanções ou classificação devem apontar explicitamente, sem realocação, para a sede canônica em [Capítulo Um — registro de responsáveis constitucionais](core_01.000_constitutional_map.md#6-principles-definitions-and-rights), lida com [Estrutura de Autoridade e Hierarquia Interna](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Orientação ao leitor (não operativa): índice de encaminhamento por camada do Capítulo Vinte</span></strong></summary>

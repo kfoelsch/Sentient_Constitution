@@ -13,12 +13,12 @@
 - 上游：[第6.1节](#61-entitlement-and-eligibility)至[第6.2节](#62-records-gates-and-method-neutrality)的权利、记录及正当性门槛要求。
 - 下游：[第XXX-B条 权利冲突程序与恢复性协调](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment)及[第二章第12.1.5节](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)（2.020第12.1.5节）的权利冲突规范；第四章的质疑和重启途径。
 - 参阅：
-  - [Def.P2 有约束力的利益相关者选择](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice)，包括
-  - [有约束力的利益相关者选择 决定解决要求](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process)、
-  - [利益相关者代表与权重限制（有约束力的利益相关者选择)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice)及
-  - [利益相关者权利冲突记录（有约束力的利益相关者选择)](definitions/collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice)；另参阅
+  - [Def.P2 有约束力的利益相关者选择](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice)，包括
+  - [有约束力的利益相关者选择 决定解决要求](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process)、
+  - [利益相关者代表与权重限制（有约束力的利益相关者选择)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice)及
+  - [利益相关者权利冲突记录（有约束力的利益相关者选择)](definitions/subcore_03.participation_collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice)；另参阅
   - [第四章：基础权利](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）中实质影响权利的流程设计及
-  - [紧急审议前行动（有约束力的集体选择)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice)。
+  - [紧急审议前行动（有约束力的集体选择)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice)。
 </details>
 
 <br>

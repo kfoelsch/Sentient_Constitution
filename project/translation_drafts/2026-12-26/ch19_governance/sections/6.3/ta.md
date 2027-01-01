@@ -13,12 +13,12 @@
 - முன்னோடி: [§6.1](#61-entitlement-and-eligibility)–[§6.2](#62-records-gates-and-method-neutrality) உரிமை, பதிவுகள், சட்டப்பூர்வத்தன்மை அளவுகோல் தேவைகள்.
 - பின்தொடர்வு: குறிப்பிடப்பட்ட [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) மற்றும் [Chapter Two §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) இன் உரிமை முரண்பாட்டு ஒழுங்கு; நான்காம் அத்தியாயத்தில் எதிர்ப்பு மற்றும் மீண்டும் திறக்கும் வழிகள்.
 - உடன் வாசிக்கவும்:
-  - [Def.P2 Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice), இதில் அடங்கும்
-  - [Binding Stakeholder Choice — Decision-Resolution Requirements](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
-  - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice), மற்றும்
-  - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice); மேலும் உடன் வாசிக்கவும்
+  - [Def.P2 Binding Stakeholder Choice](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice), இதில் அடங்கும்
+  - [Binding Stakeholder Choice — Decision-Resolution Requirements](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
+  - [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice), மற்றும்
+  - [Stakeholder Rights-Collision Record (Binding Stakeholder Choice)](definitions/subcore_03.participation_collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice); மேலும் உடன் வாசிக்கவும்
   - [Chapter Four: Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) உரிமைகளைப் பெரிதும் பாதிக்கும் நடைமுறை வடிவமைப்புக்கும்
-  - [Emergency Pre-Deliberation Action (Binding Collective Choice)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
+  - [Emergency Pre-Deliberation Action (Binding Collective Choice)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
 </details>
 
 <br>

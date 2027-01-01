@@ -24,10 +24,10 @@ Le droit de contester dépend du forum qui l’entend. Si les adoptants pouvaien
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les composantes couvertes par ce fichier :
-    - [Participation](definitions/apex_participation_leg.md#participation) : un être sentient dépose sans institution et sait où va chaque contestation ;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : nul n’examine la contestation de sa propre décision ;
-    - [Supervision](definitions/apex_oversight_leg.md#oversight) : la captation et les défaillances procédurales vont à un forum d’intégrité doté d’un recours de secours ;
-    - [Célérité](definitions/apex_timeliness_leg.md#timeliness) : les délais de chaque niveau courent dès réception de chaque contestation ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : un être sentient dépose sans institution et sait où va chaque contestation ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : nul n’examine la contestation de sa propre décision ;
+    - [Supervision](definitions/subcore_03.apex_oversight_leg.md#oversight) : la captation et les défaillances procédurales vont à un forum d’intégrité doté d’un recours de secours ;
+    - [Célérité](definitions/subcore_03.apex_timeliness_leg.md#timeliness) : les délais de chaque niveau courent dès réception de chaque contestation ;
   - [Deux finalités constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux objectifs servis par ce fichier :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : les dossiers de qualité erronés ou mal utilisés peuvent être corrigés ;
     - [Continuité](core_00.000_preamble.md#continuity) : une transition d’adoption reste honnête sans être recommencée ;

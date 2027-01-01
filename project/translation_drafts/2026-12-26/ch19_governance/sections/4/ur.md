@@ -13,8 +13,8 @@
 - ماخذ:
   - [§3](#3-authorization-and-legitimacy-of-governing-authority) اختیار کی بنیادی مفروضہ؛
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) کے تعریفی زاویے
-  - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity)،
-  - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) اور وفاقی سیاق میں متعلقہ مجموعہ وار تعریفیں۔
+  - [Epistemic Integrity](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)،
+  - [Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) اور وفاقی سیاق میں متعلقہ مجموعہ وار تعریفیں۔
 - آگے کا تعلق: جواز کی کفایت [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) سے جڑتی ہے؛ قابل مشاہدہ دیانت جہاں لاگو ہو [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) کے **محور I / II** جائزے میں شامل ہے۔
 - ساتھ پڑھیں: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) تعریفوں کو نتائج تک سراغ لگانا، مشاہدہ پذیری اور اوپر مذکور تصدیق کی شرائط۔
 </details>

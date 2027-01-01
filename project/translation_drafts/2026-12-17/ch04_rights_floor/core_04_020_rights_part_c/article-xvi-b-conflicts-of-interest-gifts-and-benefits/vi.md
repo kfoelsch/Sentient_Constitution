@@ -23,11 +23,11 @@ Xung đột bề ngoài: thành viên hay người xét phải công bố và r�
 
 Lợi ích mua ảnh hưởng: thành viên, người xét, quan chức và nhân viên không nhận quà, tiếp đãi, đi lại, vay phi thương mại hay lợi ích có thể được hiểu hợp lý là nhằm ảnh hưởng.
 
-- Từ bên có vụ đang chờ hay dự kiến, không nhận gì có giá trị trừ đồ giải khát hay tài liệu cung cấp như nhau cho mọi người. [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- Từ bên có vụ đang chờ hay dự kiến, không nhận gì có giá trị trừ đồ giải khát hay tài liệu cung cấp như nhau cho mọi người. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - Từ người khác, tổng giá trị một nguồn trong mười hai tháng không vượt ngưỡng công bố. Trước công bố, mặc định là trung vị lương ngày địa phương.
 - Lợi ích bị cấm phải từ chối, trả lại hay giao công chúng và ghi lại. Mọi lợi ích nhận vượt giá trị danh nghĩa vào sổ quà công khai. [4-F §6](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity)
 
-- Bàn vai trò, việc làm, hợp đồng hay lợi ích tương lai với bên có vụ đang mở là xung đột. Phải công bố và rút lui đến khi vị trí độc lập cho phép. [§](definitions/governance_architecture.md#defa-s46-interested-party)
+- Bàn vai trò, việc làm, hợp đồng hay lợi ích tương lai với bên có vụ đang mở là xung đột. Phải công bố và rút lui đến khi vị trí độc lập cho phép. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)
 - Cơ quan công bố quy tắc sau phục vụ theo lợi ích thực chất. Cấm nhận vai trò hay lợi ích gắn với vụ đã xử lý đến hết thời gian chờ hoặc có chấp thuận độc lập công bố.
 - Mặc định năm năm từ lần tham gia cuối. Có thể dài hơn, ngắn hơn chỉ khi lợi ích thấp và công bố lý do. Rời Vai trò Chính công thì không nhận Vai trò Chính tư có lương hay không tại tổ chức C trở lên trong năm năm từ ngày rời, dù chưa xử lý vụ của nó. Dùng thời gian dài hơn và không rút ngắn thời gian sau. [2 §17.9](core_02.050_governance_incentive_application.md#179-private-primary-roles)
 

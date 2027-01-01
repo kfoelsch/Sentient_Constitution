@@ -26,10 +26,10 @@
   - [Sous-noyau 9-D §4](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes);
   - [Sous-noyau 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening).
 - À lire avec
-  - [Institution](definitions/systems_institutions_charters.md#defc-s95-institution);
-  - [Charte institutionnelle](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
-  - [Charte de système](definitions/systems_institutions_charters.md#defc-s911-system-charter);
-  - [Création d’entreprise](definitions/collective_choice_and_association.md#defp-s22-business-creation).
+  - [Institution](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution);
+  - [Charte institutionnelle](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter);
+  - [Charte de système](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter);
+  - [Création d’entreprise](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation).
 
 </details>
 

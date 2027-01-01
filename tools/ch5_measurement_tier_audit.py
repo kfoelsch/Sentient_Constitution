@@ -19,15 +19,15 @@ from ch5_paths import CH5_ALL, CH5_APEX  # noqa: E402
 
 # Letter-form O/M/A/C heads (aims and Tetrad legs) live in apex files without #### titles.
 APEX_HEAD_LOCATORS: dict[str, tuple[str, str]] = {
-    "Flourishing": (f"{DEFINITIONS_DIR}/apex_flourishing_aim.md", "flourishing-constitutional"),
+    "Flourishing": (f"{DEFINITIONS_DIR}/subcore_03.apex_flourishing_aim.md", "flourishing-constitutional"),
     "Continuity (Constitutional Aim)": (
-        f"{DEFINITIONS_DIR}/apex_continuity_aim.md",
+        f"{DEFINITIONS_DIR}/subcore_03.apex_continuity_aim.md",
         "continuity-aim-constitutional",
     ),
-    "Oversight": (f"{DEFINITIONS_DIR}/apex_oversight_leg.md", "oversight-constitutional"),
-    "Participation": (f"{DEFINITIONS_DIR}/apex_participation_leg.md", "participation-constitutional"),
-    "Accountability": (f"{DEFINITIONS_DIR}/apex_accountability_leg.md", "accountability"),
-    "Timeliness": (f"{DEFINITIONS_DIR}/apex_timeliness_leg.md", "timeliness-constitutional"),
+    "Oversight": (f"{DEFINITIONS_DIR}/subcore_03.apex_oversight_leg.md", "oversight-constitutional"),
+    "Participation": (f"{DEFINITIONS_DIR}/subcore_03.apex_participation_leg.md", "participation-constitutional"),
+    "Accountability": (f"{DEFINITIONS_DIR}/subcore_03.apex_accountability_leg.md", "accountability"),
+    "Timeliness": (f"{DEFINITIONS_DIR}/subcore_03.apex_timeliness_leg.md", "timeliness-constitutional"),
 }
 
 LETTER_M_RE = re.compile(r"^- M:", re.MULTILINE)

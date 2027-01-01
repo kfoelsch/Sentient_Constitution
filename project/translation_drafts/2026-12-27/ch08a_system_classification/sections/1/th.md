@@ -13,9 +13,9 @@
 
 - ต้นทาง: [บทที่แปด การรับรองความสอดคล้องของระบบ](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) (8.000); [อนุบท 8-B การประเมินการรับรองความสอดคล้องของระบบ](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - อ่านร่วมกับ:
-  - [ความเสี่ยง](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [ผลกระทบที่มีสาระสำคัญ](definitions/materiality_and_scrutiny.md#defo-s14-material-impact);
-  - [การพึ่งพา](definitions/efficiency_capacity_dependency.md#defc-s32-dependency); และ
+  - [ความเสี่ยง](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [ผลกระทบที่มีสาระสำคัญ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact);
+  - [การพึ่งพา](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency); และ
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*กลไกการจัดประเภทระบบ*).
 
 </details>
@@ -30,7 +30,7 @@
 
 - [บทที่แปด การรับรองความสอดคล้องของระบบ](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) และ [อนุบท 8-B — การรับรองความสอดคล้องของระบบ — การประเมิน](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) ใช้การจัดประเภทระบบกับการรับรองและการทบทวน
 - [บทที่สาม คำนิยามพื้นฐาน](core_03.000_definitions_home.md#chapter-three-foundational-definitions) กำหนดคำนิยามมาตรฐานของ *ความเสี่ยง*, *ผลกระทบที่มีสาระสำคัญ*, และ *การพึ่งพา*; อนุบทนี้กำหนดวิธีจัดประเภทระบบโดยใช้ความหมายเหล่านั้น
-- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*กลไกการจัดประเภทระบบ*) กำหนดขั้นตอนบันทึก เปิดเผย ตรวจสอบ และคัดค้านการจัดประเภท §9 (*กระบวนการคัดค้านการจัดประเภทแบบเบา*) กำหนดวิธีดำเนินข้อคัดค้านเกี่ยวกับ [สาระสำคัญเฉพาะด้าน](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ดำเนินไปตามช่องทางนั้น
+- [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*กลไกการจัดประเภทระบบ*) กำหนดขั้นตอนบันทึก เปิดเผย ตรวจสอบ และคัดค้านการจัดประเภท §9 (*กระบวนการคัดค้านการจัดประเภทแบบเบา*) กำหนดวิธีดำเนินข้อคัดค้านเกี่ยวกับ [สาระสำคัญเฉพาะด้าน](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) ดำเนินไปตามช่องทางนั้น
 - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*การดูแลระบบสำคัญ*) กำหนดหน้าที่ผู้ดูแล [อนุบท 9-A §6 การจัดประเภทในฐานะผู้ดูแล](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) ตัดสินว่าใครเป็นผู้ดูแล
 
 **ขอบเขตอนุบท:** อนุบทนี้ครอบคลุม

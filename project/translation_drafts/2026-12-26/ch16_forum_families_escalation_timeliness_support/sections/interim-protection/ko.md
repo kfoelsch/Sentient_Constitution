@@ -12,7 +12,7 @@
 
 - 사안에 관할이 있는 어느 계열도 다음에 필요한 임시 구제를 명할 수 있다.
   - 임박한 비가역적 피해를 방지한다.
-  - [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation)에 따라 증거를 보존한다.
+  - [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)에 따라 증거를 보존한다.
   - **생태 회복 역량**을 유지한다.
   - 분류, 인증 또는 기술 검토가 끝날 때까지 중대한 확대를 막는다. 또는
   - **본안** 판단 전까지 **현상 유지**를 한다.

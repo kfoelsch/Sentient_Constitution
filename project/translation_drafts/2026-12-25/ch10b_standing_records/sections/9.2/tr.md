@@ -23,7 +23,7 @@ Bu alt bölüm [Bölüm On altı §3.5 Dürüstlük Forumları](core_15.000_foru
 - Yalnız tamlığı ve sunanın denetçi, denetlenen taraf ya da sonucu tutan forum veya belgelendirici olduğunu kontrol eder.
 - Tamlığı belirten ya da eksikleri listeleyen tarihli makbuz verir.
 - Her resmî kaydı [Alt öz 16-D §3 Erişim Sınıfları](subcore_16.040_forum_record_retention_custody.md#3-access-classes) uyarınca erişim sınıfıyla işaretler ve sicil tutar. Sonuç varsayılan olarak açıktır. Kısıtlama bölüm uyarınca gerekçelendirilir ve sonraki incelemeye yol bırakır.
-- [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) uyarınca olası sınır aşımı, fon veya kaynak saptırma ya da gizleme, açıklanmamış çatışma veya uyumsuz ödül bulgularını yargılamadan **CF-15.415 §4** (*Giriş Triyaj Kuruluşu*) uyarınca triyaja iletir.
+- [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) uyarınca olası sınır aşımı, fon veya kaynak saptırma ya da gizleme, açıklanmamış çatışma veya uyumsuz ödül bulgularını yargılamadan **CF-15.415 §4** (*Giriş Triyaj Kuruluşu*) uyarınca triyaja iletir.
 - Denetlenen tarafın belgelendirme, geçerleme veya yeniden belgelendirmesini yürüten **Dürüstlük** forumlarına sonucu bildirir, böylece Belgelendirme Kaydı atıf yapabilir.
 
 **Yapmadıkları:**
@@ -39,7 +39,7 @@ Bu alt bölüm [Bölüm On altı §3.5 Dürüstlük Forumları](core_15.000_foru
 
 **Güvenceler:**
 - **Makbuz onay değildir:** Kontrol idaridir. Forum buna bağlı değildir.
-- **Rafa kaldırma yok:** Sicil yetkilisi sonucu alımdan yedi gün içinde sicile girer. Tutamaz, geciktiremez veya gizleyemez. Denetçinin erişim reddi ya da engelleme bildirimi [Korunan Bildirim (İhbar)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) sayılır.
+- **Rafa kaldırma yok:** Sicil yetkilisi sonucu alımdan yedi gün içinde sicile girer. Tutamaz, geciktiremez veya gizleyemez. Denetçinin erişim reddi ya da engelleme bildirimi [Korunan Bildirim (İhbar)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) sayılır.
 - **Engel yok:** Gecikme, hata veya ret denetlenen tarafı durdurmaz. Eksik ya da geç denetim kaydedilip düzeltilen kusurdur. Taraf veya denetçi **CF-15.415 §4** (*Giriş Triyaj Kuruluşu*) yoluyla itiraz edebilir.
 - **Yönlendirme yok:** Finansman, ücret veya ayırmayı tercih edilen denetçi ya da foruma itmek için kullanamaz.
 - **Kendi davasına bakmama:** Sonucu alan personel tarafın maliyesi veya kaynakları uyuşmazlığının esas kurulunda oturmaz (**CF-15.425** (*Dürüstlük güvenceleri, ele geçirmeye karşı işlemler ve kendi davasına bakmamaya destek*)).

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
 - Hulu: [Bab Dua Puluh Dua](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) kerangka bab. [Bab Dua Puluh](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) nonregresi (perluasan tidak boleh melanggar Uji Substantif 1).
-- Hilir: [Bab Dua Puluh Satu §10.1 Kesinambungan Supremasi dan Hak Menggugat selama Amendemen](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) kesinambungan selama perubahan. [Susunan Kewenangan dan Hierarki Internal](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*termasuk pemeriksaan konsistensi Bab Dua dan Tiga dalam teks operatif*).
+- Hilir: [Bab Dua Puluh Satu §10.1 Kesinambungan Supremasi dan Hak Menggugat selama Amendemen](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) kesinambungan selama perubahan. [Susunan Kewenangan dan Hierarki Internal](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*termasuk pemeriksaan konsistensi Bab Dua dan Tiga dalam teks operatif*).
 - Baca bersama: [Bab Empat](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) bila penambahan menyangkut hak atau kelas baru.
 </details>
 

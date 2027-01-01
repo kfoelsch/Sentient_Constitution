@@ -16,8 +16,8 @@
 
 - دیباچه:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ستون‌هایی که این فصل دنبال می‌کند:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): دستور فقط هنگامی اجراشده است که عمل یا خودداری لازم واقعاً رخ دهد؛
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): جبران مقرر بدون تأخیر بی‌پایان ارائه می‌شود؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): دستور فقط هنگامی اجراشده است که عمل یا خودداری لازم واقعاً رخ دهد؛
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): جبران مقرر بدون تأخیر بی‌پایان ارائه می‌شود؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این فصل در خدمت آن‌هاست:
     - [Flourishing](core_00.000_preamble.md#flourishing): موجودات دارای احساس جبران شایسته خود را می‌گیرند؛
     - [Continuity](core_00.000_preamble.md#continuity): آسیب دیگر سودی ندارد و سامانه‌های مشترک حفظ می‌شوند؛

@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*Непрерывность: термины плавной деградации и целостности видов отказа*),
       - **CJS-3.130 §21** (*Непрерывность: термины устойчивости к противодействию и злоупотреблениям*).
   - [CS-19.305 §11 Комплексное управление риском (класс A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*существенная достоверность записи классификации*).
-  - [Экзистенциальный риск](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [Каскадный отказ](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 локальное «системное»](#cs-local-systemic-classification-language).
+  - [Экзистенциальный риск](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [Каскадный отказ](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 локальное «системное»](#cs-local-systemic-classification-language).
 
 </details>
 

@@ -8,7 +8,7 @@
 <a id="44-interpretation-rule-under-ambiguity"></a>
 #### 4.4 قاعدة التفسير عند الغموض
 
-حين يحتمل التعريف أكثر من قراءة معقولة، تُستخدم القراءة التي تحفظ معناه الكامل، كما يقتضي [الفصل الثاني §14.3 حل الغموض](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution)، أي القراءة ذات [أكمل أثر وقائي](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect)، ولا تُختار قراءة مبنية على [الصرامة المجردة](definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness). وتحكم هذه القراءة تطبيق التعريف. ويجب أن تبقي التقييم صارمًا ومتطلبات الواقع سليمة.
+حين يحتمل التعريف أكثر من قراءة معقولة، تُستخدم القراءة التي تحفظ معناه الكامل، كما يقتضي [الفصل الثاني §14.3 حل الغموض](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution)، أي القراءة ذات [أكمل أثر وقائي](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect)، ولا تُختار قراءة مبنية على [الصرامة المجردة](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i1-abstract-strictness). وتحكم هذه القراءة تطبيق التعريف. ويجب أن تبقي التقييم صارمًا ومتطلبات الواقع سليمة.
 
 يكون التعريف معيبًا إذا أدى تطبيقه إلى أي مما يلي
 
@@ -18,6 +18,6 @@
 
 التعريف المعيب غير ممتثل لهذه الوحدة الفرعية بذاته. ويظل ذلك صحيحًا حتى لو بدا سلوك النظام سليمًا ولم يحدث أي خطأ بعد.
 
-لا يسند التعريف المعيب أبدًا حكمًا بامتثال النظام، ولا يكون عيب التعريف سببًا لتجنب التقييم أو تأخيره. وحتى إصلاح التعريف في موضعه المرجعي، يُقيّم النظام وفق قراءة التعريف ذات [أكمل أثر وقائي](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) التي يسمح بها لفظه وغرضه، مع كل تعريف آخر ينطبق عليه.
+لا يسند التعريف المعيب أبدًا حكمًا بامتثال النظام، ولا يكون عيب التعريف سببًا لتجنب التقييم أو تأخيره. وحتى إصلاح التعريف في موضعه المرجعي، يُقيّم النظام وفق قراءة التعريف ذات [أكمل أثر وقائي](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i8-fullest-protective-effect) التي يسمح بها لفظه وغرضه، مع كل تعريف آخر ينطبق عليه.
 
 إذا أضعفت قراءة معقولة الضمانات أو ضيقت ما يجب فحصه أو خفضت النتائج الواقعية المطلوبة مقارنة بقراءة أخرى يسمح بها النص والبنية، فلا تُقبل القراءة الأضعف.

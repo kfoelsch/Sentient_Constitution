@@ -53,7 +53,7 @@
       - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)(*정의 제약*);
       - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)(*적시 해결*).
 - **읽기 보조:**
-  - 함께 읽기: [*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation)(S3-J)(*표준 정의 안내*).
+  - 함께 읽기: [*Standing State, Contribution, and Violation*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation)(S3-J)(*표준 정의 안내*).
   - 함께 읽기: [README.md](README.md)(*읽기 순서*), [doc_architecture.md](doc_architecture.md)(*채택 전 비구속 편집 지도*).
   - 적용 예시(규칙 추가 없음): [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes)의 모든 전체 예시는 질문 1에서 시작한다. 예:
     - [CJS-14.105 §1 Child Neglect / Care-Duty Failure (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

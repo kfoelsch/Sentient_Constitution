@@ -26,9 +26,9 @@ A menudo se adoptan políticas sobre la base de predicciones que nadie comprueba
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los componentes que abarca este archivo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): los efectos prometidos se consignan y se comparan con lo ocurrido;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): evalúa una entidad ajena a la que propone y decide;
-    - [Participación](definitions/apex_participation_leg.md#participation): los seres sintientes afectados pueden leer la evaluación antes de la decisión;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): los efectos prometidos se consignan y se comparan con lo ocurrido;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): evalúa una entidad ajena a la que propone y decide;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): los seres sintientes afectados pueden leer la evaluación antes de la decisión;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines:
     - [Florecimiento](core_00.000_preamble.md#flourishing): las políticas se juzgan por sus efectos sobre el bienestar, no por sus afirmaciones;
     - [Continuidad](core_00.000_preamble.md#continuity): se detectan y corrigen las políticas que fallan;

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">출처</span></strong></summary>
 
 - 상위: [제이장 §4.1 위험에 대응하기](core_02.000_values_principles.md#41-engaging-risk)(2.000 §4.1).
-- 함께 읽기: [단방향 통계 규칙](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- 함께 읽기: [단방향 통계 규칙](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

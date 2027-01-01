@@ -18,16 +18,16 @@
     - [Điều VI-C: Không phân biệt đối xử](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - [Điều VII-A: Quyền sở hữu cơ thể mình](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) khi suy luận thân mật liên quan đến toàn vẹn cơ thể
     - [Điều XVIII-A: Khả năng kiểm toán và chứng cứ quan sát được](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) cho các lộ trình chứng cứ và quan sát gắn với xử lý tín hiệu thân mật.
-- Thành phần cụm: [cụm phụ thuộc Không phân biệt đối xử, Đặc điểm được bảo vệ, Phẩm giá, Giới hạn tín hiệu thân mật và Địa vị theo Điều VII-E](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- Thành phần cụm: [cụm phụ thuộc Không phân biệt đối xử, Đặc điểm được bảo vệ, Phẩm giá, Giới hạn tín hiệu thân mật và Địa vị theo Điều VII-E](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - Đọc cùng:
-  - [Đặc điểm được bảo vệ](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-  - [Dùng đặc điểm được bảo vệ làm đại diện và tác động bất bình đẳng](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
-  - [Sự đồng thuận](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent),
-  - [Đồng thuận tình dục](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual),
-  - [Cưỡng ép và thao túng](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-  - [Phẩm giá và vị thế đạo đức bình đẳng](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [Công bằng thực chất](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), và
-  - [Ranh giới trạng thái nội tại được bảo vệ và cấm né tránh loại N](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+  - [Đặc điểm được bảo vệ](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics),
+  - [Dùng đặc điểm được bảo vệ làm đại diện và tác động bất bình đẳng](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
+  - [Sự đồng thuận](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent),
+  - [Đồng thuận tình dục](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s13-consent-sexual),
+  - [Cưỡng ép và thao túng](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+  - [Phẩm giá và vị thế đạo đức bình đẳng](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [Công bằng thực chất](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), và
+  - [Ranh giới trạng thái nội tại được bảo vệ và cấm né tránh loại N](../../../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 </details>
 
 <br>
@@ -60,7 +60,7 @@ Nói đơn giản, phương tiện thân mật, tiền sử tình dục và suy 
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **Cách đo lường và đánh giá**
-  - **Thước đo chính:** [Nhóm đo lường sự tham gia](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Các thực thể có cảm nhận bị ảnh hưởng có thể tham gia công bằng với tiếng nói, tiếp cận, thảo luận trung thực, học hỏi và riêng tư không? Hãy hỏi liệu điều sau có xảy ra khi thiếu biện minh giới hạn hoặc điều kiện cần thiết:
+  - **Thước đo chính:** [Nhóm đo lường sự tham gia](../../../../z_subcore_definitions/subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Các thực thể có cảm nhận bị ảnh hưởng có thể tham gia công bằng với tiếng nói, tiếp cận, thảo luận trung thực, học hỏi và riêng tư không? Hãy hỏi liệu điều sau có xảy ra khi thiếu biện minh giới hạn hoặc điều kiện cần thiết:
     - dùng phương tiện thân mật, tín hiệu tiền sử tình dục, suy luận tương tự hoặc địa vị thực tế hay được nhận định về dịch vụ tình dục thương mại để sàng lọc:
       - việc làm;
       - nhà ở;
@@ -71,13 +71,13 @@ Nói đơn giản, phương tiện thân mật, tiền sử tình dục và suy 
       - tiếp cận tương tự; hoặc
     - quy tắc “trung lập” chủ yếu gây gánh nặng cho hành vi được Điều VII-E bảo vệ.
 
-    **Đánh giá chính:** coi các quy trình thu thập, lập chỉ mục, suy luận hay chấm điểm phương tiện thân mật hoặc tín hiệu tiền sử tình dục, kể cả cho việc làm, địa vị, danh tiếng hay sàng lọc tương tự, là cách sử dụng có nguy cơ cao gây phân biệt và tổn hại do lạm dụng thông tin. Cần biện minh giới hạn theo [Tính cần thiết](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) và [Tính tương xứng](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality). Các quy trình phải phù hợp với:
+    **Đánh giá chính:** coi các quy trình thu thập, lập chỉ mục, suy luận hay chấm điểm phương tiện thân mật hoặc tín hiệu tiền sử tình dục, kể cả cho việc làm, địa vị, danh tiếng hay sàng lọc tương tự, là cách sử dụng có nguy cơ cao gây phân biệt và tổn hại do lạm dụng thông tin. Cần biện minh giới hạn theo [Tính cần thiết](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) và [Tính tương xứng](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality). Các quy trình phải phù hợp với:
     - Điều VII-A (Quyền sở hữu cơ thể mình);
     - Điều XVIII-A (Khả năng kiểm toán và chứng cứ quan sát được);
     - [Phân phần 4-A — Loại dữ liệu](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) và [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (loại thông tin và xử lý);
-    - [Phẩm giá và vị thế đạo đức bình đẳng](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
-    - [Khả năng phản biện](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability);
-    - [Tính minh bạch](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency); và
+    - [Phẩm giá và vị thế đạo đức bình đẳng](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
+    - [Khả năng phản biện](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
+    - [Tính minh bạch](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency); và
     - Điều VI-C (Không phân biệt đối xử).
 
     Đặc biệt thận trọng khi địa vị thực tế hoặc được nhận định của công việc dịch vụ tình dục thương mại thuộc Điều VII-E định hình việc tiếp cận:

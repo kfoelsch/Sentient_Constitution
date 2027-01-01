@@ -32,4 +32,4 @@
 
 <br>
 
-**A autoridade de governo** é o poder de tomar ou fazer cumprir decisões que afetam materialmente os sencientes sob esta Constituição. Deve repousar em um [**mecanismo de legitimidade documentado**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) escolhido e publicado pela entidade adotante.
+**A autoridade de governo** é o poder de tomar ou fazer cumprir decisões que afetam materialmente os sencientes sob esta Constituição. Deve repousar em um [**mecanismo de legitimidade documentado**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) escolhido e publicado pela entidade adotante.

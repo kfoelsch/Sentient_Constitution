@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">مجموعے میں مقام (غیر عملی): فائل کی ساخت اور پڑھنے کے اصول</span></strong></summary>
 
-> یہ فائل **صاحب شعور ہستیوں کے آئین کا حصہ** ہے۔ یہ [ذیلی متن](definitions/corpus_and_authority.md#subcore) فائل [باب شانزدہم فورم خاندان، اعلیٰ سطح کو بھیجنا، بروقت تصفیہ اور معاونت](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) سے منسلک ہے، اس باب کے برابر قوت رکھتی ہے اور اصل متن اور باقی ذیلی متن کے ساتھ ایک متن کے طور پر پڑھنے پر ہی پابند ہے۔ یہ **ذیلی متن 16-A** ہے۔ اسے 2026-12-15 کو شامل کیا گیا۔ تب تک اس کی §3 تا §6 بالترتیب **CF-15.440** کی §8، §11، §12 اور §15 تھیں (*فنی ماہر فورم اور ماہر شعبے*)۔
+> یہ فائل **صاحب شعور ہستیوں کے آئین کا حصہ** ہے۔ یہ [ذیلی متن](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) فائل [باب شانزدہم فورم خاندان، اعلیٰ سطح کو بھیجنا، بروقت تصفیہ اور معاونت](core_15.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support) سے منسلک ہے، اس باب کے برابر قوت رکھتی ہے اور اصل متن اور باقی ذیلی متن کے ساتھ ایک متن کے طور پر پڑھنے پر ہی پابند ہے۔ یہ **ذیلی متن 16-A** ہے۔ اسے 2026-12-15 کو شامل کیا گیا۔ تب تک اس کی §3 تا §6 بالترتیب **CF-15.440** کی §8، §11، §12 اور §15 تھیں (*فنی ماہر فورم اور ماہر شعبے*)۔
 >
 > **پچھلا ماخذ:** [باب شانزدہم §3.2 فنی فورم کے دائرے](core_15.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains)۔
 > **ساتھ پڑھیں:** [باب پانزدہم §4 طے شدہ مقام اور بنیادی داؤ](core_15.000_forum.md#4-default-venue-and-primary-stakes)۔

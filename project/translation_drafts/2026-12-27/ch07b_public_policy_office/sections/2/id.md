@@ -26,9 +26,9 @@ Kebijakan sering disahkan berdasarkan prediksi yang tidak diperiksa siapa pun: s
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): dampak yang dijanjikan kebijakan dicatat dan diperiksa terhadap kejadian nyata;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): evaluasi dilakukan di luar badan yang mengusulkan dan memutuskan;
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): makhluk berkesadaran terdampak dapat membaca evaluasi sebelum keputusan;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): dampak yang dijanjikan kebijakan dicatat dan diperiksa terhadap kejadian nyata;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): evaluasi dilakukan di luar badan yang mengusulkan dan memutuskan;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): makhluk berkesadaran terdampak dapat membaca evaluasi sebelum keputusan;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan:
     - [Kemakmuran](core_00.000_preamble.md#flourishing): kebijakan dinilai dari dampaknya pada kesejahteraan, bukan klaimnya;
     - [Kesinambungan](core_00.000_preamble.md#continuity): kebijakan yang gagal ditemukan dan diperbaiki;

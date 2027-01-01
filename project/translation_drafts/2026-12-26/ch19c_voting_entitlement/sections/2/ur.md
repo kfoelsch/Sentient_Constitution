@@ -27,9 +27,9 @@
 
 - دیباچہ:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): اس فائل میں شامل پہلو:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): سنگین بدعملی تلافی ہونے تک بنیادی آواز روک سکتی ہے؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): آواز کی ہر پابندی انفرادی اور قابل جائزہ ہے؛
-    - [Participation](definitions/apex_participation_leg.md#participation): ہر رہائشی باشعور فرد بنیادی سوالوں پر برابر وزن سے ووٹ دیتا ہے؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): سنگین بدعملی تلافی ہونے تک بنیادی آواز روک سکتی ہے؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): آواز کی ہر پابندی انفرادی اور قابل جائزہ ہے؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): ہر رہائشی باشعور فرد بنیادی سوالوں پر برابر وزن سے ووٹ دیتا ہے؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [Flourishing](core_00.000_preamble.md#flourishing): باشعور افراد کو ان قواعد میں حقیقی رائے حاصل ہے جن کے تحت وہ رہتے ہیں؛
     - [Continuity](core_00.000_preamble.md#continuity): اقتدار والوں کو جمانے کے لیے ووٹر گروہ کی تشکیل نہیں بدلی جا سکتی؛

@@ -25,9 +25,9 @@
 
 - முன்னுரை:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): இக்கோப்பு உள்ளடக்கும் கூறுகள்:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ஒவ்வொரு கொடையின் உண்மை மூலத்தையும் தடமறியலாம்;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): சுயாதீன இடம் பாதுகாக்கப்பட்ட அடையாளக் கோரிக்கைகளை முடிவுசெய்து ஒவ்வோர் உயர்ந்த வரம்பையும் ஆய்வுசெய்கிறது;
-    - [Participation](definitions/apex_participation_leg.md#participation): யார் ஆள்வது என்பதை அதிகாரமளிக்கும் சமூகமே முடிவுசெய்கிறது, வெளிப்பணமல்ல;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ஒவ்வொரு கொடையின் உண்மை மூலத்தையும் தடமறியலாம்;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): சுயாதீன இடம் பாதுகாக்கப்பட்ட அடையாளக் கோரிக்கைகளை முடிவுசெய்து ஒவ்வோர் உயர்ந்த வரம்பையும் ஆய்வுசெய்கிறது;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): யார் ஆள்வது என்பதை அதிகாரமளிக்கும் சமூகமே முடிவுசெய்கிறது, வெளிப்பணமல்ல;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): இக்கோப்பு சேவைசெய்யும் இரு நோக்கங்கள்:
     - [Flourishing](core_00.000_preamble.md#flourishing): ஆளுவோர் தாம் சேவைசெய்யும் உணர்வுடையோருக்குப் பதில் கூறுவர், நிதியளிப்போருக்கு அன்று;
     - [Continuity](core_00.000_preamble.md#continuity): முடிவு ஆய்வு புதிய செல்வாக்கு வழிகள் வேரூன்றுமுன் கண்டறிகிறது;

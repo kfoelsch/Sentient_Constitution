@@ -15,9 +15,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞাসমূহ (O · M · A · C)</span></strong></summary>
 
-- [স্বচ্ছতা](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [নিরীক্ষাযোগ্যতা](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [আপত্তিযোগ্যতা](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [স্বচ্ছতা](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [নিরীক্ষাযোগ্যতা](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [আপত্তিযোগ্যতা](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -27,7 +27,7 @@
 
 সব সংবেদনশীল সত্তার যৌথ তথ্যের বিকল্প ব্যাখ্যা তুলনা করার অধিকার আছে। গুরুত্বপূর্ণ জ্ঞান-অবকাঠামোকে ব্যাখ্যার বৈচিত্র্য সংরক্ষণ করতে হবে, যাতে একাধিক মডেল, কাঠামো ও বিশ্লেষণ-পদ্ধতি অর্থবহভাবে ব্যবহারযোগ্য থাকে।
 
-- **স্বচ্ছতা ও উৎস-পরিচয়:** [বস্তুগত প্রভাব](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) থাকা কোনো তথ্য বিতরণ বা কোনো প্রতিষ্ঠান তার ওপর নির্ভর করার আগে নিচের বিষয়গুলো নথিভুক্ত করতে হবে:
+- **স্বচ্ছতা ও উৎস-পরিচয়:** [বস্তুগত প্রভাব](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) থাকা কোনো তথ্য বিতরণ বা কোনো প্রতিষ্ঠান তার ওপর নির্ভর করার আগে নিচের বিষয়গুলো নথিভুক্ত করতে হবে:
   - গুরুত্বপূর্ণ উৎস;
   - পদ্ধতি;
   - পরিধি;

@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
 
-- [Ekolojik Ayak İzi](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/ecology_and_sustainability.md#ecological-footprint-c)
-- [Şeffaflık](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [Hakikat (Anayasal Kısıt)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
+- [Ekolojik Ayak İzi](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [O](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) · [M](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [A](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-a) · [C](definitions/subcore_03.continuity_ecology_and_sustainability.md#ecological-footprint-c)
+- [Şeffaflık](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [Hakikat (Anayasal Kısıt)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
 
 </details>
 
@@ -37,7 +37,7 @@
 
 Açıklama **İkinci Bölüm §19** (*Teşvik Uyumu ve Sistem Ele Geçirme*) kapsamında kısıtlandığında, sınırlar dar kapsamlı, süreli ve gözden geçirilebilir kalmalıdır.
 
-- **Ayak izi verileri:** Bu alt bölüm kapsamındaki raporlama, **Üçüncü Bölüm**'de tanımlandığı üzere [Ekolojik Ayak İzi](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) için şeffaflığı uygular.
+- **Ayak izi verileri:** Bu alt bölüm kapsamındaki raporlama, **Üçüncü Bölüm**'de tanımlandığı üzere [Ekolojik Ayak İzi](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s41-ecological-footprint) için şeffaflığı uygular.
   - Tüm sentient varlıklar şeffaf ve karar vermede kullanılabilir raporlara erişebilmelidir.
   - [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*Sistem sınıflandırma mekanizması*) ve [Alt Çekirdek 8-A — Sistem Sınıflandırması](subcore_08.010_system_classification.md#subcore-8-a-system-classification) içinde tanımlanan **Sınıf A**, **Sınıf B** ve **Sınıf C** sistemler aynı erişimi sağlamalıdır.
   - Raporlama; enerji ve kaynak tüketimini ve doğal dünya üzerindeki tahmini etkileri karşılaştırma, denetim ve ayak izini azaltma çalışmalarına yetecek biçimde kapsamalıdır.

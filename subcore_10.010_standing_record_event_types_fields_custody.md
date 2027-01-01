@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). It has the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-A**. Until 2026-11-21 its text was in the former Chapter Fourteen (*Anti-Constitutional Misconduct Designation*), now Subcore 10-B. That text comprises the event-type tables of §§5.1–5.2 and the field lists of §§6.1.1, 6.1.4, and 6.1.5. It also comprises the Standing Record rules of §7.7 (*When a System Charter or Institutional Charter Leaves a Seat Unnamed*) and the rules and examples of §7.9 (*Informal and Small-Scope Records*); here they are §§3–6. Subcore 10-B keeps every heading and anchor, the two qualification rules, the custody chart, and one line for each guarantee.
+> This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). It has the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-A**. Until 2026-11-21 its text was in the former Chapter Fourteen (*Anti-Constitutional Misconduct Designation*), now Subcore 10-B. That text comprises the event-type tables of §§5.1–5.2 and the field lists of §§6.1.1, 6.1.4, and 6.1.5. It also comprises the Standing Record rules of §7.7 (*When a System Charter or Institutional Charter Leaves a Seat Unnamed*) and the rules and examples of §7.9 (*Informal and Small-Scope Records*); here they are §§3–6. Subcore 10-B keeps every heading and anchor, the two qualification rules, the custody chart, and one line for each guarantee.
 >
 > **Upstream:** [Subcore 10-B §4 Question 1 — What Happened?](subcore_10.020_standing_assessment.md#4-question-1--what-happened) and [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority); [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records).
 > **Downstream:** [Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it), which measures what these Standing Records hold; [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), which draws effects on standing from them.
@@ -58,9 +58,9 @@ One set of fields, one guide to event types, and one route for gaps and informal
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): every Standing Record names who verified it and who holds it, and no one holds their own;
-    - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): every Standing Record lists the materials that make it reviewable and how to challenge it;
-    - [Participation](z_subcore_definitions/apex_participation_leg.md#participation): unpaid and informal work can be recognized without a group, a System Charter or Institutional Charter, or a formal institution;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): every Standing Record names who verified it and who holds it, and no one holds their own;
+    - [Oversight](z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight): every Standing Record lists the materials that make it reviewable and how to challenge it;
+    - [Participation](z_subcore_definitions/subcore_03.apex_participation_leg.md#participation): unpaid and informal work can be recognized without a group, a System Charter or Institutional Charter, or a formal institution;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): care, teaching, repair, and mutual aid are recognized on equal standards;
     - [Continuity](core_00.000_preamble.md#continuity): ecological and infrastructure help and harm are named among the event types;
@@ -345,7 +345,7 @@ Separation of duties scales with material stake, not with formality, as [Subcore
 
 An individual sentient or a collective participant may initiate a Standing Record of informal contribution:
 
-- a sentient acting alone needs no group, institution, [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter), or [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter) to seek a Standing Record of their own contribution. In that case:
+- a sentient acting alone needs no group, institution, [System Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter), or [Institutional Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) to seek a Standing Record of their own contribution. In that case:
   - **Seats:**
     - **Who asks:** They hold the initiating seat on their own request, as subject and claimant.
     - **Their own materials:** Their own account, logs, and photos are inputs and never verification.
@@ -374,7 +374,7 @@ Verification materials and seat separation apply on the same independent terms a
   - **Non-participants:** Beneficiaries, neighbors, and other non-participants supply attestations as verification materials under [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents).
   - **The group's own log:** The sentient who kept it is the recorder and a witness under [Subcore 10-B §8.1 Recorder Statements Are Inputs](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs).
 - the relying body's record custodian enters and holds what a separate verifying authority has verified:
-  - **Who may not hold either seat:** Neither the record custodian nor the verifying authority may be a claimant or in a claimant's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line).
+  - **Who may not hold either seat:** Neither the record custodian nor the verifying authority may be a claimant or in a claimant's [Material Control Line](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
   - **One relying body, two seats:** The same relying body may host both seats under a published Charter Role Map with auditable, contestable independence safeguards.
   - **Never the same one:** No authority, custodian, or sentient may perform both duties on the same Standing Record.
 
@@ -385,7 +385,7 @@ Verification materials and seat separation apply on the same independent terms a
 Informal group status never blocks an individual claim, and violation Standing Records in informal settings keep the same seat separation:
 
 - a group's own status does not condition a member's claim:
-  - **Informal groups:** A group with no [System Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](z_subcore_definitions/systems_institutions_charters.md#defc-s96-institutional-charter), or one that is not an Institution at all, does not block its members.
+  - **Informal groups:** A group with no [System Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), or one that is not an Institution at all, does not block its members.
   - **Each participant:** May seek recognition as an individual claimant for work done in the group or outside it.
   - **What the Standing Record covers:** It concerns the participant's contribution and not the group's standing.
   - **Example, a quilting circle:** A quilting circle that gives quilts to newly arrived refugees illustrates the pattern. Each quilter may seek a Standing Record, verified by an independent relying body such as the agency that receives the quilts, and the circle needs no System Charter or Institutional Charter for that.
@@ -396,7 +396,7 @@ Informal group status never blocks an individual claim, and violation Standing R
       - **The video is an input:** The sentient who filmed is a witness. The footage is an input and never verification by itself, and its existence opens nothing on its own ([Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
       - **The sentient on the video:** They are the subject. They are told when a Standing Record opens, and they may not fill any seat ([Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody)).
     - **The seats:**
-      - **Verify seat:** An independent institution with published authority to rely on the Standing Record, such as a local licensing or safety body, or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary). The sentient who filmed and the bar's owner are excluded from it if either is a claimant or in a claimant's [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line).
+      - **Verify seat:** An independent institution with published authority to rely on the Standing Record, such as a local licensing or safety body, or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary). The sentient who filmed and the bar's owner are excluded from it if either is a claimant or in a claimant's [Material Control Line](z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
       - **Entry, custody, and contest:** A separate record custodian enters and holds the Standing Record, and a contest goes to the Contest Seat or a forum under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary), not back to the verifying body.
 
 <a id="64-gatekeeping"></a>

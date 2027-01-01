@@ -16,10 +16,10 @@
 
 - دیباچه:
   - [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این فصل حمل می‌کند:
-    - [مشارکت](definitions/apex_participation_leg.md#participation): حس‌مند می‌تواند به مجمع دارای تخصص مناسب دست یابد؛
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): پرسش‌های دشوار به مجمعی سپرده می‌شوند که باید پاسخ دهد؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): پشتیبانی و ارجاع، مجمع‌ها را درستکار و توانا نگه می‌دارد؛
-    - [به‌هنگامی](definitions/apex_timeliness_leg.md#timeliness): ساعت‌ها رسیدن به‌موقع تصمیم‌ها را تضمین می‌کنند؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): حس‌مند می‌تواند به مجمع دارای تخصص مناسب دست یابد؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): پرسش‌های دشوار به مجمعی سپرده می‌شوند که باید پاسخ دهد؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): پشتیبانی و ارجاع، مجمع‌ها را درستکار و توانا نگه می‌دارد؛
+    - [به‌هنگامی](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ساعت‌ها رسیدن به‌موقع تصمیم‌ها را تضمین می‌کنند؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این فصل در خدمت آن‌هاست:
     - [شکوفایی](core_00.000_preamble.md#flourishing): حس‌مندان تصمیم‌های قابل اتکا می‌گیرند؛
     - [پیوستگی](core_00.000_preamble.md#continuity): مجمع‌ها با تغییر شمار پرونده‌ها و پرسش‌ها توانا می‌مانند؛

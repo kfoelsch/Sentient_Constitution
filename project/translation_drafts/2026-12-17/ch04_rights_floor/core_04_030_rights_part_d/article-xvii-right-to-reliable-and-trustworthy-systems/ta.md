@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">உடன் படிக்கவும்</span></strong></summary>
 
-- [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
+- [System Alignment Certification](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 
 </details>
 
@@ -28,10 +28,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [Trustworthiness](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [Trust](definitions/stewardship_and_trust.md#defc41-trust) · [O](definitions/stewardship_and_trust.md#defc41-trust) · [M](definitions/stewardship_and_trust.md#trust-a) · [A](definitions/stewardship_and_trust.md#trust-a) · [C](definitions/stewardship_and_trust.md#trust-c)
-- [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) · [O](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) · [M](definitions/safety_resilience_emergency.md#wellbeing-a) · [A](definitions/safety_resilience_emergency.md#wellbeing-a) · [C](definitions/safety_resilience_emergency.md#wellbeing-c)
-- [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/efficiency_capacity_dependency.md#dependency-a) · [A](definitions/efficiency_capacity_dependency.md#dependency-a) · [C](definitions/efficiency_capacity_dependency.md#dependency-c)
+- [Trustworthiness](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [Trust](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [O](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trust-c)
+- [Wellbeing](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s69-wellbeing) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#wellbeing-c)
+- [Dependency](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#dependency-c)
 
 </details>
 
@@ -55,7 +55,7 @@
 
 இந்த உரிமையைப் பாதுகாக்க இரண்டு பாதுகாப்புகள் ஒன்றாகச் செயல்படுகின்றன: சான்றளிப்பு ஒரு அமைப்பை நம்பிக்கைக்குத் தகுதியானதாக்குகிறது; sentients-இன் உரிமைகள் அதை நேர்மையாக வைத்திருக்கின்றன.
 
-**அமைப்பின் தரப்பிலிருந்து சான்றளிப்பு நம்பிக்கையை உருவாக்குகிறது:** sentients ஒரு முக்கிய அமைப்பைச் சார்ந்திருக்கும் விதத்தில் அது உண்மையான தாக்கம் ஏற்படுத்தினால், [அமைப்பு சீரமைப்பு சான்றளிப்பு](definitions/system_certification.md#defc-s81-system-alignment-certification), [அத்தியாயம் ஒன்பது](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)-இன் கீழ் பொருந்தும். sentients பின்வருவனவற்றைச் சார்ந்திருக்க முடியுமா என்பதை இது சரிபார்க்கிறது:
+**அமைப்பின் தரப்பிலிருந்து சான்றளிப்பு நம்பிக்கையை உருவாக்குகிறது:** sentients ஒரு முக்கிய அமைப்பைச் சார்ந்திருக்கும் விதத்தில் அது உண்மையான தாக்கம் ஏற்படுத்தினால், [அமைப்பு சீரமைப்பு சான்றளிப்பு](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification), [அத்தியாயம் ஒன்பது](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)-இன் கீழ் பொருந்தும். sentients பின்வருவனவற்றைச் சார்ந்திருக்க முடியுமா என்பதை இது சரிபார்க்கிறது:
 
 - அமைப்பு செய்வதாகக் கூறுவது;
 - அதன் வரம்புகளும் இடர்களும்;

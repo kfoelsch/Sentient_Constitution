@@ -10,7 +10,7 @@
 
 *En termes simples, chaque adoptant publie qui entend chaque appel. Les questions constitutionnelles vont aux forums constitutionnels, et l’erreur constitutionnelle manifeste d’une décision de forum constitutionnel va à un collège distinct qui ne corrige que cette erreur.*
 
-Cette section détermine qui réexamine une décision de forum. Les [ordonnances contraignantes](definitions/accountability_and_redress.md#defa-s14-binding-order) qu’un organe peut émettre et les registres d’appel et de réexamen secondaire figurent dans **CF-15.420 §4.5** (*Résultats d’appel, réparations et registres d’affaires de forum révisables*).
+Cette section détermine qui réexamine une décision de forum. Les [ordonnances contraignantes](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) qu’un organe peut émettre et les registres d’appel et de réexamen secondaire figurent dans **CF-15.420 §4.5** (*Résultats d’appel, réparations et registres d’affaires de forum révisables*).
 
 **Attribution de l’organe de réexamen.** Les documents d’adoption doivent publier quel organe entend chaque appel, réexamen secondaire, réexamen d’urgence et réexamen pour erreur constitutionnelle manifeste. L’attribution identifie le réviseur par famille de forums, type de collège, mode de nomination ou de sélection et garanties d’indépendance. Sauf règle constitutionnelle plus précise :
 

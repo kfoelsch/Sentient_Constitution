@@ -20,7 +20,7 @@ Dans les deux configurations, la société se remet d’une défaillance sans pe
 **Classe C — seuil** (au moins Classe C par une seule voie)
 - **Voies du risque** (une seule suffit) :
   - **Risque annuel :** le LEQU annuel à risque atteint la bande de Classe C de [§4.1 Ligne de risque](#41-risk-line)
-  - **Risque systémique :** son usage distribué ou coordonné produit un [Risque](definitions/safety_resilience_emergency.md#defc-s65-risk) systémique selon la posture de [§4 « systémique » local](#cs-local-systemic-classification-language)
+  - **Risque systémique :** son usage distribué ou coordonné produit un [Risque](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) systémique selon la posture de [§4 « systémique » local](#cs-local-systemic-classification-language)
 - **Voie de coordination :** il **façonne substantiellement les résultats de coordination** entre populations ou institutions (toute géographie)
 - **Voie de dépendance :** de grandes populations, organisations ou systèmes en dépendent de façon **étendue, durable et difficile à remplacer**
 - **Voie des effets étendus** (les deux conditions sont requises) :
@@ -31,7 +31,7 @@ Comment appliquer chaque voie :
 
 - **Voies du risque :**
   - **Risque annuel :** le chiffre décide à lui seul, quel que soit ce que le système produit ou fait
-  - **Risque systémique :** un système dont l’usage distribué ou coordonné lui donne la capacité de [Défaillance en cascade](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure) entre domaines relève **au moins de la Classe C**, même si ses défaillances ne restaient pas contenues. Appliquez le test de [§5.2 Classe B](#52-class-b-critical-high-dependency-systemically-significant-systems) avant de retenir la Classe C
+  - **Risque systémique :** un système dont l’usage distribué ou coordonné lui donne la capacité de [Défaillance en cascade](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure) entre domaines relève **au moins de la Classe C**, même si ses défaillances ne restaient pas contenues. Appliquez le test de [§5.2 Classe B](#52-class-b-critical-high-dependency-systemically-significant-systems) avant de retenir la Classe C
 - **Voie de coordination :** le système organise, facilite ou façonne la manière dont les autres se coordonnent, échangent ou voient l’information, au-delà d’un contexte **délimité et remplaçable**. Chacun de ces cas compte :
   - affecter la prise de décision, la visibilité ou les modes d’interaction **à grande échelle**
   - créer des normes, attentes ou dépendances communes de coordination **au-delà** d’un contexte local délimité

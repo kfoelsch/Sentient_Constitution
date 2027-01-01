@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*تشکیل مجمع، ترسیم ساختار مجمع و ساختار شعبه‌ها*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*تدابیر یکپارچگی، عملیات منع تسخیر و پشتیبانی منع داوری دربارهٔ کار خود*) احکام هم‌راستایی;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*طراحی نهادی، تفکیک قوا و امانت‌داری اختیار*) برای وظایف نهادی و زبان دامنهٔ نظارت که در خانوادهٔ نهادی بازتاب یافته;
-  - [فصل سوم — پیکره](definitions/corpus_and_authority.md#defi13-corpus) (*نام‌گذاری پروندهٔ اجرایی و شرایط امانت‌داری برای قواعد نهادی درج‌شده*).
+  - [فصل سوم — پیکره](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*نام‌گذاری پروندهٔ اجرایی و شرایط امانت‌داری برای قواعد نهادی درج‌شده*).
 - در §3:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

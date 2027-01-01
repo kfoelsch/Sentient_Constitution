@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 Ke Mana Gugatan Diajukan
 
-Temuan klasifikasi yang didasarkan pada [Materialitas Spesifik Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) digugat melalui jalur yang sudah ada untuknya, tanpa menambah kantor, forum, atau biaya:
+Temuan klasifikasi yang didasarkan pada [Materialitas Spesifik Ranah](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) digugat melalui jalur yang sudah ada untuknya, tanpa menambah kantor, forum, atau biaya:
 
 - **Untuk Sistem:** [CS-8.305 §7.4 Gugat Catatan Klasifikasi Sistem](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
 - **Untuk Institusi:**

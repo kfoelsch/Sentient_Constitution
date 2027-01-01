@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">अध्याय तेरा §5.4</span></strong></summary>
 
 - स्रोत: [अनुच्छेद XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*संयम कर्तव्ये, वितरण कर्तव्ये आणि अंमलबजावणीची तयारी*).
-- मूळ स्रोत: [कार्यारंभ](definitions/system_certification.md#defc-i18-go-live).
+- मूळ स्रोत: [कार्यारंभ](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
 
 </details>
 

@@ -17,12 +17,12 @@
 
 *系统消息必须说明来源及代表谁。不得伪造支持者或声音。一条消息的一千份副本算一次行动。机构用系统分类或总结输入时，提交内容须面向决策者，不得欺骗工具。隐藏指令、植入数据和操弄排名的文字属于影响接触。所有输入均为证据，不是给工具的指令。*
 
-本款适用于XVI-A规定的由系统、通过系统或以系统规模进行的影响接触，以及XV所列机构。 [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+本款适用于XVI-A规定的由系统、通过系统或以系统规模进行的影响接触，以及XV所列机构。 [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 
 **真实声音与系统中介影响**
 
 - 归属：系统生成或发送的接触须说明这一点，并列明利益相关方和授权的有感知存在。为自身发声的合成感知者与其他存在一样。若为运营者或其他委托人行动，由委托人负责。
-- 仅真实声音：不得以虚假身份、虚构支持者、冒名或合成证词、虚构草根团体接触机构，无论单独或联合行动。 [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+- 仅真实声音：不得以虚假身份、虚构支持者、冒名或合成证词、虚构草根团体接触机构，无论单独或联合行动。 [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 - 辅助使用：用系统起草、翻译或发送自己的消息并予以批准的存在，是自行接触。
 
 - 批量接触：相同或实质相似的接触只作为一次行动记录。记录赞助者、资金、方法、数量及核实的独立存在数量，提交公共披露办公室。数量不证明支持，只能依据核实的独立存在。

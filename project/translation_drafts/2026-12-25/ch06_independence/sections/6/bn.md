@@ -20,9 +20,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">অনুসরণ</span></strong></summary>
 
-- আগের: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [স্বচ্ছতা](definitions/transparency_and_audit.md#defo17-transparency); [নিরীক্ষাযোগ্যতা](definitions/transparency_and_audit.md#defo11-auditability).
+- আগের: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [স্বচ্ছতা](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency); [নিরীক্ষাযোগ্যতা](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability).
 - পরের: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*কার্যগত পৃথকীকরণ ও আসন স্থানায়ন*); [CI-19.205 §5](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-5-authorized-roles-and-accountability-chains) (*অনুমোদিত ভূমিকা ও জবাবদিহির শৃঙ্খল*); অষ্টম ও চতুর্দশ অধ্যায়ের নথি.
-- সঙ্গে পড়ুন: [সিস্টেম চার্টার](definitions/systems_institutions_charters.md#defc-s911-system-charter); [প্রতিষ্ঠানিক চার্টার](definitions/systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 চার্টার ভূমিকা-মানচিত্র ও প্রস্থিতি-নথির হেফাজত](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
+- সঙ্গে পড়ুন: [সিস্টেম চার্টার](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter); [প্রতিষ্ঠানিক চার্টার](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 চার্টার ভূমিকা-মানচিত্র ও প্রস্থিতি-নথির হেফাজত](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
 
 </details>
 

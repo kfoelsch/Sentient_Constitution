@@ -16,9 +16,9 @@
 <details>
 <summary><strong>پیوندها</strong></summary>
 
-- [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/governance_architecture.md#materially-binding-act-record-a) · [A](definitions/governance_architecture.md#materially-binding-act-record-a) · [C](definitions/governance_architecture.md#materially-binding-act-record-c)
-- [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) · [O](definitions/forums_and_routing.md#defa24-essential-record) · [M](definitions/forums_and_routing.md#essential-record-a) · [A](definitions/forums_and_routing.md#essential-record-a) · [C](definitions/forums_and_routing.md#essential-record-c)
-- [ممیزی‌پذیری](definitions/transparency_and_audit.md#defo11-auditability) · [ممیزی‌پذیری](definitions/transparency_and_audit.md#defo11-auditability) · [م](definitions/transparency_and_audit.md#auditability-a) · [م](definitions/transparency_and_audit.md#auditability-a) · [سی](definitions/transparency_and_audit.md#auditability-c)
+- [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-c)
+- [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [M](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-c)
+- [ممیزی‌پذیری](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [ممیزی‌پذیری](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [م](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [م](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [سی](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *هر استفاده از امنیت، اطلاعات، ضدجاسوسی، زور یا قدرت قهری خودمختار سابقه رسمی عمل دارد که کار، تأییدکننده، راه اعتراض و زمان انقضا را نشان می‌دهد. هر سابقه ضروری و در چند منطقه پشتیبان‌گیری می‌شود تا فاجعه، توقیف یا تسخیر آن را پاک نکند. اضطرار ترتیب را عوض می‌کند، محرمانگی دسترسی را محدود می‌کند و گزارش عامل جایگزین سابقه نیست.*
 
-هر تصمیم برای تأیید، اجرا، تمدید یا پایان استفاده از قدرت‌های استثنایی در اصول XXVI و XXVII عمل الزام‌آور مادی است. دستور نظارت یا جمع‌آوری پنهانی، گشودن یا تمدید تحقیق ضدجاسوسی، استقرار یا کاربرد زور و به‌کارگیری سامانه کشنده خودمختار یا ابزار اجبار را شامل می‌شود. هر یک سابقه عملی مطابق حداقل فصل ششم §9 می‌خواهد که نشان دهد: [سابقه عمل](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
+هر تصمیم برای تأیید، اجرا، تمدید یا پایان استفاده از قدرت‌های استثنایی در اصول XXVI و XXVII عمل الزام‌آور مادی است. دستور نظارت یا جمع‌آوری پنهانی، گشودن یا تمدید تحقیق ضدجاسوسی، استقرار یا کاربرد زور و به‌کارگیری سامانه کشنده خودمختار یا ابزار اجبار را شامل می‌شود. هر یک سابقه عملی مطابق حداقل فصل ششم §9 می‌خواهد که نشان دهد: [سابقه عمل](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 
 - چه شد، دامنه آن و اختیار مجازکننده؛
 - چه کسی درخواست کرد، چه کسی مستقلانه و بر چه مبنایی تأیید کرد و چه کسی سابقه را نگه می‌دارد؛
@@ -35,7 +35,7 @@
 
 سابقه رسمی موجود اگر همه این موارد را داشته باشد کافی است و نسخه جداگانه لازم نیست.
 
-سابقه ضروری: هر سابقه عمل پشتیبان فیزیکی در مناطق جدا با امینان مستقل دارد تا یک فاجعه، توقیف، دستور قانونی یا تسخیر آن را پاک نکند و حدود محرمانگی و دسترسی حفظ شود. [سابقه ضروری](definitions/forums_and_routing.md#defa24-essential-record)
+سابقه ضروری: هر سابقه عمل پشتیبان فیزیکی در مناطق جدا با امینان مستقل دارد تا یک فاجعه، توقیف، دستور قانونی یا تسخیر آن را پاک نکند و حدود محرمانگی و دسترسی حفظ شود. [سابقه ضروری](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)
 
 اضطرار ترتیب را تغییر می‌دهد: در اقدام پیش از تأیید طبق فصل ششم §8 و فصل شانزدهم §5.1، دلیل، دامنه، آغاز و انقضا فوراً یا به محض امکان فیزیکی ثبت می‌شود. ادامه نیازمند تأیید مستقل است که آن هم ثبت می‌شود. [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 

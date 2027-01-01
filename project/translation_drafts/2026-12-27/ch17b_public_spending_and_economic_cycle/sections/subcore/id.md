@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Letak dalam korpus (tidak mengikat): struktur berkas dan aturan membaca</span></strong></summary>
 
-> Berkas ini merupakan bagian dari Konstitusi Makhluk Berperasaan. Ini adalah [subinti](definitions/corpus_and_authority.md#subcore) yang melekat pada [Bab Tujuh Belas Majelis](core_17.000_assemblies.md#chapter-seventeen-assemblies), dengan kekuatan yang sama seperti bab tersebut. Berkas ini mengikat hanya bersama inti dan sisa subinti, dibaca sebagai satu teks. Ini Subinti 17-B setelah 17-A, ditambahkan pada 27 Desember 2026.
+> Berkas ini merupakan bagian dari Konstitusi Makhluk Berperasaan. Ini adalah [subinti](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) yang melekat pada [Bab Tujuh Belas Majelis](core_17.000_assemblies.md#chapter-seventeen-assemblies), dengan kekuatan yang sama seperti bab tersebut. Berkas ini mengikat hanya bersama inti dan sisa subinti, dibaca sebagai satu teks. Ini Subinti 17-B setelah 17-A, ditambahkan pada 27 Desember 2026.
 >
 > **Hulu:** [Bab Tujuh Belas §3 Yang Diputuskan Majelis](core_17.000_assemblies.md#3-what-assemblies-decide) (*Mengesahkan anggaran*); [Pasal III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Kelangsungan hidup*).
 >

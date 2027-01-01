@@ -13,7 +13,7 @@
 - पूर्व संदर्भ: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) अभिरक्षा वैधता; [अध्याय बाईस §5.1](core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (22.000 §5.1)अंगीकारकर्ताओं का आंतरिक पदानुक्रम.
 - उपखंड: [§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties).
 - आगामी संदर्भ: [§3](#3-amendment-procedure-requirements) सूचना और दर्ज प्रभावी होना.
-- साथ पढ़ें: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*प्रणाली वर्गीकरण व्यवस्था*) और [उपखंड 8-A — प्रणाली वर्गीकरण](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** में संदर्भित वर्गीकरण §12.1; [अध्याय तीन *पाठ-संग्रह*](definitions/corpus_and_authority.md#defi13-corpus).
+- साथ पढ़ें: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*प्रणाली वर्गीकरण व्यवस्था*) और [उपखंड 8-A — प्रणाली वर्गीकरण](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** में संदर्भित वर्गीकरण §12.1; [अध्याय तीन *पाठ-संग्रह*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 </details>
 
 <br>

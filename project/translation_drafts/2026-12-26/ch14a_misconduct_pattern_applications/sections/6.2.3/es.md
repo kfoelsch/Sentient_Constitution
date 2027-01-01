@@ -11,7 +11,7 @@
 
 La conducta queda comprendida solo cuando esté materialmente vinculada a uno o más de los siguientes elementos:
 - **Ocultación y favoritismo:**
-  - ocultación, supresión de pruebas, manipulación de registros o destrucción o falta de preservación de pruebas materiales conforme a [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - ocultación, supresión de pruebas, manipulación de registros o destrucción o falta de preservación de pruebas materiales conforme a [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - no ejecución selectiva, trato favorable, inmunidad, acuerdo, demora o abandono que proteja la conducta anticonstitucional o a sus beneficiarios;
 - **Represalias y captura:**
   - represalias, intimidación o interferencia en el acceso de partes afectadas, testigos, denunciantes protegidos, investigadores, auditores, abogados o revisores;

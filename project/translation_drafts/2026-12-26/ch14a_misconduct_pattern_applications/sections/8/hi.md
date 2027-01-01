@@ -34,28 +34,28 @@
 - विषय निर्धारण (अनिवार्य सहपाठ): [अध्याय बारह §4.5 विशेष लॉक](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*उसी तथ्य परिवार के लिए प्रश्न 3 के नियंत्रित मार्ग अवरोध का निर्धारण — सामान्य अवरोध; मंच-ईमानदारी संकेत पर ही मंच-सेवा*); [उपखंड 10-F §4.4 प्रसंस्करण क्रम](subcore_10.060_standing_integration.md#44-processing-order) (S10-F §4.4) (*संविधान-विरोधी कदाचार समीक्षा प्रवेश*).
 - साथ पढ़ें:
   - **जवाबदेही और प्रतिवाद:**
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability),
-    - [प्रतिवाद की संभावना](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [बाधा](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [प्रतिवाद की संभावना](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [बाधा](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **कब्जा और लेखापरीक्षा:**
-    - [निपटान मार्गों पर कब्जा](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [लेखापरीक्षण-योग्यता](definitions/transparency_and_audit.md#defo11-auditability),
+    - [निपटान मार्गों पर कब्जा](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [लेखापरीक्षण-योग्यता](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **साक्ष्य और समयबद्धता:**
-    - [साक्ष्य संरक्षण](definitions/transparency_and_audit.md#defo13-evidence-preservation), और
-    - [समय पर समाधान](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - [साक्ष्य संरक्षण](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), और
+    - [समय पर समाधान](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ (O · M · A · C)</span></strong></summary>
 
-- [जवाबदेही](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [बाधा](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [प्रतिवाद की संभावना](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [निपटान मार्गों पर कब्जा](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [लेखापरीक्षण-योग्यता](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [साक्ष्य संरक्षण](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [समय पर समाधान](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [बाधा](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [प्रतिवाद की संभावना](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [निपटान मार्गों पर कब्जा](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [लेखापरीक्षण-योग्यता](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [साक्ष्य संरक्षण](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [समय पर समाधान](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *सरल शब्दों में, जवाबदेही को वास्तविक बनाने वाली व्यवस्था पर हमला, जैसे साक्ष्य, सत्यापन, मंच, स्थायी अभिलेख, उपचार की समय-सीमाएँ या प्रतिवाद के मार्ग, सातवाँ नामकरण मानदंड नहीं है। जब सत्यापित प्रभाव पहले से किसी शीर्ष स्थान में हो, मूल्यांकनकर्ता वही छह जाँच करते हैं। उन स्थानों से नीचे सामान्य बाधा सामान्य स्थायी प्रक्रिया में रहती है।*
 
-**जवाबदेही में बाधा** अलग ACMD मानदंड नहीं है। यह सत्यापित **आचरण** का नाम है जो जवाबदेही की व्यवस्था को निष्क्रिय करता है, जैसे साक्ष्य की अखंडता, सत्यापन, मंच प्रक्रिया, स्थायी अभिलेख, उपचार की समय-सीमाएँ या प्रतिवाद और निवारण मार्ग। इसे [निपटान मार्गों पर कब्जा](definitions/capture_and_resistance.md#capture-of-resolution-pathways) से अलग समझें, जो अक्सर संरचनात्मक स्थिति का नाम है। यह धारा उस निष्क्रियता को पैदा करने, बनाए रखने या उसका लाभ उठाने वाले आचरण का मूल्यांकन करती है।
+**जवाबदेही में बाधा** अलग ACMD मानदंड नहीं है। यह सत्यापित **आचरण** का नाम है जो जवाबदेही की व्यवस्था को निष्क्रिय करता है, जैसे साक्ष्य की अखंडता, सत्यापन, मंच प्रक्रिया, स्थायी अभिलेख, उपचार की समय-सीमाएँ या प्रतिवाद और निवारण मार्ग। इसे [निपटान मार्गों पर कब्जा](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) से अलग समझें, जो अक्सर संरचनात्मक स्थिति का नाम है। यह धारा उस निष्क्रियता को पैदा करने, बनाए रखने या उसका लाभ उठाने वाले आचरण का मूल्यांकन करती है।
 
 **मौन बाधा नहीं है:** [**अनुच्छेद XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*मौन का अधिकार*) के तहत सेंटिएंट द्वारा मौन के अधिकार का उपयोग कभी जवाबदेही में बाधा नहीं है। अभिलेख और साक्ष्य नष्ट करना, छिपाना या मिथ्या बनाना बाधा है।
 

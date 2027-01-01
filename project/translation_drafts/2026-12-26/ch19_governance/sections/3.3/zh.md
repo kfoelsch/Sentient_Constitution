@@ -32,7 +32,7 @@
         - 权力实质偏离或被操控；
         - 拒绝和平继任路径；或
         - 威胁**权利底线**，依**第四章**和已采纳实施程序处理。
-    - **递减要求：**指定实施文本可设随任期推进而递减的要求，但须符合**第二章**及**第三章（含其子核心）**的[**实质公平**](definitions/community_and_fairness.md#defp-s35-substantive-fairness)、[**必要性**](definitions/harm_and_proportionality.md#defa-i6-necessity)和[**相称性**](definitions/harm_and_proportionality.md#defa-i7-proportionality)。
+    - **递减要求：**指定实施文本可设随任期推进而递减的要求，但须符合**第二章**及**第三章（含其子核心）**的[**实质公平**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness)、[**必要性**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)和[**相称性**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)。
 - **程序公正：**罢免类程序须满足：
     - **第XIV条**系列中适用的**第四章**要求（*利益相关者系统参与、代表与正当程序*）；以及
     - 内部角色程序适用时的**第XIV-C条**（*内部角色、问责与正当程序要求*）。

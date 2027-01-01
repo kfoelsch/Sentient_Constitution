@@ -14,7 +14,7 @@
 - پایین‌دست: مشارکت در حکمرانی و اهلیت در
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)،
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)؛ سازوکار انتخاب قانون اساسی بنیادین و ذی‌نفعان در
-  - [Chapter Three — Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) و موارد مرتبط
+  - [Chapter Three — Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) و موارد مرتبط
   - مدخل‌های [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) به‌عنوان مسیرهای متن اجرایی؛
   - **فصل چهاردهم** (*رفتار خلاف قانون اساسی*) برای **تعیین نهایی رفتار خلاف قانون اساسی (ACMD)** در یافته‌های واجد شرایط **خانه ۷، ۸ یا ۹ محور تخلف** و تضمین‌های دادرسی مرتبط با بند **رفتار خلاف قانون اساسی — پیش‌شرط جبران** در این زیربخش.
 - همراه با:

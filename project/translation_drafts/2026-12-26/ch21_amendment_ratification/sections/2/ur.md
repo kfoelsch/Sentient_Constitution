@@ -16,9 +16,9 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): وہ بنیادیں جو یہ باب سنبھالتا ہے:
-    - [شرکت](definitions/apex_participation_leg.md#participation): ہر تبدیلی نافذ ہونے سے پہلے شائع اور اعتراض کے لیے کھلی ہوتی ہے;
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): ہر تبدیلی کے تجویز اور منظوری دینے والے کا سراغ مل سکتا ہے;
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): تبدیلیوں کا کھلا جائزہ ہوتا ہے، وہ خفیہ طور پر نہیں کی جاتیں;
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): ہر تبدیلی نافذ ہونے سے پہلے شائع اور اعتراض کے لیے کھلی ہوتی ہے;
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ہر تبدیلی کے تجویز اور منظوری دینے والے کا سراغ مل سکتا ہے;
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): تبدیلیوں کا کھلا جائزہ ہوتا ہے، وہ خفیہ طور پر نہیں کی جاتیں;
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ باب خدمت کرتا ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): آئین صاحبِ احساس ہستیوں کا اعتماد کھوئے بغیر ان کے لیے بہتر ہو سکتا ہے;
     - [تسلسل](core_00.000_preamble.md#continuity): تبدیلی کا منصفانہ طریقہ متن کو توڑے بغیر زندہ رکھتا ہے;

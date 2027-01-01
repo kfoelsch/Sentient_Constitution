@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*forum dapat membuka, memperbarui, mengoreksi, atau mengesampingkan*);
   - **Definisi dan bukti:**
     - [Subkor 3-A sampai 3-C](subcore_03.010_definition_structure.md) (*catatan, verifikasi, dan keterlacakan*);
-    - [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*rantai penguasaan bukti*).
+    - [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*rantai penguasaan bukti*).
 - Pilar Tetrad: **pertanggungjawaban** (pelaku bernama bertanggung jawab atas setiap entri); **pengawasan** (tidak ada pihak yang memverifikasi klaimnya sendiri). Tujuan utama: **Berkembang** dan **Kesinambungan**.
 - Baca bersama:
   - **Piagam Sistem dan Lembaga:**
-    - [*Piagam Sistem*](definitions/systems_institutions_charters.md#defc-s911-system-charter) dan
-    - [*Piagam Lembaga*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*dokumen cakupan terbitan yang peta perannya menyebut otoritas pembuka dan kustodian bagi cakupan berpiagam*);
+    - [*Piagam Sistem*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) dan
+    - [*Piagam Lembaga*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*dokumen cakupan terbitan yang peta perannya menyebut otoritas pembuka dan kustodian bagi cakupan berpiagam*);
     - [Bab Lima §6 *Peta Peran Piagam dan Penguasaan Catatan Status*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*Isi Piagam Sistem dan Lembaga, Peninjauan, dan Templat Pembentukan*) — kolom penguasaan Catatan Status;
   - **Posisi dan peta peran:**

@@ -14,17 +14,17 @@
 
 - Amont:
   - [§3](#3-four-seat-constitutional-requirement) – [§8](#8-emergency-and-urgent-action);
-  - [Acte matériellement contraignant](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - [Action attribuable](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [Intégrité de l'attribution](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [Intégrité du registre](definitions/accountability_and_redress.md#defa-s118-record-integrity).
+  - [Acte matériellement contraignant](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record);
+  - [Action attribuable](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [Intégrité de l'attribution](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [Intégrité du registre](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 - Aval: [CS-19.305 §10 action attribuable inspectable](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — règles communes des sièges](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*forme de base vérifiable par machine, soutien du processus sans seconde définition*).
 - À lire avec: [§5 Acheminement au mauvais siège](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 
 *En termes simples : chaque acte matériellement contraignant comporte un compte rendu d'acte indiquant ce qui s'est passé, qui a occupé chaque siège, ce qui a été décidé et où se déroule la contestation.*
 
-Chaque acte matériellement contraignant doit disposer d’un [Registre de l’acte matériellement contraignant](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) (**Registre de l’acte**) identifiable. L’Registre de l’acte peut figurer dans un seul dossier officiel propre au processus applicable ou dans un ensemble lié de dossiers officiels attribuables et préservant l’intégrité. Aucun document en double distinct n’est requis si le dossier officiel existant ou l’ensemble lié identifie clairement tous les éléments exigés, en conserve les liens et l’historique des versions, et demeure accessible par la voie officielle autorisée.
+Chaque acte matériellement contraignant doit disposer d’un [Registre de l’acte matériellement contraignant](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) (**Registre de l’acte**) identifiable. L’Registre de l’acte peut figurer dans un seul dossier officiel propre au processus applicable ou dans un ensemble lié de dossiers officiels attribuables et préservant l’intégrité. Aucun document en double distinct n’est requis si le dossier officiel existant ou l’ensemble lié identifie clairement tous les éléments exigés, en conserve les liens et l’historique des versions, et demeure accessible par la voie officielle autorisée.
 
 Le dossier d’acte doit identifier, au minimum :
 

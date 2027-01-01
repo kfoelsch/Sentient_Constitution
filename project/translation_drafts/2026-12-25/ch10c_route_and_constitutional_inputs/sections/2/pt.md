@@ -25,8 +25,8 @@ Registros de Status circulam entre adotantes e deles se extraem efeitos no statu
 
 - Preâmbulo:
 - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): os elementos abrangidos por este arquivo:
-  - [Responsabilização](definitions/apex_accountability_leg.md#accountability): toda medição nomeia a via e as fontes em que se apoia;
-  - [Supervisão](definitions/apex_oversight_leg.md#oversight): revisores podem verificar uma medição com as mesmas tabelas em toda parte;
+  - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): toda medição nomeia a via e as fontes em que se apoia;
+  - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): revisores podem verificar uma medição com as mesmas tabelas em toda parte;
 - [Duas Metas Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambas as metas a que este arquivo serve:
   - [Florescimento](core_00.000_preamble.md#flourishing): cuidado, reparação, ensino e autonomia são nomeados como vias de benefício;
   - [Continuidade](core_00.000_preamble.md#continuity): ecologia e diligência são domínio próprio em ambos os eixos;

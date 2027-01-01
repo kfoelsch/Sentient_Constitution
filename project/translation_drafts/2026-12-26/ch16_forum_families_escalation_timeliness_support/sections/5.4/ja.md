@@ -29,7 +29,7 @@
   - 節目による正当化なく解決を引き延ばす自己生成遅延、手続の多重化、場選び、記録分断。
   - 申立てを検証済み地位入力と扱い時間を稼ぐこと（[副本文10-B §4.5 検証済み入力の関門](subcore_10.020_standing_assessment.md#45-verified-input-gate)）。
   - 制限付き証拠の地位やアクセス紛争を低速設定、長期化、継続の理由とすること（制限付き証拠は時計を遅くしない）。
-  - 遅延、不透明性、判断者の偏りによる[解決経路の取り込み](definitions/capture_and_resistance.md#capture-of-resolution-pathways)。
+  - 遅延、不透明性、判断者の偏りによる[解決経路の取り込み](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways)。
   - 対象の害が続く間、達成した処理量、終結、事件簿目標を適時解決とみなすこと。
   - 第2章の[§9.2 憲法上の効率](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency)に反する効率性主張で次を行うもの。
     - 事実確認を省く。

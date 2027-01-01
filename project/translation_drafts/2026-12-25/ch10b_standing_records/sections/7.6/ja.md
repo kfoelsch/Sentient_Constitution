@@ -14,7 +14,7 @@
 - **除外された保管者と保管：**
   - **除外された保管者：** 次を行う。
     - **記録：** 下記*帰属付き記入*に基づき要求と相反を記録する。
-    - **保存：** [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)に従い記録と証拠を変更せず保つ。
+    - **保存：** [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)に従い記録と証拠を変更せず保つ。
     - **開放維持：** 公表された異議経路。
     - **記入しない：** 相反中の新たな版。
   - **移管先：** 当該記録は全監査経路とともに次へ移る。

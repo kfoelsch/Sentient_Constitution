@@ -22,7 +22,7 @@
 | **살펴볼 항목** | **효과** | **규정 위치** |
 | --- | --- | --- |
 | **전체 규모(LEQU)** | 슬롯을 결정하는 주된 측정이다. 기여는 검증된 선의 총량을 LEQU로, 위반은 검증된 헌법상 손실 총량을 센다. 제14장 비위 지정은 별도 결정한다. | [§8 Unified proportional LEQU scale](#8-unified-proportional-lequ-scale--contribution-and-violation-axes) |
-| **누구에게 미치는가(수, 깊이, 취약성)** | LEQU 추정과 이익 또는 해악의 중요도를 조정한다. | [§6.2 공통 영향 척도 규칙](#62-shared-impact-scaling-rules), [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) |
+| **누구에게 미치는가(수, 깊이, 취약성)** | LEQU 추정과 이익 또는 해악의 중요도를 조정한다. | [§6.2 공통 영향 척도 규칙](#62-shared-impact-scaling-rules), [Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) |
 | **지속 기간(이익의 내구성, 해악의 비가역성)** | LEQU 추정을 조정한다. 지속적 관리, 세대 간 이익, 기관의 지속적 회복은 높은 기여 슬롯을 가리킨다. 지속적 외상, 돌이킬 수 없는 손실, 스스로 행동할 능력의 지속적 손상은 위반 손실 추정을 높인다. | [§6.2 공통 영향 척도 규칙](#62-shared-impact-scaling-rules) |
 | **도달 범위(지역이나 기관 전반)** | LEQU 추정을 조정한다. 공동체, 기관, 문명 규모의 이익이나 그 전반에 퍼지는 해악은 각각 기여와 위반 총손실 추정에 반영될 수 있다. | [§6.2 공통 영향 척도 규칙](#62-shared-impact-scaling-rules) |
 

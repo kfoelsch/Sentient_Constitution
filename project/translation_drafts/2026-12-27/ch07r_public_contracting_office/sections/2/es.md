@@ -26,7 +26,7 @@ Cuando cada organismo que gasta fija sus propias reglas de contratación, las es
 
 - Preámbulo:
   - [Dos preguntas fundamentales](core_00.000_preamble.md#two-fundamental-questions): el dinero público debe recompensar la entrega honesta y nunca pagar sobrecostos ni defectos;
-  - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability) y [Supervisión](definitions/apex_oversight_leg.md#oversight), porque cada puntuación, orden de cambio y resultado de calidad sigue siendo público;
+  - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability) y [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight), porque cada puntuación, orden de cambio y resultado de calidad sigue siendo público;
 - Principios del capítulo dos:
   - [Estructura del mercado](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [Capítulo Dos §19.1.1 Qué deben hacer los incentivos](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

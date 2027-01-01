@@ -16,7 +16,7 @@
   - Posterior: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Designación de posiciones 7–9 del Eje de Infracción*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*Autoridad exclusiva para emitir una ACMD final*).
 - **Remisión y lectura:**
   - Remisión temática (lectura conjunta obligatoria): [Capítulo Doce §4.5 Bloqueos especiales](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Remisión de bloqueos de vías restringidas de la Pregunta 3 para saturación de vías de impugnación o de la infoesfera — solo bloqueos generales*).
-  - Leer con: [Impugnabilidad](definitions/accountability_and_redress.md#defa-s17-contestability) y [Transparencia](definitions/transparency_and_audit.md#defo17-transparency) en el **Capítulo Tres** cuando la utilidad de las vías de impugnación y la publicación sean materiales.
+  - Leer con: [Impugnabilidad](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) y [Transparencia](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) en el **Capítulo Tres** cuando la utilidad de las vías de impugnación y la publicación sean materiales.
   - Operaciones de foro: de [Capítulo Quince §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) a [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) para triaje de entrada, consolidación y tratamiento representativo.
 - **Patrón distinto:**
   - Patrón distinto: [§4.3](#43-info-sphere-zone-flooding) cubre la saturación de la infoesfera.
@@ -26,8 +26,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definiciones (O · M · A · C)</span></strong></summary>
 
-- [Impugnabilidad](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Equidad procesal](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Impugnabilidad](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Equidad procesal](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 

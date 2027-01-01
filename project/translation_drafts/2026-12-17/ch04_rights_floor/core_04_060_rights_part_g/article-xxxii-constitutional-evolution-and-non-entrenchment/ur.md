@@ -7,7 +7,7 @@
 
 ### دفعہ XXXII: آئینی ارتقا اور جمود سے بچاؤ
 
-<strong><span style="color: #2563eb;">تعریف:</span></strong> [حکمرانی](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">تعریف:</span></strong> [حکمرانی](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *سادہ الفاظ میں: **دفعہ XXXII** (*آئینی ارتقا اور جمود سے بچاؤ*) حکمرانی کے مستقل طور پر بند ہو جانے کے خلاف کم از کم معیار ہے۔ کون فیصلہ کرتا ہے، ذی حس وجود کس طرح شریک ہوتے ہیں، ووٹوں کا وزن کیسے طے ہوتا ہے، اور وسائل کس طرح گردش کرتے ہیں — ان کے قواعد کو مسلسل ثابت کرنا چاہیے کہ وہ اب بھی آئین کی خدمت کرتے ہیں۔ صرف اس لیے یہ قواعد منجمد نہیں ہو سکتے کہ وہ پرانے، مانوس یا پہلے سے اقتدار میں موجود لوگوں کے لیے آسان ہیں۔ جب خود آئین ارتقا کرے تو تبدیلی کھلے عام اور واضح وجوہات کے ساتھ ہونی چاہیے، نہ کہ ہنگامی راستوں یا پوشیدہ نفاذی تدبیروں سے۔ قبضے، اخراج یا ناکامی کے آثار سامنے آنے پر جائزہ تیز ہونا چاہیے۔*
 

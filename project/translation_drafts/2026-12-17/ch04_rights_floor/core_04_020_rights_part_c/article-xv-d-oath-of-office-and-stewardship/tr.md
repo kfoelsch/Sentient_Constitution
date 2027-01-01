@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar · Değerlendirme · Uyum</span></strong></summary>
 
-- [İşleten Taraf](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [İşleten Taraf](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 Bu alt madde her kamu görevini ve başkalarına karşı sorumlu emanet rolünü Anayasaya bağlar, kişiye, sahibe, partiye, hizbe veya hükümete değil.
 
 - Kim ve ne zaman: forum veya bağımsız organ koltuğu dahil her kamu görevlisi eylemden önce Anayasayı korumaya ve görevini sadakatle yapmaya yemin veya teyit eder.
-- Bağlayıcı emirleri uygulama, soruşturma, kilit, gözaltı, gözetim veya güç dahil uygulama yetkisi sahibi, devredilmiş olsa da ilk kullanımdan önce yemin eder. [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- Emanetçiler rolden önce yemin eder. Her sınıftaki işçi, üye, kullanıcı veya topluluk temsilcileri, C veya üstü kurumda Birincil Rol sahipleri ve 8-A uyarınca A, B veya C sisteminde önemli yetkili emanetçiler dahildir. [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- Bağlayıcı emirleri uygulama, soruşturma, kilit, gözaltı, gözetim veya güç dahil uygulama yetkisi sahibi, devredilmiş olsa da ilk kullanımdan önce yemin eder. [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- Emanetçiler rolden önce yemin eder. Her sınıftaki işçi, üye, kullanıcı veya topluluk temsilcileri, C veya üstü kurumda Birincil Rol sahipleri ve 8-A uyarınca A, B veya C sisteminde önemli yetkili emanetçiler dahildir. [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - İki yemin gereken kişi bunları birlikte eder.
 - Yeminden önce görev, yetki veya rol yoktur. Önceki işlem kimseyi bağlamaz, adına kullanılan güç ve kısıt hemen kaldırılır. Yapan ve izin veren ihlal eder, iyi niyetle güvenenler olağan yetki kurallarıyla korunur.
 
@@ -44,6 +44,6 @@ Yeminin niteliği: görev ve emanet yeminlerine aynı kurallar uygulanır.
 - Temsilci kendisinin, sahibin veya hizbin değil seçmenlerinin çıkarlarını temsil etmeye de söz verir.
 
 - Uygulayıcı etkilenen her varlığın haklarına, XI-D susma dahil, saygı ve 2 §12.1.5 uyarınca en az etkili güç ve kısıtlamaya söz verir. [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- Duyarsız sistem yemin edemez. Uygulamada yöneten varlık ve kullanan İşleten Taraf yemin etmiştir ve yapılanlardan sorumludur. [İşleten Taraf](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- Duyarsız sistem yemin edemez. Uygulamada yöneten varlık ve kullanan İşleten Taraf yemin etmiştir ve yapılanlardan sorumludur. [İşleten Taraf](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 Duyarlı yapay zeka emanetçisi diğerleri gibi yemin eder. Duyarsız sistem etmez, yöneticisi ve İşleten Taraf sorumludur.

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">स्रोत विवरण</span></strong></summary>
 
 - मूल स्रोत: [अनुच्छेद XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*अपनाने के संक्रमण का शासन, निरंतरता और आधार का पुनर्निर्धारण*) and [अनुच्छेद XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*मान्यता प्राप्त संवेदनशील प्राणी और गैर-क्षेत्रीय भागीदारी*).
-- साथ पढ़ें: [अपनाने के संक्रमण के द्वार](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+- साथ पढ़ें: [अपनाने के संक्रमण के द्वार](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate).
 
 </details>
 

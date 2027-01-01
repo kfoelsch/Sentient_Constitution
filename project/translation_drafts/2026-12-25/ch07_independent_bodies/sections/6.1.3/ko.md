@@ -7,7 +7,7 @@
 
 ##### 6.1.3 일방향 통계
 
-[일방향 통계 규칙](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)에 따라 데이터는 어디서든 통계로 들어오지만 그 데이터가 묘사하는 사람에게 불리하게 다시 나가지 않는다.
+[일방향 통계 규칙](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule)에 따라 데이터는 어디서든 통계로 들어오지만 그 데이터가 묘사하는 사람에게 불리하게 다시 나가지 않는다.
 
 - **데이터의 흐름:**
   - **유입:** 위반 판정, 사건 기록, 집행 행위, 사고 보고서를 포함한 모든 출처를 통계, 연구 또는 측정에 집계할 수 있다.

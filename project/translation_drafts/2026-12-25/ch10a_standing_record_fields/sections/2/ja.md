@@ -25,9 +25,9 @@
 
 - 前文
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)：本ファイルが担う柱
-    - [Accountability](definitions/apex_accountability_leg.md#accountability)：各地位記録は検証者と保管者を明記し、自分の記録を自ら保管しない。
-    - [Oversight](definitions/apex_oversight_leg.md#oversight)：各地位記録は審査可能にする資料と異議申立て方法を示す。
-    - [Participation](definitions/apex_participation_leg.md#participation)：無償・非公式の仕事は集団、システム憲章、機関憲章、正式な機関なしでも認められる。
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability)：各地位記録は検証者と保管者を明記し、自分の記録を自ら保管しない。
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight)：各地位記録は審査可能にする資料と異議申立て方法を示す。
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation)：無償・非公式の仕事は集団、システム憲章、機関憲章、正式な機関なしでも認められる。
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが担う二つの目的
     - [Flourishing](core_00.000_preamble.md#flourishing)：ケア、教育、修理、相互扶助を等しい基準で認める。
     - [Continuity](core_00.000_preamble.md#continuity)：生態系とインフラへの助けと害を事象類型に含める。

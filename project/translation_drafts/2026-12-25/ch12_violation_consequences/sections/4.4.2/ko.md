@@ -39,8 +39,8 @@
 
 <a id="442-adoption-transition-exception-misaligned-rewards"></a>
 - **채택 전환 예외:** **제XXXIII조** (*채택 전환의 통치, 연속성과 기준 재설정*)에 따라 승인된 단계에서는 [하위 본문 8-B — 체계 정렬 인증](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)과 함께 읽어, 공유 체계가 아직 인증되지 않았거나 완전히 정렬되지 않았다는 이유만으로 흐르는 보상에 신고 의무와 환수 및 보유 규칙을 **적용하지 않는다**. 단 다음을 충족해야 한다.
-  - 운영이 **문서화된 채택 전환 계획**과 **제XXXIII조**의 공개된 [채택 전환 관문 기준](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) 안에 있을 것.
-  - 체계가 공개 일정에 따라 [체계 정렬 인증](definitions/system_certification.md#defc-s81-system-alignment-certification)을 향해 진행하며 제8장이 허용하는 **조건부** 또는 **유예 인증**을 포함할 것.
+  - 운영이 **문서화된 채택 전환 계획**과 **제XXXIII조**의 공개된 [채택 전환 관문 기준](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) 안에 있을 것.
+  - 체계가 공개 일정에 따라 [체계 정렬 인증](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)을 향해 진행하며 제8장이 허용하는 **조건부** 또는 **유예 인증**을 포함할 것.
   - 운영자와 수혜자가 정렬 실패를 **고의로 은폐**하거나 승인 범위 밖에서 운영하거나 채택 전환 지위로 인증, 시정, 보호된 신고를 회피하지 않을 것.
 
   다음 중 하나라도 있으면 예외를 **적용하지 않는다**.

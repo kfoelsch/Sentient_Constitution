@@ -13,10 +13,10 @@
 
 - Hulu: [Subcore 8-B Evaluasi Sertifikasi Keselarasan Sistem](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - Baca bersama:
-  - [Risiko](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [Kegagalan Berantai](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-  - [Dampak Material](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); dan
-  - [Ketergantungan](definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
+  - [Risiko](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [Kegagalan Berantai](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [Dampak Material](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); dan
+  - [Ketergantungan](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency).
 
 </details>
 

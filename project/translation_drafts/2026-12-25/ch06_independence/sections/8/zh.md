@@ -15,9 +15,9 @@
 - 上游依据: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [第16章 §5.1 — 紧急措施与继续行动的举证责任](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [默认临时立场](core_02.020_interaction_interpretation.md#default-interim-posture).
 - 下游：指定实施文本中的事件、遏制、发布、持续及事后审查流程。
 - 参阅:
-  - [及时性](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [证据保全](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [临时连续性权限](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [及时性](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [证据保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [临时连续性权限](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — 治理机构受侵害时的治理连续性](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*大范围受损与最后保障托管者*);
   - [S6-A §6 — 席位目录——流程角色原型与操作边界](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

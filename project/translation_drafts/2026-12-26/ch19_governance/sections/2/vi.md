@@ -16,10 +16,10 @@ Mọi hệ quy tắc dựa vào thẩm quyền của ai đó để đặt ra ch�
 
 - Lời mở đầu:
   - [Bộ bốn hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành tố chương này thực hiện:
-    - [Tham gia](definitions/apex_participation_leg.md#participation): người được cai quản có tiếng nói về ai cai quản và bằng cách nào;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): quyền cai quản phải được giành, giữ và chịu trách nhiệm;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): tính chính đáng mở cho xem xét, không chỉ được tuyên bố;
-    - [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness): thẩm quyền hết hạn hay được gia hạn đúng lúc, không giữ mãi;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): người được cai quản có tiếng nói về ai cai quản và bằng cách nào;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): quyền cai quản phải được giành, giữ và chịu trách nhiệm;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): tính chính đáng mở cho xem xét, không chỉ được tuyên bố;
+    - [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): thẩm quyền hết hạn hay được gia hạn đúng lúc, không giữ mãi;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu chương này phục vụ:
     - [Phồn thịnh](core_00.000_preamble.md#flourishing): quyền cai quản được dùng vì hữu cảm, không để thống trị họ;
     - [Tính liên tục](core_00.000_preamble.md#continuity): quản trị chính đáng giữ hệ thống chung ổn định qua các thế hệ;

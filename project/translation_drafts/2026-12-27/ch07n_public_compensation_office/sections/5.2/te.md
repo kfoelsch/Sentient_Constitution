@@ -12,6 +12,6 @@
 
 కార్యాలయం ప్రతి ఫలిత కొలమానాన్ని దుర్వినియోగం చేసి అనుకూలంగా చూపుతున్నారా, అది సూచించాల్సిన ఫలితం నుంచి దూరమవుతోందా అని సమీక్షిస్తుంది.
 
-- **ప్రతినిధి కొలమాన సమీక్ష:** [Chapter Two §19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence) ప్రకారం [Proxy Divergence](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) కోసం ప్రతి కొలమానాన్ని ప్రచురిత చక్రం ప్రకారం, అలాగే కొలమానాన్ని అనుకూలంగా చూపుతున్నారనే విశ్వసనీయ నివేదిక వచ్చినప్పుడల్లా సమీక్షిస్తుంది.
+- **ప్రతినిధి కొలమాన సమీక్ష:** [Chapter Two §19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence) ప్రకారం [Proxy Divergence](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s19-proxy-divergence) కోసం ప్రతి కొలమానాన్ని ప్రచురిత చక్రం ప్రకారం, అలాగే కొలమానాన్ని అనుకూలంగా చూపుతున్నారనే విశ్వసనీయ నివేదిక వచ్చినప్పుడల్లా సమీక్షిస్తుంది.
 - **విఫలమైనప్పుడు తొలగింపు:** తన ఫలితాన్ని ఇక ప్రతిబింబించని కొలమానాన్ని తదుపరి నిధుల చక్రం నుంచి మారుస్తారు. దుర్వ్యవహారం జరిగిందని ఒక వేదిక నిర్ధారిస్తే తప్ప, దాని కింద ఇప్పటికే సంపాదించిన బహుమతులు యథాతథంగా ఉంటాయి.
 - **నివేదికలకు స్వాగతం:** కొలమానాన్ని అనుకూలంగా చూపుతున్నారని ఏ సంవేదనశీల జీవి అయినా [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent)లోని నివేదకుల రక్షణల కింద నివేదించవచ్చు.

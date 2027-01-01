@@ -23,8 +23,8 @@
 
 - 前文:
   - [憲法四元](core_00.000_preamble.md#constitutional-tetrad) — 本章が担う構成要素:
-    - [説明責任](definitions/apex_accountability_leg.md#accountability): 行為の各段階は責任を負う席が担う;
-    - [監督](definitions/apex_oversight_leg.md#oversight): 同じ当事者が開始、承認、記録、裁定をすべて行えない.
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability): 行為の各段階は責任を負う席が担う;
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight): 同じ当事者が開始、承認、記録、裁定をすべて行えない.
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims) — 本章が資する二つの目的:
     - [繁栄](core_00.000_preamble.md#flourishing): 誤りや虚偽は感覚ある存在に害を及ぼす前に発見される;
     - [継続](core_00.000_preamble.md#continuity): 職務分離は支配と緩慢な劣化を困難にする.

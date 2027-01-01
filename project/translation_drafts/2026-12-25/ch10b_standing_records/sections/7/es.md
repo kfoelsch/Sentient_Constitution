@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*foros pueden abrir, actualizar, corregir o dejar sin efecto*);
   - **Definiciones y pruebas:**
     - [Subnúcleos 3-A a 3-C](subcore_03.010_definition_structure.md) (*registro, verificación y trazabilidad*);
-    - [Preservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*cadena de custodia de pruebas*).
+    - [Preservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*cadena de custodia de pruebas*).
 - Componentes de la Tétrada: **responsabilidad** (un actor nombrado responde de cada entrada); **supervisión** (nadie verifica su propia alegación). Fines principales: **Prosperidad** y **Continuidad**.
 - Leer junto con:
   - **Cartas de Sistemas e Instituciones:**
-    - [*Carta de Sistema*](definitions/systems_institutions_charters.md#defc-s911-system-charter) y
-    - [*Carta Institucional*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*documentos de alcance publicados cuyo Mapa de Funciones nombra autoridad de apertura y custodio para el alcance de la Carta*);
+    - [*Carta de Sistema*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) y
+    - [*Carta Institucional*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*documentos de alcance publicados cuyo Mapa de Funciones nombra autoridad de apertura y custodio para el alcance de la Carta*);
     - [Capítulo Cinco §6 Mapa de Funciones de Carta y custodia de Registros](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*Contenido, revisión y plantilla de formación de Cartas de Sistemas e Instituciones*) — campo de custodia de Registros.
   - **Puestos y mapas de funciones:**

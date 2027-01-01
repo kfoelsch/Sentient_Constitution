@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">İzleme</span></strong></summary>
 
-- Önceki başvurular: [Yirmi Birinci Bölüm §10.1 Değişiklik Sırasında Üstünlüğün ve İtiraz Haklarının Sürekliliği](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) değişiklik sırasında üstünlüğün sürekliliği; [Üçüncü Bölüm *Yetki Yapısı ve İç Hiyerarşi*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+- Önceki başvurular: [Yirmi Birinci Bölüm §10.1 Değişiklik Sırasında Üstünlüğün ve İtiraz Haklarının Sürekliliği](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) değişiklik sırasında üstünlüğün sürekliliği; [Üçüncü Bölüm *Yetki Yapısı ve İç Hiyerarşi*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 - Alt bölümler: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation).
 - Sonraki başvurular: [§6](#6-disputes-involving-external-legal-orders) dış mahkemeler ve korunan iç inceleme yolları; [Yirminci Bölüm](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) iç hiyerarşi hamlelerinde gerilememe.
-- Birlikte okuyun: §4.1 işlemsel metninden bağlantı verilen [Üçüncü Bölüm *Yetki Yapısı ve İç Hiyerarşi*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+- Birlikte okuyun: §4.1 işlemsel metninden bağlantı verilen [Üçüncü Bölüm *Yetki Yapısı ve İç Hiyerarşi*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 </details>
 
 <br>

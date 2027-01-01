@@ -12,4 +12,4 @@ Los grupos se asignan públicamente
 
 - **En el presupuesto:** cada presupuesto muestra el grupo de cada partida y la razón para cada partida clasificada como esencial o trabajo estable. Una partida sin razón indicada es ajustable.
 - **Por sus efectos:** una partida se clasifica según lo que sucedería si esperara, nunca por su nombre ni por quién la recibe.
-- **Verificación:** [la Oficina Pública de Auditoría 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) comprueba la clasificación una vez por cada [ciclo de financiación](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) y publica cada partida que encuentra en el grupo equivocado. La asamblea cambia la partida de grupo o responde públicamente.
+- **Verificación:** [la Oficina Pública de Auditoría 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) comprueba la clasificación una vez por cada [ciclo de financiación](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) y publica cada partida que encuentra en el grupo equivocado. La asamblea cambia la partida de grupo o responde públicamente.

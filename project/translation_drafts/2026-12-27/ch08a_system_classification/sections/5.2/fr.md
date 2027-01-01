@@ -14,7 +14,7 @@ Les systèmes de Classe B sont généralement des infrastructures, couches de co
 
 **Classe B — seuil** (au moins Classe B par une seule voie)
 - **Voie du risque :** le LEQU annuel à risque atteint la bande de Classe B de [§4.1 Ligne de risque](#41-risk-line)
-- **Voie du risque existentiel :** le système contribue substantiellement à un [Risque existentiel](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) **crédible**, même si le résultat est improbable (pour le stress environnemental, voir [§4.1 Ligne de risque](#41-risk-line)). Il reste en Classe B, hors de la Classe A, uniquement si toutes ces conditions tiennent pour chaque voie causale :
+- **Voie du risque existentiel :** le système contribue substantiellement à un [Risque existentiel](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) **crédible**, même si le résultat est improbable (pour le stress environnemental, voir [§4.1 Ligne de risque](#41-risk-line)). Il reste en Classe B, hors de la Classe A, uniquement si toutes ces conditions tiennent pour chaque voie causale :
   - **Une autre défaillance est nécessaire :** le résultat exige aussi au moins une défaillance indépendante du système qui ne découlerait pas de sa propre défaillance
   - **Une garantie indépendante peut l’arrêter :** une garantie hors du contrôle de la Partie opératrice a démontré sa capacité à arrêter le résultat avant que le dommage soit irréversible. Si elle est perdue ou si son efficacité ne peut plus être démontrée, le système relève de la Classe A
   - **Évaluation conjointe :** les deux points restent vrais lorsque les systèmes sous contrôle commun, ou susceptibles de tomber en panne pour la même cause, sont évalués comme un seul
@@ -36,5 +36,5 @@ Configurations typiques des systèmes de Classe B :
 
 **Pas Classe B si :**
 
-- le risque est inférieur à la Classe B, les dépendants peuvent continuer en configuration dégradée ou alternative et le système ne contribue pas substantiellement à un [Risque existentiel](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) crédible → **C**
-- chemin essentiel à la survie sans substitut, ou [Risque existentiel](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) crédible satisfaisant la voie du risque existentiel de [§5.1 Classe A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) → **A**
+- le risque est inférieur à la Classe B, les dépendants peuvent continuer en configuration dégradée ou alternative et le système ne contribue pas substantiellement à un [Risque existentiel](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) crédible → **C**
+- chemin essentiel à la survie sans substitut, ou [Risque existentiel](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) crédible satisfaisant la voie du risque existentiel de [§5.1 Classe A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) → **A**

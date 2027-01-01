@@ -14,6 +14,6 @@
 - [corpus_institutions.md](corpus_institutions.md) (*Конституционные учреждения*)
 - [corpus_forum.md](corpus_forum.md) (*Конституционные судебные системы*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*Конституционная совместная структура*)
-- любые другие файлы **текста реализации**, перечисленные в записи [**Корпус**](definitions/corpus_and_authority.md#defi13-corpus) в [Глава третья — Основополагающие определения](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+- любые другие файлы **текста реализации**, перечисленные в записи [**Корпус**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) в [Глава третья — Основополагающие определения](core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 
 Каждый включённый файл реализации обязателен **лишь в принятом виде** по записанной цепочке принятия согласно **главе двадцать первой** (*Поправки и ратификация*) и этой главе.

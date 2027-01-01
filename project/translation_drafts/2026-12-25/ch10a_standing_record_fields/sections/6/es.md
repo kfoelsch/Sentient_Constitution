@@ -31,7 +31,7 @@ La separación de deberes se ajusta al interés material en juego, no a la forma
 En tal Registro de Posición:
 
 - **Quién puede pedirlo:**
-  - un ser sintiente que actúa solo no necesita grupo, institución, [Carta de Sistema](definitions/systems_institutions_charters.md#defc-s911-system-charter) ni [Carta Institucional](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) para pedir registro de su contribución. En ese caso:
+  - un ser sintiente que actúa solo no necesita grupo, institución, [Carta de Sistema](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) ni [Carta Institucional](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) para pedir registro de su contribución. En ese caso:
     - **Puestos:**
       - **Quién pide:** Ocupa el puesto iniciador por su propia solicitud, como sujeto y reclamante.
       - **Sus propios materiales:** Su relato, registros y fotos son entradas, nunca verificación.
@@ -54,12 +54,12 @@ En tal Registro de Posición:
     - **No participantes:** Beneficiarios, vecinos y otros no participantes aportan testimonios como materiales de verificación según [Subnúcleo 10-B §6.1 Contenido mínimo del registro](subcore_10.020_standing_assessment.md#61-minimum-record-contents).
     - **Registro del propio grupo:** El ser sintiente que lo mantuvo es registrador y testigo conforme a [Subnúcleo 10-B §8.1 Las declaraciones del registrador son entradas](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs).
   - el custodio del organismo que se basa en el Registro ingresa y custodia lo que una autoridad verificadora separada verificó:
-    - **Quién no puede ocupar ninguno:** Ni el custodio ni la autoridad verificadora pueden ser reclamantes ni estar en la [Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line) de uno.
+    - **Quién no puede ocupar ninguno:** Ni el custodio ni la autoridad verificadora pueden ser reclamantes ni estar en la [Línea de Control Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) de uno.
     - **Un organismo, dos puestos:** El mismo organismo puede albergar ambos bajo un Mapa de Funciones de Carta publicado con salvaguardas de independencia auditables e impugnables.
     - **Nunca la misma persona:** Ninguna autoridad, custodio o ser sintiente puede realizar ambos deberes sobre el mismo Registro.
 - **Grupos e infracciones:**
   - la posición del grupo no condiciona la solicitud de un miembro:
-    - **Grupos informales:** Un grupo sin [Carta de Sistema](definitions/systems_institutions_charters.md#defc-s911-system-charter) ni [Carta Institucional](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), o que ni siquiera es Institución, no bloquea a sus miembros.
+    - **Grupos informales:** Un grupo sin [Carta de Sistema](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) ni [Carta Institucional](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), o que ni siquiera es Institución, no bloquea a sus miembros.
     - **Cada participante:** Puede pedir reconocimiento como reclamante individual por trabajo dentro o fuera del grupo.
     - **Qué cubre el Registro:** Se refiere a la contribución del participante y no a la posición del grupo.
     - **Ejemplo, círculo de acolchado:** Un círculo que da colchas a refugiados recién llegados es el modelo. Cada persona puede pedir un Registro verificado por un organismo independiente que se base en él, como la agencia que recibe las colchas. El círculo no necesita Carta de Sistema ni Institucional.
@@ -70,7 +70,7 @@ En tal Registro de Posición:
         - **El video es una entrada:** Quien filmó es testigo. El video es una entrada y nunca verificación por sí mismo, y su existencia no abre nada por sí sola ([Subnúcleo 10-B §4.2 El silencio es la regla predeterminada](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
         - **El ser del video:** Es el sujeto. Se le avisa cuando se abre un Registro y no puede ocupar ningún puesto ([Subnúcleo 10-B §7.4 Sin autocustodia](subcore_10.020_standing_assessment.md#74-no-self-custody)).
       - **Puestos:**
-        - **Puesto de verificación:** Un organismo independiente con autoridad publicada para basarse en el Registro, como un organismo local de licencias o seguridad, o un foro conforme a [Subnúcleo 10-B §4.7 Límite del foro](subcore_10.020_standing_assessment.md#47-forum-boundary). Quien filmó y el propietario del bar quedan excluidos si son reclamantes o están en la [Línea de Control Material](definitions/governance_architecture.md#defa-s48-material-control-line) de un reclamante.
+        - **Puesto de verificación:** Un organismo independiente con autoridad publicada para basarse en el Registro, como un organismo local de licencias o seguridad, o un foro conforme a [Subnúcleo 10-B §4.7 Límite del foro](subcore_10.020_standing_assessment.md#47-forum-boundary). Quien filmó y el propietario del bar quedan excluidos si son reclamantes o están en la [Línea de Control Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) de un reclamante.
         - **Entrada, custodia e impugnación:** Un custodio separado ingresa y guarda el Registro, y la impugnación va al Puesto de Impugnación o a un foro conforme a [Subnúcleo 10-B §4.7 Límite del foro](subcore_10.020_standing_assessment.md#47-forum-boundary), no vuelve al organismo verificador.
 - **Restricción arbitraria:**
   - Un requisito que exija verificación por una institución formal inaccesible a un grupo informal, cuando hay un organismo independiente que puede basarse en el Registro, es el patrón de restricción arbitraria de [Capítulo Once §3.2 Requisitos y autorizaciones de competencia](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), no separación de deberes.

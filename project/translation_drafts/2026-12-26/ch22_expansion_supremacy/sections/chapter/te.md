@@ -30,9 +30,9 @@
 
 - ఎగువ సూచనలు:
   - [అధ్యాయం ఇరవై](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) తిరోగమనం లేకపోవడం, సారభూత పరీక్ష 1;
-  - [అధికార శ్రేణి మరియు అంతర్గత క్రమం](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [అధికార శ్రేణి మరియు అంతర్గత క్రమం](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), సంబంధిత
-  - [మూలపాఠ్య సముదాయం](definitions/corpus_and_authority.md#defi13-corpus) సరిహద్దు భావనలు.
+  - [అధికార శ్రేణి మరియు అంతర్గత క్రమం](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [అధికార శ్రేణి మరియు అంతర్గత క్రమం](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), సంబంధిత
+  - [మూలపాఠ్య సముదాయం](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) సరిహద్దు భావనలు.
 - ఉపవిభాగాలు:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - కలిపి చదవాలి:
   - నిర్ణయాలను అధికార పరిధుల మధ్య అమలు చేయడానికి ఈ అధ్యాయ నియమాలు సూచించే **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*న్యాయ రక్షణలు, పునఃస్థాపన మరియు పునరావాసం*);
   - పదిహేనవ అధ్యాయం §4.3లో సూచించిన [పదమూడవ అధ్యాయం §5 — *అమలులో వాస్తవికత*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5);
-  - [మూలపాఠ్య సముదాయం మరియు అధికార క్రమం](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** సమూహం. పరిరక్షణ, స్వీకరణ కోసం
-  - [మూలపాఠ్య సముదాయం](definitions/corpus_and_authority.md#defi13-corpus)తో కలిపి చదవాలి).
+  - [మూలపాఠ్య సముదాయం మరియు అధికార క్రమం](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (**Def.I1** సమూహం. పరిరక్షణ, స్వీకరణ కోసం
+  - [మూలపాఠ్య సముదాయం](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)తో కలిపి చదవాలి).
 </details>
 
 <br>

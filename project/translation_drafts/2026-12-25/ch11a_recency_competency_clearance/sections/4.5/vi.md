@@ -31,7 +31,7 @@
     - Nêu xác nhận khi tổn hại có thật nhưng nhẹ hơn, như bỏng hóa chất hoặc nhiễm trùng trong thẩm mỹ hay bệnh do thực phẩm khi xử lý thực phẩm.
 - **Các phép kiểm và xem xét:**
   - **Kiểm tra Gánh nặng có thể tránh (không biện pháp nhẹ hơn bảo vệ được):**
-    - Giấy phép hoặc xác nhận tạo chi phí tuân thủ cho thực thể phải đạt nó, nên chỉ đứng vững nếu không phải [Gánh nặng có thể tránh](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
+    - Giấy phép hoặc xác nhận tạo chi phí tuân thủ cho thực thể phải đạt nó, nên chỉ đứng vững nếu không phải [Gánh nặng có thể tránh](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
     - Cơ quan tiếp nhận yêu cầu phải chứng minh theo kết luận của Văn phòng rằng yêu cầu cần thiết và tương xứng tổn hại vì công bố, đăng ký, danh hiệu được bảo hộ, nghĩa vụ của Bên Vận hành tiếp nhận hoặc thuê, và giám sát người học không bảo vệ được người gặp rủi ro.
     - Phép kiểm áp dụng cho từng hành vi và mức hành nghề liệt kê.
     - Tổn hại trong kết luận càng nhẹ thì biện pháp nhẹ hơn càng có khả năng đủ.
@@ -72,7 +72,7 @@
     - Người học có thể hành động dưới người giám sát có giấy phép hoặc xác nhận.
     - Không cấm hành vi khẩn cấp hoặc hành vi không thể liên hệ kịp người giữ giấy phép hay xác nhận.
   - **Thời hạn và gia hạn:**
-    - Quyết định theo thời hạn [Điều XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Giải quyết kịp thời và Mức sàn chống trì hoãn*), phí và chờ đợi không được thành rào cản ([Gánh nặng có thể tránh](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+    - Quyết định theo thời hạn [Điều XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Giải quyết kịp thời và Mức sàn chống trì hoãn*), phí và chờ đợi không được thành rào cản ([Gánh nặng có thể tránh](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
     - Mỗi kỳ xem xét, yêu cầu chỉ tiếp tục khi Văn phòng gia hạn kết luận và chứng minh lại phép kiểm Gánh nặng có thể tránh; việc lỡ xem xét được chuyển cấp và không chấm dứt yêu cầu (*Xem xét định kỳ*). Kết quả được công bố.
 
 **Bảo đảm:**

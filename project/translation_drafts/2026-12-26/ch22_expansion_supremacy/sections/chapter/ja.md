@@ -30,9 +30,9 @@
 
 - 上流：
   - [第20章](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)（20.000）非後退と実体審査1；
-  - [権限の積層と内部階層](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)、
-  - [権限の積層と内部階層](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)、および関連する
-  - [コーパス](definitions/corpus_and_authority.md#defi13-corpus)の境界概念。
+  - [権限の積層と内部階層](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)、
+  - [権限の積層と内部階層](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)、および関連する
+  - [コーパス](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)の境界概念。
 - 小節：
   - [第3節](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment)；
@@ -43,8 +43,8 @@
 - 併読：
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)**（*司法上の保障、原状回復および更生*）本章の規則が管轄間で決定を執行するために参照する場合。
   - [第13章第5節 — *執行の現実性*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems)（13.000 §5）第15章第4.3節で引用される場合。
-  - [コーパスと権限体系](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)（**Def.I1**群。併せて読む）
-  - [コーパス](definitions/corpus_and_authority.md#defi13-corpus) 保管と採択について。
+  - [コーパスと権限体系](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack)（**Def.I1**群。併せて読む）
+  - [コーパス](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) 保管と採択について。
 </details>
 
 <br>

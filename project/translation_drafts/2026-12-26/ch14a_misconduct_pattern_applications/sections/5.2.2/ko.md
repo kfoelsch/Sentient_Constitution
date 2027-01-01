@@ -14,17 +14,17 @@
   - 이 헌법 아래 규칙, 행위 또는 변경이 유효한지;
   - 심사, 공표, 감독 등 헌법 절차가 실제 작동하는 방식;
 - **최저선과 이의:**
-  - **제4장** 권리 최저선 또는 기타 [헌법적 제약](definitions/corpus_and_authority.md#defi12-constitutional-constraint);
-  - [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - **제4장** 권리 최저선 또는 기타 [헌법적 제약](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint);
+  - [다툴 수 있음](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
 - **구제, 기록 및 무력:**
-  - 구제 접근([구제 체계](definitions/accountability_and_redress.md#remedy-system));
-  - [기록 온전성](definitions/accountability_and_redress.md#defa-s118-record-integrity) 또는 [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation), 또는
-  - 헌법 권위를 겨냥한 [무력 사용](definitions/force_and_coercion.md#defa45-use-of-force) 또는 [강제와 조작](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation).
+  - 구제 접근([구제 체계](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [기록 온전성](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) 또는 [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), 또는
+  - 헌법 권위를 겨냥한 [무력 사용](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) 또는 [강제와 조작](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation).
 
 그 경우 다음이 모두 적용된다.
 
 - 사안을 반헌법적 위법행위 심사로 배정한다.
-- [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation) 의무가 적용된다.
+- [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) 의무가 적용된다.
 - 보호되는 신고의 보호가 적용된다.
 - 지속 피해를 막는 데 필요하면 잠정 억제를 시행한다.
 

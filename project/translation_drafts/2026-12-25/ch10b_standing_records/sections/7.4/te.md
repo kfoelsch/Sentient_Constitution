@@ -13,7 +13,7 @@
 
 - స్థితి రికార్డు విషయం;
 - రికార్డులో సహకారాన్ని కోరే లేదా ఉల్లంఘనను ఆరోపించే పక్షం; మరియు
-- ఆ పక్షాలను గణనీయంగా నియంత్రించే లేదా వారి నియంత్రణలో గణనీయంగా ఉండే [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) లోని ఏ కార్యాలయమైనా.
+- ఆ పక్షాలను గణనీయంగా నియంత్రించే లేదా వారి నియంత్రణలో గణనీయంగా ఉండే [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) లోని ఏ కార్యాలయమైనా.
 
 ఈ మినహాయింపుతో పాటు:
 

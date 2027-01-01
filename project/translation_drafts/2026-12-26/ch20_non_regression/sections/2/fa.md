@@ -16,8 +16,8 @@
 
 - مقدمه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): وجوه این فصل:
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): هر تغییر تضعیف‌کننده تضمین شناسایی و توجیه می‌شود؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): هر تغییر با تضمین‌های قانون اساسی سنجیده می‌شود؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر تغییر تضعیف‌کننده تضمین شناسایی و توجیه می‌شود؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): هر تغییر با تضمین‌های قانون اساسی سنجیده می‌شود؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف این فصل:
     - [شکوفایی](core_00.000_preamble.md#flourishing): حمایت‌های مورد اتکای موجودات دارای احساس پنهانی برداشته نمی‌شوند؛
     - [تداوم](core_00.000_preamble.md#continuity): تضمین‌ها در گذر زمان و تغییر قدرت برقرار می‌مانند؛

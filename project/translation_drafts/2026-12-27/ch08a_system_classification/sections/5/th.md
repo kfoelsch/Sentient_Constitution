@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*ความต่อเนื่อง: ข้อกำหนดการเสื่อมอย่างค่อยเป็นค่อยไปและความสมบูรณ์ของรูปแบบความล้มเหลว*),
       - **CJS-3.130 §21** (*ความต่อเนื่อง: ข้อกำหนดความทนทานเชิงปฏิปักษ์และการต้านการใช้โดยมิชอบ*).
   - [CS-19.305 §11 การกำกับความเสี่ยงแบบบูรณาการ (ชั้น A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*ความซื่อสัตย์ของบันทึกการจัดประเภทสำคัญ*).
-  - [ความเสี่ยงต่อการดำรงอยู่](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [ความล้มเหลวแบบลูกโซ่](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 “เชิงระบบ” ในที่นี้](#cs-local-systemic-classification-language).
+  - [ความเสี่ยงต่อการดำรงอยู่](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [ความล้มเหลวแบบลูกโซ่](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 “เชิงระบบ” ในที่นี้](#cs-local-systemic-classification-language).
 
 </details>
 

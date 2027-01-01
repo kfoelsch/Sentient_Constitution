@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">مجموعے میں مقام (غیر پابند): فائل کی ساخت اور پڑھنے کے قواعد</span></strong></summary>
 
-> یہ فائل ذی احساس ہستیوں کے آئین کا حصہ ہے۔ یہ [باب ہفدہم مجالس](core_17.000_assemblies.md#chapter-seventeen-assemblies) سے منسلک ایک [ذیلی اصل](definitions/corpus_and_authority.md#subcore) ہے اور اس باب کے برابر قوت رکھتی ہے۔ بنیادی متن اور باقی ذیلی اصل کے ساتھ ایک متن کے طور پر پڑھنے پر ہی یہ پابند کرتی ہے۔ یہ 17-A کے بعد ذیلی اصل 17-B ہے۔ اسے 27 دسمبر 2026 کو شامل کیا گیا۔
+> یہ فائل ذی احساس ہستیوں کے آئین کا حصہ ہے۔ یہ [باب ہفدہم مجالس](core_17.000_assemblies.md#chapter-seventeen-assemblies) سے منسلک ایک [ذیلی اصل](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) ہے اور اس باب کے برابر قوت رکھتی ہے۔ بنیادی متن اور باقی ذیلی اصل کے ساتھ ایک متن کے طور پر پڑھنے پر ہی یہ پابند کرتی ہے۔ یہ 17-A کے بعد ذیلی اصل 17-B ہے۔ اسے 27 دسمبر 2026 کو شامل کیا گیا۔
 >
 > **بالائی حوالے:** [باب ہفدہم §3 مجالس کے فیصلے](core_17.000_assemblies.md#3-what-assemblies-decide) (*بجٹ منظور کرتی ہے*); [آرٹیکل III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*بقا*).
 >

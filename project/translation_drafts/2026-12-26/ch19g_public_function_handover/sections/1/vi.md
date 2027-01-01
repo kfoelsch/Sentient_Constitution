@@ -48,4 +48,4 @@
 - việc giải thể cơ quan hay ra lệnh áp dụng hệ quả đối với cơ quan, thuộc diễn đàn xét xử việc đó; và
 - quyền hạn của hội đồng khẩn cấp, do [Chương Mười sáu §7 Chuỗi Chuyển cấp, Năng lực và Kế nhiệm Khẩn cấp](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) quy định.
 
-**Chu kỳ tài trợ:** mọi thời hạn tính theo chu kỳ tài trợ trong tệp này dùng [chu kỳ tài trợ](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) một năm của [Chương Mười chín §8 Tính Liên tục của Chức năng Công và Bàn giao](core_18.000_governance.md#8-continuity-of-public-functions-and-handover).
+**Chu kỳ tài trợ:** mọi thời hạn tính theo chu kỳ tài trợ trong tệp này dùng [chu kỳ tài trợ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) một năm của [Chương Mười chín §8 Tính Liên tục của Chức năng Công và Bàn giao](core_18.000_governance.md#8-continuity-of-public-functions-and-handover).

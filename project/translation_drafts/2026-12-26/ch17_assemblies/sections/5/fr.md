@@ -13,7 +13,7 @@
 Toute assemblée décide selon ces règles :
 
 - **En public :** les séances et leurs documents sont publics, sauf les secrets opérationnels limités et temporaires de la section 8.
-- **Votes consignés :** le vote de chaque membre sur tout [acte matériellement contraignant](definitions/governance_architecture.md#defa-s33-materially-binding-act) est consigné dans son Registre des actes.
+- **Votes consignés :** le vote de chaque membre sur tout [acte matériellement contraignant](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) est consigné dans son Registre des actes.
 - **Majorités :** une règle générale, un budget et le choix ou la révocation d’un exécutif sont adoptés à la majorité des membres. Les deux tiers sont requis pour :
   - tout acte limitant un droit ;
   - tout assentiment selon [Chapitre vingt et un §12 Ratification et adoption](core_20.000_amendment_ratification.md#12-ratification-and-adoption) ;

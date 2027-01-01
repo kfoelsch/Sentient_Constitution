@@ -12,12 +12,12 @@
 
 - 上流：
   - 下限の根拠：[第二章](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim)（2.000）の制約、[サブコア3-Aから3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements)、[第四章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）、[第19章](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)（19.000）。統合定義 —
-  - [安全（憲法上の制約）](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [真実（憲法上の制約）](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [認識上の完全性](definitions/truth_and_publication.md#defo21-epistemic-integrity)（基準における標準的O/M/A/C）
-  - [真実と認識上の完全性](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
-  - [尊厳と平等な道徳的地位](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [意味ある主体性](definitions/agency_consent_expression.md#defp-s14-meaningful-agency)、規範本文に定める関連下限（
+  - [安全（憲法上の制約）](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [真実（憲法上の制約）](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [認識上の完全性](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)（基準における標準的O/M/A/C）
+  - [真実と認識上の完全性](definitions/subcore_03.oversight_truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
+  - [尊厳と平等な道徳的地位](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [意味ある主体性](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency)、規範本文に定める関連下限（
   - [第3章の定義](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - 下流： [§4](#4-substantive-test-1--substantive-non-regression-validity) 実体審査1の一覧; [第5節](#5-anti-evasion-clause) 回避防止.
 - 併読： [第四章](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) 権利の下限の詳細について; [サブコア3-Aから3-C](subcore_03.010_definition_structure.md) 間接的な限定につながり得る検証、適格要件、観測可能性について.

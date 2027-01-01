@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ردپا</span></strong></summary>
 
 - بالادست: [ماده XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*قانون اساسی گذار پذیرش و حکمرانی مهاجرت*).
-- همراه بخوانید: [گذار پذیرش](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- همراه بخوانید: [گذار پذیرش](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -39,7 +39,7 @@
 **اصول فصل دوم**
 
 - دیباچه:
-  - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims) — [شکوفایی](definitions/apex_flourishing_aim.md#flourishing-constitutional) and [تداوم](definitions/apex_continuity_aim.md#continuity-aim-constitutional);
+  - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims) — [شکوفایی](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional) and [تداوم](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional);
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad) — مشارکت، نظارت، پاسخگویی و به‌موقع بودن;
 - اصول فصل دوم:
   - [§3 هدف بنیادین: رفاه](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim); and

@@ -32,5 +32,5 @@
 <a id="roles-that-could-cause-severe-irreversible-harm"></a>
 **重大で不可逆な害を生じうる役割。** 保持者が元に戻せない重大な害を生じさせうる役割では、役割に類似した条件で得た、強く独立検証された信頼性の証拠を基準が要求する。基盤を問わずすべてのセンティエントに同じ基準を適用する。
 - **検査は選択である：** センティエントは自身の内部状態の検査を証拠の一部として申し出られる。誰も要求、強要、または基準を満たす唯一の方法にできない。
-  - **申し出た検査の条件：** 本人の[同意](definitions/agency_consent_expression.md#defp-s12-consent)が必要で、独立した代表者を利用でき、明示された問いを超えてはならない。結果は[副編4-D §7 Type N：神経認知および内部データ](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data)の**Type N**データであり、当該認定にのみ用い、その後封印する。
+  - **申し出た検査の条件：** 本人の[同意](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent)が必要で、独立した代表者を利用でき、明示された問いを超えてはならない。結果は[副編4-D §7 Type N：神経認知および内部データ](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data)の**Type N**データであり、当該認定にのみ用い、その後封印する。
   - **拒否に他の不利益はない：** 拒否は違反や信頼性欠如の証拠ではなく、地位記録も開かない。権利、継続稼働、他の仕事や認定に影響しない。

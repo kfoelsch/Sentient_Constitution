@@ -20,7 +20,7 @@
 **Perkara ilustratif.** Keluarga ini mencakup gugatan atas:
 - mandat kelembagaan, tindakan yang diizinkan, atau fungsi yang ditugaskan;
 - batas cakupan yang diawasi dan penggolongan menurut dokumen adopsi;
-- cakupan [Piagam Institusional](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), kewenangan mengubah Piagam Kelembagaan, ketidakcocokan Piagam Kelembagaan dengan perilaku, atau operasi di luar cakupan piagam;
+- cakupan [Piagam Institusional](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter), kewenangan mengubah Piagam Kelembagaan, ketidakcocokan Piagam Kelembagaan dengan perilaku, atau operasi di luar cakupan piagam;
 - apakah lembaga memenuhi kewajiban kelembagaannya menurut **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*Desain kelembagaan, pemisahan kekuasaan, dan penguasaan wewenang*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*Kewajiban kelembagaan terkait klasifikasi*), dan lapisan terkait.
 - penegakan lokal atas standar lintas-yurisdiksi atau lintas-lembaga bersama;
 - tingkat kepercayaan yang diberikan pengadopsi kepada pengadopsi lain, bila digugat oleh makhluk sadar di bawah wewenang pengadopsi pertama dan bukan oleh pengadopsi lain ([Bab Tiga Belas §3.4 Pemeriksaan Penjaga Gerbang Lintas Pengadopsi dan Tingkat Kepercayaan](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));

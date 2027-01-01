@@ -22,9 +22,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
-- Öncesi: [§3](#3-four-seat-constitutional-requirement); [malzeme payı](core_00.000_preamble.md#material-stake); [Gereklilik](definitions/harm_and_proportionality.md#defa-i6-necessity); [Orantılılık](definitions/harm_and_proportionality.md#defa-i7-proportionality).
+- Öncesi: [§3](#3-four-seat-constitutional-requirement); [malzeme payı](core_00.000_preamble.md#material-stake); [Gereklilik](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity); [Orantılılık](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality).
 - Sonrası: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-23.110 §4](corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md#cjs-23110-4-class-scaled-seat-staffing-and-competency-redundancy) (*Sınıfa Göre Koltuk Personeli ve Yetkinlik Yedekliliği*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*İşlevsel Ayrım ve Koltuk Yerleştirme*).
-- Birlikte okuyun: [Önlenebilir Yük](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*Düşürmeyi Önleme Süreci*).
+- Birlikte okuyun: [Önlenebilir Yük](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*Düşürmeyi Önleme Süreci*).
 
 </details>
 

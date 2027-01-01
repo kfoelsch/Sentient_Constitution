@@ -17,8 +17,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 (O · M · A · C)</span></strong></summary>
 
-- [採用移行](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [O](definitions/adoption_and_transition.md#defc-i2-adoption-transition) · [M](definitions/adoption_and_transition.md#adoption-transition-a) · [A](definitions/adoption_and_transition.md#adoption-transition-a) · [C](definitions/adoption_and_transition.md#adoption-transition-c)
-- [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [採用移行](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) · [O](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition) · [M](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-a) · [A](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-a) · [C](definitions/subcore_03.continuity_adoption_and_transition.md#adoption-transition-c)
+- [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
 
 </details>
 
@@ -41,4 +41,4 @@
 - 計画上の検証済み基準が満たされた後、台帳責任者から独立した主体が理由を公表して範囲の執行可能性を宣言する。その時点以降の宣言保留は第XXXIII-E条に基づく自己誘発の遅延であり、影響を受ける存在は時期尚早または保留された宣言に異議を申し立てられる。
 - システム分類の範囲では、該当Tierの上限までに宣言する：A級は7日、Bは14日、Cは30日、Lは60日、Pは90日。その他の範囲は14日（Tier Bの上限）。期限は、台帳責任者がまだ検証しているか否かにかかわらず、データ上の基準達成日から数える。検証自体も該当Tierの受付目標内、その他の範囲ではTier Bの受付目標内に行わなければならない。範囲の段階設定と異議申立て手続はサブコア4-G §11.3に従う。 · [サブコア4-G §11.3 執行準備宣言](subcore_04.070_adoption_transition_architecture.md#113-enforcement-readiness-declarations)
 
-役割の完全な能力基準を試験できるまで、必須の役割を空席にしないため、確認済みの旧資格または実証された能力に基づき暫定能力認定を発行できる。計画とXXXIII-Eの再承認に結びついた有効期限を公表し、公式記録に暫定と明記する。旧訓練で未評価の憲法上の義務について補完試験に合格した場合のみ正式認定に移行する。確認された不正行為、未開示の利益相反、実証された能力不足により直ちに停止または取消しができる。基準自体を下げず、移行終了時に失効する。 · [能力基準](definitions/standing.md#defa32-competency-bar) · [能力認定](definitions/standing.md#defa33-competency-clearance) · [サブコア4-G §5](subcore_04.070_adoption_transition_architecture.md#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles)
+役割の完全な能力基準を試験できるまで、必須の役割を空席にしないため、確認済みの旧資格または実証された能力に基づき暫定能力認定を発行できる。計画とXXXIII-Eの再承認に結びついた有効期限を公表し、公式記録に暫定と明記する。旧訓練で未評価の憲法上の義務について補完試験に合格した場合のみ正式認定に移行する。確認された不正行為、未開示の利益相反、実証された能力不足により直ちに停止または取消しができる。基準自体を下げず、移行終了時に失効する。 · [能力基準](definitions/subcore_03.accountability_standing.md#defa32-competency-bar) · [能力認定](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance) · [サブコア4-G §5](subcore_04.070_adoption_transition_architecture.md#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles)

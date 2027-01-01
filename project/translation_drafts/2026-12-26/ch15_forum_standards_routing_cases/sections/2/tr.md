@@ -16,10 +16,10 @@ Dayanaklar:
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): dört dayanak bir mercide buluşur:
-    - [Katılım](definitions/apex_participation_leg.md#participation): etkilenen hissedebilir varlık dinlenmelidir;
-    - [Hesap Verebilirlik](definitions/apex_accountability_leg.md#accountability): karardan biri sorumlu olmalıdır;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): bağımsız bir organ yapılanı denetler;
-    - [Zamanındalık](definitions/apex_timeliness_leg.md#timeliness): çok geç gelen giderim giderim değildir;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): etkilenen hissedebilir varlık dinlenmelidir;
+    - [Hesap Verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): karardan biri sorumlu olmalıdır;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): bağımsız bir organ yapılanı denetler;
+    - [Zamanındalık](definitions/subcore_03.apex_timeliness_leg.md#timeliness): çok geç gelen giderim giderim değildir;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): [Süreklilik](core_00.000_preamble.md#continuity), çünkü açık kalan uyuşmazlıklar hissedebilir varlıkların dayandığı ortak sistemleri aşındırır;
 - İkinci Bölüm ilkeleri:
   - [§3.1 Hakkaniyet](core_02.000_values_principles.md#31-fairness): her şeyden önce merci adil olmalıdır, yoksa bunların hiçbiri işlemez;

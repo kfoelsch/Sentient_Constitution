@@ -10,5 +10,5 @@
 
 जहाँ पुरानी गैर-अनुरूप प्रणाली या संपत्ति को अनुरूप नहीं बनाया जा सकता या उसका जिम्मेदार सहयोग नहीं करता:
 
-- **सुधार:** अपनाने वाला उसे [संपत्ति सुधार](definitions/reopening_and_review.md#defc-i4-asset-remediation) को [अनुच्छेद XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*गैर-अनुरूप संपत्ति और प्रणालियाँ तथा स्वैच्छिक हस्तांतरण प्रोत्साहन*) के तहत भेजता है; और
+- **सुधार:** अपनाने वाला उसे [संपत्ति सुधार](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation) को [अनुच्छेद XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*गैर-अनुरूप संपत्ति और प्रणालियाँ तथा स्वैच्छिक हस्तांतरण प्रोत्साहन*) के तहत भेजता है; और
 - **दुरुपयोग:** स्थायी संविधान-विरोधी दुरुपयोग [अनुच्छेद XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*संपत्ति और संसाधनों का संविधान-विरोधी उपयोग*) के अधीन रहता है।

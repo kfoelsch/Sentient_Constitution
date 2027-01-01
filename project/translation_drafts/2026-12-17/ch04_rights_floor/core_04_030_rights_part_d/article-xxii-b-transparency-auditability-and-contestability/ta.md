@@ -14,9 +14,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் (O · M · A · C)</span></strong></summary>
 
-- [வெளிப்படைத்தன்மை](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [தணிக்கைத்திறன்](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [எதிர்ப்புத் தெரிவிக்கும் திறன்](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [வெளிப்படைத்தன்மை](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [தணிக்கைத்திறன்](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [எதிர்ப்புத் தெரிவிக்கும் திறன்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 </details>
 <br>
 
@@ -24,7 +24,7 @@
 
 பகிரப்பட்ட தகவலின் மாற்று விளக்கங்களை ஒப்பிட அனைத்து sentients-க்கும் உரிமை உண்டு. முக்கியமான அறிவு உள்கட்டமைப்புகள் விளக்கப் பல்வகைமையைப் பாதுகாத்து, பல மாதிரிகள், கட்டமைப்புகள் மற்றும் பகுப்பாய்வு முறைகள் அர்த்தமுள்ள வகையில் கிடைக்கச் செய்ய வேண்டும்.
 
-- **வெளிப்படைத்தன்மையும் மூலத் தடமும்:** [பொருள்பூர்வ தாக்கம்](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) உடைய தகவலைப் பரப்புவதற்கு அல்லது நிறுவனம் அதனை நம்புவதற்கு முன், பின்வருவன ஆவணப்படுத்தப்பட வேண்டும்:
+- **வெளிப்படைத்தன்மையும் மூலத் தடமும்:** [பொருள்பூர்வ தாக்கம்](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) உடைய தகவலைப் பரப்புவதற்கு அல்லது நிறுவனம் அதனை நம்புவதற்கு முன், பின்வருவன ஆவணப்படுத்தப்பட வேண்டும்:
   - பொருத்தமான மூலங்கள்;
   - முறைகள்;
   - வரம்பு;

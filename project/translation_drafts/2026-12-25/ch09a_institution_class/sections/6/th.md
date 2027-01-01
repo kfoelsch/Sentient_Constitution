@@ -34,7 +34,7 @@
 
 บทบาท [Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward) กำหนดว่าใครเป็นผู้ดูแล ส่วนนี้เพิ่มการทดสอบระดับระบบที่ทำให้บทบาทชัดเจน [§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels) กำหนดความเข้มงวดของหน้าที่
 
-การทดสอบใช้**ประเภทผลกระทบ** ([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)) และ**ประเภทการพึ่งพา** ([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)) ใน [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record) ของระบบที่ได้รับผล ไม่สร้างมาตราประเภทระบบแยกต่างหาก กฎกรรมสิทธิ์และสายสัมพันธ์อยู่ใน [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)
+การทดสอบใช้**ประเภทผลกระทบ** ([Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)) และ**ประเภทการพึ่งพา** ([Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)) ใน [System Classification Record](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record) ของระบบที่ได้รับผล ไม่สร้างมาตราประเภทระบบแยกต่างหาก กฎกรรมสิทธิ์และสายสัมพันธ์อยู่ใน [CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)
 
 องค์กรเป็น**ผู้ดูแลระบบสำคัญ** หากข้อใดข้อหนึ่งต่อไปนี้เป็นจริง
 

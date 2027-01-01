@@ -26,10 +26,10 @@
 
 - บทนำ:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): หลักที่ไฟล์นี้ครอบคลุม
-    - [Participation](definitions/apex_participation_leg.md#participation): ผู้มีความรู้สึกนึกคิดที่ได้รับผลกระทบยกข้อกังวลและคัดค้านการรับรองได้
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): คณะที่สถาบันไม่ควบคุมเป็นผู้ตัดสิน และเผยแพร่เหตุผลในบันทึกรับรองสถาบัน
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): สถาบันไม่เลือกผู้ทบทวนของตน
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): การทบทวนเสร็จภายในเวลาที่กำหนด
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): ผู้มีความรู้สึกนึกคิดที่ได้รับผลกระทบยกข้อกังวลและคัดค้านการรับรองได้
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): คณะที่สถาบันไม่ควบคุมเป็นผู้ตัดสิน และเผยแพร่เหตุผลในบันทึกรับรองสถาบัน
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): สถาบันไม่เลือกผู้ทบทวนของตน
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): การทบทวนเสร็จภายในเวลาที่กำหนด
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสองที่ไฟล์นี้รับใช้
     - [Flourishing](core_00.000_preamble.md#flourishing): ผู้มีความรู้สึกนึกคิดไว้วางใจสถาบันที่รับรองแล้วได้
     - [Continuity](core_00.000_preamble.md#continuity): การทบทวนอิสระป้องกันสถาบันที่ถูกครอบงำจากการถืออำนาจร่วม

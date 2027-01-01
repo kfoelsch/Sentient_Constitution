@@ -53,7 +53,7 @@
       - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*న్యాయ పరిమితులు*);
       - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*సకాల పరిష్కారం*).
 - **పఠన సహాయం:**
-  - కలిసి చదవాలి: [*Standing State, Contribution, and Violation*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*ప్రామాణిక నిర్వచన మార్గం*).
+  - కలిసి చదవాలి: [*Standing State, Contribution, and Violation*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*ప్రామాణిక నిర్వచన మార్గం*).
   - కలిసి చదవాలి: [README.md](README.md) (*పఠన క్రమం*); [doc_architecture.md](doc_architecture.md) (*స్వీకరించనంతవరకు కట్టుబడని సంపాదక పటాలు*).
   - అనువర్తన ఉదాహరణలు (కొత్త నియమం లేదు): [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) లోని ప్రతి పూర్తి ఉదాహరణ ప్రశ్న 1 తో మొదలవుతుంది, ఉదాహరణకు:
     - [CJS-14.105 §1 Child Neglect / Care-Duty Failure (Tier A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

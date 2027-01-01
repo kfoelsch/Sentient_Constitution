@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - منبع بالادست: [ماده VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*مالکیت بر ذهن*).
-- همراه بخوانید: [**Def.C2** (*حریم خصوصی اطلاعاتی* — سرخوشه هم‌سطح)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- همراه بخوانید: [**Def.C2** (*حریم خصوصی اطلاعاتی* — سرخوشه هم‌سطح)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -26,9 +26,9 @@
 
 - دیباچه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این پرونده پوشش می‌دهد:
-    - [مشارکت](definitions/apex_participation_leg.md#participation): مشارکت.
-    - [پاسخ‌گویی](definitions/apex_accountability_leg.md#accountability): هر استفاده از داده به عامل مشخصی قابل انتساب است.
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): محدودیت‌ها زمان‌مند و قابل ممیزی‌اند.
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): مشارکت.
+    - [پاسخ‌گویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر استفاده از داده به عامل مشخصی قابل انتساب است.
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): محدودیت‌ها زمان‌مند و قابل ممیزی‌اند.
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدفی که پرونده به آن‌ها خدمت می‌کند:
     - [شکوفایی](core_00.000_preamble.md#flourishing): موجودات کنترل هویت و داده خود را حفظ می‌کنند.
     - [تداوم](core_00.000_preamble.md#continuity): داده حیاتی برای تداوم پس از پایان یا تغییر خدمت باقی می‌ماند.

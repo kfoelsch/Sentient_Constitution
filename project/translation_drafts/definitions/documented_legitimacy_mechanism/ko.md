@@ -1,6 +1,6 @@
 # Def.I-I6 - ko
 
-<!-- AI-assisted draft, unreviewed. Source: definitions/corpus_and_authority.md, definition SHA-256 cb47df3d772977779dd8d8ea4dc1d1e878e76e4debcf3727a5522f61a2a77e63. -->
+<!-- AI-assisted draft, unreviewed. Source: definitions/corpus_and_authority.md, definition SHA-256 964804ae81f6668dde296f8cbb16be30574abbb8c136558f8a7496980943362a. -->
 
 <a id="documented-legitimacy-mechanism"></a>
 
@@ -19,10 +19,10 @@
   - [제X-B조: 통치 참여와 투표 자격](../../../../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement);
   - [제XIV-A조: 시스템 이해관계자 참여와 대표](../../../../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation).
 - 함께 읽기:
-  - [헌법 계약 층](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer),
-  - [기초 헌법 선택](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice),
-  - [통치](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance),
-  - [이의 제기 가능성](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - [헌법 계약 층](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer),
+  - [기초 헌법 선택](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice),
+  - [통치](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance),
+  - [이의 제기 가능성](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability).
 - 층위: **헌법 계약 층(CCL)**. 이미 승인된 시스템 내의 **시스템 이해관계자 참여(SSP)**와 구별됩니다.
 
 </details>
@@ -44,27 +44,27 @@
     - **정당화가 아님:** 다음은 누구에게도 통치 권한을 주지 않습니다.
       - 침묵, 시스템 사용만으로 얻는 지위, 시장 존재 또는 마케팅상의 일치, 또는
       - 문서화되지 않은 관습이나 공개되지 않은 규칙.
-  - **범위 밖:** 이미 승인된 시스템의 일상적 이해관계자 결정은 제X-C조(이해관계자 역할과 참여권) 및 제XIV조(시스템 이해관계자 참여, 대표와 적법 절차)에 따라 [이해관계자 가중치](../../../../z_subcore_definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight)를 따릅니다.
+  - **범위 밖:** 이미 승인된 시스템의 일상적 이해관계자 결정은 제X-C조(이해관계자 역할과 참여권) 및 제XIV조(시스템 이해관계자 참여, 대표와 적법 절차)에 따라 [이해관계자 가중치](../../../../z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight)를 따릅니다.
 <a id="documented-legitimacy-mechanism-a"></a>
 - **측정과 평가 방법**
-  - **주요 척도:** [책임성 측정 계열](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — 보상 구조, 시장 권력, 답변 의무가 책무를 실효성 있게 합니까? 여기서는 통치 주장이 규모, 인기, 지배력이 아닌 피통치자가 확인하고 이의를 제기할 수 있는 공개된 감사 가능 규칙으로 소급되는지 묻는 데 사용합니다.
+  - **주요 척도:** [책임성 측정 계열](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) — 보상 구조, 시장 권력, 답변 의무가 책무를 실효성 있게 합니까? 여기서는 통치 주장이 규모, 인기, 지배력이 아닌 피통치자가 확인하고 이의를 제기할 수 있는 공개된 감사 가능 규칙으로 소급되는지 묻는 데 사용합니다.
 
     **주요 평가:**
     - **유효한 장치가 존재하는가?**
       - 장치가 존재하고 의도적으로 선택되었으며 영향을 받는 사람이 찾을 수 있는 곳에 공개되었는지 확인합니다.
       - [제19장 §3.1 장치의 유형, 감사 가능성 및 다원주의](../../../../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism)의 인정 유형에 속하는지, 또는 제XIV-A조(시스템 이해관계자 참여와 대표)의 정당성 요건을 통과하는 혼합형인지 확인합니다.
     - **감사하고 이의를 제기할 수 있는가?**
-      - 감사 가능성을 확인합니다. 기록은 시스템 분류와 [실질적 영향](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact)에 비례하여 권한의 범위, 갱신이나 재승인 빈도, 위임된 권력의 실질적 한계를 보여야 합니다.
-      - 승인이 다투어지거나 일탈 또는 포획될 때 [이의를 제기할 수 있는](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) 불복 경로가 있고, 가능한 경우 평화로운 승계나 재승인 경로가 있는지 확인합니다.
+      - 감사 가능성을 확인합니다. 기록은 시스템 분류와 [실질적 영향](../../../../z_subcore_definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)에 비례하여 권한의 범위, 갱신이나 재승인 빈도, 위임된 권력의 실질적 한계를 보여야 합니다.
+      - 승인이 다투어지거나 일탈 또는 포획될 때 [이의를 제기할 수 있는](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) 불복 경로가 있고, 가능한 경우 평화로운 승계나 재승인 경로가 있는지 확인합니다.
     - **특수한 경우:**
-      - 장치가 [기초 헌법 선택](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)을 결정할 때 정치적 평등 최저선에 따라 자격 있는 각 감응 존재에게 동등한 한 표를 주는지 확인합니다([제19장 §6.1 권리와 자격](../../../../core_19.000_governance.md#61-entitlement-and-eligibility)).
+      - 장치가 [기초 헌법 선택](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)을 결정할 때 정치적 평등 최저선에 따라 자격 있는 각 감응 존재에게 동등한 한 표를 주는지 확인합니다([제19장 §6.1 권리와 자격](../../../../core_19.000_governance.md#61-entitlement-and-eligibility)).
       - 추첨을 사용할 때 제19장 §3.1(장치의 유형, 감사 가능성 및 다원주의)의 추첨 청렴 최저선을 적용합니다.
 <a id="documented-legitimacy-mechanism-c"></a>
 - **지켜야 할 사항**
   - **일차 실패:** 문서화된 정당성 장치 없이 통치 권한을 주장하거나 행사하는 것, 또는 침묵, 사용, 시장 존재, 브랜드를 그러한 장치로 취급하는 것입니다.
   - **이차 실패:** 공개되지 않은 조건, 불복 경로 부재, 재승인이 가능했는데도 검토할 수 없는 권력 지속 등 감사나 이의 제기가 불가능한 장치입니다.
   - **삼차 실패:**
-    - [기초 헌법 선택](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)의 정치적 평등 최저선을 피하도록 영향 가중치를 장치에 넣는 것, 또는
+    - [기초 헌법 선택](../../../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)의 정치적 평등 최저선을 피하도록 영향 가중치를 장치에 넣는 것, 또는
     - 이해관계가 있는 권력이 의제, 증거, 진행이나 답변을 통제하면서 추첨, 의회 또는 다른 참여 형식을 정당성 연극으로 사용하는 것입니다.
 
 ---

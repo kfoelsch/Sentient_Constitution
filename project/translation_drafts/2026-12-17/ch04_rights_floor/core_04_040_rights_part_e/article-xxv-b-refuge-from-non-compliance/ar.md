@@ -16,8 +16,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">إرشادات للقارئ (غير مُنشئة للأحكام): موضع الجزء د في الفصل السادس</span></strong></summary>
 
-- [اللجوء من عدم الامتثال](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [O](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [M](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
-- [التناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [اللجوء من عدم الامتثال](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
+- [التناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -32,8 +32,8 @@
 6. عدم صلاحية المناخ للعيش: لا يحسم هذا البند طلب اللجوء عند غياب مخالفة جوهرية مثبتة للنظام الأصلي، ولا يوجبه أو يمنعه.
 
   - يقرر هذا النص واجب النظام المستقبل في النظر، ومنح اللجوء حين يتفق ذلك مع أرضية حقوقه الخاصة.
-  - ولا يجوز رفض اللجوء لأن فئة ركيزة المدعي تختلف عن فئات الركائز التي يستضيفها النظام المستقبل عادة، اتساقًا مع عدم إقصاء الكائنات الواعية. [§14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-  - يجوز استبعاد دخول من يمارسون سلوكًا مناهضًا للدستور لم يُعالج أو يظهرون عداءً دستوريًا أو ازدراءً موثقًا للمجتمع الدستوري أو تنكرًا له، أو فرض شروط عليه، بموجب قيد القبول في الفصل الثالث — مع مراعاة **الضرورة** و**التناسب** و**الإنصاف الإجرائي** وعدم إقصاء الكائنات الواعية. [§14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+  - ولا يجوز رفض اللجوء لأن فئة ركيزة المدعي تختلف عن فئات الركائز التي يستضيفها النظام المستقبل عادة، اتساقًا مع عدم إقصاء الكائنات الواعية. [§14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+  - يجوز استبعاد دخول من يمارسون سلوكًا مناهضًا للدستور لم يُعالج أو يظهرون عداءً دستوريًا أو ازدراءً موثقًا للمجتمع الدستوري أو تنكرًا له، أو فرض شروط عليه، بموجب قيد القبول في الفصل الثالث — مع مراعاة **الضرورة** و**التناسب** و**الإنصاف الإجرائي** وعدم إقصاء الكائنات الواعية. [§14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
   - ويعد الطرد القسري المتعمد أو الإلقاء المصمم لإغراق الجهات المستقبلة بانتهاك على مستوى النظام من النظام الأصلي أو الطارد. ولا يحمّل جهة مستقبلة بعينها تلقائيًا واجب الاستضافة ما دام الاعتراف الأصلي أو الاحتياطي المشترك أو الاتحادي واقعيًا. ويجوز لجهة اعتماد بعينها رفض التدفقات الوافدة القسرية أداتيًا بموجب **الضرورة** و**التناسب** و**إمكان التنفيذ** دون إلغاء الاعتراف الأساسي في موضع آخر.
 
 - على النظام الذي يتناول لجوء المناخ نشر قراره بشروط قابلة للطعن.

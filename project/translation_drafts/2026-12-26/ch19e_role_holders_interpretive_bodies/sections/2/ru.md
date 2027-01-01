@@ -26,9 +26,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): опоры, которые поддерживает файл:
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): носителей ролей можно отстранить по опубликованной процедуре с соблюдением прав;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): ни один назначающий блок не контролирует толковательный орган в последовательных циклах;
-    - [Участие](definitions/apex_participation_leg.md#participation): каждый может видеть требования роли и соответствует ли им;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): носителей ролей можно отстранить по опубликованной процедуре с соблюдением прав;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): ни один назначающий блок не контролирует толковательный орган в последовательных циклах;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): каждый может видеть требования роли и соответствует ли им;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит файл:
     - [Расцвет](core_00.000_preamble.md#flourishing): роли заполняются по опубликованным заслугам, а не покровительству;
     - [Непрерывность](core_00.000_preamble.md#continuity): преемство и ротация поддерживают работу и предотвращают захват;

@@ -14,7 +14,7 @@ Los sistemas de Clase B suelen ser infraestructura, capas de control o encaminam
 
 **Clase B — umbral** (al menos Clase B por cualquiera de las vías)
 - **Vía del riesgo:** el LEQU anual en riesgo alcanza la banda de Clase B de [§4.1 Línea de riesgo](#41-risk-line)
-- **Vía del riesgo existencial:** el sistema contribuye materialmente a [Riesgo existencial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) **creíble**, por improbable que sea el resultado (para el estrés ambiental, véase [§4.1 Línea de riesgo](#41-risk-line)). Se mantiene en Clase B, y fuera de Clase A, solo mientras se cumplan todas estas condiciones para cada vía causal:
+- **Vía del riesgo existencial:** el sistema contribuye materialmente a [Riesgo existencial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) **creíble**, por improbable que sea el resultado (para el estrés ambiental, véase [§4.1 Línea de riesgo](#41-risk-line)). Se mantiene en Clase B, y fuera de Clase A, solo mientras se cumplan todas estas condiciones para cada vía causal:
   - **Se necesita otro fallo:** el resultado también requiere al menos un fallo independiente del sistema que no se derivaría de su propio fallo
   - **Una salvaguarda independiente puede detenerlo:** se ha demostrado que una salvaguarda ajena al control de la Parte Operadora puede detener el resultado antes de que el daño sea irreversible. Si se pierde o ya no puede demostrarse que funcione, el sistema es de Clase A
   - **Evaluación conjunta:** ambos puntos siguen siendo válidos al evaluar como uno los sistemas bajo control común o que podrían fallar por la misma causa
@@ -36,5 +36,5 @@ Patrones típicos de los sistemas de Clase B:
 
 **No es Clase B cuando:**
 
-- el resultado de riesgo está por debajo de Clase B, los dependientes pueden continuar en configuraciones degradadas o alternativas y el sistema no contribuye materialmente al [Riesgo existencial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) creíble → **C**
-- ruta crítica para la supervivencia sin sustituto, o [Riesgo existencial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) creíble que cumple la vía del riesgo existencial de [§5.1 Clase A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) → **A**
+- el resultado de riesgo está por debajo de Clase B, los dependientes pueden continuar en configuraciones degradadas o alternativas y el sistema no contribuye materialmente al [Riesgo existencial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) creíble → **C**
+- ruta crítica para la supervivencia sin sustituto, o [Riesgo existencial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) creíble que cumple la vía del riesgo existencial de [§5.1 Clase A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) → **A**

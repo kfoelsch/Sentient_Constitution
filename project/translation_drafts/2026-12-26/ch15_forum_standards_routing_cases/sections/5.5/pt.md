@@ -9,7 +9,7 @@
 
 #### 5.5 Contestações de Registros de Legitimidade
 
-Contestação de Registro de Legitimidade é um [Caso em revisão](definitions/forums_and_routing.md#defa215-review-case). As regras completas estão em [Subnúcleo 15-B §6 Contestações de Registros de Posição](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests). As garantias:
+Contestação de Registro de Legitimidade é um [Caso em revisão](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). As regras completas estão em [Subnúcleo 15-B §6 Contestações de Registros de Posição](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests). As garantias:
 
 - **A qualquer momento, do recebimento:** o Registro pode ser contestado antes ou depois de qualquer apresentação. A contestação é anotada e o Registro fica *sob contestação*; as janelas por nível correm do recebimento.
 - **Nunca ao autor:** contestação de Registro aberto por Autoridade de Registro de Reserva vai a foro competente, nunca àquela autoridade.

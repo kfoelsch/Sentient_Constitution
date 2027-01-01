@@ -17,7 +17,7 @@
   - [제23장 제5절](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)(23.000 §5)(*모형 헌법, 채택 자격, 미채택이 집행에 뜻하는 바*).
 - 하위 절: [§7.1](#71-non-displacement-and-limited-binding-effect), [§7.2](#72-alignment-when-used-within-external-legal-frameworks).
 - 후속: [§5.1](#51-internal-hierarchy-for-adopters)~[§5.2](#52-stricter-external-protections)은 여기 명시된 제한적 구속력 안에서만 적용된다. [제21장 제12절](core_21.000_amendment_ratification.md#12-ratification-and-adoption)(21.000 §12)는 유일한 채택 절차다.
-- 함께 읽기: [권한 체계와 내부 위계](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)(*유효한 법원, 채택 및 거버넌스 층위 범위 내 최고규범성*). [제23장 제5절](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)(23.000 §5)(*부분 채택은 기관이 이미 지는 토지, 협의 또는 FPIC 의무를 줄여서는 안 된다*).
+- 함께 읽기: [권한 체계와 내부 위계](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)(*유효한 법원, 채택 및 거버넌스 층위 범위 내 최고규범성*). [제23장 제5절](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)(23.000 §5)(*부분 채택은 기관이 이미 지는 토지, 협의 또는 FPIC 의무를 줄여서는 안 된다*).
 </details>
 
 <br>

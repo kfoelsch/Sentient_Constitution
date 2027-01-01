@@ -16,7 +16,7 @@
   - پایین‌دست: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*تعیین جایگاه ۷–۹ محور نقض*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*اختیار انحصاری صدور ACMD نهایی*).
 - **ارجاع و خواندن:**
   - ارجاع موضوعی (مطالعه همراه الزامی): [فصل دوازدهم §۴.۵ قفل‌های ویژه](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*ارجاع قفل مسیر مشروط پرسش ۳ برای اشباع مسیر اعتراض یا فضای اطلاعاتی، فقط قفل‌های عمومی*).
-  - همراه بخوانید: [اعتراض‌پذیری](definitions/accountability_and_redress.md#defa-s17-contestability) و [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) در **فصل سوم**. هرجا قابلیت استفاده از مسیر اعتراض و انتشار اهمیت مادی دارند.
+  - همراه بخوانید: [اعتراض‌پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) و [شفافیت](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) در **فصل سوم**. هرجا قابلیت استفاده از مسیر اعتراض و انتشار اهمیت مادی دارند.
   - عملیات مجمع: [فصل پانزدهم §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) تا [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) برای اولویت‌بندی پذیرش، ادغام و رسیدگی نمایندگی.
 - **الگوی متمایز:**
   - الگوی متمایز: [§4.3](#43-info-sphere-zone-flooding) اشباع فضای اطلاعاتی را پوشش می‌دهد.
@@ -26,8 +26,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریف‌ها (O · M · A · C)</span></strong></summary>
 
-- [اعتراض‌پذیری](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [انصاف رویه‌ای](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [اعتراض‌پذیری](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [انصاف رویه‌ای](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 

@@ -16,8 +16,8 @@ Hệ thống tạo thêm điều nó tưởng thưởng ([Điều hệ thống t
 
 - Lời mở đầu:
   - [Bộ bốn hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành tố chương này thực hiện:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): lệnh chỉ được tính là thi hành khi hành động hoặc kiềm chế được yêu cầu thực sự xảy ra;
-    - [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness): biện pháp được lệnh phải được thực hiện không trì hoãn vô hạn;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): lệnh chỉ được tính là thi hành khi hành động hoặc kiềm chế được yêu cầu thực sự xảy ra;
+    - [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): biện pháp được lệnh phải được thực hiện không trì hoãn vô hạn;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu chương này phục vụ:
     - [Phồn thịnh](core_00.000_preamble.md#flourishing): hữu cảm nhận được biện pháp khắc phục họ có quyền hưởng;
     - [Tính liên tục](core_00.000_preamble.md#continuity): gây hại không còn có lợi, qua đó bảo vệ hệ thống chung;

@@ -51,7 +51,7 @@
 - Forum **Integritas** tetap menjadi forum utama resmi untuk Catatan Sertifikasi Sistem atau Institusi kecuali penyaluran menurut kepentingan utama, perlindungan terhadap pengadilan diri sendiri, atau sertifikasi menugaskan pertanyaan komponen ke tempat lain.
 Bila sistem memiliki paparan ekologis material, ketergantungan prasyarat lingkungan, beban siklus hidup, kewajiban pemulihan, atau risiko ekologis yang wajar diperkirakan, penentuan komponen keselarasan lingkungan oleh keluarga forum **Lingkungan** berupa persetujuan atau keberatan diperlukan sebelum sertifikasi akhir, validasi, sertifikasi ulang, atau pelepasan material dari kondisi lingkungan. Koordinasi pemimpin **Integritas** tidak boleh menyelesaikan hal-hal itu selama keberatan Forum Lingkungan yang tepat waktu, syarat pemulihan, atau pertanyaan lingkungan untuk diputuskan belum terselesaikan.
 Sertifikasi dan validasi harus berbasis bukti, dapat digugat, dan dapat ditelusuri menurut **Subinti 3-A sampai 3-C**, **Bab Sepuluh**, **Bab Empat**, dan **[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*Lembar pelaksanaan sertifikasi keselarasan sistem*).
-Hasil dan [putusan mengikat](definitions/accountability_and_redress.md#defa-s14-binding-order) dapat meliputi:
+Hasil dan [putusan mengikat](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) dapat meliputi:
   - pengakuan;
   - pengakuan bersyarat;
   - remediasi;

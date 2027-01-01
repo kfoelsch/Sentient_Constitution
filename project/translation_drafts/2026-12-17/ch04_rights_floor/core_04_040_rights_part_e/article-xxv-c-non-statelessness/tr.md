@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
 
-- [Vatansız bırakmama](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Vatansız bırakmama](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 <br>
@@ -36,10 +36,10 @@ Haklar ancak onları korumakla yükümlü bir hükümet veya topluluk varsa işl
 - **Güvence:** Hiçbir sentient, aşağıdakileri yapacak bir rejimden yoksun bırakılamaz:
   - temel Hak Tabanı'nı tanımak;
   - **Madde XXVIII** (*Standing ve Katılım Durumu*) uyarınca standing'ini karara bağlamak; ve
-  - [Giderim ve Düzeltme](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) yolları sağlamak.
+  - [Giderim ve Düzeltme](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) yolları sağlamak.
 
-  Her işlev yalnızca biçimsel değil, gerçek olmalıdır: sentient'in erişebileceği ve kendisini dinleyecek bir forum üzerinden yürümelidir. Bu, **sıfır rejimli tanıma boşluğunu önleme tabanı**dır ve [Sentient'leri Dışlamama](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) uyarınca uygulanır.
-- **Tanıma, ev sahipliği veya vatandaşlık değildir:** Tanıma, bir rejimin yukarıdaki üç işlevin sorumluluğunu üstlenmesidir. Tanıma tek başına sentient'e o rejimde ikamet etme, ev sahipliği altında bulunma veya tam yerel bölgesel siyasal hak sahibi olma hakkı vermez; Bölüm Üç'teki [tanıma ile ev sahipliği arasındaki fark](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) ile uyumludur. Coğrafyadan bağımsız katılım ve katkı için tanımanın ne sağladığı **Madde XXV-E** (*Tanınan Sentient'ler ve Bölge Dışı Katılım*) içindedir.
+  Her işlev yalnızca biçimsel değil, gerçek olmalıdır: sentient'in erişebileceği ve kendisini dinleyecek bir forum üzerinden yürümelidir. Bu, **sıfır rejimli tanıma boşluğunu önleme tabanı**dır ve [Sentient'leri Dışlamama](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) uyarınca uygulanır.
+- **Tanıma, ev sahipliği veya vatandaşlık değildir:** Tanıma, bir rejimin yukarıdaki üç işlevin sorumluluğunu üstlenmesidir. Tanıma tek başına sentient'e o rejimde ikamet etme, ev sahipliği altında bulunma veya tam yerel bölgesel siyasal hak sahibi olma hakkı vermez; Bölüm Üç'teki [tanıma ile ev sahipliği arasındaki fark](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) ile uyumludur. Coğrafyadan bağımsız katılım ve katkı için tanımanın ne sağladığı **Madde XXV-E** (*Tanınan Sentient'ler ve Bölge Dışı Katılım*) içindedir.
 
 **Kapsam dışında kalanlar:**
 

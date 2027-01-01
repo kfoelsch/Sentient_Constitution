@@ -425,6 +425,14 @@
     {
       "name": "survey identity period",
       "owner": "Public Safety Office §6.2"
+    },
+    {
+      "name": "signing pause",
+      "owner": "Public Contracting Office §4.6"
+    },
+    {
+      "name": "contract payment period",
+      "owner": "Public Contracting Office §8.1"
     }
   ],
   "scaled_windows": [

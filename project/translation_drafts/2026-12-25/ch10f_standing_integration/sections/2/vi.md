@@ -26,8 +26,8 @@ Tiểu lõi 10-B và 10-D xác lập điều xảy ra và mức độ quan trọ
 
 - Lời nói đầu:
   - [Bộ Tứ Hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành phần tệp đảm trách:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): hệ quả của phép đo công bằng, có thứ tự và truy nguyên được;
-    - [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness): hệ quả theo thứ tự định sẵn, không trì hoãn vô hạn;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): hệ quả của phép đo công bằng, có thứ tự và truy nguyên được;
+    - [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): hệ quả theo thứ tự định sẵn, không trì hoãn vô hạn;
   - [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu tệp phục vụ:
     - [Phồn vinh](core_00.000_preamble.md#flourishing): trợ giúp và tổn hại tách biệt để không ai che tổn hại bằng công lao;
     - [Tính liên tục](core_00.000_preamble.md#continuity): thứ tự dự đoán được ngăn địa vị trôi lệch theo thời gian;

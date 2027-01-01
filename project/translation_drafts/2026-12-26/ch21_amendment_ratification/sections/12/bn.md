@@ -13,7 +13,7 @@
 - পূর্বসূত্র: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) হেফাজতের বৈধতা; [দ্বাবিংশ অধ্যায় §5.1](core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (22.000 §5.1)গ্রহণকারীদের অভ্যন্তরীণ স্তরবিন্যাস.
 - উপবিভাগ: [§12.1](#121-deliberate-adoption)–[§12.3](#123-joining-by-additional-parties).
 - পরবর্তী সূত্র: [§3](#3-amendment-procedure-requirements) বিজ্ঞপ্তি ও কার্যকারিতার নথি.
-- সঙ্গে পড়ুন: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*ব্যবস্থা শ্রেণিবিন্যাসের পদ্ধতি*) এবং [উপমূল 8-A — ব্যবস্থার শ্রেণিবিন্যাস](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** §১২.১-এ উল্লিখিত শ্রেণিবিন্যাস; [তৃতীয় অধ্যায় *সংকলন*](definitions/corpus_and_authority.md#defi13-corpus)।
+- সঙ্গে পড়ুন: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*ব্যবস্থা শ্রেণিবিন্যাসের পদ্ধতি*) এবং [উপমূল 8-A — ব্যবস্থার শ্রেণিবিন্যাস](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** §১২.১-এ উল্লিখিত শ্রেণিবিন্যাস; [তৃতীয় অধ্যায় *সংকলন*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)।
 </details>
 
 <br>

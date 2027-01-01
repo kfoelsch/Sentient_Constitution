@@ -32,7 +32,7 @@
     - ساختار پاداش خود را تغییر می‌دهد، اگر آن ساختار باعث یافته شده باشد؛
     - دارندهٔ منصبی را که غیر اصیل تشخیص داده شده، مطابق [زیربخش 9-B §4 ارزیابی گواهی کل نهاد](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (مورد 7) جایگزین یا افشا می‌کند (برای نمونه، دارنده‌ای که به‌جای کنترل‌گر افشانشده‌ای عمل می‌کند)؛
   - **کرسی‌ها، منشور نهاد و سامانه‌ها:**
-    - جایگاه مستقل را در [نقشهٔ نقش‌های منشور](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) خود بازمی‌گرداند؛
+    - جایگاه مستقل را در [نقشهٔ نقش‌های منشور](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) خود بازمی‌گرداند؛
     - منشور نهادی یا مجموعهٔ سیستم‌هایش را اصلاح می‌کند؛ و
     - در قبال هر سیستمی پاسخ می‌دهد که یافتهٔ مربوط به علت آن به نهاد بازمی‌گردد ([زیربخش 9-F §4.5 سرایت از گواهی‌های سیستم](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **توان:** افزون بر عوامل [زیربخش 8-D §4.3.2 توان](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity)، مجمع‌ها بررسی می‌کنند که آیا:

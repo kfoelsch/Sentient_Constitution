@@ -13,8 +13,8 @@
 - 上游：
   - [第3节](#3-authorization-and-legitimacy-of-governing-authority)的授权前提；
   - [第三章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)（3.000）的定义视角涉及
-  - [认识诚信](definitions/truth_and_publication.md#defo21-epistemic-integrity)、
-  - [重大性](definitions/materiality_and_scrutiny.md#defo-s16-materiality)及联邦背景下的相关定义。
+  - [认识诚信](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)、
+  - [重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality)及联邦背景下的相关定义。
 - 下游：正当性的充分性与[第5节](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate)相联系，适用时可观察的诚信为[子核心10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)（S10-B）下的**轴线I / II**评估提供依据。
 - 参阅：[子核心3-A至3-C](subcore_03.010_definition_structure.md)中定义对结果、可观察性及上述核验要求的可追溯性。
 </details>

@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- पूर्वसंदर्भ: [क्षेत्रविशिष्ट महत्त्व](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [प्रकरण 5 §3 प्रणाली व संस्थात्मक सनदा कधी आवश्यक](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- पूर्वसंदर्भ: [क्षेत्रविशिष्ट महत्त्व](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [प्रकरण 5 §3 प्रणाली व संस्थात्मक सनदा कधी आवश्यक](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - सोबत वाचा: [प्रकरण 6 §7 प्रमाणबद्धता व सामायिक आयोजन](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -21,7 +21,7 @@
 
 *सोप्या शब्दांत: लहान व्यवसाय स्वतःचे व्यवहार चालवतो. रेषा ओलांडणाऱ्या कृतीसाठीच घटनात्मक पदांची गरज असते आणि वारंवार लागू केलेले धोरण एकदाच मोजले जाते.*
 
-एक किंवा काही सचेतन घटक चालवत असलेला लहान व्यवसाय [क्षेत्रविशिष्ट महत्त्व](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) नुसार एखादी कृती मर्यादा ओलांडत नाही तोपर्यंत घटनात्मक पदे न ठेवता स्वतःचे व्यवहार ठरवतो.
+एक किंवा काही सचेतन घटक चालवत असलेला लहान व्यवसाय [क्षेत्रविशिष्ट महत्त्व](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) नुसार एखादी कृती मर्यादा ओलांडत नाही तोपर्यंत घटनात्मक पदे न ठेवता स्वतःचे व्यवहार ठरवतो.
 
 - **स्वतःचे निर्णय:** व्यवसाय बाजाराच्या अटी घडवू शकत नसल्यास आणि त्याच्याशी व्यवहार करणारे दूर जाऊ शकत असल्यास या महत्त्वपूर्ण बंधनकारक कृती नाहीत:
   - तो काय बनवतो किंवा विकतो;

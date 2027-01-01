@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Eighteen** (*Enforcement*) — how the [binding orders](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) that the standing pipeline, forums, and certification processes produce are carried out, by whom, and how that carrying out is kept from being avoided or delayed. It follows [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) and [Chapter Sixteen Forum Families, Escalation, Timely Resolution, and Support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support), which say who decides, and it is read before [Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement), which adds special-enforcement rules, and [Chapter Nineteen Governance](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), which governs the authority that carries binding orders out. Chapter numbering and cross-references match the registry in `tools/architecture/chapter_numbers.json`.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Eighteen** (*Enforcement*) — how the [binding orders](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) that the standing pipeline, forums, and certification processes produce are carried out, by whom, and how that carrying out is kept from being avoided or delayed. It follows [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) and [Chapter Sixteen Forum Families, Escalation, Timely Resolution, and Support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support), which say who decides, and it is read before [Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement), which adds special-enforcement rules, and [Chapter Nineteen Governance](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), which governs the authority that carries binding orders out. Chapter numbering and cross-references match the registry in `tools/architecture/chapter_numbers.json`.
 >
 > - **Constitutional owner:** how a binding order becomes real: who carries it out, when, and what stops it from being dodged, delayed, or quietly dropped.
 > - **Anti-relocation rule:** this chapter does not restate how binding orders are reached or who rules on disputes. The chapters that produce them keep their rules, and [§1](#1-purpose-role-and-scope) states what this chapter covers and leaves.
@@ -42,13 +42,13 @@
 
 <br>
 
-Chapter Eighteen (*Enforcement*) is the constitutional owner of **how [binding orders](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) are carried out**: who may do it, within what time, and the safeguards that keep them from being avoided or delayed.
+Chapter Eighteen (*Enforcement*) is the constitutional owner of **how [binding orders](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) are carried out**: who may do it, within what time, and the safeguards that keep them from being avoided or delayed.
 
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: earlier chapters decide what happened and what follows, and the forum chapter says who rules on disputes. This chapter is about what comes next: making sure every binding order is carried out, on time, by someone, and that it cannot be dodged.*
 
-**Purpose:** Chapter Eighteen (*Enforcement*) states how the [binding orders](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) of the standing pipeline, forum review, and certification processes are carried out, so that a binding order counts only when it is actually delivered.
+**Purpose:** Chapter Eighteen (*Enforcement*) states how the [binding orders](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) of the standing pipeline, forum review, and certification processes are carried out, so that a binding order counts only when it is actually delivered.
 
 **Role:** Where this chapter sits:
 
@@ -90,8 +90,8 @@ A system gets more of whatever it rewards ([What Systems Reward](core_00.000_pre
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): a binding order counts as carried out only when the required action or restraint has actually occurred;
-    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): ordered remedies are delivered without open-ended delay;
+    - [Accountability](z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability): a binding order counts as carried out only when the required action or restraint has actually occurred;
+    - [Timeliness](z_subcore_definitions/subcore_03.apex_timeliness_leg.md#timeliness): ordered remedies are delivered without open-ended delay;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients receive the remedies they are owed;
     - [Continuity](core_00.000_preamble.md#continuity): harm stops paying, which protects shared systems;
@@ -108,9 +108,9 @@ A system gets more of whatever it rewards ([What Systems Reward](core_00.000_pre
 
 *In plain terms: anything a forum or the standing pipeline orders someone to do must be done, starting from a stated moment. Asking for review does not pause it unless a forum says so.*
 
-This section says which [binding orders](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) must be carried out and from what moment they bind.
+This section says which [binding orders](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) must be carried out and from what moment they bind.
 
-- **What counts as a binding order:** a [binding order](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) is any of the following that requires someone to act or to stop acting:
+- **What counts as a binding order:** a [binding order](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) is any of the following that requires someone to act or to stop acting:
   - **Standing and violation directives:**
     - [Chapter Thirteen §3 Final Standing Effect](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect): a final standing effect;
     - [Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction): a remedy or correction order; and
@@ -119,7 +119,7 @@ This section says which [binding orders](z_subcore_definitions/accountability_an
     - [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden): a forum order, including an interim or emergency measure; and
     - a certification outcome that requires a system or institution to act.
 - **From when:** an interim or emergency measure binds when it is issued. Any other binding order binds from the date it states, or, where it states none, from the date it becomes final.
-- **Review does not pause it:** a pending challenge, appeal, or secondary review does not suspend a binding order unless the forum hearing it orders a [Freeze](z_subcore_definitions/accountability_and_redress.md#defa-s112-freeze), with stated reasons and a defined lifting condition (bounded by [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) anti-delay limits).
+- **Review does not pause it:** a pending challenge, appeal, or secondary review does not suspend a binding order unless the forum hearing it orders a [Freeze](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze), with stated reasons and a defined lifting condition (bounded by [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) anti-delay limits).
 
 <a id="4-who-carries-out-binding-orders"></a>
 ### 4. Who Carries Out Binding Orders

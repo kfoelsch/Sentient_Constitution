@@ -25,9 +25,9 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైలుకు సంబంధించిన స్తంభాలు:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): సంస్థ తన నియంత్రణలో లేని స్థానాలకు జవాబుదారీ.
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): స్వతంత్ర ఫోరంలు సమీక్షలో ప్రతి భాగానికి నాయకత్వం వహించి ధ్రువీకరిస్తాయి.
-    - [Participation](definitions/apex_participation_leg.md#participation): ప్రభావిత సభ్యులు, సిబ్బంది, వినియోగదారులు, సముదాయాలు అవసరమైతే పేర్లు వెల్లడించకుండా సాక్ష్యాలు సమర్పిస్తారు.
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): సంస్థ తన నియంత్రణలో లేని స్థానాలకు జవాబుదారీ.
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): స్వతంత్ర ఫోరంలు సమీక్షలో ప్రతి భాగానికి నాయకత్వం వహించి ధ్రువీకరిస్తాయి.
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): ప్రభావిత సభ్యులు, సిబ్బంది, వినియోగదారులు, సముదాయాలు అవసరమైతే పేర్లు వెల్లడించకుండా సాక్ష్యాలు సమర్పిస్తారు.
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైలు సేవ చేసే రెండు లక్ష్యాలు:
     - [Flourishing](core_00.000_preamble.md#flourishing): చైతన్య జీవులు సంస్థ ధ్రువీకృత స్థితిపై ఆధారపడవచ్చు.
     - [Continuity](core_00.000_preamble.md#continuity): లోపాలు సంస్థ వ్యవస్థలకు వ్యాపించకముందే వాటిని గుర్తించి సరిచేస్తారు.

@@ -25,9 +25,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): звенья, охватываемые файлом:
-    - [Участие](definitions/apex_participation_leg.md#participation): создатели решают, раскрывать ли произведение, как и кому;
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): каждое коммерческое предоставление прав записывается и его условия исполнимы;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): записи предоставления прав можно проверить;
+    - [Участие](definitions/subcore_03.apex_participation_leg.md#participation): создатели решают, раскрывать ли произведение, как и кому;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): каждое коммерческое предоставление прав записывается и его условия исполнимы;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): записи предоставления прав можно проверить;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит файл:
     - [Процветание](core_00.000_preamble.md#flourishing): чувствующие существа свободно творят и получают долю дохода от произведений;
     - [Преемственность](core_00.000_preamble.md#continuity): произведения остаются доступными и не исчезают при прекращении деятельности держателя;

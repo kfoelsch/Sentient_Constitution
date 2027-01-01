@@ -22,9 +22,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
-- पूर्ववर्ती: [§3](#3-four-seat-constitutional-requirement); [भौतिक दाँव](core_00.000_preamble.md#material-stake); [आवश्यकता](definitions/harm_and_proportionality.md#defa-i6-necessity); [आनुपातिकता](definitions/harm_and_proportionality.md#defa-i7-proportionality).
+- पूर्ववर्ती: [§3](#3-four-seat-constitutional-requirement); [भौतिक दाँव](core_00.000_preamble.md#material-stake); [आवश्यकता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity); [आनुपातिकता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality).
 - अनुवर्ती: [S10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records); [CJS-23.110 §4](corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md#cjs-23110-4-class-scaled-seat-staffing-and-competency-redundancy) (*वर्गानुसार सीट कर्मचारी व्यवस्था और क्षमता अतिरेक*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*कार्यात्मक पृथक्करण और सीट स्थापन*).
-- साथ पढ़ें: [टालने योग्य भार](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*अवनयन-रोधी प्रक्रिया*).
+- साथ पढ़ें: [टालने योग्य भार](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden); [§3.3](core_02.000_values_principles.md#33-anti-degrading-process) (*अवनयन-रोधी प्रक्रिया*).
 
 </details>
 

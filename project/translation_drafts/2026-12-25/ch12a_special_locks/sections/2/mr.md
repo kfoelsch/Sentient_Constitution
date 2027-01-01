@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलमधील घटक
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): प्रत्येक कुलूप केवळ पडताळलेल्या उल्लंघन निष्कर्षाला लागू होते व काय उठवेल ते नमूद करते;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): प्रत्येक कुलपाचे पुनरावलोकन ते ज्या संस्थेची अखंडता जपते तिच्याबाहेर होते;
-    - [सहभाग](definitions/apex_participation_leg.md#participation): कोणतेही कुलूप बोलणे, ऐकले जाणे किंवा आक्षेप व निवारण मार्ग बंद करत नाही;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रत्येक कुलूप केवळ पडताळलेल्या उल्लंघन निष्कर्षाला लागू होते व काय उठवेल ते नमूद करते;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): प्रत्येक कुलपाचे पुनरावलोकन ते ज्या संस्थेची अखंडता जपते तिच्याबाहेर होते;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): कोणतेही कुलूप बोलणे, ऐकले जाणे किंवा आक्षेप व निवारण मार्ग बंद करत नाही;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांची सेवा करते ती
     - [भरभराट](core_00.000_preamble.md#flourishing): अवलंबित, हितधारक व जनता त्याच हानीच्या पुनरावृत्तीपासून संरक्षित होतात;
     - [सातत्य](core_00.000_preamble.md#continuity): मंच, प्रमाणन व विसर्जन आदेश नाव बदलून किंवा प्रतिनिधीने चुकवता येत नाहीत;

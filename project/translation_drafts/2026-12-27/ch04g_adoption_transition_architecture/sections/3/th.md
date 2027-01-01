@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ที่มา</span></strong></summary>
 
 - ต้นทาง: [มาตรา XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*ธรรมาภิบาลการเปลี่ยนผ่านการรับรอง ความต่อเนื่อง และการตั้งฐานใหม่*) และ [มาตรา XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*ผู้มีการรับรู้ที่ได้รับการยอมรับและการมีส่วนร่วมที่ไม่อิงอาณาเขต*)
-- อ่านร่วมกับ: [จุดผ่านการเปลี่ยนผ่านการรับรอง](definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)
+- อ่านร่วมกับ: [จุดผ่านการเปลี่ยนผ่านการรับรอง](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate)
 
 </details>
 

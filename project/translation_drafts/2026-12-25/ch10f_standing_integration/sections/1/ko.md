@@ -23,7 +23,7 @@
 
 **목적:** 10-F는 지위 처리의 질문 3인 검증된 지위 기록에서 무엇이 뒤따르는지 답한다. [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)은 일어난 일(질문 1)을 확정하고 [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it)은 얼마나 좋거나 나빴는지(질문 2) 측정한다. 이 파일은 둘을 고정하고 [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad)와 [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims)을 적용해 검증 기록을 결과로 연결한다.
 
-**[gated pathway](definitions/standing.md#defa35-gated-pathway)**은 지위 효과가 열거나 제한하거나 닫을 수 있는 특정 역할, 특권 또는 접근으로, 운영 투표, 기관 권한 보유, 포럼 봉사 등이 있다. [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)은 유형을 열거한다.
+**[gated pathway](definitions/subcore_03.accountability_standing.md#defa35-gated-pathway)**은 지위 효과가 열거나 제한하거나 닫을 수 있는 특정 역할, 특권 또는 접근으로, 운영 투표, 기관 권한 보유, 포럼 봉사 등이 있다. [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks)은 유형을 열거한다.
 
 **역할:** 이 파일의 위치는 다음과 같다.
 

@@ -29,7 +29,7 @@
   - التكرار؛
   - الإهمال؛
   - الواجب؛
-  - [واجب المقاومة](definitions/capture_and_resistance.md#defa-i2-duty-to-resist)؛ أو
+  - [واجب المقاومة](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist)؛ أو
   - التهرب.
 - **What character may do:**
   - قد يشكل النطاق والتدقيق والضمانات والمراجعة، ولكن فقط حين يتحقق من هذا الطابع على نحو مستقل.

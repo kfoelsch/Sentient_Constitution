@@ -12,7 +12,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
-- முன்னோடி: [துறை சார்ந்த முக்கியத்துவம்](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [அத்தியாயம் 5 §3 அமைப்பு மற்றும் நிறுவனச் சாசனங்கள் எப்போது தேவை](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- முன்னோடி: [துறை சார்ந்த முக்கியத்துவம்](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [அத்தியாயம் 5 §3 அமைப்பு மற்றும் நிறுவனச் சாசனங்கள் எப்போது தேவை](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - உடன் வாசிக்கவும்: [அத்தியாயம் 6 §7 விகிதாசார அளவிடுதலும் ஒருங்கிணைந்த ஏற்பாடும்](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -21,7 +21,7 @@
 
 *எளிய சொற்களில், சிறு வணிகம் தன் விவகாரங்களைத் தானே நடத்துகிறது. எல்லையைக் கடக்கும் செயலுக்கு மட்டுமே அரசியலமைப்புப் பதவிகள் தேவை. மீண்டும் மீண்டும் பயன்படுத்தும் கொள்கை ஒருமுறை கணக்கிடப்படுகிறது.*
 
-ஓர் உணர்வுள்ள உயிரோ சிலரோ நடத்தும் சிறு வணிகம் [துறை சார்ந்த முக்கியத்துவம்](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) படி ஒரு செயல் எல்லையைக் கடக்கும் வரை அரசியலமைப்புப் பதவிகளை அமைக்காமல் தன் விவகாரங்களைத் தீர்மானிக்கிறது:
+ஓர் உணர்வுள்ள உயிரோ சிலரோ நடத்தும் சிறு வணிகம் [துறை சார்ந்த முக்கியத்துவம்](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) படி ஒரு செயல் எல்லையைக் கடக்கும் வரை அரசியலமைப்புப் பதவிகளை அமைக்காமல் தன் விவகாரங்களைத் தீர்மானிக்கிறது:
 
 - **அதன் சொந்த முடிவுகள்:** சந்தையின் விதிமுறைகளை வணிகம் வடிவமைக்க முடியாதபோதும் அதனுடன் தொடர்புடையவர்கள் விலகிச் செல்ல முடியும்போதும் இவை முக்கியமாகப் பிணைக்கும் செயல்கள் அல்ல:
   - அது தயாரிப்பது அல்லது விற்பது;

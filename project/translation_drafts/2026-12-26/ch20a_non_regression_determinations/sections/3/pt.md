@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreio</span></strong></summary>
 
 - A montante: [Capítulo Vinte §3 Piso de Não Regressão](core_19.000_non_regression.md#3-non-regression-floor).
-- Ler com: [Minoria](definitions/community_and_fairness.md#defp-i7-minority).
+- Ler com: [Minoria](definitions/subcore_03.participation_community_and_fairness.md#defp-i7-minority).
 
 </details>
 
@@ -23,7 +23,7 @@ Uma mudança que fortalece a proteção de uma classe abrangida e enfraquece a d
 
 - **Mínimos primeiro:** uma mudança nunca pode levar qualquer classe abaixo do mínimo garantido a cada ser senciente por uma proteção em [Capítulo Vinte §3 Piso de Não Regressão](core_19.000_non_regression.md#3-non-regression-floor). Isso é enfraquecimento material para essa classe, independentemente do efeito sobre outra.
 - **Minoria favorecida por padrão:** acima desses mínimos, a mudança falha se enfraquece a proteção da minoria para fortalecer a de outra classe. Não falha por esta regra se enfraquece uma classe que não é a minoria para fortalecer a minoria.
-- **Quem é a minoria:** [Minoria](definitions/community_and_fairness.md#defp-i7-minority) a define como a classe com menor poder de mercado ou institucional, presumindo incluídos grupos afetados por dependência e de alto risco e grupos definidos por Característica Protegida e sujeitos a desvantagem na questão. Nos demais casos, é a classe menor, julgada pelos efeitos reais e não pelos rótulos.
+- **Quem é a minoria:** [Minoria](definitions/subcore_03.participation_community_and_fairness.md#defp-i7-minority) a define como a classe com menor poder de mercado ou institucional, presumindo incluídos grupos afetados por dependência e de alto risco e grupos definidos por Característica Protegida e sujeitos a desvantagem na questão. Nos demais casos, é a classe menor, julgada pelos efeitos reais e não pelos rótulos.
 - **Superação da regra:** só se pode afastar a regra quando a decisão publicada mostra que a classe minoritária mantém o núcleo da proteção e não fica materialmente pior. O proponente deve nomear as classes de cada lado na justificação exigida por [Capítulo Vinte e um §5 Ônus da Justificação e Rastreabilidade Pública](core_20.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability), e o **Fórum Constitucional** decide segundo §4 (*Quem Decide*).
 
 <a id="4-who-decides"></a>

@@ -32,7 +32,7 @@
       - 설립 점검이나 인증을 통과하는 것,
   - 신고나 거부가 해당 기관 또는 기업과 관련된 경우 보호받는 신고자나 불법·위헌 지시를 거부한 지성체에게 수단과 관계없이 보복하는 행위,
 - **억압과 보상:**
-  - 기관이나 기업을 통해 이루어진 [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) 신고를 억압·은폐하거나 접수를 거부하는 행위. [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 선을 넘었다는 내부자의 신고도 포함한다. 또는
+  - 기관이나 기업을 통해 이루어진 [Protected Reporting (Whistleblowing)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) 신고를 억압·은폐하거나 접수를 거부하는 행위. [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 선을 넘었다는 내부자의 신고도 포함한다. 또는
   - [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards)에 따른 통지 후 기관이나 기업을 통해 받은 불일치 보상을 알면서 보유하는 행위.
 
 **제한으로 차단되는 것**
@@ -47,7 +47,7 @@
 - **이것만으로 제한되지 않는 것:**
   - **다른 기관과 지분:**
     - 제한 경로 밖의 기관이나 기업을 설립하거나 이끄는 것,
-    - 해당 기관을 포함한 기관이나 기업에 가입·근무하거나 서비스를 받거나 통치·통제·소유 권한이 없는 역할의 [이해관계자](definitions/collective_choice_and_association.md#defp-s61-stakeholder)이 되는 것,
+    - 해당 기관을 포함한 기관이나 기업에 가입·근무하거나 서비스를 받거나 통치·통제·소유 권한이 없는 역할의 [이해관계자](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder)이 되는 것,
   - **기관, 보유분 및 최저선:**
     - 다른 적법한 권한자가 이끌 수 있는 기관이나 기업 자체의 존재 또는 운영,
     - 통제권·투표권·임명 발언권이 없는 수동적 보유분. 다만 거기서 지급할 구제는 계속 징수할 수 있다. 또는

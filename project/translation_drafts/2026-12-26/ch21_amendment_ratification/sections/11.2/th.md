@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">ร่องรอย</span></strong></summary>
 
 - ก่อนหน้า [§11.1](#111-effect-of-an-invalidity-finding) ผลของคำวินิจฉัย
-- ขั้นต่อไป [การเก็บรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation) และช่องทางเยียวยาตาม [ความสามารถในการคัดค้าน](definitions/accountability_and_redress.md#defa-s17-contestability)
+- ขั้นต่อไป [การเก็บรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) และช่องทางเยียวยาตาม [ความสามารถในการคัดค้าน](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability)
 </details>
 
 <br>
@@ -20,5 +20,5 @@
 
 เมื่อวินิจฉัยว่าไม่ชอบ ผู้รับรองต้องเผยแพร่แผนเยียวยาที่มีกำหนดเวลาซึ่ง:
 - คืนการคุ้มครองเดิมที่ใช้บังคับหรือการคุ้มครองที่ชอบด้วยกฎหมายและเข้มกว่า
-- รักษาหลักฐานตาม [การเก็บรักษาหลักฐาน](definitions/transparency_and_audit.md#defo13-evidence-preservation) และร่องรอยการตรวจสอบ
+- รักษาหลักฐานตาม [การเก็บรักษาหลักฐาน](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) และร่องรอยการตรวจสอบ
 - จัดช่องทางเยียวยาที่โต้แย้งได้ตามสัดส่วนผลกระทบและการพึ่งพา

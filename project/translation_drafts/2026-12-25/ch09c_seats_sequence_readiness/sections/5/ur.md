@@ -32,7 +32,7 @@
     - جہاں اس کے اپنے انعامی ڈھانچے نے نتیجہ پیدا کیا ہو، اسے بدل رہا ہے؛
     - [ذیلی باب 9-B §4 پورے ادارے کی توثیق کی جانچ](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (نکتہ 7) کے تحت ایسے عہدے دار کو بدل رہا ہے یا ظاہر کر رہا ہے جسے غیر اصیل پایا گیا ہو (مثلاً ایسا عہدے دار جو کسی غیر ظاہر کردہ کنٹرولر کا نمائندہ ہو)؛
   - **نشستیں، ادارے کا منشور اور نظام:**
-    - اپنے [منشور کا کرداروں کا نقشہ](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) میں نشست کی آزاد تعیناتی بحال کر رہا ہے؛
+    - اپنے [منشور کا کرداروں کا نقشہ](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) میں نشست کی آزاد تعیناتی بحال کر رہا ہے؛
     - اپنے ادارہ جاتی منشور یا نظاموں کے مجموعے کی اصلاح کر رہا ہے؛ اور
     - ایسے کسی نظام کے لیے جواب دے رہا ہے جس کی سبب سے متعلق جانچ کا سراغ ادارے تک پہنچا ہو ([ذیلی باب 9-F §4.5 نظام کی توثیق کا سلسلہ](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications))۔
 - **صلاحیت:** [ذیلی باب 8-D §4.3.2 صلاحیت](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity) کے عوامل کے علاوہ، فورم دیکھتے ہیں کہ آیا:

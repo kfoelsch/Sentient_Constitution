@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">出典</span></strong></summary>
 
 - 上流：[第XXXIII条](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)（*採用移行の統治、継続性、基準の再設定*）。
-- 併読：[採用移行](definitions/adoption_and_transition.md#defc-i2-adoption-transition)。
+- 併読：[採用移行](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition)。
 
 </details>
 
@@ -39,7 +39,7 @@
 **根拠：**
 
 - 前文：
-  - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims) — [繁栄](definitions/apex_flourishing_aim.md#flourishing-constitutional)と[継続性](definitions/apex_continuity_aim.md#continuity-aim-constitutional)；
+  - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims) — [繁栄](definitions/subcore_03.apex_flourishing_aim.md#flourishing-constitutional)と[継続性](definitions/subcore_03.apex_continuity_aim.md#continuity-aim-constitutional)；
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad) — 参加、監督、説明責任、適時性；
 - 第二章の原則：
   - [§3 基礎的目的：福利](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim)；および

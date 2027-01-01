@@ -11,7 +11,7 @@
 
 Diễn đàn làm việc với bốn loại hồ sơ và không loại nào tự thay đổi tư cách của ai:
 
-- **[hồ sơ vụ việc diễn đàn](definitions/forums_and_routing.md#defa25-forum-case-record)** là tệp của diễn đàn về tranh chấp. Hồ sơ theo dõi:
+- **[hồ sơ vụ việc diễn đàn](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)** là tệp của diễn đàn về tranh chấp. Hồ sơ theo dõi:
   - các yêu cầu;
   - chứng cứ;
   - lựa chọn định tuyến;
@@ -19,7 +19,7 @@ Diễn đàn làm việc với bốn loại hồ sơ và không loại nào tự
   - câu hỏi cần quyết định; và
   - kết luận cuối cùng trong vụ.
 - **Hồ sơ Chứng nhận Hệ thống hoặc Thể chế** nêu kết quả và giới hạn dựa vào nó. Hồ sơ được giữ theo [Tiểu lõi 8-F §3 Hồ sơ Chứng nhận Hệ thống](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) và [Tiểu lõi 9-F §3 Hồ sơ Chứng nhận Thể chế](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
-- **Hồ sơ Tư cách** là **Hồ sơ Tư cách đóng góp** hoặc **vi phạm** của Chương Mười theo [Tiểu lõi 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (xem [Hồ sơ Vị thế](definitions/standing.md#defa312-standing-record)).
+- **Hồ sơ Tư cách** là **Hồ sơ Tư cách đóng góp** hoặc **vi phạm** của Chương Mười theo [Tiểu lõi 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (xem [Hồ sơ Vị thế](definitions/subcore_03.accountability_standing.md#defa312-standing-record)).
 - **Hồ sơ Chuyển tiếp Áp dụng** là hồ sơ liên tục đã công bố của bên áp dụng về chuyển tiếp, gồm các ngưỡng, sổ Sàn Quyền và thẩm quyền tạm thời. Bên áp dụng giữ theo [Điều XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Áp dụng Theo giai đoạn và Liên tục Sàn Quyền*). Diễn đàn chỉ xem xét khi bị phản đối theo **mục 5.6** và không giữ hồ sơ.
 
 Hai quy tắc này phân biệt loại hồ sơ:

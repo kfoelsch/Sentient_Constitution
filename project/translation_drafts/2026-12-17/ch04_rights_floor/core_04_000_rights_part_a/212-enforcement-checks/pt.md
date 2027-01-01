@@ -6,7 +6,7 @@
 A aplicação depende de verificações reais, não apenas de regras no papel:
 
 - **Verificar se os sistemas funcionam**
-  - **Os sistemas são verificados antes de entrarem em operação:** a [Certificação de Alinhamento do Sistema](definitions/system_certification.md#defc-s81-system-alignment-certification) e o [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) garantem que sistemas com impacto material significativo realmente cumpram as regras antes que alguém dependa deles em grande escala.
+  - **Os sistemas são verificados antes de entrarem em operação:** a [Certificação de Alinhamento do Sistema](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) e o [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) garantem que sistemas com impacto material significativo realmente cumpram as regras antes que alguém dependa deles em grande escala.
   - **É possível contestar e auditar sistemas não confiáveis:** o **Artigo XVII** (*Direito a Sistemas Confiáveis e Dignos de Confiança*) dá aos sentientes o direito de contestar e auditar sistemas que os afetem.
 - **Contestar decisões e manter o acesso aberto**
   - **Os sentientes podem contestar decisões de certificação:** os Capítulos Oito a Dez também oferecem meios para contestar o Registro de Certificação do Sistema, exigir análise das partes interessadas e da acessibilidade, manter a sequência de supervisão e contestar decisões de alinhamento que não se sustentem.

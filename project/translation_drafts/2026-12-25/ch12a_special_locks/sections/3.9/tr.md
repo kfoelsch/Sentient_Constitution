@@ -14,7 +14,7 @@
 **Tetikleyici:** aşağıdakilerin tümü doğru olmalıdır:
 
 - ihlal bulgusu doğrulanmıştır;
-- bulgu, [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) uyarınca başkaları için önemli riskin yönetiminde aşağıdaki türlerden bir ya da daha fazla başarısızlık gösterir;
+- bulgu, [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) uyarınca başkaları için önemli riskin yönetiminde aşağıdaki türlerden bir ya da daha fazla başarısızlık gösterir;
 - başarısızlık başkalarına önemli zarar vermiş ya da onları önemli tehlikeye sokmuştur; ve
 - bulgu açıktır, zarar anlamlı biçimde giderilmemiştir ya da kilit süresi dolmamıştır.
 
@@ -31,7 +31,7 @@ Tetikleyici karşılanınca kilit zorunludur ve her alt tabakaya aynı uygulanı
 
 **Kilidin kapattığı yollar:**
 
-- **Ölçekte:** risk, [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) uyarınca başkaları için önemliyse ve taşıyıcısı C Sınıfı ya da üstüyse veya herhangi birine [Geri Döndürülemez Zarar](definitions/harm_and_proportionality.md#defa16-irreversible-harm) verebilirse *ölçektedir*.
+- **Ölçekte:** risk, [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) uyarınca başkaları için önemliyse ve taşıyıcısı C Sınıfı ya da üstüyse veya herhangi birine [Geri Döndürülemez Zarar](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) verebilirse *ölçektedir*.
 - **Kısıtlanan yol:**
   - **Görevler:** her alanda öznenin başkaları için ölçekte önemli riskin alınmasına veya yönetilmesine karar verebildiği, onayladığı, yönlendirdiği, koşul koyduğu, danışmanlık ya da denetim yaptığı veya başka biçimde etkilediği her makam, koltuk, rol, sözleşme veya düzenleme;
   - **Genişleme:** herhangi bir alanda yeni yetki alarak, bunu yapan İşletici Tarafı kurarak, yöneterek, kontrol ederek ya da sahiplenerek veya daha fazla erişim, kullanıcı, otomasyon, hız ya da kaldıraçla ölçekte önemli risk alımına başlamak veya genişletmek;

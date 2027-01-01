@@ -16,9 +16,9 @@ Genel kurallar ve bütçeler herkesi bağlar. Bu nedenle topluluğun görebildi�
 
 - Başlangıç:
   - [Anayasal dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu bölümün taşıdığı bileşenler:
-    - [Katılım](definitions/apex_participation_leg.md#participation): duyarlı varlıklar meclislerini seçer, soruları oylamaya sunabilir ve her oyu görebilir;
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): üyeler ve yürütmeler her işlem kaydında eylemlerinden sorumludur ve değiştirilebilir;
-    - [Denetim](definitions/apex_oversight_leg.md#oversight): meclisler yürütmeyi sorgular ve görevden alır, forumlar her meclis işlemini inceler;
+    - [Katılım](definitions/subcore_03.apex_participation_leg.md#participation): duyarlı varlıklar meclislerini seçer, soruları oylamaya sunabilir ve her oyu görebilir;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): üyeler ve yürütmeler her işlem kaydında eylemlerinden sorumludur ve değiştirilebilir;
+    - [Denetim](definitions/subcore_03.apex_oversight_leg.md#oversight): meclisler yürütmeyi sorgular ve görevden alır, forumlar her meclis işlemini inceler;
   - [İki anayasal amaç](core_00.000_preamble.md#two-constitutional-aims): bu bölümün hizmet ettiği iki amaç:
     - [Gelişip serpilme](core_00.000_preamble.md#flourishing): genel kurallar ve bütçeler bunlara tabi topluluklara yakın düzeyde yapılır;
     - [Süreklilik](core_00.000_preamble.md#continuity): türü belirlenmiş acil durumlar zamanında biter ve seçimler yeniden başlar, böylece öz yönetim krizden sağ çıkar;

@@ -25,9 +25,9 @@
 
 - دیباچه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): ارکان این پرونده
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): قفل‌ها و جبران‌های تأییدشده در دو سوی مرز همراه عامل مسئول می‌روند؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): تصمیم‌های اعتماد منتشر می‌شوند و انحراف از مشورت فنی با بررسی دقیق‌تر روبه‌روست؛
-    - [به‌موقع بودن](definitions/apex_timeliness_leg.md#timeliness): نظام‌های جبران برای رعایت مهلت‌های رده خود کارکنان و بودجه دارند؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): قفل‌ها و جبران‌های تأییدشده در دو سوی مرز همراه عامل مسئول می‌روند؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): تصمیم‌های اعتماد منتشر می‌شوند و انحراف از مشورت فنی با بررسی دقیق‌تر روبه‌روست؛
+    - [به‌موقع بودن](definitions/subcore_03.apex_timeliness_leg.md#timeliness): نظام‌های جبران برای رعایت مهلت‌های رده خود کارکنان و بودجه دارند؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این پرونده در خدمت آن‌هاست
     - [شکوفایی](core_00.000_preamble.md#flourishing): آسیب ترمیم می‌شود و صرفاً مجازات نمی‌شود و داده خصوصی می‌ماند؛
     - [تداوم](core_00.000_preamble.md#continuity): ظرفیت جبران پایدار است و پذیرندگان می‌توانند همکاری کنند و بعداً ادغام شوند؛

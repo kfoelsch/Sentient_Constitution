@@ -22,26 +22,26 @@
 - سياق النزاهة والحوكمة: [الفصل الخامس عشر](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) لتوجيه فئة النزاهة حيث يكون التوصيف النهائي في الفصل الرابع عشر هو المصلحة الأساسية؛ و[الفصل التاسع عشر](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) حيث تتشوه جوهريًا سلطة الحكم أو الرعاية أو شرعية الدور؛ و[الفصل الرابع](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) للحد الأدنى للحقوق حيث يؤثر سلوك إصدار أوامر غير قانونية أو غير دستورية في الحقوق المحمية أو الطعن أو المراجعة أو العلاج.
 - يُقرأ مع:
   - **المساءلة:**
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability),
-    - [الإخفاق الجماعي في المساءلة](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure),
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [الإخفاق الجماعي في المساءلة](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure),
   - **الإكراه والطعن:**
-    - [الإكراه والتلاعب](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-    - [قابلية الطعن](definitions/accountability_and_redress.md#defa-s17-contestability),
+    - [الإكراه والتلاعب](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+    - [قابلية الطعن](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
   - **الإنصاف والإبلاغ:**
-    - [الإنصاف الإجرائي](definitions/community_and_fairness.md#defp-s31-procedural-fairness), and
-    - [الإبلاغ المحمي عن المخالفات](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+    - [الإنصاف الإجرائي](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), and
+    - [الإبلاغ المحمي عن المخالفات](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
 
-- [المساءلة](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [الإخفاق الجماعي في المساءلة](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [الإكراه والتلاعب](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [قابلية الطعن](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [الإنصاف الإجرائي](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [الإبلاغ المحمي عن المخالفات](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [الإخفاق الجماعي في المساءلة](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [الإكراه والتلاعب](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [قابلية الطعن](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [الإنصاف الإجرائي](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [الإبلاغ المحمي عن المخالفات](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@
 يدخل السلوك في النطاق فقط حيث يكون له أحد الآثار الجوهرية التالية:
 
 - **الحقوق والحيازة:**
-  - توجيه أو تحريض على انتهاك الحد الأدنى للحقوق في **الفصل الرابع** أو [القيود الدستورية](definitions/corpus_and_authority.md#defi12-constitutional-constraint) أو سبل العلاج الملزمة أو مسارات الإبلاغ والطعن المحمية.
-  - تحريف الحيازة الدستورية أو التحقق أو النشر أو التدقيق أو الإفصاح أو [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation) أو سلامة السجلات، أو تجاوزها أو قمعها.
+  - توجيه أو تحريض على انتهاك الحد الأدنى للحقوق في **الفصل الرابع** أو [القيود الدستورية](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) أو سبل العلاج الملزمة أو مسارات الإبلاغ والطعن المحمية.
+  - تحريف الحيازة الدستورية أو التحقق أو النشر أو التدقيق أو الإفصاح أو [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) أو سلامة السجلات، أو تجاوزها أو قمعها.
 - **الطعن والتراجع:**
   - منع قابلية الطعن أو الرقابة أو المراجعة أو الإنفاذ أو مسارات العلاج أو تثبيطها أو تأخيرها أو إضعافها انتقائيًا.
   - إحداث تدهور الحد الأدنى للحقوق أو تراجع جوهري أو استحواذ على النظام أو التفاف بنيوي مكافئ.

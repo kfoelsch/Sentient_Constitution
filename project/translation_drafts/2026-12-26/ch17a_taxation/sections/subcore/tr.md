@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Derlemdeki yeri (işlemsel değil): dosya yapısı ve okuma kuralları</span></strong></summary>
 
-> Bu dosya **Duyarlı Varlıklar Anayasasının bir parçasıdır**: [alt çekirdek](definitions/corpus_and_authority.md#subcore) dosyasıdır ve [On yedinci Bölüm Meclisler](core_16.000_assemblies.md#chapter-seventeen-assemblies) bölümüne eklidir. Bölümle aynı güce sahiptir ve ana metin ile alt çekirdeğin geri kalanıyla tek metin olarak okunduğunda bağlayıcıdır. **Alt çekirdek 17-A** olarak 2026-11-23 tarihinde eklenmiştir.
+> Bu dosya **Duyarlı Varlıklar Anayasasının bir parçasıdır**: [alt çekirdek](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) dosyasıdır ve [On yedinci Bölüm Meclisler](core_16.000_assemblies.md#chapter-seventeen-assemblies) bölümüne eklidir. Bölümle aynı güce sahiptir ve ana metin ile alt çekirdeğin geri kalanıyla tek metin olarak okunduğunda bağlayıcıdır. **Alt çekirdek 17-A** olarak 2026-11-23 tarihinde eklenmiştir.
 >
 > **Ön bağlantı:** [On yedinci Bölüm §3 Meclislerin karar verdiği konular](core_16.000_assemblies.md#3-what-assemblies-decide) (*Vergi politikasını belirler*); vergi teşviklerini sınırlayan stratejik gelişim listesi için Alt çekirdek 7-C (*Kamu Gözetim Ofisi*).
 > **Son bağlantı:** kullanıcı ücretleri için [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Kamu geliri, harçlar, yinelenen ücretler ve faturalama bütünlüğü*); topluluğun vergilerini, oranlarını ve gelir ofisini adlandıran kabul edilmiş uygulama metni.

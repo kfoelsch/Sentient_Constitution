@@ -29,7 +29,7 @@
   - 重复；
   - 疏忽；
   - 义务；
-  - [抵抗义务](definitions/capture_and_resistance.md#defa-i2-duty-to-resist)；或
+  - [抵抗义务](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist)；或
   - 规避。
 - **性质可以影响的事项。**
   - 仅在该性质经单独核实时，方可影响范围、审查强度、保障和复核。

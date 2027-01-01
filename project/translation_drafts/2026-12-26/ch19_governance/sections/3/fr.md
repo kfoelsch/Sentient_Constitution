@@ -32,4 +32,4 @@
 
 <br>
 
-**L’autorité de gouverner** est le pouvoir de prendre ou de faire appliquer des décisions qui affectent matériellement les sentients selon cette Constitution. Elle doit reposer sur un [**mécanisme de légitimité documenté**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) choisi et publié par l’entité adoptante.
+**L’autorité de gouverner** est le pouvoir de prendre ou de faire appliquer des décisions qui affectent matériellement les sentients selon cette Constitution. Elle doit reposer sur un [**mécanisme de légitimité documenté**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) choisi et publié par l’entité adoptante.

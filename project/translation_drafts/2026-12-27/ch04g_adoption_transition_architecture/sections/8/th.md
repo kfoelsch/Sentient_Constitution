@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ที่มา</span></strong></summary>
 
 - ต้นทาง: [มาตรา XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*หน้าที่จำกัดตน หน้าที่ส่งมอบ และความพร้อมบังคับใช้*)
-- อ่านร่วมกับ: [การเริ่มใช้งานจริง](definitions/system_certification.md#defc-i18-go-live)
+- อ่านร่วมกับ: [การเริ่มใช้งานจริง](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live)
 
 </details>
 

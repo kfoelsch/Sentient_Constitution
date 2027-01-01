@@ -16,7 +16,7 @@
   - Далее: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Квалификация позиций 7–9 оси нарушений*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*Исключительное право вынести окончательную ACMD*).
 - **Направление и чтение:**
   - Тематическое направление (обязательное совместное чтение): [Глава Двенадцать §4.5 Специальные ограничения](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Направление блокировок контролируемых путей по Вопросу 3 при затоплении путей оспаривания или информационной сферы — только общие блокировки*).
-  - Читайте с [Возможность оспаривания](definitions/accountability_and_redress.md#defa-s17-contestability) и [Прозрачность](definitions/transparency_and_audit.md#defo17-transparency) в **главе третьей**, когда существенны пригодность путей оспаривания и публикация.
+  - Читайте с [Возможность оспаривания](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) и [Прозрачность](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) в **главе третьей**, когда существенны пригодность путей оспаривания и публикация.
   - Работа форумов: от [Глава Пятнадцать §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) до [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) о приемной сортировке, объединении и представительном рассмотрении.
 - **Отдельная схема:**
   - Отдельная схема: [§4.3](#43-info-sphere-zone-flooding) охватывает затопление информационной сферы.
@@ -26,8 +26,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Определения (O · M · A · C)</span></strong></summary>
 
-- [Возможность оспаривания](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Процедурная справедливость](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Возможность оспаривания](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Процедурная справедливость](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 

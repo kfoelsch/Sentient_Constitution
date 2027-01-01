@@ -41,7 +41,7 @@ Chaque passage de certification évalue ces huit éléments selon [Sous-noyau 9-
    - La [Contrainte de cohérence temporelle du Sous-noyau 8-B §4.3](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint) s’applique. Les mesures immédiates, la conformité locale et l’efficacité à court terme ne suffisent pas lorsque des dommages prévisibles à moyen ou long terme à la Sécurité, à la Vérité ou au bien-être restent sans réponse. Une structure qui rémunère des résultats à court terme à ce prix constitue un constat.
    - Les obligations institutionnelles d’intégrité des incitations restent dans **CI-4.215** (*Gestion responsable des ressources et intégrité des incitations*) et sont citées sans être répétées.
 5. **Carte des fonctions et garde :**
-   - La [Carte des fonctions de la Charte](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) nomme des fonctions qui existent, sont pourvues ou remplacées comme prévu et sont [indépendantes](definitions/governance_architecture.md#independence) de l’institution pour tout Registre de certification institutionnelle dont elle est le sujet.
+   - La [Carte des fonctions de la Charte](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) nomme des fonctions qui existent, sont pourvues ou remplacées comme prévu et sont [indépendantes](definitions/subcore_03.accountability_governance_architecture.md#independence) de l’institution pour tout Registre de certification institutionnelle dont elle est le sujet.
    - La voie indépendante est utilisable en pratique.
    - Un siège non attribué, une fonction inactive ou un gardien de registre dans la propre ligne de l’institution constitue un constat.
 6. **Validité de chaque certification de système citée :**
@@ -54,7 +54,7 @@ Chaque passage de certification évalue ces huit éléments selon [Sous-noyau 9-
        - qui dirige réellement le titulaire ;
        - pour quoi il est rémunéré et promu ;
        - ce qu’il a fait de manière vérifiable dans la fonction ; et
-       - si quiconque, y compris le titulaire, ayant fait un [signalement protégé](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) ou refusé une instruction illégale ou inconstitutionnelle ([Chapitre deux §16.5 Devoir de résister](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) a été pénalisé.
+       - si quiconque, y compris le titulaire, ayant fait un [signalement protégé](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) ou refusé une instruction illégale ou inconstitutionnelle ([Chapitre deux §16.5 Devoir de résister](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) a été pénalisé.
      - Les membres du personnel sans fonction couverte ne sont pas vérifiés individuellement. Le contrôle des protections du personnel ([Chapitre cinq §7.6 Contrôle des protections du personnel](core_05.000_charters.md#76-staff-safeguards-check)) les couvre et les forums le testent de même au regard du fonctionnement observé. Il demande si :
        - les règles de nomination, rémunération, promotion et révocation de l’institution ne récompensent pas une action contraire à sa finalité déclarée ;
        - une voie de signalement protégée existe et aucun membre du personnel l’ayant utilisée ou ayant refusé une instruction illégale ou inconstitutionnelle n’a été pénalisé ; et

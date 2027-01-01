@@ -14,17 +14,17 @@ Bu, kanıtla güçlü biçimde desteklenen ve şunlardan herhangi birini etkiley
   - bir kural, işlem veya değişikliğin bu Anayasaya göre geçerli olup olmadığı;
   - inceleme, yayımlama ve gözetim gibi anayasal süreçlerin fiilen nasıl işlediği;
 - **Tabanlar ve itiraz:**
-  - **Dördüncü Bölüm** Haklar Tabanı veya diğer [Anayasal Kısıtlar](definitions/corpus_and_authority.md#defi12-constitutional-constraint);
-  - [İtiraz Edilebilirlik](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - **Dördüncü Bölüm** Haklar Tabanı veya diğer [Anayasal Kısıtlar](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint);
+  - [İtiraz Edilebilirlik](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
 - **Giderim, kayıtlar ve güç:**
-  - giderimlere erişim ([Telafi Sistemi](definitions/accountability_and_redress.md#remedy-system));
-  - [Kayıt Bütünlüğü](definitions/accountability_and_redress.md#defa-s118-record-integrity) veya [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation); ya da
-  - Anayasal yetkiye yönelen [Güç Kullanımı](definitions/force_and_coercion.md#defa45-use-of-force) veya [Zorlama ve Manipülasyon](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation).
+  - giderimlere erişim ([Telafi Sistemi](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [Kayıt Bütünlüğü](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) veya [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); ya da
+  - Anayasal yetkiye yönelen [Güç Kullanımı](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) veya [Zorlama ve Manipülasyon](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation).
 
 Bu durumda şunların tümü uygulanır:
 
 - Konu anayasa karşıtı kötü davranış incelemesine yönlendirilir.
-- [Kanıtların Korunması](definitions/transparency_and_audit.md#defo13-evidence-preservation) yükümlülükleri uygulanır.
+- [Kanıtların Korunması](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) yükümlülükleri uygulanır.
 - Korunan bildirim güvenceleri uygulanır.
 - Süren zararı önlemek için gerekirse geçici sınırlama uygulanır.
 

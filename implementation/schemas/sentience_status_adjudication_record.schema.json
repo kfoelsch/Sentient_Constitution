@@ -217,6 +217,39 @@
         }
       }
     },
+    "change_or_inspection": {
+      "type": "array",
+      "description": "Optional. Present where the entity was changed or inspected while its status case was open, on a forum order or with its own informed consent (Article VI-B). This field records the order or consent; it does not authorize either.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "basis", "need_or_question", "scope", "end_date"],
+        "properties": {
+          "kind": { "type": "string", "enum": ["change", "inspection"] },
+          "basis": { "type": "string", "enum": ["forum order", "informed consent"] },
+          "need_or_question": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The safety need for a change, or the question an inspection is to answer."
+          },
+          "scope": { "type": "string", "minLength": 1 },
+          "end_date": { "type": "string", "minLength": 1 },
+          "prior_state_custody": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Who holds the preserved prior state, outside the operator's control, and how it can be restored. Required for a change made on a forum order."
+          }
+        },
+        "if": {
+          "properties": {
+            "kind": { "const": "change" },
+            "basis": { "const": "forum order" }
+          },
+          "required": ["kind", "basis"]
+        },
+        "then": { "required": ["prior_state_custody"] }
+      }
+    },
     "intake_decline_log": {
       "type": "object",
       "additionalProperties": false,

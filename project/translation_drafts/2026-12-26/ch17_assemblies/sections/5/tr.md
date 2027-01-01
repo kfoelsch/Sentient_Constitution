@@ -13,7 +13,7 @@
 Her meclis şu kurallarla karar verir:
 
 - **Açıklık:** oturumlar ve belgeleri, 8. kısımdaki dar ve süreli operasyonel sırlar dışında açıktır.
-- **Kaydedilen oylar:** her üyenin her [maddi olarak bağlayıcı işlem](definitions/governance_architecture.md#defa-s33-materially-binding-act) üzerindeki oyu İşlem Kaydına yazılır.
+- **Kaydedilen oylar:** her üyenin her [maddi olarak bağlayıcı işlem](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) üzerindeki oyu İşlem Kaydına yazılır.
 - **Çoğunluklar:** genel kural, bütçe ve yürütmenin seçimi veya görevden alınması üyelerin çoğunluğuyla geçer. Üyelerin üçte ikisi şunlar için gerekir:
   - bir hakkı sınırlayan her işlem;
   - [Yirmi birinci Bölüm §12 Onaylama ve kabul](core_20.000_amendment_ratification.md#12-ratification-and-adoption) uyarınca her onay;

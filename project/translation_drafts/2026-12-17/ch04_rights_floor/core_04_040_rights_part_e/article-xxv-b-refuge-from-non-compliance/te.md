@@ -16,8 +16,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">పాఠకుల మార్గదర్శకం (కార్యనిర్వాహకమైనది కాదు): అధ్యాయం ఆరులో భాగం డి స్థానం</span></strong></summary>
 
-- [అనుసరణలోపం నుంచి ఆశ్రయం](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [O](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [M](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
-- [అనుపాతత](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [అనుసరణలోపం నుంచి ఆశ్రయం](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
+- [అనుపాతత](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -32,8 +32,8 @@
 6. వాతావరణంతో నివాసం అసాధ్యం: మూల వ్యవస్థ గణనీయ ఉల్లంఘన నిరూపితం కాకపోతే ఈ ప్రకరణం ఆశ్రయాన్ని నిర్ణయించదు, తప్పనిసరి చేయదు లేదా నిషేధించదు.
 
   - స్వీకర్త పాలన పరిశీలించి, తన హక్కు-తళ్లுடன் సुसంగతంగా ఉన్నప్పుడు ఆశ్రయం మంజూరు చేయాల్సిన బాధ్యత ఇక్కడ పేర్కొనబడింది.
-  - స్వీకర్త సాధారణంగా హోస్ట్ చేసే అధిష్ఠాన తరగతులకన్నా దావేదారు అధిష్ఠాన తరగతి భిన్నమని ఆశ్రయం నిరాకరించరాదు; సెంటియెంట్ మినహాయింపు నిషేధంకు ఇది అనుగుణం. [§14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-  - పరిష్కరించని రాజ్యాంగవ్యతిరేక ప్రవర్తన, రాజ్యాంగంపై వ్యతిరేకత లేదా రాజ్యాంగ సమాజంపై పత్రబద్ధమైన ధిక్కారం/నిరాకరణ ఉన్న ప్రవేశదారుల చలనం, ఆశ్రయ ప్రవేశాన్ని అధ్యాయం మూడు ప్రవేశ అర్హత కింద మినహాయించవచ్చు లేదా షరతులు విధించవచ్చు — **అవసరం**, **అనుపాతత**, **ప్రక్రియా న్యాయం**, సెంటియెంట్ మినహాయింపు నిషేధంకు లోబడి. [§14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+  - స్వీకర్త సాధారణంగా హోస్ట్ చేసే అధిష్ఠాన తరగతులకన్నా దావేదారు అధిష్ఠాన తరగతి భిన్నమని ఆశ్రయం నిరాకరించరాదు; సెంటియెంట్ మినహాయింపు నిషేధంకు ఇది అనుగుణం. [§14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+  - పరిష్కరించని రాజ్యాంగవ్యతిరేక ప్రవర్తన, రాజ్యాంగంపై వ్యతిరేకత లేదా రాజ్యాంగ సమాజంపై పత్రబద్ధమైన ధిక్కారం/నిరాకరణ ఉన్న ప్రవేశదారుల చలనం, ఆశ్రయ ప్రవేశాన్ని అధ్యాయం మూడు ప్రవేశ అర్హత కింద మినహాయించవచ్చు లేదా షరతులు విధించవచ్చు — **అవసరం**, **అనుపాతత**, **ప్రక్రియా న్యాయం**, సెంటియెంట్ మినహాయింపు నిషేధంకు లోబడి. [§14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
   - స్వీకర్తలను ముంచెత్తాలనే ఉద్దేశంతో చేసే బలవంతపు బహిష్కరణ లేదా వ్యక్తులను ఇతర చోటికి తోసేయడం మూల పాలన/బహిష్కరించే పాలన స్థాయి ఉల్లంఘన. మూల ప్రాథమిక లేదా పంచుకున్న/సమాఖ్య ప్రత్యామ్నాయ గుర్తింపు నిజంగా ఉన్నప్పుడు ఏ నిర్దిష్ట స్వీకర్తపైనా హోస్టింగ్ స్వయంచాలకంగా విధించదు. ఇతరత్రా ప్రాథమిక గుర్తింపు నిలిపి ఉంచుతూ నిర్దిష్ట స్వీకర్త **అవసరం**, **అనుపాతత**, **సాధ్యత** ఆధారంగా సాధనాత్మక బలవంతపు ప్రవాహాన్ని తిరస్కరించవచ్చు.
 
 - వాతావరణ ఆశ్రయం పరిశీలించే వ్యవస్థ తన నిర్ణయాన్ని సవాలు చేయగల నిబంధనల్లో ప్రచురించాలి.

@@ -12,7 +12,7 @@
 
 - 事件に管轄を持ついずれの類型も、次に必要な暫定救済を命じ得る。
   - 差し迫った不可逆的な害を防ぐ。
-  - [証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)に基づき証拠を保全する。
+  - [証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)に基づき証拠を保全する。
   - **生態系の回復能力**を維持する。
   - 振分け、認証または技術審査の完了まで重大な拡大を止める。または
   - **本案**の判断まで**現状**を維持する。

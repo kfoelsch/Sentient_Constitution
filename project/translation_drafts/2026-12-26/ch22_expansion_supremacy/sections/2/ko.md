@@ -16,8 +16,8 @@
 
 - 전문:
   - [헌법의 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 장이 담당하는 요소는 다음과 같다:
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 헌법은 다른 법 뒤에 숨거나 이를 은밀히 우선하지 않는다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 다른 법과의 관계를 누구나 볼 수 있게 밝힌다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 헌법은 다른 법 뒤에 숨거나 이를 은밀히 우선하지 않는다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 다른 법과의 관계를 누구나 볼 수 있게 밝힌다.
   - [헌법의 두 목적](core_00.000_preamble.md#two-constitutional-aims): 이 장이 기여하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 헌법이 적용되는 곳 어디에서나 감각 있는 존재는 보호를 유지한다.
     - [연속성](core_00.000_preamble.md#continuity): 헌법은 온전함을 유지하며 발전할 수 있다.

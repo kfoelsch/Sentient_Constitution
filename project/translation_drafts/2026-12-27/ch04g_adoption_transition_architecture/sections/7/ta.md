@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">அத்தியாயம் பதின்மூன்று §5.4</span></strong></summary>
 
 - தடம்: [உறுப்புரை XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*தற்போதுள்ள வடிவங்கள், பாதுகாப்பு மற்றும் முரண்பட்ட வெகுமதி விதிவிலக்கு*) and [உறுப்புரை XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*இணங்காத சொத்துகளும் முறைமைகளும் மற்றும் தன்னார்வ ஒப்படைப்பு ஊக்கங்களும்*).
-- மூல விதி: [சொத்துச் சீரமைப்பு](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- மூல விதி: [சொத்துச் சீரமைப்பு](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

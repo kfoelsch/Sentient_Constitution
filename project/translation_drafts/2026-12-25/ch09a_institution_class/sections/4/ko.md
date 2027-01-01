@@ -41,7 +41,7 @@
    - [Subcore 8-B §4.3 Time-Consistency Constraint](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint)를 적용한다. 안전, 진실 또는 안녕에 대한 예견 가능한 중장기 피해가 해결되지 않으면 단기 지표, 국소적 준수 및 단기 효율성은 충분하지 않다. 그 대가로 단기 결과를 보상하는 구조는 판단 사항이다.
    - 유인의 건전성에 관한 기관 의무는 **CI-4.215**(*자원 관리와 유인 건전성*)에 남으며 여기서는 인용한다.
 5. **역할 지도와 보관:**
-   - [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)에 명시된 직무가 실제로 존재하고 명시된 대로 담당자 또는 대체자가 있으며, 기관이 대상인 모든 기관 인증 기록에 관해 그 기관으로부터 [independent](definitions/governance_architecture.md#independence)이어야 한다.
+   - [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)에 명시된 직무가 실제로 존재하고 명시된 대로 담당자 또는 대체자가 있으며, 기관이 대상인 모든 기관 인증 기록에 관해 그 기관으로부터 [independent](definitions/subcore_03.accountability_governance_architecture.md#independence)이어야 한다.
    - 독립 경로는 실제로 이용할 수 있어야 한다.
    - 미배치 좌석, 기능하지 않는 직무, 기관 자체 지휘선 안의 기록 보관자는 각각 판단 사항이다.
 6. **인용된 각 시스템 인증의 유효성:**
@@ -54,7 +54,7 @@
        - 실제로 누가 보유자를 지시하는지
        - 무엇에 대해 보수를 받고 승진하는지
        - 해당 직무에서 검증 가능하게 무엇을 했는지
-       - 보유자를 포함하여 [protected report](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)을 했거나 불법 또는 위헌 지시를 거부한 사람([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist))이 그로 인해 불이익을 받았는지
+       - 보유자를 포함하여 [protected report](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)을 했거나 불법 또는 위헌 지시를 거부한 사람([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist))이 그로 인해 불이익을 받았는지
      - 대상 직무를 맡지 않은 직원은 개별적으로 확인하지 않는다. [Chapter Five §7.6 Staff Safeguards Check](core_05.000_charters.md#76-staff-safeguards-check)가 이들을 다루며 심의기구는 같은 방식으로 관찰된 운영에 비추어 시험한다. 다음을 묻는다.
        - 임명, 급여, 승진 및 해임 규칙이 명시된 목적에 반하는 업무를 보상하지 않는지
        - 보호된 신고 경로가 있고 이를 사용했거나 불법 또는 위헌 지시를 거부한 직원이 불이익을 받지 않았는지

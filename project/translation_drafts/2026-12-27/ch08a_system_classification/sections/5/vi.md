@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*Tính liên tục: Thuật ngữ suy giảm có kiểm soát và toàn vẹn dạng hỏng*),
       - **CJS-3.130 §21** (*Tính liên tục: Thuật ngữ vững chắc trước đối kháng và chống lạm dụng*).
   - [CS-19.305 §11 Quản trị rủi ro tích hợp (Lớp A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*tính trung thực của hồ sơ phân loại trọng yếu*).
-  - [Rủi ro sinh tồn](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [Hỏng hóc dây chuyền](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 “hệ thống” tại đây](#cs-local-systemic-classification-language).
+  - [Rủi ro sinh tồn](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [Hỏng hóc dây chuyền](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 “hệ thống” tại đây](#cs-local-systemic-classification-language).
 
 </details>
 

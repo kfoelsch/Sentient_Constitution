@@ -25,9 +25,9 @@
 
 - الديباجة:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): الجوانب التي يحملها هذا الملف:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): يمكن تتبع كل هبة إلى مصدرها الحقيقي؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): يقرر مقعد مستقل طلبات حماية الهوية ويراجع كل حد أعلى؛
-    - [Participation](definitions/apex_participation_leg.md#participation): المجتمع المفوض، لا المال الخارجي، يقرر من يحكم؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): يمكن تتبع كل هبة إلى مصدرها الحقيقي؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): يقرر مقعد مستقل طلبات حماية الهوية ويراجع كل حد أعلى؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): المجتمع المفوض، لا المال الخارجي، يقرر من يحكم؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): الهدفان اللذان يخدمهما هذا الملف:
     - [Flourishing](core_00.000_preamble.md#flourishing): من يحكم يجيب أمام الكائنات الواعية التي يخدمها، لا مموليه؛
     - [Continuity](core_00.000_preamble.md#continuity): تكشف مراجعة النتائج قنوات النفوذ الجديدة قبل ترسخها؛

@@ -25,9 +25,9 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): составляющие, охваченные файлом:
-    - [Подотчётность](definitions/apex_accountability_leg.md#accountability): каждый результат называет Реестры и правила, на которых основан;
-    - [Надзор](definitions/apex_oversight_leg.md#oversight): рецензенты могут проверить каждый шаг, включая ручные при сбое;
-    - [Своевременность](definitions/apex_timeliness_leg.md#timeliness): установленные шаги выполняются автоматически, сбой не останавливает сроки;
+    - [Подотчётность](definitions/subcore_03.apex_accountability_leg.md#accountability): каждый результат называет Реестры и правила, на которых основан;
+    - [Надзор](definitions/subcore_03.apex_oversight_leg.md#oversight): рецензенты могут проверить каждый шаг, включая ручные при сбое;
+    - [Своевременность](definitions/subcore_03.apex_timeliness_leg.md#timeliness): установленные шаги выполняются автоматически, сбой не останавливает сроки;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит файл:
     - [Процветание](core_00.000_preamble.md#flourishing): сознающее существо может видеть, почему ограниченный маршрут открыт или закрыт;
     - [Непрерывность](core_00.000_preamble.md#continuity): решения принимаются так же при отказе технологии;

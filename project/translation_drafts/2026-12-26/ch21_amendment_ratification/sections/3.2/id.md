@@ -12,7 +12,7 @@
 
 - Hulu:
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) tingkat pengawasan tinggi;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Uji Prosedural 2 dan [Integritas Publikasi Usulan](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Uji Prosedural 2 dan [Integritas Publikasi Usulan](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [Bab Dua §16.7 Kewajiban Mewakili Kepentingan Pemangku Kepentingan](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (kewajiban pengelola kepada pihak yang terdampak sistem);
   - [Bab Dua Puluh §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) Uji Substantif 1 dan siapa yang memutuskannya.
 - Selanjutnya: [§10](#10-provisional-effect-rule) akibat sementara; [§3.3](#33-recorded-effectiveness) keberlakuan tercatat.

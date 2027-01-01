@@ -14,6 +14,6 @@
 - [corpus_institutions.md](corpus_institutions.md) (*憲法上の機関*)
 - [corpus_forum.md](corpus_forum.md) (*憲法上の司法システム*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*憲法上の共同構造*)
-- [**文献集**](definitions/corpus_and_authority.md#defi13-corpus)項（[第3章 — 基本定義](core_03.000_definitions_home.md#chapter-three-foundational-definitions)）に列挙されたその他の**実施テキスト**ファイル
+- [**文献集**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)項（[第3章 — 基本定義](core_03.000_definitions_home.md#chapter-three-foundational-definitions)）に列挙されたその他の**実施テキスト**ファイル
 
 編入された各実施ファイルは、**第21章** (*改正と批准*)および本章に基づく記録済みの採択の連鎖を通じて、**採択されたとおりにのみ**拘束力を持つ。

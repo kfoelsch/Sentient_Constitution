@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ที่มา</span></strong></summary>
 
 - ต้นทาง: [มาตรา XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*การกำกับการเปลี่ยนผ่านสู่การรับรอง ความต่อเนื่อง และการตั้งฐานใหม่*)
-- อ่านร่วมกับ: [การเปลี่ยนผ่านสู่การรับรอง](definitions/adoption_and_transition.md#defc-i2-adoption-transition)
+- อ่านร่วมกับ: [การเปลี่ยนผ่านสู่การรับรอง](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition)
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 งานที่ 5: ทำสถาบันและระบบใหม่ให้สอดคล้องตั้งแต่วันแรก](#8-push-5-align-new-institutions-and-systems-from-day-one): รักษาความสอดคล้องของสถาบันและระบบใหม่ตั้งแต่ต้น;
 - **สิ่งที่รักษาความซื่อตรงของงาน:**
   - [§9 สมรรถนะร่วม กำลังคน และความพร้อมพลเมือง](#9-cross-cutting-capability-workforce-and-civic-readiness): ฐานด้านการฝึก การรู้หนังสือ และการใช้งานจริงก่อนประกาศบังคับหน้าที่ส่งมอบ;
-  - [§10 จุดผ่านที่ตรวจยืนยัน ทางออก และการส่งมอบสู่ภาวะคงที่](#10-verified-gates-off-ramps-and-steady-state-handoff): งานทั้งห้าป้อนการตัดสินที่ตรวจยืนยัน กระตุ้นทางออกเมื่อชะงัก และปิดส่งสู่ [กฎบัตรการรับรอง](definitions/adoption_and_transition.md#defc-i1-adoption-charter) อย่างไร;
+  - [§10 จุดผ่านที่ตรวจยืนยัน ทางออก และการส่งมอบสู่ภาวะคงที่](#10-verified-gates-off-ramps-and-steady-state-handoff): งานทั้งห้าป้อนการตัดสินที่ตรวจยืนยัน กระตุ้นทางออกเมื่อชะงัก และปิดส่งสู่ [กฎบัตรการรับรอง](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) อย่างไร;
   - [§11 บัญชีการบรรลุฐานสิทธิ](#11-rights-floor-attainment-ledger): กฎของบัญชีการบรรลุทุกบัญชี รวมสิ่งที่วัด วิธีตรวจยืนยัน เวลาที่ขอบเขตล้มเหลว และวิธีเผยแพร่; และ
   - [§12 ความพร้อมบังคับใช้และการคุ้มครองชั่วคราว](#12-enforcement-readiness-and-interim-protection): วิธีประกาศฐานสิทธิให้บังคับใช้ได้ และสิ่งคุ้มครองสิ่งมีชีวิตที่รับรู้จนกว่าจะถึงเวลานั้น

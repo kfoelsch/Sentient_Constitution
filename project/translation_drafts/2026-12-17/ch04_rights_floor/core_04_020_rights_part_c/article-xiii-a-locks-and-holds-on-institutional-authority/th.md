@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การไม่กีดกันผู้มีความรู้สึก](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [ความจำเป็น](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [ความได้สัดส่วน](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [การไม่กีดกันผู้มีความรู้สึก](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [ความจำเป็น](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [ความได้สัดส่วน](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -31,7 +31,7 @@
 - ห้ามรับหรือใช้อำนาจในช่องทางที่ล็อก การตั้งผู้สืบทอดเองหรือผ่านผู้อื่น รวมถึงให้ทุน ออกแบบ หรือชี้นำการตั้ง ถือเป็นการรับอำนาจ
 - สิ้นสุดเมื่อล็อกถูกยกเลิกหรือจำกัดลง และไม่เกินขอบเขตล็อก
 
-- พักชั่วคราว: เวทีที่มีอำนาจสั่งตามบท 17 §4 ต่อผู้ที่ระบุ เมื่อมีแนวโน้มมากกว่าว่าไม่สอดคล้องกับจุดมุ่งหมายที่ประกาศหรือข้อจำกัดรัฐธรรมนูญ หรือตั้งใจหลอกลวงหรือทำร้ายในการตั้งหรือดำเนินองค์กร [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
+- พักชั่วคราว: เวทีที่มีอำนาจสั่งตามบท 17 §4 ต่อผู้ที่ระบุ เมื่อมีแนวโน้มมากกว่าว่าไม่สอดคล้องกับจุดมุ่งหมายที่ประกาศหรือข้อจำกัดรัฐธรรมนูญ หรือตั้งใจหลอกลวงหรือทำร้ายในการตั้งหรือดำเนินองค์กร [Interim Hold](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
 - ห้ามรับอำนาจที่ระบุในองค์กรที่ระบุหรือย้ายไปองค์กรใหม่ ไม่ห้ามการตั้งทั่วไป
 - สิ้นสุดตามข้อนั้น ไม่ใช่การวินิจฉัยละเมิด ล็อก บันทึกสถานะ หรือผลต่อสถานะ
 

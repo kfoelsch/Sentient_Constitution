@@ -19,10 +19,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 (O · M · A · C)</span></strong></summary>
 
-- [Standing Lock](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
-- [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
-- [Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) · [O](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) · [M](definitions/collective_choice_and_association.md#stakeholder-weight-a) · [A](definitions/collective_choice_and_association.md#stakeholder-weight-a) · [C](definitions/collective_choice_and_association.md#stakeholder-weight-c)
-- [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Standing Lock](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) · [O](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) · [M](definitions/subcore_03.accountability_standing.md#standing-lock-a) · [A](definitions/subcore_03.accountability_standing.md#standing-lock-a) · [C](definitions/subcore_03.accountability_standing.md#standing-lock-c)
+- [Stakeholder](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-c)
+- [Stakeholder Weight](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-weight-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-weight-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-weight-c)
+- [Procedural Fairness](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 
@@ -30,8 +30,8 @@
 
 *投票ロックと特別ロックには通常のロックに加えて規則がある。基本的な統治投票と制度内の加重された発言権は別の経路である。* [XXVIII-F](#article-xxviii-f-violations-and-standing-locks)
 
-- ロックは指定された経路だけに適用される。統治投票は正当性の仕組みを通じて統治権限を承認する。利害関係者参加は承認済みの制度、機関、領域での加重投票と拘束力ある選択である。一方のロックだけで他方の経路は失われず、後者のロックは利害関係者の地位を消さない。 [§](definitions/collective_choice_and_association.md#defp-s61-stakeholder)
-- 統治権限の承認を制限するには、集団所属ではなく本人の行為について公平な手続で得た検証済み認定が必要である。必要性と比例性を満たし、具体的な行為類型に限定し、実質的な復帰経路を設ける。 [§](definitions/community_and_fairness.md#defp-s31-procedural-fairness)
+- ロックは指定された経路だけに適用される。統治投票は正当性の仕組みを通じて統治権限を承認する。利害関係者参加は承認済みの制度、機関、領域での加重投票と拘束力ある選択である。一方のロックだけで他方の経路は失われず、後者のロックは利害関係者の地位を消さない。 [§](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder)
+- 統治権限の承認を制限するには、集団所属ではなく本人の行為について公平な手続で得た検証済み認定が必要である。必要性と比例性を満たし、具体的な行為類型に限定し、実質的な復帰経路を設ける。 [§](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness)
   - 基本的な憲法選択における政治的発言を長期に排除してはならない。広範な不正行為類型や保護特性またはその実質的な代理指標に沿うロックは不適合である。
   - 唯一の例外は、最も重大な検証済み攻撃に限る第十四章の反憲法的不正行為の最終指定である。完全な賠償まで基本統治投票を停止する。資格ロックではなく、保障は第十九章§6.1に定める。 [XIV](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) [§6.1](core_18.000_governance.md#61-entitlement-and-eligibility)
 - 特別ロックは憲法・制度の完全性と、他者への非対称な信頼や大きな権限を伴う地位を守る。裁量任せや謝罪、返済、評判、不可欠性による解除は制度の乗っ取りや再発を招き得る。 [§4.5](core_12.000_violation_consequences.md#45-special-locks)

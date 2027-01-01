@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Origen: [Materialidad específica del dominio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Capítulo Cinco §3 Cuándo se requieren cartas de sistema e institucionales](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- Origen: [Materialidad específica del dominio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Capítulo Cinco §3 Cuándo se requieren cartas de sistema e institucionales](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - Leer junto con: [CS-8.305 §7.4 Impugnar el registro de clasificación del sistema](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record); [Subnúcleo 9-F §5 Impugnación de una certificación](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
 
 </details>

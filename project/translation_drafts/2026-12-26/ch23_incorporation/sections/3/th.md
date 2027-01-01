@@ -13,7 +13,7 @@
 - ต้นทาง
   - [§1](#1-purpose-role-and-scope) (*บทบาทสะพานและการเรียกใช้ในขอบเขตการรับรอง*);
   - [บทที่ยี่สิบเอ็ด](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000)(*สายการรับรองที่บันทึกไว้*);
-  - [**ประมวล**](definitions/corpus_and_authority.md#defi13-corpus) (*การแจกแจงข้อความการดำเนินการและอัตลักษณ์ประมวลที่ใช้บังคับ*) ใน
+  - [**ประมวล**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*การแจกแจงข้อความการดำเนินการและอัตลักษณ์ประมวลที่ใช้บังคับ*) ใน
   - [บทที่สาม](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000).
 - การอ้างอิงปลายทาง: [§4 มาตรการคุ้มครอง](#4-safeguards) (*กฎต้านการเปลี่ยนเงียบและการเลี่ยง*); [§5 กรอบการรับรองและขอบเขตอำนาจ](#5-adoption-framing-and-scope-of-authority) (*เมื่อการรับรองมีผลและวิธีอธิบาย*); ไฟล์**ข้อความการดำเนินการ**ที่กำหนดในฉบับที่ตรึง; [evidence/](evidence) จุดเชื่อมที่ระบุใน §3.4.
 - อ่านร่วมกับ: [ซับคอร์ 3-A ถึง 3-C](subcore_03.010_definition_structure.md) (*ความคาดหมายด้านการติดตามและตรวจสอบที่สนับสนุนวินัยการเก็บรักษา*); [doc_architecture.md](doc_architecture.md) (*แผนผังและข้อมูลฉบับไม่ผูกพันเว้นแต่รับรอง*).

@@ -19,7 +19,7 @@
 
 *平たく言えば、常設記録の争い方、主張できること、場の権限、異議の行き先を示す。*
 
-常設記録異議は[審査事件](definitions/forums_and_routing.md#defa215-review-case)である。申立ての前後を問わず次のように争える。
+常設記録異議は[審査事件](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)である。申立ての前後を問わず次のように争える。
 
 - **異議の提起。**
   - 申立て前に管理者、記録開始権限機関、機関のいずれかの部署に提起した異議は常設記録に記載して*異議審査中*とし、管理者が[副中核10-B §8.3 常設記録への異議の受理](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record)に従い振り分ける。**第16章第5節**（*適時の解決、重要性階層、遅延防止規律*）の期間は受領から起算し、場に届くと事件記録を開く。

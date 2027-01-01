@@ -25,9 +25,9 @@
 
 - อารัมภบท
   - [องค์ประกอบสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่ไฟล์นี้รองรับ
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability): รายงานเหตุ ความขัดแย้ง และมาตรการลงโทษต่อสถาบันที่ถือไว้
-    - [การกำกับตรวจสอบ](definitions/apex_oversight_leg.md#oversight): เผยแพร่ผลรับรองภายนอกและการดำเนินการกำกับ ไม่เก็บภายใน
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): ผู้มีความรู้สึกอ่านสิ่งที่สถาบันทำก่อนพึ่งพาหรือโต้แย้งได้
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): รายงานเหตุ ความขัดแย้ง และมาตรการลงโทษต่อสถาบันที่ถือไว้
+    - [การกำกับตรวจสอบ](definitions/subcore_03.apex_oversight_leg.md#oversight): เผยแพร่ผลรับรองภายนอกและการดำเนินการกำกับ ไม่เก็บภายใน
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): ผู้มีความรู้สึกอ่านสิ่งที่สถาบันทำก่อนพึ่งพาหรือโต้แย้งได้
   - [เป้าหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสองที่ไฟล์นี้รับใช้
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing): ผู้มีความรู้สึกเห็นได้ว่าสถาบันรับใช้ตนหรือไม่
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): รายงานตามเวลาแสดงว่าปัญหาได้รับการแก้หรือปล่อยให้โต

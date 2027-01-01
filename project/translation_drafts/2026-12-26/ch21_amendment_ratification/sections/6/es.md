@@ -12,14 +12,14 @@
 
 - Referencias anteriores: [§1](#validity-floor) regla del piso de validez; [§5](#5-burden-of-justification-and-public-traceability) contenido de la justificación.
 - Referencias posteriores: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) custodia de la Prueba Procesal 3; [§3.2](#32-proposal-hearing-and-comment-window) propuesta y plazo de comentarios.
-- Leer con: [Integridad de publicación de propuestas](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*prueba general aplicada aquí*); [Subcentro 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) requisitos de carga y trazabilidad citados en el texto operativo.
+- Leer con: [Integridad de publicación de propuestas](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity) (*prueba general aplicada aquí*); [Subcentro 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (S3-C) requisitos de carga y trazabilidad citados en el texto operativo.
 </details>
 
 <br>
 
 *En términos sencillos: la Prueba Procesal 2 pregunta si se publicó una propuesta real con detalle y tiempo suficientes para que respondan las **partes afectadas**. Los borradores ocultos y las reescrituras de último momento imposibles de revisar fallan.*
 
-Una reforma propuesta es inválida si su publicación no cumple [Integridad de publicación de propuestas](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity). Para una reforma:
+Una reforma propuesta es inválida si su publicación no cumple [Integridad de publicación de propuestas](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity). Para una reforma:
 
 - **Elementos:** la publicación incluye el texto exacto, alcance, disposiciones afectadas, impactos esperados, justificación de la **sección 5** y vías de impugnación.
 - **Plazo de respuesta:** es el plazo de comentarios de la **sección 3.2**; cambiar la redacción lo reinicia según esa subsección.

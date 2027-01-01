@@ -25,7 +25,7 @@
 **أساس ذلك:**
 
 - الديباجة:
-  - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): [المساءلة](definitions/apex_accountability_leg.md#accountability) و [الرقابة](definitions/apex_oversight_leg.md#oversight), لأن الالتزامات الخارجية الملزمة تظل علنية وقابلة للتحقق;
+  - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability) و [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight), لأن الالتزامات الخارجية الملزمة تظل علنية وقابلة للتحقق;
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): [الازدهار](core_00.000_preamble.md#flourishing) و [الاستمرارية](core_00.000_preamble.md#continuity), لأن الكائنات الواعية تحتفظ بالحماية وحقوق التنقل عبر الحدود وتغير الحكومات;
 - مبادئ الفصل الثاني:
   - [فصل الواجبات](core_02.050_governance_incentive_application.md#173-separation-of-duties);

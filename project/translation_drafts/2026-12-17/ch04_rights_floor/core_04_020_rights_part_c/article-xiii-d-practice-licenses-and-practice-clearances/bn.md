@@ -27,10 +27,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · সম্মতি</span></strong></summary>
 
-- [সংবেদনশীলতা থেকে বর্জন নয়](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [প্রয়োজনীয়তা](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [আনুপাতিকতা](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
-- [বাণিজ্যিক অনুবর্তিতা](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/collective_choice_and_association.md#commercial-compliance-c)
+- [সংবেদনশীলতা থেকে বর্জন নয়](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [প্রয়োজনীয়তা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [আনুপাতিকতা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
+- [বাণিজ্যিক অনুবর্তিতা](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#commercial-compliance-c)
 
 </details>
 
@@ -44,9 +44,9 @@
 
 **এগুলো কী:**
 
-- নির্দিষ্ট সত্তাকে অন্যদের জন্য নির্দিষ্ট কাজের আগে দক্ষতার অনুমোদন নিতে বলা যেতে পারে। [দক্ষতার অনুমোদন](definitions/standing.md#defa33-competency-clearance)
+- নির্দিষ্ট সত্তাকে অন্যদের জন্য নির্দিষ্ট কাজের আগে দক্ষতার অনুমোদন নিতে বলা যেতে পারে। [দক্ষতার অনুমোদন](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance)
 - উচ্চতর স্তর চর্চার লাইসেন্স ও নিম্নতর স্তর চর্চার অনুমোদন।
-- দুটিই বাণিজ্যিক অনুবর্তিতার উদাহরণ। [বাণিজ্যিক অনুবর্তিতা](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance)
+- দুটিই বাণিজ্যিক অনুবর্তিতার উদাহরণ। [বাণিজ্যিক অনুবর্তিতা](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s24-commercial-compliance)
 - কার ওপর প্রযোজ্য: পরিচালনাকারী পক্ষের শ্রেণি যাই হোক, কাজটি করা সত্তার ওপর প্রযোজ্য। পক্ষ গঠন, পরিচালনা, যোগদান, সেবা নেওয়া বা পক্ষের কাজ আটকায় না।
 
 **সব শর্ত পূরণ হলেই কেবল এগুলো চাওয়া যাবে:**

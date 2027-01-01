@@ -32,7 +32,7 @@
   - 受付で拒否した各申立ては、引用指標と拒否理由とともに記録する。
   - **完全性**系統は公表した頻度でその記録を抽出検査する。
   - 次のいずれかに集中する拒否傾向は、入口が保護留保に使われていることの信頼できる指標であり、追加申立てなく完全性審査を開始させる。
-    - 一つの[基盤分類](definitions/sentience_and_personhood.md#substrate-class)。
+    - 一つの[基盤分類](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class)。
     - 一つの親システム。あるいは
     - 一つの運用者。
   - 採択者は、受付が単独で不十分と扱えない指標の最低集合を公表する。
@@ -64,9 +64,9 @@
   - **主担当系統** — 原則は技術的な場の領域とし、上記の特別経路を設ける。
   - **専門部会の許容** — 専門パネルや部会は指標評価を支援できるが、実体審理の最低規則や原則包含を置き換えられない。
   - **申立ての契機** — 地位に依存する保護の付与、撤回、限定前の、実質的に争われた、未確定、限定、取消し、回復された地位。
-  - **暫定的な争いの取扱い** — 地位が未決の間、[センティエントか否かが争われる生命](definitions/sentience_and_personhood.md#defp12-contested-sentient-life)と**第VI-B条**（*センティエント地位審判の最低基準*）の原則包含。
+  - **暫定的な争いの取扱い** — 地位が未決の間、[センティエントか否かが争われる生命](definitions/subcore_03.participation_sentience_and_personhood.md#defp12-contested-sentient-life)と**第VI-B条**（*センティエント地位審判の最低基準*）の原則包含。
   - **審査の契機** — 明示した終了日または義務的審査。期間限定の審査であり、種一覧ではない。
   - **再開証拠基準** — 新たな検証済み証拠を要し、日程だけで再開しない。
   - **独立代表** — 本規定に基づく主体の代表の任命経路、相反審査、アクセス条件。および
   - **受付拒否記録** — 拒否申立ての記録先、**完全性**が抽出検査する頻度、公表する最低指標集合。
- - 詳細な制度設計、任命手順、申立書式、順序は、[第23章](core_22.000_incorporation.md)の編入規律に従い採択実施文書に送られ、**第VI-B条**（*センティエント地位審判の最低基準*）を限定してはならない。本版では専用の[センティエント地位審判記録](definitions/sentience_and_personhood.md#defp16-sentience-status-adjudication-record)形式は[第23章](core_22.000_incorporation.md)の下で[`corpus_forum/cf_15.475_sentience_status_record.md`](corpus_forum/cf_15.475_sentience_status_record.md)と[`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json)として列挙される。両ファイルは条文と本規定を実施し、限定しない。上記最低項目は引き続き適用される。本規定は任命・申立ての完全な法律ではない。
+ - 詳細な制度設計、任命手順、申立書式、順序は、[第23章](core_22.000_incorporation.md)の編入規律に従い採択実施文書に送られ、**第VI-B条**（*センティエント地位審判の最低基準*）を限定してはならない。本版では専用の[センティエント地位審判記録](definitions/subcore_03.participation_sentience_and_personhood.md#defp16-sentience-status-adjudication-record)形式は[第23章](core_22.000_incorporation.md)の下で[`corpus_forum/cf_15.475_sentience_status_record.md`](corpus_forum/cf_15.475_sentience_status_record.md)と[`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json)として列挙される。両ファイルは条文と本規定を実施し、限定しない。上記最低項目は引き続き適用される。本規定は任命・申立ての完全な法律ではない。

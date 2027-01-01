@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ (O · M · A · C)</span></strong></summary>
 
-- [राज्यहीनता का निषेध](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [राज्यहीनता का निषेध](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 </details>
 <br>
 
@@ -35,10 +35,10 @@
 - **गारंटी:** किसी संवेदनशील सत्ता को ऐसे शासन के बिना नहीं छोड़ा जा सकता जो:
   - उसके मूल अधिकार-मानक को मान्यता दे;
   - **अनुच्छेद XXVIII** (*स्थिति और भागीदारी*) के तहत उसकी स्थिति पर निर्णय करे; और
-  - [प्रतितोष और उपचार](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) के रास्ते उपलब्ध कराए।
+  - [प्रतितोष और उपचार](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) के रास्ते उपलब्ध कराए।
 
-  हर काम वास्तविक होना चाहिए, केवल औपचारिक नहीं: संवेदनशील सत्ता ऐसे मंच के जरिए उस तक पहुँच सके जो उसकी बात सुने। यह **शून्य-शासन से बचाने वाला मान्यता-न्यूनतम** है और [संवेदनशील सत्ताओं के गैर-बहिष्कार](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) के अधीन लागू होता है।
-- **मान्यता, मेजबानी या नागरिकता नहीं है:** मान्यता का अर्थ है कि कोई शासन ऊपर के तीन कामों के लिए जवाबदेह है। इससे अपने आप उस शासन में रहने, उससे मेजबानी पाने या वहाँ पूर्ण क्षेत्रीय राजनीतिक भागीदारी का अधिकार नहीं मिलता; यह अध्याय तीन की [मान्यता बनाम मेजबानी](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) परिभाषा के अनुरूप है। भूगोल से स्वतंत्र भागीदारी और योगदान के लिए मान्यता क्या सुनिश्चित करती है, यह **अनुच्छेद XXV-E** (*मान्य संवेदनशील सत्ताएँ और गैर-क्षेत्रीय भागीदारी*) में है।
+  हर काम वास्तविक होना चाहिए, केवल औपचारिक नहीं: संवेदनशील सत्ता ऐसे मंच के जरिए उस तक पहुँच सके जो उसकी बात सुने। यह **शून्य-शासन से बचाने वाला मान्यता-न्यूनतम** है और [संवेदनशील सत्ताओं के गैर-बहिष्कार](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) के अधीन लागू होता है।
+- **मान्यता, मेजबानी या नागरिकता नहीं है:** मान्यता का अर्थ है कि कोई शासन ऊपर के तीन कामों के लिए जवाबदेह है। इससे अपने आप उस शासन में रहने, उससे मेजबानी पाने या वहाँ पूर्ण क्षेत्रीय राजनीतिक भागीदारी का अधिकार नहीं मिलता; यह अध्याय तीन की [मान्यता बनाम मेजबानी](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) परिभाषा के अनुरूप है। भूगोल से स्वतंत्र भागीदारी और योगदान के लिए मान्यता क्या सुनिश्चित करती है, यह **अनुच्छेद XXV-E** (*मान्य संवेदनशील सत्ताएँ और गैर-क्षेत्रीय भागीदारी*) में है।
 
 **क्या शामिल नहीं है:**
 

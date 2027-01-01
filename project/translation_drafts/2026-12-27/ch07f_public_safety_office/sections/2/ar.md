@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">المسار</span></strong></summary>
 
 - المصدر الأعلى: [الفصل الثاني §4.1 التعامل مع المخاطر](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- اقرأ مع: [قاعدة الإحصاءات أحادية الاتجاه](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- اقرأ مع: [قاعدة الإحصاءات أحادية الاتجاه](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

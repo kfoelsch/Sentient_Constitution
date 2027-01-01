@@ -14,7 +14,7 @@
 - **ผู้ดูแลที่ถูกกันและการดูแล:**
   - **ผู้ดูแลที่ถูกกัน:** ต้อง
     - **ลงบันทึก:** คำขอและความขัดแย้งตาม *รายการระบุผู้ทำ*
-    - **รักษา:** บันทึกและหลักฐานไม่เปลี่ยนตาม [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)
+    - **รักษา:** บันทึกและหลักฐานไม่เปลี่ยนตาม [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)
     - **เปิดไว้:** ช่องทักท้วงที่เผยแพร่
     - **ไม่ลง:** รุ่นใหม่ขณะขัดแย้ง
   - **ส่งการดูแลที่ใด:** โอนบันทึกนั้นพร้อมร่องรอยตรวจเต็มไปยัง

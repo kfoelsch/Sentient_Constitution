@@ -11,7 +11,7 @@
 
 เวทีใช้บันทึกสี่ประเภท และไม่มีประเภทใดเปลี่ยนสถานะใครได้ด้วยตัวเอง
 
-- [**บันทึกคดีเวที**](definitions/forums_and_routing.md#defa25-forum-case-record) คือแฟ้มข้อพิพาทของเวที บันทึกคดีติดตามสิ่งต่อไปนี้
+- [**บันทึกคดีเวที**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) คือแฟ้มข้อพิพาทของเวที บันทึกคดีติดตามสิ่งต่อไปนี้
   - ข้อเรียกร้อง
   - หลักฐาน
   - การเลือกจัดส่ง
@@ -19,7 +19,7 @@
   - คำถามเพื่อวินิจฉัย และ
   - ข้อวินิจฉัยสุดท้ายในคดี
 - **บันทึกการรับรองระบบหรือสถาบัน** ระบุผลและขอบเขตการพึ่งพา เก็บตาม [ซับคอร์ 8-F §3 บันทึกรับรองระบบ](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) และ [ซับคอร์ 9-F §3 บันทึกรับรองสถาบัน](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record)
-- **บันทึกสถานะ** คือ**บันทึกสถานะส่วนร่วม**หรือ**บันทึกสถานะการละเมิด**ตามบทที่สิบที่ [ซับคอร์ 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) กำหนด (ดู [บันทึกสถานะ](definitions/standing.md#defa312-standing-record))
+- **บันทึกสถานะ** คือ**บันทึกสถานะส่วนร่วม**หรือ**บันทึกสถานะการละเมิด**ตามบทที่สิบที่ [ซับคอร์ 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) กำหนด (ดู [บันทึกสถานะ](definitions/subcore_03.accountability_standing.md#defa312-standing-record))
 - **บันทึกการเปลี่ยนผ่านการรับรองใช้** คือบันทึกต่อเนื่องที่ผู้รับรองใช้เผยแพร่ รวมเกณฑ์ บัญชีฐานสิทธิ และอำนาจชั่วคราว ผู้รับรองใช้เก็บตาม [มาตรา XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*การรับเป็นระยะและความต่อเนื่องของพื้นฐานสิทธิ*) เวทีทบทวนเฉพาะเมื่อมีการคัดค้านตาม **ส่วนที่ 5.6** โดยไม่เป็นผู้เก็บ
 
 กฎสองข้อนี้แยกประเภทบันทึกออกจากกัน

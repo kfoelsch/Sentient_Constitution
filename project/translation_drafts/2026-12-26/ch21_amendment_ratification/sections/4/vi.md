@@ -19,4 +19,4 @@
 
 *Nói đơn giản, thay đổi liên quan đến quyền, lộ trình diễn đàn hoặc quy tắc liêm chính cần được rà soát độc lập và có hồ sơ chính thức công khai, có thể tranh tụng trước khi được coi là đã thông qua.*
 
-Mọi đề xuất sửa đổi ảnh hưởng đáng kể đến Sàn Quyền Chương Bốn, lộ trình phân xử hoặc điều kiện liêm chính và giám sát phải chịu [Rà soát Nghiêm ngặt](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny). Trước khi thông qua phải có rà soát độc lập và công bố có thể tranh tụng.
+Mọi đề xuất sửa đổi ảnh hưởng đáng kể đến Sàn Quyền Chương Bốn, lộ trình phân xử hoặc điều kiện liêm chính và giám sát phải chịu [Rà soát Nghiêm ngặt](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny). Trước khi thông qua phải có rà soát độc lập và công bố có thể tranh tụng.

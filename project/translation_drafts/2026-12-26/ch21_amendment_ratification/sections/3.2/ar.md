@@ -12,7 +12,7 @@
 
 - المراجع السابقة:
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) التدقيق المشدد;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) الاختبار الإجرائي 2 و [نزاهة نشر المقترح](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) الاختبار الإجرائي 2 و [نزاهة نشر المقترح](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [الفصل الثاني §16.7 واجب تمثيل مصالح أصحاب المصلحة](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7) (واجب الأمناء تجاه من يؤثر فيهم النظام);
   - [الفصل العشرون §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (20.000 §4)الاختبار الموضوعي 1 ومن يقرره.
 - المراجع اللاحقة: [§10](#10-provisional-effect-rule) الأثر المؤقت; [§3.3](#33-recorded-effectiveness) النفاذ المسجل.

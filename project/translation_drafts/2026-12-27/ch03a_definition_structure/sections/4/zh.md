@@ -20,7 +20,7 @@
     - [子核心3-B第3节——定义完整性与反规避约束](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B);
     - [子核心3-C第3节——专属执行与负担分配](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [子核心3-C第7节——合规证据标准](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C).
-- 配合阅读: [子核心3-N——可预见性与合理可预见](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — 子核心3-A至3-C中每个“合理可预见”的规范含义.
+- 配合阅读: [子核心3-N——可预见性与合理可预见](definitions/subcore_03.oversight_truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — 子核心3-A至3-C中每个“合理可预见”的规范含义.
 
 </details>
 

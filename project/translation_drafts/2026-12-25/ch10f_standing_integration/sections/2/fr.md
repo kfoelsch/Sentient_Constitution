@@ -26,8 +26,8 @@ Les Sous-noyaux 10-B et 10-D établissent les faits et leur importance. Il faut 
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les éléments portés par ce fichier :
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : les conséquences d’une mesure sont justes, ordonnées et traçables ;
-    - [Respect des délais](definitions/apex_timeliness_leg.md#timeliness) : les conséquences suivent un ordre fixé, sans délai indéfini ;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : les conséquences d’une mesure sont justes, ordonnées et traçables ;
+    - [Respect des délais](definitions/subcore_03.apex_timeliness_leg.md#timeliness) : les conséquences suivent un ordre fixé, sans délai indéfini ;
   - [Deux buts constitutionnels](core_00.000_preamble.md#two-constitutional-aims) : les deux finalités servies par ce fichier :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : aide et préjudice restent séparés pour que nul ne masque le préjudice par le crédit ;
     - [Continuité](core_00.000_preamble.md#continuity) : un ordre prévisible empêche le statut de dériver avec le temps ;

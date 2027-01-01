@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 درون نظام، نهاد یا حوزه تصمیم‌گیری از پیش مجاز، اختلاف عادی در دو گام پیش می‌رود:
 
-- نخست از مسیر منتشرشده اعتراض و دادرسی منصفانه [مشارکت ذی‌نفعان در نظام](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) استفاده می‌کند.
+- نخست از مسیر منتشرشده اعتراض و دادرسی منصفانه [مشارکت ذی‌نفعان در نظام](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) استفاده می‌کند.
 - این فصل طبق **بخش ۴**، هنگامی که آن مسیر شرایط زیر را دارد، موضوع را به مرجع متناسب با موضوع اصلی می‌فرستد:
   - نتیجه را همچنان مورد اعتراض باقی بگذارد؛
   - وجود نداشته باشد؛

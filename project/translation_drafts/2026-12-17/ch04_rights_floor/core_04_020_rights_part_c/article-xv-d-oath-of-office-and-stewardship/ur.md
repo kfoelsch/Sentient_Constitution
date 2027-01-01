@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · جائزہ · تعمیل</span></strong></summary>
 
-- [آپریٹنگ فریق](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [آپریٹنگ فریق](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 یہ ذیلی دفعہ ہر عوامی عہدے اور دوسروں کے سامنے جواب دہ نگہبانی کردار کو آئین سے جوڑتی ہے، کسی شخص، مالک، جماعت، دھڑے یا حکومت سے نہیں۔
 
 - کون اور کب: فورم یا آزاد ادارے کی نشست سمیت ہر عوامی عہدیدار عمل سے پہلے آئین کی پاسداری اور فرض کی وفادار تکمیل کا حلف یا اقرار کرتا ہے۔
-- نفاذ کے اختیار کا حامل، بشمول تفویض شدہ احکامات، تحقیق، لاک، حراست، نگرانی یا قوت، پہلے استعمال سے قبل حلف لیتا ہے۔ [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- نگہبان کردار سے پہلے حلف لیتے ہیں، ہر درجے میں کارکنوں، ارکان، صارفین یا برادری کے منتخب نمائندے، C یا اعلیٰ ادارے کے بنیادی کردار والے اور 8-A کے مطابق A، B، C نظاموں پر اہم اختیار والے نگہبان۔ [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- نفاذ کے اختیار کا حامل، بشمول تفویض شدہ احکامات، تحقیق، لاک، حراست، نگرانی یا قوت، پہلے استعمال سے قبل حلف لیتا ہے۔ [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- نگہبان کردار سے پہلے حلف لیتے ہیں، ہر درجے میں کارکنوں، ارکان، صارفین یا برادری کے منتخب نمائندے، C یا اعلیٰ ادارے کے بنیادی کردار والے اور 8-A کے مطابق A، B، C نظاموں پر اہم اختیار والے نگہبان۔ [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - دونوں حلف لازم ہوں تو ساتھ لیے جائیں۔
 - حلف سے پہلے عہدہ، اختیار یا کردار نہیں۔ سابقہ عمل کسی کو پابند نہیں کرتا اور اس کے نام پر قوت یا پابندی فوراً ختم ہو۔ کرنے والا اور اجازت دینے والا دونوں خلاف ورزی کرتے ہیں، نیک نیتی سے بھروسا معمول کے اختیار کے قواعد سے محفوظ ہے۔
 
@@ -44,6 +44,6 @@
 - نمائندہ اپنے حلقے کے مفاد کی نمائندگی کا وعدہ بھی کرتا ہے، اپنے، مالک یا دھڑے کے مفاد کا نہیں۔
 
 - نافذ کنندہ ہر متاثرہ وجود کے حقوق، بشمول XI-D کی خاموشی، کے احترام اور 2 §12.1.5 کے مطابق کم سے کم مؤثر قوت اور پابندی کا وعدہ کرتا ہے۔ [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- بے شعور نظام حلف نہیں لے سکتا۔ نفاذ میں ہدایت دینے والا وجود اور تعینات کرنے والا آپریٹنگ فریق دونوں حلف لے چکے ہیں اور اس کے کام کے جواب دہ ہیں۔ [آپریٹنگ فریق](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- بے شعور نظام حلف نہیں لے سکتا۔ نفاذ میں ہدایت دینے والا وجود اور تعینات کرنے والا آپریٹنگ فریق دونوں حلف لے چکے ہیں اور اس کے کام کے جواب دہ ہیں۔ [آپریٹنگ فریق](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 باشعور AI نگہبان دوسروں کی طرح حلف لیتا ہے۔ بے شعور نظام نہیں، اس کا ہدایت کار اور آپریٹنگ فریق جواب دہ ہیں۔

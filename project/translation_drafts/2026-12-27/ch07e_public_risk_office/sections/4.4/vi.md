@@ -13,5 +13,5 @@
 Thông tin của văn phòng đến từ ba nguồn:
 
 - **Quyền tiếp cận riêng:** văn phòng có thể lấy thông tin cần cho nhiệm vụ theo [Chương Bảy §6.2 Tiếp cận thông tin](core_07.000_independent_bodies.md#62-access-to-information), từ các cơ quan công và bất kỳ cơ quan nào mà văn phòng đang đánh giá rủi ro gây ra cho người khác.
-- **Báo cáo được bảo vệ:** bất kỳ thực thể có cảm giác nào cũng có thể báo cáo rủi ro cho văn phòng. Người báo cáo được bảo vệ theo [Báo cáo được bảo vệ (Tố giác)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), và văn phòng giữ kín danh tính trừ khi người báo cáo đồng ý công bố.
+- **Báo cáo được bảo vệ:** bất kỳ thực thể có cảm giác nào cũng có thể báo cáo rủi ro cho văn phòng. Người báo cáo được bảo vệ theo [Báo cáo được bảo vệ (Tố giác)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), và văn phòng giữ kín danh tính trừ khi người báo cáo đồng ý công bố.
 - **Thống kê công:** văn phòng sử dụng số liệu đã công bố của Văn phòng Thông tin Công cộng và có thể công khai chất vấn liệu một số liệu có phản ánh rủi ro hay không.

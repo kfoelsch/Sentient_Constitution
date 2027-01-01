@@ -29,9 +29,9 @@
 
 통치 체계 헌장 또는 기관 헌장은 [§4 구속력 있는 이해관계자 선택의 결정 해결 요건](#4-decision-resolution-requirements-for-binding-stakeholder-choice)의 규칙을 반복하지 않고 가리킨다.
 
-- **명시 사항:** 통치하는 [체계 헌장](definitions/systems_institutions_charters.md#defc-s911-system-charter) 또는 [기관 헌장](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)은 운영 범위를 명시한다.
+- **명시 사항:** 통치하는 [체계 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) 또는 [기관 헌장](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)은 운영 범위를 명시한다.
 - **가리키는 사항:** Def.P2의 적용 범위에서는 [§4 구속력 있는 이해관계자 선택의 결정 해결 요건](#4-decision-resolution-requirements-for-binding-stakeholder-choice)을 충족하는 공표된 절차 규칙을 **가리켜야** 한다([제5장 §5 체계 및 기관 헌장이 명시해야 할 사항](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) 제8항).
 - **여기에 남는 사항:** 체계 헌장 또는 기관 헌장은 결정 순서, 가중치 모델, 권리 충돌 기록을 담지 않는다. 이는 이 파일과 여기 명시된 제3장 정의에 남는다.
-- **포인터 필드:** [헌장 포인터](definitions/systems_institutions_charters.md#defc-s91-charter-pointer)는 [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template)(*체계 및 기관 헌장의 내용, 검토 및 제정 양식*) 필드 9에서 요구된다.
+- **포인터 필드:** [헌장 포인터](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer)는 [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template)(*체계 및 기관 헌장의 내용, 검토 및 제정 양식*) 필드 9에서 요구된다.
 
 <a id="6-related-rules-elsewhere"></a>

@@ -11,7 +11,7 @@
 
 मंच चार प्रकार के अभिलेखों से काम करता है और इनमें से कोई अपने आप किसी की स्थायी स्थिति नहीं बदलता।
 
-- [**मंच प्रकरण अभिलेख**](definitions/forums_and_routing.md#defa25-forum-case-record) मंच के सामने विवाद की उसकी फ़ाइल है। वह मंच मामला अभिलेख निम्न पर नज़र रखता है।
+- [**मंच प्रकरण अभिलेख**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) मंच के सामने विवाद की उसकी फ़ाइल है। वह मंच मामला अभिलेख निम्न पर नज़र रखता है।
   - दावे;
   - साक्ष्य;
   - मार्ग के चुनाव;
@@ -19,7 +19,7 @@
   - निर्णय के प्रश्न; और
   - उस मामले के अंतिम निष्कर्ष।
 - एक **प्रणाली या संस्थागत प्रमाणन अभिलेख** प्रमाणन परिणाम और उस पर भरोसे की सीमाएँ बताता है। यह [उपखंड 8-F §3 प्रणाली प्रमाणन अभिलेख](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) और [उपखंड 9-F §3 संस्थागत प्रमाणन अभिलेख](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record) के तहत रखा जाता है।
-- **स्थायी अभिलेख** अध्याय दस का **योगदान स्थायी अभिलेख** या **उल्लंघन स्थायी अभिलेख** है, जैसा [उपखंड 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) अपेक्षा करता है (देखें [स्थिति अभिलेख](definitions/standing.md#defa312-standing-record))।
+- **स्थायी अभिलेख** अध्याय दस का **योगदान स्थायी अभिलेख** या **उल्लंघन स्थायी अभिलेख** है, जैसा [उपखंड 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) अपेक्षा करता है (देखें [स्थिति अभिलेख](definitions/subcore_03.accountability_standing.md#defa312-standing-record))।
 - **अंगीकरण संक्रमण अभिलेख** अंगीकर्ता के संक्रमण का प्रकाशित, चलता अभिलेख है, जिसमें द्वार, अधिकार-न्यूनतम बही और अंतरिम अधिकार हैं। अंगीकर्ता इसे [अनुच्छेद XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*चरणबद्ध अंगीकरण और अधिकार-न्यूनतम की निरंतरता*) के तहत रखता है। मंच केवल **धारा 5.6** के तहत चुनौती पर इसकी समीक्षा करता है, इसे रखता नहीं।
 
 ये दो नियम अभिलेखों के प्रकार अलग रखते हैं।

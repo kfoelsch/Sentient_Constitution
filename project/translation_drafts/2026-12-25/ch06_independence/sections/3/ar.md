@@ -78,10 +78,10 @@ flowchart TB
 
 لكل فعل ملزم مادياً أربعة مقاعد متمايزة وظيفياً. ويحدد الفصل الثالث معانيها المعيارية؛ أما هذا القسم فيبين قواعد توزيعها وعدم الجمع بينها عبر العمليات:
 
-1. **[مقعد البدء](definitions/governance_architecture.md#defa-s32-initiating-seat)** — يطلب الفعل أو يقترحه أو يشغله أو يدعيه أو يشرع فيه على نحو آخر.
-2. **[مقعد التحقق أو التفويض](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — يفحص الأدلة والصلاحية وفق المعيار الحاكم، ويتحقق من الفعل أو يفوضه أو يرفضه أو يضع شروطاً له.
-3. **[مقعد السجل](definitions/governance_architecture.md#defa-s37-record-seat)** — يدخل [سجل الفعل](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) الذي حدده مقعد التحقق أو التفويض، ويحدّث إصداره ويحوزه ويحفظه وينشره.
-4. **[مقعد الاعتراض](definitions/governance_architecture.md#defa-s31-contest-seat)** — يتلقى الاعتراض ويراجعه، ويأمر بالتصحيح أو القيود عند التصريح له، ويحيل المسائل الخارجة عن صلاحياته.
+1. **[مقعد البدء](definitions/subcore_03.accountability_governance_architecture.md#defa-s32-initiating-seat)** — يطلب الفعل أو يقترحه أو يشغله أو يدعيه أو يشرع فيه على نحو آخر.
+2. **[مقعد التحقق أو التفويض](definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat)** — يفحص الأدلة والصلاحية وفق المعيار الحاكم، ويتحقق من الفعل أو يفوضه أو يرفضه أو يضع شروطاً له.
+3. **[مقعد السجل](definitions/subcore_03.accountability_governance_architecture.md#defa-s37-record-seat)** — يدخل [سجل الفعل](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) الذي حدده مقعد التحقق أو التفويض، ويحدّث إصداره ويحوزه ويحفظه وينشره.
+4. **[مقعد الاعتراض](definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat)** — يتلقى الاعتراض ويراجعه، ويأمر بالتصحيح أو القيود عند التصريح له، ويحيل المسائل الخارجة عن صلاحياته.
 
 تنطبق هذه المقاعد على المشرفين البشر ومشرفي الذكاء الاصطناعي على السواء. فإذا نفذ النظام فعلاً وأقره ثم استخدم سجله الخاص دليلاً، فقد جلس في الوقت نفسه على مقاعد البدء والتحقق والسجل. ولا تجعل أتمتة العملية الفحص مستقلاً.
 

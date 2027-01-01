@@ -18,7 +18,7 @@ Secara sederhana, kunci tetap menutup atau membatasi satu jalur dengan akses ter
 - jalur pengakuan kontribusi, yaitu siapa yang diakui telah melakukan pekerjaan, bukan uang atau pinjaman;
 - jalur pengawasan;
 - jalur pengakuan;
-- jalur pengaruh sebagaimana didefinisikan oleh [Jalur Pengaruh](definitions/standing.md#defa36-influence-pathway);
+- jalur pengaruh sebagaimana didefinisikan oleh [Jalur Pengaruh](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway);
 - jalur **pemungutan suara tata kelola**;
 - jalur **partisipasi pemangku kepentingan**;
 - jalur perawatan dan penatalayanan sebagaimana diuraikan dalam [§4.5.7 Kunci Perawatan dan Penatalayanan](#457-care-and-stewardship-lock);

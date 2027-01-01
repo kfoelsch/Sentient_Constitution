@@ -25,9 +25,9 @@ Một thể chế quyết định nhiều việc cho những người phụ thu�
 
 - Lời mở đầu:
   - [Bộ tứ hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành tố mà tệp này mang:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mọi thẩm quyền đều truy được về một chức vụ chịu trách nhiệm;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): mỗi mục được kiểm tra theo hoạt động quan sát được, không dựa vào lời xác nhận;
-    - [Tham gia](definitions/apex_participation_leg.md#participation): các con đường phản đối và tham gia của thể chế phải hoạt động trên thực tế.
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mọi thẩm quyền đều truy được về một chức vụ chịu trách nhiệm;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): mỗi mục được kiểm tra theo hoạt động quan sát được, không dựa vào lời xác nhận;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): các con đường phản đối và tham gia của thể chế phải hoạt động trên thực tế.
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà tệp này phục vụ:
     - [Phát triển hưng thịnh](core_00.000_preamble.md#flourishing): các thực thể hữu cảm phụ thuộc vào một thể chế có thể tin vào trạng thái được chứng nhận của nó;
     - [Tính liên tục](core_00.000_preamble.md#continuity): những gì thể chế tưởng thưởng được kiểm tra về tác hại dài hạn cũng như kết quả ngắn hạn.

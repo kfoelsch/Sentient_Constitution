@@ -50,8 +50,8 @@
 - **اجرا و حفاظت:**
   - اجرای مدنی؛
   - اقدام حفاظتی؛
-  - [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [حفظ شواهد](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **جبران، قفل‌ها و موارد مشابه:**
-  - پیگیری، ارائه یا اجرای جبران ([سامانه جبران](definitions/accountability_and_redress.md#remedy-system))؛
-  - اعمال یا اجرای [قفل جایگاه](definitions/standing.md#defa311-standing-lock)؛ یا
+  - پیگیری، ارائه یا اجرای جبران ([سامانه جبران](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system))؛
+  - اعمال یا اجرای [قفل جایگاه](definitions/subcore_03.accountability_standing.md#defa311-standing-lock)؛ یا
   - اقدام پاسخ‌گویی مشابه.

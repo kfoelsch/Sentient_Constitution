@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [진실(헌법상 제약)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [인식론적 무결성](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [감사 가능성](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [진실(헌법상 제약)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [인식론적 무결성](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [감사 가능성](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 </details>
 
 <strong><span style="color: #2563eb;">구현:</span></strong> [시스템 분류 기계](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery).
@@ -33,4 +33,4 @@
   - **A·B·C등급 매개 시스템:** 요약, 순위화, 매개, 해석 시스템은 추론 방식을 공개하고, 출처와 불확실성 처리 방식을 보존하며, 이의 제기가 가능해야 한다.
   - **순위 통제:** 영향을 받는 지각체는 안전, 보안, 시스템 무결성을 조건으로 순위 기준을 우회하거나 조정할 비례적인 능력을 가져야 한다.
 - **조건부 결제 신호:** 가격, 배당률, 풀 규모 또는 조건부 지급·사건 결제 시스템의 유사한 산출물만으로 권리, 안전 또는 거버넌스 판단에서 진실, 확률 또는 준수 여부를 결정하는 충분한 증거로 취급해서는 안 된다.
-  - 그러한 신호가 공적 결정이나 [중대한 영향](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)을 미치는 결정에 활용될 경우, 제2장 §19.5 (*조건부 청구, 우연 게임 및 사건 계약 시장*), 제3장 (*진실(헌법상 제약)*, *인식론적 무결성*), 그리고 이 조항의 다른 이의 제기 의무를 따른다.
+  - 그러한 신호가 공적 결정이나 [중대한 영향](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)을 미치는 결정에 활용될 경우, 제2장 §19.5 (*조건부 청구, 우연 게임 및 사건 계약 시장*), 제3장 (*진실(헌법상 제약)*, *인식론적 무결성*), 그리고 이 조항의 다른 이의 제기 의무를 따른다.

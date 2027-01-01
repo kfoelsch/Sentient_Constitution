@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Первоисточник: [Статья XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Управление, непрерывность и пересмотр исходной базы перехода при принятии*).
-- Читать вместе с: [Переход при принятии](definitions/adoption_and_transition.md#defc-i2-adoption-transition).
+- Читать вместе с: [Переход при принятии](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i2-adoption-transition).
 
 </details>
 
@@ -43,6 +43,6 @@
   - [§8 Направление 5: Обеспечить соответствие новых учреждений и систем с первого дня](#8-push-5-align-new-institutions-and-systems-from-day-one): обеспечение соответствия новых учреждений и систем с самого начала;
 - **Что обеспечивает добросовестность работы:**
   - [§9 Сквозные возможности, кадры и гражданская готовность](#9-cross-cutting-capability-workforce-and-civic-readiness): минимальный уровень обучения, грамотности и практической доступности до объявления обязанностей по предоставлению услуг исполнимыми;
-  - [§10 Проверенные этапы, пути выхода и передача в устойчивый режим](#10-verified-gates-off-ramps-and-steady-state-handoff): как пять направлений обеспечивают проверенные решения, запускают пути выхода при застое и завершаются в рамках [Хартия принятия](definitions/adoption_and_transition.md#defc-i1-adoption-charter);
+  - [§10 Проверенные этапы, пути выхода и передача в устойчивый режим](#10-verified-gates-off-ramps-and-steady-state-handoff): как пять направлений обеспечивают проверенные решения, запускают пути выхода при застое и завершаются в рамках [Хартия принятия](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter);
   - [§11 Реестр достижения минимального уровня прав](#11-rights-floor-attainment-ledger): правила каждого реестра, включая измерения, проверку, признаки провала области и публикацию; и
   - [§12 Готовность к обеспечению соблюдения и временная защита](#12-enforcement-readiness-and-interim-protection): как минимальный уровень прав объявляется исполнимым и что защищает чувствующих существ до этого.

@@ -16,7 +16,7 @@
 - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)
 - [宪法四元组](core_00.000_preamble.md#constitutional-tetrad)
 - [实质利害关系](core_00.000_preamble.md#material-stake)
-- [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)
+- [Materially Binding Act Record](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record)
 - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 - 层次：**利益相关方系统参与（SSP）**，区别于授权性的**宪法契约层（CCL）**。
 
@@ -25,10 +25,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [利益相关方](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/collective_choice_and_association.md#stakeholder-a) · [A](definitions/collective_choice_and_association.md#stakeholder-a) · [C](definitions/collective_choice_and_association.md#stakeholder-c)
-- [问责](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [程序公平](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [可争议性](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [利益相关方](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-c)
+- [问责](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [程序公平](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [可争议性](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -44,14 +44,14 @@
   - 为受影响的利益相关方提供实际可用的质疑机会，并符合已通过的裁决实施保障。
 - **高影响决定中的代表与地位：**对于实质性高影响决定，治理设计必须：
   - 记录利益相关方类别映射；
-  - 为每个受到实质影响的类别保留代表途径. 如果决策对[发育中的有感知者](definitions/development_family_care.md#defp32-developing-sentient)产生实质影响，或根据[代际责任](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility)约束未来世代，默认途径是在决策或咨询机构中设立青年席位。只有决策记录表明其他途径能给予他们平等的话语权时，才可采用该途径。 ([青年席位](definitions/development_family_care.md#defp34-youth-seat)).
+  - 为每个受到实质影响的类别保留代表途径. 如果决策对[发育中的有感知者](definitions/subcore_03.participation_development_family_care.md#defp32-developing-sentient)产生实质影响，或根据[代际责任](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s45-intergenerational-responsibility)约束未来世代，默认途径是在决策或咨询机构中设立青年席位。只有决策记录表明其他途径能给予他们平等的话语权时，才可采用该途径。 ([青年席位](definitions/subcore_03.participation_development_family_care.md#defp34-youth-seat)).
   - 即使依赖群体与高风险群体缺乏传统市场或机构权力，也须保留其程序地位。
 - **具有约束力的采纳前正当性门槛：**实质性高影响决定，只有在采纳前完成并记录正当性核验后才能具有约束力。记录的核验须包括：
   - 参与是否充分；
   - 是否涵盖受影响类别；
   - 是否记录异议；
   - 说明如何评估具有实质相关性但未选取的替代方案。
-- **行为记录：**此类决定若构成[实质约束性行为](definitions/governance_architecture.md#defa-s33-materially-binding-act)，其[行为记录](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)必须载有或链接至：
+- **行为记录：**此类决定若构成[实质约束性行为](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)，其[行为记录](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record)必须载有或链接至：
   - 利益相关方类别映射与所用代表途径；
   - 参与记录、正当性核验及所作说明；
   - 质疑途径及其状态。

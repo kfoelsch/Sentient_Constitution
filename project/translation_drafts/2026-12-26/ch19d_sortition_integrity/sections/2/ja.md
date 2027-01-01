@@ -25,9 +25,9 @@
 
 - 前文：
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad)：本書が担う要素。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：選出失敗、操作、支配に異議を申し立てられる。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：抽選と規則は監査可能である。
-    - [参加](definitions/apex_participation_leg.md#participation)：資格ある感覚主体は誰でも抽選され、職務の支援を受けられる。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：選出失敗、操作、支配に異議を申し立てられる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：抽選と規則は監査可能である。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：資格ある感覚主体は誰でも抽選され、職務の支援を受けられる。
   - [二つの憲法目標](core_00.000_preamble.md#two-constitutional-aims)：本書が資する両目標。
     - [繁栄](core_00.000_preamble.md#flourishing)：抽選機関は後援者でなく共同体に仕える。
     - [継続性](core_00.000_preamble.md#continuity)：交代と補充の規則が機関の固定化を防ぐ。

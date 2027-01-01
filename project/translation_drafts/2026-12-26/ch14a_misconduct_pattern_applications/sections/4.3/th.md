@@ -22,11 +22,11 @@
   - การส่งต่อตามหัวข้อ (ต้องอ่านร่วมกัน): [บทที่สิบสอง §4.5 ข้อจำกัดพิเศษ](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*การส่งต่อข้อจำกัดเส้นทางคำถาม 3 สำหรับการท่วมเส้นทางโต้แย้งหรือพื้นที่ข้อมูล เฉพาะข้อจำกัดทั่วไป*)
   - อ่านร่วมกับ:
     - **พื้นที่ข้อมูลและความสมบูรณ์:**
-      - [พื้นที่ข้อมูล](definitions/privacy_and_information.md#defp-i5-info-sphere) และ
-      - [ความสมบูรณ์ด้านความรู้](definitions/truth_and_publication.md#defo21-epistemic-integrity)
+      - [พื้นที่ข้อมูล](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) และ
+      - [ความสมบูรณ์ด้านความรู้](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)
     - **ความจริง ความโปร่งใส และนิยาม:**
-      - [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) และ
-      - [ความโปร่งใส](definitions/transparency_and_audit.md#defo17-transparency) ใน
+      - [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) และ
+      - [ความโปร่งใส](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) ใน
       - **บทที่สาม**
 - **บริบทสิทธิและการดำเนินงาน:**
   - สิทธิและการตรวจสอบ: [มาตรา XI-B: การแสดงออกปกติ](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) และ [มาตรา XVIII: การตรวจสอบ ความโปร่งใส และการตรวจสอบอิสระ](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) ใน**บทที่สี่** ให้พื้นสิทธิและวินัยการตรวจสอบโดยไม่ย้ายการทบทวนการกำหนด
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">นิยาม (O · M · A · C)</span></strong></summary>
 
-- [ความสมบูรณ์ด้านความรู้](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [พื้นที่ข้อมูล](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [ความโปร่งใส](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [ความสมบูรณ์ด้านความรู้](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [พื้นที่ข้อมูล](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [ความโปร่งใส](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 การกระทำอยู่ในขอบเขตต่อเมื่อมีผลสำคัญข้อใดข้อหนึ่งต่อไปนี้
 
 - **ความสมบูรณ์และชัดเจน:**
-  - ทำให้เงื่อนไข [ความสมบูรณ์ด้านความรู้](definitions/truth_and_publication.md#defo21-epistemic-integrity) หรือ [ความจริง](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) เสื่อม
+  - ทำให้เงื่อนไข [ความสมบูรณ์ด้านความรู้](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) หรือ [ความจริง](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) เสื่อม
   - กลบความชัดเจนที่สำคัญต่อการตัดสินด้วยปริมาณหรือความคลุมเครือ
 - **โต้แย้งและแก้ไข:**
   - ทำให้การโต้แย้งข้ออ้างสำคัญในระดับประชากรใช้ไม่ได้จริง
@@ -83,7 +83,7 @@
 - **สแปม การท่วม และการแทนที่:**
   - วาทกรรมสังเคราะห์หรือสแปมที่ออกแบบให้การกลั่นกรองโดยคน การตรวจข้อเท็จจริง หรือการตรวจสอบหมดกำลัง
   - ท่วมช่องทางแจ้งธรรมาภิบาล เผยแพร่รัฐธรรมนูญ หรือสื่อสารพื้นสิทธิ
-  - แทนความชัดเจนที่สำคัญต่อการตัดสินด้วยปริมาณ รูปแบบ หรือการยึดความสนใจจนทำลายหน้าที่ตาม **[ความโปร่งใส](definitions/transparency_and_audit.md#defo17-transparency)** เมื่อมีสาระสำคัญ
+  - แทนความชัดเจนที่สำคัญต่อการตัดสินด้วยปริมาณ รูปแบบ หรือการยึดความสนใจจนทำลายหน้าที่ตาม **[ความโปร่งใส](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)** เมื่อมีสาระสำคัญ
 
 **ข้อยกเว้น** หัวข้อนี้**ไม่**ถือสิ่งต่อไปเป็นการท่วมพื้นที่ข้อมูล
 

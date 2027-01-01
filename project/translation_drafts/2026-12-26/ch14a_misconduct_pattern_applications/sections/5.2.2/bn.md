@@ -14,17 +14,17 @@
   - এই সংবিধান অনুযায়ী কোনো নিয়ম, কাজ বা পরিবর্তনের বৈধতা;
   - পর্যালোচনা, প্রকাশ ও তদারকির মতো সাংবিধানিক প্রক্রিয়া বাস্তবে কীভাবে চলে;
 - **ন্যূনতম সীমা ও আপত্তি:**
-  - **চতুর্থ অধ্যায়ের** অধিকারের ন্যূনতম সীমা বা অন্যান্য [সাংবিধানিক সীমাবদ্ধতা](definitions/corpus_and_authority.md#defi12-constitutional-constraint);
-  - [চ্যালেঞ্জযোগ্যতা](definitions/accountability_and_redress.md#defa-s17-contestability);
+  - **চতুর্থ অধ্যায়ের** অধিকারের ন্যূনতম সীমা বা অন্যান্য [সাংবিধানিক সীমাবদ্ধতা](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint);
+  - [চ্যালেঞ্জযোগ্যতা](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability);
 - **প্রতিকার, নথি ও বল:**
-  - প্রতিকারে প্রবেশ ([প্রতিকার ব্যবস্থা](definitions/accountability_and_redress.md#remedy-system));
-  - [নথির অখণ্ডতা](definitions/accountability_and_redress.md#defa-s118-record-integrity) বা [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation); অথবা
-  - সাংবিধানিক কর্তৃত্বের দিকে লক্ষ্য করা [বলপ্রয়োগ](definitions/force_and_coercion.md#defa45-use-of-force) বা [জবরদস্তি ও প্রভাব খাটানো](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation)।
+  - প্রতিকারে প্রবেশ ([প্রতিকার ব্যবস্থা](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [নথির অখণ্ডতা](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) বা [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); অথবা
+  - সাংবিধানিক কর্তৃত্বের দিকে লক্ষ্য করা [বলপ্রয়োগ](definitions/subcore_03.accountability_force_and_coercion.md#defa45-use-of-force) বা [জবরদস্তি ও প্রভাব খাটানো](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation)।
 
 এমন হলে নিচের সবগুলো প্রযোজ্য হয়
 
 - বিষয়টি সংবিধানবিরোধী অসদাচরণের পর্যালোচনায় পাঠানো হয়।
-- [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation)-এর কর্তব্য প্রযোজ্য হয়।
+- [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)-এর কর্তব্য প্রযোজ্য হয়।
 - সুরক্ষিত প্রতিবেদনের সুরক্ষা প্রযোজ্য হয়।
 - চলমান ক্ষতি ঠেকাতে প্রয়োজন হলে সাময়িক নিয়ন্ত্রণ স্থাপন করা হয়।
 

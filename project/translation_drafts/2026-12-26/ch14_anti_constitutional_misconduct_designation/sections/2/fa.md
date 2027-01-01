@@ -16,8 +16,8 @@
 
 - مقدمه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): وجوهی که این فصل بر عهده دارد:
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): کسانی که به حمایت‌های مورد اتکای همه حمله می‌کنند باید پاسخ‌گو باشند؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): تعیین سوءرفتار ضد قانون اساسی محدود است و تضمین‌های اضافی در برابر سوءاستفاده دارد؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): کسانی که به حمایت‌های مورد اتکای همه حمله می‌کنند باید پاسخ‌گو باشند؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): تعیین سوءرفتار ضد قانون اساسی محدود است و تضمین‌های اضافی در برابر سوءاستفاده دارد؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این فصل در خدمت آن‌هاست:
     - [شکوفایی](core_00.000_preamble.md#flourishing): از حمایت‌هایی که هر حس‌مند به آن‌ها متکی است دفاع می‌شود؛
     - [تداوم](core_00.000_preamble.md#continuity): نام‌گذاری سنگین‌ترین آسیب از نظم قانون اساسی در گذر زمان حفاظت می‌کند؛

@@ -30,9 +30,9 @@
 
 - Referencias anteriores:
   - [Capítulo Veinte](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) no regresión y Prueba Sustantiva 1;
-  - [Pila de autoridad y jerarquía interna](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [Pila de autoridad y jerarquía interna](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), y conceptos conexos
-  - de límites de [Corpus](definitions/corpus_and_authority.md#defi13-corpus).
+  - [Pila de autoridad y jerarquía interna](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [Pila de autoridad y jerarquía interna](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), y conceptos conexos
+  - de límites de [Corpus](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
 - Subsecciones:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - Leer con:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*Salvaguardias de justicia, restitución y rehabilitación*) cuando las reglas de este capítulo las citan para ejecutar decisiones entre jurisdicciones;
   - [Capítulo Trece §5 — *Realismo en la ejecución*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) donde se cita en el Capítulo Quince §4.3;
-  - [Corpus y jerarquía de autoridad](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (conjunto **Def.I1**. Leer con
-  - [Corpus](definitions/corpus_and_authority.md#defi13-corpus) para custodia y adopción).
+  - [Corpus y jerarquía de autoridad](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (conjunto **Def.I1**. Leer con
+  - [Corpus](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) para custodia y adopción).
 </details>
 
 <br>

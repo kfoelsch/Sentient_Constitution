@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">మూల సంబంధం</span></strong></summary>
 
 - మూలం: [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*).
-- వీటితో చదవండి: [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- వీటితో చదవండి: [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -25,9 +25,9 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ పత్రం అమలు చేసే భాగాలు
-    - [Participation](definitions/apex_participation_leg.md#participation): తమ డేటాను ఎవరు పొందాలో జీవులు నిర్ణయిస్తారు;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ప్రతి మినహాయింపును సమర్థించి నమోదు చేయాలి, సవాలు చేయవచ్చు;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): పరిమితులకు కాలవ్యవధి ఉంటుంది, ఆడిట్ చేయవచ్చు;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): తమ డేటాను ఎవరు పొందాలో జీవులు నిర్ణయిస్తారు;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రతి మినహాయింపును సమర్థించి నమోదు చేయాలి, సవాలు చేయవచ్చు;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): పరిమితులకు కాలవ్యవధి ఉంటుంది, ఆడిట్ చేయవచ్చు;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ పత్రం సేవించే రెండు లక్ష్యాలు
     - [Flourishing](core_00.000_preamble.md#flourishing): జీవులకు బహిర్గతం, ప్రభావితం చేయడం నుంచి రక్షణ ఉంటుంది;
     - [Continuity](core_00.000_preamble.md#continuity): భద్రతకు సున్నితమైన సమాచారం వ్యవస్థలను దాడికి గురిచేయదు;

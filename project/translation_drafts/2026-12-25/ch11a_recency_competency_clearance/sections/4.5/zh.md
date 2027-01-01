@@ -31,7 +31,7 @@
     - 对真实但较轻的伤害指定许可，例如美容中的化学灼伤或感染、食品处理中的食源性疾病。
  - **检验与审查：**
   - **可避免负担检验（较轻措施无法保护）：**
-    - 许可证或许可给须取得者带来合规成本，因此仅在不构成[可避免负担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)时成立。
+    - 许可证或许可给须取得者带来合规成本，因此仅在不构成[可避免负担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)时成立。
     - 采用机构须依据公共风险办公室认定证明要求对所认定伤害必要且相称，因为披露、登记、受保护称谓、接纳或雇用的运营方义务及学员监督均无法保护风险承担者。
     - 检验适用于每项列明行为及每个执业层级。
     - 认定伤害越轻，较轻措施越可能足够。
@@ -72,7 +72,7 @@
     - 学员可在持证或持许可者监督下行动。
     - 紧急行为或无法及时联系持证或持许可者的行为不受阻止。
   - **时限与续期：**
-    - 决定须遵守[第XXX-C条](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*及时解决与防拖延底线*）时限，费用和等待不得成为障碍（[可避免负担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)）。
+    - 决定须遵守[第XXX-C条](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor)（*及时解决与防拖延底线*）时限，费用和等待不得成为障碍（[可避免负担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)）。
     - 每次审查仅在办公室续认且重新证明通过可避免负担检验时要求才继续。错过审查须上报，不终止要求。审查结果须公布。
 
 **保障措施：**

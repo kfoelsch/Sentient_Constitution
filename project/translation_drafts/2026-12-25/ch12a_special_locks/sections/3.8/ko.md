@@ -16,7 +16,7 @@
 - 위반 판단이 검증되었다.
 - 위반 판단이 아직 열려 있거나 피해가 실질적으로 시정되지 않았다.
 - 판단이 다음 유형 중 하나의 인지된 또는 의도적 행위를 보여 준다. 그리고
-- 행위가 [중대성](definitions/materiality_and_scrutiny.md#defo-s16-materiality)의 정의에 따라 중대했다.
+- 행위가 [중대성](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality)의 정의에 따라 중대했다.
 
 **해당 행위 유형:**
 

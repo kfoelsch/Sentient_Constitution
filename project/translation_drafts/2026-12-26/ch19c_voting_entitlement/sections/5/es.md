@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Referencia anterior: [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Participación en la gobernanza y derecho de voto*).
-- Leer con: [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- Leer con: [Sentience Non-Exclusion](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 </details>
 
@@ -23,7 +23,7 @@ La elegibilidad no puede depender de la edad, abierta o encubiertamente:
 
 - **Sin barrera de edad:** la **edad cronológica o etapa vital por sí sola** no descalifica.
 - **La residencia no es una regla de edad:** el período de [§6 Joining the Electorate](#6-joining-the-electorate) se aplica por igual a cada ser sintiente.
-- **Requisitos de competencia:** los requisitos de competencia, capacidad o idoneidad deben cumplir el **Capítulo Tres, incluido su subcentro** ([**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) y [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity)) y no operar como **discriminación por edad encubierta**.
+- **Requisitos de competencia:** los requisitos de competencia, capacidad o idoneidad deben cumplir el **Capítulo Tres, incluido su subcentro** ([**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) y [**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)) y no operar como **discriminación por edad encubierta**.
 - **Suspensión y restauración:** siguen la vinculación y levantamiento del bloqueo de posición aplicable según los mismos criterios constitucionales e incorporados.
 
 <a id="6-joining-the-electorate"></a>

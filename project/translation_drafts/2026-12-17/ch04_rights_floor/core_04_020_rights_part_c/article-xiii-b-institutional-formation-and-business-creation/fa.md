@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - همراه با: فصل سوم
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [حدود](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [حدود](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [ماده III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [ماده XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [ماده XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [ماده XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [ماده XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- پایین‌دست: [ماده X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [ماده XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- پایین‌دست: [ماده X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [ماده XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف · ارزیابی · انطباق</span></strong></summary>
 
-- [ایجاد سامانه](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [ایجاد کسب‌وکار](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [عدم حذف احساس](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [ضرورت](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [ایجاد سامانه](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [ایجاد کسب‌وکار](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [عدم حذف احساس](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [ضرورت](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@
 
 **حق و شرط آن:**
 
-- **حقِ ایجادِ نهادها و بنگاه‌ها:** هر موجودِ دارای احساس، بر اساس [منعِ کنارگذاشتنِ موجودِ دارای احساس](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)، حق دارد نهادها و بنگاه‌های تازه ایجاد، تأسیس، اداره و تکامل دهد. این حق شاملِ موارد زیر است:
+- **حقِ ایجادِ نهادها و بنگاه‌ها:** هر موجودِ دارای احساس، بر اساس [منعِ کنارگذاشتنِ موجودِ دارای احساس](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)، حق دارد نهادها و بنگاه‌های تازه ایجاد، تأسیس، اداره و تکامل دهد. این حق شاملِ موارد زیر است:
 
-  - نهادهای غیرتجاری—آموزشی، فرهنگی، علمی، یاریِ متقابل، اجتماعی، حکمرانیِ منابعِ مشترک و شکل‌های مشابه—چنان‌که در [ایجادِ سامانه](definitions/collective_choice_and_association.md#defp-s25-system-creation) تعریف شده‌اند؛ و
+  - نهادهای غیرتجاری—آموزشی، فرهنگی، علمی، یاریِ متقابل، اجتماعی، حکمرانیِ منابعِ مشترک و شکل‌های مشابه—چنان‌که در [ایجادِ سامانه](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) تعریف شده‌اند؛ و
 
-  - بنگاه‌های تجاری—کسب‌وکارهای انفرادی، مشارکتی، شرکت‌ها، تعاونی‌های تجاری، کسب‌وکارهای مبتنی بر سکو و شکل‌های مشابه—چنان‌که در [ایجادِ کسب‌وکار](definitions/collective_choice_and_association.md#defp-s22-business-creation) تعریف شده‌اند، از جمله مسیرهای دسترسی به سرمایه، ورود به بازار و دریافتِ مجوز که برای ایجاد و ادارهٔ آن‌ها لازم است.
+  - بنگاه‌های تجاری—کسب‌وکارهای انفرادی، مشارکتی، شرکت‌ها، تعاونی‌های تجاری، کسب‌وکارهای مبتنی بر سکو و شکل‌های مشابه—چنان‌که در [ایجادِ کسب‌وکار](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) تعریف شده‌اند، از جمله مسیرهای دسترسی به سرمایه، ورود به بازار و دریافتِ مجوز که برای ایجاد و ادارهٔ آن‌ها لازم است.
 
 این حق ایجادِ نهادهای تازه را دربرمی‌گیرد، نه صرفاً مشارکت در نهادهای موجود.
 
@@ -78,7 +78,7 @@
 
   - قصد از رفتار قابل راستی‌آزمایی بنیان‌گذار یا دارنده، طراحی و کنترل طرف بهره‌بردار، پاداش‌های آن و گفته‌های موجود دارای احساس تعیین می‌شود. بیان، فراخوان یا طرح تأییدشده‌ای که دیگران را سزاوار آسیب یا تبعیض ممنوع بداند طبق فصل دوم §7.5 شاهد قصد آسیب است. صرف‌نظر از برچسب دینی، سیاسی یا ایدئولوژیک، محتوای بیان، درخواست یا عمل آن سنجیده می‌شود. باور یا عضویت به‌تنهایی علیه موجود نیست و ادعای صرف حسن نیت به سود او نیست. تضمین‌های گفتار در فصل پنجم §7 است. [ماده VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **حدود:** حدود حق ایجاد، نهادها و بنگاه‌هایی را کنار می‌گذارد که برای نقض قیود قانون اساسی، تضعیف ایمنی یا حقیقت از راه آسیب یا فریب درباره هدف، کنترل یا منافع، یا تمرکز قدرت برخلاف ساختار بازار فصل دوم §11 طراحی شده‌اند. [حدود](definitions/collective_choice_and_association.md#creation-rights-limits) · [حدود](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **حدود:** حدود حق ایجاد، نهادها و بنگاه‌هایی را کنار می‌گذارد که برای نقض قیود قانون اساسی، تضعیف ایمنی یا حقیقت از راه آسیب یا فریب درباره هدف، کنترل یا منافع، یا تمرکز قدرت برخلاف ساختار بازار فصل دوم §11 طراحی شده‌اند. [حدود](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [حدود](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **منعِ انکارِ غیرمستقیم:** این حق را نمی‌توان از راه‌های زیر بی‌اثر کرد:
 
@@ -110,13 +110,13 @@
 
   - تجمع و تشکل تحت پوشش **مادهٔ یازدهم-د** (*گردهمایی، مخالفت و اعتراضِ مسالمت‌آمیز*) است؛
 
-  - سازمان‌یابیِ کارگران در سامانه‌های تولیدیِ موجود، تحت پوشش [سازمان‌یابیِ جمعی](definitions/collective_choice_and_association.md#defp-s23-collective-organization) ذیل **مادهٔ سوم-ج** (*کفِ کار و اقتصاد*) است؛ و
+  - سازمان‌یابیِ کارگران در سامانه‌های تولیدیِ موجود، تحت پوشش [سازمان‌یابیِ جمعی](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization) ذیل **مادهٔ سوم-ج** (*کفِ کار و اقتصاد*) است؛ و
 
-  - پس از آن‌که نهاد یا بنگاهِ ایجادشده به‌طور اساسی بر دیگران اثر بگذارد، حقوقِ ذی‌نفع در **مواد دهم-ج** و **دوازدهم** دربارهٔ آن اعمال می‌شوند. [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - پس از آن‌که نهاد یا بنگاهِ ایجادشده به‌طور اساسی بر دیگران اثر بگذارد، حقوقِ ذی‌نفع در **مواد دهم-ج** و **دوازدهم** دربارهٔ آن اعمال می‌شوند. [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 ماده X-C · XIV
 
-**اجرا:** ثبت، پذیرش منشور سامانه یا نهاد، رفتار مالی، مسئولیت، تنظیم اوراق بهادار و مسیر انحلال به متن‌های اجرایی طبق قواعد ادغام فصل بیست و سوم واگذار می‌شود. این متن‌ها حق را بیش از سه مانع XIII-A، انتظار آمادگی، گواهی مجدد XIII-C و مجوز و تأیید عملی XIII-D محدود نمی‌کنند. [منشور سامانه](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [منشور نهاد](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**اجرا:** ثبت، پذیرش منشور سامانه یا نهاد، رفتار مالی، مسئولیت، تنظیم اوراق بهادار و مسیر انحلال به متن‌های اجرایی طبق قواعد ادغام فصل بیست و سوم واگذار می‌شود. این متن‌ها حق را بیش از سه مانع XIII-A، انتظار آمادگی، گواهی مجدد XIII-C و مجوز و تأیید عملی XIII-D محدود نمی‌کنند. [منشور سامانه](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [منشور نهاد](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - ماده XIII-A · XIII-C · XIII-D
 

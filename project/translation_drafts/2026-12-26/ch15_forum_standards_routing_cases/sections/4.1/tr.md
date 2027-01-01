@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 Önceden yetkilendirilmiş sistem, kurum veya karar alanında olağan uyuşmazlık iki adım izler:
 
-- Önce itiraz ve adil usul için yayımlanmış [Paydaşların Sisteme Katılımı](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) yolunu kullanır.
+- Önce itiraz ve adil usul için yayımlanmış [Paydaşların Sisteme Katılımı](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) yolunu kullanır.
 - Bu bölüm, yol şu durumlardaysa konuyu **4. kısım** uyarınca birincil menfaate uygun mercie gönderir:
   - sonucu ihtilaflı bırakırsa;
   - yoksa;

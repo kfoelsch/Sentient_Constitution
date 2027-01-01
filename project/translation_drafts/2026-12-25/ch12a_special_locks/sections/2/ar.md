@@ -25,9 +25,9 @@
 
 - التمهيد:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): أركانها التي يحملها هذا الملف:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): لا يرتبط كل قيد إلا بنتيجة انتهاك متحقق منها ويسمي ما يرفعه؛
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): يراجع كل قيد خارج الهيئة التي يحمي نزاهتها؛
-    - [المشاركة](definitions/apex_participation_leg.md#participation): لا يقطع قيد الكلام أو الاستماع أو مسارات الطعن والجبر؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): لا يرتبط كل قيد إلا بنتيجة انتهاك متحقق منها ويسمي ما يرفعه؛
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): يراجع كل قيد خارج الهيئة التي يحمي نزاهتها؛
+    - [المشاركة](definitions/subcore_03.apex_participation_leg.md#participation): لا يقطع قيد الكلام أو الاستماع أو مسارات الطعن والجبر؛
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): الهدفان اللذان يخدمهما هذا الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): حماية المعالين وأصحاب المصلحة والجمهور من تكرار الضرر نفسه؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): لا تهزم المنتديات والاعتماد وأوامر الحل بتغيير الاسم أو بالوكيل؛

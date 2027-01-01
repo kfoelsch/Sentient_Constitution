@@ -32,7 +32,7 @@
     - 認定事項の原因となった場合、自らの報酬構造を変更すること。
     - [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation)（項目7）に従い、真正でないと判明した役職者、例えば非開示の支配者の代理を装う者を交代させ、または開示すること。
   - **席、機関憲章、システム**
-    - [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map)上で独立した席の配置を回復すること。
+    - [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map)上で独立した席の配置を回復すること。
     - 機関憲章またはシステムのポートフォリオを是正すること。
     - 原因が機関に遡ると認定されたシステムについて責任を負うこと（[Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)）。
 - **能力:** [Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity)の要因に加え、審議機関は次を確認する。

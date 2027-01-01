@@ -24,10 +24,10 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल के अंग:
-    - [भागीदारी](definitions/apex_participation_leg.md#participation): संवेदनशील सत्ता़ बिना संस्था के दायर करती है और जानती है कि हर आपत्ति कहाँ जाती है;
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): कोई अपने निष्कर्ष की आपत्ति नहीं सुनता;
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): कब्ज़े और प्रक्रिया की विफलताएँ वैकल्पिक सत्यनिष्ठा मंच को जाती हैं;
-    - [समयबद्धता](definitions/apex_timeliness_leg.md#timeliness): हर आपत्ति मिलने से स्तरवार समय शुरू होता है;
+    - [भागीदारी](definitions/subcore_03.apex_participation_leg.md#participation): संवेदनशील सत्ता़ बिना संस्था के दायर करती है और जानती है कि हर आपत्ति कहाँ जाती है;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): कोई अपने निष्कर्ष की आपत्ति नहीं सुनता;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): कब्ज़े और प्रक्रिया की विफलताएँ वैकल्पिक सत्यनिष्ठा मंच को जाती हैं;
+    - [समयबद्धता](definitions/subcore_03.apex_timeliness_leg.md#timeliness): हर आपत्ति मिलने से स्तरवार समय शुरू होता है;
   - [दो संवैधानिक लक्ष्य](core_00.000_preamble.md#two-constitutional-aims): इस फ़ाइल के दोनों लक्ष्य:
     - [समृद्धि](core_00.000_preamble.md#flourishing): गलत या दुरुपयोग किए गए स्थिति अभिलेख सुधारे जा सकते हैं;
     - [निरंतरता](core_00.000_preamble.md#continuity): अंगीकरण संक्रमण दोहराए बिना उसकी ईमानदारी बनी रहती है;

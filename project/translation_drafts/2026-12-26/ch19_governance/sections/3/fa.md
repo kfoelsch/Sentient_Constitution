@@ -31,4 +31,4 @@
 
 <br>
 
-**اختیار حکمرانی** قدرت تصمیم‌گیری یا اجرای تصمیم‌هایی است که طبق این قانون اساسی بر موجودات دارای احساس اثر اساسی دارند. باید بر [**documented legitimacy mechanism**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) منتخب و منتشرشده از سوی پذیرنده استوار باشد.
+**اختیار حکمرانی** قدرت تصمیم‌گیری یا اجرای تصمیم‌هایی است که طبق این قانون اساسی بر موجودات دارای احساس اثر اساسی دارند. باید بر [**documented legitimacy mechanism**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) منتخب و منتشرشده از سوی پذیرنده استوار باشد.

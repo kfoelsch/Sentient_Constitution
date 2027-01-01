@@ -48,4 +48,4 @@
 - se um órgão é dissolvido ou se uma consequência lhe é imposta, assunto do fórum que o julga; e
 - os poderes de um painel emergencial, estabelecidos por [Capítulo Dezesseis §7 Cadeia de escalonamento, capacidade e sucessão emergencial](core_15.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
 
-**Ciclo de financiamento:** todo prazo contado em ciclos usa o [ciclo de financiamento](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) de um ano de [Capítulo Dezenove §8 Continuidade das funções públicas e transferência](core_18.000_governance.md#8-continuity-of-public-functions-and-handover).
+**Ciclo de financiamento:** todo prazo contado em ciclos usa o [ciclo de financiamento](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) de um ano de [Capítulo Dezenove §8 Continuidade das funções públicas e transferência](core_18.000_governance.md#8-continuity-of-public-functions-and-handover).

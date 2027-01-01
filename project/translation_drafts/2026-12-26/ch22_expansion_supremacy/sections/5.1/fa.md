@@ -12,11 +12,11 @@
 
 - بالادست: [§5](#5-supremacy-relative-to-other-binding-norms) چارچوب برتری.
 - پایین‌دست: [§5.2](#52-stricter-external-protections) حمایت بیرونی سخت‌تر؛ [§5.3](#53-conflict-disclosure-and-mitigation) وظایف تعارض سازش‌ناپذیر.
-- همراه با: [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) برای مرز اختیار لایه‌های منبع و [فصل دوم](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) سلسله‌مراتب آخرین راه‌حل.
+- همراه با: [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) برای مرز اختیار لایه‌های منبع و [فصل دوم](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) سلسله‌مراتب آخرین راه‌حل.
 </details>
 
 <br>
 
 *به زبان ساده: متن الزام‌آور و تعریف‌های آن همراه با اجرای پذیرفته‌شده در حوزه خود، نحوه خواندن انطباق را برای پذیرندگان تعیین می‌کنند. هیچ‌یک نمی‌تواند برای عقب‌نشینی از حداقل‌های فصل بیستم یا قواعد برتری فصل سوم به کار رود.*
 
-برای نهادهای پذیرنده، [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) در فصل سوم رابطه قانون اساسی، تعریف‌های یکپارچه آن و متن اجرای پذیرفته‌شده را با رعایت الزامات عدم پسرفت **فصل بیستم** تعیین می‌کند. متن اجرای پذیرفته‌شده در محدوده اعلام‌شده پذیرش بر سامانه‌ها، تولیت، روابط نهادی تعیین‌شده، عملیات مراجع و ساختار مشترک میان متون اجرا حاکم است.
+برای نهادهای پذیرنده، [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) در فصل سوم رابطه قانون اساسی، تعریف‌های یکپارچه آن و متن اجرای پذیرفته‌شده را با رعایت الزامات عدم پسرفت **فصل بیستم** تعیین می‌کند. متن اجرای پذیرفته‌شده در محدوده اعلام‌شده پذیرش بر سامانه‌ها، تولیت، روابط نهادی تعیین‌شده، عملیات مراجع و ساختار مشترک میان متون اجرا حاکم است.

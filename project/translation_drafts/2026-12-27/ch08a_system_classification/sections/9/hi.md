@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
-- पूर्ववर्ती: [क्षेत्र-विशिष्ट महत्त्व](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [अध्याय पाँच §3 प्रणाली और संस्थागत चार्टर कब आवश्यक हैं](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3)।
+- पूर्ववर्ती: [क्षेत्र-विशिष्ट महत्त्व](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [अध्याय पाँच §3 प्रणाली और संस्थागत चार्टर कब आवश्यक हैं](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3)।
 - इसके साथ पढ़ें: [CS-8.305 §7.4 प्रणाली वर्गीकरण अभिलेख को चुनौती देना](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record); [उपखंड 9-F §5 प्रमाणन को चुनौती देना](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification)।
 
 </details>

@@ -22,10 +22,10 @@
 
 목록은 닫혀 있지 않다. 다른 유형도 모든 기준을 통과하면 명시할 수 있다. 목록에 없는 유형을 처음 명시하는 것은 통지와 이의 경로를 갖춘 헌장 개정 권한(**CI-6.205 §6.3**(*최소 필드(형성 양식)*) 필드 7)에 따른 개정이다. 기존 유형의 다른 기구 명시는 보유자 변경이다. 기준이 결정한다.
 - **각 자리 보유자 기준:** 보관자와 대체자, 개시 권한자와 이의 자리에도 적용하되 보관 전용 기준은 제외한다.
-  - **통제선 밖:** 대상, 각 청구인과 이의 제기자의 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) 밖에 있어야 한다. 임명, 자금, 징계, 공동 운영기구와 공동 통제가 해당 기록에 실질 권력을 주면 포함하되 회원 자격만은 아니다. 해당 행위로 대상이나 청구인을 가입, 징계, 제명할 수 있거나 그들에게 자금을 받는 기구는 부적격이다. 따라서 그런 권력이 있는 전문 협회는 회원 행위 기록을 보관할 수 없다. 이는 지위 기록 자리에만 적용되며 행위 자체의 자리는 [장 6 §7 비례적 규모 조정과 통합 운영](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)(*공동 전문 실무*)를 따른다.
+  - **통제선 밖:** 대상, 각 청구인과 이의 제기자의 [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) 밖에 있어야 한다. 임명, 자금, 징계, 공동 운영기구와 공동 통제가 해당 기록에 실질 권력을 주면 포함하되 회원 자격만은 아니다. 해당 행위로 대상이나 청구인을 가입, 징계, 제명할 수 있거나 그들에게 자금을 받는 기구는 부적격이다. 따라서 그런 권력이 있는 전문 협회는 회원 행위 기록을 보관할 수 없다. 이는 지위 기록 자리에만 적용되며 행위 자체의 자리는 [장 6 §7 비례적 규모 조정과 통합 운영](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)(*공동 전문 실무*)를 따른다.
   - **별도 자리:** 같은 기록의 세 자리 중 두 자리를 한 기구가 맡지 않는다. 검증과 기입을 겸하지 않는다.
   - **상호 또는 순환 보유 금지:** 두 채택자는 동시에 또는 같은 예정 헌장 검토 내 번갈아 서로의 기록을 보유할 수 없다. 통제를 대상으로 돌리는 셋 이상의 순환도 같은 이유로 부적격이다.
-  - **연속성:** 보관 기간을 공표하고 [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)에 따라 감사 추적을 보존하며 종료, 이탈, 교체 시 전체 추적과 함께 이전한다.
+  - **연속성:** 보관 기간을 공표하고 [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)에 따라 감사 추적을 보존하며 종료, 이탈, 교체 시 전체 추적과 함께 이전한다.
   - **이의 경로:** 경로를 공표하고 접수 당일 이의 자리에 전달한다.
   - **무료:** 대상과 청구인에게 기록 비용을 청구하지 않는다.
   - **공개:** 행동 전 자금 제공자, 운영자, 헌장 당사자, 청구인 또는 이의 제기자와의 거래를 공표하여 외부인이 다른 기준을 검사할 수 있게 한다.

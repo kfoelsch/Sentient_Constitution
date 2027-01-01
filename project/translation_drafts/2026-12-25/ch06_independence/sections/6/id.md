@@ -20,9 +20,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Hulu: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [Transparansi](definitions/transparency_and_audit.md#defo17-transparency); [Auditabilitas](definitions/transparency_and_audit.md#defo11-auditability).
+- Hulu: [§3](#3-four-seat-constitutional-requirement); [§4](#4-independence-conflict-and-control-lines); [Transparansi](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency); [Auditabilitas](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability).
 - Hilir: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Pemisahan Fungsional dan Penempatan Kursi*); [CI-19.205 §5](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-5-authorized-roles-and-accountability-chains) (*Peran Berwenang dan Rantai Akuntabilitas*); catatan Bab Delapan dan Empat Belas.
-- Baca bersama: [Piagam Sistem](definitions/systems_institutions_charters.md#defc-s911-system-charter); [Piagam Institusi](definitions/systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 Peta Peran Piagam dan Penitipan Catatan Status](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
+- Baca bersama: [Piagam Sistem](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter); [Piagam Institusi](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter); [5.000 §6 Peta Peran Piagam dan Penitipan Catatan Status](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody); [19.000 §7](core_18.000_governance.md#7-authorized-roles-competency-development-and-contribution).
 
 </details>
 

@@ -12,7 +12,7 @@
 
 - 上游：[第十九章 宪法契约、正当性、授权与管护](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)。
 - 参阅：
-  - [公共监督基准披露](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)；
+  - [公共监督基准披露](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)；
   - [子核心4-B 第6节 A/B/C类系统和机构的O型基准](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions)；以及
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)（*透明、参与以及可及的质疑和服务途径*）。
 

@@ -7,7 +7,7 @@
 
 #### Suspension provisoire d’une voie d’un être sentient nommé
 
-Cette sous-section définit la [Suspension provisoire](definitions/accountability_and_redress.md#defa-s113-interim-hold), mesure entre une allégation et un constat de violation vérifié. C’est une protection provisoire visant l’exercice par un être sentient nommé d’un rôle, d’une autorité, d’une voie contrôlée ou d’une affaire nommée. Elle ne constitue ni constat de violation, ni verrou, ni sanction.
+Cette sous-section définit la [Suspension provisoire](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold), mesure entre une allégation et un constat de violation vérifié. C’est une protection provisoire visant l’exercice par un être sentient nommé d’un rôle, d’une autorité, d’une voie contrôlée ou d’une affaire nommée. Elle ne constitue ni constat de violation, ni verrou, ni sanction.
 
 **Quand et comment une suspension est prononcée :**
 
@@ -45,13 +45,13 @@ Cette sous-section définit la [Suspension provisoire](definitions/accountabilit
 
 **Ce qu’une suspension ne fait pas :**
 
-- **Aucun constat de violation ni effet sur la trajectoire :** Une suspension ne prouve pas l’allégation et ne permet aucune inférence défavorable. Ce n’est ni un [Registre de trajectoire](definitions/standing.md#defa312-standing-record), ni une entrée du chapitre dix, ni une désignation du chapitre quatorze, et seule la procédure au fond vérifie les faits ([Sous-noyau 10-B §4.7 Limite du forum](subcore_10.020_standing_assessment.md#47-forum-boundary)).
+- **Aucun constat de violation ni effet sur la trajectoire :** Une suspension ne prouve pas l’allégation et ne permet aucune inférence défavorable. Ce n’est ni un [Registre de trajectoire](definitions/subcore_03.accountability_standing.md#defa312-standing-record), ni une entrée du chapitre dix, ni une désignation du chapitre quatorze, et seule la procédure au fond vérifie les faits ([Sous-noyau 10-B §4.7 Limite du forum](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **Pas de nouvelle émission :** Après expiration ou fin d’une suspension, aucune nouvelle suspension ne peut reposer sur les mêmes faits ou des faits substantiellement identiques sans faits nouveaux vérifiés.
 - **Verrou et durée :** Une suspension ne devient jamais un verrou de trajectoire. Si la procédure au fond vérifie une violation, les règles du verrou s’appliquent dès le constat, et le temps passé sous suspension sur la même voie contrôlée compte dans la durée du verrou selon [Chapitre Douze §4.6 Suspensions et verrous provisoires](core_12.000_violation_consequences.md#46-interim-holds-and-locks).
 
 **Erreurs et publication :**
 
-- **Si la suspension était erronée :** Une suspension qui expire sans constat de violation ou qui est annulée est enregistrée comme telle. Aucune inférence défavorable ne suit. L’être sentient a droit à [Réparation et remédiation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) pour les pertes subies et une série de suspensions injustifiées ouvre un réexamen d’**intégrité**.
+- **Si la suspension était erronée :** Une suspension qui expire sans constat de violation ou qui est annulée est enregistrée comme telle. Aucune inférence défavorable ne suit. L’être sentient a droit à [Réparation et remédiation](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) pour les pertes subies et une série de suspensions injustifiées ouvre un réexamen d’**intégrité**.
 - **Publication :** Pour chaque application et période, l’adoptant publie les suspensions prononcées, les affaires au fond ouvertes, les suspensions expirées sans constat, celles annulées et la durée médiane selon le calendrier de **CF-15.445** (*Performance des forums, exigences relatives aux arriérés, délais de publication et accessibilité*). Une série de suspensions expirées sans usage ou annulées, ou répétées pour le même être et la même affaire, constitue un élément pour le réexamen d’**intégrité**.
 
 **Où une suspension peut être utilisée :**
@@ -61,7 +61,7 @@ Cette sous-section définit la [Suspension provisoire](definitions/accountabilit
   - le vote de gouvernance ou le **Choix constitutionnel fondamental**, que seul un verrou après constat de violation vérifié peut toucher ;
   - l’expression, la réunion, la dissidence, la pétition, le signalement protégé ou la défense ;
   - le socle des droits ou l’accès essentiel à la survie ;
-  - le statut même de [Partie prenante](definitions/collective_choice_and_association.md#defp-s61-stakeholder) ;
+  - le statut même de [Partie prenante](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) ;
   - l’existence ou le fonctionnement d’une Partie dotée d’une charte entière, pour laquelle un gardien provisoire est nommé si elle resterait sans titulaire légal alors que d’autres en dépendent ;
   - le fonctionnement d’une Partie opérationnelle par l’être sentient qui en est l’unique titulaire, sauf les degrés légers (divulgation et suivi ou cotitulaire indépendant), à moins que le préjudice à autrui soit établi selon le fondement ci-dessus ; ou
   - la propriété générale, distincte du poids, des fonds ou des clés précis en litige.

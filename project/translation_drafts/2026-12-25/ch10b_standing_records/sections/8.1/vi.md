@@ -20,7 +20,7 @@ Lời nói sau đó của người ghi trước được cân nhắc như sau.
 
 **Cân nhắc lời khai thế nào:**
 
-- **Thiện chí và chính xác:** Thẩm quyền xác minh đọc lời khai như được đưa ra với [Thiện chí](definitions/truth_and_publication.md#defa-i4-good-faith) nếu không có dấu hiệu ngược lại. Thiện chí nói về sự thành thật, còn chính xác được xác lập bằng chứng cứ đối chiếu theo [Tiểu lõi 3-C §7 Chuẩn Chứng cứ Tuân thủ](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
+- **Thiện chí và chính xác:** Thẩm quyền xác minh đọc lời khai như được đưa ra với [Thiện chí](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) nếu không có dấu hiệu ngược lại. Thiện chí nói về sự thành thật, còn chính xác được xác lập bằng chứng cứ đối chiếu theo [Tiểu lõi 3-C §7 Chuẩn Chứng cứ Tuân thủ](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 - **Lời khai được đối chiếu:** Lời khai phù hợp với nhật ký cùng thời, phiên bản trước, kiểm toán hay xác nhận độc lập mang trọng lượng của các tài liệu đó.
 - **Lời khai riêng lẻ:** Lời khai riêng lẻ là sự chứng nhận và tự nó không đáp ứng nghĩa vụ chứng minh. Lời của người yêu cầu, đối tượng, người khiếu nại hay cơ quan trong tuyến kiểm soát của họ là tự chứng nhận cho mục đích đó.
 - **Lời giải thích thiếu sót:** Nếu lời khai giải thích *vì sao* Hồ sơ được giữ như vậy, chẳng hạn một mục chưa được xác minh, nó chứng minh tình trạng và điều chưa xác minh lúc đó. Vị trí xác minh quyết định trên tài liệu hiện tại liệu sự kiện bị bỏ sót đã được xác minh sau đó chưa.

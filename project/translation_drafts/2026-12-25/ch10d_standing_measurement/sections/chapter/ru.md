@@ -38,7 +38,7 @@
   - Подразделы файла:
     - [Подкорпус 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*эффекты и интеграция Вопроса 3*);
     - [Глава Четырнадцать](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*только обозначение — не возобновляет измерение Вопроса 2*).
-  - Читать вместе с: [*Состояние статуса, вклад и нарушение*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*ссылка на каноническое определение*).
+  - Читать вместе с: [*Состояние статуса, вклад и нарушение*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*ссылка на каноническое определение*).
   - Примеры решения (без новых правил), в [CJS-14.105 Примеры применения](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (см. [§10 Примеры измерения](#10-measurement-illustrations)):
     - [CJS-14.105 §8 Кооперативное восстановление прибрежной зоны (Измерение вклада)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) измеряет проверенный вклад; и
     - [Халатность хранителя водосбора со скрытыми результатами проверок (Измерение нарушения)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) измеряет проверенное нарушение.

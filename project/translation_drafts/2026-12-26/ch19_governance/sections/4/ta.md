@@ -13,8 +13,8 @@
 - முன்னோடி:
   - [§3](#3-authorization-and-legitimacy-of-governing-authority) அங்கீகார முன்னனுமானம்;
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) இன் வரையறைக் கண்ணோட்டங்கள்
-  - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity),
-  - [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) மற்றும் கூட்டமைப்புச் சூழல்களில் தொடர்புடைய தொகுப்பு வரையறைகள்.
+  - [Epistemic Integrity](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
+  - [Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) மற்றும் கூட்டமைப்புச் சூழல்களில் தொடர்புடைய தொகுப்பு வரையறைகள்.
 - பின்தொடர்வு: சட்டப்பூர்வத்தன்மையின் போதுமான தன்மை [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) உடன் இணைகிறது; காணக்கூடிய நேர்மை பொருந்துமிடத்தில் [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) இன் **அச்சு I / II** மதிப்பீட்டிற்கு உதவுகிறது.
 - உடன் வாசிக்கவும்: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) வரையறைகளை முடிவுகளுடன் தடமறிதல், காணக்கூடிய தன்மை, மேலே குறிப்பிடப்பட்ட சரிபார்ப்புத் தேவைகள்.
 </details>

@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">ماخذ کا تعلق</span></strong></summary>
 
 - بنیادی ماخذ: [آرٹیکل XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*آڈٹ، شفافیت اور آزاد تصدیق*).
-- ساتھ پڑھیں: [عوامی نگرانی کی بنیادی حد کا افشا](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
+- ساتھ پڑھیں: [عوامی نگرانی کی بنیادی حد کا افشا](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
 </details>
 
@@ -25,9 +25,9 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): اس فائل کے زیر خدمت ستون:
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): زیادہ اثر والے نظام قسم O کی بنیادی حد شائع کرتے ہیں جسے کوئی بھی جانچ سکتا ہے;
-    - [جوابدہی](definitions/apex_accountability_leg.md#accountability): ڈیٹا کا ہر استعمال ایک نامزد فاعل سے منسوب کیا جا سکتا ہے;
-    - [شرکت](definitions/apex_participation_leg.md#participation): ہستیاں اپنا ڈیٹا دیکھتی، برآمد کرتی اور مٹاتی ہیں;
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): زیادہ اثر والے نظام قسم O کی بنیادی حد شائع کرتے ہیں جسے کوئی بھی جانچ سکتا ہے;
+    - [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ڈیٹا کا ہر استعمال ایک نامزد فاعل سے منسوب کیا جا سکتا ہے;
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): ہستیاں اپنا ڈیٹا دیکھتی، برآمد کرتی اور مٹاتی ہیں;
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): سلامتی کے لیے اہم معلومات ہستیوں کو وقت پر ملتی ہیں;
     - [تسلسل](core_00.000_preamble.md#continuity): ہنگامی رابطہ اجازت کا انتظار نہیں کرتا;

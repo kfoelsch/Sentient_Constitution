@@ -15,9 +15,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف (O · M · A · C)</span></strong></summary>
 
-- [شفافیت](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
-- [ممیزی‌پذیری](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [امکان اعتراض](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
+- [شفافیت](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
+- [ممیزی‌پذیری](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [امکان اعتراض](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
 </details>
 
 <br>
@@ -26,7 +26,7 @@
 
 همه ذی‌شعوران حق دارند تفسیرهای جایگزین اطلاعات مشترک را مقایسه کنند. زیرساخت‌های حیاتی دانش باید تنوع تفسیری را حفظ کنند تا مدل‌ها، چارچوب‌ها و روش‌های تحلیلی متعدد به‌طور معنادار در دسترس بمانند.
 
-- **شفافیت و منشأ اطلاعات:** پیش از توزیع یا اتکای نهادی همراه با [اثر مادی](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)، موارد زیر باید مستند شوند:
+- **شفافیت و منشأ اطلاعات:** پیش از توزیع یا اتکای نهادی همراه با [اثر مادی](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)، موارد زیر باید مستند شوند:
   - منابع مادی؛
   - روش‌ها؛
   - دامنه؛

@@ -16,8 +16,8 @@
 
 - 前文：
   - [憲法四元](core_00.000_preamble.md#constitutional-tetrad)：本章が担う要素：
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：皆が依存する保障を攻撃する者は責任を負う。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：反憲法的不正行為の指定は限定的で、濫用に対する追加保障を伴う。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：皆が依存する保障を攻撃する者は責任を負う。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：反憲法的不正行為の指定は限定的で、濫用に対する追加保障を伴う。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)：本章が資する二つの目的：
     - [繁栄](core_00.000_preamble.md#flourishing)：すべての感覚を持つ存在が頼る保障を守る。
     - [継続](core_00.000_preamble.md#continuity)：最も重大な危害を名指すことは、長期にわたり憲法秩序を守る。

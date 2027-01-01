@@ -21,10 +21,10 @@ Pengajuan ke registrar yang salah diteruskan dan mempertahankan tanggal pengajua
 
 **Tugas registrar:**
 - Menerima piagam beserta Peta Peran dan pernyataan pemeriksaan pembentukan, lalu mencatat versi dan tanggal pengajuan. Siapa pun dapat mengajukan, termasuk Pihak Operasi Kelas P yang memilih menerbitkan.
-- Hanya memeriksa kelengkapan terhadap minimum [Bab Lima §5 Isi Wajib Piagam Sistem dan Institusi](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state): setiap unsur wajib ada, setiap [Penunjuk Piagam](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) dapat ditelusuri, dan pengaju adalah otoritas pengatur atau wakilnya.
+- Hanya memeriksa kelengkapan terhadap minimum [Bab Lima §5 Isi Wajib Piagam Sistem dan Institusi](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state): setiap unsur wajib ada, setiap [Penunjuk Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) dapat ditelusuri, dan pengaju adalah otoritas pengatur atau wakilnya.
 - Memberi tanda terima bertanggal yang menyatakan lengkap atau mencantumkan kekurangan.
 - Memelihara register publik pengajuan, versi, amendemen, dan tanggal tinjauan dengan format bersama bagi kedua jenis registrar.
-- Menerima permintaan menurut [Bab Lima §3.6 Bila Piagam Sistem atau Institusi Tidak Ada](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) dan laporan orang dalam tentang pelampauan [Materialitas Spesifik Domain](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), lalu meneruskan keduanya tanpa mengadili menurut **CF-15.415 §4** (*Badan Triase Penerimaan*).
+- Menerima permintaan menurut [Bab Lima §3.6 Bila Piagam Sistem atau Institusi Tidak Ada](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) dan laporan orang dalam tentang pelampauan [Materialitas Spesifik Domain](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), lalu meneruskan keduanya tanpa mengadili menurut **CF-15.415 §4** (*Badan Triase Penerimaan*).
 
 **Yang tidak dilakukan registrar:**
 - Tidak memberi atau menahan izin pembentukan atau operasi.

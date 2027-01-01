@@ -34,8 +34,8 @@
   - [अध्याय उन्नीस](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) सामूहिक बदलाव की वैधता का संदर्भ।
 - उपखंड: [§§ 3–12](#3-amendment-procedure-requirements) संशोधन प्रक्रिया, प्रक्रिया और अभिरक्षा की वैधता के परीक्षण (2–4), और अनुसमर्थन।
 - आगामी संदर्भ:
-  - अंगीकरण दस्तावेज़ और संस्करण की अभिरक्षा अध्याय तीन की परिभाषा से जुड़े हैं [*पाठ-संग्रह*](definitions/corpus_and_authority.md#defi13-corpus).
-  - यह [पाठ-संग्रह और प्राधिकार क्रम](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) संबंधित प्राधिकार समूह (Def.I1) को परिभाषित करता है।
+  - अंगीकरण दस्तावेज़ और संस्करण की अभिरक्षा अध्याय तीन की परिभाषा से जुड़े हैं [*पाठ-संग्रह*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus).
+  - यह [पाठ-संग्रह और प्राधिकार क्रम](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) संबंधित प्राधिकार समूह (Def.I1) को परिभाषित करता है।
   - अवैधता का सुधार संबंधित कार्यान्वयन स्तरों से जुड़ता है।
 - साथ पढ़ें: [उपखंड 3-A से 3-C](subcore_03.010_definition_structure.md) प्रक्रियात्मक परीक्षण 2 और धारा 3 में प्रकाशन, भार और अनुरेखण की आवश्यकताएँ।
 </details>

@@ -19,7 +19,7 @@
   - **[CF-15.405](corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure)** (*Формирование форума, карта структуры и устройство палат*);
   - **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*гарантии добросовестности, меры против захвата и поддержка запрета самосудейства*) решения о согласовании;
   - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*институциональное устройство, разделение властей и хранение полномочий*) для обязанностей институтов и формулировок поднадзорной сферы, отраженных в институциональном семействе;
-  - [Глава третья — Корпус](definitions/corpus_and_authority.md#defi13-corpus) (*назначение файлов реализации и условия хранения включенных институциональных правил*).
+  - [Глава третья — Корпус](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*назначение файлов реализации и условия хранения включенных институциональных правил*).
 - В §3:
   - [§3.1](#31-sentient-forums);
   - [§3.2](#32-technical-forum-domains);

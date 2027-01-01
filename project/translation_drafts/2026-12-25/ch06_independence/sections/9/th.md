@@ -14,17 +14,17 @@
 
 - ต้นทาง:
   - [§3](#3-four-seat-constitutional-requirement) – [§8](#8-emergency-and-urgent-action);
-  - [บันทึกการกระทำที่มีผลผูกพันในสาระสำคัญ](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - [การกระทำที่ระบุผู้รับผิดชอบได้](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [ความครบถ้วนของการระบุผู้รับผิดชอบ](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [ความถูกต้องครบถ้วนของบันทึก](definitions/accountability_and_redress.md#defa-s118-record-integrity).
+  - [บันทึกการกระทำที่มีผลผูกพันในสาระสำคัญ](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record);
+  - [การกระทำที่ระบุผู้รับผิดชอบได้](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [ความครบถ้วนของการระบุผู้รับผิดชอบ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [ความถูกต้องครบถ้วนของบันทึก](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 - การใช้ต่อไป: [การกระทำที่ตรวจสอบและระบุผู้รับผิดชอบได้ CS-19.305 §10](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — กฎที่นั่งร่วม](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*รูปแบบพื้นฐานที่เครื่องตรวจสอบได้เพื่อสนับสนุนกระบวนการ ไม่ใช่นิยามที่สอง*).
 - อ่านร่วมกับ: [§5 การส่งเรื่องไปยังที่นั่งที่ไม่ถูกต้อง](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 
 *กล่าวอย่างง่าย: การกระทำที่มีผลผูกพันในสาระสำคัญทุกกรณีต้องมีบันทึกการกระทำที่แสดงว่าเกิดอะไรขึ้น ใครดำรงแต่ละที่นั่ง ตัดสินใจอะไร และต้องส่งข้อโต้แย้งไปที่ใด*
 
-การกระทำที่มีผลผูกพันในสาระสำคัญทุกกรณีต้องมี[บันทึกการกระทำที่มีผลผูกพันในสาระสำคัญ](definitions/governance_architecture.md#defa-s34-materially-binding-act-record)ที่ระบุได้ (**บันทึกการกระทำ**) บันทึกการกระทำอาจรวมอยู่ในบันทึกทางการเฉพาะกระบวนการที่ใช้บังคับหนึ่งฉบับ หรือในชุดบันทึกทางการที่เชื่อมโยงกันและระบุผู้รับผิดชอบได้พร้อมรักษาความครบถ้วน หากบันทึกทางการที่มีอยู่หรือชุดที่เชื่อมโยงระบุองค์ประกอบที่จำเป็นทั้งหมดอย่างชัดเจน รักษาความเชื่อมโยงและประวัติรุ่น และเข้าถึงได้ผ่านช่องทางบันทึกทางการที่ได้รับอนุญาต ก็ไม่ต้องมีเอกสารซ้ำแยกต่างหาก
+การกระทำที่มีผลผูกพันในสาระสำคัญทุกกรณีต้องมี[บันทึกการกระทำที่มีผลผูกพันในสาระสำคัญ](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record)ที่ระบุได้ (**บันทึกการกระทำ**) บันทึกการกระทำอาจรวมอยู่ในบันทึกทางการเฉพาะกระบวนการที่ใช้บังคับหนึ่งฉบับ หรือในชุดบันทึกทางการที่เชื่อมโยงกันและระบุผู้รับผิดชอบได้พร้อมรักษาความครบถ้วน หากบันทึกทางการที่มีอยู่หรือชุดที่เชื่อมโยงระบุองค์ประกอบที่จำเป็นทั้งหมดอย่างชัดเจน รักษาความเชื่อมโยงและประวัติรุ่น และเข้าถึงได้ผ่านช่องทางบันทึกทางการที่ได้รับอนุญาต ก็ไม่ต้องมีเอกสารซ้ำแยกต่างหาก
 
 บันทึกการกระทำต้องระบุอย่างน้อย:
 

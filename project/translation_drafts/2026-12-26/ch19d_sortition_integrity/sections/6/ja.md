@@ -28,11 +28,11 @@
   - **誰も確認できる抽選：**選挙局は[サブコア7-A 第8節 公開抽選](subcore_07.010_electoral_office.md#8-public-draws)に従い、公開乱数源で抽選を実施する。方法と入力を事前公表し、誰も結果を再現できるようにする。
 - **説明責任と代表：**
   - **任期中の説明責任：**抽選された構成員は広域機関への再選挙を受けないため、機構は次のすべてを備える。
-    - 各構成員のすべての[実質的拘束行為](definitions/governance_architecture.md#defa-s33-materially-binding-act)への投票を行為記録に記載する。
+    - 各構成員のすべての[実質的拘束行為](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)への投票を行為記録に記載する。
     - 各構成員の行動は任期末に広域機関から独立した席で審査し、審査を公表する。
     - [サブコア19-E 第3節 役割基準、任命基準、解任経路](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways)に基づく正当な理由による解任を可能にする。
   - **影響を受ける層：**抽選により重大な影響を受ける層が、高影響決定について[第XIV-A条](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation)（*利害関係者システムへの参加と代表*）の求める代表経路を欠く場合、追加の層化、予約席、その他の公表経路を設ける。
-  - **常設議会での接触：**広域機関が常設議会として座る場合、[第4節 公表する完全性規則](#4-published-integrity-rules)の私的接触禁止は[利害関係者](definitions/governance_architecture.md#defa-s46-interested-party)による接触に適用する。権限付与共同体の構成員は自身の立場で抽選者に接触でき、公開説明記録に記録する。[第XVI-A条](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries)（*影響接触とロビー活動の境界*）の他の最低保障は最も厳格に適用する。
+  - **常設議会での接触：**広域機関が常設議会として座る場合、[第4節 公表する完全性規則](#4-published-integrity-rules)の私的接触禁止は[利害関係者](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)による接触に適用する。権限付与共同体の構成員は自身の立場で抽選者に接触でき、公開説明記録に記録する。[第XVI-A条](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries)（*影響接触とロビー活動の境界*）の他の最低保障は最も厳格に適用する。
 
 ---
 

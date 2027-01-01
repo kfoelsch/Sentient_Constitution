@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">المسار</span></strong></summary>
 
 - المصدر الأعلى: [المادة XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*واجبات التقييد وتقديم الخدمات والاستعداد للتنفيذ*) and [المادة XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*المساهمة وحدود الكفاءة وأهلية المسارات المشروطة*).
-- اقرأ مع: [حد الكفاءة](definitions/standing.md#defa32-competency-bar) and [تصريح الكفاءة](definitions/standing.md#defa33-competency-clearance).
+- اقرأ مع: [حد الكفاءة](definitions/subcore_03.accountability_standing.md#defa32-competency-bar) and [تصريح الكفاءة](definitions/subcore_03.accountability_standing.md#defa33-competency-clearance).
 
 </details>
 
@@ -20,4 +20,4 @@
 
 *بعبارات بسيطة، لدى المجتمع أطباء وقضاة ومهندسون ومدققون ووسطاء ومسؤولو سلامة، ولديه أيضاً أشخاص أكفاء لم يحملوا شهادات بشرية قديمة. يطابق الدفع 2 المؤهلات بالأدوار الدستورية ويسد الفجوات بوحدات قصيرة وتصاريح مؤقتة محددة المدة ويفتح مسارات عادلة للتكافؤ كيلا يتجمد المجتمع أو تحتكر النقابات القديمة الفرص.*
 
-**الدفع 2** (*مطابقة المؤهلات وسد فجواتها للأدوار الدستورية*) يحل نقص الكوادر في **الدفع 3** (*بناء المؤسسات العامة الدستورية*) و**الدفع 4** (*نقل المؤسسات والأنظمة الموروثة*) و**الدفع 5** (*مواءمة المؤسسات والأنظمة الجديدة من اليوم الأول*) دون خفض معايير [حد الكفاءة](definitions/standing.md#defa32-competency-bar) وفق [المادة XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*المساهمة وحدود الكفاءة وأهلية المسارات المشروطة*).
+**الدفع 2** (*مطابقة المؤهلات وسد فجواتها للأدوار الدستورية*) يحل نقص الكوادر في **الدفع 3** (*بناء المؤسسات العامة الدستورية*) و**الدفع 4** (*نقل المؤسسات والأنظمة الموروثة*) و**الدفع 5** (*مواءمة المؤسسات والأنظمة الجديدة من اليوم الأول*) دون خفض معايير [حد الكفاءة](definitions/subcore_03.accountability_standing.md#defa32-competency-bar) وفق [المادة XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*المساهمة وحدود الكفاءة وأهلية المسارات المشروطة*).

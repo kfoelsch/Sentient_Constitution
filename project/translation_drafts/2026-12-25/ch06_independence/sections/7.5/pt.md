@@ -7,4 +7,4 @@
 
 #### 7.5 Trabalho informal e comunitário
 
-O trabalho informal, não remunerado, de ajuda mútua, cuidado, reparo, ensino, cooperação e gestão comunitária pode usar um órgão [independente](definitions/governance_architecture.md#independence) com autoridade publicada para a verificação pertinente. A Constituição não exige escritórios, pessoal ou procedimentos formais além do que o tamanho e os meios possam sustentar razoavelmente, desde que a verificação siga uma via genuinamente independente e responsável.
+O trabalho informal, não remunerado, de ajuda mútua, cuidado, reparo, ensino, cooperação e gestão comunitária pode usar um órgão [independente](definitions/subcore_03.accountability_governance_architecture.md#independence) com autoridade publicada para a verificação pertinente. A Constituição não exige escritórios, pessoal ou procedimentos formais além do que o tamanho e os meios possam sustentar razoavelmente, desde que a verificação siga uma via genuinamente independente e responsável.

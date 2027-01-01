@@ -25,9 +25,9 @@
 
 - 前文：
   - [憲法上の四原則](core_00.000_preamble.md#constitutional-tetrad)：本ファイルが担う柱。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：各制限は検証済み違反認定にのみ付随し、解除条件を示す。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：各制限を、完全性を守る対象団体の外で審査する。
-    - [参加](definitions/apex_participation_leg.md#participation)：発言、聴取、異議と救済の経路を遮断しない。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：各制限は検証済み違反認定にのみ付随し、解除条件を示す。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：各制限を、完全性を守る対象団体の外で審査する。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：発言、聴取、異議と救済の経路を遮断しない。
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)：本ファイルが資する二つの目的。
     - [繁栄](core_00.000_preamble.md#flourishing)：依存者、利害関係者、公衆を同じ害の再発から守る。
     - [継続性](core_00.000_preamble.md#continuity)：名称変更や代理人でフォーラム、認証、解散命令を無効化できない。

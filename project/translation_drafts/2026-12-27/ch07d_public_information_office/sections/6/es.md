@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Trazabilidad</span></strong></summary>
 
 - Antecedente: [Capítulo Siete §3 Qué hace independiente a un organismo](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Léase junto con: [Regla de estadísticas unidireccionales](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- Léase junto con: [Regla de estadísticas unidireccionales](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 
@@ -20,6 +20,6 @@
 
 *En términos sencillos, todas las salvaguardas de privacidad y de estadísticas unidireccionales de los organismos independientes se aplican al censo y al resto del trabajo de la oficina, y las respuestas censales nunca se usan para cambiar la inscripción de nadie en el registro electoral.*
 
-El [Capítulo Siete §6.1 Tratamiento de información y privacidad](core_07.000_independent_bodies.md#61-information-handling-and-privacy) (incluidos los [Subcore 4-A Tipos de datos](subcore_04.010_data_types.md#subcore-4-a-data-types) y la [Regla de estadísticas unidireccionales](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule)) se aplica íntegramente al censo y al resto del trabajo de la oficina. Además:
+El [Capítulo Siete §6.1 Tratamiento de información y privacidad](core_07.000_independent_bodies.md#61-information-handling-and-privacy) (incluidos los [Subcore 4-A Tipos de datos](subcore_04.010_data_types.md#subcore-4-a-data-types) y la [Regla de estadísticas unidireccionales](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule)) se aplica íntegramente al censo y al resto del trabajo de la oficina. Además:
 
 - **No es el registro electoral:** el censo no es el registro electoral y las respuestas censales no se usan para crear o modificar una inscripción.

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">अध्याय तेरह §5.4</span></strong></summary>
 
 - स्रोत: [अनुच्छेद XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*मौजूदा उदाहरण, संरक्षण और असंगत पुरस्कार अपवाद*) and [अनुच्छेद XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*गैर-अनुरूप संपत्ति और प्रणालियाँ तथा स्वैच्छिक हस्तांतरण प्रोत्साहन*).
-- मूल स्रोत: [संपत्ति सुधार](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- मूल स्रोत: [संपत्ति सुधार](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

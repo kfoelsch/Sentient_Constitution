@@ -28,7 +28,7 @@
       - **CJS-3.130 §19** (*सातत्य: क्रमिक ऱ्हास आणि अपयश प्रकारांच्या अखंडतेच्या संज्ञा*),
       - **CJS-3.130 §21** (*सातत्य: विरोधाविरुद्ध मजबुती आणि गैरवापर प्रतिकाराच्या संज्ञा*).
   - [CS-19.305 §11 एकात्मिक जोखीम शासन (वर्ग A/B)](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-11-integrated-risk-governance-class-ab); **CJS-3.125 §15** (*महत्त्वपूर्ण वर्गीकरण नोंदीचा प्रामाणिकपणा*).
-  - [अस्तित्वाची जोखीम](definitions/safety_resilience_emergency.md#defc-s63-existential-risk); [साखळी अपयश](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 स्थानिक “प्रणालीगत”](#cs-local-systemic-classification-language).
+  - [अस्तित्वाची जोखीम](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk); [साखळी अपयश](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure); [§4 स्थानिक “प्रणालीगत”](#cs-local-systemic-classification-language).
 
 </details>
 

@@ -15,8 +15,8 @@ Les devoirs du bureau reposent sur ces dispositions.
 - Préambule :
   - [Deux questions fondamentales](core_00.000_preamble.md#two-fundamental-questions) : un système échoue quand révéler ou réduire un risque pour autrui ne rapporte rien et quand exposer autrui à un risque non accepté rapporte ;
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad):
-    - [Contrôle](definitions/apex_oversight_leg.md#oversight) : les dommages sont comptés hors des organismes qui les causent ;
-    - [Participation](definitions/apex_participation_leg.md#participation) : tout être sensible peut signaler un danger et voir ce que montrent les chiffres ;
+    - [Contrôle](definitions/subcore_03.apex_oversight_leg.md#oversight) : les dommages sont comptés hors des organismes qui les causent ;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : tout être sensible peut signaler un danger et voir ce que montrent les chiffres ;
   - [Deux objectifs constitutionnels](core_00.000_preamble.md#two-constitutional-aims) : [Continuité](core_00.000_preamble.md#continuity), car le dommage est vu tant qu’il peut être évité, et [Épanouissement](core_00.000_preamble.md#flourishing), car un danger allégué est vérifié au regard des faits avant de restreindre quiconque ;
 - Principes du Chapitre Deux (*Valeurs et principes*) :
   - [§4.1 Aborder le risque](core_02.000_values_principles.md#41-engaging-risk);

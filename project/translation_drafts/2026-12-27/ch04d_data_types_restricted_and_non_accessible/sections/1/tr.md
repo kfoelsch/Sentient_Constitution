@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">İz sürme</span></strong></summary>
 
 - Üst kaynak: [VII-A Maddesi](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Bedenin Kendine Aitliği*); [VII-B Maddesi](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Zihnin Kendine Aitliği*); [XXVII-A Maddesi](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Güvenlik, İstihbarat ve Gizli Güç Sınırları*).
-- Birlikte okuyun: [Alt Çekirdek 4-A §7 Veri Sınıflandırmaları](subcore_04.010_data_types.md#7-data-classifications); [**Def.C2** (*Mahremiyet (bilgisel)* — eş düzey küme başı)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- Birlikte okuyun: [Alt Çekirdek 4-A §7 Veri Sınıflandırmaları](subcore_04.010_data_types.md#7-data-classifications); [**Def.C2** (*Mahremiyet (bilgisel)* — eş düzey küme başı)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -21,6 +21,6 @@
 
 **Amaç:** **Alt Çekirdek 4-D**, varsayılan olarak kısıtlı veya erişilemez altı türü tanımlar ve erişim ile işleme görevlerini belirler.
 
-**Rol:** [Alt Çekirdek 4-A Veri Türleri](subcore_04.010_data_types.md#subcore-4-a-data-types) bu türleri *varsayılan olarak kısıtlı* ve *varsayılan olarak erişilemez* düzeylerine yerleştirir ve ortak kuralları koyar. Burada her türün içeriği, mahremiyet dayanakları ve görevleri belirtilir. Bu, bu türlere ilişkin [**Def.C2** (*Mahremiyet (Bilgisel)* — eş düzey küme başı)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) mahremiyet kümesinin sistem düzeyi kural kitabıdır.
+**Rol:** [Alt Çekirdek 4-A Veri Türleri](subcore_04.010_data_types.md#subcore-4-a-data-types) bu türleri *varsayılan olarak kısıtlı* ve *varsayılan olarak erişilemez* düzeylerine yerleştirir ve ortak kuralları koyar. Burada her türün içeriği, mahremiyet dayanakları ve görevleri belirtilir. Bu, bu türlere ilişkin [**Def.C2** (*Mahremiyet (Bilgisel)* — eş düzey küme başı)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) mahremiyet kümesinin sistem düzeyi kural kitabıdır.
 
 **Kapsam:** **F**, **H**, **I**, **K**, **N** veya **S türü** veri tutan her sistem ve kurum, açık ya da denetime erişilebilir malzemede bulunan bu tür içerikler dahil.

@@ -12,7 +12,7 @@
 
 - Referências anteriores: [§12.1](#121-deliberate-adoption) requisito de adoção deliberada.
 - Referências posteriores: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) verificações da cadeia do Teste Procedimental 3 contra o conteúdo documental.
-- Ler com: [README.md](README.md) e [Capítulo Três (Definições fundamentais) *Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (expectativas de corpus oficial e identificador de edição).
+- Ler com: [README.md](README.md) e [Capítulo Três (Definições fundamentais) *Corpus*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (expectativas de corpus oficial e identificador de edição).
 </details>
 
 <br>
@@ -22,7 +22,7 @@
 Os adotantes mantêm documento de adoção identificável. Exemplos incluem **adesão** de partes adicionais (com assentimento registrado), ratificação de tratado ou pacto, resolução corporativa ou intergovernamental, registro federado ou equivalente. O documento indica entidade, escopo e data efetiva. Deve:
 
 - identificar o custodiante da edição autorizada desta Constituição e seus arquivos integrados de implementação.
-- ser consistente com os controles documentais de [README.md](README.md) e a definição de [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) no Capítulo Três (corpus autorizado, identificador da edição, cadeia de custódia).
-- ser consistente com **Corpus** no Capítulo Três ([core_03.000_definitions_home.md](definitions/corpus_and_authority.md#defi13-corpus)).
+- ser consistente com os controles documentais de [README.md](README.md) e a definição de [*Corpus*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) no Capítulo Três (corpus autorizado, identificador da edição, cadeia de custódia).
+- ser consistente com **Corpus** no Capítulo Três ([core_03.000_definitions_home.md](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)).
 - se [Artigo I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Risco Existencial e Capacidade de Recuperação Ecológica*) estiver no escopo, nomear no documento ou implementação incorporada as medidas de redução, limite ou interrupção exigidas por esse artigo, e não uma meta numérica escolhida pelo núcleo.
-- apontar ao [Registro de Transição de Adoção](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) publicado e, quando publicado, ao [Carta de Adoção](definitions/adoption_and_transition.md#defc-i1-adoption-charter) do adotante, para que o leitor os encontre ([§12.4 Registro de Transição de Adoção and Carta de Adoção](#124-adoption-transition-record-and-adoption-charter)).
+- apontar ao [Registro de Transição de Adoção](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) publicado e, quando publicado, ao [Carta de Adoção](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) do adotante, para que o leitor os encontre ([§12.4 Registro de Transição de Adoção and Carta de Adoção](#124-adoption-transition-record-and-adoption-charter)).

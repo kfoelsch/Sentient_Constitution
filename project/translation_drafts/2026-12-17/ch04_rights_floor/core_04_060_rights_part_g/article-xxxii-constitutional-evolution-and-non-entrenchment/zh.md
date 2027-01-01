@@ -7,7 +7,7 @@
 
 ### 第 XXXII 条：宪法演进与禁止固化
 
-<strong><span style="color: #2563eb;">定义：</span></strong>[治理](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">定义：</span></strong>[治理](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *简单来说：**第 XXXII 条**（*宪法演进与禁止固化*）是防止治理方式被永久锁定的底线。关于谁作决定、有感知者如何参与、票数如何加权以及资金如何流动的规则，必须持续证明其仍服务于宪法——不能仅仅因为它们已存在很久、为人熟悉或方便现有掌权者就被固定下来。宪法本身发生演进时，变更必须公开进行并说明理由，而不能通过紧急捷径或隐蔽的实施伎俩完成。出现控制、排斥或失灵的信号时，必须加快审查。*
 

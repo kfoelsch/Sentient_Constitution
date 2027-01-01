@@ -23,7 +23,7 @@
 
 - गहन समीक्षा;
 - महत्त्वपूर्ण आवश्यकता होने पर अस्थायी स्थगन;
-- [साक्ष्य का संरक्षण](definitions/transparency_and_audit.md#defo13-evidence-preservation); और
+- [साक्ष्य का संरक्षण](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); और
 - सुधार का प्रकाशन।
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

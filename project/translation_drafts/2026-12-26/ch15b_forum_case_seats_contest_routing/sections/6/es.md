@@ -19,7 +19,7 @@
 
 *En términos sencillos, cómo se impugna un Registro de Posición, qué puede alegarse, qué puede hacer el foro y adónde va cada tipo de impugnación.*
 
-Una impugnación de Registro de Posición es un [Caso en revisión](definitions/forums_and_routing.md#defa215-review-case). El registro puede impugnarse antes o después de cualquier presentación, así:
+Una impugnación de Registro de Posición es un [Caso en revisión](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). El registro puede impugnarse antes o después de cualquier presentación, así:
 
 - **Planteamiento de la impugnación:**
   - Una impugnación planteada en el Registro de Posición antes de presentarse una causa, ante el custodio, la autoridad de apertura o cualquier oficina de la institución, se anota en el registro, se marca *impugnado* y el custodio la encamina conforme a [Subnúcleo 10-B §8.3 Impugnación recibida del Registro de Posición](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record). Los plazos por nivel de **Capítulo Dieciséis §5** (*Resolución oportuna, niveles de materialidad y disciplina contra demoras*) corren desde esa recepción y el **registro de caso de foro** se abre cuando la impugnación llega al foro.

@@ -25,7 +25,7 @@ Restorasi adalah mitra antisiklus alami infrastruktur berat. Jembatan, jaringan,
 **Dasar:**
 
 - Pembukaan:
-  - [Tetrad konstitusional](core_00.000_preamble.md#constitutional-tetrad): [Akuntabilitas](definitions/apex_accountability_leg.md#accountability) and [Pengawasan](definitions/apex_oversight_leg.md#oversight), karena kondisi dan hasil ekologi diukur dan diaudit secara terbuka;
+  - [Tetrad konstitusional](core_00.000_preamble.md#constitutional-tetrad): [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability) and [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight), karena kondisi dan hasil ekologi diukur dan diaudit secara terbuka;
   - [Dua tujuan konstitusional](core_00.000_preamble.md#two-constitutional-aims): [Kesinambungan](core_00.000_preamble.md#continuity) and [Kemakmuran](core_00.000_preamble.md#flourishing), karena sistem hidup pulih dan makhluk berperasaan mendapat pekerjaan bermartabat saat perlambatan;
 - Bab Dua:
   - [§4 Keselamatan](core_02.000_values_principles.md#4-safety-harm-constraint);

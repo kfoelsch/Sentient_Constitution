@@ -50,8 +50,8 @@
 - **அமலாக்கமும் பாதுகாப்பும்:**
   - சிவில் அமலாக்கம்;
   - பாதுகாப்பு நடவடிக்கை;
-  - [ஆதாரப் பாதுகாப்பு](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [ஆதாரப் பாதுகாப்பு](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **நிவாரணம், பூட்டுகள் மற்றும் அதுபோன்றவை:**
-  - நிவாரணத்தை நாடுதல், வழங்குதல் அல்லது அமல்படுத்துதல் ([நிவாரண அமைப்பு](definitions/accountability_and_redress.md#remedy-system));
-  - [நிலைப்பாட்டுப் பூட்டு](definitions/standing.md#defa311-standing-lock) இணைத்தல் அல்லது அமலாக்கம்; அல்லது
+  - நிவாரணத்தை நாடுதல், வழங்குதல் அல்லது அமல்படுத்துதல் ([நிவாரண அமைப்பு](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - [நிலைப்பாட்டுப் பூட்டு](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) இணைத்தல் அல்லது அமலாக்கம்; அல்லது
   - ஒப்பிடத்தக்க பொறுப்பேற்பு நடவடிக்கை.

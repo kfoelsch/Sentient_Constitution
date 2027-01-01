@@ -19,14 +19,14 @@
     - [§۶.۱](#61-minimum-record-contents) (*حداقل محتوا؛ وضعیت بازبینی*);
     - [§۶.۴](#64-versioning) (*نسخه‌بندی*);
   - **شواهد:**
-    - [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*زنجیرهٔ نگهداری شواهد*).
+    - [حفظ شواهد](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*زنجیرهٔ نگهداری شواهد*).
 - پایه(های) چهارگانه: **پاسخگویی** (عامل نام‌برده برای هر مدخل پاسخگوست)؛ **نظارت** (هیچ طرفی ادعای خودش را راستی‌آزمایی نمی‌کند). هدف(های) اصلی: **شکوفایی** و **پیوستگی**.
 - همراه با این موارد خوانده شود:
   - **شواهد و حسن نیت:**
     - [زیربخش 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*معیار شواهدی که جایگاه تأیید بر گفته‌های ثبت‌کننده و طرف اعمال می‌کند*)
-    - [حسن نیت](definitions/truth_and_publication.md#defa-i4-good-faith) (*فرض صراحت، نه دقت*);
+    - [حسن نیت](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*فرض صراحت، نه دقت*);
   - **اعتراض:**
-    - [قابلیت اعتراض](definitions/accountability_and_redress.md#defa-s17-contestability) و
+    - [قابلیت اعتراض](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) و
     - [مادهٔ XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*اعتراض مطرح‌شده بر سابقه پیش از هر دادخواست ثبت و ارجاع می‌شود*)
     - [فصل پانزدهم §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*اعتراض‌های سوابق پس از رسیدن به مجمع*)
   - **زمان و نسخه‌ها:**

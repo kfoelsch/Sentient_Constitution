@@ -41,7 +41,7 @@ Setiap tahap sertifikasi mengevaluasi delapan butir ini menurut [Subinti 9-B §4
    - [Subinti 8-B §4.3 Batasan Konsistensi Waktu](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint) berlaku. Metrik jangka dekat, kepatuhan setempat, dan efisiensi jangka pendek tidak cukup jika kerusakan terhadap Keselamatan, Kebenaran, atau kesejahteraan dalam jangka menengah atau panjang yang dapat diperkirakan belum ditangani. Struktur imbalan yang membayar hasil jangka pendek dengan mengorbankan hal tersebut merupakan temuan.
    - Kewajiban institusional atas integritas insentif tetap berada dalam **CI-4.215** (*pengampuan sumber daya dan integritas insentif*) dan dikutip tanpa dinyatakan ulang.
 5. **Peta Peran dan penguasaan:**
-   - [Peta Peran Piagam](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) menyebutkan kantor yang ada, diisi atau digantikan sebagaimana dinyatakannya, dan [independen](definitions/governance_architecture.md#independence) dari Institusi untuk setiap Catatan Sertifikasi Institusional yang menjadikan Institusi itu sebagai subjek.
+   - [Peta Peran Piagam](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) menyebutkan kantor yang ada, diisi atau digantikan sebagaimana dinyatakannya, dan [independen](definitions/subcore_03.accountability_governance_architecture.md#independence) dari Institusi untuk setiap Catatan Sertifikasi Institusional yang menjadikan Institusi itu sebagai subjek.
    - Jalur independen itu dapat digunakan dalam praktik.
    - Kursi yang belum ditempatkan, kantor yang mati, atau pengampu catatan di dalam garis kendali Institusi sendiri merupakan temuan.
 6. **Keberlakuan setiap sertifikasi Sistem yang dikutip:**
@@ -54,7 +54,7 @@ Setiap tahap sertifikasi mengevaluasi delapan butir ini menurut [Subinti 9-B §4
        - siapa yang sesungguhnya mengarahkan pemegang jabatan;
        - untuk apa pemegang jabatan dibayar dan dipromosikan;
        - apa yang terbukti telah dilakukannya dalam fungsi itu; dan
-       - apakah siapa pun, termasuk pemegang jabatan, yang membuat [laporan terlindungi](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) atau menolak perintah melawan hukum atau konstitusi ([Bab Dua §16.5 Kewajiban Menolak](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) dikenai hukuman karenanya.
+       - apakah siapa pun, termasuk pemegang jabatan, yang membuat [laporan terlindungi](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) atau menolak perintah melawan hukum atau konstitusi ([Bab Dua §16.5 Kewajiban Menolak](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) dikenai hukuman karenanya.
      - Staf yang tidak memegang jabatan tercakup tidak diperiksa satu per satu. Pemeriksaan Perlindungan Staf ([Bab Lima §7.6 Pemeriksaan Perlindungan Staf](core_05.000_charters.md#76-staff-safeguards-check)) mencakup mereka, dan forum mengujinya terhadap operasi yang diamati dengan cara yang sama. Pemeriksaan ini menanyakan apakah:
        - aturan pengangkatan, gaji, promosi, dan pemberhentian Institusi tidak memberi imbalan atas tindakan yang bertentangan dengan tujuan yang dinyatakannya;
        - jalur pelaporan terlindungi tersedia, dan tidak ada staf yang menggunakannya atau menolak perintah melawan hukum atau konstitusi dihukum; dan

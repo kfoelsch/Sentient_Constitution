@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · మదింపు · వర్తింపు</span></strong></summary>
 
-- [ఆడిటబిలిటీ](definitions/transparency_and_audit.md#defo11-auditability) · [ఓ](definitions/transparency_and_audit.md#defo11-auditability) · [ఎం](definitions/transparency_and_audit.md#auditability-a) · [ఎ](definitions/transparency_and_audit.md#auditability-a) · [సి](definitions/transparency_and_audit.md#auditability-c)
-- [పోటీతత్వం](definitions/accountability_and_redress.md#defa-s17-contestability) · [ఓ](definitions/accountability_and_redress.md#defa-s17-contestability) · [ఎం](definitions/accountability_and_redress.md#contestability-a) · [ఎ](definitions/accountability_and_redress.md#contestability-a) · [సి](definitions/accountability_and_redress.md#contestability-c)
-- [అనుపాతత](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [ఓ](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [ఎం](definitions/harm_and_proportionality.md#proportionality-a) · [ఎ](definitions/harm_and_proportionality.md#proportionality-a) · [సి](definitions/harm_and_proportionality.md#proportionality-c)
+- [ఆడిటబిలిటీ](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [ఓ](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [ఎం](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [ఎ](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [సి](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [పోటీతత్వం](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [ఓ](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [ఎం](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [ఎ](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [సి](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [అనుపాతత](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [ఓ](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [ఎం](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [ఎ](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [సి](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 

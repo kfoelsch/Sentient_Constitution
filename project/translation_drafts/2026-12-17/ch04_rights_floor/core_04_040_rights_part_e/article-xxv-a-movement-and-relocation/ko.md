@@ -13,8 +13,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [이동 및 이전](definitions/living_conditions_and_belonging.md#defp-s51-movement-and-relocation) · [O](definitions/living_conditions_and_belonging.md#defp-s51-movement-and-relocation) · [M](definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#movement-and-relocation-constitutional-c)
-- [거주 지속성](definitions/living_conditions_and_belonging.md#defc-s72-occupancy-continuity) · [O](definitions/living_conditions_and_belonging.md#defc-s72-occupancy-continuity) · [M](definitions/living_conditions_and_belonging.md#occupancy-continuity-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#occupancy-continuity-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#occupancy-continuity-constitutional-c)
+- [이동 및 이전](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s51-movement-and-relocation) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s51-movement-and-relocation) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-and-relocation-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-and-relocation-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-and-relocation-constitutional-c)
+- [거주 지속성](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-s72-occupancy-continuity) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defc-s72-occupancy-continuity) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#occupancy-continuity-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#occupancy-continuity-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#occupancy-continuity-constitutional-c)
 
 </details>
 

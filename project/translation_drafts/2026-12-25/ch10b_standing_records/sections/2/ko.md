@@ -26,8 +26,8 @@
 
 - 전문:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 다루는 기둥:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): 지위는 확정 사실에 근거하여 공로와 비난이 올바른 당사자에게 돌아간다;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): 누구나 의존하기 전에 사실을 검증하고 기록한다;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): 지위는 확정 사실에 근거하여 공로와 비난이 올바른 당사자에게 돌아간다;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): 누구나 의존하기 전에 사실을 검증하고 기록한다;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 수행하는 두 목표:
     - [Flourishing](core_00.000_preamble.md#flourishing): 소문이나 인기로 존재를 판단하지 않는다;
     - [Continuity](core_00.000_preamble.md#continuity): 신뢰할 수 있는 기록은 시간이 지나도 지위 시스템의 신뢰를 유지한다;

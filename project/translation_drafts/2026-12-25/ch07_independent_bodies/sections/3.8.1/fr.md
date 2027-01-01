@@ -9,5 +9,5 @@
 
 Lorsque des adoptants partagent un organisme ou utilisent celui d’un autre, les êtres de chacun gardent leurs protections.
 
-- Organismes partagés ou empruntés : devoirs et protections restent applicables à chaque adoptant et à ses êtres, notamment accès aux dossiers, voies de contestation et audits requis. Chacun inscrit l’organisme et le lien à l’accord publié dans la liste des institutions de son [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) selon [22 §12.4.2](core_20.000_amendment_ratification.md#1242-adoption-charter) ;
+- Organismes partagés ou empruntés : devoirs et protections restent applicables à chaque adoptant et à ses êtres, notamment accès aux dossiers, voies de contestation et audits requis. Chacun inscrit l’organisme et le lien à l’accord publié dans la liste des institutions de son [Adoption Charter](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) selon [22 §12.4.2](core_20.000_amendment_ratification.md#1242-adoption-charter) ;
 - Usage de l’organisme d’un autre : l’accord publié préserve la contestation et la vie privée de chaque être de l’utilisateur et indique sa contribution au plancher financier et à la réserve.

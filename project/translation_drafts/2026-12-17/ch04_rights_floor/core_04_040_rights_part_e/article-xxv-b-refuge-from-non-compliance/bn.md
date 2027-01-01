@@ -16,8 +16,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">পাঠক-নির্দেশনা (কার্যকরী নয়): অধ্যায় ছয়ে অংশ D-এর অবস্থান</span></strong></summary>
 
-- [অসঙ্গতি থেকে আশ্রয়](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [O](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [M](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
-- [আনুপাতিকতা](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [অসঙ্গতি থেকে আশ্রয়](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#refuge-from-non-compliance-constitutional-c)
+- [আনুপাতিকতা](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -32,8 +32,8 @@
 6. জলবায়ুতে বসবাস অসম্ভব: মূল ব্যবস্থার উল্লেখযোগ্য লঙ্ঘন প্রমাণিত না হলে আশ্রয় দেওয়া এই অনুচ্ছেদ নির্ধারণ করে না, বাধ্যও করে না বা নিষেধও করে না।
 
   - গ্রহণকারী শাসনব্যবস্থার বিবেচনা করার এবং তার নিজের অধিকার-ন্যূনতম মানের সঙ্গে সঙ্গতিপূর্ণ হলে আশ্রয় দেওয়ার দায় এখানে নির্ধারিত।
-  - আবেদনকারীর ভিত্তি-শ্রেণি গ্রহণকারী শাসনব্যবস্থা সাধারণত যে শ্রেণিকে আশ্রয় দেয় তার থেকে ভিন্ন—এ কারণে আশ্রয় প্রত্যাখ্যান করা যাবে না; সংবেদনশীলতা-ভিত্তিক বর্জন নিষেধ মেনে চলতে হবে। [§14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-  - অসংশোধিত সাংবিধানিক-বিরোধী আচরণ, সাংবিধানিক বিদ্বেষ, অথবা সাংবিধানিক সম্প্রদায়কে নথিভুক্তভাবে অবজ্ঞা বা প্রত্যাখ্যানসহ আগতদের চলাচল বা আশ্রয়-প্রবেশ অধ্যায় তিনের ভর্তি-শর্ত অনুযায়ী বাদ বা শর্তযুক্ত করা যেতে পারে—**প্রয়োজনীয়তা**, **আনুপাতিকতা**, **প্রক্রিয়াগত ন্যায্যতা** ও সংবেদনশীলতা-ভিত্তিক বর্জন নিষেধ-সাপেক্ষে। [§14](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
+  - আবেদনকারীর ভিত্তি-শ্রেণি গ্রহণকারী শাসনব্যবস্থা সাধারণত যে শ্রেণিকে আশ্রয় দেয় তার থেকে ভিন্ন—এ কারণে আশ্রয় প্রত্যাখ্যান করা যাবে না; সংবেদনশীলতা-ভিত্তিক বর্জন নিষেধ মেনে চলতে হবে। [§14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+  - অসংশোধিত সাংবিধানিক-বিরোধী আচরণ, সাংবিধানিক বিদ্বেষ, অথবা সাংবিধানিক সম্প্রদায়কে নথিভুক্তভাবে অবজ্ঞা বা প্রত্যাখ্যানসহ আগতদের চলাচল বা আশ্রয়-প্রবেশ অধ্যায় তিনের ভর্তি-শর্ত অনুযায়ী বাদ বা শর্তযুক্ত করা যেতে পারে—**প্রয়োজনীয়তা**, **আনুপাতিকতা**, **প্রক্রিয়াগত ন্যায্যতা** ও সংবেদনশীলতা-ভিত্তিক বর্জন নিষেধ-সাপেক্ষে। [§14](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
   - গ্রহণকারীদের সামলানোর ক্ষমতা ভেঙে দিতে পরিকল্পিত জবরদস্তিমূলক বহিষ্কার বা ফেলে দেওয়া উৎস বা বহিষ্কারকারী শাসনের শাসন-স্তরের লঙ্ঘন। উৎসের প্রাথমিক বা যৌথ/ফেডারেশন বিকল্প স্বীকৃতি বাস্তব থাকলে এটি কোনো নির্দিষ্ট গ্রহণকারীকে স্বয়ংক্রিয়ভাবে আশ্রয়দানের দায় দেয় না। কোনো গ্রহণকারী **প্রয়োজনীয়তা**, **আনুপাতিকতা** ও **সম্ভাব্যতা** মেনে এমন উদ্দেশ্যপ্রণোদিত জবরদস্তিমূলক আগমন প্রত্যাখ্যান করতে পারে, অন্যত্র মৌলিক স্বীকৃতি বিলোপ না করেই।
 
 - যে ব্যবস্থা জলবায়ু আশ্রয় নির্ধারণ করে তাকে প্রকাশিত ও আপত্তিযোগ্য শর্তে তা করতে হবে।

@@ -9,7 +9,7 @@
 
 #### 5.5 Dava Ehliyeti Kayıtlarına İtirazlar
 
-Dava Ehliyeti Kaydına itiraz bir [İnceleme Davası](definitions/forums_and_routing.md#defa215-review-case). Tam kurallar [Alt Çekirdek 15-B §6 Statü Kaydı İtirazları](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests) içindedir. Güvenceler şunlardır:
+Dava Ehliyeti Kaydına itiraz bir [İnceleme Davası](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Tam kurallar [Alt Çekirdek 15-B §6 Statü Kaydı İtirazları](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests) içindedir. Güvenceler şunlardır:
 
 - **Her zaman, alındığında:** kayıt herhangi bir başvurudan önce veya sonra itiraz edilebilir. İtiraz kaydedilir, kayıt *itiraz altında* olur ve düzey süreleri alındığında işler.
 - **Asla yazarına:** yedek kayıt yetkilisinin açtığı kayda itiraz yetkili mercie gider, o yetkiliye dönmez.

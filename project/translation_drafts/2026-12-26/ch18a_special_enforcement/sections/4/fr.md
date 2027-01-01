@@ -19,7 +19,7 @@
 
 <br>
 
-Le gel, la saisie, la prise et la récupération d’argent, de fonds et d’autres biens servent la [réparation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) : garantir ce qui est dû aux êtres sensibles lésés par une violation et empêcher le déplacement ou l’utilisation des biens pour causer d’autres dommages. Le texte intégral figure dans [Sous-corpus 18-B §3 Argent, biens et saisie](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Les garanties sont les suivantes :
+Le gel, la saisie, la prise et la récupération d’argent, de fonds et d’autres biens servent la [réparation](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) : garantir ce qui est dû aux êtres sensibles lésés par une violation et empêcher le déplacement ou l’utilisation des biens pour causer d’autres dommages. Le texte intégral figure dans [Sous-corpus 18-B §3 Argent, biens et saisie](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Les garanties sont les suivantes :
 
 - **Gels et limites :**
   - **Geler d’abord et mettre fin au gel :** le gel précède toute saisie et ne dépasse pas la limite supérieure du niveau de l’affaire ([Sous-corpus 18-B §3.1 Gels](subcore_18.020_special_enforcement_procedure.md#31-freezes)).

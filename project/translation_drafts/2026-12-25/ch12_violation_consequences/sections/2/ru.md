@@ -16,8 +16,8 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): опоры, отраженные в главе:
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): причинивший подтвержденный вред должен его возместить;
-    - [Своевременность](definitions/apex_timeliness_leg.md#timeliness): возмещение и предотвращение первоочередны, пока вред не распространился;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): причинивший подтвержденный вред должен его возместить;
+    - [Своевременность](definitions/subcore_03.apex_timeliness_leg.md#timeliness): возмещение и предотвращение первоочередны, пока вред не распространился;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели, которым служит глава:
     - [Благополучное развитие](core_00.000_preamble.md#flourishing): пострадавшим возмещают по возможности;
     - [Непрерывность](core_00.000_preamble.md#continuity): предотвращение повторного вреда защищает общие системы;

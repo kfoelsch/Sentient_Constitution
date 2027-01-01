@@ -6,7 +6,7 @@
 执行依赖实际检查，而不只是纸面规则：
 
 - **检查系统是否正常运行**
-  - **系统在投入运行前须经核验：**[系统协调认证](definitions/system_certification.md#defc-s81-system-alignment-certification)和[子核心8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)确保具有重大实质影响的系统在被大规模依赖之前确实符合规则。
+  - **系统在投入运行前须经核验：**[系统协调认证](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)和[子核心8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)确保具有重大实质影响的系统在被大规模依赖之前确实符合规则。
   - **可以质疑和审计不可靠的系统：****第XVII条**（*享有可靠且可信系统的权利*）赋予 sentient 质疑并审计影响自身的系统的权利。
 - **质疑决定并保持渠道畅通**
   - **sentient 可以对认证决定提出异议：**第八至第十章还提供了质疑《系统认证记录》、要求利益相关方审查和无障碍审查、维持监督顺序，以及质疑站不住脚的协调决定的途径。

@@ -31,4 +31,4 @@
 
 <br>
 
-**ஆளும் அதிகாரம்** என்பது இவ்வரசமைப்பின்கீழ் உணர்வுள்ளோரைக் குறிப்பிடத்தக்க வகையில் பாதிக்கும் முடிவுகளை எடுக்கும் அல்லது நிறைவேற்றும் அதிகாரம். அது ஏற்றுக்கொள்பவர் தேர்ந்தெடுத்து வெளியிட்ட [**documented legitimacy mechanism**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) ஐ அடிப்படையாகக் கொள்ள வேண்டும்.
+**ஆளும் அதிகாரம்** என்பது இவ்வரசமைப்பின்கீழ் உணர்வுள்ளோரைக் குறிப்பிடத்தக்க வகையில் பாதிக்கும் முடிவுகளை எடுக்கும் அல்லது நிறைவேற்றும் அதிகாரம். அது ஏற்றுக்கொள்பவர் தேர்ந்தெடுத்து வெளியிட்ட [**documented legitimacy mechanism**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) ஐ அடிப்படையாகக் கொள்ள வேண்டும்.

@@ -18,16 +18,16 @@
     - [Article VI-C : Non-discrimination](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - [Article VII-A : Propriété de son corps](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) lorsque l’inférence intime touche à l’intégrité corporelle
     - [Article XVIII-A : Auditabilité et preuves observables](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) pour les voies de preuve et d’observation liées au traitement des signaux intimes.
-- Composante du groupe : [le groupe dépendant Non-discrimination, Caractéristiques protégées, Dignité, Encadrement des signaux intimes et Statut de l’article VII-E](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- Composante du groupe : [le groupe dépendant Non-discrimination, Caractéristiques protégées, Dignité, Encadrement des signaux intimes et Statut de l’article VII-E](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - Lire avec :
-  - [Caractéristiques protégées](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-  - [Utilisation de caractéristiques protégées comme indicateurs et effets inégaux](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
-  - [Consentement](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent),
-  - [Consentement sexuel](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual),
-  - [Coercition et manipulation](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-  - [Dignité et égale considération morale](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [Équité substantielle](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), et
-  - [Limite des états internes protégés et interdiction de contourner le type N](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+  - [Caractéristiques protégées](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics),
+  - [Utilisation de caractéristiques protégées comme indicateurs et effets inégaux](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
+  - [Consentement](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent),
+  - [Consentement sexuel](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s13-consent-sexual),
+  - [Coercition et manipulation](../../../../z_subcore_definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+  - [Dignité et égale considération morale](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [Équité substantielle](../../../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), et
+  - [Limite des états internes protégés et interdiction de contourner le type N](../../../../z_subcore_definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 </details>
 
 <br>
@@ -60,7 +60,7 @@ En termes simples, les médias intimes, les antécédents sexuels et les infére
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **Comment mesurer et évaluer**
-  - **Mesure principale :** [Famille de mesure de la participation](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Les êtres sensibles concernés peuvent-ils participer équitablement, avec voix, accès, délibération honnête, apprentissage et confidentialité ? Demander si l’un des faits suivants se produit sans justification limitée ou conditions requises :
+  - **Mesure principale :** [Famille de mesure de la participation](../../../../z_subcore_definitions/subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Les êtres sensibles concernés peuvent-ils participer équitablement, avec voix, accès, délibération honnête, apprentissage et confidentialité ? Demander si l’un des faits suivants se produit sans justification limitée ou conditions requises :
     - utiliser des médias intimes, signaux d’antécédents sexuels, inférences comparables ou statut réel ou perçu de services sexuels commerciaux pour filtrer :
       - l’emploi ;
       - le logement ;
@@ -71,13 +71,13 @@ En termes simples, les médias intimes, les antécédents sexuels et les infére
       - un accès similaire ; ou
     - des règles « neutres » qui pèsent principalement sur la conduite protégée par l’article VII-E.
 
-    **Évaluation principale :** traiter les processus qui extraient, indexent, infèrent ou notent des médias intimes ou des signaux d’antécédents sexuels, y compris pour l’emploi, le statut, la réputation ou un filtrage comparable, comme des usages à haut risque de discrimination et de dommage par mauvais usage des informations. Une justification limitée selon [Nécessité](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) et [Proportionnalité](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) est requise. Ces processus doivent rester compatibles avec :
+    **Évaluation principale :** traiter les processus qui extraient, indexent, infèrent ou notent des médias intimes ou des signaux d’antécédents sexuels, y compris pour l’emploi, le statut, la réputation ou un filtrage comparable, comme des usages à haut risque de discrimination et de dommage par mauvais usage des informations. Une justification limitée selon [Nécessité](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) et [Proportionnalité](../../../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) est requise. Ces processus doivent rester compatibles avec :
     - l’article VII-A (Propriété de son corps) ;
     - l’article XVIII-A (Auditabilité et preuves observables) ;
     - [Sous-core 4-A — Types de données](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) et [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (types d’information et traitement) ;
-    - [Dignité et égale considération morale](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) ;
-    - [Contestabilité](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) ;
-    - [Transparence](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency) ; et
+    - [Dignité et égale considération morale](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) ;
+    - [Contestabilité](../../../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) ;
+    - [Transparence](../../../../z_subcore_definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) ; et
     - l’article VI-C (Non-discrimination).
 
     Veiller particulièrement au statut réel ou perçu de travail dans les services sexuels commerciaux relevant de l’article VII-E lorsqu’il détermine l’accès à :

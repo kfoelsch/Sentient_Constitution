@@ -8,7 +8,7 @@
 <a id="52-warnings-and-naming"></a>
 #### 5.2 التحذيرات وتسمية الجهات
 
-ينشر المكتب **تحذيرًا** حيث يجد خطرًا معتبرًا وموثوقًا على الآخرين لا تجري مواجهته. وينشر **تحذيرًا عاجلًا** حيث يُرجح أن يكون الخطر [ضررًا لا رجعة فيه](definitions/harm_and_proportionality.md#defa16-irreversible-harm) أو [خطرًا وجوديًا](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) وقد يقع قبل أن تتمكن المراجعة العادية من التصرف. وكل تحذير:
+ينشر المكتب **تحذيرًا** حيث يجد خطرًا معتبرًا وموثوقًا على الآخرين لا تجري مواجهته. وينشر **تحذيرًا عاجلًا** حيث يُرجح أن يكون الخطر [ضررًا لا رجعة فيه](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) أو [خطرًا وجوديًا](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) وقد يقع قبل أن تتمكن المراجعة العادية من التصرف. وكل تحذير:
 
 - **يبيّن النتيجة:**
   - **الخطر وعوامله:** الخطر وأسبابه الجذرية وعوامله المترابطة، والعوامل التي فحصها المكتب ووجدها جوهرية أو غير جوهرية مع الأسباب؛

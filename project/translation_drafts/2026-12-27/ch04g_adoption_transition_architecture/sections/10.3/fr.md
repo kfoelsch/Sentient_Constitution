@@ -12,5 +12,5 @@ La transition d’adoption ne s’achève qu’à la dernière étape vérifiée
 
 - les entrées et validations provisoires sont réglées ou remplacées ;
 - les pouvoirs provisoires expirent ;
-- la [Charte d’adoption](definitions/adoption_and_transition.md#defc-i1-adoption-charter) est publiée ; et
-- le [Registre de transition d’adoption](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) est archivé avec tout son historique intact.
+- la [Charte d’adoption](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter) est publiée ; et
+- le [Registre de transition d’adoption](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) est archivé avec tout son historique intact.

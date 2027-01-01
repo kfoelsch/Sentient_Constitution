@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - بالادست: [فصل بیستم §3 کف عدم پسرفت](core_19.000_non_regression.md#3-non-regression-floor).
-- همراه با: [بررسی دقیق](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny).
+- همراه با: [بررسی دقیق](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny).
 
 </details>
 
@@ -23,11 +23,11 @@
 
 - **خطا و بررسی:**
   - **اثبات خطا:** حمایت در صورت کنونی با آسیب به طبقه مورد حمایت یا تعارض با کف حقوق دیگر در همان مورد هدف خود را نقض می‌کند. آثار ثبت‌شده خطا را نشان می‌دهند، نه صرف استدلال؛
-  - **بررسی مستقل:** خطا طبق [بررسی دقیق](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) به دست بررسی‌کنندگان مستقل از پیشنهاددهندگان بررسی شد؛
+  - **بررسی مستقل:** خطا طبق [بررسی دقیق](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny) به دست بررسی‌کنندگان مستقل از پیشنهاددهندگان بررسی شد؛
 - **حدود تغییر:**
   - **کم‌دامنه‌ترین تغییر:** هیچ تغییر محدودتری خطا را رفع نمی‌کند؛
   - **حفظ هسته:** تغییر هسته حمایت را حفظ می‌کند، هیچ طبقه‌ای را زیر حداقل نمی‌برد و حمایت را حذف یا جهت آن را معکوس نمی‌کند؛ و
-  - **اقلیت بدتر نمی‌شود:** تغییر از قاعده موازنه §3 (*موازنه میان طبقات*) می‌گذرد و وضع [اقلیت](definitions/community_and_fairness.md#defp-i7-minority) را بدتر نمی‌کند.
+  - **اقلیت بدتر نمی‌شود:** تغییر از قاعده موازنه §3 (*موازنه میان طبقات*) می‌گذرد و وضع [اقلیت](definitions/subcore_03.participation_community_and_fairness.md#defp-i7-minority) را بدتر نمی‌کند.
 
 تغییری که اصلاح شناخته نشود مانند هر تغییر دیگر سنجیده می‌شود. نام‌گذاری پیشنهاددهنده به اصلاح ورودی تصمیم است نه خود تصمیم.
 

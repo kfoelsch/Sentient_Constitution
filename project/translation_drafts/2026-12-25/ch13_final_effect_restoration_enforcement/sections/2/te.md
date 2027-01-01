@@ -16,8 +16,8 @@
 
 - పీఠిక:
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ అధ్యాయం నిర్వహించే అంశాలు:
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): ప్రతి పరిణామం కనిపిస్తుంది, తిరుగు మార్గం తెలుపబడుతుంది;
-    - [సమయపాలన](definitions/apex_timeliness_leg.md#timeliness): పునరుద్ధరణ దాచిన శాశ్వత ముద్ర లేకుండా స్పష్టమైన మార్గంలో సాగుతుంది;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రతి పరిణామం కనిపిస్తుంది, తిరుగు మార్గం తెలుపబడుతుంది;
+    - [సమయపాలన](definitions/subcore_03.apex_timeliness_leg.md#timeliness): పునరుద్ధరణ దాచిన శాశ్వత ముద్ర లేకుండా స్పష్టమైన మార్గంలో సాగుతుంది;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ అధ్యాయం సేవించే రెండు లక్ష్యాలు:
     - [సమృద్ధి](core_00.000_preamble.md#flourishing): జీవి తనకు ఏది తెరిచి, మూసి ఉందో ఎప్పుడూ చూడగలదు;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): స్థితి పునరుద్ధరణ జీవులను ఉమ్మడి జీవితంలో పూర్తి భాగస్వామ్యానికి తీసుకువస్తుంది;

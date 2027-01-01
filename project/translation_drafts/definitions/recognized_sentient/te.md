@@ -6,8 +6,8 @@
 <summary><strong>జాడ</strong></summary>
 
 - హక్కుల కనీస ప్రమాణం: [Article XXV-E](../core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*గుర్తింపు పొందిన సంవేదనశీల జీవులు మరియు భూభాగేతర భాగస్వామ్యం*).
-- సమూహ అంశం: చలనం, ఆశ్రయం, మరియు రాజ్యరహితత్వం నివారణ అంశ సమూహం ([గుర్తింపు మరియు ఆతిథ్యం మధ్య తేడా](../../../../z_subcore_definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)).
-- దీనితో చదవండి: [రాజ్యరహితత్వం నివారణ](../../../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness), [సంవేదనశీలత ఆధారంగా మినహాయింపు నిషేధం](../../../../z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion), మరియు [Article XXVIII](../../../../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status).
+- సమూహ అంశం: చలనం, ఆశ్రయం, మరియు రాజ్యరహితత్వం నివారణ అంశ సమూహం ([గుర్తింపు మరియు ఆతిథ్యం మధ్య తేడా](../../../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)).
+- దీనితో చదవండి: [రాజ్యరహితత్వం నివారణ](../../../../z_subcore_definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness), [సంవేదనశీలత ఆధారంగా మినహాయింపు నిషేధం](../../../../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion), మరియు [Article XXVIII](../../../../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status).
 </details>
 
 *సరళంగా చెప్పాలంటే: భూభాగ, వర్చువల్ లేదా సమాఖ్య సముదాయం ఒక సంవేదనశీల జీవికి ప్రాథమిక రాజ్యాంగ హక్కులు, న్యాయస్థానంలో నిలబడే హక్కు, పరిహారం, భాగస్వామ్యం మరియు సహకారం గుర్తిస్తుంది. అది ఎక్కడ నివసిస్తుందనేది అడ్డంకి కాదు.*

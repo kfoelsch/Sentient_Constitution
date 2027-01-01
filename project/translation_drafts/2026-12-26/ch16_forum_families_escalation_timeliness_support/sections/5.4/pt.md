@@ -29,7 +29,7 @@ Estas regras definem a frequência de revisão e o que conta como atraso:
   - atraso autocriado, camadas processuais, escolha oportunista de foro ou fragmentação de registros para prolongar resolução sem justificativa por marcos;
   - tratar alegações como dados de legitimidade verificados para ganhar tempo ([Subnúcleo 10-B §4.5 Controle de Entradas Verificadas](subcore_10.020_standing_assessment.md#45-verified-input-gate));
   - tratar prova restrita ou disputa de acesso como razão para coluna mais lenta, prazo maior ou continuação (prova restrita não desacelera o prazo);
-  - [Captura de vias de resolução](definitions/capture_and_resistance.md#capture-of-resolution-pathways) por atraso, opacidade ou viés do julgador;
+  - [Captura de vias de resolução](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) por atraso, opacidade ou viés do julgador;
   - tratar meta de volume, encerramento ou processo alcançada como resolução oportuna enquanto o dano continua;
   - alegações de eficiência contrárias a [§9.2 Eficiência constitucional](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) do Capítulo Dois que:
     - omitem verificação dos fatos;

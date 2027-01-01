@@ -12,7 +12,7 @@
 <a id="dispute-sequencing"></a>
 Dentro de un sistema, institución o ámbito de decisión ya autorizado, una controversia ordinaria sigue dos pasos:
 
-- Primero usa la vía publicada de [Participación en el sistema por las partes interesadas](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) para impugnaciones y debido proceso.
+- Primero usa la vía publicada de [Participación en el sistema por las partes interesadas](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) para impugnaciones y debido proceso.
 - Este capítulo remite el asunto al foro adecuado según su interés primario, conforme a la **sección 4**, cuando esa vía:
   - deja el resultado aún impugnado;
   - no existe;

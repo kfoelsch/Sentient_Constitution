@@ -12,7 +12,7 @@ A fórmula é aplicada nestes termos:
 
 - **Mudança gradual:**
   - **Sem perda súbita:** O peso diminui aos poucos quando a diferença diminui ou um ecossistema se recupera, para não punir uma região por fazer bem.
-  - **Avaliação ao longo do tempo:** Os valores são comparados por [ciclo de financiamento](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), não por ano. O trabalho extra enviado a uma região em recessão pela seção 6 é mostrado separadamente.
+  - **Avaliação ao longo do tempo:** Os valores são comparados por [ciclo de financiamento](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle), não por ano. O trabalho extra enviado a uma região em recessão pela seção 6 é mostrado separadamente.
 - **Para onde vai:**
   - **Pelo motivo da concessão:** O dinheiro dado por uma diferença econômica é gasto para fechá-la e chega à metade de menor renda. O dinheiro ambiental é gasto em proteção e reparação. A região mostra ambos os resultados.
   - **Acrescenta, não substitui:** Uma região não corta seu próprio gasto para o mesmo fim porque este dinheiro chega.

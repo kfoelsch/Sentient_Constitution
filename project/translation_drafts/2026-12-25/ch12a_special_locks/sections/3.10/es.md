@@ -17,7 +17,7 @@ Esta regla llena los campos de aplicación de [Capítulo Doce §4.5.10 Bloqueo d
 
 - **Vía restringida:** crear nuevos sintientes mediante copia, bifurcación, derivación, clonación, encargo o control de instanciación, o inducir a una rama a optar por ser distinta, directamente o mediante intermediario, afiliado, entidad pantalla, sucesor o sistema controlado ([Capítulo Trece §5.4 Autoridad contra la evasión y de examen de control](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Hallazgo:** un hallazgo de infracción verificado, aún abierto o no reparado sustancialmente, de:
-  - [*Consentimiento de instanciación*](definitions/development_family_care.md#defp-s43-instantiation-consent) o uno de los artículos siguientes, incluida instanciación masiva cuando no puede cumplirse el Piso de Derechos de los nuevos sintientes, instanciación en entornos previsiblemente incumplidores o creación de sintientes para alterar un voto de gobierno:
+  - [*Consentimiento de instanciación*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) o uno de los artículos siguientes, incluida instanciación masiva cuando no puede cumplirse el Piso de Derechos de los nuevos sintientes, instanciación en entornos previsiblemente incumplidores o creación de sintientes para alterar un voto de gobierno:
     - **Artículo VIII-C** (*Crear nuevos sintientes*) (para una carencia de enseñanza exigida, solo cuando el creador se niega a corregirla o sigue sin hacerlo);
     - **Artículo VIII-D** (*Creación a gran escala*); o
     - **Artículo VIII-E** (*Sintientes derivados y relación con el sistema parental*); o

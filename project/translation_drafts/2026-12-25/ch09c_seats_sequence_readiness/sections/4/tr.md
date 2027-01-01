@@ -41,7 +41,7 @@
     - **Anayasal forumlar:** anlam, geçerlilik ve yapısal giderim sorularını üstlenir.
 - **Sistemler karara bağlanmaz, başka yere gönderilir:**
   - **Nereye gider:** tek bir Sisteme ait bileşen sorusu Kurumun sertifikasyon turuna değil, o Sistemin kendi sertifikasyon turuna gider.
-  - **Baş forum ne yapabilir:** soruyu başka yere gönderebilir, hükme bağlanmak üzere iletebilir veya [dondurmak](definitions/accountability_and_redress.md#defa-s112-freeze); [Alt öz 8-D §3.2 Gözetim sırası](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) uyarınca:
+  - **Baş forum ne yapabilir:** soruyu başka yere gönderebilir, hükme bağlanmak üzere iletebilir veya [dondurmak](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze); [Alt öz 8-D §3.2 Gözetim sırası](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) uyarınca:
     - **Gönderme:** soruyu ait olduğu forum ailesine devretmek.
     - **Hükme bağlanmak üzere iletme:** soruyu hüküm sorusu olarak başka bir foruma gönderip yanıtı beklemek. Konu baş forumda kalır.
     - **Bekletme:** konuyu duraklatmak.

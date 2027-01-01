@@ -17,7 +17,7 @@ Bu kural [Bölüm On İki §4.5.10 Oluşturma Kilidi](core_12.000_violation_cons
 
 - **Kısıtlanan yol:** kopyalama, çatallama, türetme, klonlama, örnekleme siparişi ya da kontrolüyle yeni varlık yaratmak veya bir dalı ayrı olmayı seçmeye yöneltmek, doğrudan ya da aracı, bağlı kuruluş, paravan, halef veya kontrollü sistem üzerinden ([Bölüm On Üç §5.4 Kaçınmayı önleme ve kontrolü inceleme yetkisi](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Bulgu:** hâlâ açık veya anlamlı biçimde giderilmemiş doğrulanmış ihlal bulgusu olarak:
-  - [*Örnekleme Onayı*](definitions/development_family_care.md#defp-s43-instantiation-consent) veya aşağıdaki maddelerden biri, yeni varlıkların Haklar Tabanının karşılanamadığı toplu örnekleme, öngörülebilir biçimde uygunsuz ortamlarda örnekleme veya yönetişim oyunu değiştirmek için varlık yaratma dahil:
+  - [*Örnekleme Onayı*](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) veya aşağıdaki maddelerden biri, yeni varlıkların Haklar Tabanının karşılanamadığı toplu örnekleme, öngörülebilir biçimde uygunsuz ortamlarda örnekleme veya yönetişim oyunu değiştirmek için varlık yaratma dahil:
     - **VIII-C Maddesi** (*Yeni Varlıklar Yaratma*) (gerekli öğretimde eksiklik için yalnız yaratıcı düzeltmeyi reddeder ya da sürekli başaramazsa);
     - **VIII-D Maddesi** (*Büyük Ölçekli Yaratma*); ya da
     - **VIII-E Maddesi** (*Türetilmiş Varlıklar ve Ebeveyn Sistem İlişkisi*); ya da

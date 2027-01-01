@@ -43,7 +43,7 @@
 | 기만, 은폐, 회피, 통지 후 행위 반복, 무모한 무시, 구조적 조장(해악이 쉽게 또는 개연성 높게 일어나도록 설계함), 또는 중대한 의존 불균형의 남용(자신에게 크게 의존하는 자를 착취함) | 각각 별도로 기록되는 행위 사실로 남습니다. |
 | 폭력, 강제, 조작 또는 자유 위험 | 별도로 기록하며 슬롯과 무관하게 더 강한 보호가 필요할 수 있다. |
 | 타인 위험 처리의 과실, 고의 또는 무모한 실패 | 별도 기록하며 슬롯과 무관하게 강한 보호가 필요할 수 있다. 위험 자체는 [LEQU at risk](#lequ-at-risk)으로 측정한다. |
-| [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty)(고통 자체를 목적으로 한 검증된 행위 또는 필요성과 비례성을 넘는 무익하거나 굴욕적인 해악) | 행위 사실을 별도 기록한다. [Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)에 따른 강한 보호와 굴욕적 구제 제한이 필요할 수 있다. |
+| [Cruelty](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty)(고통 자체를 목적으로 한 검증된 행위 또는 필요성과 비례성을 넘는 무익하거나 굴욕적인 해악) | 행위 사실을 별도 기록한다. [Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)에 따른 강한 보호와 굴욕적 구제 제한이 필요할 수 있다. |
 
 **책임과 귀속:**
 

@@ -14,7 +14,7 @@
 - Antecedente:
   - [Capítulo Dois §17.9 Funções primárias privadas](core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [Capítulo Dois §17.7 Divulgação e impedimento](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7).
-- Ler com: [Capítulo Dois §11.1 Mecanismo de limiar de concentração de mercado (ajustável pelo adotante)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Função primária](definitions/governance_architecture.md#defa-s35-primary-role); [Linha de controle material](definitions/governance_architecture.md#defa-s48-material-control-line).
+- Ler com: [Capítulo Dois §11.1 Mecanismo de limiar de concentração de mercado (ajustável pelo adotante)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1); [Função primária](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role); [Linha de controle material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line).
 </details>
 
 <br>

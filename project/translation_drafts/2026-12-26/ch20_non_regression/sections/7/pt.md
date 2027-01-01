@@ -16,7 +16,7 @@
   - [Subnúcleo 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) e [Capítulo Catorze](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) responsáveis canônicos.
 - A jusante: texto de implementação para a execução da revisão.
 - Ler com:
-  - [Estrutura de Autoridade e Hierarquia Interna](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [Estrutura de Autoridade e Hierarquia Interna](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [Capítulo Um — registro de responsáveis constitucionais](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000);
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) sobre a via de mudança e incorporação;
   - [Capítulo Vinte e um](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) para testes procedimentais que não duplicam a classificação de posições.

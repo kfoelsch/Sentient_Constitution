@@ -107,7 +107,7 @@ The defense forces may never:
 - **Police at home:** enforce the law against the adopter's own sentients, control crowds, or break up assemblies. The sole exception is where a typed emergency under Chapter Seventeen §8 (*Emergencies*) expressly allows it, under civilian command and the rules of the Special Enforcement Office;
 - **Take part in politics:** act for or against any party, candidate, or lawful political cause, or take any role in an election beyond the logistics the Electoral Office asks for;
 - **Watch the adopter's own sentients:** collect information about the adopter's own sentients, except about a member of the forces under §7 (*Oversight*); or
-- **Hold weapons of mass harm** except as [Weapons of Mass Harm](z_subcore_definitions/force_and_coercion.md#defa46-weapons-of-mass-harm) and **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*) allow.
+- **Hold weapons of mass harm** except as [Weapons of Mass Harm](z_subcore_definitions/subcore_03.accountability_force_and_coercion.md#defa46-weapons-of-mass-harm) and **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-A (*Use of Force, Armed Conflict, and Military-Power Limits*) allow.
 
 <a id="4-command-and-deployment"></a>
 ### 4. Command and Deployment

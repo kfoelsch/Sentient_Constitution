@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): या फाइलने समाविष्ट केलेले भाग:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): प्रत्येक भेटीचा खरा स्रोत शोधता येतो;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): स्वतंत्र जागा संरक्षित ओळखीच्या विनंत्यांवर निर्णय घेते आणि प्रत्येक उच्च मर्यादेचा आढावा घेते;
-    - [Participation](definitions/apex_participation_leg.md#participation): कोण शासन करेल हे अधिकार देणारा समुदाय ठरवतो, बाहेरील पैसा नाही;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रत्येक भेटीचा खरा स्रोत शोधता येतो;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): स्वतंत्र जागा संरक्षित ओळखीच्या विनंत्यांवर निर्णय घेते आणि प्रत्येक उच्च मर्यादेचा आढावा घेते;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): कोण शासन करेल हे अधिकार देणारा समुदाय ठरवतो, बाहेरील पैसा नाही;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांसाठी आहे:
     - [Flourishing](core_00.000_preamble.md#flourishing): शासन करणारे ज्यांची सेवा करतात त्या जीवांना उत्तर देतात, निधीदात्यांना नाहीत;
     - [Continuity](core_00.000_preamble.md#continuity): परिणाम आढावा प्रभावाचे नवे मार्ग रुजण्याआधी शोधतो;

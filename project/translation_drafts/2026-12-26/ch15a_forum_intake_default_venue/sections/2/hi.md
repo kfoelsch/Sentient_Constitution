@@ -24,10 +24,10 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): चारों अंग निश्चित सामान्य मंच पर निर्भर हैं।
-    - [भागीदारी](definitions/apex_participation_leg.md#participation): सेंटिएंट वकील के नक्शे बिना मंच खोज सकता है।
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): प्रमुख मंच पहले से ज्ञात है।
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): मार्ग तय करने वाला कार्यालय निर्णय नहीं कर सकता।
-    - [समयबद्धता](definitions/apex_timeliness_leg.md#timeliness): पक्ष मंच पर बहस करें तब भी मामला अटकता नहीं।
+    - [भागीदारी](definitions/subcore_03.apex_participation_leg.md#participation): सेंटिएंट वकील के नक्शे बिना मंच खोज सकता है।
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रमुख मंच पहले से ज्ञात है।
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): मार्ग तय करने वाला कार्यालय निर्णय नहीं कर सकता।
+    - [समयबद्धता](definitions/subcore_03.apex_timeliness_leg.md#timeliness): पक्ष मंच पर बहस करें तब भी मामला अटकता नहीं।
   - [दो संवैधानिक लक्ष्य](core_00.000_preamble.md#two-constitutional-aims): [निरंतरता](core_00.000_preamble.md#continuity), सही मंच पर जल्दी पहुँचे विवाद कम स्थायी हानि करते हैं।
 - अध्याय दो के सिद्धांत:
   - [§3.1 निष्पक्षता](core_02.000_values_principles.md#31-fairness): निश्चित सामान्य मंच पहले निष्पक्षता का विषय है।

@@ -55,9 +55,9 @@ flowchart TB
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైల్ అమలు చేసే అంశాలు
-    - [Participation](definitions/apex_participation_leg.md#participation): సంస్థ ప్రభావానికి లోనైనవారు దాని మూల్యాంకనంలో ఆందోళనలు లేవనెత్తవచ్చు;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): సంస్థ వాస్తవంగా ఏమి నిర్ణయిస్తుందో, ఏమి కలిగి ఉందో దాని ఆధారంగా అంచనా వేస్తారు;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): వర్గం పెరిగే కొద్దీ సమీక్ష స్వతంత్రత పెరుగుతుంది;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): సంస్థ ప్రభావానికి లోనైనవారు దాని మూల్యాంకనంలో ఆందోళనలు లేవనెత్తవచ్చు;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): సంస్థ వాస్తవంగా ఏమి నిర్ణయిస్తుందో, ఏమి కలిగి ఉందో దాని ఆధారంగా అంచనా వేస్తారు;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): వర్గం పెరిగే కొద్దీ సమీక్ష స్వతంత్రత పెరుగుతుంది;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైల్ సేవ చేసే రెండు లక్ష్యాలు
     - [Flourishing](core_00.000_preamble.md#flourishing): ప్రభావిత చైతన్య జీవులకు మేలు చేసే నిర్ణయాలు తీసుకునే సంస్థలకే ధ్రువీకరణ లభిస్తుంది;
     - [Continuity](core_00.000_preamble.md#continuity): ఉమ్మడి వ్యవస్థలకు ముప్పు కలగకముందే మూల్యాంకనం బలహీనతలను గుర్తిస్తుంది;

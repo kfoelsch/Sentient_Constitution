@@ -25,7 +25,7 @@
 **ฐานอ้างอิง:**
 
 - อารัมภบท:
-  - [สี่องค์ประกอบรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability) and [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight), เพราะมีการเผยแพร่และตรวจสอบสภาพทรัพย์สิน ต้นทุน และการเบิกเงินสำรอง;
+  - [สี่องค์ประกอบรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) and [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight), เพราะมีการเผยแพร่และตรวจสอบสภาพทรัพย์สิน ต้นทุน และการเบิกเงินสำรอง;
   - [จุดมุ่งหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): [ความต่อเนื่อง](core_00.000_preamble.md#continuity) and [ความรุ่งเรือง](core_00.000_preamble.md#flourishing), เพราะโครงสร้างร่วมได้รับการดูแลและช่วงถดถอยสร้างกำลังผลิตที่ยั่งยืน;
 - บทที่สอง:
   - [บทที่สอง §9.1 กำลังผลิต](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

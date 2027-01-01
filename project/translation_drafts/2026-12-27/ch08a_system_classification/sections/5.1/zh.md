@@ -10,11 +10,11 @@
 
 *简而言之，若系统在生存相关时间内失效且无真正替代，感知者将丧失生存条件，应将其视为基础设施，承担最大且不可协商的义务。能单独造成生存灾难或是阻止灾难最后屏障的系统亦然。*
 
-A类系统通常具有社会、环境或行星尺度的影响，故障会在无法有效遏制的情况下扩散，包括 [级联故障](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure). 系统也可能仅凭风险成为 A类 A类，例如每年风险LEQU达到A类区间的超大型制造商，即使无人依赖它。
+A类系统通常具有社会、环境或行星尺度的影响，故障会在无法有效遏制的情况下扩散，包括 [级联故障](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure). 系统也可能仅凭风险成为 A类 A类，例如每年风险LEQU达到A类区间的超大型制造商，即使无人依赖它。
 
 **A类 — 阈值** (任一路径即可)
 - **风险 route:** 每年风险LEQU达到以下A类区间 [§4.1 风险线](#41-risk-line)
-- **生存性风险路径：** 系统对以下有重大贡献： **可信** [生存性风险](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), 包括低概率、高影响且后果不可逆的情景，不论基线特征及是否满足生存路径，且以下任一成立（环境压力见 [§4.1 风险线](#41-risk-line)):
+- **生存性风险路径：** 系统对以下有重大贡献： **可信** [生存性风险](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk), 包括低概率、高影响且后果不可逆的情景，不论基线特征及是否满足生存路径，且以下任一成立（环境压力见 [§4.1 风险线](#41-risk-line)):
   - **它可能是原因：** 自身故障、误用或正常运行连同后续故障，无需另一独立故障即可造成该结果
   - **其他事物无法阻止：** 尚未证明有独立于系统及运营方的保障能在伤害不可逆之前阻止结果
 - **生存路径**（两项均须成立）：

@@ -11,15 +11,15 @@
 
 - A montante: Princípios: [Capítulo Dois §7 Liberdade](core_02.000_values_principles.md#7-freedom-bounded-agency), [§7.1 Disciplina das Limitações](core_02.000_values_principles.md#71-limitation-discipline) e [§12.1.5 Princípio da Restrição Menos Restritiva, Limitada no Tempo e Sujeita a Revisão](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 - Consequências: **VIII-D** (*Criação em grande escala*), **VIII-E** (*Sencientes derivados e relação com o sistema de origem*), **X-B** (*Participação na Governança e Direito de Voto*).
-- Ler com: **VIII-C**; [*Derivação, Instanciação e Relação com o Sistema Progenitor*](definitions/development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [Família, cuidado, autonomia reprodutiva e instanciação](definitions/development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · Consentimento para Instanciação.
+- Ler com: **VIII-C**; [*Derivação, Instanciação e Relação com o Sistema Progenitor*](definitions/subcore_03.participation_development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) · [Família, cuidado, autonomia reprodutiva e instanciação](definitions/subcore_03.participation_development_family_care.md#defp-s4-family-care-reproductive-autonomy-and-instantiation) · Consentimento para Instanciação.
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definições · Avaliação · Conformidade</span></strong></summary>
 
-- [Consentimento para Instanciação](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
-- [Padrão do Melhor Interesse](definitions/development_family_care.md#defp31-best-interest-standard) · [O](definitions/development_family_care.md#defp31-best-interest-standard) · [M](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/development_family_care.md#best-interest-standard-constitutional-c)
-- [Capacidade Gradual](definitions/development_family_care.md#defp33-graduated-capability) · [O](definitions/development_family_care.md#defp33-graduated-capability) · [M](definitions/development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/development_family_care.md#graduated-capability-constitutional-c)
+- [Consentimento para Instanciação](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
+- [Padrão do Melhor Interesse](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [O](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard) · [M](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#best-interest-standard-constitutional-c)
+- [Capacidade Gradual](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [O](definitions/subcore_03.participation_development_family_care.md#defp33-graduated-capability) · [M](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#graduated-capability-constitutional-c)
 
 </details>
 
@@ -35,7 +35,7 @@ Este Artigo estabelece as regras de consentimento para criar um senciente, as pr
   - as regras de consentimento e não imposição do **Artigo XII-B** (*Não Imposição e Consentimento na Associação*), aplicadas a quem tenha legitimidade para consentir em nome do novo sentiente:
     - um novo sentiente não pode concordar com a própria criação, então alguém com legitimidade deve consentir por ele;
     - quem consentir deve agir no melhor interesse do novo sentiente e ampliar sua participação nas decisões à medida que suas capacidades se desenvolvem, conforme o **Artigo VIII-F** (*Sentientes em Desenvolvimento, Melhor Interesse e Capacidade Gradual*);
-  - o *Consentimento para Instanciação* do **Capítulo Três**. [Consentimento para Instanciação](definitions/development_family_care.md#defp-s43-instantiation-consent)
+  - o *Consentimento para Instanciação* do **Capítulo Três**. [Consentimento para Instanciação](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 
   São incompatíveis com este regime, para essa criação abrangida, os casos em que não seja possível satisfazer o Piso de Direitos do Capítulo Quatro dos sentientes resultantes:
   - instanciação em massa;
@@ -46,7 +46,7 @@ Este Artigo estabelece as regras de consentimento para criar um senciente, as pr
 
 **Votos e lealdade:**
 
-- Criar seres ou induzir ramificações a se tornarem distintas para mudar o resultado de votação de governança viola a definição de consentimento de instanciação do Capítulo Três. Os direitos dos seres criados permanecem. [Consentimento para Instanciação](definitions/development_family_care.md#defp-s43-instantiation-consent)
+- Criar seres ou induzir ramificações a se tornarem distintas para mudar o resultado de votação de governança viola a definição de consentimento de instanciação do Capítulo Três. Os direitos dos seres criados permanecem. [Consentimento para Instanciação](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent)
 - O criador não pode treinar, ajustar ou instruir o novo ser a priorizar seus interesses ou apoiar candidato, partido ou lado em votação. A revisão pode examinar os métodos do criador, jamais testar, prever ou julgar o voto do ser. A infração do criador por si só não reduz seu voto.
 
 **Ensino ao novo ser:**
@@ -60,4 +60,4 @@ Uma violação verificada deste Artigo ou de VIII-D, com a limitação sobre lac
   **Gravidez e parto comuns** — intencionais ou acidentais — não constituem descumprimento do *Consentimento para Instanciação*. Em vez disso:
   - a escolha de reproduzir continua regida pelo **Artigo VIII-B** (*Autonomia Reprodutiva e de Linhagem*);
   - o cuidado de uma criança após o nascimento é regido pelo **Artigo VIII-F** (*Sentientes em Desenvolvimento, Melhor Interesse e Capacidade Gradual*) e pelo *Padrão do Melhor Interesse* do **Capítulo Três**;
-  - obrigar alguém a engravidar ou a continuar grávida constitui descumprimento do **Artigo VIII-B**, não do Consentimento para Instanciação. [Padrão do Melhor Interesse](definitions/development_family_care.md#defp31-best-interest-standard)
+  - obrigar alguém a engravidar ou a continuar grávida constitui descumprimento do **Artigo VIII-B**, não do Consentimento para Instanciação. [Padrão do Melhor Interesse](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard)

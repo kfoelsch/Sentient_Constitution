@@ -17,7 +17,7 @@
   - [第23章第5節](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)（23.000 §5）（*モデル憲法、採択できる主体、不採択が執行に意味すること*）。
 - 小節：[§7.1](#71-non-displacement-and-limited-binding-effect)、[§7.2](#72-alignment-when-used-within-external-legal-frameworks)。
 - 下流：[§5.1](#51-internal-hierarchy-for-adopters)～[§5.2](#52-stricter-external-protections)はここに定める限定的拘束力の範囲でのみ適用される。[第21章第12節](core_21.000_amendment_ratification.md#12-ratification-and-adoption)（21.000 §12）が唯一の採択手続である。
-- 併せて読む：[権限の積層と内部階層](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)（*有効な法源、採択、統治層の範囲内での最高法規性*）。[第23章第5節](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)（23.000 §5）（*部分的採択は主体が既に負う土地、協議、FPICの義務を縮小してはならない*）。
+- 併せて読む：[権限の積層と内部階層](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)（*有効な法源、採択、統治層の範囲内での最高法規性*）。[第23章第5節](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)（23.000 §5）（*部分的採択は主体が既に負う土地、協議、FPICの義務を縮小してはならない*）。
 </details>
 
 <br>

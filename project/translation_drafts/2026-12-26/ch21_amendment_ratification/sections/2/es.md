@@ -16,9 +16,9 @@ Una Constitución que no puede cambiar fracasa, y una que puede cambiarse en sil
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los pilares que sostiene este capítulo:
-    - [Participación](definitions/apex_participation_leg.md#participation): todo cambio se publica y puede impugnarse antes de entrar en vigor;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): cada cambio se vincula a quienes lo propusieron y aprobaron;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): los cambios se revisan en público;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): todo cambio se publica y puede impugnarse antes de entrar en vigor;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): cada cambio se vincula a quienes lo propusieron y aprobaron;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): los cambios se revisan en público;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este capítulo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): la Constitución puede mejorar para los seres sintientes sin perder su confianza;
     - [Continuidad](core_00.000_preamble.md#continuity): una vía justa de cambio mantiene vivo el texto sin quebrarlo;

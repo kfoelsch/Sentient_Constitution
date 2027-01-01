@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">参照</span></strong></summary>
 
-- 上流：[第21章第10.1節 改正中の最高法規性と異議申立権の継続](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment)（21.000 §10.1）は改正中の最高法規性の継続。[第3章 *権限の階層と内部序列*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)。
+- 上流：[第21章第10.1節 改正中の最高法規性と異議申立権の継続](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment)（21.000 §10.1）は改正中の最高法規性の継続。[第3章 *権限の階層と内部序列*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)。
 - 小節：[§5.1](#51-internal-hierarchy-for-adopters)～[§5.3](#53-conflict-disclosure-and-mitigation)。
 - 下流：[第6節](#6-disputes-involving-external-legal-orders)は外部裁判機関と維持される内部審査経路。[第20章](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity)（20.000）は内部序列の操作における非後退。
-- 併せて読む：規範本文§4.1から相互参照される[第3章 *権限の階層と内部序列*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)。
+- 併せて読む：規範本文§4.1から相互参照される[第3章 *権限の階層と内部序列*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)。
 </details>
 
 <br>

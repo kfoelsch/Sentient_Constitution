@@ -15,9 +15,9 @@
 - المصادر السابقة: [§3](#3-four-seat-constitutional-requirement); [§7](#7-proportional-scaling-and-merged-hosting); [الفصل 16 §5.1 — إجراءات الطوارئ وعبء استمرارها](core_15.000_forum_families_escalation_timeliness_support.md#51-emergency-measures-and-continuation-burden); [الوضع المؤقت الافتراضي](core_02.020_interaction_interpretation.md#default-interim-posture).
 - اللاحق: إجراءات الحوادث والاحتواء والإصدار والاستمرار والمراجعة اللاحقة للحدث في نصوص التنفيذ المحددة.
 - يُقرأ مع:
-  - [الالتزام بالمواعيد](definitions/apex_timeliness_leg.md#timeliness-constitutional);
-  - [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation);
-  - [سلطة الاستمرارية المؤقتة](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
+  - [الالتزام بالمواعيد](definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional);
+  - [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
+  - [سلطة الاستمرارية المؤقتة](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority);
   - [S6-A §5 — استمرارية الحوكمة عند اختراق هيئاتها](subcore_06.010_constitutional_lanes.md#5-governance-continuity-when-governance-bodies-are-compromised) (*اختراق واسع النطاق وأمين الملاذ الأخير*);
   - [S6-A §6 — دليل المقاعد — نماذج أدوار العمليات والحدود التشغيلية](subcore_06.010_constitutional_lanes.md#ci-46-seat-containment).
 </details>

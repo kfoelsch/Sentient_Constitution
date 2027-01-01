@@ -57,8 +57,8 @@
 
 తుది ACMDకి ఇవి అవసరం.
 
-- [అత్యున్నత పరిశీలన](definitions/materiality_and_scrutiny.md#highest-scrutiny) కింద సమీక్ష;
-- [ఆధారాల పరిరక్షణ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- [అత్యున్నత పరిశీలన](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny) కింద సమీక్ష;
+- [ఆధారాల పరిరక్షణ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - ప్రచురించిన సవరణ నియంత్రణలు;
 - నిర్ధారించినప్పుడు అనుపాతిక ఆంక్షలు లేదా మరమ్మతు; మరియు
 - పదో అధ్యాయం సంబంధిత స్థితి పరిణామాలు.

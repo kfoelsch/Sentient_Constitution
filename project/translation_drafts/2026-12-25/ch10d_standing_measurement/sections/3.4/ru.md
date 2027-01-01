@@ -9,8 +9,8 @@
 
 Измерение статуса **не** решает, является ли сущность **сентентом**.
 
-- Споры о статусе идут в [Решение о статусе чувствующего](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication) и [Статья VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Порог решения о статусе чувствующего*). Они не идут к оценкам LEQU или записям классификации.
-- Пока спор открыт по [Оспариваемая чувствующая жизнь](definitions/sentience_and_personhood.md#defp12-contested-sentient-life), **Статья VI-B** (*Порог решения о статусе чувствующего*) включает субъект по умолчанию. Его можно измерять, он может подавать Реестр до решения, а операторы не должны отказывать в статусе лишь из-за спора.
-- Если установлено, что субъект — [Чувствующий](definitions/sentience_and_personhood.md#defp17-sentient), или его статус ограничен либо восстановлен решением, подлежащим пересмотру:
+- Споры о статусе идут в [Решение о статусе чувствующего](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication) и [Статья VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Порог решения о статусе чувствующего*). Они не идут к оценкам LEQU или записям классификации.
+- Пока спор открыт по [Оспариваемая чувствующая жизнь](definitions/subcore_03.participation_sentience_and_personhood.md#defp12-contested-sentient-life), **Статья VI-B** (*Порог решения о статусе чувствующего*) включает субъект по умолчанию. Его можно измерять, он может подавать Реестр до решения, а операторы не должны отказывать в статусе лишь из-за спора.
+- Если установлено, что субъект — [Чувствующий](definitions/subcore_03.participation_sentience_and_personhood.md#defp17-sentient), или его статус ограничен либо восстановлен решением, подлежащим пересмотру:
   - субъект записи обновляется с этого момента; и
-  - неправомерное исключение нельзя датировать задним числом, чтобы стереть право на измерение за промежуток, кроме как через [Возмещение и устранение](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
+  - неправомерное исключение нельзя датировать задним числом, чтобы стереть право на измерение за промежуток, кроме как через [Возмещение и устранение](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation).

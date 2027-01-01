@@ -30,9 +30,9 @@
 
 - ارجاعات بالادست:
   - [فصل بیستم](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) عدم پسرفت و آزمون ماهوی ۱؛
-  - [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
-  - [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) و موارد مرتبط
-  - [پیکره](definitions/corpus_and_authority.md#defi13-corpus) مفاهیم مرزی.
+  - [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy),
+  - [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) و موارد مرتبط
+  - [پیکره](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) مفاهیم مرزی.
 - زیربخش‌ها:
   - [§3](#3-additive-expansion-permitted)–
   - [§4](#4-continuity-of-supremacy-and-challenge-rights-during-amendment);
@@ -43,8 +43,8 @@
 - همراه با:
   - **[CS-4.320](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-justice-safeguards-restitution-and-rehabilitation)** (*تضمین‌های عدالت، جبران و بازتوانی*) هرجا قواعد این فصل برای اجرای تصمیم‌ها میان حوزه‌ها به آن‌ها استناد می‌کنند؛
   - [فصل سیزدهم §5 — *واقع‌گرایی اجرا*](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) در موارد استناد در فصل پانزدهم §4.3؛
-  - [مجموعه پیکره و مراتب اختیار](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) (خوشه **Def.I1**، همراه با
-  - [پیکره](definitions/corpus_and_authority.md#defi13-corpus) برای نگهداری و پذیرش).
+  - [مجموعه پیکره و مراتب اختیار](definitions/subcore_03.integrative_corpus_and_authority.md#defi1-corpus-and-authority-stack) (خوشه **Def.I1**، همراه با
+  - [پیکره](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) برای نگهداری و پذیرش).
 </details>
 
 <br>

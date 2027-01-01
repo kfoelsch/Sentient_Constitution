@@ -16,8 +16,8 @@ Setelah langkah sebelumnya, hasil harus berlaku secara konkret. Jika menjadi lab
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa bab ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): setiap konsekuensi terlihat dan memiliki jalan kembali yang dinyatakan;
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): pemulihan mengikuti jalur jelas tanpa tanda tersembunyi dan permanen;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): setiap konsekuensi terlihat dan memiliki jalan kembali yang dinyatakan;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): pemulihan mengikuti jalur jelas tanpa tanda tersembunyi dan permanen;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani bab ini:
     - [Perkembangan Sejahtera](core_00.000_preamble.md#flourishing): makhluk sadar selalu dapat melihat apa yang terbuka dan tertutup baginya;
     - [Keberlanjutan](core_00.000_preamble.md#continuity): pemulihan kedudukan mengembalikan makhluk sadar pada partisipasi penuh dalam kehidupan bersama;

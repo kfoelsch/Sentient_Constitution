@@ -15,8 +15,8 @@ Si una llamada puede revocar la decisión de un funcionario, el público recibe 
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad) — Los componentes que aborda este capítulo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): Los funcionarios de un organismo independiente responden por el uso de su cargo;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): Los organismos libres de presiones pueden examinar a quienes tienen poder;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): Los funcionarios de un organismo independiente responden por el uso de su cargo;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): Los organismos libres de presiones pueden examinar a quienes tienen poder;
   - [Dos Fines Constitucionales](core_00.000_preamble.md#two-constitutional-aims) — Los dos fines a los que sirve este capítulo:
     - [Florecimiento](core_00.000_preamble.md#flourishing): Los seres sintientes reciben resultados honestos y moneda sana en que confiar;
     - [Continuidad](core_00.000_preamble.md#continuity): La independencia mantiene las funciones públicas durante los cambios de poder;

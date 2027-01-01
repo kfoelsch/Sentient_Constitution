@@ -19,9 +19,9 @@
   - हितसंबंधभारित मतदान;
   - बंधनकारक हितधारक निवडीत सहभाग;
   - हितधारक प्रतिनिधित्वाचा अधिकार; आणि
-  - [हितधारकाचे वजन](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) व [बंधनकारक हितधारक निवड](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice) नुसार प्रभावित प्रणाली, संस्था किंवा मर्यादित निर्णयक्षेत्रातील तुलनीय हितधारक सहभाग मार्ग.
+  - [हितधारकाचे वजन](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) व [बंधनकारक हितधारक निवड](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice) नुसार प्रभावित प्रणाली, संस्था किंवा मर्यादित निर्णयक्षेत्रातील तुलनीय हितधारक सहभाग मार्ग.
 - **स्वतःहून मर्यादा घालत नाही:**
-  - [हितधारक](definitions/collective_choice_and_association.md#defp-s61-stakeholder) दर्जा किंवा जीव लक्षणीयरीत्या प्रभावित असल्याची मान्यता;
+  - [हितधारक](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s61-stakeholder) दर्जा किंवा जीव लक्षणीयरीत्या प्रभावित असल्याची मान्यता;
   - [प्रकरण एकोणीस §6.1 हक्क व पात्रता](core_18.000_governance.md#61-entitlement-and-eligibility) नुसार **शासन-मतदान** मार्ग, **मूलभूत घटनात्मक निवड** किंवा तुलनीय वैधता यंत्रणेची बंधनकारक सामूहिक निवड;
   - हक्कांची किमान मर्यादा, जगण्यासाठी अत्यावश्यक प्रवेश किंवा संविधानानुसार आवश्यक लेखापरीक्षण, आक्षेप व निवारण मार्ग.
 

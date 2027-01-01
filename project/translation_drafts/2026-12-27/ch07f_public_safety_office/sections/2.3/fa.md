@@ -15,8 +15,8 @@
 - دیباچه:
   - [دو پرسش بنیادین](core_00.000_preamble.md#two-fundamental-questions): نظام هنگامی شکست می‌خورد که آشکار کردن یا کاهش خطر برای دیگران پاداشی ندارد و در معرض خطر نپذیرفته قرار دادن آنان سود دارد;
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad):
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): آسیب بیرون از نهادهای مسبب آن شمرده می‌شود;
-    - [مشارکت](definitions/apex_participation_leg.md#participation): هر فرد می‌تواند خطر را گزارش کند و ارقام را ببیند;
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): آسیب بیرون از نهادهای مسبب آن شمرده می‌شود;
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): هر فرد می‌تواند خطر را گزارش کند و ارقام را ببیند;
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): [تداوم](core_00.000_preamble.md#continuity), زیرا آسیب زمانی دیده می‌شود که هنوز قابل پیشگیری است, [شکوفایی](core_00.000_preamble.md#flourishing), زیرا خطر ادعایی پیش از محدود کردن کسی با واقعیت سنجیده می‌شود;
 - اصول فصل دوم (*ارزش‌ها و اصول*):
   - [§4.1 مواجهه با خطر](core_02.000_values_principles.md#41-engaging-risk);

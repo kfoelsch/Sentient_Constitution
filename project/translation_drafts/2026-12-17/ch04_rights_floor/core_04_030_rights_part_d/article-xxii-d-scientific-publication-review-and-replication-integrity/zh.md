@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [真实（宪法约束）](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [认识论完整性](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [可审计性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
+- [真实（宪法约束）](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [认识论完整性](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [可审计性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 </details>
 
 <br>
@@ -42,7 +42,7 @@
   - 长期解释或预测可靠性。
 不得依据期刊品牌、影响因子替代指标或封闭的编辑状态。
   - 可信度随规范程度提高。个人和机构越充分遵守出版、证据、重复验证和纠正标准，其结果在公共决策、安全或治理中所具的宪制可信度和权重就越高。公共信息办公室维持九级置信阶梯，公共研究评估办公室将其用于外部科学主张，委托独立重复验证，并维护重复验证、零结果和纠正的公共登记册。 [7-D §5](subcore_07.040_public_information_office.md#5-the-confidence-ladder) · [7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)
-  - 对政策、安全或依赖具有相关性的[实质影响](definitions/materiality_and_scrutiny.md#defo-s14-material-impact)主张，在获得持久的机构信任之前，应强烈推定其需要独立复制、对抗性审查，或两者兼具。
+  - 对政策、安全或依赖具有相关性的[实质影响](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact)主张，在获得持久的机构信任之前，应强烈推定其需要独立复制、对抗性审查，或两者兼具。
   - 复制研究、零结果研究及以更正为导向的研究，必须持续能够发表并被引用，且不得以声望信号作为条件。
 - **更正与可争议性：**善意更正、修订与取代旧结论必须比隐瞒更容易。
   - 审查与编辑系统必须保持可争议、可审计、利益冲突纪律明确，并且对重要的接收、更正和撤稿决定说明理由。

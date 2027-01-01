@@ -15,21 +15,21 @@
   - [5.1](#51-stewardship-direction)
   - [5.2](#52-ecosystem-value-orientation) และ
   - [5.3](#53-public-institutions-supporting-stewardship) นิยามหลักของข้อกำหนดการพิทักษ์ดูแลอยู่ใน
-  - [พันธกรณีการพิทักษ์ดูแลเชิงยุทธศาสตร์](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
-  - [หน้าที่ทบทวนและแก้ไข](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
-  - [หน้าที่ลดภาระ](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty) และ
-  - [ความล้มเหลวในการพิทักษ์ดูแล](definitions/stewardship_and_trust.md#defc37-stewardship-failure) ให้อ่านผ่านกลุ่มนิยาม
-  - [**Def.C3** กลุ่มนิยามการพิทักษ์ดูแล วินัยการกำกับดูแล และขีดความสามารถระบบร่วม](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) รวมการอ้างโยงถึง
+  - [พันธกรณีการพิทักษ์ดูแลเชิงยุทธศาสตร์](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+  - [หน้าที่ทบทวนและแก้ไข](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)
+  - [หน้าที่ลดภาระ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty) และ
+  - [ความล้มเหลวในการพิทักษ์ดูแล](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure) ให้อ่านผ่านกลุ่มนิยาม
+  - [**Def.C3** กลุ่มนิยามการพิทักษ์ดูแล วินัยการกำกับดูแล และขีดความสามารถระบบร่วม](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity) รวมการอ้างโยงถึง
   - [บทที่สอง §12.3](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3) และ (
-  - [ภาระที่หลีกเลี่ยงได้](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)
-  - [ขีดความสามารถในการผลิต](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)
-  - [ประสิทธิภาพตามรัฐธรรมนูญ](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency))) เมื่อใช้ได้
+  - [ภาระที่หลีกเลี่ยงได้](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)
+  - [ขีดความสามารถในการผลิต](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity)
+  - [ประสิทธิภาพตามรัฐธรรมนูญ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency))) เมื่อใช้ได้
 - อ่านร่วมกับ
   - ฐานสิทธิ [บทที่สี่](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000)
   - [บทที่สาม](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) สำหรับ
-  - [ขีดความสามารถในการผลิต](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)
-  - [ประสิทธิภาพตามรัฐธรรมนูญ](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)
-  - [ภาระที่หลีกเลี่ยงได้](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) และนิยามหน้าที่พิทักษ์ดูแลที่ระบุในข้อความ
+  - [ขีดความสามารถในการผลิต](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity)
+  - [ประสิทธิภาพตามรัฐธรรมนูญ](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)
+  - [ภาระที่หลีกเลี่ยงได้](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden) และนิยามหน้าที่พิทักษ์ดูแลที่ระบุในข้อความ
 </details>
 
 <br>
@@ -42,9 +42,9 @@
 
 ความสอดคล้องนี้ใช้ข้ามเวลา ระดับการจำแนก และขอบเขตสหพันธ์ **ภายในขอบเขตการออกกฎที่ได้รับอำนาจ** ตามส่วน 3 ของบทนี้
 
-ข้อกำหนดการพิทักษ์ดูแลในส่วนนี้อยู่ใน **บทที่สาม** ตามชื่อต่อไปนี้และผูกพันผู้พิทักษ์ดูแลในขอบเขตอำนาจนั้น **พันธกรณีการพิทักษ์ดูแลเชิงยุทธศาสตร์** และ **ความล้มเหลวในการพิทักษ์ดูแล** ให้อ่านร่วมผ่านกลุ่มนิยาม [การพิทักษ์ดูแล วินัยการกำกับดูแล และขีดความสามารถระบบร่วม](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)
+ข้อกำหนดการพิทักษ์ดูแลในส่วนนี้อยู่ใน **บทที่สาม** ตามชื่อต่อไปนี้และผูกพันผู้พิทักษ์ดูแลในขอบเขตอำนาจนั้น **พันธกรณีการพิทักษ์ดูแลเชิงยุทธศาสตร์** และ **ความล้มเหลวในการพิทักษ์ดูแล** ให้อ่านร่วมผ่านกลุ่มนิยาม [การพิทักษ์ดูแล วินัยการกำกับดูแล และขีดความสามารถระบบร่วม](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)
 
-- [**พันธกรณีการพิทักษ์ดูแลเชิงยุทธศาสตร์**](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
-- [**หน้าที่ทบทวนและแก้ไข**](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
-- [**หน้าที่ลดภาระ**](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
-- [**ความล้มเหลวในการพิทักษ์ดูแล**](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
+- [**พันธกรณีการพิทักษ์ดูแลเชิงยุทธศาสตร์**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [**หน้าที่ทบทวนและแก้ไข**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [**หน้าที่ลดภาระ**](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [**ความล้มเหลวในการพิทักษ์ดูแล**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)

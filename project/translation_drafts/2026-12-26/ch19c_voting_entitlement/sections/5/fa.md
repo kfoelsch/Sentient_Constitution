@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">ردگیری</span></strong></summary>
 
 - بالادست: [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*مشارکت در حکمرانی و استحقاق رأی*).
-- همراه با: [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- همراه با: [Sentience Non-Exclusion](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 </details>
 
@@ -23,5 +23,5 @@
 
 - **بدون منع سنی:** **سن تقویمی یا مرحله زندگی به تنهایی** نباید موجب محرومیت شود.
 - **اقامت قاعده سن نیست:** دوره اقامت در [§6 Joining the Electorate](#6-joining-the-electorate) برای همه موجودات ذی‌شعور یکسان است.
-- **الزامات شایستگی:** الزامات شایستگی، ظرفیت یا تناسب نقش باید **فصل سوم شامل زیربخش آن** ([**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness)، [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) و [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity)) را برآورده کنند و **تبعیض سنی پنهان** نباشند.
+- **الزامات شایستگی:** الزامات شایستگی، ظرفیت یا تناسب نقش باید **فصل سوم شامل زیربخش آن** ([**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness)، [**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) و [**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)) را برآورده کنند و **تبعیض سنی پنهان** نباشند.
 - **تعلیق و بازگردانی:** تعلیق و بازگردانی این مشارکت طبق همان معیارهای قانون اساسی و مندرج از **اتصال و رفع قفل اهلیت مربوط** پیروی می‌کند.

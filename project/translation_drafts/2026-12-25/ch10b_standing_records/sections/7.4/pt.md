@@ -13,7 +13,7 @@ Não podem atuar como autoridade de abertura ou custodiante de Registro:
 
 - o sujeito do Registro;
 - parte que reivindica contribuição ou alega violação; e
-- qualquer órgão na [Linha de Controle Material](definitions/governance_architecture.md#defa-s48-material-control-line) que controle materialmente essas partes ou seja por elas controlado.
+- qualquer órgão na [Linha de Controle Material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) que controle materialmente essas partes ou seja por elas controlado.
 
 Além dessa exclusão:
 

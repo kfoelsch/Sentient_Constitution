@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">स्रोत-संबंध</span></strong></summary>
 
 - मूळ स्रोत: [अनुच्छेद VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*मनाची स्वमालकी*).
-- सोबत वाचा: [**Def.C2** (*माहितीविषयक गोपनीयता* — समपातळीवरील समूहाचे शीर्ष)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- सोबत वाचा: [**Def.C2** (*माहितीविषयक गोपनीयता* — समपातळीवरील समूहाचे शीर्ष)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -26,9 +26,9 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलने समर्थित स्तंभ:
-    - [सहभाग](definitions/apex_participation_leg.md#participation): सहभाग.
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): माहितीचा प्रत्येक वापर नामनिर्दिष्ट कर्त्याशी जोडता येतो.
-    - [निरीक्षण](definitions/apex_oversight_leg.md#oversight): निर्बंध कालबद्ध आणि लेखापरीक्षणयोग्य आहेत.
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): सहभाग.
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): माहितीचा प्रत्येक वापर नामनिर्दिष्ट कर्त्याशी जोडता येतो.
+    - [निरीक्षण](definitions/subcore_03.apex_oversight_leg.md#oversight): निर्बंध कालबद्ध आणि लेखापरीक्षणयोग्य आहेत.
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): या फाइलने समर्थित दोन्ही उद्दिष्टे:
     - [समृद्धी](core_00.000_preamble.md#flourishing): जीव स्वतःच्या ओळखीवर आणि माहितीवर नियंत्रण ठेवतात.
     - [सातत्य](core_00.000_preamble.md#continuity): सेवा संपली किंवा बदलली तरी सातत्यासाठी आवश्यक माहिती टिकते.

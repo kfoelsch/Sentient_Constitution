@@ -16,9 +16,9 @@ Regras gerais e orçamentos vinculam a todos, por isso devem ser elaborados aber
 
 - Preâmbulo:
   - [Tétrade constitucional](core_00.000_preamble.md#constitutional-tetrad): os componentes que este capítulo incorpora:
-    - [Participação](definitions/apex_participation_leg.md#participation): seres sencientes escolhem suas assembleias, podem levar questões à votação e ver cada voto;
-    - [Prestação de contas](definitions/apex_accountability_leg.md#accountability): membros e executivos respondem por seus atos em cada Registro de Atos e podem ser substituídos;
-    - [Supervisão](definitions/apex_oversight_leg.md#oversight): as assembleias questionam e removem o executivo, e os fóruns revisam cada ato da assembleia;
+    - [Participação](definitions/subcore_03.apex_participation_leg.md#participation): seres sencientes escolhem suas assembleias, podem levar questões à votação e ver cada voto;
+    - [Prestação de contas](definitions/subcore_03.apex_accountability_leg.md#accountability): membros e executivos respondem por seus atos em cada Registro de Atos e podem ser substituídos;
+    - [Supervisão](definitions/subcore_03.apex_oversight_leg.md#oversight): as assembleias questionam e removem o executivo, e os fóruns revisam cada ato da assembleia;
   - [Dois fins constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os fins a que este capítulo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): regras gerais e orçamentos são elaborados perto das comunidades que vivem sob eles;
     - [Continuidade](core_00.000_preamble.md#continuity): emergências tipificadas terminam no prazo e as eleições recomeçam, para que o autogoverno sobreviva à crise;

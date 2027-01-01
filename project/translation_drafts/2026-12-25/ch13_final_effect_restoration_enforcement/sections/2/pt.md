@@ -16,8 +16,8 @@ Após as etapas anteriores, os resultados precisam ter efeitos concretos. Se vir
 
 - Preâmbulo:
   - [Tétrade Constitucional](core_00.000_preamble.md#constitutional-tetrad): as dimensões que este capítulo sustenta:
-    - [Responsabilização](definitions/apex_accountability_leg.md#accountability): toda consequência é visível e tem um caminho de retorno declarado;
-    - [Tempestividade](definitions/apex_timeliness_leg.md#timeliness): a restauração segue um caminho claro, sem marca oculta e permanente;
+    - [Responsabilização](definitions/subcore_03.apex_accountability_leg.md#accountability): toda consequência é visível e tem um caminho de retorno declarado;
+    - [Tempestividade](definitions/subcore_03.apex_timeliness_leg.md#timeliness): a restauração segue um caminho claro, sem marca oculta e permanente;
   - [Dois Fins Constitucionais](core_00.000_preamble.md#two-constitutional-aims): ambos os fins a que este capítulo serve:
     - [Florescimento](core_00.000_preamble.md#flourishing): o ser senciente sempre pode ver o que lhe está aberto e fechado;
     - [Continuidade](core_00.000_preamble.md#continuity): restaurar a situação devolve aos seres sencientes a plena participação na vida comum;

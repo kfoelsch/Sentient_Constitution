@@ -25,8 +25,8 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): أركانها التي يحملها هذا الملف:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): يُجاب عن أشكال الهجوم المتكررة باتساق؛
-    - [الرقابة](definitions/apex_oversight_leg.md#oversight): يتعرف المراجعون على النمط نفسه بالطريقة نفسها؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يُجاب عن أشكال الهجوم المتكررة باتساق؛
+    - [الرقابة](definitions/subcore_03.apex_oversight_leg.md#oversight): يتعرف المراجعون على النمط نفسه بالطريقة نفسها؛
   - [الهدفان الدستوريان](core_00.000_preamble.md#two-constitutional-aims): الهدفان اللذان يخدمهما هذا الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): تُحمى الكائنات الواعية من أساليب كانت ستتكرر لولا ذلك؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): التعرف المبكر على الأنماط يمنعها من إضعاف الحماية تدريجياً؛

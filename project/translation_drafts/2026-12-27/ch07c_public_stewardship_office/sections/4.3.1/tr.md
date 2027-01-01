@@ -25,4 +25,4 @@
     - enerji, gıda, konut, temel malzemeler ve emek gibi zorunlu ihtiyaçların maliyet eğilimleri;
     - ekonomik döngüler: döngüdeki konum ve durgunlukların olası riski, derinliği ve zamanı;
     - otomasyonun üstlendiği işler dahil çalışma ve istihdamdaki değişimler; ve
-    - altyapının yaşlanması ve yenilenmesi dahil [üretken kapasitenin](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) durumu;
+    - altyapının yaşlanması ve yenilenmesi dahil [üretken kapasitenin](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity) durumu;

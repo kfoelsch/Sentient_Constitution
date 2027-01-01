@@ -29,9 +29,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल के आधार स्तंभ:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): रोकना, जब्ती या बल केवल कड़े समीक्षा योग्य नियमों के तहत होता है;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ये शक्तिशाली उपाय निकट निगरानी में रहते हैं;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): इनका उपयोग केवल आवश्यक अवधि तक होता है;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): रोकना, जब्ती या बल केवल कड़े समीक्षा योग्य नियमों के तहत होता है;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ये शक्तिशाली उपाय निकट निगरानी में रहते हैं;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): इनका उपयोग केवल आवश्यक अवधि तक होता है;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह फ़ाइल सेवा करती है:
     - [Flourishing](core_00.000_preamble.md#flourishing): प्राणियों को अब भी खतरनाक व्यक्ति से सुरक्षित रखा जाता है;
     - [Continuity](core_00.000_preamble.md#continuity): देय वस्तु की वापसी से हानि सुधरती है;

@@ -57,8 +57,8 @@ Khi áp dụng:
 
 ACMD cuối cùng đòi hỏi
 
-- xem xét theo [xem xét nghiêm ngặt nhất](definitions/materiality_and_scrutiny.md#highest-scrutiny);
-- [Bảo toàn chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- xem xét theo [xem xét nghiêm ngặt nhất](definitions/subcore_03.oversight_materiality_and_scrutiny.md#highest-scrutiny);
+- [Bảo toàn chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - kiểm soát khắc phục đã công bố;
 - chế tài hoặc sửa tỷ lệ nơi được khẳng; và
 - các hậu quả địa vị tương ứng của Chương Mười.

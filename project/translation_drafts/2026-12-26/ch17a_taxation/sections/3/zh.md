@@ -20,7 +20,7 @@
 
 *通俗地说，议会制定或保留税收前，须能以书面形式对以下每个问题作肯定回答。*
 
-每项税及其每次变更均须通过这些检验。议会须在[行为记录](definitions/governance_architecture.md#act-record)中说明税如何逐项通过：
+每项税及其每次变更均须通过这些检验。议会须在[行为记录](definitions/subcore_03.accountability_governance_architecture.md#act-record)中说明税如何逐项通过：
 
 - **公平公开：**
   - **合法公开：**

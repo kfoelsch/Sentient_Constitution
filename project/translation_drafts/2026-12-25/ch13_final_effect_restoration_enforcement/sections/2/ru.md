@@ -16,8 +16,8 @@
 
 - Преамбула:
   - [Конституционная тетрада](core_00.000_preamble.md#constitutional-tetrad): стороны, поддерживаемые этой главой:
-    - [Подотчетность](definitions/apex_accountability_leg.md#accountability): каждое последствие видимо и имеет указанный путь снятия;
-    - [Своевременность](definitions/apex_timeliness_leg.md#timeliness): восстановление идет ясным путем без скрытой постоянной метки;
+    - [Подотчетность](definitions/subcore_03.apex_accountability_leg.md#accountability): каждое последствие видимо и имеет указанный путь снятия;
+    - [Своевременность](definitions/subcore_03.apex_timeliness_leg.md#timeliness): восстановление идет ясным путем без скрытой постоянной метки;
   - [Две конституционные цели](core_00.000_preamble.md#two-constitutional-aims): обе цели этой главы:
     - [Благополучное развитие](core_00.000_preamble.md#flourishing): существо всегда видит, что ему открыто и закрыто;
     - [Непрерывность](core_00.000_preamble.md#continuity): восстановление статуса возвращает существам полноценное участие в общей жизни;

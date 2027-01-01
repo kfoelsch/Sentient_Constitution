@@ -25,7 +25,7 @@
 **ভিত্তি:**
 
 - প্রস্তাবনা:
-  - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): [জবাবদিহি](definitions/apex_accountability_leg.md#accountability) and [তদারকি](definitions/apex_oversight_leg.md#oversight), কারণ পরিবেশের অবস্থা ও পুনরুদ্ধারের ফল প্রকাশ্যে মাপা ও নিরীক্ষিত হয়;
+  - [সাংবিধানিক চতুষ্টয়](core_00.000_preamble.md#constitutional-tetrad): [জবাবদিহি](definitions/subcore_03.apex_accountability_leg.md#accountability) and [তদারকি](definitions/subcore_03.apex_oversight_leg.md#oversight), কারণ পরিবেশের অবস্থা ও পুনরুদ্ধারের ফল প্রকাশ্যে মাপা ও নিরীক্ষিত হয়;
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): [ধারাবাহিকতা](core_00.000_preamble.md#continuity) and [সমৃদ্ধি](core_00.000_preamble.md#flourishing), কারণ জীবন্ত ব্যবস্থা সেরে ওঠে এবং মন্দায় সত্তারা মর্যাদাপূর্ণ কাজ পায়;
 - দ্বিতীয় অধ্যায়:
   - [§4 নিরাপত্তা](core_02.000_values_principles.md#4-safety-harm-constraint);

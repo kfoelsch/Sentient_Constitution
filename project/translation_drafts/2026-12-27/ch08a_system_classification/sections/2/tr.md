@@ -26,8 +26,8 @@ Her sistem tüm görevlerin tam yükünü taşısaydı küçük ve özel sisteml
 
 - Başlangıç:
   - [Anayasal Dörtlü](core_00.000_preamble.md#constitutional-tetrad): bu dosyanın kapsadığı bileşenler:
-    - [Hesap verebilirlik](definitions/apex_accountability_leg.md#accountability): en ağır görevler arızanın en fazla zarar vereceği yere düşer;
-    - [Gözetim](definitions/apex_oversight_leg.md#oversight): sistem sınıfı incelemenin ne kadar sıkı olacağını belirler;
+    - [Hesap verebilirlik](definitions/subcore_03.apex_accountability_leg.md#accountability): en ağır görevler arızanın en fazla zarar vereceği yere düşer;
+    - [Gözetim](definitions/subcore_03.apex_oversight_leg.md#oversight): sistem sınıfı incelemenin ne kadar sıkı olacağını belirler;
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu dosyanın hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): hissedebilir varlıklar en çok bağımlı oldukları yerde en fazla korunur;
     - [Süreklilik](core_00.000_preamble.md#continuity): kritik ortak sistemler en güçlü özeni görür;

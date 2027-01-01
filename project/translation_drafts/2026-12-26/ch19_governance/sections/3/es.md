@@ -32,4 +32,4 @@
 
 <br>
 
-**La autoridad de gobierno** es el poder de tomar o hacer cumplir decisiones que afectan materialmente a los sintientes bajo esta Constitución. Debe basarse en un [**mecanismo de legitimidad documentado**](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) elegido y publicado por quien adopta.
+**La autoridad de gobierno** es el poder de tomar o hacer cumplir decisiones que afectan materialmente a los sintientes bajo esta Constitución. Debe basarse en un [**mecanismo de legitimidad documentado**](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) elegido y publicado por quien adopta.

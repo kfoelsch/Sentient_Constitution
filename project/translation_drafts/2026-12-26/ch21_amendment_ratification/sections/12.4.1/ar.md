@@ -10,6 +10,6 @@
 
 يحفظ سجل انتقال الاعتماد خلال الانتقال:
 
-- **متى:** من يوم نفاذ وثيقة الاعتماد حتى بدء مرحلة الاستقرار، يحفظ المعتمد وينشر [سجل انتقال الاعتماد](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) بمحتويات [المادة XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*الاعتماد المرحلي واستمرارية الحدود الدنيا للحقوق*).
+- **متى:** من يوم نفاذ وثيقة الاعتماد حتى بدء مرحلة الاستقرار، يحفظ المعتمد وينشر [سجل انتقال الاعتماد](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) بمحتويات [المادة XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*الاعتماد المرحلي واستمرارية الحدود الدنيا للحقوق*).
 - **القيود المؤقتة:** يحمل مع وسمها بالمؤقتة تكليف سلطة المنتدى وأمين السجل وجهة الاتصال على مستوى المكتب لفحوص الحارس ومستويات الثقة التي يمنحها المعتمد.
 - **الثقة تحتاج إلى منتدى:** يجب أن يكون للمعتمد الذي يمنح أي مستوى ثقة فوق المستوى العام تكليف مؤقت على الأقل لسلطة المنتدى.

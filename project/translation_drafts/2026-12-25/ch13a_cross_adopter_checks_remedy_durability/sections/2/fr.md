@@ -25,9 +25,9 @@ Deux adoptants qui se font confiance sont tentés de partager davantage qu’ils
 
 - Préambule :
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad) : les composantes couvertes par ce fichier.
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability) : les verrouillages et réparations vérifiés suivent l’acteur responsable au-delà des frontières.
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight) : les décisions de confiance sont publiées et les écarts aux avis techniques font l’objet d’un contrôle renforcé.
-    - [Respect des délais](definitions/apex_timeliness_leg.md#timeliness) : les systèmes de réparation disposent de personnel et de fonds pour respecter les délais de leurs niveaux.
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) : les verrouillages et réparations vérifiés suivent l’acteur responsable au-delà des frontières.
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight) : les décisions de confiance sont publiées et les écarts aux avis techniques font l’objet d’un contrôle renforcé.
+    - [Respect des délais](definitions/subcore_03.apex_timeliness_leg.md#timeliness) : les systèmes de réparation disposent de personnel et de fonds pour respecter les délais de leurs niveaux.
   - [Deux finalités constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux finalités servies par ce fichier.
     - [Épanouissement](core_00.000_preamble.md#flourishing) : le préjudice est réparé et pas seulement sanctionné, et les données privées restent privées.
     - [Continuité](core_00.000_preamble.md#continuity) : la capacité de réparation perdure et les adoptants peuvent coopérer puis fusionner.

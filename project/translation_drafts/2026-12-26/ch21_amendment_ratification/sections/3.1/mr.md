@@ -12,17 +12,17 @@
 
 - आधीचे संदर्भ: [§1](#1-purpose-role-and-scope) *उद्देश*.
 - पुढील संदर्भ: [§3.2](#32-proposal-hearing-and-comment-window) प्रस्ताव, सुनावणी आणि अभिप्रायाची मुदत.
-- सोबत वाचा: [प्रकरण तीन *पाठसंग्रह*](definitions/corpus_and_authority.md#defi13-corpus) आणि [*उपखंड*](definitions/corpus_and_authority.md#subcore).
+- सोबत वाचा: [प्रकरण तीन *पाठसंग्रह*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) आणि [*उपखंड*](definitions/subcore_03.integrative_corpus_and_authority.md#subcore).
 </details>
 
 <br>
 
 *सोप्या शब्दांत: एकाच प्रक्रियेने मूळ फाइल, उपखंड आणि अंमलबजावणी मजकूर दुरुस्त होतो. अंमलबजावणीच्या संपादनातून मूळ मजकूर बदलता येत नाही.*
 
-ही प्रक्रिया संविधानाच्या प्रत्येक स्तराची आणि त्याच्या [पाठसंग्रह](definitions/corpus_and_authority.md#defi13-corpus) ची दुरुस्ती करते:
+ही प्रक्रिया संविधानाच्या प्रत्येक स्तराची आणि त्याच्या [पाठसंग्रह](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) ची दुरुस्ती करते:
 
 - **मूळ फाइल:** मूळ मजकुरातील बदल ही संविधानाची दुरुस्ती आहे.
-- **उपखंड फाइल:** [उपखंड](definitions/corpus_and_authority.md#subcore) फाइलमधील बदल ही संविधानाची दुरुस्ती आहे.
+- **उपखंड फाइल:** [उपखंड](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) फाइलमधील बदल ही संविधानाची दुरुस्ती आहे.
 - **अंमलबजावणी मजकूर:** पाठसंग्रहातील अंमलबजावणी फाइलची दुरुस्ती त्याच प्रक्रियेने होते.
 
 असा प्रत्येक बदल संपूर्ण प्रकरण पाळतो; हक्कांवर परिणाम झाल्यास **कलम 4** ची सखोल तपासणीही लागू होते. मूळ किंवा उपखंड मजकूर अंमलबजावणीच्या संपादनातून बदलता येत नाही.

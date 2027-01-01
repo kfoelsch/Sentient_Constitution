@@ -11,7 +11,7 @@
 
 Um foro trabalha com quatro tipos de registro e nenhum muda por si só a legitimidade de alguém:
 
-- Um **[registro de caso de foro](definitions/forums_and_routing.md#defa25-forum-case-record)** é o processo do foro sobre a disputa. Ele acompanha:
+- Um **[registro de caso de foro](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)** é o processo do foro sobre a disputa. Ele acompanha:
   - as pretensões;
   - as provas;
   - as escolhas de encaminhamento;
@@ -19,7 +19,7 @@ Um foro trabalha com quatro tipos de registro e nenhum muda por si só a legitim
   - questões para decisão; e
   - constatações finais do caso.
 - Um **Registro de Certificação de Sistema ou Institucional** declara o resultado e seus limites de confiança. É mantido sob [Subnúcleo 8-F §3 Registro de Certificação do Sistema](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) e [Subnúcleo 9-F §3 Registro de Certificação Institucional](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
-- Um **Registro de Legitimidade** é um **registro de contribuição** ou **de violação** do Capítulo Dez, conforme [Subnúcleo 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (ver [Registro de Posição](definitions/standing.md#defa312-standing-record)).
+- Um **Registro de Legitimidade** é um **registro de contribuição** ou **de violação** do Capítulo Dez, conforme [Subnúcleo 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (ver [Registro de Posição](definitions/subcore_03.accountability_standing.md#defa312-standing-record)).
 - Um **Registro de Transição de Adoção** é o registro publicado e contínuo do adotante sobre sua transição, seus limiares, livro do Piso de Direitos e autoridade interina. O adotante o mantém sob [Artigo XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adoção em Fases e Continuidade do Piso de Direitos*). O foro só o revisa mediante contestação sob a **seção 5.6** e não o mantém.
 
 Estas duas regras separam os tipos de registro:

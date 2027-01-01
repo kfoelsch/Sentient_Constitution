@@ -24,10 +24,10 @@ Quyền khiếu nại phụ thuộc vào diễn đàn nghe khiếu nại. Nếu 
 
 - Lời mở đầu:
   - [Bộ Bốn Hiến định](core_00.000_preamble.md#constitutional-tetrad): các phần được tệp này bao quát:
-    - [Tham gia](definitions/apex_participation_leg.md#participation): một sinh thể có cảm giác nộp đơn không cần tổ chức nào và biết mỗi khiếu tranh đi đâu;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): không ai xét khiếu tranh đối với kết luận của chính mình;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): thâu tóm và lỗi thủ tục được chuyển đến Diễn đàn Liêm chính có dự phòng;
-    - [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness): thời hạn từng cấp tính từ khi nhận mỗi khiếu tranh;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): một sinh thể có cảm giác nộp đơn không cần tổ chức nào và biết mỗi khiếu tranh đi đâu;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): không ai xét khiếu tranh đối với kết luận của chính mình;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): thâu tóm và lỗi thủ tục được chuyển đến Diễn đàn Liêm chính có dự phòng;
+    - [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): thời hạn từng cấp tính từ khi nhận mỗi khiếu tranh;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà tệp này phục vụ:
     - [Phát triển hưng thịnh](core_00.000_preamble.md#flourishing): có thể sửa Hồ sơ Tư cách sai hoặc bị lạm dụng;
     - [Tính liên tục](core_00.000_preamble.md#continuity): giữ Chuyển tiếp Tiếp nhận trung thực mà không phải làm lại;

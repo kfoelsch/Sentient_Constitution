@@ -15,7 +15,7 @@
 **الدور:** موضع هذا الفصل:
 - يعمل مع [الفصل الخامس عشر](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) الذي يشرف على المنتديات ويحدد الاختصاص الافتراضي ويفتح قضايا المنتدى وينقل المسائل بين المنتديات. ويقرأ الفصلان معاً.
 - الساعات الواردة في [§5 الحسم في الوقت المناسب ودرجات الأهمية وضبط التأخير](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) هي جدول الساعات الوحيد الذي تحيل إليه الفصول الأخرى.
-- يرد تنفيذ [الأوامر الملزمة](definitions/accountability_and_redress.md#defa-s14-binding-order) في [الفصل الثامن عشر الإنفاذ](core_17.000_enforcement.md#chapter-eighteen-enforcement).
+- يرد تنفيذ [الأوامر الملزمة](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) في [الفصل الثامن عشر الإنفاذ](core_17.000_enforcement.md#chapter-eighteen-enforcement).
 
 **نطاق الفصل:** يغطي الفصل:
 

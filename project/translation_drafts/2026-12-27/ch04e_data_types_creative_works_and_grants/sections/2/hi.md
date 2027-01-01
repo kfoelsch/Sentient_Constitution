@@ -26,9 +26,9 @@
 
 - प्रस्तावना:
   - [भागीदारी](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल द्वारा समर्थित स्तंभ:
-    - [जवाबदेही](definitions/apex_participation_leg.md#participation): रचनाकार तय करते हैं कि कार्य जारी हो या नहीं, कैसे और किसके लिए.
-    - [निगरानी](definitions/apex_accountability_leg.md#accountability): हर अनुदान दर्ज होता है और उसकी शर्तें लागू की जा सकती हैं.
-    - [दो संवैधानिक लक्ष्य](definitions/apex_oversight_leg.md#oversight): अनुदान के रिकॉर्ड जाँचे जा सकते हैं.
+    - [जवाबदेही](definitions/subcore_03.apex_participation_leg.md#participation): रचनाकार तय करते हैं कि कार्य जारी हो या नहीं, कैसे और किसके लिए.
+    - [निगरानी](definitions/subcore_03.apex_accountability_leg.md#accountability): हर अनुदान दर्ज होता है और उसकी शर्तें लागू की जा सकती हैं.
+    - [दो संवैधानिक लक्ष्य](definitions/subcore_03.apex_oversight_leg.md#oversight): अनुदान के रिकॉर्ड जाँचे जा सकते हैं.
   - [समृद्धि](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य जिनकी यह फ़ाइल सेवा करती है:
     - [निरंतरता](core_00.000_preamble.md#flourishing): प्राणी स्वतंत्र रूप से रचना करते हैं और अपने कार्यों की आय में हिस्सा पाते हैं.
     - [अध्याय दो §12.2.3 निजता और सूचना संबंधी आत्मनिर्णय](core_00.000_preamble.md#continuity): धारक के विफल होने पर भी कार्य उपलब्ध रहते हैं और गायब नहीं होते.

@@ -43,7 +43,7 @@ O Capítulo Sete é o titular constitucional do **piso de independência funcion
 
 <br>
 
-*Em termos simples: antes que se possa confiar em um processo constitucional — ou em uma decisão no nível de stakeholders dentro de um sistema, instituição ou domínio decisório delimitado já autorizado — as funções internas devem ser separadas. Este piso se aplica tanto à [Camada do Contrato Constitucional](../../z_subcore_definitions/corpus_and_authority.md#constitutional-contract-layer) quanto à [Participação de Stakeholders no Sistema](../../core_05_band_participation.md#stakeholder-status-and-weight). Um ser senciente, cargo, sistema de IA, órgão de stakeholders ou representante que busque um resultado não pode também fornecer a suposta verificação independente, controlar o registro oficial dessa verificação ou decidir a contestação a ela.*
+*Em termos simples: antes que se possa confiar em um processo constitucional — ou em uma decisão no nível de stakeholders dentro de um sistema, instituição ou domínio decisório delimitado já autorizado — as funções internas devem ser separadas. Este piso se aplica tanto à [Camada do Contrato Constitucional](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#constitutional-contract-layer) quanto à [Participação de Stakeholders no Sistema](../../core_05_band_participation.md#stakeholder-status-and-weight). Um ser senciente, cargo, sistema de IA, órgão de stakeholders ou representante que busque um resultado não pode também fornecer a suposta verificação independente, controlar o registro oficial dessa verificação ou decidir a contestação a ela.*
 
 Este capítulo se aplica a todo [Ato Materialmente Vinculante](../../core_05_band_accountability.md#materially-binding-act), conforme definido pelo Capítulo Cinco, incluindo:
 
@@ -351,7 +351,7 @@ Os logs mostram quem fez o quê, mas, por si sós, não provam que a ação foi 
 
 - Anteriores: de [§1](#1-purpose-scope-and-owner-boundary) a [§8](#8-act-records-and-attributable-handoffs).
 - Posteriores: [Capítulo Oito](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [Capítulo Nove](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Capítulo Doze](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [Capítulo Treze](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- Ler em conjunto com: [Pilha de Autoridade e Hierarquia Interna](../../z_subcore_definitions/corpus_and_authority.md#owner-non-relocation) e o [registro de titulares do Preâmbulo](../../core_00_preamble.md#4-principles-definitions-and-rights).
+- Ler em conjunto com: [Pilha de Autoridade e Hierarquia Interna](../../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) e o [registro de titulares do Preâmbulo](../../core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">On Üçüncü Bölüm §5.4</span></strong></summary>
 
 - İz: [Madde XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Mevcut örnekler, koruma ve uyumsuz ödül istisnası*) and [Madde XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Uyumsuz mülk ve sistemler, gönüllü devretme teşvikleri*).
-- Kaynak: [Varlık Düzeltmesi](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- Kaynak: [Varlık Düzeltmesi](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

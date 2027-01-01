@@ -16,10 +16,10 @@
 
 - 전문:
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad): 이 장이 담당하는 요소:
-    - [참여](definitions/apex_participation_leg.md#participation): 지각 주체는 적절한 전문성을 갖춘 포럼에 접근할 수 있다.
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 어려운 질문은 답해야 하는 포럼으로 보내진다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 지원과 상향 회부는 포럼의 정직성과 역량을 유지한다.
-    - [적시성](definitions/apex_timeliness_leg.md#timeliness): 기한은 결정이 제때 이루어지도록 한다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 지각 주체는 적절한 전문성을 갖춘 포럼에 접근할 수 있다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 어려운 질문은 답해야 하는 포럼으로 보내진다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 지원과 상향 회부는 포럼의 정직성과 역량을 유지한다.
+    - [적시성](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 기한은 결정이 제때 이루어지도록 한다.
   - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims): 이 장이 기여하는 두 목표:
     - [번영](core_00.000_preamble.md#flourishing): 지각 주체는 의지할 수 있는 결정을 얻는다.
     - [연속성](core_00.000_preamble.md#continuity): 사건 수와 질문이 변해도 포럼은 역량을 유지한다.

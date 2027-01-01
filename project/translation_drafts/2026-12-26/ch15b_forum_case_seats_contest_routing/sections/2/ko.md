@@ -24,10 +24,10 @@
 
 - 전문:
   - [헌법의 네 요소](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 담당하는 요소:
-    - [참여](definitions/apex_participation_leg.md#participation): 감각 주체는 기관 없이 접수하고 각 이의의 경로를 안다.
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 자신의 판단에 대한 이의를 직접 심리하지 않는다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 장악과 절차 실패는 예비 기관이 있는 청렴성 기관으로 간다.
-    - [적시성](definitions/apex_timeliness_leg.md#timeliness): 각 이의의 접수부터 단계별 기한이 시작된다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 감각 주체는 기관 없이 접수하고 각 이의의 경로를 안다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 자신의 판단에 대한 이의를 직접 심리하지 않는다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 장악과 절차 실패는 예비 기관이 있는 청렴성 기관으로 간다.
+    - [적시성](definitions/subcore_03.apex_timeliness_leg.md#timeliness): 각 이의의 접수부터 단계별 기한이 시작된다.
   - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목표:
     - [번영](core_00.000_preamble.md#flourishing): 잘못되거나 오용된 지위 기록은 정정할 수 있다.
     - [연속성](core_00.000_preamble.md#continuity): 채택 전환을 다시 실행하지 않고 그 정직성을 지킨다.

@@ -25,9 +25,9 @@
 
 **취임 선서.** 각 공직의 역할 기준에는 **[제 XV-D조](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship)**(*취임 선서와 수탁 관리*)에 따른 선서가 포함된다. 공직 권한 사용 전에 헌법을 지키고 의무를 충실히 수행한다고 선서 또는 확약한다. 선서 전에는 공직을 보유하지 않으므로 그전 행위는 공직 행위가 아니다. 거부한 감각 주체는 임명되지 않으며 다른 벌은 없다. 위임 권한을 포함한 집행 역할은 첫 집행권 사용 전에 해당 조의 추가 약속과 함께 선서한다. 해당 항이 명시한 각 수탁 역할도 같은 방식으로 수탁 관리 선서를 포함한다.
 
-**해임 경로의 임시 보류:** 사유에 의한 해임이 계류 중일 때 [제16장 §4 지정 감각 주체 경로의 임시 보류](definitions/accountability_and_redress.md#defa-s113-interim-hold)에 따라 관할 포럼만 [임시 보류](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)를 부과할 수 있다고 명시해야 한다. 기관 자체의 통치 기관, 임명권자 또는 통제선은 자체 판단으로 역할 보유자를 배제할 수 없으며 사실을 포럼에 회부한다. 첫 단계는 한 사안에서 물러나는 것이다. 보류는 정해진 한계에서 종료되고 지위 효과를 만들지 않으며 신고자나 불법·위헌 지시 거부자에게 보복하는 데 쓸 수 없다.
+**해임 경로의 임시 보류:** 사유에 의한 해임이 계류 중일 때 [제16장 §4 지정 감각 주체 경로의 임시 보류](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)에 따라 관할 포럼만 [임시 보류](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)를 부과할 수 있다고 명시해야 한다. 기관 자체의 통치 기관, 임명권자 또는 통제선은 자체 판단으로 역할 보유자를 배제할 수 없으며 사실을 포럼에 회부한다. 첫 단계는 한 사안에서 물러나는 것이다. 보류는 정해진 한계에서 종료되고 지위 효과를 만들지 않으며 신고자나 불법·위헌 지시 거부자에게 보복하는 데 쓸 수 없다.
 
-**퇴임 후 및 향후 역할 규칙:** 역할이 [이해관계 당사자](definitions/governance_architecture.md#defa-s46-interested-party)에게 중대한 이해가 있는 사안을 결정, 검토, 감사, 조달하거나 결정 지원할 때 기관은 다음을 공표한다.
+**퇴임 후 및 향후 역할 규칙:** 역할이 [이해관계 당사자](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)에게 중대한 이해가 있는 사안을 결정, 검토, 감사, 조달하거나 결정 지원할 때 기관은 다음을 공표한다.
 
 - 사안이 열려 있는 동안 해당 당사자와 향후 역할, 고용, 계약 또는 혜택을 논의하면 [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)(*충돌 무결성, 포획 방지 및 부패 방지*)의 충돌로 공개할 의무가 있다. 독립 자리가 승인할 때까지 회피한다.
 - 처리한 사안과 관련해 해당 당사자의 역할이나 혜택을 받기 전 냉각 기간. 기본은 마지막 관여 종료부터 5년이며 더 길 수 있고 중대한 이해가 낮고 기관이 이유를 공개할 때만 짧을 수 있다.

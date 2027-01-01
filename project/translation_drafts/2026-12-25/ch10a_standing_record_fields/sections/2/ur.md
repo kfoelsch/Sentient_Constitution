@@ -25,9 +25,9 @@
 
 - تمہید:
   - [آئینی چوکڑی](core_00.000_preamble.md#constitutional-tetrad): اس فائل میں شامل ارکان:
-    - [جوابدہی](definitions/apex_accountability_leg.md#accountability): ہر ریکارڈ میں تصدیق کرنے والے اور نگران کا نام ہوتا ہے، اور کوئی اپنا ریکارڈ نہیں رکھتا؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): ہر ریکارڈ جائزے کا مواد اور اعتراض کا طریقہ درج کرتا ہے؛
-    - [شرکت](definitions/apex_participation_leg.md#participation): بلا معاوضہ اور غیر رسمی کام کو گروہ، نظام یا ادارے کے چارٹر، یا رسمی ادارے کے بغیر تسلیم کیا جا سکتا ہے؛
+    - [جوابدہی](definitions/subcore_03.apex_accountability_leg.md#accountability): ہر ریکارڈ میں تصدیق کرنے والے اور نگران کا نام ہوتا ہے، اور کوئی اپنا ریکارڈ نہیں رکھتا؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): ہر ریکارڈ جائزے کا مواد اور اعتراض کا طریقہ درج کرتا ہے؛
+    - [شرکت](definitions/subcore_03.apex_participation_leg.md#participation): بلا معاوضہ اور غیر رسمی کام کو گروہ، نظام یا ادارے کے چارٹر، یا رسمی ادارے کے بغیر تسلیم کیا جا سکتا ہے؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ فائل خدمت کرتی ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): نگہداشت، تعلیم، مرمت اور باہمی مدد مساوی معیار پر تسلیم ہوتے ہیں؛
     - [تسلسل](core_00.000_preamble.md#continuity): ماحولیاتی اور بنیادی ڈھانچے کی مدد اور نقصان کا ذکر واقعے کی اقسام میں ہے؛

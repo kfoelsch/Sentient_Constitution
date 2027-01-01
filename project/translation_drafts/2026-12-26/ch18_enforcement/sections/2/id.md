@@ -16,8 +16,8 @@ Sistem memperbanyak hal yang diberinya ganjaran ([Apa yang Diganjar Sistem](core
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa bab ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): perintah dianggap terlaksana hanya setelah tindakan atau penahanan diri yang diwajibkan benar-benar terjadi;
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): pemulihan yang diperintahkan diberikan tanpa penundaan tanpa batas;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): perintah dianggap terlaksana hanya setelah tindakan atau penahanan diri yang diwajibkan benar-benar terjadi;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): pemulihan yang diperintahkan diberikan tanpa penundaan tanpa batas;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani bab ini:
     - [Kesejahteraan](core_00.000_preamble.md#flourishing): pihak berkesadaran menerima pemulihan yang menjadi haknya;
     - [Kesinambungan](core_00.000_preamble.md#continuity): merugikan tidak lagi menguntungkan sehingga sistem bersama terlindungi;

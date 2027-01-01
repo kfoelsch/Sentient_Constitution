@@ -15,13 +15,13 @@ As regras completas estão em [Subnúcleo 13-A — §3 Verificações de acesso 
 **A pergunta e os níveis de confiança:**
 
 - **Mesma pergunta restrita:** o controlador de um adotante pergunta ao custodiante de outro, pelo contato de escritório em sua Carta de Adoção ou Registro de Transição, a mesma consulta restrita que faria em casa.
-- **Quatro níveis, público por padrão:** cada adotante decide o [Nível de confiança](definitions/inter_adopter_relations.md#defc-s114-level-of-trust) concedido a cada outro (público, aviso, consulta ou conjunto), sendo público o padrão. A confiança é unilateral salvo acordo mútuo.
+- **Quatro níveis, público por padrão:** cada adotante decide o [Nível de confiança](definitions/subcore_03.continuity_inter_adopter_relations.md#defc-s114-level-of-trust) concedido a cada outro (público, aviso, consulta ou conjunto), sendo público o padrão. A confiança é unilateral salvo acordo mútuo.
 - <a id="34-lock-floor"></a>**Piso do bloqueio:** qualquer que seja a confiança, todo adotante responde à consulta de bloqueio de um controlador de qualquer adotante com Carta de Adoção ou Registro de Transição publicado, dizendo apenas se um bloqueio se aplica à via. Assim o bloqueio verificado acompanha o ser sem o registro subjacente.
 - **O que nenhum nível faz:** nenhum nível amplia a resposta permitida, torna públicos dados privados, permite exigir do sujeito o registro ou elimina o direito de divulgá-lo diretamente.
 
 **Como se fixa o nível de confiança:**
 
-- **Quem decide e como:** o Fórum Institucional do adotante decide, separado do posto do custodiante, com parecer técnico publicado. O afastamento do parecer passa por [Exame reforçado](definitions/materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) e a decisão é publicada na Carta de Adoção.
+- **Quem decide e como:** o Fórum Institucional do adotante decide, separado do posto do custodiante, com parecer técnico publicado. O afastamento do parecer passa por [Exame reforçado](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-heightened-scrutiny) e a decisão é publicada na Carta de Adoção.
 - **Redução com aviso:** o nível baixa com razões publicadas e aviso ao outro adotante, imediatamente se urgente ou após o **prazo de aviso de redução** de quatorze dias corridos. A redução nunca encerra bloqueio vigente.
 - **Decisão e controles próprios:** o outro adotante não pode contestar o nível, mas um ser sob a autoridade do decisor pode fazê-lo nos fóruns deste.
 

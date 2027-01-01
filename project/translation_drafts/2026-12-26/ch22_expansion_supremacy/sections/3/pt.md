@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
 - Referências anteriores: [Capítulo Vinte e Dois](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) estrutura do capítulo; [Capítulo Vinte](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) não regressão (a expansão não deve violar o Teste Substantivo 1).
-- Referências posteriores: [Capítulo Vinte e Um §10.1 Continuidade da Supremacia e dos Direitos de Contestação durante a Emenda](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) continuidade durante a mudança; [Estrutura de Autoridade e Hierarquia Interna](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*incluindo verificações de consistência dos Capítulos Dois e Três no texto operativo*).
+- Referências posteriores: [Capítulo Vinte e Um §10.1 Continuidade da Supremacia e dos Direitos de Contestação durante a Emenda](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) continuidade durante a mudança; [Estrutura de Autoridade e Hierarquia Interna](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*incluindo verificações de consistência dos Capítulos Dois e Três no texto operativo*).
 - Leia junto com: [Capítulo Quatro](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) quando adições envolvem novos direitos ou classes.
 </details>
 

@@ -29,9 +29,9 @@
 
 - دیباچه:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ستون‌های مورد توجه این فایل:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): مسدودسازی، توقیف یا زور فقط طبق قواعد سخت و بازبینی‌پذیر به کار می‌رود؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): این تدابیر به دلیل قدرتشان دقیق پاییده می‌شوند؛
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): فقط تا زمان لازم استفاده می‌شوند؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): مسدودسازی، توقیف یا زور فقط طبق قواعد سخت و بازبینی‌پذیر به کار می‌رود؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): این تدابیر به دلیل قدرتشان دقیق پاییده می‌شوند؛
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): فقط تا زمان لازم استفاده می‌شوند؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف این فایل:
     - [Flourishing](core_00.000_preamble.md#flourishing): موجودات از فرد همچنان خطرناک ایمن می‌مانند؛
     - [Continuity](core_00.000_preamble.md#continuity): بازپس‌گیری حق، اصلاح آسیب را ممکن می‌کند؛

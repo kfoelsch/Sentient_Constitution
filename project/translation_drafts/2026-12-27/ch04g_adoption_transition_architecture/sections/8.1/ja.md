@@ -8,4 +8,4 @@
 <a id="81-born-compliant-design"></a>
 #### 8.1 当初から適合する設計
 
-採用文書の発効後に開始するすべての新機関、新システム、実質的拡張は、[稼働開始](definitions/system_certification.md#defc-i18-go-live)の前に、適用されるシステム憲章または機関憲章、権利の最低基準、認証要件を満たさなければならない。
+採用文書の発効後に開始するすべての新機関、新システム、実質的拡張は、[稼働開始](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live)の前に、適用されるシステム憲章または機関憲章、権利の最低基準、認証要件を満たさなければならない。

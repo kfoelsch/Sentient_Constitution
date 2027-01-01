@@ -32,5 +32,5 @@
 <a id="roles-that-could-cause-severe-irreversible-harm"></a>
 **심각하고 비가역적인 피해를 낳을 수 있는 역할.** 보유자가 되돌릴 수 없는 심각한 피해를 일으킬 수 있는 역할은 유사한 조건에서 얻은 강력하고 독립적으로 검증된 신뢰성 증거를 요구해야 한다. 기질과 무관하게 모든 감응 존재에 기준은 같다.
 - **검사는 선택이다:** 감응 존재는 내부 상태 검사를 증거 일부로 제안할 수 있다. 누구도 요구하거나 압박하거나 유일한 충족 방법으로 삼을 수 없다.
-  - **제안된 검사 조건:** 감응 존재의 [동의](definitions/agency_consent_expression.md#defp-s12-consent)이 필요하며 독립 대리인을 이용할 수 있어야 하고 명시한 질문을 넘어서는 안 된다. 결과는 [하위 본문 4-D §7 Type N: 신경인지 및 내부 데이터](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data)에 따른 **Type N** 데이터로 해당 승인에만 쓰고 봉인한다.
+  - **제안된 검사 조건:** 감응 존재의 [동의](definitions/subcore_03.participation_agency_consent_expression.md#defp-s12-consent)이 필요하며 독립 대리인을 이용할 수 있어야 하고 명시한 질문을 넘어서는 안 된다. 결과는 [하위 본문 4-D §7 Type N: 신경인지 및 내부 데이터](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data)에 따른 **Type N** 데이터로 해당 승인에만 쓰고 봉인한다.
   - **거절에 다른 불이익 없음:** 거절은 위반이나 신뢰성 부족의 증거가 아니며 지위 기록을 열지 않는다. 권리, 계속 작동, 다른 일이나 승인에 영향을 주지 않는다.

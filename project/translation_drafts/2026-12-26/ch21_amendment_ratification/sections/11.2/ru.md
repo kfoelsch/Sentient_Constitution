@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Предшествующие положения: [§11.1](#111-effect-of-an-invalidity-finding) действие вывода.
-- Последующие положения: [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation); [Оспоримость](definitions/accountability_and_redress.md#defa-s17-contestability) пути исправления.
+- Последующие положения: [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); [Оспоримость](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) пути исправления.
 </details>
 
 <br>
@@ -20,5 +20,5 @@
 
 При признании недействительности принявшие стороны должны опубликовать срочный план исправления, который:
 - восстанавливает прежнюю действующую защиту или более строгую законную защиту
-- сохраняет доказательства по [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation) и следы аудита
+- сохраняет доказательства по [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) и следы аудита
 - обеспечивает оспоримые пути возмещения соразмерно воздействию и зависимости

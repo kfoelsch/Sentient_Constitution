@@ -19,14 +19,14 @@
     - [§6.1](#61-minimum-record-contents) (*conteúdo mínimo; status de revisão*);
     - [§6.4](#64-versioning) (*versionamento*);
   - **Evidência:**
-    - [Preservação de provas](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*cadeia de custódia da evidência*).
+    - [Preservação de provas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*cadeia de custódia da evidência*).
 - Componentes da Tétrade: **prestação de contas** (um ator nomeado responde por cada entrada); **supervisão** (ninguém verifica sua própria alegação). Fins principais: **Florescimento** e **Continuidade**.
 - Ler com:
   - **Evidência e boa-fé:**
     - [Subnúcleo 3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C §7) (*padrão de evidência aplicado pela posição de verificação às declarações do registrador e das partes*);
-    - [Boa-fé](definitions/truth_and_publication.md#defa-i4-good-faith) (*presunção de sinceridade, não de exatidão*);
+    - [Boa-fé](definitions/subcore_03.oversight_truth_and_publication.md#defa-i4-good-faith) (*presunção de sinceridade, não de exatidão*);
   - **Contestação:**
-    - [Contestabilidade](definitions/accountability_and_redress.md#defa-s17-contestability) and
+    - [Contestabilidade](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) and
     - [Artigo XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*contestação do Registro é registrada e encaminhada antes de qualquer protocolo*);
     - [Capítulo Quinze §5](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) (15.000 §5) (*contestações de Registros ao chegarem ao fórum*);
   - **Prazos e cópias:**

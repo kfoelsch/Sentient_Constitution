@@ -12,7 +12,7 @@
 
 - ماخذ: [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship)۔
 - ساتھ پڑھیں:
-  - [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)؛
+  - [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)؛
   - [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions)؛ اور
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*شفافیت، شرکت اور قابل رسائی اعتراض و خدمت کے راستے*)۔
 
@@ -36,7 +36,7 @@
   - بیرونی جانچ کے نتائج؛ اور
   - پابندیاں اور نگرانی کے اقدامات۔
 
-**اشاعت کی حالت (Type O):** **درجہ A**، **درجہ B** اور **درجہ C** کے اداروں کے لیے حکمرانی کی انکشاف رپورٹ [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) کا حصہ ہے۔
+**اشاعت کی حالت (Type O):** **درجہ A**، **درجہ B** اور **درجہ C** کے اداروں کے لیے حکمرانی کی انکشاف رپورٹ [Public Oversight Baseline Disclosure](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) کا حصہ ہے۔
 
 - **Type O اجرا:** [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) اور [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) کے تحت اسے **Type O** ڈیٹا کے طور پر شائع کیا جاتا ہے، جہاں قانونی اشاعتی ڈھانچہ ہو وہاں بلا معاوضہ آن لائن دستیاب ہے؛
 - **قانونی متبادل:** جہاں محفوظ یا غیر بنیادی خام ریکارڈ محدود رہیں، ادارہ ممکنہ طور پر مضبوط ترین قانونی **Type O** متبادل شائع کرتا ہے؛ اور

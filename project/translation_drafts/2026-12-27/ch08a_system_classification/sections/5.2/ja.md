@@ -14,7 +14,7 @@
 
 **クラスB — 閾値** (いずれか一つの経路で少なくともクラスB)
 - **リスク経路:** 年間リスク下のLEQUが次のクラスB帯に達する [§4.1 リスク線](#41-risk-line)
-- **存亡リスク経路：** 結果の可能性がどれほど低くても、システムは**信頼できる**[存亡リスク](definitions/safety_resilience_emergency.md#defc-s63-existential-risk)に重大な形で寄与する（環境ストレスについては[§4.1 リスク線](#41-risk-line)参照）。そのような因果経路すべてで以下が成立する間のみ、クラスAではなくBにとどまる。
+- **存亡リスク経路：** 結果の可能性がどれほど低くても、システムは**信頼できる**[存亡リスク](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk)に重大な形で寄与する（環境ストレスについては[§4.1 リスク線](#41-risk-line)参照）。そのような因果経路すべてで以下が成立する間のみ、クラスAではなくBにとどまる。
   - **別の故障が必要:** その結果には、システムから独立し、その故障自体からは生じない故障が少なくとも一つ別に必要である
   - **独立した安全措置が阻止できる:** システムの運用当事者の管理外にある安全措置が、被害が不可逆になる前に結果を阻止できることが示されている。その措置が失われるか、機能をもはや実証できなければクラスAである
   - **一体として評価:** 共通管理下のシステム、または同一原因で故障し得るシステムを一つとして評価しても、両条件が成立する
@@ -36,5 +36,5 @@
 
 **クラスBでない場合:**
 
-- リスク結果がクラスB未満で、依存先が劣化・代替構成で継続でき、システムが信頼できるリスクに重大な寄与をしない [存亡リスク](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
-- 代替不能な生存不可欠経路、または信頼できる [存亡リスク](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) で [§5.1 クラスA](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) の存亡リスク経路を満たすもの → **A**
+- リスク結果がクラスB未満で、依存先が劣化・代替構成で継続でき、システムが信頼できるリスクに重大な寄与をしない [存亡リスク](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
+- 代替不能な生存不可欠経路、または信頼できる [存亡リスク](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) で [§5.1 クラスA](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) の存亡リスク経路を満たすもの → **A**

@@ -11,7 +11,7 @@
 
 فورم چار اقسام کے ریکارڈ سے کام کرتا ہے، اور کوئی بھی اکیلا کسی کی حیثیت نہیں بدلتا:
 
-- [**فورم مقدمے کا ریکارڈ**](definitions/forums_and_routing.md#defa25-forum-case-record) فورم کے سامنے تنازع کی فائل ہے۔ یہ ریکارڈ درج ذیل کو درج کرتا ہے:
+- [**فورم مقدمے کا ریکارڈ**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record) فورم کے سامنے تنازع کی فائل ہے۔ یہ ریکارڈ درج ذیل کو درج کرتا ہے:
   - دعوے؛
   - شواہد؛
   - سمت بندی کے انتخاب؛
@@ -19,7 +19,7 @@
   - فیصلے کے سوالات؛ اور
   - اس مقدمے کے حتمی نتائج۔
 - **نظام یا ادارے کی تصدیق کا ریکارڈ** تصدیق کا نتیجہ اور اس پر انحصار کی حدود بتاتا ہے۔ اسے [ذیلی متن 8-F §3 نظام کی تصدیق کا ریکارڈ](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) اور [ذیلی بنیادی حصہ 9-F §3 ادارہ جاتی تصدیق کا ریکارڈ](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record) کے تحت رکھا جاتا ہے۔
-- **ریکارڈِ حیثیت** باب دہم کی شراکت یا خلاف ورزی کا ریکارڈِ حیثیت ہے، جیسا [ذیلی متن 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) لازم کرتا ہے (دیکھیں [حیثیت کا ریکارڈ](definitions/standing.md#defa312-standing-record))۔
+- **ریکارڈِ حیثیت** باب دہم کی شراکت یا خلاف ورزی کا ریکارڈِ حیثیت ہے، جیسا [ذیلی متن 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) لازم کرتا ہے (دیکھیں [حیثیت کا ریکارڈ](definitions/subcore_03.accountability_standing.md#defa312-standing-record))۔
 - **ریکارڈِ انتقالِ قبولیت** اختیار کرنے والے کے انتقال، دروازوں، حقوق کی کم از کم حد کے کھاتے اور عبوری اختیار کا شائع شدہ جاری ریکارڈ ہے۔ وہ اسے [آرٹیکل XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*مرحلہ وار قبولیت اور حقوق کی کم از کم حد کا تسلسل*) کے تحت رکھتا ہے۔ فورم صرف **دفعہ 5.6** کے تحت اعتراض پر جائزہ لیتا ہے، اسے خود نہیں رکھتا۔
 
 یہ دو قواعد ریکارڈ کی اقسام الگ رکھتے ہیں:

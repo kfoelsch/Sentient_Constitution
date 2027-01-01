@@ -16,16 +16,16 @@
   - [§7.1](core_02.000_values_principles.md#71-limitation-discipline)
   - [§12.1.1](core_02.020_interaction_interpretation.md#1211-necessity)
 - आगे: अनुच्छेद XII-B · अनुच्छेद III-C · अनुच्छेद XXVII-E · अनुच्छेद XIV · अनुच्छेद XXVIII
-- इसके साथ पढ़ें: सभा · [सार्वजनिक और साझा स्थान](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) · XI-B
+- इसके साथ पढ़ें: सभा · [सार्वजनिक और साझा स्थान](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation) · XI-B
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [सभा](definitions/collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/collective_choice_and_association.md#assembly-constitutional-c)
-- [सार्वजनिक और साझा स्थान](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/collective_choice_and_association.md#public-and-shared-spaces-c)
-- [आवश्यकता](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [आनुपातिकता](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [सभा](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s21-assembly) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#assembly-constitutional-c)
+- [सार्वजनिक और साझा स्थान](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#public-and-shared-spaces-c)
+- [आवश्यकता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [आनुपातिकता](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -44,7 +44,7 @@
     - **अनुच्छेद XII-B** (*संबद्धता में थोपने का निषेध और सहमति*) के अनुरूप समन्वित कार्रवाई।
   - आधार-तंत्र के कारण सभा से वंचित करना, या आवंटन अथवा रनटाइम-अवरोध के ऐसे तरीकों से वंचित करना जो परोक्ष रूप से वही काम करें, अनुपालन-विरुद्ध है।
 
-यह अधिकार सार्वजनिक और साझा, खुले या निर्भरता पैदा करने वाले तथा निजी या बंद स्थानों में सार्वजनिक और साझा स्थानों के नियमों के अनुसार प्रयोग होता है। [सार्वजनिक और साझा स्थान](definitions/collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
+यह अधिकार सार्वजनिक और साझा, खुले या निर्भरता पैदा करने वाले तथा निजी या बंद स्थानों में सार्वजनिक और साझा स्थानों के नियमों के अनुसार प्रयोग होता है। [सार्वजनिक और साझा स्थान](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s26-public-and-shared-spaces)
 
 <a id="xi-d-dissent-and-peaceful-protest"></a>**असहमति और शांतिपूर्ण विरोध का तल:** सभी संज्ञों को अकेले या साथ मिलकर, भौतिक स्थानों, डिजिटल और नेटवर्कयुक्त स्थानों तथा साझा कम्प्यूट और रनटाइम परिवेशों में असहमति जताने और शांतिपूर्वक विरोध करने का अधिकार है। **स्वतंत्रता (सीमित अभिकर्तृत्व)** [अध्याय दो §7.3](core_02.000_values_principles.md#73-dissent-and-peaceful-protest)
   - <a id="xi-d-what-dissent-includes"></a>असहमति में किसी संस्था, सत्ता, संचालक या प्रबंधक, नीति, निर्णय, प्रणाली या मंच के फैसले अथवा स्वयं संविधान से असहमति, आलोचना, आपत्ति, संगठित विरोध और परिवर्तन अभियान शामिल हैं, जिनमें अध्याय इक्कीस के अनुसार संशोधन की वकालत भी है।

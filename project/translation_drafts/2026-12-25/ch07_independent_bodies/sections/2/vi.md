@@ -15,8 +15,8 @@ Nếu một cuộc gọi có thể đảo quyết định của viên chức, c�
 
 - Lời nói đầu:
   - [Bộ Tứ Hiến pháp](core_00.000_preamble.md#constitutional-tetrad) — Các thành phần chương này đề cập:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): Viên chức cơ quan độc lập vẫn chịu trách nhiệm về việc dùng chức vụ;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): Cơ quan không bị gây sức ép có thể kiểm tra người nắm quyền;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): Viên chức cơ quan độc lập vẫn chịu trách nhiệm về việc dùng chức vụ;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): Cơ quan không bị gây sức ép có thể kiểm tra người nắm quyền;
   - [Hai Mục tiêu Hiến pháp](core_00.000_preamble.md#two-constitutional-aims) — Hai mục tiêu chương này phục vụ:
     - [Hưng thịnh](core_00.000_preamble.md#flourishing): Các hữu thể nhận kết quả trung thực và đồng tiền lành mạnh đáng tin;
     - [Liên tục](core_00.000_preamble.md#continuity): Độc lập giữ chức năng công khi quyền lực thay đổi;

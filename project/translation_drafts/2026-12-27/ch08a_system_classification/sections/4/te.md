@@ -19,13 +19,13 @@
   - **వ్యవస్థ తరగతి వల్ల వర్తించేవి:** [§7 ప్రతి వ్యవస్థ తరగతికి బాధ్యతలు](#7-duties-for-each-system-class); [§8 పునర్వర్గీకరణ](#8-reclassification).
 - **దీనితో చదవాలి**
   - **నిర్వచనాలు**
-    - [గణనీయ ప్రభావం](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [గణనీయత](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [వర్గీకరణ ఆధారిత పాలన](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [గణనీయ ప్రభావం](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [గణనీయత](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [వర్గీకరణ ఆధారిత పాలన](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **అమలు పదాలు**
-      - [ప్రమాదం](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [ఆధారపడటం](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [శ్రేణీబద్ధ వైఫల్యం](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [అస్తిత్వ ప్రమాదం](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [వ్యవస్థాగతం](definitions/capture_and_resistance.md#defc-s103-systemic); [వ్యవస్థాగత గణనీయత](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [వ్యవస్థ వర్గీకరణ రికార్డు](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [ప్రమాదం](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [ఆధారపడటం](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [శ్రేణీబద్ధ వైఫల్యం](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [అస్తిత్వ ప్రమాదం](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [వ్యవస్థాగతం](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [వ్యవస్థాగత గణనీయత](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [వ్యవస్థ వర్గీకరణ రికార్డు](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **సంబంధిత విభాగాలు**
     - [పదహారవ అధ్యాయం §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*వేదిక గణనీయత స్థాయులు A/B/C/L/P — అక్షరాల పోలిక మాత్రమే*).
     - [Subcore 9-A §6 సంరక్షకుడిగా వర్గీకరణ](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS ప్రభావ తరగతి, Dep-A / Dep-Bలను అనుసరిస్తుంది. Class Cకి పరిమితులు వర్తిస్తాయి).

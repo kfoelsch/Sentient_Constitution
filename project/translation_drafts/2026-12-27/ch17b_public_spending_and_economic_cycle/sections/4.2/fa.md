@@ -12,4 +12,4 @@
 
 - **نمایش در بودجه:** هر بودجه گروه هر ردیف و دلیل ضروری یا کار پایدار دانستن هر ردیف را نشان می‌دهد. ردیفی که دلیل ندارد قابل تنظیم است.
 - **داوری بر پایه اثر:** ردیف بر اساس پیامد تأخیر دسته‌بندی می‌شود، نه نام یا دریافت‌کننده آن.
-- **بررسی:** [دفتر حسابرسی عمومی 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) در هر [چرخه تأمین مالی](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) یک بار دسته‌بندی را بررسی و هر ردیف نادرست را منتشر می‌کند. مجلس ردیف را جابه‌جا می‌کند یا علناً پاسخ می‌دهد.
+- **بررسی:** [دفتر حسابرسی عمومی 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) در هر [چرخه تأمین مالی](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i17-funding-cycle) یک بار دسته‌بندی را بررسی و هر ردیف نادرست را منتشر می‌کند. مجلس ردیف را جابه‌جا می‌کند یا علناً پاسخ می‌دهد.

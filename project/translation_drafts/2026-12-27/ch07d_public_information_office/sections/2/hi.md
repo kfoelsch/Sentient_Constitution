@@ -30,9 +30,9 @@
 
 - प्रस्तावना:
   - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad):
-    - [निगरानी](definitions/apex_oversight_leg.md#oversight): आँकड़े उन लोगों के नियंत्रण से बाहर बनते हैं जिनके काम का वे वर्णन करते हैं;
-    - [जवाबदेही](definitions/apex_accountability_leg.md#accountability): विधियाँ और सुधार जाँचे जा सकते हैं;
-    - [भागीदारी](definitions/apex_participation_leg.md#participation): चेतन जीवों को समान सार्वजनिक साक्ष्य उपलब्ध हैं;
+    - [निगरानी](definitions/subcore_03.apex_oversight_leg.md#oversight): आँकड़े उन लोगों के नियंत्रण से बाहर बनते हैं जिनके काम का वे वर्णन करते हैं;
+    - [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability): विधियाँ और सुधार जाँचे जा सकते हैं;
+    - [भागीदारी](definitions/subcore_03.apex_participation_leg.md#participation): चेतन जीवों को समान सार्वजनिक साक्ष्य उपलब्ध हैं;
   - [दो संवैधानिक उद्देश्य](core_00.000_preamble.md#two-constitutional-aims): परिस्थितियों और बदलाव के साक्ष्य चेतन जीवों को समृद्धि और निरंतरता की ओर बढ़ने में मदद करते हैं;
 - अध्याय चार के अनुच्छेद:
   - [अनुच्छेद II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*डेटा प्रबंधन और नेटवर्क निर्भरता*);

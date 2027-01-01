@@ -38,7 +38,7 @@
   - - பின்சுட்டிகள்:
     - - [துணைப்பிரிவு 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*கேள்வி 3 விளைவுகளும் ஒருங்கிணைப்பும்*);
     - - [பதினான்காம் அத்தியாயம்](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*தீர்மானம் மட்டும், கேள்வி 2 அளவீட்டை மீண்டும் திறக்காது*).
-  - - உடன் வாசிக்கவும்: [*நிலை, பங்களிப்பு, மீறல்*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*நியம வரையறைச் சுட்டி*).
+  - - உடன் வாசிக்கவும்: [*நிலை, பங்களிப்பு, மீறல்*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*நியம வரையறைச் சுட்டி*).
   - - செயல்முறை எடுத்துக்காட்டுகள் (விதி சேர்ப்பதில்லை) [CJS-14.105 பயன்பாட்டு நிகழ்வுகள்](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) இல், [§10 அளவீட்டு எடுத்துக்காட்டுகள்](#10-measurement-illustrations) காண்க
     - - [CJS-14.105 §8 ஆற்றங்கரைக் கூட்டுறவு மீட்பு (பங்களிப்பு அளவீடு)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) சரிபார்த்த பங்களிப்பை அளவிடுகிறது, மேலும்
     - - [CJS-14.105 §9 மறைக்கப்பட்ட சோதனை முடிவுகளுடன் நீர்ப்பிடிப்புப் பொறுப்பாளர் அலட்சியம் (மீறல் அளவீடு)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) சரிபார்த்த மீறலை அளவிடுகிறது.

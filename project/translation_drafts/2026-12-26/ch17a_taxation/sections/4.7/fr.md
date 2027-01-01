@@ -25,7 +25,7 @@
 - **Moins chaque année :** le nombre ne dépasse jamais la limite et baisse chaque année jusqu’à ce que le total soit dans la capacité de récupération des systèmes vivants, puis y reste.
 - **Permis, pas propriété :** le permis expire à la fin de sa période. L’assemblée peut réduire plus vite selon les preuves et ne doit aucune compensation aux titulaires.
 - **Aucune échappatoire :** payer une réduction ailleurs ne remplace jamais un permis et aucun permis n’est emprunté à une année ultérieure.
-- **Ce qu’il ne fait pas :** un permis ne légalise jamais un dommage interdit par la Constitution ou les règles de l’assemblée et ne réduit pas la [Part de pression environnementale](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share) du titulaire selon [Sous-noyau 2-A §3.3 Pression environnementale](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress) ni la classe du système qui en découle.
+- **Ce qu’il ne fait pas :** un permis ne légalise jamais un dommage interdit par la Constitution ou les règles de l’assemblée et ne réduit pas la [Part de pression environnementale](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s44-environmental-stress-share) du titulaire selon [Sous-noyau 2-A §3.3 Pression environnementale](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress) ni la classe du système qui en découle.
 
 **Vente et usage équitables :**
 

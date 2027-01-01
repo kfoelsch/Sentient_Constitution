@@ -34,6 +34,6 @@
 - 并读：有关**标准1–4**（*故意欺骗意图*、*明知而伪造或压制*、*实质性倒退影响*及*具有因果重要性的行为*）的记录、保管与核实要求见[子核心3-A至3-C](subcore_03.010_definition_structure.md)；[§3.2](#32-exclusive-authority-to-issue-a-final-acmd)（*发布最终ACMD的专属权限*）。
 </details>
 
-<strong><span style="color: #2563eb;">定义：</span></strong> [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
+<strong><span style="color: #2563eb;">定义：</span></strong> [必要性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
 
 *简言之，评估者先接受第十章 (地位评估)的影响级别，再将所发生之事作为一次事件、持续行动或其他统一事件形成连贯认识。通过意图、记录、倒退、现实阻碍、武力夺取和救济的实际无效化六项检查，决定是否适用认定。在某些变更或记录案件中，真正的起草错误若及时纠正，可能排除认定，但不能为真实政变开脱。仅满足倒退或现实阻碍检查时，诚实失败不足以认定，地位记录还须显示目的、明知、鲁莽漠视或在可纠正时拒绝纠正。异议、抗议、新闻报道和举报不属于反宪法不当行为。不得拆分同一方案以操纵认定。*

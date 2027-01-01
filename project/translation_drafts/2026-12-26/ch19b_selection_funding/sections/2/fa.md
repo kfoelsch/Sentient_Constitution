@@ -25,9 +25,9 @@
 
 - دیباچه:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): جنبه‌هایی که این فایل در بر دارد:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): هر هدیه تا منبع واقعی آن ردگیری می‌شود؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): کرسی مستقل درخواست هویت محافظت‌شده را تصمیم می‌گیرد و هر سقف بالاتر را بازبینی می‌کند؛
-    - [Participation](definitions/apex_participation_leg.md#participation): جامعه اختیاردهنده تعیین می‌کند چه کسی حکمرانی کند، نه پول بیرونی؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): هر هدیه تا منبع واقعی آن ردگیری می‌شود؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): کرسی مستقل درخواست هویت محافظت‌شده را تصمیم می‌گیرد و هر سقف بالاتر را بازبینی می‌کند؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): جامعه اختیاردهنده تعیین می‌کند چه کسی حکمرانی کند، نه پول بیرونی؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این فایل به آنها خدمت می‌کند:
     - [Flourishing](core_00.000_preamble.md#flourishing): حاکمان به موجوداتی که خدمت می‌کنند پاسخ می‌دهند، نه تأمین‌کنندگان مالی‌شان؛
     - [Continuity](core_00.000_preamble.md#continuity): بازبینی پیامدها مجاری تازه نفوذ را پیش از تثبیت می‌یابد؛

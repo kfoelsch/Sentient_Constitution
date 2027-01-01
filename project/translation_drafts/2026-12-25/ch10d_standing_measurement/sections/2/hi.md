@@ -26,8 +26,8 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल में लागू अंग:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): सहायता और हानि सबके लिए समान ढंग से मापी जाती हैं;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): साझा पैमाने से कोई भी देख सकता है कि माप निष्पक्ष लगा या नहीं;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): सहायता और हानि सबके लिए समान ढंग से मापी जाती हैं;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): साझा पैमाने से कोई भी देख सकता है कि माप निष्पक्ष लगा या नहीं;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य जिनकी यह फ़ाइल सेवा करती है:
     - [Flourishing](core_00.000_preamble.md#flourishing): समान मामलों को समान माप मिलना निष्पक्ष व्यवहार का आधार है;
     - [Continuity](core_00.000_preamble.md#continuity): स्थिर पैमाना वर्ष दर वर्ष तुलना संभव रखता है;

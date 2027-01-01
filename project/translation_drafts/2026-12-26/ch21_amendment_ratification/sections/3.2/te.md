@@ -12,7 +12,7 @@
 
 - ఎగువ సూచనలు:
   - [§4](#4-high-scrutiny-for-rights-affecting-changes) అధిక పరిశీలన;
-  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) ప్రక్రియ పరీక్ష 2 మరియు [ప్రతిపాదన ప్రచురణ సమగ్రత](definitions/accountability_and_redress.md#defa-s117-proposal-publication-integrity);
+  - [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) ప్రక్రియ పరీక్ష 2 మరియు [ప్రతిపాదన ప్రచురణ సమగ్రత](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity);
   - [అధ్యాయం రెండు §16.7 వాటాదారుల ప్రయోజనాలకు ప్రాతినిధ్యం వహించే బాధ్యత](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7)  (వ్యవస్థ ప్రభావితుల పట్ల సంరక్షకుల బాధ్యత);
   - [అధ్యాయం ఇరవై §4](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) (20.000 §4)సారభూత పరీక్ష 1, నిర్ణయించేవారు.
 - దిగువ సూచనలు: [§10](#10-provisional-effect-rule) తాత్కాలిక ప్రభావం; [§3.3](#33-recorded-effectiveness) అమలు తేదీ నమోదు.

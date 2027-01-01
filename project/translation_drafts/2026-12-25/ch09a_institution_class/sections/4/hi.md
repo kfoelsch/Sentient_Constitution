@@ -41,7 +41,7 @@
    - [Subcore 8-B §4.3 Time-Consistency Constraint](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint) लागू होता है। जहाँ सुरक्षा, सत्य या कल्याण को अनुमानित मध्यम या दीर्घकालीन हानि का समाधान नहीं हुआ है, वहाँ निकट अवधि के माप, स्थानीय अनुपालन और अल्पकालीन दक्षता पर्याप्त नहीं हैं। उस कीमत पर अल्पकालीन परिणामों के लिए भुगतान करने वाली संरचना एक निष्कर्ष है।
    - प्रोत्साहन की सत्यनिष्ठा पर संस्थागत कर्तव्य **CI-4.215** (*संसाधन संरक्षण और प्रोत्साहन की सत्यनिष्ठा*) में रहते हैं। उनका संदर्भ दिया जाता है, पुनर्कथन नहीं।
 5. **भूमिका मानचित्र और अभिरक्षा:**
-   - [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) जिन कार्यालयों का नाम लेता है वे मौजूद हों, बताए अनुसार भरे गए हों या उनके विकल्प हों, और जिस संस्थागत प्रमाणन अभिलेख में संस्था विषय है उसके लिए संस्था से [independent](definitions/governance_architecture.md#independence) हों।
+   - [Charter Role Map](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) जिन कार्यालयों का नाम लेता है वे मौजूद हों, बताए अनुसार भरे गए हों या उनके विकल्प हों, और जिस संस्थागत प्रमाणन अभिलेख में संस्था विषय है उसके लिए संस्था से [independent](definitions/subcore_03.accountability_governance_architecture.md#independence) हों।
    - स्वतंत्र मार्ग वास्तव में उपयोग योग्य हो।
    - खाली छोड़ी गई सीट, निष्क्रिय कार्यालय या संस्था की अपनी नियंत्रण शृंखला में अभिलेख अभिरक्षक एक निष्कर्ष है।
 6. **हर संदर्भित प्रणाली प्रमाणन की वैधता:**
@@ -54,7 +54,7 @@
        - पदधारक को वास्तव में कौन निर्देश देता है;
        - उसे किस बात के लिए वेतन और पदोन्नति मिलती है;
        - उसने उस भूमिका में सत्यापित रूप से क्या किया है; और
-       - क्या किसी को, पदधारक सहित, [protected report](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) देने या गैरकानूनी अथवा असंवैधानिक निर्देश मानने से इनकार करने पर ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) दंडित किया गया।
+       - क्या किसी को, पदधारक सहित, [protected report](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) देने या गैरकानूनी अथवा असंवैधानिक निर्देश मानने से इनकार करने पर ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist)) दंडित किया गया।
      - जिन कर्मचारियों के पास संबंधित कार्यालय नहीं है, उनकी अलग-अलग जाँच नहीं होती। [Chapter Five §7.6 Staff Safeguards Check](core_05.000_charters.md#76-staff-safeguards-check) उन्हें समेटती है और मंच उसे वास्तविक संचालन से उसी तरह जाँचते हैं। प्रश्न हैं:
        - क्या नियुक्ति, वेतन, पदोन्नति और हटाने के नियम घोषित उद्देश्य के विरुद्ध काम को पुरस्कृत करने से बचते हैं;
        - क्या संरक्षित रिपोर्ट मार्ग है और उसका उपयोग करने या गैरकानूनी अथवा असंवैधानिक निर्देश से इनकार करने वाले किसी कर्मचारी को दंड नहीं मिला; और

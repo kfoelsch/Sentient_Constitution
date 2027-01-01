@@ -19,7 +19,7 @@
 
 *쉽게 말해 인증을 다투는 네 방식과 각 담당 기관이다.*
 
-인증 이의는 [심사 사건](definitions/forums_and_routing.md#defa215-review-case)이다. 시스템 또는 기관 인증 기록은 네 이의 경로를 명시한다([서브코어 8-F 제5.2절 이의 경로](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths); [서브코어 9-F 제5.2절 이의 경로](subcore_09.060_institutional_alignment_certification_records_recertification.md#52-contestability-paths)). 경로는 **제15장 제4절**의 [분쟁 순서 결정](core_15.000_forum.md#dispute-sequencing)을 적용한다. 새 기관이 아닌 기관 진입 경로이며 제15장이 각 담당을 정한다.
+인증 이의는 [심사 사건](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)이다. 시스템 또는 기관 인증 기록은 네 이의 경로를 명시한다([서브코어 8-F 제5.2절 이의 경로](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths); [서브코어 9-F 제5.2절 이의 경로](subcore_09.060_institutional_alignment_certification_records_recertification.md#52-contestability-paths)). 경로는 **제15장 제4절**의 [분쟁 순서 결정](core_15.000_forum.md#dispute-sequencing)을 적용한다. 새 기관이 아닌 기관 진입 경로이며 제15장이 각 담당을 정한다.
 
 - **공표된 기록 이의 경로**는 인증 기록의 일반 분쟁에 대한 통상 첫 단계다. 제기된 이의는 인증 기록에 남기고 **제16장 제5절**(*적시 해결, 중요성 등급 및 지연 방지 규율*)의 등급 기간은 접수부터 시작한다. 내부 운영자 심사, 공급자 확인 또는 기술 승인은 이 경로가 아니다.
 - **구성 기관 경로**는 하나의 인증 판단 이의를 [서브코어 15-A — §5 기본 관할 표](subcore_15.010_forum_intake_default_venue.md#5-default-venue-table)의 기본 표에 따라 관할하는 계열로 보낸다.

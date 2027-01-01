@@ -16,7 +16,7 @@
   - Phía sau: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Xác định vị trí 7–9 Trục Vi phạm*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*Thẩm quyền độc quyền ban hành ACMD cuối cùng*).
 - **Định tuyến và đọc:**
   - Định tuyến theo chủ đề (bắt buộc đọc cùng): [Chương Mười hai §4.5 Hạn chế đặc biệt](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Định tuyến khóa lộ trình có kiểm soát của Câu hỏi 3 cho quá tải lộ trình phản đối hay không gian thông tin — chỉ khóa chung*).
-  - Đọc cùng [Khả năng Phản đối](definitions/accountability_and_redress.md#defa-s17-contestability) và [Minh bạch](definitions/transparency_and_audit.md#defo17-transparency) trong **Chương Ba** khi khả năng sử dụng lộ trình phản đối và công bố là trọng yếu.
+  - Đọc cùng [Khả năng Phản đối](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) và [Minh bạch](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) trong **Chương Ba** khi khả năng sử dụng lộ trình phản đối và công bố là trọng yếu.
   - Hoạt động diễn đàn: từ [Chương Mười lăm §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) đến [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) về sàng lọc đầu vào, hợp nhất và xử lý đại diện.
 - **Mô thức riêng:**
   - Mô thức riêng: [§4.3](#43-info-sphere-zone-flooding) bao gồm làm quá tải không gian thông tin.
@@ -26,8 +26,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa (O · M · A · C)</span></strong></summary>
 
-- [Khả năng Phản đối](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Công bằng Thủ tục](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Khả năng Phản đối](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Công bằng Thủ tục](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
 
 </details>
 

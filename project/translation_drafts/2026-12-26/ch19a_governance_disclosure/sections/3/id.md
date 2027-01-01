@@ -12,7 +12,7 @@
 
 - Hulu: [Bab Sembilan belas Kontrak Konstitusional, Legitimasi, Otorisasi, dan Penatalayanan](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship).
 - Baca bersama:
-  - [Pengungkapan Dasar Pengawasan Publik](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
+  - [Pengungkapan Dasar Pengawasan Publik](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [Subcore 4-B §6 Dasar Tipe O untuk Sistem dan Lembaga Kelas A/B/C](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions); dan
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Transparansi, partisipasi, serta jalur gugatan dan layanan yang dapat diakses*).
 
@@ -36,7 +36,7 @@ Setiap lembaga menerbitkan laporan tata kelola baku menurut jadwal tetap. Sekura
   - hasil penjaminan eksternal; dan
   - sanksi dan tindakan pengawasan.
 
-**Sikap penerbitan (Tipe O):** Bagi lembaga **Kelas A**, **Kelas B**, dan **Kelas C**, Laporan Pengungkapan Tata Kelola adalah bagian dari [Pengungkapan Dasar Pengawasan Publik](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure):
+**Sikap penerbitan (Tipe O):** Bagi lembaga **Kelas A**, **Kelas B**, dan **Kelas C**, Laporan Pengungkapan Tata Kelola adalah bagian dari [Pengungkapan Dasar Pengawasan Publik](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure):
 
 - **Rilis Tipe O:** diterbitkan sebagai data **Tipe O** menurut [Subcore 4-B §6 Dasar Tipe O untuk Sistem dan Lembaga Kelas A/B/C](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) dan [Subcore 4-C §5 Tipe O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data), tersedia bebas daring tanpa dinding bayar di mana pun infrastruktur penerbitan yang sah tersedia;
 - **Pengganti yang sah:** bila catatan mentah terlindungi atau non-dasar tetap dibatasi, lembaga menerbitkan pengganti **Tipe O** sah terkuat yang mungkin; dan

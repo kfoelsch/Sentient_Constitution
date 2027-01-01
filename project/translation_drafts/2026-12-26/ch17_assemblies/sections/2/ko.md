@@ -16,9 +16,9 @@
 
 - 전문:
   - [헌법의 네 기둥](core_00.000_preamble.md#constitutional-tetrad): 이 장이 담당하는 기둥은 다음과 같다.
-    - [참여](definitions/apex_participation_leg.md#participation): 감응 존재는 의회를 선택하고 투표에 질문을 올리며 모든 표결을 볼 수 있다.
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 의원과 집행부는 각 행위 기록에서 책임을 지며 교체될 수 있다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 의회는 집행부에 질문하고 해임하며 심판기구는 모든 의회 행위를 심사한다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 감응 존재는 의회를 선택하고 투표에 질문을 올리며 모든 표결을 볼 수 있다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 의원과 집행부는 각 행위 기록에서 책임을 지며 교체될 수 있다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 의회는 집행부에 질문하고 해임하며 심판기구는 모든 의회 행위를 심사한다.
   - [두 헌법 목적](core_00.000_preamble.md#two-constitutional-aims): 이 장이 이바지하는 두 목적은 다음과 같다.
     - [번영](core_00.000_preamble.md#flourishing): 일반 규칙과 예산은 그 적용을 받는 공동체에 가까운 곳에서 만들어진다.
     - [지속성](core_00.000_preamble.md#continuity): 유형별 비상사태는 제때 끝나고 선거가 재개되어 위기 속에서도 자치가 지속된다.

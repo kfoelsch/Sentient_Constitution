@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">追溯路径</span></strong></summary>
 
 - 上游: [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
-- 结合阅读: [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation).
+- 结合阅读: [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation).
 
 </details>
 

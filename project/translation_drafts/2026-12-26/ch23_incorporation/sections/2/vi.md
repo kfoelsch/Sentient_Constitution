@@ -16,9 +16,9 @@ Văn bản thực thi liên tục được cải thiện và các bên thông qu
 
 - Lời mở đầu:
   - [Bộ bốn hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành tố chương này thực hiện:
-    - [Sự tham gia](definitions/apex_participation_leg.md#participation): mọi người xác định được văn bản ràng buộc bên thông qua;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): bên thông qua chịu trách nhiệm đúng văn bản đã thông qua;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): văn bản đã thông qua được công bố và có thể so với văn bản này;
+    - [Sự tham gia](definitions/subcore_03.apex_participation_leg.md#participation): mọi người xác định được văn bản ràng buộc bên thông qua;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): bên thông qua chịu trách nhiệm đúng văn bản đã thông qua;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): văn bản đã thông qua được công bố và có thể so với văn bản này;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu chương này phục vụ:
     - [Phồn thịnh](core_00.000_preamble.md#flourishing): các thực thể có cảm nhận biết biện pháp bảo vệ nào áp dụng cho mình;
     - [Tính liên tục](core_00.000_preamble.md#continuity): hồ sơ thông qua rõ ràng giữ văn bản ổn định theo thời gian;

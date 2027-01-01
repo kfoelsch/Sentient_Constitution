@@ -12,7 +12,7 @@
 تصمیم مورد اختلاف برای عدم تعقیب یا اجرا طبق [§6.2 رفتار خودداری از اجرا، سرکوب یا عدم تعقیب](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) از نظر قانون اساسی نمی‌تواند هیچ‌یک از موارد زیر را متوقف کند:
 - **تحقیق و شواهد:**
   - تحقیق مستقل؛
-  - [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [حفظ شواهد](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - گزارش‌دهی حفاظت‌شده؛
 - **حسابرسی و جایگاه:**
   - حسابرسی؛

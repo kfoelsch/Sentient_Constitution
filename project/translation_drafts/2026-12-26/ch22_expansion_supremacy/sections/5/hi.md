@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संदर्भ-क्रम</span></strong></summary>
 
-- पूर्व संदर्भ: [अध्याय इक्कीस §10.1 संशोधन के दौरान सर्वोच्चता और चुनौती के अधिकारों की निरंतरता](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) संशोधन के दौरान सर्वोच्चता की निरंतरता; [अध्याय तीन *प्राधिकार क्रम और आंतरिक पदानुक्रम*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)।
+- पूर्व संदर्भ: [अध्याय इक्कीस §10.1 संशोधन के दौरान सर्वोच्चता और चुनौती के अधिकारों की निरंतरता](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) संशोधन के दौरान सर्वोच्चता की निरंतरता; [अध्याय तीन *प्राधिकार क्रम और आंतरिक पदानुक्रम*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)।
 - उपखंड: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation).
 - आगामी: [§6](#6-disputes-involving-external-legal-orders) बाहरी न्यायाधिकरण और सुरक्षित आंतरिक समीक्षा मार्ग; [अध्याय बीस](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) आंतरिक पदानुक्रम के हेरफेर पर अप्रतिगमन।
-- साथ पढ़ें: [अध्याय तीन *प्राधिकार क्रम और आंतरिक पदानुक्रम*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) जैसा §4.1 के प्रवर्तक पाठ में जोड़ा गया है।
+- साथ पढ़ें: [अध्याय तीन *प्राधिकार क्रम और आंतरिक पदानुक्रम*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) जैसा §4.1 के प्रवर्तक पाठ में जोड़ा गया है।
 </details>
 
 <br>

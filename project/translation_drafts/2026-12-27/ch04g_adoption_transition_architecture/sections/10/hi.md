@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">स्रोत</span></strong></summary>
 
 - मूल स्रोत: [अनुच्छेद XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*चरणबद्ध अपनाना और अधिकार तल की निरंतरता*) and [अनुच्छेद XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*विफलता निकास, नया आधार और अनुरेखण*).
-- साथ पढ़ें: [अपनाने के संक्रमण के चरण मानक](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) and [अपनाने का चार्टर](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- साथ पढ़ें: [अपनाने के संक्रमण के चरण मानक](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) and [अपनाने का चार्टर](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 
 </details>
 

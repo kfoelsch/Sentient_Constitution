@@ -15,7 +15,7 @@
   - **VII-B:** مالکیت بر ذهن
 - **وجدان، بیان و تشکل:** این مواد در کنار هم به عاملیت شکل بیرونی می‌دهند — **XI** (*وجدان، بیان، سکوت و مطبوعات*), **XII** (*تجمع، تشکل و تعامل مشارکتی*), **XIII** (*تشکیل، اختیار و رویهٔ نهادی*).
 - **کف‌های ذی‌نفعی و رأی‌دادن:** **مادهٔ چهاردهم** (*مشارکتِ ذی‌نفعان در سامانه، نمایندگی و دادرسیِ منصفانه*) بر کف‌های مشارکتِ ذی‌نفع و رأی‌دادنِ بنیادین در این ماده برای حکمرانیِ حوزه‌ای بنا می‌شود، بی‌آن‌که جایگزین قواعدِ وزنِ برابر در لایهٔ اعطای اختیار شود.
-- **تعاریف فصل سه:** [خودتعیین‌گری](definitions/agency_consent_expression.md#defp44-self-determination) و [مرزِ نظارت](definitions/privacy_and_information.md#defc24-surveillance-boundary) در فصل سه تعریف شده‌اند.
+- **تعاریف فصل سه:** [خودتعیین‌گری](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) و [مرزِ نظارت](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) در فصل سه تعریف شده‌اند.
 
 <details>
 <summary><strong><span style="color: #2563eb;">پیوندها</span></strong></summary>
@@ -26,10 +26,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">تعاریف · ارزیابی · انطباق</span></strong></summary>
 
-- [خودتعیین‌گری](definitions/agency_consent_expression.md#defp44-self-determination) · [O](definitions/agency_consent_expression.md#defp44-self-determination) · [M](definitions/agency_consent_expression.md#self-determination-constitutional-a) · [A](definitions/agency_consent_expression.md#self-determination-constitutional-a) · [C](definitions/agency_consent_expression.md#self-determination-constitutional-c)
-- [مرزِ نظارت](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [O](definitions/privacy_and_information.md#defc24-surveillance-boundary) · [M](definitions/privacy_and_information.md#surveillance-boundary-a) · [A](definitions/privacy_and_information.md#surveillance-boundary-a) · [C](definitions/privacy_and_information.md#surveillance-boundary-c)
-- [ایمنی (قید قانون اساسی)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/safety_resilience_emergency.md#safety-constraint-c)
-- [یکپارچگی معرفتی](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
+- [خودتعیین‌گری](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp44-self-determination) · [M](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#self-determination-constitutional-c)
+- [مرزِ نظارت](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defc24-surveillance-boundary) · [M](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#surveillance-boundary-c)
+- [ایمنی (قید قانون اساسی)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#safety-constraint-c)
+- [یکپارچگی معرفتی](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
 </details>
 
 <br>

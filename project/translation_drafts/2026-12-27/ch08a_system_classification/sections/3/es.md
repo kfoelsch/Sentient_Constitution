@@ -13,10 +13,10 @@
 
 - Origen: [Subcorpus 8-B Evaluación de certificación de alineación del sistema](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - Leer junto con:
-  - [Riesgo](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [Fallo en cascada](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-  - [Impacto material](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); y
-  - [Dependencia](definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
+  - [Riesgo](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [Fallo en cascada](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [Impacto material](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); y
+  - [Dependencia](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency).
 
 </details>
 

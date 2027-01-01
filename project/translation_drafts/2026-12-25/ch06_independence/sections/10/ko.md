@@ -18,7 +18,7 @@
   - [S10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
   - [제15장](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000);
   - [제19장](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000).
-- 함께 읽기: [권한 체계와 내부 위계](definitions/corpus_and_authority.md#owner-non-relocation); [제1장 책임 주체 목록](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- 함께 읽기: [권한 체계와 내부 위계](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation); [제1장 책임 주체 목록](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 *쉽게 말해, 후속 장은 각 절차가 무엇을 평가하고, 기록하고, 결정하고, 구제할지 알려줍니다. 이 장은 그 과정에서 권한을 어떻게 분리해야 하는지 알려줍니다.*

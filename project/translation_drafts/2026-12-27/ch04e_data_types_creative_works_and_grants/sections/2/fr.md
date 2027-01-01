@@ -25,9 +25,9 @@ Les œuvres sont faciles à copier et difficiles à reprendre. Sans types clairs
 
 - Préambule:
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): volets concernés par ce fichier:
-    - [Participation](definitions/apex_participation_leg.md#participation): les créateurs décident si, comment et à qui une œuvre est diffusée;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability): chaque concession commerciale est consignée et ses conditions sont exécutoires;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight): les dossiers de concession sont vérifiables;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): les créateurs décident si, comment et à qui une œuvre est diffusée;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability): chaque concession commerciale est consignée et ses conditions sont exécutoires;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight): les dossiers de concession sont vérifiables;
   - [Deux objectifs constitutionnels](core_00.000_preamble.md#two-constitutional-aims): les deux objectifs servis par ce fichier:
     - [Épanouissement](core_00.000_preamble.md#flourishing): les êtres sensibles créent librement et participent aux gains de leurs œuvres;
     - [Continuité](core_00.000_preamble.md#continuity): les œuvres restent disponibles et ne disparaissent pas si leur détenteur fait défaut;

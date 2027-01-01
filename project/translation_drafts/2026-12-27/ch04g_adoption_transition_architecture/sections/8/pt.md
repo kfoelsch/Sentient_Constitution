@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Capítulo Treze §5.4</span></strong></summary>
 
 - Traço: [Artigo XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Deveres de contenção, prestação e prontidão para execução*).
-- Origem: [Entrada em operação](definitions/system_certification.md#defc-i18-go-live).
+- Origem: [Entrada em operação](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live).
 
 </details>
 

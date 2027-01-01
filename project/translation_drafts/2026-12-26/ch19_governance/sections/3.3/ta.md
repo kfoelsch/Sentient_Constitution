@@ -32,7 +32,7 @@
         - கணிசமாகத் திசைமாறிய அல்லது கைப்பற்றப்பட்ட அதிகாரம்;
         - அமைதியான வாரிசுரிமை வழியை மறுத்தல்; அல்லது
         - **உரிமைகளின் அடித்தளத்திற்கு** அச்சுறுத்தல், அது **நான்காம் அத்தியாயம்** மற்றும் ஏற்ற செயலாக்க நடைமுறையின்படி கையாளப்படுகிறது.
-    - **படிப்படித் தேவைகள்:** **இரண்டாம் அத்தியாயம்** மற்றும் **அதன் துணைப்பிரிவு உட்பட மூன்றாம் அத்தியாயத்தின்** கீழ் [**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity), [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) ஆகியவற்றை நிறைவேற்றினால், பதவிக்காலம் செல்லச் செல்லக் குறையும் தேவைகளை நியமிக்கப்பட்ட செயலாக்க உரை அமைக்கலாம்.
+    - **படிப்படித் தேவைகள்:** **இரண்டாம் அத்தியாயம்** மற்றும் **அதன் துணைப்பிரிவு உட்பட மூன்றாம் அத்தியாயத்தின்** கீழ் [**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity), [**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) ஆகியவற்றை நிறைவேற்றினால், பதவிக்காலம் செல்லச் செல்லக் குறையும் தேவைகளை நியமிக்கப்பட்ட செயலாக்க உரை அமைக்கலாம்.
 - **நடைமுறை நியாயம்:** திரும்ப அழைக்கும் நடைமுறைகள் இவற்றை நிறைவேற்ற வேண்டும்:
     - **பிரிவு பதினான்கு** குடும்பத்தின் பொருந்தும் **நான்காம் அத்தியாயத்** தேவைகள் (*பங்குதாரர் அமைப்புப் பங்கேற்பு, பிரதிநிதித்துவம் மற்றும் உரிய நடைமுறை*); மற்றும்
     - உள்பங்குச் செயல்முறை பொருந்தும்போது **பிரிவு பதினான்கு-சி** (*உள்பங்குகள், பொறுப்புக்கூறல் மற்றும் உரிய நடைமுறைத் தேவைகள்*).

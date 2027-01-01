@@ -13,12 +13,12 @@
 - পূর্বসূত্র: [§6.1](#61-entitlement-and-eligibility)–[§6.2](#62-records-gates-and-method-neutrality) অধিকার, নথি ও বৈধতার শর্তদ্বার।
 - পরবর্তী সূত্র: [অনুচ্ছেদ XXX-B: অধিকার সংঘাতের প্রক্রিয়া ও পুনরুদ্ধারমূলক সামঞ্জস্য](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) এবং [দ্বিতীয় অধ্যায় §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) অনুসারে অধিকার সংঘাতের শৃঙ্খলা। আপত্তি ও পুনরায় খোলার পথ চতুর্থ অধ্যায়ে।
 - সঙ্গে পড়ুন:
-  - [Def.P2 বাধ্যতামূলক অংশীজন নির্বাচন](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice), যার মধ্যে
-  - [বাধ্যতামূলক অংশীজন নির্বাচন — সিদ্ধান্ত নিষ্পত্তির শর্ত](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
-  - [অংশীজন প্রতিনিধিত্ব ও ওজনের সীমা (বাধ্যতামূলক অংশীজন নির্বাচন)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) এবং
-  - [অংশীজন অধিকার সংঘাতের নথি (বাধ্যতামূলক অংশীজন নির্বাচন)](definitions/collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice); আরও পড়ুন
+  - [Def.P2 বাধ্যতামূলক অংশীজন নির্বাচন](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice), যার মধ্যে
+  - [বাধ্যতামূলক অংশীজন নির্বাচন — সিদ্ধান্ত নিষ্পত্তির শর্ত](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
+  - [অংশীজন প্রতিনিধিত্ব ও ওজনের সীমা (বাধ্যতামূলক অংশীজন নির্বাচন)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) এবং
+  - [অংশীজন অধিকার সংঘাতের নথি (বাধ্যতামূলক অংশীজন নির্বাচন)](definitions/subcore_03.participation_collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice); আরও পড়ুন
   - অধিকারকে গুরুত্বপূর্ণভাবে প্রভাবিত করা প্রক্রিয়ার নকশার জন্য [চতুর্থ অধ্যায়: মৌলিক অধিকার](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) এবং
-  - [আলোচনার আগে জরুরি পদক্ষেপ (বাধ্যতামূলক সমষ্টিগত নির্বাচন)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice)।
+  - [আলোচনার আগে জরুরি পদক্ষেপ (বাধ্যতামূলক সমষ্টিগত নির্বাচন)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice)।
 </details>
 
 <br>

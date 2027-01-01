@@ -22,9 +22,9 @@
 **आधार:**
 - प्रस्तावना:
   - [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): या फाइलमधील आधारस्तंभ:
-    - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability): प्रत्येक अधिकाराचा मागोवा जबाबदार पदापर्यंत घेता येतो;
-    - [देखरेख](definitions/apex_oversight_leg.md#oversight): प्रत्येक मुद्दा केवळ साक्ष्याऐवजी प्रत्यक्ष कामकाजावर तपासला जातो;
-    - [सहभाग](definitions/apex_participation_leg.md#participation): संस्थेतील आक्षेप व सहभागाचे मार्ग प्रत्यक्ष कार्यरत असले पाहिजेत;
+    - [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability): प्रत्येक अधिकाराचा मागोवा जबाबदार पदापर्यंत घेता येतो;
+    - [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight): प्रत्येक मुद्दा केवळ साक्ष्याऐवजी प्रत्यक्ष कामकाजावर तपासला जातो;
+    - [सहभाग](definitions/subcore_03.apex_participation_leg.md#participation): संस्थेतील आक्षेप व सहभागाचे मार्ग प्रत्यक्ष कार्यरत असले पाहिजेत;
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांची सेवा करते:
     - [भरभराट](core_00.000_preamble.md#flourishing): संस्थेवर अवलंबून असलेले सचेतन घटक तिच्या प्रमाणित स्थितीवर विश्वास ठेवू शकतात;
     - [सातत्य](core_00.000_preamble.md#continuity): संस्थेच्या बक्षीसव्यवस्थेत दीर्घकालीन हानी आणि अल्पकालीन परिणाम दोन्ही तपासले जातात;

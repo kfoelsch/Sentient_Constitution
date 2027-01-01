@@ -9,7 +9,7 @@
 
 #### 5.5 Keberatan atas Catatan Kedudukan
 
-Keberatan atas Catatan Kedudukan adalah [Perkara Peninjauan](definitions/forums_and_routing.md#defa215-review-case). Aturan lengkap ada dalam [subinti 15-B §6 Gugatan Catatan Standing](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests). Jaminannya meliputi:
+Keberatan atas Catatan Kedudukan adalah [Perkara Peninjauan](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Aturan lengkap ada dalam [subinti 15-B §6 Gugatan Catatan Standing](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests). Jaminannya meliputi:
 
 - **Kapan saja, sejak diterima:** Catatan Kedudukan dapat digugat sebelum atau sesudah pengajuan; keberatan dicatat dan catatan ditandai *digugat*, serta jendela tingkat berjalan sejak diterima.
 - **Tak kembali ke pembuatnya:** keberatan atas Catatan Kedudukan yang dibuka Otoritas Catatan Cadangan masuk ke forum berwenang, tidak kembali ke otoritas itu.

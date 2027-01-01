@@ -23,7 +23,7 @@ Mientras se duda de la validez de un cambio, [Capítulo Veinte](core_19.000_non_
 
 - escrutinio elevado;
 - suspensión provisional cuando sea materialmente necesaria;
-- [Conservación de pruebas](definitions/transparency_and_audit.md#defo13-evidence-preservation); y
+- [Conservación de pruebas](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation); y
 - publicación de la remediación.
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

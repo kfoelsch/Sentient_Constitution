@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Kaynaklar</span></strong></summary>
 
 - Üst kaynak: [İkinci Bölüm §4.1 Riskle İlgilenme](core_02.000_values_principles.md#41-engaging-risk) (2.000 §4.1).
-- Birlikte okuyun: [Tek Yönlü İstatistik Kuralı](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule).
+- Birlikte okuyun: [Tek Yönlü İstatistik Kuralı](definitions/subcore_03.oversight_transparency_and_audit.md#defo14-one-way-statistics-rule).
 
 </details>
 

@@ -26,10 +26,10 @@
 
 - مقدمه:
   - [چهارگانهٔ قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): پایه‌هایی که این فایل بر عهده دارد:
-    - [مشارکت](definitions/apex_participation_leg.md#participation): موجودات دارای احساس متأثر از نهاد می‌توانند نگرانی مطرح کنند و به گواهی آن اعتراض کنند؛
-    - [پاسخ‌گویی](definitions/apex_accountability_leg.md#accountability): انجمنی خارج از کنترل نهاد تصمیم می‌گیرد و دلایلش در سابقه گواهی نهادی منتشر می‌شود؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): نهاد هرگز ارزیاب خود را انتخاب نمی‌کند؛
-    - [به‌موقع بودن](definitions/apex_timeliness_leg.md#timeliness): بررسی در مهلت‌های تعیین‌شده پایان می‌یابد؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): موجودات دارای احساس متأثر از نهاد می‌توانند نگرانی مطرح کنند و به گواهی آن اعتراض کنند؛
+    - [پاسخ‌گویی](definitions/subcore_03.apex_accountability_leg.md#accountability): انجمنی خارج از کنترل نهاد تصمیم می‌گیرد و دلایلش در سابقه گواهی نهادی منتشر می‌شود؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): نهاد هرگز ارزیاب خود را انتخاب نمی‌کند؛
+    - [به‌موقع بودن](definitions/subcore_03.apex_timeliness_leg.md#timeliness): بررسی در مهلت‌های تعیین‌شده پایان می‌یابد؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این فایل در خدمت آن‌هاست:
     - [شکوفایی](core_00.000_preamble.md#flourishing): موجودات دارای احساس می‌توانند به نهاد گواهی‌شده اعتماد کنند؛
     - [تداوم](core_00.000_preamble.md#continuity): بررسی مستقل مانع در اختیار گرفتن قدرت مشترک توسط نهادهای تسخیرشده می‌شود؛

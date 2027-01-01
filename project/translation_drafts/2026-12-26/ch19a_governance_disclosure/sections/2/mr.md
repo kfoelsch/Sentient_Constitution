@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): या फाइलने समाविष्ट केलेले भाग:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): घटना, संघर्ष आणि निर्बंध संबंधित संस्थेच्या नावे नोंदवले जातात;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): बाह्य खात्री परीक्षणाचे निष्कर्ष आणि देखरेखीच्या कृती प्रकाशित होतात;
-    - [Participation](definitions/apex_participation_leg.md#participation): संस्थेवर विश्वास ठेवण्याआधी किंवा तिला आव्हान देण्याआधी संवेदनक्षम जीव तिची कृती वाचू शकतात;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): घटना, संघर्ष आणि निर्बंध संबंधित संस्थेच्या नावे नोंदवले जातात;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): बाह्य खात्री परीक्षणाचे निष्कर्ष आणि देखरेखीच्या कृती प्रकाशित होतात;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): संस्थेवर विश्वास ठेवण्याआधी किंवा तिला आव्हान देण्याआधी संवेदनक्षम जीव तिची कृती वाचू शकतात;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ही फाइल ज्या दोन्ही उद्दिष्टांसाठी आहे:
     - [Flourishing](core_00.000_preamble.md#flourishing): संस्था आपली सेवा करते का हे जीव पाहू शकतात;
     - [Continuity](core_00.000_preamble.md#continuity): काळानुसार अहवाल समस्या सुधारतात की वाढू दिल्या जातात हे दाखवतात;

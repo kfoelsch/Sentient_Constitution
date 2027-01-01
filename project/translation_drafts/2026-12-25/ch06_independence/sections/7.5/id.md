@@ -7,4 +7,4 @@
 
 #### 7.5 Pekerjaan Informal dan Komunitas
 
-Pekerjaan informal, tanpa upah, bantuan timbal balik, perawatan, perbaikan, pengajaran, koperasi, dan pemeliharaan komunitas dapat menggunakan badan rujukan [independen](definitions/governance_architecture.md#independence) dengan wewenang terbit untuk verifikasi terkait. Konstitusi tidak menuntut kantor, staf, atau prosedur formal melampaui yang secara wajar dapat ditopang ukuran dan sumber dayanya, selama verifikasi berjalan melalui jalur yang sungguh independen dan akuntabel.
+Pekerjaan informal, tanpa upah, bantuan timbal balik, perawatan, perbaikan, pengajaran, koperasi, dan pemeliharaan komunitas dapat menggunakan badan rujukan [independen](definitions/subcore_03.accountability_governance_architecture.md#independence) dengan wewenang terbit untuk verifikasi terkait. Konstitusi tidak menuntut kantor, staf, atau prosedur formal melampaui yang secara wajar dapat ditopang ukuran dan sumber dayanya, selama verifikasi berjalan melalui jalur yang sungguh independen dan akuntabel.

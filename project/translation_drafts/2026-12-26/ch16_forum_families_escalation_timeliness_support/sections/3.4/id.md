@@ -22,7 +22,7 @@
 
 **Siapa dapat menjadi pihak.** Siapa pun dapat menjadi pihak dalam perkara ekologis, termasuk sistem. Forum Lingkungan juga harus ikut meninjau setiap sistem yang keselarasan berdampak material pada lingkungan, sebagaimana diwajibkan [§3.5 Forum Integritas](#35-integrity-forums).
 
-**Pengajuan oleh wakil.** Perkara dengan kepentingan utama [Jejak Sistem Alami](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing) atau integritas ekologis dapat dibuka oleh wakil yang dipublikasikan, yaitu komunitas terdampak, pemegang kesinambungan pribumi, atau wali yang ditunjuk, demi kepentingan sistem penunjang kehidupan itu sendiri. Hal ini tidak menjadikan sistem tersebut makhluk sadar. Teks pelaksanaan yang tercantum untuk subbagian ini mencakup penunjukan, pengunduran diri, dan publikasi wakil.
+**Pengajuan oleh wakil.** Perkara dengan kepentingan utama [Jejak Sistem Alami](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i8-natural-systems-standing) atau integritas ekologis dapat dibuka oleh wakil yang dipublikasikan, yaitu komunitas terdampak, pemegang kesinambungan pribumi, atau wali yang ditunjuk, demi kepentingan sistem penunjang kehidupan itu sendiri. Hal ini tidak menjadikan sistem tersebut makhluk sadar. Teks pelaksanaan yang tercantum untuk subbagian ini mencakup penunjukan, pengunduran diri, dan publikasi wakil.
 
 **Perkara ilustratif.** Keluarga ini mencakup gugatan atas:
   - dasar dan pelanggaran integritas ekologis atau prasyarat lingkungan;

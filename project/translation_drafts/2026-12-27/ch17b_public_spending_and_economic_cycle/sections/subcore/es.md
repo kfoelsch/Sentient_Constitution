@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Ubicación en el corpus (sin efecto normativo): estructura del archivo y reglas de lectura</span></strong></summary>
 
-> Este archivo forma parte de la Constitución de los Seres Sintientes. Es un [subnúcleo](definitions/corpus_and_authority.md#subcore) vinculado al [Capítulo Diecisiete Asambleas](core_17.000_assemblies.md#chapter-seventeen-assemblies), con la misma fuerza que ese capítulo. Solo obliga junto con el núcleo y el resto del subnúcleo, leídos como un solo texto. Es el Subnúcleo 17-B, posterior al 17-A. Se añadió el 27 de diciembre de 2026.
+> Este archivo forma parte de la Constitución de los Seres Sintientes. Es un [subnúcleo](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) vinculado al [Capítulo Diecisiete Asambleas](core_17.000_assemblies.md#chapter-seventeen-assemblies), con la misma fuerza que ese capítulo. Solo obliga junto con el núcleo y el resto del subnúcleo, leídos como un solo texto. Es el Subnúcleo 17-B, posterior al 17-A. Se añadió el 27 de diciembre de 2026.
 >
 > **Antecedentes:** [Capítulo Diecisiete §3 Qué deciden las asambleas](core_17.000_assemblies.md#3-what-assemblies-decide) (*Adopta el presupuesto*); [Artículo III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Supervivencia*).
 >

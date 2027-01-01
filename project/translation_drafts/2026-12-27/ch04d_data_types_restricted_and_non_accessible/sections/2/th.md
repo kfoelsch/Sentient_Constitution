@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">เส้นทางอ้างอิง</span></strong></summary>
 
 - เอกสารต้นทาง: [มาตรา VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*การเป็นเจ้าของจิตใจตนเอง*).
-- อ่านร่วมกับ: [**Def.C2** (*ความเป็นส่วนตัวด้านข้อมูล* — หัวกลุ่มระดับเดียวกัน)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+- อ่านร่วมกับ: [**Def.C2** (*ความเป็นส่วนตัวด้านข้อมูล* — หัวกลุ่มระดับเดียวกัน)](definitions/subcore_03.continuity_privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 
 </details>
 
@@ -26,9 +26,9 @@
 
 - บทนำ:
   - [องค์ประกอบสี่ส่วนของรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): องค์ประกอบที่เอกสารนี้รับผิดชอบ:
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): sentients decide who reaches data about them;
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): every override is justified, recorded, and open to challenge;
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): restrictions are time-bound and auditable;
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): sentients decide who reaches data about them;
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): every override is justified, recorded, and open to challenge;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): restrictions are time-bound and auditable;
   - [จุดมุ่งหมายสองประการของรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims): จุดมุ่งหมายทั้งสองที่เอกสารนี้สนับสนุน:
     - [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing): sentients are protected from exposure and manipulation;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): security-sensitive material does not expose systems to attack;

@@ -13,7 +13,7 @@ Cada Organismo Independiente publica su capacidad de trabajo en estas condicione
 
 - **Qué publica:**
   - **Cifras de capacidad:** trabajo entrante, trabajo en curso, personal y tiempo empleado respecto de los plazos, publicados automáticamente a medida que cambian los registros de trabajo, sin necesidad de decisión, y utilizados tal como están para su control estadístico de procesos;
-  - **Umbral de capacidad:** su [umbral de capacidad](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), el nivel de esas cifras más allá del cual ya no puede trabajar dentro de sus plazos y conforme a sus normas; y
+  - **Umbral de capacidad:** su [umbral de capacidad](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), el nivel de esas cifras más allá del cual ya no puede trabajar dentro de sus plazos y conforme a sus normas; y
   - **Umbral de alerta inferior:** un nivel suficientemente inferior al umbral de capacidad para que un aumento o una transferencia no empiece y termine por pequeños cambios.
 - **Cómo se fijan:**
   - **Método publicado:** ambos umbrales se fijan a partir de las cifras del propio organismo por un método publicado, utilizando los métodos de [Subnúcleo 2-A — Seguimiento y control estadístico de procesos](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control);

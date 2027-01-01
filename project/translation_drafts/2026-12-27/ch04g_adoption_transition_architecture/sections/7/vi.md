@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Dẫn chiếu</span></strong></summary>
 
 - Nguồn: [Điều XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Hiện thể Hiện có, Bảo tồn và Ngoại lệ về Phần thưởng Lệch chuẩn*) và [Điều XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Tài sản và Hệ thống Không Tuân thủ, Khuyến khích Bàn giao Tự nguyện*).
-- Đọc cùng: [Khắc phục Tài sản](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- Đọc cùng: [Khắc phục Tài sản](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

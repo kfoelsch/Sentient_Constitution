@@ -9,7 +9,7 @@
 
 #### 5.5 常設記録への異議
 
-常設記録への異議は[審査事件](definitions/forums_and_routing.md#defa215-review-case)である。全規則は[副中核15-B §6 資格評価記録への異議](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests)にある。保障は次のとおり。
+常設記録への異議は[審査事件](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)である。全規則は[副中核15-B §6 資格評価記録への異議](subcore_15.020_forum_case_seats_contest_routing.md#6-standing-record-contests)にある。保障は次のとおり。
 
 - **いつでも、受領から。**申立ての前後を問わず常設記録を争える。異議を記録し、記録を*異議審査中*とし、階層別期間は受領から起算する。
 - **作成者には戻さない。**予備記録権限機関が開始した常設記録への異議は、管轄のある場へ送り、その機関には戻さない。

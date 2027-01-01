@@ -15,7 +15,7 @@
 **भूमिका:** इस अध्याय का स्थान:
 - यह [अध्याय पंद्रह](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) के साथ काम करता है, जो मंचों की निगरानी करता है, सामान्य अधिकार-क्षेत्र तय करता है, मंच के मामले खोलता है और मामलों को मंचों के बीच भेजता है। दोनों अध्याय साथ पढ़े जाते हैं।
 - [§5 समय पर समाधान, महत्त्व के स्तर और विलंब-विरोधी अनुशासन](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) में इसकी समय-सीमाओं की एकमात्र सारणी है, जिसकी ओर अन्य अध्याय निर्देश करते हैं।
-- [बाध्यकारी आदेश](definitions/accountability_and_redress.md#defa-s14-binding-order) कैसे लागू किए जाते हैं, यह [अध्याय अठारह प्रवर्तन](core_17.000_enforcement.md#chapter-eighteen-enforcement) में है।
+- [बाध्यकारी आदेश](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) कैसे लागू किए जाते हैं, यह [अध्याय अठारह प्रवर्तन](core_17.000_enforcement.md#chapter-eighteen-enforcement) में है।
 
 **अध्याय का दायरा:** इसमें शामिल हैं:
 

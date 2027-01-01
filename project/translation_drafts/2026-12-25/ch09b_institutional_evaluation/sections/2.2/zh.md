@@ -24,8 +24,8 @@
   - **等待新增重大权限：** 决定承担新增重大权限的机构，须依[Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)等待再认证批准该权限后方可行使。**第XIII-C条**（*新增重大权限的再认证*）规定此等待。它不属于三项狭窄限制，也不限制成立或运营，仅适用于新权限，其他活动继续。[Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority)中的图概述步骤。
 - **禁止后门：**
   - **禁止后门：** 论坛、采用者或现任者均不得将本文件作为排斥创始人或保护现任者的授权门槛。否则将违背[Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation)（*机构成立与企业创设*）。
-  - [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)适用于流程成本。
-  - [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)适用于审查深度。
+  - [Avoidable Burden](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)适用于流程成本。
+  - [Classification-Scaled Governance](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)适用于审查深度。
   - 新的实质权限等待要求对每个同类别机构均按相同条件适用，并且只针对已对他人产生实质影响的权限。
 
 System的上线门槛彼此独立，仍由System自身承担。依照[Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate)，新System或System的实质扩展，只有经过其自身认证才能上线，无论机构处于何种状态。

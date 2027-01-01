@@ -14,7 +14,7 @@ B Sınıfı sistemler genellikle bir toplum, ülke veya birkaç alan boyunca ba�
 
 **B Sınıfı — eşik** (tek yol en az B Sınıfı için yeterlidir)
 - **Risk yolu:** yıllık risk altındaki LEQU, [§4.1 Risk çizgisi](#41-risk-line) içindeki B Sınıfı bandına ulaşır
-- **Varoluşsal risk yolu:** sonuç ne kadar olasılık dışı olursa olsun sistem **inandırıcı** [Varoluşsal risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) önemli katkıda bulunur (çevresel stres için [§4.1 Risk çizgisi](#41-risk-line)). Her nedensel yol için şu koşulların tümü geçerliyken B Sınıfında ve A dışında kalır:
+- **Varoluşsal risk yolu:** sonuç ne kadar olasılık dışı olursa olsun sistem **inandırıcı** [Varoluşsal risk](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) önemli katkıda bulunur (çevresel stres için [§4.1 Risk çizgisi](#41-risk-line)). Her nedensel yol için şu koşulların tümü geçerliyken B Sınıfında ve A dışında kalır:
   - **Başka bir arıza gerekir:** sonuç, sistemden bağımsız ve sistemin kendi arızasından doğmayacak en az bir arıza daha gerektirir
   - **Bağımsız bir güvence durdurabilir:** İşleten Tarafın denetimi dışındaki bir güvencenin sonucu zarar geri döndürülemez olmadan durdurabildiği gösterilmiştir. Güvence kaybolursa veya çalıştığı artık gösterilemezse sistem A Sınıfıdır
   - **Birlikte değerlendirme:** ortak denetimdeki veya aynı nedenle arızalanabilecek sistemler tek olarak değerlendirildiğinde iki koşul da geçerliliğini korur
@@ -36,5 +36,5 @@ B Sınıfı sistemlerin tipik örüntüleri:
 
 **Şu durumlarda B Sınıfı değildir:**
 
-- risk sonucu B Sınıfının altındadır, bağımlılar bozulmuş veya alternatif düzenlerde çalışabilir ve sistem inandırıcı [Varoluşsal risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) önemli katkıda bulunmaz → **C**
-- ikamesi olmayan hayati yol veya inandırıcı [Varoluşsal risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) olup [§5.1 A Sınıfı](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) içindeki varoluşsal risk yolunu karşılayan durum → **A**
+- risk sonucu B Sınıfının altındadır, bağımlılar bozulmuş veya alternatif düzenlerde çalışabilir ve sistem inandırıcı [Varoluşsal risk](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) önemli katkıda bulunmaz → **C**
+- ikamesi olmayan hayati yol veya inandırıcı [Varoluşsal risk](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) olup [§5.1 A Sınıfı](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) içindeki varoluşsal risk yolunu karşılayan durum → **A**

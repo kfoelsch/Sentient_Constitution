@@ -25,9 +25,9 @@
 
 - प्रस्तावना:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): इस फ़ाइल में शामिल आधार:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): संस्था उन सीटों के प्रति जवाबदेह है जिन्हें वह नियंत्रित नहीं करती;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): स्वतंत्र मंच समीक्षा के प्रत्येक भाग का नेतृत्व और सत्यापन करते हैं;
-    - [Participation](definitions/apex_participation_leg.md#participation): प्रभावित सदस्य, कर्मी, उपयोगकर्ता और समुदाय साक्ष्य देते हैं, आवश्यकता होने पर गुमनाम रूप से;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): संस्था उन सीटों के प्रति जवाबदेह है जिन्हें वह नियंत्रित नहीं करती;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): स्वतंत्र मंच समीक्षा के प्रत्येक भाग का नेतृत्व और सत्यापन करते हैं;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): प्रभावित सदस्य, कर्मी, उपयोगकर्ता और समुदाय साक्ष्य देते हैं, आवश्यकता होने पर गुमनाम रूप से;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों लक्ष्य जिनकी यह फ़ाइल सेवा करती है:
     - [Flourishing](core_00.000_preamble.md#flourishing): संवेदनशील प्राणी संस्था की प्रमाणित स्थिति पर भरोसा कर सकते हैं;
     - [Continuity](core_00.000_preamble.md#continuity): विफलताएँ संस्था की प्रणालियों तक फैलने से पहले खोजी और सुधारी जाती हैं;

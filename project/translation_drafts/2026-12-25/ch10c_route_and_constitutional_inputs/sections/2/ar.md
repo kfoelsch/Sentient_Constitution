@@ -25,8 +25,8 @@
 
 - الديباجة:
   - [الرباعية الدستورية](core_00.000_preamble.md#constitutional-tetrad): الأركان التي يحملها هذا الملف:
-    - [المساءلة](definitions/apex_accountability_leg.md#accountability): يسمي كل قياس المسار والمصادر التي يستند إليها؛
-    - [الإشراف](definitions/apex_oversight_leg.md#oversight): يستطيع المراجعون فحص القياس بالجداول نفسها في كل مكان؛
+    - [المساءلة](definitions/subcore_03.apex_accountability_leg.md#accountability): يسمي كل قياس المسار والمصادر التي يستند إليها؛
+    - [الإشراف](definitions/subcore_03.apex_oversight_leg.md#oversight): يستطيع المراجعون فحص القياس بالجداول نفسها في كل مكان؛
   - [الغايتان الدستوريتان](core_00.000_preamble.md#two-constitutional-aims): الغايتان اللتان يخدمهما الملف:
     - [الازدهار](core_00.000_preamble.md#flourishing): تُسمى الرعاية والإصلاح والتعليم والفاعلية مسارات للنفع؛
     - [الاستمرارية](core_00.000_preamble.md#continuity): يشكل علم البيئة والحرص مجالًا مستقلًا على كلا المحورين؛

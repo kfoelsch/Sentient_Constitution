@@ -8,7 +8,7 @@
 <a id="32-when-it-is-unclear"></a>
 #### 3.2 جب صورت واضح نہ ہو
 
-اگر ایک سے زیادہ اقسام مناسب ہو سکتی ہوں تو لاگو تحفظات میں سے **سب سے زیادہ تحفظ دینے والے** حاکم ہیں۔ [مادی اثر](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) اور [تناسب](definitions/harm_and_proportionality.md#defa-i7-proportionality) کے تناسب سے وہ سب سے حفاظتی قسم استعمال کریں جو اب بھی مناسب ہو۔
+اگر ایک سے زیادہ اقسام مناسب ہو سکتی ہوں تو لاگو تحفظات میں سے **سب سے زیادہ تحفظ دینے والے** حاکم ہیں۔ [مادی اثر](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) اور [تناسب](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) کے تناسب سے وہ سب سے حفاظتی قسم استعمال کریں جو اب بھی مناسب ہو۔
 
 کم تحفظ صرف **جواز کے ساتھ دستاویزی استثنا** کے ذریعے **CJS-3.125 §12** (*جواز کا بوجھ اور پابندیوں کی شرائط*) کے تحت جائز ہے۔ نظام ایسی رسائی، کارروائی یا افشا ممکن بنانے کے لیے چن کر کم پابندی والی درجہ بندیاں لاگو نہ کریں جو بصورت دیگر ممنوع ہوں۔
 

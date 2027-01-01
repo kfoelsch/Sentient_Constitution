@@ -26,7 +26,7 @@
 
 - प्रस्तावना:
   - [दो मूलभूत प्रश्न](core_00.000_preamble.md#two-fundamental-questions): क्योंकि सार्वजनिक धन को ईमानदार आपूर्ति पुरस्कृत करनी चाहिए और अधिक लागत या दोषों के लिए भुगतान नहीं करना चाहिए;
-  - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): [जवाबदेही](definitions/apex_accountability_leg.md#accountability) और [निरीक्षण](definitions/apex_oversight_leg.md#oversight), क्योंकि हर बोली का अंक, परिवर्तन आदेश और गुणवत्ता परिणाम सार्वजनिक रहता है;
+  - [संवैधानिक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad): [जवाबदेही](definitions/subcore_03.apex_accountability_leg.md#accountability) और [निरीक्षण](definitions/subcore_03.apex_oversight_leg.md#oversight), क्योंकि हर बोली का अंक, परिवर्तन आदेश और गुणवत्ता परिणाम सार्वजनिक रहता है;
 - अध्याय दो के सिद्धांत:
   - [बाजार संरचना](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [अध्याय दो §19.1.1 प्रोत्साहनों को क्या करना चाहिए](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

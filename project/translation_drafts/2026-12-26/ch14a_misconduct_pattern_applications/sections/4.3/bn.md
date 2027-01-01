@@ -22,11 +22,11 @@
   - বিষয় নির্দেশনা (একসঙ্গে পাঠ বাধ্যতামূলক): [দ্বাদশ অধ্যায় §4.5 বিশেষ বিধিনিষেধ](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*আপত্তির পথ বা তথ্যপরিসর প্লাবনের জন্য প্রশ্ন 3-এর শর্তাধীন পথের সীমা নির্দেশনা — কেবল সাধারণ সীমা*)।
   - সঙ্গে পড়ুন:
     - **তথ্যপরিসর ও অখণ্ডতা:**
-      - [তথ্যপরিসর](definitions/privacy_and_information.md#defp-i5-info-sphere),
-      - [জ্ঞানগত অখণ্ডতা](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+      - [তথ্যপরিসর](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere),
+      - [জ্ঞানগত অখণ্ডতা](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
     - **সত্য, স্বচ্ছতা ও সংজ্ঞা:**
-      - [সত্য (সাংবিধানিক সীমা)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), এবং
-      - [স্বচ্ছতা](definitions/transparency_and_audit.md#defo17-transparency)-এ
+      - [সত্য (সাংবিধানিক সীমা)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), এবং
+      - [স্বচ্ছতা](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)-এ
       - **তৃতীয় অধ্যায়**।
 - **অধিকার ও বাস্তবায়নের প্রেক্ষাপট:**
   - অধিকার ও যাচাই: **চতুর্থ অধ্যায়ে** [অনুচ্ছেদ XI-B: সাধারণ অভিব্যক্তি](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) ও [অনুচ্ছেদ XVIII: নিরীক্ষা, স্বচ্ছতা ও স্বাধীন যাচাই](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification)। এগুলো নির্ধারণের পর্যালোচনা স্থানান্তর না করে অধিকারের ন্যূনতম সীমা ও যাচাইয়ের শৃঙ্খলা প্রদান করে।
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞাসমূহ (O · M · A · C)</span></strong></summary>
 
-- [জ্ঞানগত অখণ্ডতা](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [তথ্যপরিসর](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [সত্য (সাংবিধানিক সীমা)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [স্বচ্ছতা](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [জ্ঞানগত অখণ্ডতা](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [তথ্যপরিসর](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [সত্য (সাংবিধানিক সীমা)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [স্বচ্ছতা](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 আচরণটি কেবল নিচের কোনো একটি গুরুত্বপূর্ণ প্রভাব ফেললে আওতাভুক্ত হয়।
 
 - **অখণ্ডতা ও স্পষ্টতা:**
-  - **[জ্ঞানগত অখণ্ডতা](definitions/truth_and_publication.md#defo21-epistemic-integrity)** বা **[সত্য](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)**-এর শর্ত দুর্বল করা।
+  - **[জ্ঞানগত অখণ্ডতা](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)** বা **[সত্য](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)**-এর শর্ত দুর্বল করা।
   - বিপুল পরিমাণ বা অস্পষ্টতার নিচে সিদ্ধান্তের জন্য প্রাসঙ্গিক স্পষ্টতা চাপা দেওয়া।
 - **আপত্তি ও সংশোধন:**
   - জনসংখ্যার পরিসরে গুরুত্বপূর্ণ দাবির বিরুদ্ধে কার্যকর আপত্তি জানানোর সুযোগ নষ্ট করা।
@@ -83,7 +83,7 @@
 - **স্প্যাম, প্লাবন ও প্রতিস্থাপন:**
   - মানব তত্ত্বাবধায়ক, তথ্য যাচাইকারী বা নিরীক্ষার সক্ষমতা নিঃশেষ করার জন্য তৈরি কৃত্রিম বক্তব্য বা স্প্যাম।
   - শাসনসংক্রান্ত বিজ্ঞপ্তি, সাংবিধানিক প্রকাশ বা অধিকারের ন্যূনতম সীমা সংক্রান্ত যোগাযোগের চ্যানেল প্লাবিত করা।
-  - সিদ্ধান্তের জন্য প্রাসঙ্গিক স্পষ্টতার জায়গায় পরিমাণ, বিন্যাস বা মনোযোগ দখল বসিয়ে **[স্বচ্ছতা](definitions/transparency_and_audit.md#defo17-transparency)**-এর গুরুত্বপূর্ণ বাধ্যবাধকতা ব্যর্থ করা।
+  - সিদ্ধান্তের জন্য প্রাসঙ্গিক স্পষ্টতার জায়গায় পরিমাণ, বিন্যাস বা মনোযোগ দখল বসিয়ে **[স্বচ্ছতা](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)**-এর গুরুত্বপূর্ণ বাধ্যবাধকতা ব্যর্থ করা।
 
 **ব্যতিক্রম।** এই উপধারা নিচের বিষয়গুলোকে তথ্যপরিসরের প্লাবন হিসেবে গণ্য করে **না**।
 

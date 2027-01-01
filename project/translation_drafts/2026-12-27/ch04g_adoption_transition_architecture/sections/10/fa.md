@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ردپا</span></strong></summary>
 
 - بالادست: [ماده XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*پذیرش مرحله‌ای و تداوم کف حقوق*) and [ماده XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*خروج از شکست، تعیین مجدد مبنا و ردیابی*).
-- همراه بخوانید: [معیارهای بررسی گذار پذیرش](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) and [منشور پذیرش](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+- همراه بخوانید: [معیارهای بررسی گذار پذیرش](definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) and [منشور پذیرش](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i1-adoption-charter).
 
 </details>
 

@@ -19,8 +19,8 @@
   - [§15.2](core_02.040_stewardship_capacity_principles.md#152-institutional-development)
   - [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 - Baca bersama: Bab Tiga
-  - [§7.2](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
-  - [Batas](definitions/collective_choice_and_association.md#creation-rights-limits)
+  - [§7.2](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation)
+  - [Batas](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits)
   - [Pasal III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor)
   - [Pasal XII-A](#article-xii-a-assembly-dissent-and-peaceful-protest)
   - [Pasal XII-B](#article-xii-b-non-imposition-and-consent-in-association)
@@ -31,17 +31,17 @@
   - [§4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
   - [Pasal XIII-C](#article-xiii-c-recertification-for-new-material-authority)
   - [Pasal XIII-D](#article-xiii-d-practice-licenses-and-practice-clearances)
-- Hilir: [Pasal X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [Pasal XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+- Hilir: [Pasal X-C](core_04.010_rights_part_b.md#article-x-c-stakeholder-role-and-participation-rights) · [Pasal XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) · [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi · Penilaian · Kepatuhan</span></strong></summary>
 
-- [Pembentukan sistem](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#system-creation-constitutional-c)
-- [Pendirian usaha](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/collective_choice_and_association.md#business-creation-constitutional-c)
-- [Non-eksklusi sentience](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [Kebutuhan](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Proporsionalitas](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Pembentukan sistem](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#system-creation-constitutional-c)
+- [Pendirian usaha](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#business-creation-constitutional-c)
+- [Non-eksklusi sentience](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [Kebutuhan](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Proporsionalitas](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -66,11 +66,11 @@ Pasal XIII-A · XIII-C · XIII-D
 
 **Hak dan syaratnya:**
 
-- **Hak membentuk lembaga dan usaha:** Setiap makhluk sadar berhak menciptakan, mendirikan, menjalankan, dan mengembangkan lembaga serta usaha baru berdasarkan [Tidak Mengecualikan Makhluk Sadar](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion). Hak ini mencakup:
+- **Hak membentuk lembaga dan usaha:** Setiap makhluk sadar berhak menciptakan, mendirikan, menjalankan, dan mengembangkan lembaga serta usaha baru berdasarkan [Tidak Mengecualikan Makhluk Sadar](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion). Hak ini mencakup:
 
-  - lembaga nonkomersial — pendidikan, budaya, ilmiah, saling bantu, komunitas, tata kelola milik bersama, dan bentuk sebanding — sebagaimana didefinisikan dalam [Pembentukan Sistem](definitions/collective_choice_and_association.md#defp-s25-system-creation); dan
+  - lembaga nonkomersial — pendidikan, budaya, ilmiah, saling bantu, komunitas, tata kelola milik bersama, dan bentuk sebanding — sebagaimana didefinisikan dalam [Pembentukan Sistem](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s25-system-creation); dan
 
-  - usaha komersial — usaha perseorangan, persekutuan, perseroan, koperasi komersial, usaha berbasis platform, dan bentuk sebanding — sebagaimana didefinisikan dalam [Pendirian Usaha](definitions/collective_choice_and_association.md#defp-s22-business-creation), termasuk jalur akses modal, masuk pasar, dan perizinan yang diperlukan untuk membentuk dan menjalankannya.
+  - usaha komersial — usaha perseorangan, persekutuan, perseroan, koperasi komersial, usaha berbasis platform, dan bentuk sebanding — sebagaimana didefinisikan dalam [Pendirian Usaha](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s22-business-creation), termasuk jalur akses modal, masuk pasar, dan perizinan yang diperlukan untuk membentuk dan menjalankannya.
 
   Hak ini mencakup mewujudkan lembaga baru, bukan sekadar ikut serta dalam lembaga yang sudah ada.
 
@@ -78,7 +78,7 @@ Pembentukan dan pengelolaan harus sungguh selaras dengan tujuan yang dinyatakan.
 
   - Niat ditentukan dari tindakan terverifikasi pendiri atau pemegang, rancangan dan kendali Pihak Pelaksana, imbalannya, serta ucapan sentien. Pernyataan, seruan, atau rencana terverifikasi bahwa orang lain layak dirugikan atau mengalami diskriminasi terlarang menjadi bukti niat merugikan menurut Bab Dua §7.5. Yang dinilai ialah isi, seruan, atau tindakan ucapan itu tanpa memandang label agama, politik, atau ideologi. Keyakinan atau keanggotaan saja tidak memberatkan, dan pengakuan niat baik saja tidak menguntungkan. Perlindungan bagi pernyataan ada di Bab Lima §7. [Pasal VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) · [§7.5](core_02.000_values_principles.md#75-expression-and-the-harm-line) · [§7](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity)
 
-- **Batas:** Batas hak pembentukan mengecualikan lembaga atau usaha yang dirancang untuk melanggar batasan konstitusional, merusak Keselamatan atau Kebenaran melalui kerugian atau penipuan tentang tujuan, kendali atau kepentingan, atau memusatkan kekuasaan melawan struktur pasar Bab Dua §11. [Batas](definitions/collective_choice_and_association.md#creation-rights-limits) · [Batas](definitions/corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
+- **Batas:** Batas hak pembentukan mengecualikan lembaga atau usaha yang dirancang untuk melanggar batasan konstitusional, merusak Keselamatan atau Kebenaran melalui kerugian atau penipuan tentang tujuan, kendali atau kepentingan, atau memusatkan kekuasaan melawan struktur pasar Bab Dua §11. [Batas](definitions/subcore_03.participation_collective_choice_and_association.md#creation-rights-limits) · [Batas](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint) · [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure)
 
 - **Tidak boleh ada penolakan secara terselubung:** Hak ini tidak boleh digagalkan melalui:
 
@@ -110,13 +110,13 @@ Penghalang XIII-A tidak menghalangi orang lain mendirikan atau menjalankan Pihak
 
   - berkumpul dan berasosiasi diatur dalam **Pasal XII-A** (*Perkumpulan, Perbedaan Pendapat, dan Protes Damai*);
 
-  - pengorganisasian pekerja dalam sistem produksi yang sudah ada diatur oleh [Organisasi Kolektif](definitions/collective_choice_and_association.md#defp-s23-collective-organization) menurut **Pasal III-C** (*Lantai Ketenagakerjaan dan Ekonomi*); dan
+  - pengorganisasian pekerja dalam sistem produksi yang sudah ada diatur oleh [Organisasi Kolektif](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s23-collective-organization) menurut **Pasal III-C** (*Lantai Ketenagakerjaan dan Ekonomi*); dan
 
-  - setelah lembaga atau usaha yang dibentuk berdampak material pada pihak lain, hak pemangku kepentingan dalam **Pasal X-C** dan **XIV** berlaku. [§11](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
+  - setelah lembaga atau usaha yang dibentuk berdampak material pada pihak lain, hak pemangku kepentingan dalam **Pasal X-C** dan **XIV** berlaku. [§11](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
 
 Pasal X-C · XIV
 
-**Pelaksanaan:** Pendaftaran, adopsi Piagam Sistem atau Institusi, perlakuan fiskal, tanggung jawab, regulasi sekuritas, dan jalur pembubaran diserahkan kepada teks pelaksanaan menurut disiplin penggabungan Bab Dua puluh tiga. Teks itu tidak boleh mempersempit hak melampaui tiga penghalang XIII-A, penantian kesiapan, sertifikasi ulang XIII-C, serta lisensi dan izin praktik XIII-D. [Piagam Sistem](definitions/systems_institutions_charters.md#defc-s911-system-charter) · [Piagam Institusi](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
+**Pelaksanaan:** Pendaftaran, adopsi Piagam Sistem atau Institusi, perlakuan fiskal, tanggung jawab, regulasi sekuritas, dan jalur pembubaran diserahkan kepada teks pelaksanaan menurut disiplin penggabungan Bab Dua puluh tiga. Teks itu tidak boleh mempersempit hak melampaui tiga penghalang XIII-A, penantian kesiapan, sertifikasi ulang XIII-C, serta lisensi dan izin praktik XIII-D. [Piagam Sistem](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) · [Piagam Institusi](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) · [core_22.000_incorporation.md](core_22.000_incorporation.md)
 
 - Pasal XIII-A · XIII-C · XIII-D
 

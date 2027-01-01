@@ -22,7 +22,7 @@
    - نتایج گواهی همسویی نظام و نهاد، از گواهی مشروط تا گواهی مجدد و پس‌گیری، طبق [زیرمتن 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes)، [زیرمتن 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) و [زیرمتن 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation). نقش اجزا در [زیرمتن 8-D §3.1 نظارت مرجع و نقش اجزا](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) تعیین می‌شود.
    - گواهی جایگزین سنجش جایگاه **نمی‌شود** ([زیرمتن 8-F §6 رابطه با جایگاه](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)).
 
-2. **روند جایگاه** (فصل‌های دهم تا چهاردهم، با اعمال فصل‌های دوم تا چهارم و هنجارهای اجرایی تعیین‌شده [پیکره](definitions/corpus_and_authority.md#defi13-corpus) در اختلاف‌ها)
+2. **روند جایگاه** (فصل‌های دهم تا چهاردهم، با اعمال فصل‌های دوم تا چهارم و هنجارهای اجرایی تعیین‌شده [پیکره](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) در اختلاف‌ها)
    - ارجاع بر پایه موضوع اصلی، بازبینی ماهوی در موارد مقرر، انتقال، تجمیع، هماهنگی گواهی و ترتیب جبران برای اختلاف‌های مربوط به جایگاه.
    - سوابق جایگاه، آثار و تعیین سوءرفتار ضد قانون اساسی (ACMD) زیر فصل‌های دهم و چهاردهم می‌مانند. ثبت پرونده به‌تنهایی جایگاه نیست و روایت مرجع نباید جای سنجش جایگاه فصل دهم را بگیرد ([زیرمتن 10-B §4.7 مرز مرجع](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 

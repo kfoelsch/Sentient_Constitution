@@ -32,7 +32,7 @@
     - bulguya kendi ödül yapısı yol açmışsa onu değiştiriyor;
     - sahici olmadığı saptanan görev sahibini değiştiriyor veya açıklıyor (örneğin açıklanmayan bir kontrolöre örtü olan kişi), [Alt öz 9-B §4 Tüm kurum sertifikasyonu değerlendirmesi](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) uyarınca (madde 7);
   - **Koltuklar, Kurum Şartı ve sistemler:**
-    - [Şartın görev haritası](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) üzerinde bağımsız koltuk yerleşimini yeniden sağlıyor;
+    - [Şartın görev haritası](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) üzerinde bağımsız koltuk yerleşimini yeniden sağlıyor;
     - Kurum Şartını veya sistem portföyünü düzeltiyor; ve
     - neden bulgusu kuruma uzanan her sistem için hesap veriyor ([Alt çekirdek 9-F §4.5 Sistem Sertifikasyonlarından Yayılma](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
 - **Kapasite:** [Alt öz 8-D §4.3.2 Kapasite](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity) kapsamındaki etkenlere ek olarak forumlar şunlara bakar:

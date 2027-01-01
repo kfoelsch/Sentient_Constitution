@@ -13,10 +13,10 @@
 - समूह घटक: नाही. ही नोंद सातत्याच्या विभागात स्वतंत्र आहे.
 - अधीनस्थ स्रोत: [अनुच्छेद XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (टप्प्याटप्प्याने स्वीकार आणि अधिकारांच्या किमान मर्यादेचे सातत्य); [CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (स्वीकार संक्रमणाची राज्यघटना आणि स्थलांतर शासन); [CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (स्वीकार संक्रमणाचे शासन आणि संस्थात्मक उत्क्रांती).
 - सोबत वाचा:
-  - [कार्यप्रारंभ](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live),
-  - [स्वीकार संक्रमण प्रवेशद्वार](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate),
-  - [स्वीकार संक्रमण प्रवेशद्वारांचे निकष](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), आणि
-  - [पूर्ववत करण्याची क्षमता](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [कार्यप्रारंभ](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live),
+  - [स्वीकार संक्रमण प्रवेशद्वार](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i1-adoption-transition-gate),
+  - [स्वीकार संक्रमण प्रवेशद्वारांचे निकष](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria), आणि
+  - [पूर्ववत करण्याची क्षमता](../../../../z_subcore_definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
@@ -38,20 +38,20 @@
       - **अधिकार आणि सुधारात्मक कृती:**
         - अंतरिम अधिकार, त्याच्या मर्यादा आणि पुनर्प्राधिकरण;
         - अपयशातील बाहेर पडण्याचे मार्ग आणि आधाराची पुनर्निश्चिती; आणि
-        - स्वीकार संक्रमणापुरती मर्यादित [मालमत्ता दुरुस्ती](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation).
+        - स्वीकार संक्रमणापुरती मर्यादित [मालमत्ता दुरुस्ती](../../../../z_subcore_definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
     - **नियम:** [अनुच्छेद XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (स्वीकार संक्रमणाचे शासन, सातत्य आणि आधाराची पुनर्निश्चिती) यानुसार दस्तऐवज लागू झाल्याच्या तारखेपासून जुन्या कामकाजातून घटनात्मक कामकाजाकडे जाण्याचा मागोवा घ्या.
     - **समर्थन नाही:** सामान्य कार्यपद्धतीतील बदल स्वीकार संक्रमण ठरत नाही.
   - **व्याप्तीबाहेर:**
     - यंत्रणेची अधिक प्रभाव असलेल्या वर्गात वाढ अनुच्छेद XXIII-C (अधिक दायित्वांच्या व्यवस्थेकडे वाढ) यानुसार चालते;
-    - नव्या यंत्रणेचा कार्यप्रारंभ किंवा महत्त्वाचा विस्तार [कार्यप्रारंभ](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live) यानुसार चालतो;
+    - नव्या यंत्रणेचा कार्यप्रारंभ किंवा महत्त्वाचा विस्तार [कार्यप्रारंभ](../../../../z_subcore_definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live) यानुसार चालतो;
     - सातत्याच्या कामकाजातील पद्धत किंवा स्थिती बदल, पुरवठादार किंवा स्वरूपांमधील सामान्य स्थलांतर आणि संचालकांमधील अधिकारबदल; तसेच
     - श्रमाचे विस्थापन आणि वैयक्तिक करिअर बदल —
     यांना त्यांच्या स्वतंत्र तरतुदी लागू होतात.
-  - **अवलंबून आहे:** [स्वीकार संक्रमण प्रवेशद्वारांचे निकष](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+  - **अवलंबून आहे:** [स्वीकार संक्रमण प्रवेशद्वारांचे निकष](../../../../z_subcore_definitions/subcore_03.continuity_adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
   - कार्यकारी नियम [अनुच्छेद XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (स्वीकार संक्रमणाचे शासन, सातत्य आणि आधाराची पुनर्निश्चिती) आणि त्याच्या उपअनुच्छेदांत आहेत. ही नोंद केवळ प्रकरण तीनचा (मूलभूत व्याख्या) अर्थ देते. ग्रंथात स्वतंत्र “संक्रमण” शब्दाचा सामान्य अर्थ आहे आणि परिभाषित संज्ञा नेहमी स्वीकार संक्रमण अशी लिहिली जाते.
 <a id="adoption-transition-a"></a>
 - **मोजमाप आणि मूल्यांकन कसे करावे**
-  - **मुख्य मोजमाप:** [सातत्य मापन समूह](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — संवेदनशील जीव आणि यंत्रणा पर्यावरणीयदृष्ट्या, विश्वासार्हपणे आणि अपयशातूनही टिकू शकतात का?
+  - **मुख्य मोजमाप:** [सातत्य मापन समूह](../../../../z_subcore_definitions/subcore_03.apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — संवेदनशील जीव आणि यंत्रणा पर्यावरणीयदृष्ट्या, विश्वासार्हपणे आणि अपयशातूनही टिकू शकतात का?
 
     **मुख्य मूल्यांकन:** तपासा की
     1. स्वीकार संक्रमण प्रकाशित टप्प्यांच्या योजनेनुसार चालते आणि वेळ, सोय किंवा दबावामुळे नव्हे तर पडताळलेल्या पुराव्यांवर प्रकाशित निकष पूर्ण झाल्यावर प्रवेशद्वारे उघडतात;

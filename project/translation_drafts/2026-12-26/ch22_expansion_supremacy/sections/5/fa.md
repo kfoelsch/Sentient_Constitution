@@ -10,10 +10,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- بالادست: [فصل بیست و یکم §۱۰.۱ تداوم برتری و حقوق اعتراض هنگام اصلاح](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) تداوم برتری هنگام اصلاح؛ [فصل سوم *لایه‌های اختیار و سلسله‌مراتب داخلی*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
+- بالادست: [فصل بیست و یکم §۱۰.۱ تداوم برتری و حقوق اعتراض هنگام اصلاح](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) تداوم برتری هنگام اصلاح؛ [فصل سوم *لایه‌های اختیار و سلسله‌مراتب داخلی*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
 - زیربخش‌ها: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.3](#53-conflict-disclosure-and-mitigation).
 - پایین‌دست: [§6](#6-disputes-involving-external-legal-orders) مراجع بیرونی و راه‌های محفوظ بازبینی داخلی؛ [فصل بیستم](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) عدم پسرفت در تغییر سلسله‌مراتب داخلی.
-- همراه با: [فصل سوم *لایه‌های اختیار و سلسله‌مراتب داخلی*](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) چنان‌که در متن اجرایی §4.1 پیوند شده است.
+- همراه با: [فصل سوم *لایه‌های اختیار و سلسله‌مراتب داخلی*](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) چنان‌که در متن اجرایی §4.1 پیوند شده است.
 </details>
 
 <br>

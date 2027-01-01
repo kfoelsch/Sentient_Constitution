@@ -13,5 +13,5 @@
 As informações do escritório vêm de três fontes:
 
 - **Acesso próprio:** pode obter as informações necessárias às suas funções segundo [Capítulo Sete §6.2 Acesso à informação](core_07.000_independent_bodies.md#62-access-to-information), de órgãos públicos e de qualquer órgão cujo risco para outros esteja avaliando.
-- **Relatos protegidos:** qualquer ser senciente pode relatar um risco ao escritório. Quem o faz recebe a proteção prevista em [Denúncia protegida](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) (*Denúncias de irregularidades*), e o escritório mantém sua identidade reservada salvo consentimento para divulgação.
+- **Relatos protegidos:** qualquer ser senciente pode relatar um risco ao escritório. Quem o faz recebe a proteção prevista em [Denúncia protegida](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) (*Denúncias de irregularidades*), e o escritório mantém sua identidade reservada salvo consentimento para divulgação.
 - **Estatísticas públicas:** usa as estatísticas publicadas pelo Escritório de Informação Pública e pode questionar publicamente se uma estatística capta um risco.

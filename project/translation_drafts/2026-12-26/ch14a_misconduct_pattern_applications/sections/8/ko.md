@@ -34,28 +34,28 @@
 - 주제 분류(필수 병독) [제12장 §4.5 특별 제한](core_12.000_violation_consequences.md#45-special-locks)(12.000 §4.5)(*같은 사실 계열의 질문 3 제한 경로 잠금 분류 — 일반 잠금, 심의기관 청렴성 발동 시에만 기관 서비스*); [서브코어 10-F §4.4 처리 순서](subcore_10.060_standing_integration.md#44-processing-order)(S10-F §4.4)(*반헌법적 비위 심사 관문*).
 - 함께 읽을 항목:
   - **책임 규명과 다툼:**
-    - [책임](definitions/apex_accountability_leg.md#accountability),
-    - [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability),
-    - [방해](definitions/accountability_and_redress.md#defa-s116-obstruction),
+    - [책임](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [다툴 수 있음](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
+    - [방해](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction),
   - **장악과 감사:**
-    - [해결 경로 장악](definitions/capture_and_resistance.md#capture-of-resolution-pathways),
-    - [감사 가능성](definitions/transparency_and_audit.md#defo11-auditability),
+    - [해결 경로 장악](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways),
+    - [감사 가능성](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability),
   - **증거와 적시성:**
-    - [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation) 및
-    - [적시 해결](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
+    - [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) 및
+    - [적시 해결](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">정의 (O · M · A · C)</span></strong></summary>
 
-- [책임](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [방해](definitions/accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/accountability_and_redress.md#obstruction-a) · [A](definitions/accountability_and_redress.md#obstruction-a) · [C](definitions/accountability_and_redress.md#obstruction-c)
-- [다툴 수 있음](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [해결 경로 장악](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [감사 가능성](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/transparency_and_audit.md#evidence-preservation-a) · [A](definitions/transparency_and_audit.md#evidence-preservation-a) · [C](definitions/transparency_and_audit.md#evidence-preservation-c)
-- [적시 해결](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [책임](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [방해](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s116-obstruction) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#obstruction-c)
+- [다툴 수 있음](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [해결 경로 장악](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [감사 가능성](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#evidence-preservation-c)
+- [적시 해결](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
 
 </details>
 
@@ -63,7 +63,7 @@
 
 *쉽게 말해, 책임 규명을 실질화하는 증거, 검증, 심의기관, 상시 기록, 구제 기간 또는 다툼 경로를 공격하는 것은 일곱 번째 지정 기준이 아니다. 검증된 영향이 이미 상위 자리에 있으면 평가자는 같은 여섯 검사를 수행한다. 그 자리 아래의 통상적 방해는 통상적 상시 기록 절차에 남는다.*
 
-**책임 규명 방해**는 별도 ACMD 기준이 아니다. 증거 무결성, 검증, 심의 절차, 상시 기록, 구제 기간 또는 다툼과 시정 경로 등 책임 규명 장치를 무력화하는 검증된 **행위**를 지칭한다. 흔히 구조적 상태를 뜻하는 [해결 경로 장악](definitions/capture_and_resistance.md#capture-of-resolution-pathways)과 구별한다. 이 절은 그 무력화를 만들거나 유지하거나 이용하는 행위를 평가한다.
+**책임 규명 방해**는 별도 ACMD 기준이 아니다. 증거 무결성, 검증, 심의 절차, 상시 기록, 구제 기간 또는 다툼과 시정 경로 등 책임 규명 장치를 무력화하는 검증된 **행위**를 지칭한다. 흔히 구조적 상태를 뜻하는 [해결 경로 장악](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways)과 구별한다. 이 절은 그 무력화를 만들거나 유지하거나 이용하는 행위를 평가한다.
 
 **침묵은 방해가 아니다:** [**제XI-D조**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence)(*침묵의 권리*)에 따라 감각 주체가 침묵할 권리를 쓰는 것은 책임 규명 방해가 아니다. 기록과 증거의 파괴, 은폐 또는 위조는 방해다.
 

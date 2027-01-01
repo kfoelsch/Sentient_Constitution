@@ -26,9 +26,9 @@ Un impuesto es la forma más común en que una comunidad política toma algo de 
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los componentes que este archivo incorpora:
-    - [Participación](definitions/apex_participation_leg.md#participation): las asambleas elegidas por la comunidad fijan impuestos públicamente y cada contribuyente puede entender e impugnar lo exigido;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): todo impuesto y exención se promulga, registra, costea y justifica;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): la recaudación se audita, la aplicación es revisable y los resultados se miden y publican;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): las asambleas elegidas por la comunidad fijan impuestos públicamente y cada contribuyente puede entender e impugnar lo exigido;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): todo impuesto y exención se promulga, registra, costea y justifica;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): la recaudación se audita, la aplicación es revisable y los resultados se miden y publican;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este archivo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): los impuestos nunca alcanzan lo necesario para la supervivencia y el costo de cumplirlos se mantiene bajo;
     - [Continuidad](core_00.000_preamble.md#continuity): ingresos estables, suficientes y ampliamente compartidos mantienen las instituciones públicas;

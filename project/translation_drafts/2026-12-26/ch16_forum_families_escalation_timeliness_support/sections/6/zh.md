@@ -24,4 +24,4 @@
 
 本节沿用等级上限及第5节**紧急遏制后恢复质疑**规则。除[§5 及时解决、重要性分级与防延误纪律](#time-scale-settings)紧急设定的3天保护步骤上限外，不另设第二套期限表。
 
-协同侵害涉及多个系统或治理机构时，[子核心6-A第6节治理机构受侵害时的治理连续性](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised)依同样时钟、继续负担和审查底线管辖广域响应及[临时连续性权限](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority)。
+协同侵害涉及多个系统或治理机构时，[子核心6-A第6节治理机构受侵害时的治理连续性](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised)依同样时钟、继续负担和审查底线管辖广域响应及[临时连续性权限](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority)。

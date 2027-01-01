@@ -15,7 +15,7 @@
 **نقش:** جایگاه این فصل:
 - با [فصل 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) کار می‌کند که بر مجمع‌ها نظارت می‌کند، محل پیش‌فرض را تعیین می‌کند، پرونده‌های مجمع را می‌گشاید و موضوع‌ها را میان مجمع‌ها جابه‌جا می‌کند. دو فصل با هم خوانده می‌شوند.
 - ساعت‌های آن در [§5 رسیدگی به‌هنگام، رده‌های اهمیت و انضباط ضدتأخیر](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) تنها جدول زمانی است که فصل‌های دیگر به آن ارجاع می‌دهند.
-- چگونگی اجرای [احکام الزام‌آور](definitions/accountability_and_redress.md#defa-s14-binding-order) در [فصل هجدهم اجرا](core_17.000_enforcement.md#chapter-eighteen-enforcement) آمده است.
+- چگونگی اجرای [احکام الزام‌آور](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) در [فصل هجدهم اجرا](core_17.000_enforcement.md#chapter-eighteen-enforcement) آمده است.
 
 **دامنهٔ فصل:** فصل در بر می‌گیرد:
 

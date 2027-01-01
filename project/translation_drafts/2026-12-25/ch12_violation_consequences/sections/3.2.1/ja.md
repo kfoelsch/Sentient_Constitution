@@ -18,7 +18,7 @@
 - 貢献への功績の経路、すなわち誰の仕事と認めるかであり、金銭や融資ではない。
 - 監督の経路。
 - 承認の経路。
-- [影響経路](definitions/standing.md#defa36-influence-pathway)が定義する影響の経路。
+- [影響経路](definitions/subcore_03.accountability_standing.md#defa36-influence-pathway)が定義する影響の経路。
 - **統治投票**の経路。
 - **利害関係者参加**の経路。
 - [§4.5.7 ケアと管理責任の制限](#457-care-and-stewardship-lock)に定めるケアと管理責任の経路。

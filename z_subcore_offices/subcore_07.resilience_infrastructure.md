@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Infrastructure Office**. It was added on 2026-12-14.
+> This file is **part of the Sentient Constitution**: a [subcore](../z_subcore_definitions/subcore_03.integrative_corpus_and_authority.md#subcore) file attached to [Chapter Seven Independent Offices and Forums](../core_07.000_independent_bodies.md#chapter-seven-independent-offices-and-forums), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Public Infrastructure Office**. It was added on 2026-12-14.
 >
 > **Upstream:** [Chapter Seven §8 The Offices and Forums This Constitution Creates](../core_07.000_independent_bodies.md#8-the-offices-and-forums-this-constitution-creates) (*Public Infrastructure Office*); [Chapter Two §9.1 Productive Capacity](../core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good).
 > **Read with:** [Chapter Seventeen §4 Dividing Work Between Tiers](../core_17.000_assemblies.md#4-dividing-work-between-tiers), [Public Policy Office](subcore_07.planning_policy.md#public-policy-office), [Public Stewardship Office](subcore_07.planning_stewardship.md#public-stewardship-office), [Public Information Office](subcore_07.records_information.md#public-information-office), [Public Audit Office](subcore_07.oversight_audit.md#public-audit-office), and [Public Tax Office](subcore_07.finance_tax.md#public-tax-office).
@@ -91,7 +91,7 @@ Elected assemblies face strong pressure to spend pro-cyclically: flush boom-time
 **Grounded in:**
 
 - Preamble:
-  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Accountability](../z_subcore_definitions/apex_accountability_leg.md#accountability) and [Oversight](../z_subcore_definitions/apex_oversight_leg.md#oversight), because public asset condition, project costs, and reserve draws are published and audited;
+  - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): [Accountability](../z_subcore_definitions/subcore_03.apex_accountability_leg.md#accountability) and [Oversight](../z_subcore_definitions/subcore_03.apex_oversight_leg.md#oversight), because public asset condition, project costs, and reserve draws are published and audited;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): [Continuity](../core_00.000_preamble.md#continuity) and [Flourishing](../core_00.000_preamble.md#flourishing), because shared infrastructure stays maintained and downturns build durable productive capacity;
 - Chapter Two (*Values and Principles*) principles:
   - [§9.1 Productive Capacity](../core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);
@@ -181,7 +181,7 @@ Beyond that steady maintenance and planning baseline, how fast the office starts
 - **Boom restraint:** as slack closes, and in full at the boom mark of the National Economic Gauge, the office limits outlays to the steady baseline floor and finishes already-started projects; surplus formula inflows accumulate automatically in the reserve under §5.3 (*Countercyclical Infrastructure Reserve and Borrowing*).
 - **Slowdown and recession release:** as verified slack widens, the office automatically releases projects from the shovel-ready shelf in the ranked order assemblies approved, scaling disbursements up smoothly with slack depth and dialing new starts back down smoothly as slack closes.
 - **No mid-build abandonment:** an economic recovery never halts an already-started project mid-construction. Projects underway are funded through completion. The throttle governs the rate of *new starts*, and the pace of projects underway only where [Subcore 17-B §6 How Spending Moves](../subcore_17.020_public_spending.md#6-how-spending-moves) allows.
-- **Regional slack:** where a verified downturn hits one region harder than others, as each [Regional Economic Gauge](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) shows, the formula weights shelf releases toward affected regions within their approved pipelines.
+- **Regional slack:** where a verified downturn hits one region harder than others, as each [Regional Economic Gauge](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) shows, the formula weights shelf releases toward affected regions within their approved pipelines.
 
 <a id="53-countercyclical-infrastructure-reserve-and-borrowing"></a>
 #### 5.3 Countercyclical Infrastructure Reserve and Borrowing
@@ -317,7 +317,7 @@ The office watches at least these processes:
 <a id="92-capacity"></a>
 #### 9.2 Capacity
 
-The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](../subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
 <a id="93-security-incidents"></a>
 #### 9.3 Security Incidents

@@ -26,7 +26,7 @@ Bu Madde, **VI-A ila VI-D Maddeleri** boyunca eşit temel haklara ilişkin **ana
 - **Ayrımcılık yasağı**, **VI-C Maddesi** (*Ayrımcılık Yasağı*) uyarınca
 - **Erişilebilirlik**, **VI-D Maddesi** (*Erişilebilirlik*) uyarınca
 
-Bu ilkeler, **VIII. Bölüm** [Sistem Uyum Sertifikasyonu](definitions/system_certification.md#defc-s81-system-alignment-certification) uyarınca [Alt çekirdek 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) için gereklidir. Sertifikasyon; sentientleri sıralayan, derecelendiren, fiyatlandıran, eleyen ya da dışlayan veya kimlerin hangi yükleri taşıyıp hangi yararları elde edeceğine karar veren, maddi etkili her sisteme uygulanır. Buna uygunluk kuralları, model özellikleri, sıralama mantığı, platform politikaları, hükme bağlama ya da uygulama süreçleri ve benzer karar yöntemleri dâhildir Sertifikasyon uyumu doğrular.
+Bu ilkeler, **VIII. Bölüm** [Sistem Uyum Sertifikasyonu](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) uyarınca [Alt çekirdek 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) için gereklidir. Sertifikasyon; sentientleri sıralayan, derecelendiren, fiyatlandıran, eleyen ya da dışlayan veya kimlerin hangi yükleri taşıyıp hangi yararları elde edeceğine karar veren, maddi etkili her sisteme uygulanır. Buna uygunluk kuralları, model özellikleri, sıralama mantığı, platform politikaları, hükme bağlama ya da uygulama süreçleri ve benzer karar yöntemleri dâhildir Sertifikasyon uyumu doğrular.
 
 Bu tabanlar [İki Anayasal Amaca](core_00.000_preamble.md#two-constitutional-aims) hizmet eder:
 

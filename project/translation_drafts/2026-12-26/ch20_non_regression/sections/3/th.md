@@ -12,12 +12,12 @@
 
 - ต้นทาง
   - แหล่งขั้นต่ำ: ข้อจำกัด [บทที่สอง](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000), [ซับคอร์ 3-A ถึง 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [บทที่สี่](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) และ [บทที่สิบเก้า](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) นิยามรวม —
-  - [ความปลอดภัย (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [ความสมบูรณ์ทางญาณวิทยา](definitions/truth_and_publication.md#defo21-epistemic-integrity) (O/M/A/C หลักตาม
-  - [ความจริงและความครบถ้วนทางญาณวิทยา](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
-  - [ศักดิ์ศรีและสถานะทางศีลธรรมที่เท่าเทียม](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [ความเป็นผู้กระทำที่มีความหมาย](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) และขั้นต่ำที่เกี่ยวข้องตามข้อความบังคับ (
+  - [ความปลอดภัย (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [ความจริง (ข้อจำกัดตามรัฐธรรมนูญ)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [ความสมบูรณ์ทางญาณวิทยา](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) (O/M/A/C หลักตาม
+  - [ความจริงและความครบถ้วนทางญาณวิทยา](definitions/subcore_03.oversight_truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
+  - [ศักดิ์ศรีและสถานะทางศีลธรรมที่เท่าเทียม](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [ความเป็นผู้กระทำที่มีความหมาย](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) และขั้นต่ำที่เกี่ยวข้องตามข้อความบังคับ (
   - [นิยามบทที่ 3](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - ปลายทาง: [§4](#4-substantive-test-1--substantive-non-regression-validity) รายการการทดสอบเชิงเนื้อหา 1; [§5](#5-anti-evasion-clause) การกันการหลีกเลี่ยง.
 - อ่านร่วมกับ: [บทที่สี่](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) สำหรับรายละเอียดขั้นต่ำสิทธิ; [ซับคอร์ 3-A ถึง 3-C](subcore_03.010_definition_structure.md) สำหรับการตรวจสอบ ด่านสถานะ และการสังเกตที่อาจใช้จำกัดทางอ้อม.

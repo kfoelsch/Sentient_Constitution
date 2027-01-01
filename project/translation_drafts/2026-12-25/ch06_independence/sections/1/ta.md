@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
 
-- முன்னோடி: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight-constitutional); [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability).
+- முன்னோடி: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional); [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability).
 - பின்விளைவுகள்: [§3](#3-four-seat-constitutional-requirement) – [§10](#10-relationship-to-later-processes).
 - உடன் வாசிக்க:
   - [S3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification);
@@ -21,17 +21,17 @@
 
 <br>
 
-*எளிய சொற்களில்: அரசியலமைப்பு செயல்முறையையோ—ஏற்கெனவே அங்கீகரிக்கப்பட்ட அமைப்பு, நிறுவனம் அல்லது வரையறுக்கப்பட்ட முடிவெடுக்கும் களத்திற்குள் பங்குதாரர் நிலை முடிவையோ—நம்புவதற்கு, அதிலுள்ள பணிகள் பிரிக்கப்பட்டிருக்க வேண்டும். இந்த அடித்தளம் [அரசியலமைப்பு ஒப்பந்த அடுக்கிற்கும்](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer), [பங்குதாரர் அமைப்பு பங்கேற்பிற்கும்](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) பொருந்தும். முடிவை நாடும் உணர்வுள்ளவர், பதவி, AI அமைப்பு, பங்குதாரர் குழு அல்லது பிரதிநிதி, அதே நேரத்தில் சுயாதீனமானதாகக் கூறப்படும் சரிபார்ப்பை வழங்கவோ, அந்தச் சரிபார்ப்பின் அதிகாரப்பூர்வப் பதிவைக் கட்டுப்படுத்தவோ, அதற்கெதிரான சவாலைத் தீர்மானிக்கவோ முடியாது.*
+*எளிய சொற்களில்: அரசியலமைப்பு செயல்முறையையோ—ஏற்கெனவே அங்கீகரிக்கப்பட்ட அமைப்பு, நிறுவனம் அல்லது வரையறுக்கப்பட்ட முடிவெடுக்கும் களத்திற்குள் பங்குதாரர் நிலை முடிவையோ—நம்புவதற்கு, அதிலுள்ள பணிகள் பிரிக்கப்பட்டிருக்க வேண்டும். இந்த அடித்தளம் [அரசியலமைப்பு ஒப்பந்த அடுக்கிற்கும்](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer), [பங்குதாரர் அமைப்பு பங்கேற்பிற்கும்](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) பொருந்தும். முடிவை நாடும் உணர்வுள்ளவர், பதவி, AI அமைப்பு, பங்குதாரர் குழு அல்லது பிரதிநிதி, அதே நேரத்தில் சுயாதீனமானதாகக் கூறப்படும் சரிபார்ப்பை வழங்கவோ, அந்தச் சரிபார்ப்பின் அதிகாரப்பூர்வப் பதிவைக் கட்டுப்படுத்தவோ, அதற்கெதிரான சவாலைத் தீர்மானிக்கவோ முடியாது.*
 
 **நோக்கம்:** ஆறாம் அத்தியாயம் பொருளளவில் கட்டுப்படுத்தும் செயலின் பணிகளை கோருதல் அல்லது செயல்படுதல், சரிபார்த்தல், அதிகாரப்பூர்வ பதிவை வைத்தல், எதிர்ப்பைக் கேட்டல் என நான்கு இருக்கைகளில் பிரிக்கிறது.
 
 **பங்கு:**
 
-- இது அரசியலமைப்பு ஒப்பந்த அடுக்குக்கும் அமைப்பில் பங்குதாரர் பங்கேற்புக்கும் பொருந்தும். [அரசியலமைப்பு ஒப்பந்த அடுக்கிற்கும்](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [பங்குதாரர் அமைப்பு பங்கேற்பிற்கும்](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
+- இது அரசியலமைப்பு ஒப்பந்த அடுக்குக்கும் அமைப்பில் பங்குதாரர் பங்கேற்புக்கும் பொருந்தும். [அரசியலமைப்பு ஒப்பந்த அடுக்கிற்கும்](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [பங்குதாரர் அமைப்பு பங்கேற்பிற்கும்](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
 - மூன்றாம் அத்தியாயம் பொருளளவில் கட்டுப்படுத்தும் செயல் உள்ளிட்ட சொற்களை வரையறுக்கிறது. [அத்தியாயம் மூன்று](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
 - பிந்தைய ஒவ்வொரு அரசியலமைப்புச் செயல்முறையும் நான்கு இருக்கைகளை எவ்வாறு ஒதுக்கிப் பயன்படுத்துகிறது என்பதை விளக்க வேண்டும். பிந்தைய அத்தியாயம் பிரிப்பு, விலகல், பாதுகாப்பு, குழு அல்லது மறுஆய்வுக்கான கடுமையான நிபந்தனைகளைச் சேர்க்கலாம், §10 படி இவ்வத்தியாயத்தைச் சுருக்கக்கூடாது.
 
-**அத்தியாய வரம்பு:** மூன்றாம் அத்தியாயம் வரையறுக்கும் ஒவ்வொரு பொருளளவில் கட்டுப்படுத்தும் செயலுக்கும் இது பொருந்தும், அவற்றில் [பொருளளவில் கட்டுப்படுத்தும் ஒவ்வொரு செயலுக்கும்](definitions/governance_architecture.md#defa-s33-materially-binding-act)
+**அத்தியாய வரம்பு:** மூன்றாம் அத்தியாயம் வரையறுக்கும் ஒவ்வொரு பொருளளவில் கட்டுப்படுத்தும் செயலுக்கும் இது பொருந்தும், அவற்றில் [பொருளளவில் கட்டுப்படுத்தும் ஒவ்வொரு செயலுக்கும்](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act)
 
 - ஒரு முடிவு;
 - ஒரு அங்கீகாரம் அல்லது சான்றளிப்பு;
@@ -57,4 +57,4 @@
 
 சுயாதீன அமைப்பு எனப்படும் அமைப்பின் பொதுவான சுதந்திரத் தேவைகள் இங்கு உள்ளன [அத்தியாயம் ஏழு](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
 
-**வரம்புக்கு வெளியே:** இந்த அத்தியாயம் P வகுப்பு இயக்கும் தரப்புக்குப் பொருந்தாது. அதன் செயல்கள் [தனிப்பட்ட அலகு](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit), ஒரு உணர்வுள்ள உயிர், குடும்பம் அல்லது அனைவரும் தேர்ந்த குறுகிய தனியார் வட்டத்துக்குள் இருக்கும். பிறர் பின்பற்ற வேண்டிய அல்லது முடிவாக நம்பக்கூடிய செயல்களைச் செய்யும் தரப்பு CS-8.305 மற்றும் Subcore 8-A படி குறைந்தது L வகுப்பு. கணினியுடன் தனியொரு உயிருக்கு இரண்டாவது இருக்கையாளர் தேவையில்லை. பொருளளவில் கட்டுப்படுத்தும் செயல் செய்த நாளிலிருந்து நிபந்தனை பொருந்தும்.
+**வரம்புக்கு வெளியே:** இந்த அத்தியாயம் P வகுப்பு இயக்கும் தரப்புக்குப் பொருந்தாது. அதன் செயல்கள் [தனிப்பட்ட அலகு](definitions/subcore_03.oversight_materiality_and_scrutiny.md#domain-specific-materiality-private-unit), ஒரு உணர்வுள்ள உயிர், குடும்பம் அல்லது அனைவரும் தேர்ந்த குறுகிய தனியார் வட்டத்துக்குள் இருக்கும். பிறர் பின்பற்ற வேண்டிய அல்லது முடிவாக நம்பக்கூடிய செயல்களைச் செய்யும் தரப்பு CS-8.305 மற்றும் Subcore 8-A படி குறைந்தது L வகுப்பு. கணினியுடன் தனியொரு உயிருக்கு இரண்டாவது இருக்கையாளர் தேவையில்லை. பொருளளவில் கட்டுப்படுத்தும் செயல் செய்த நாளிலிருந்து நிபந்தனை பொருந்தும்.

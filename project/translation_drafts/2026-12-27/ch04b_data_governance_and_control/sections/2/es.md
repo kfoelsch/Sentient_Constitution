@@ -25,9 +25,9 @@ Un tipo dice qué son los datos, y la gobernanza dice qué puede hacer un sistem
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): componentes aplicables en este archivo:
-    - [Participación](definitions/apex_participation_leg.md#participation): los sintientes ven, exportan y borran sus datos;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): cada uso de datos es atribuible a un actor identificado;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): los sistemas de alto impacto publican una base de **tipo O** que cualquiera puede comprobar;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): los sintientes ven, exportan y borran sus datos;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): cada uso de datos es atribuible a un actor identificado;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): los sistemas de alto impacto publican una base de **tipo O** que cualquiera puede comprobar;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines, a los que sirve este archivo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): los sintientes controlan su identidad y sus datos;
     - [Continuidad](core_00.000_preamble.md#continuity): los datos críticos para la continuidad sobreviven al fin o cambio de un servicio;

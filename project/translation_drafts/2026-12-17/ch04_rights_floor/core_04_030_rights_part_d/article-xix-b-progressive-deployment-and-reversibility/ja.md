@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義（O · M · A · C）</span></strong></summary>
 
-- [可逆性](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
-- [リスク](definitions/safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/safety_resilience_emergency.md#risk-a) · [A](definitions/safety_resilience_emergency.md#risk-a) · [C](definitions/safety_resilience_emergency.md#risk-c)
-- [比例性](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [可逆性](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
+- [リスク](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#risk-c)
+- [比例性](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -42,4 +42,4 @@
   - 完全なロールバックができない場合に、失われたものを復元または補償すること。
 
   クラスLシステムでは、旧バージョンや復元可能なバックアップを保つだけで足りることがよくあります。
-- **リリースにより修復が不可能になり得る場合（全クラス）：** リリースが[不可逆的な害](definitions/harm_and_proportionality.md#defa16-irreversible-harm)を生じさせる、または権利下限その他の憲法上の要件の回復を永久に妨げる可能性がある場合、より厳格なリリース前予防措置なしに実施してはなりません。必要性、可逆的な選択肢が機能しない理由、リスクを封じ込める保護措置を示し、リリース前に影響を受ける利害関係者へ理由を書面で開示します。[第2章 §12.1](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles)（*中核的トレードオフ原則*）および第3章の[可逆性](definitions/safety_resilience_emergency.md#defc-s64-reversibility)に従います。
+- **リリースにより修復が不可能になり得る場合（全クラス）：** リリースが[不可逆的な害](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)を生じさせる、または権利下限その他の憲法上の要件の回復を永久に妨げる可能性がある場合、より厳格なリリース前予防措置なしに実施してはなりません。必要性、可逆的な選択肢が機能しない理由、リスクを封じ込める保護措置を示し、リリース前に影響を受ける利害関係者へ理由を書面で開示します。[第2章 §12.1](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles)（*中核的トレードオフ原則*）および第3章の[可逆性](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility)に従います。

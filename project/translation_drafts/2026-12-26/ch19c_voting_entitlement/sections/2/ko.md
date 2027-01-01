@@ -27,9 +27,9 @@
 
 - 전문:
   - [헌법의 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 담는 요소.
-    - [책무](definitions/apex_accountability_leg.md#accountability): 중대한 위법행위는 배상까지 기초 발언권을 보류할 수 있다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 발언권 제한은 개별적이며 검토 가능하다.
-    - [참여](definitions/apex_participation_leg.md#participation): 거주하는 모든 감각 주체는 기초 질문에 동등한 가중치로 투표한다.
+    - [책무](definitions/subcore_03.apex_accountability_leg.md#accountability): 중대한 위법행위는 배상까지 기초 발언권을 보류할 수 있다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 발언권 제한은 개별적이며 검토 가능하다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 거주하는 모든 감각 주체는 기초 질문에 동등한 가중치로 투표한다.
   - [두 헌법 목표](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목표.
     - [번영](core_00.000_preamble.md#flourishing): 감각 주체는 자신이 따르는 규칙에 실질적 발언권을 가진다.
     - [지속성](core_00.000_preamble.md#continuity): 권력자를 고착시키려고 유권자를 재구성할 수 없다.

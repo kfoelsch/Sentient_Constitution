@@ -25,7 +25,7 @@ Majelis terpilih menghadapi tekanan belanja prosiklus. Pendapatan berlimpah saat
 **Dasar:**
 
 - Pembukaan:
-  - [Tetrad konstitusional](core_00.000_preamble.md#constitutional-tetrad): [Akuntabilitas](definitions/apex_accountability_leg.md#accountability) and [Pengawasan](definitions/apex_oversight_leg.md#oversight), karena kondisi aset, biaya dan penarikan cadangan diterbitkan dan diaudit;
+  - [Tetrad konstitusional](core_00.000_preamble.md#constitutional-tetrad): [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability) and [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight), karena kondisi aset, biaya dan penarikan cadangan diterbitkan dan diaudit;
   - [Dua tujuan konstitusional](core_00.000_preamble.md#two-constitutional-aims): [Kesinambungan](core_00.000_preamble.md#continuity) and [Kemakmuran](core_00.000_preamble.md#flourishing), karena infrastruktur bersama terpelihara dan kemerosotan membangun kapasitas produktif tahan lama;
 - Bab Dua:
   - [Bab Dua §9.1 Kapasitas produktif](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

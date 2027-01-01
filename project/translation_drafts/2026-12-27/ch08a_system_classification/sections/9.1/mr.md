@@ -8,7 +8,7 @@
 <a id="91-where-a-challenge-goes"></a>
 #### 9.1 आव्हान कुठे जाते
 
-[क्षेत्रविशिष्ट महत्त्व](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) वर आधारित वर्गीकरण निष्कर्षाला त्यासाठी आधीपासून असलेल्या मार्गाने आव्हान दिले जाते. नवीन कार्यालय, मंच किंवा शुल्क जोडले जात नाही:
+[क्षेत्रविशिष्ट महत्त्व](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) वर आधारित वर्गीकरण निष्कर्षाला त्यासाठी आधीपासून असलेल्या मार्गाने आव्हान दिले जाते. नवीन कार्यालय, मंच किंवा शुल्क जोडले जात नाही:
 
 - **प्रणालीसाठी:** [CS-8.305 §7.4 प्रणाली वर्गीकरण नोंदीला आव्हान](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
 - **संस्थेसाठी:**

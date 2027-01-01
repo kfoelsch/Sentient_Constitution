@@ -35,7 +35,7 @@
 - **Via restringida:**
   - reformar, reviver, reinscrever ou operar a Parte Constituída dissolvida sob qualquer nome ou forma;
   - suas sucessoras, entidades controladas e qualquer entidade detida por interposta pessoa, fachada ou procurador pela qual a mesma atividade continuaria sob o mesmo centro de poder; e
-  - qualquer Parte Operadora que seja uma operação com qualquer delas sob o teste de controle comum em [Materialidade específica do domínio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). É a operação dissolvida continuando, demonstrada por qualquer destes fatos:
+  - qualquer Parte Operadora que seja uma operação com qualquer delas sob o teste de controle comum em [Materialidade específica do domínio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). É a operação dissolvida continuando, demonstrada por qualquer destes fatos:
     - os mesmos sencientes, cargo ou Parte Operadora podem dirigir ou anular o que a nova faz e podiam dirigir ou anular o que a dissolvida fazia; ou
     - a nova realiza a mesma atividade que a dissolvida, como partes de um só serviço.
   - O bloqueio acompanha atividade e controle, independentemente do nome. Mudar nome, forma, sede ou titular não exclui entidade dele ([Capítulo Treze §5.4 Autoridade contra evasão e de exame do controle](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).

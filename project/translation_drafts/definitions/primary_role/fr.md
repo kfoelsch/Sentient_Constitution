@@ -12,13 +12,13 @@ Brouillon de traduction assistée par IA, non révisé. Source anglaise `definit
   - [Chapitre Deux §17.9 Rôles principaux privés](../../../../../../../core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9) ;
   - [Chapitre Deux §17.7 Divulgation et récusation](../../../../../../../core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7) ; et
   - [Chapitre Sept §3 Ce qui rend un organisme indépendant](../../../../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*Pas de rôles doubles*).
-- Composante du groupe : [Architecture de la gouvernance, décentralisation et concentration](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Composante du groupe : [Architecture de la gouvernance, décentralisation et concentration](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - À lire avec :
-  - [Siège de vérification ou d’autorisation](../../../../z_subcore_definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat),
-  - [Siège de contestation](../../../../z_subcore_definitions/governance_architecture.md#defa-s31-contest-seat),
-  - [Partie intéressée](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
-  - [Gouvernance](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance), et
-  - [Institution](../../../../z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution).
+  - [Siège de vérification ou d’autorisation](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s39-verify-or-authorize-seat),
+  - [Siège de contestation](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s31-contest-seat),
+  - [Partie intéressée](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party),
+  - [Gouvernance](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance), et
+  - [Institution](../../../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution).
 - Couche : s’applique à la fois à la **Couche du contrat constitutionnel (CCL)** et à la **Participation au système des parties prenantes (SSP)** selon le [Préambule §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -39,11 +39,11 @@ Brouillon de traduction assistée par IA, non révisé. Source anglaise `definit
     - **Ne constitue pas une défense :** Un emploi ordinaire sans ce pouvoir n’établit pas un Rôle principal.
   - **Hors champ :** Un emploi ordinaire qui n’exerce pas ce pouvoir, le bénévolat et un service ponctuel tiré au sort pour une seule affaire ne sont pas des Rôles principaux. Un rôle occupé uniquement comme partie d’un autre Rôle principal dans la même institution, par exemple un siège de comité au sein de sa propre assemblée, fait partie de ce rôle et n’en constitue pas un second.
   - **Dépend de :**
-    - [Gouvernance](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance)
-    - [Institution](../../../../z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution)
+    - [Gouvernance](../../../../z_subcore_definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance)
+    - [Institution](../../../../z_subcore_definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s95-institution)
 <a id="primary-role-a"></a>
 - **Comment mesurer et évaluer**
-  - **Mesure principale :** [Famille de mesure de la responsabilité](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — sert à vérifier si la carte des sièges publiée par une institution indique les Rôles principaux d’après les pouvoirs réellement détenus par chaque siège.
+  - **Mesure principale :** [Famille de mesure de la responsabilité](../../../../z_subcore_definitions/subcore_03.apex_accountability_leg.md#measuring-accountability) — sert à vérifier si la carte des sièges publiée par une institution indique les Rôles principaux d’après les pouvoirs réellement détenus par chaque siège.
 
     **Évaluation principale :** Évaluer si :
     1. chaque siège a été classé d’après son pouvoir réel sur autrui, et non d’après son titre, sa rémunération ou l’étiquette donnée par l’institution ;

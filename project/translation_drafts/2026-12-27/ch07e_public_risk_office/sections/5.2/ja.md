@@ -8,7 +8,7 @@
 <a id="52-warnings-and-naming"></a>
 #### 5.2 警告と名称の明示
 
-事務局は、他者への信頼できる重大なリスクが見つかり、それに対処されていない場合に**警告**を公表する。リスクが信頼できる形で[不可逆的な害](definitions/harm_and_proportionality.md#defa16-irreversible-harm)または[存亡に関わるリスク](definitions/safety_resilience_emergency.md#defc-s63-existential-risk)に当たり、通常の審査が対応する前に発生し得る場合には、**緊急警告**を公表する。各警告は次のとおりとする。
+事務局は、他者への信頼できる重大なリスクが見つかり、それに対処されていない場合に**警告**を公表する。リスクが信頼できる形で[不可逆的な害](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm)または[存亡に関わるリスク](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk)に当たり、通常の審査が対応する前に発生し得る場合には、**緊急警告**を公表する。各警告は次のとおりとする。
 
 - **所見を示す。**
   - **リスクと要因。** リスク、その根本原因と相互依存する要因、調べた要因のうち重大と判断したものとそうでないもの、およびその理由。

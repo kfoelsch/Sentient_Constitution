@@ -29,7 +29,7 @@
   - تکرار؛
   - غفلت؛
   - وظیفه؛
-  - [وظیفه مقاومت](definitions/capture_and_resistance.md#defa-i2-duty-to-resist)؛ یا
+  - [وظیفه مقاومت](definitions/subcore_03.continuity_capture_and_resistance.md#defa-i2-duty-to-resist)؛ یا
   - طفره‌روی.
 - **آنچه سرشت می‌تواند انجام دهد.**
   - تنها وقتی جداگانه تأیید شده باشد می‌تواند دامنه، دقت بررسی، حفاظت‌ها و بازبینی را شکل دهد.

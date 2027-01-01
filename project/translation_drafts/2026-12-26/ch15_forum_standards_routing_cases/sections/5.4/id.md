@@ -9,7 +9,7 @@
 
 #### 5.4 Keberatan atas Catatan Sertifikasi
 
-Keberatan atas sertifikasi adalah [Perkara Peninjauan](definitions/forums_and_routing.md#defa215-review-case). Jalur dan forum untuk tiap jalur dijelaskan dalam [subinti 15-B §5 Jalur Gugatan Sertifikasi](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths). Jaminannya meliputi:
+Keberatan atas sertifikasi adalah [Perkara Peninjauan](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). Jalur dan forum untuk tiap jalur dijelaskan dalam [subinti 15-B §5 Jalur Gugatan Sertifikasi](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths). Jaminannya meliputi:
 
 - **Empat jalur ke forum:** jalur keberatan catatan yang dipublikasikan, jalur forum komponen, jalur utama integritas, dan jalur eskalasi adalah rute ke forum, bukan forum baru. Peninjauan internal operator, atestasi vendor, atau pengesahan teknis bukan jalur yang dipublikasikan.
 - **Waktu berjalan sejak diterima:** keberatan dicatat pada Catatan Sertifikasi, dan jendela tingkat menurut [Bab Enam belas §5 Penyelesaian Tepat Waktu, Tingkat Materialitas, dan Disiplin Anti-Penundaan](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) berjalan sejak penerimaannya.

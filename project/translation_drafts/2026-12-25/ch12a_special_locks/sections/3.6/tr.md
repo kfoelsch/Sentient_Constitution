@@ -35,7 +35,7 @@
 - **Kısıtlanan yol:**
   - dağıtılmış Oluşturulmuş Tarafı herhangi bir ad ya da biçimde yeniden kurmak, canlandırmak, kaydetmek veya işletmek;
   - haleflerini, kontrol edilen kuruluşlarını ve aynı faaliyetin aynı güç merkezi altında süreceği namına tutulan, paravan ya da vekil aracılığıyla tutulan her kuruluşu; ve
-  - [Alana Özgü Önemlilik](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) içindeki ortak kontrol testine göre bunlardan biriyle tek faaliyet oluşturan her İşletici Tarafı. Bu, şu olgulardan biriyle gösterilen dağıtılmış faaliyetin sürmesidir:
+  - [Alana Özgü Önemlilik](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) içindeki ortak kontrol testine göre bunlardan biriyle tek faaliyet oluşturan her İşletici Tarafı. Bu, şu olgulardan biriyle gösterilen dağıtılmış faaliyetin sürmesidir:
     - aynı varlıklar, makam ya da İşletici Taraf yeninin yaptığını yönlendirebilir veya geçersiz kılabilir ve dağıtılmış olanın yaptığını da yönlendirebilir veya geçersiz kılabilirdi; ya da
     - yeni olan, tek hizmetin parçaları olarak dağıtılmış olanla aynı faaliyeti yürütür.
   - Kilit faaliyeti ve kontrolü adı ne olursa olsun izler. Ad, biçim, merkez veya yetkili değişikliği kuruluşu kilidin dışına çıkarmaz ([Bölüm On Üç §5.4 Kaçınmayı önleme ve kontrolü inceleme yetkisi](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).

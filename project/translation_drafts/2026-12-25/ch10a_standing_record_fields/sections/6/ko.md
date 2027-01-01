@@ -31,7 +31,7 @@
 이러한 지위 기록에서
 
 - **요청할 수 있는 자:**
-  - 혼자 활동하는 존재는 자기 기여 기록을 요청하는 데 집단, 기관, [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) 또는 [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)이 필요 없다. 이 경우 다음과 같다.
+  - 혼자 활동하는 존재는 자기 기여 기록을 요청하는 데 집단, 기관, [System Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) 또는 [Institutional Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)이 필요 없다. 이 경우 다음과 같다.
     - **좌석:**
       - **요청자:** 본인이 대상자이자 청구자로 개시 좌석을 맡는다.
       - **본인 자료:** 본인의 설명, 로그와 사진은 입력이며 검증은 아니다.
@@ -54,12 +54,12 @@
     - **비참여자:** 수혜자, 이웃과 다른 비참여자가 [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents)에 따른 검증 자료로 확인을 제공한다.
     - **집단 자체 로그:** 이를 보관한 존재는 [Subcore 10-B §8.1 Recorder Statements Are Inputs](subcore_10.020_standing_assessment.md#81-recorder-statements-are-inputs)에 따라 기록자이자 증인이다.
   - 의존 기구의 보관자는 별도 검증 권한자가 검증한 것을 등록하고 보관한다.
-    - **두 좌석 모두 맡을 수 없는 자:** 보관자와 검증 권한자는 청구자이거나 청구자의 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) 안에 있어서는 안 된다.
+    - **두 좌석 모두 맡을 수 없는 자:** 보관자와 검증 권한자는 청구자이거나 청구자의 [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) 안에 있어서는 안 된다.
     - **한 기구, 두 좌석:** 동일 의존 기구는 감사 및 이의 제기가 가능한 독립 보호 장치를 갖춘 공표 헌장 역할 지도에 따라 두 좌석을 둘 수 있다.
     - **동일인 금지:** 어떤 권한자, 보관자 또는 존재도 같은 지위 기록에서 두 의무를 모두 수행할 수 없다.
 - **집단과 위반:**
   - 집단 자체의 지위는 구성원의 청구 조건이 아니다.
-    - **비공식 집단:** [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter)이나 [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter)이 없거나 기관이 아닌 집단도 구성원을 막지 않는다.
+    - **비공식 집단:** [System Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter)이나 [Institutional Charter](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter)이 없거나 기관이 아닌 집단도 구성원을 막지 않는다.
     - **각 참여자:** 집단 안팎에서 한 업무에 대해 개인 청구자로 인정을 구할 수 있다.
     - **기록 범위:** 참여자의 기여를 다루며 집단 지위는 다루지 않는다.
     - **예, 퀼트 모임:** 새로 온 난민에게 이불을 주는 모임의 각 제작자는 이불을 받는 기관 같은 독립 의존 기구의 검증을 받아 지위 기록을 요청할 수 있다. 모임에는 시스템 또는 기관 헌장이 필요 없다.
@@ -70,7 +70,7 @@
         - **영상은 입력:** 촬영자는 증인이다. 영상은 입력이며 그 자체로 검증이 아니고 존재만으로 사건을 열지 않는다([Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default)).
         - **영상 속 존재:** 대상자다. 기록 개시를 통지받고 어느 좌석도 맡을 수 없다([Subcore 10-B §7.4 No Self-Custody](subcore_10.020_standing_assessment.md#74-no-self-custody)).
       - **좌석:**
-        - **검증 좌석:** 기록에 의존할 공표된 권한이 있는 독립 기구로 지역 허가·안전 기구나 [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)의 심의기구가 해당한다. 촬영자와 술집 소유자가 청구자이거나 청구자의 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) 안에 있으면 제외된다.
+        - **검증 좌석:** 기록에 의존할 공표된 권한이 있는 독립 기구로 지역 허가·안전 기구나 [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)의 심의기구가 해당한다. 촬영자와 술집 소유자가 청구자이거나 청구자의 [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) 안에 있으면 제외된다.
         - **등록, 보관 및 이의:** 별도 보관자가 기록을 등록·보관하고 이의는 [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)에 따른 이의 좌석이나 심의기구로 가며 검증 기구로 돌아가지 않는다.
 - **부당한 진입 제한:**
   - 독립 의존 기구가 있는데 비공식 집단이 접근할 수 없는 공식 기관의 검증을 요구하는 장벽이나 절차는 [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)의 자의적 진입 제한에 해당한다.

@@ -53,7 +53,7 @@
       - [Madde XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*adalet kısıtları*);
       - [Madde XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*zamanında çözüm*).
 - **Okuma yardımcıları:**
-  - Birlikte okuyun: [*Statü Durumu, Katkı ve İhlal*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*kanonik tanıma yönlendirme*).
+  - Birlikte okuyun: [*Statü Durumu, Katkı ve İhlal*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*kanonik tanıma yönlendirme*).
   - Birlikte okuyun: [README.md](README.md) (*okuma sırası*); [doc_architecture.md](doc_architecture.md) (*benimsenmedikçe bağlayıcı olmayan editoryal haritalar*).
   - Çözümlü örnekler (kural eklemez): [CJS-14.105 Uygulama Örnekleri](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) içindeki her tam örnek Soru 1’de açılır, örneğin:
     - [CJS-14.105 §1 Çocuk İhmali / Bakım Görevi İhlali (A Düzeyi)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

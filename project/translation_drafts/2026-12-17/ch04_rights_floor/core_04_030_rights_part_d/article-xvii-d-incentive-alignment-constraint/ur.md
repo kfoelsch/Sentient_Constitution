@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [ترغیبات کی مطابقت](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [ترغیبات کی مطابقت](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [قابلِ اعتماد ہونا](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [قابلِ اعتماد ہونا](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [بامعنی خودمختاری](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [بامعنی خودمختاری](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [ترغیبات کی مطابقت](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [ترغیبات کی مطابقت](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [قابلِ اعتماد ہونا](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [قابلِ اعتماد ہونا](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [بامعنی خودمختاری](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [بامعنی خودمختاری](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -31,7 +31,7 @@
 
 یہ دفعہ اعتماد اور سلامتی کی ترغیبات پر حقوق کی سطح کی حدود مقرر کرتی ہے۔
 
-- **اعتماد کی ہم آہنگی:** جب ترغیبات قابل اعتماد ہونے میں ناکامی، خطرہ چھپانے، دھوکے یا خود مختاری کم کرنے کا مادی دباؤ ڈالیں تو نظام بنیادی طور پر نفاذ، بعد کی اصلاح یا صارف کی چوکسی پر انحصار نہ کرے۔ یہ کم از کم حد ہے۔ تفصیل باب سوم میں ترغیبات کی ہم آہنگی میں ہے۔ [ترغیبات کی ہم آہنگی](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment)
+- **اعتماد کی ہم آہنگی:** جب ترغیبات قابل اعتماد ہونے میں ناکامی، خطرہ چھپانے، دھوکے یا خود مختاری کم کرنے کا مادی دباؤ ڈالیں تو نظام بنیادی طور پر نفاذ، بعد کی اصلاح یا صارف کی چوکسی پر انحصار نہ کرے۔ یہ کم از کم حد ہے۔ تفصیل باب سوم میں ترغیبات کی ہم آہنگی میں ہے۔ [ترغیبات کی ہم آہنگی](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment)
 
 - **سلامتی کی ہم آہنگی:** حساس ہستیوں کو ان نظاموں سے محفوظ رہنے کا حق ہے جن کی ترغیبات متوقع نقصان پیدا کریں، مثلاً اعتبار گھٹانا، خطرہ چھپانا، معلومات بگاڑنا اور باخبر خود مختاری کم کرنا۔ براہ راست، تاخیری، بالواسطہ اور مجموعی اثرات شامل ہیں۔ اعتماد گھٹانے والے دباؤ کو اثر کے مطابق ظاہر، ڈیزائن، پابندی یا متقابل طریقوں سے کم اور XVII-A، XVII-B، XVIII، متعلقہ باب سوم اور مقررہ نفاذی ذمہ داریوں کے تحت حساب جانچ، اعتراض اور اصلاح کے تابع کرنا ہوگا۔
 

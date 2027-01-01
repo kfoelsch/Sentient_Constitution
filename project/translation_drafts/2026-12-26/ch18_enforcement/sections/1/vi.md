@@ -10,7 +10,7 @@
 
 *Nói đơn giản, các chương trước quyết định điều gì xảy ra và hệ quả, chương về diễn đàn nêu ai xét tranh chấp. Chương này bảo đảm mọi lệnh ràng buộc được ai đó thi hành đúng hạn và không thể bị né tránh.*
 
-**Mục đích:** Chương Mười tám (Thi hành) nêu cách thi hành [lệnh ràng buộc](definitions/accountability_and_redress.md#defa-s14-binding-order) của quy trình xác định vị thế, xem xét tại diễn đàn và chứng nhận, để lệnh chỉ được tính khi thực sự được thực hiện.
+**Mục đích:** Chương Mười tám (Thi hành) nêu cách thi hành [lệnh ràng buộc](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) của quy trình xác định vị thế, xem xét tại diễn đàn và chứng nhận, để lệnh chỉ được tính khi thực sự được thực hiện.
 
 **Vai trò:** Vị trí của chương này
 

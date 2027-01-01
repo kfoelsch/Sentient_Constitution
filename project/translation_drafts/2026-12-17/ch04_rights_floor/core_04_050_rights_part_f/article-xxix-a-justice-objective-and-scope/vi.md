@@ -15,16 +15,16 @@
   - [Chương Hai §3.3 Quy trình Chống Hạ thấp Phẩm giá](core_02.000_values_principles.md#33-anti-degrading-process) (2.000 §3.3), và
   - [§20 Áp dụng Tích hợp](core_02.050_governance_incentive_application.md#20-integrated-application).
 - Áp dụng tiếp: [Chương Mười Hai §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3) (*Vi phạm, Khắc phục và Phòng ngừa*); [Điều XXIX-B](#article-xxix-b-restriction-floors) (*Mức sàn Hạn chế*).
-- Đọc cùng: [Sự tàn ác](definitions/harm_and_proportionality.md#defa13-cruelty) (*nơi đặt định nghĩa Chương Ba về mức sàn chống tàn ác: tiêu chuẩn cấm lấy đau khổ làm mục đích*).
+- Đọc cùng: [Sự tàn ác](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) (*nơi đặt định nghĩa Chương Ba về mức sàn chống tàn ác: tiêu chuẩn cấm lấy đau khổ làm mục đích*).
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa (O · M · A · C)</span></strong></summary>
 
-- [Xét xử và Giải quyết Tranh chấp](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
-- [Sự tàn ác](definitions/harm_and_proportionality.md#defa13-cruelty) · [O](definitions/harm_and_proportionality.md#defa13-cruelty) · [M](definitions/harm_and_proportionality.md#cruelty-a) · [A](definitions/harm_and_proportionality.md#cruelty-a) · [C](definitions/harm_and_proportionality.md#cruelty-c)
-- [Khắc phục và Bồi hoàn](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [Trách nhiệm Giải trình](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
+- [Xét xử và Giải quyết Tranh chấp](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#adjudication-and-dispute-resolution-constitutional-c)
+- [Sự tàn ác](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#cruelty-c)
+- [Khắc phục và Bồi hoàn](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Trách nhiệm Giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
 
 </details>
 <br>
@@ -38,4 +38,4 @@
   - bảo đảm khắc phục bằng hoàn trả, bồi hoàn và thay đổi hành vi hoặc hệ thống;
   - khi khả thi, ngăn tái diễn bằng phục hồi, biện pháp bảo vệ và các kiểm soát bền vững khác;
   - theo **Tiểu lõi 10-B và 10-D** (*Standing Records và Đo lường Standing*), gắn công lao và hậu quả với đúng chủ thể, dựa trên chứng cứ được ghi trong hồ sơ chính thức.
-- **Mức sàn chống tàn ác:** Không được thực thi công lý nhằm lấy việc gây đau khổ làm mục đích tự thân. [Sự tàn ác](definitions/harm_and_proportionality.md#defa13-cruelty) là định nghĩa gốc tại Chương Ba.
+- **Mức sàn chống tàn ác:** Không được thực thi công lý nhằm lấy việc gây đau khổ làm mục đích tự thân. [Sự tàn ác](definitions/subcore_03.accountability_harm_and_proportionality.md#defa13-cruelty) là định nghĩa gốc tại Chương Ba.

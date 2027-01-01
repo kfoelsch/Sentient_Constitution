@@ -25,7 +25,7 @@
 **அடிப்படை:**
 
 - முகவுரை:
-  - [அரசியலமைப்பின் நான்கு கூறுகள்](core_00.000_preamble.md#constitutional-tetrad): [பொறுப்புக்கூறல்](definitions/apex_accountability_leg.md#accountability) மற்றும் [மேற்பார்வை](definitions/apex_oversight_leg.md#oversight), கட்டுப்படுத்தும் வெளிப்புற உறுதிகள் பொதுவாகவும் சரிபார்க்கக்கூடியதாகவும் இருப்பதால்;
+  - [அரசியலமைப்பின் நான்கு கூறுகள்](core_00.000_preamble.md#constitutional-tetrad): [பொறுப்புக்கூறல்](definitions/subcore_03.apex_accountability_leg.md#accountability) மற்றும் [மேற்பார்வை](definitions/subcore_03.apex_oversight_leg.md#oversight), கட்டுப்படுத்தும் வெளிப்புற உறுதிகள் பொதுவாகவும் சரிபார்க்கக்கூடியதாகவும் இருப்பதால்;
   - [இரண்டு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): [வளமை](core_00.000_preamble.md#flourishing) மற்றும் [தொடர்ச்சி](core_00.000_preamble.md#continuity), எல்லைகளையும் அரசு மாற்றங்களையும் கடந்தும் உணர்வுள்ள உயிர்கள் பாதுகாப்பையும் இயக்க உரிமைகளையும் பெறுவதால்;
 - இரண்டாம் அத்தியாயக் கொள்கைகள்:
   - [கடமைகளைப் பிரித்தல்](core_02.050_governance_incentive_application.md#173-separation-of-duties);

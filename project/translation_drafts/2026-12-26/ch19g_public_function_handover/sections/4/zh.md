@@ -24,7 +24,7 @@
 **移交何时开始：** 机构出现以下情形时，移交依规则自动启动：
 
 - **错过时限：** [第二章§15.7 错过时限时升级处理](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)规定的时限已过，工作尚未完成；
-- **超出能力：** 超过已公布的[能力阈值](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold)，自身后备及下述*后备办公室优先援助*借调的人员均无法及时恢复能力；
+- **超出能力：** 超过已公布的[能力阈值](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold)，自身后备及下述*后备办公室优先援助*借调的人员均无法及时恢复能力；
 - **无法公正行事：** 回避、冲突或可信的被操控指控使机构内无人可处理该事项；或
 - **停止：** 工作完成前被解散、暂停，或因撤回或退出联盟而失去采纳者。
 

@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">İz sürümü</span></strong></summary>
 
 - Önceki hüküm: [X-B Maddesi](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Yönetime katılım ve oy hakkı*).
-- Birlikte okuyun: [Duyarlılığı Dışlamama](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- Birlikte okuyun: [Duyarlılığı Dışlamama](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 </details>
 
@@ -24,5 +24,5 @@ Uygunluk açıkça veya gizlice yaşa bağlanamaz:
 
 - **Yaş engeli yok:** **Takvim yaşı veya yaşam evresi tek başına** uygunluğu ortadan kaldıramaz.
 - **İkamet yaş kuralı değildir:** [§6 Seçmen kitlesine katılma](#6-joining-the-electorate) içindeki ikamet süresi her duyarlı varlığa eşit uygulanır.
-- **Yeterlilik koşulları:** Yeterlilik, kapasite veya role uygunluk koşulları [**Maddi Hakkaniyet**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Orantılılık**](definitions/harm_and_proportionality.md#defa-i7-proportionality) ve [**Gereklilik**](definitions/harm_and_proportionality.md#defa-i6-necessity) dahil **Üçüncü Bölüm ve alt çekirdeğini** karşılamalı ve **gizli yaş ayrımcılığı** yapmamalıdır.
+- **Yeterlilik koşulları:** Yeterlilik, kapasite veya role uygunluk koşulları [**Maddi Hakkaniyet**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**Orantılılık**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) ve [**Gereklilik**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) dahil **Üçüncü Bölüm ve alt çekirdeğini** karşılamalı ve **gizli yaş ayrımcılığı** yapmamalıdır.
 - **Askıya alma ve geri verme:** Bu katılımın askıya alınması ve geri verilmesi aynı anayasal ve dahil ölçütler uyarınca **uygulanabilir statü kilidinin bağlanmasını ve kaldırılmasını izler**.

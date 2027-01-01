@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 (O · M · A · C)</span></strong></summary>
 
-- [監査可能性](definitions/transparency_and_audit.md#defo11-auditability) · [O](definitions/transparency_and_audit.md#defo11-auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [可逆性](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [監査可能性](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
+- [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [可逆性](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
 
 </details>
 
@@ -38,6 +38,6 @@
 
 重大な基準線の再設定は、ゲートが失敗した場合または採用移行が停滞した場合に、移行の節目、リスク前提、責任者、運用計画を更新する。正当な憲法上の権限と、記録された公開理由を要する。権利床の最低基準を保ち、憲法を適法に変更する手続の代わりにしてはならない。日程、責任者、資源は変更できるが、目標水準を引き下げたり、開始時の測定値をより都合のよいものに置き換えたり、記録済みのギャップを消去したりしてはならない。開始時の測定値を訂正できるのは、記録された測定誤差がある場合に限る。元の値を保存し、訂正を公表する。
 
-サブコア 8-Bに基づくシステム整合性認証、または章 10から章 17の資格・申立て適格性の仕組みが構造的に信頼できない場合、採用移行の基準線を再設定したり、改訂基準線で続行したりすることは不適合となる。指標はCI-4.275 §4およびCS-4.350 §5に示す。信頼性が損なわれている場合、見せかけの再計画より検証・測定の仕組みの修復を優先する。 · [システム整合認証](definitions/system_certification.md#defc-s81-system-alignment-certification) · [8-B システム整合認証](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [章 10–17 適格性の流れとフォーラム監督](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)
+サブコア 8-Bに基づくシステム整合性認証、または章 10から章 17の資格・申立て適格性の仕組みが構造的に信頼できない場合、採用移行の基準線を再設定したり、改訂基準線で続行したりすることは不適合となる。指標はCI-4.275 §4およびCS-4.350 §5に示す。信頼性が損なわれている場合、見せかけの再計画より検証・測定の仕組みの修復を優先する。 · [システム整合認証](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) · [8-B システム整合認証](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) · [章 10–17 適格性の流れとフォーラム監督](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)
 
 採用移行に関する重要な決定、遅延、撤回、基準線再設定の判断は、理由とリスクへの影響を含め、監査可能な状態に保たなければならない。文書には狭く正当化された機密保持制限のみを認め、遅延、撤回、継続の合憲性を評価できるだけの公開説明を残す。公開様式と証拠保全の実施はCI-6.215およびCI-4.275に従う。 · [CI-6.215](corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence)

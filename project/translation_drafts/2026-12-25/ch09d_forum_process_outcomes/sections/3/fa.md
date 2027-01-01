@@ -20,14 +20,14 @@
     - [فصل 16 §3.3 انجمن‌های نهادی](core_15.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) (16.000 §3.3);
     - [فصل 15 §6 انتقال، ادغام و منع داوری درباره خود](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (20.000 §6) (*قاعده منع داوری درباره خود میان انجمن‌ها*);
   - **سوابق اعمال:**
-    - [سابقه عمل ماهوی الزام‌آور](definitions/governance_architecture.md#defa-s34-materially-binding-act-record).
+    - [سابقه عمل ماهوی الزام‌آور](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record).
 - پایین‌دست:
   - [§4](#4-certification-outcomes);
   - [زیربخش 9-F §3](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record);
   - [زیربخش 9-F §4](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening);
   - [فصل 15](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (20.000).
 - همراه بخوانید:
-  - [نقشه نقش‌های منشور](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+  - [نقشه نقش‌های منشور](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map);
   - **CF-15.415** (*عملیات ارجاع، انتقال، پرسش‌های رأی و رفتار با نمایندگان*);
   - **CF-15.425** (*تضمین‌های یکپارچگی، عملیات ضد تسخیر و پشتیبانی منع داوری درباره خود*);
   - [زیربخش 6-A §8 منع تحقیق از خود](subcore_06.010_constitutional_lanes.md#8-no-self-investigation).

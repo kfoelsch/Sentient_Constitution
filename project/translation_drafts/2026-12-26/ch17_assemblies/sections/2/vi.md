@@ -16,9 +16,9 @@ Quy tắc chung và ngân sách ràng buộc mọi người nên phải được
 
 - Lời mở đầu:
   - [Bộ tứ hiến pháp](core_00.000_preamble.md#constitutional-tetrad): các thành tố mà chương này thể hiện:
-    - [Sự tham gia](definitions/apex_participation_leg.md#participation): các hữu thể có cảm giác chọn hội đồng, có thể đưa câu hỏi ra bỏ phiếu và xem từng lá phiếu;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): thành viên và hành pháp chịu trách nhiệm về hành vi trong mỗi Hồ sơ Hành vi và có thể bị thay thế;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): hội đồng chất vấn và bãi nhiệm hành pháp, còn các diễn đàn xem xét mọi hành vi của hội đồng;
+    - [Sự tham gia](definitions/subcore_03.apex_participation_leg.md#participation): các hữu thể có cảm giác chọn hội đồng, có thể đưa câu hỏi ra bỏ phiếu và xem từng lá phiếu;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): thành viên và hành pháp chịu trách nhiệm về hành vi trong mỗi Hồ sơ Hành vi và có thể bị thay thế;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): hội đồng chất vấn và bãi nhiệm hành pháp, còn các diễn đàn xem xét mọi hành vi của hội đồng;
   - [Hai mục tiêu hiến pháp](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà chương này phục vụ:
     - [Phát triển thịnh vượng](core_00.000_preamble.md#flourishing): quy tắc chung và ngân sách được lập gần cộng đồng chịu tác động;
     - [Tính liên tục](core_00.000_preamble.md#continuity): các tình trạng khẩn cấp theo loại kết thúc đúng hạn và bầu cử tiếp tục để quyền tự quản tồn tại qua khủng hoảng;

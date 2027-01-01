@@ -12,7 +12,7 @@
 
 - Üst dayanaklar: [§3](#3-four-seat-constitutional-requirement); [Yetkiyle Ölçeklenen Hesap Verebilirlik](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure); [XXXI. Madde](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Anayasal Yorum, İnceleme ve Ele Geçirmeyi Önleme Güvenceleri*).
 - Sonraki bölümler: [§5](#5-wrong-seat-routing); [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); Sekizinci Bölümdeki belgelendirme bileşeni rolleri; Dokuzuncu Bölümdeki kayıtların muhafazası; On İkinci Bölüm forumlarında kişinin kendi kararını incelemesini önleme.
-- Birlikte okuyun: [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line); operasyonel çıkar çatışması ve kişinin kendi kararını incelemesini önleme güvenceleri için [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Çıkar çatışması bütünlüğü, ele geçirmeyi ve yolsuzluğu önleme*) ve [CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Bütünlük güvenceleri, ele geçirmeyi önleme işlemleri ve kişinin kendi kararını incelemesini engelleme desteği*).
+- Birlikte okuyun: [Maddi Kontrol Hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line); operasyonel çıkar çatışması ve kişinin kendi kararını incelemesini önleme güvenceleri için [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Çıkar çatışması bütünlüğü, ele geçirmeyi ve yolsuzluğu önleme*) ve [CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Bütünlük güvenceleri, ele geçirmeyi önleme işlemleri ve kişinin kendi kararını incelemesini engelleme desteği*).
 
 </details>
 
@@ -22,11 +22,11 @@
 
 İşlevsel bağımsızlık etiketlere göre değil, fiilî yetki ve kontrole göre değerlendirilir. Aynı eylem bakımından:
 
-- doğrulama veya yetkilendirme koltuğu ile itiraz koltuğu, başlatan koltuğun [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line) dışında kalmalıdır;
+- doğrulama veya yetkilendirme koltuğu ile itiraz koltuğu, başlatan koltuğun [Maddi Kontrol Hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) dışında kalmalıdır;
 - eylemle kendi çıkarı belirlenen taraf, doğrulama veya yetkilendirme ya da itiraz koltuğunu üstlenmemelidir;
 - çıkar çatışması bulunan kayıt sorumlusu, çatışmaya karar vermek veya kaydı bırakmak yerine tam denetim iziyle birlikte kaydı yayımlanmış yedek sorumluya devretmelidir; ve
 - çekilme, eylem üzerindeki yetkiyi kaldırır; koltuğu talep edene, talep edenin raporlama hattına veya en yakındaki kişiye devretmez.
 
-İlgili eylem için [Maddi Kontrol Hattını](definitions/governance_architecture.md#defa-s48-material-control-line) izini sürün. Paylaşılan altyapı, idari destek veya atama geçmişi tek başına bu hattı oluşturmaz; ancak bu düzenlemeler uygulamada bağımsız muhakemeyi zedelememelidir.
+İlgili eylem için [Maddi Kontrol Hattını](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) izini sürün. Paylaşılan altyapı, idari destek veya atama geçmişi tek başına bu hattı oluşturmaz; ancak bu düzenlemeler uygulamada bağımsız muhakemeyi zedelememelidir.
 
 İkinci bir imza, göstermelik bir komite, kurum içi bir etiket veya araç tarafından oluşturulan bir tasdik; sözde denetleyenin yetkisi, kanıtlara erişimi, maddi kontrolden bağımsızlığı ya da gerçekten reddedip yönlendirme imkânı yoksa bağımsızlığı sağlamaz.

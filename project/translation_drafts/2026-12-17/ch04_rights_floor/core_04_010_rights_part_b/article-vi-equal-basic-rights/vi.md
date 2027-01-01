@@ -26,7 +26,7 @@ Các nguyên tắc của Điều này ràng buộc mọi hoạt động diễn g
 - **Không phân biệt đối xử** theo **Điều VI-C** (*Không phân biệt đối xử*)
 - **Khả năng tiếp cận** theo **Điều VI-D** (*Khả năng tiếp cận*)
 
-Các nguyên tắc này là yêu cầu để [Chứng nhận Liên kết Hệ thống](definitions/system_certification.md#defc-s81-system-alignment-certification) liên tục theo [Tiểu lõi 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) đối với mọi hệ thống có tác động vật chất và phân loại, xếp hạng, định giá, sàng lọc hoặc loại trừ hữu tri, hay quyết định hữu tri nào phải gánh chịu gánh nặng nào và nhận lợi ích nào, dù thông qua quy tắc đủ điều kiện, đặc tính mô hình, logic xếp hạng, chính sách nền tảng, quy trình xét xử hoặc thực thi, hay cách thức ra quyết định tương tự Chứng nhận xác minh sự liên kết.
+Các nguyên tắc này là yêu cầu để [Chứng nhận Liên kết Hệ thống](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) liên tục theo [Tiểu lõi 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) đối với mọi hệ thống có tác động vật chất và phân loại, xếp hạng, định giá, sàng lọc hoặc loại trừ hữu tri, hay quyết định hữu tri nào phải gánh chịu gánh nặng nào và nhận lợi ích nào, dù thông qua quy tắc đủ điều kiện, đặc tính mô hình, logic xếp hạng, chính sách nền tảng, quy trình xét xử hoặc thực thi, hay cách thức ra quyết định tương tự Chứng nhận xác minh sự liên kết.
 
 Các mức sàn này phục vụ [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims):
 

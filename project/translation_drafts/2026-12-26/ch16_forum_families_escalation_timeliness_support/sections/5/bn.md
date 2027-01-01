@@ -27,20 +27,20 @@
   - [§7 উত্তরণের শৃঙ্খল, সক্ষমতা ও জরুরি উত্তরাধিকার](#7-escalation-chain-capacity-and-emergency-succession) (*সময়সীমা পেরোলে সিদ্ধান্ত পর্যন্ত অনুসৃত শৃঙ্খল*).
 - চতুষ্ক পা: **সময়ানুবর্তিতা** (আড়াআড়ি বলবৎ); **অংশগ্রহণ** ও **তত্ত্বাবধান** (প্রবেশযোগ্য গ্রহণ ও প্রকাশিত মাইলফলক)। প্রাথমিক উদ্দেশ্য: **সমুন্নতি** ও **সাতত্য**।
 - সঙ্গে পড়ুন: সময়ানুবর্তিতা পরিমাপ পরিবার (*সময়মতো নিষ্পত্তি, বিলম্ব রোধ ও নিষ্পত্তির পথের শৃঙ্খলা*)।
-  - [বস্তুগত গুরুত্ব](definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-  - [সময়োচিত নিষ্পত্তি](definitions/accountability_and_redress.md#defa-s123-timely-resolution);
-  - [নিষ্পত্তির পথ দখল](definitions/capture_and_resistance.md#capture-of-resolution-pathways);
-  - [সাংবিধানিক দক্ষতা](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
+  - [বস্তুগত গুরুত্ব](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality);
+  - [সময়োচিত নিষ্পত্তি](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution);
+  - [নিষ্পত্তির পথ দখল](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways);
+  - [সাংবিধানিক দক্ষতা](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
 - দায়িত্বশীল ব্যবস্থাপক দ্বার (অ-কার্যকরী): বাধ্যতামূলক পরবর্তী-ধাপ বিবৃতি: [কার্যকরী দায়িত্বশীল ব্যবস্থাপক বিবৃতি (অনুচ্ছেদ XXV-C)](implementation/STEWARD_ENTRY_DOORS.md#delay)। সহায়ক নির্দেশক এটিকে সংকুচিত করতে পারে না।
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা (O · M · A · C)</span></strong></summary>
 
-- [সময়মতো সমাধান](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
-- [তাৎপর্য নির্ণয়](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [সমাধান-পথের দখল](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/capture_and_resistance.md#capture-of-resolution-pathways-c)
-- [সাংবিধানিক দক্ষতা](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/efficiency_capacity_dependency.md#constitutional-efficiency-c)
+- [সময়মতো সমাধান](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#timely-resolution-constitutional-c)
+- [তাৎপর্য নির্ণয়](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#materiality-determination-c)
+- [সমাধান-পথের দখল](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [O](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways) · [M](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [A](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-a) · [C](definitions/subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways-c)
+- [সাংবিধানিক দক্ষতা](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [O](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) · [M](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [A](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-a) · [C](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#constitutional-efficiency-c)
 
 </details>
 

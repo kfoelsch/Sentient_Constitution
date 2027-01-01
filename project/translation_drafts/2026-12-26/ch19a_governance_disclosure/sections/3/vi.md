@@ -12,7 +12,7 @@
 
 - Thượng nguồn: [Chương Mười chín Khế ước Hiến định, Tính Chính đáng, Ủy quyền và Quản trị Chăm lo](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship).
 - Đọc cùng:
-  - [Công bố Nền tảng Giám sát Công](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
+  - [Công bố Nền tảng Giám sát Công](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure);
   - [Lõi phụ 4-B §6 Nền tảng Loại O cho Hệ thống và Thiết chế Hạng A/B/C](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions); và
   - [CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways) (*Minh bạch, tham gia và lộ trình phản đối và dịch vụ có thể tiếp cận*).
 
@@ -36,7 +36,7 @@ Mỗi thiết chế công bố báo cáo quản trị chuẩn theo lịch cố �
   - kết quả bảo đảm bên ngoài; và
   - chế tài và hành động giám sát.
 
-**Cách công bố (Loại O):** với thiết chế **Hạng A**, **B** và **C**, Báo cáo Công bố Quản trị là phần của [Công bố Nền tảng Giám sát Công](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure):
+**Cách công bố (Loại O):** với thiết chế **Hạng A**, **B** và **C**, Báo cáo Công bố Quản trị là phần của [Công bố Nền tảng Giám sát Công](definitions/subcore_03.oversight_transparency_and_audit.md#defo15-public-oversight-baseline-disclosure):
 
 - **Công bố Loại O:** công bố dưới dạng dữ liệu **Loại O** theo [Lõi phụ 4-B §6 Nền tảng Loại O cho Hệ thống và Thiết chế Hạng A/B/C](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) và [Lõi phụ 4-C §5 Loại O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data), miễn phí trực tuyến không có tường phí nơi có hạ tầng công bố hợp pháp;
 - **Thay thế hợp pháp:** khi hồ sơ thô được bảo vệ hoặc ngoài nền tảng vẫn bị hạn chế, thiết chế công bố bản thay thế **Loại O** hợp pháp đầy đủ nhất có thể; và

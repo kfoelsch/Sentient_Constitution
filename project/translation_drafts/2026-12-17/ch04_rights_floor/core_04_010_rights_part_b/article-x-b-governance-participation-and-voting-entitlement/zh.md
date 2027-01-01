@@ -17,10 +17,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [参与者资格地位](definitions/standing.md#defa38-participant-standing) · [O](definitions/standing.md#defa38-participant-standing) · [M](definitions/standing.md#participant-standing-constitutional-a) · [A](definitions/standing.md#participant-standing-constitutional-a) · [C](definitions/standing.md#participant-standing-constitutional-c)
-- [利益相关者权重](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) · [O](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) · [M](definitions/collective_choice_and_association.md#stakeholder-weight-a) · [A](definitions/collective_choice_and_association.md#stakeholder-weight-a) · [C](definitions/collective_choice_and_association.md#stakeholder-weight-c)
-- [治理](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
-- [成文正当性机制](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) · [O](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) · [M](definitions/corpus_and_authority.md#documented-legitimacy-mechanism-a) · [A](definitions/corpus_and_authority.md#documented-legitimacy-mechanism-a) · [C](definitions/corpus_and_authority.md#documented-legitimacy-mechanism-c)
+- [参与者资格地位](definitions/subcore_03.accountability_standing.md#defa38-participant-standing) · [O](definitions/subcore_03.accountability_standing.md#defa38-participant-standing) · [M](definitions/subcore_03.accountability_standing.md#participant-standing-constitutional-a) · [A](definitions/subcore_03.accountability_standing.md#participant-standing-constitutional-a) · [C](definitions/subcore_03.accountability_standing.md#participant-standing-constitutional-c)
+- [利益相关者权重](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) · [O](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s62-stakeholder-weight) · [M](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-weight-a) · [A](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-weight-a) · [C](definitions/subcore_03.participation_collective_choice_and_association.md#stakeholder-weight-c)
+- [治理](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
+- [成文正当性机制](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) · [O](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) · [M](definitions/subcore_03.integrative_corpus_and_authority.md#documented-legitimacy-mechanism-a) · [A](definitions/subcore_03.integrative_corpus_and_authority.md#documented-legitimacy-mechanism-a) · [C](definitions/subcore_03.integrative_corpus_and_authority.md#documented-legitimacy-mechanism-c)
 
 </details>
 
@@ -31,12 +31,12 @@
 本条涵盖两个方面：谁有权投票，以及对最重大的问题投票时选票权重相同的规则。
 
 - **投票权：** 感知者有权参与**治理投票**及其他决定如何授予权力的**集体约束性选择**。具体规定见[20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility)。
-  - **谁可以投票：** 任何符合已公布资格标准的人都可以投票。唯一例外是[资格冻结](definitions/standing.md#defa311-standing-lock)明确禁止其参与治理投票，并且该冻结依照**第四章第XXVIII-F条**(*违规与地位锁定*)及**第XXVIII-G条**(*投票与特别锁定*)实施。
+  - **谁可以投票：** 任何符合已公布资格标准的人都可以投票。唯一例外是[资格冻结](definitions/subcore_03.accountability_standing.md#defa311-standing-lock)明确禁止其参与治理投票，并且该冻结依照**第四章第XXVIII-F条**(*违规与地位锁定*)及**第XXVIII-G条**(*投票与特别锁定*)实施。
   - 有感知能力者在共同体连续居住一年后进入选民名单。无论年龄、载体或出身，期限对所有人相同，且不延迟任何其他权利。 [20 §6.1](core_18.000_governance.md#61-entitlement-and-eligibility).
   - **不同于利益相关者的发言权：** 此项投票权有别于利益相关者对既有系统运行方式的发言权；后者由[**第四章第X-C条**](#article-x-c-stakeholder-role-and-participation-rights)（*利益相关者角色与参与权利*）规定。对其中一项的冻结，不会冻结另一项。
-  - **本地规则：** 每个采纳方自身授予权力的成文程序（即其[成文正当性机制](definitions/corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)）以及指定所有者设定的任何附加标准，与本项权利并行适用；但不得缩减此项权利。
-- **重大问题上的平等投票权：** 有些决定奠定根本基础——谁拥有治理权、如何合法授予该权力，以及其范围和长期条件为何。**第三章**将这些决定称为[根本性宪法选择](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)。对此类决定，适用**政治平等底线**：
+  - **本地规则：** 每个采纳方自身授予权力的成文程序（即其[成文正当性机制](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism)）以及指定所有者设定的任何附加标准，与本项权利并行适用；但不得缩减此项权利。
+- **重大问题上的平等投票权：** 有些决定奠定根本基础——谁拥有治理权、如何合法授予该权力，以及其范围和长期条件为何。**第三章**将这些决定称为[根本性宪法选择](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)。对此类决定，适用**政治平等底线**：
   - 共同体中有投票资格的每个感知者均享有平等的一票。
-  - 依第三章定义，一个[有感知能力者](definitions/sentience_and_personhood.md#defp17-sentient)是一个独立主体，拥有一票。在多处运行或通过分支行动不会增加票数。.
-  - 不得以年龄、基质（感知者所处的身体或系统类型）或血脉（祖先或来源）改变选票权重。这符合**第四章第VI-C条**（*不歧视*）及**第三章**的*感知者不得排除*原则。 [不得因感知能力而排除](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-  - **平等选票规则的边界：** 本规则适用于建立权力体系并授予其权限。一旦系统、机构或决策领域得到适当设立，其[治理](definitions/governance_architecture.md#defa-s43-governance)中作出的影响权利的决定——包括其结构、规则、权力分配和程序——遵循通常的**利益相关者权重**规则，即每个利益相关者的发言权与决定对其影响的程度相称。
+  - 依第三章定义，一个[有感知能力者](definitions/subcore_03.participation_sentience_and_personhood.md#defp17-sentient)是一个独立主体，拥有一票。在多处运行或通过分支行动不会增加票数。.
+  - 不得以年龄、基质（感知者所处的身体或系统类型）或血脉（祖先或来源）改变选票权重。这符合**第四章第VI-C条**（*不歧视*）及**第三章**的*感知者不得排除*原则。 [不得因感知能力而排除](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+  - **平等选票规则的边界：** 本规则适用于建立权力体系并授予其权限。一旦系统、机构或决策领域得到适当设立，其[治理](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance)中作出的影响权利的决定——包括其结构、规则、权力分配和程序——遵循通常的**利益相关者权重**规则，即每个利益相关者的发言权与决定对其影响的程度相称。

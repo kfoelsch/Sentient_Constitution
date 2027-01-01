@@ -43,9 +43,9 @@
 
 **适用于各分条的原则.** 第III-A条至III-F条各将第二章的三项原则应用于各自领域。
 
-- **公平获取**（[§3.1 公平](core_02.000_values_principles.md#31-fairness)）：不得因[受保护特征](definitions/community_and_fairness.md#defp-s33-protected-characteristics)、其[代理指标](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact)或任意分类而阻断通往本条所保护事物的途径、抬高价格或使之偏斜。
-- **无障碍性**（[§5.2 通俗语言可及性](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)）：有感知者必须能够借助所需的[无障碍性](definitions/community_and_fairness.md#defp-i1-accessibility)理解并实际使用这些途径。仅有纸面上的机会不够。
-- **限制**（[§7.1 限制纪律](core_02.000_values_principles.md#71-limitation-discipline)）：任何限制或差别待遇都必须[必要](definitions/harm_and_proportionality.md#defa-i6-necessity)且[相称](definitions/harm_and_proportionality.md#defa-i7-proportionality)，在可能时可逆，并接受监督。
+- **公平获取**（[§3.1 公平](core_02.000_values_principles.md#31-fairness)）：不得因[受保护特征](definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics)、其[代理指标](definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-disparate-impact)或任意分类而阻断通往本条所保护事物的途径、抬高价格或使之偏斜。
+- **无障碍性**（[§5.2 通俗语言可及性](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)）：有感知者必须能够借助所需的[无障碍性](definitions/subcore_03.participation_community_and_fairness.md#defp-i1-accessibility)理解并实际使用这些途径。仅有纸面上的机会不够。
+- **限制**（[§7.1 限制纪律](core_02.000_values_principles.md#71-limitation-discipline)）：任何限制或差别待遇都必须[必要](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)且[相称](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality)，在可能时可逆，并接受监督。
 
 - 合法的财政和分配机制，包括转移支付、实物供给或混合设计，不规定单一资助模式。
 - 关于资格、领取支持所需居住地，以及成本随时间变化时如何更新福利水平的规则。
@@ -54,4 +54,4 @@
 
 **财政导向：** 费用和收费不得削弱生存相关投入的最低获取。详细财政导向由本条列出的实施文本规定。
 
-**依赖系统：** 有感知者高度依赖的一些系统控制生存必需品、身体维护和医疗服务或工作条件的获取。它们可以提供、分发、定价、托管或切断这些内容。[子核心 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)下的[系统对齐认证](definitions/system_certification.md#defc-s81-system-alignment-certification)适用于这些系统。其运作不得缩减本条的权利底线。
+**依赖系统：** 有感知者高度依赖的一些系统控制生存必需品、身体维护和医疗服务或工作条件的获取。它们可以提供、分发、定价、托管或切断这些内容。[子核心 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)下的[系统对齐认证](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification)适用于这些系统。其运作不得缩减本条的权利底线。

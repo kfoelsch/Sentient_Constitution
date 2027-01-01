@@ -16,9 +16,9 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)中本章承担的部分：
-    - [参与](definitions/apex_participation_leg.md#participation)：每项变更在生效前均公开并可提出异议；
-    - [问责](definitions/apex_accountability_leg.md#accountability)：每项变更均可追溯至提案者和批准者；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：变更接受公开审查，不得秘密制定；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：每项变更在生效前均公开并可提出异议；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：每项变更均可追溯至提案者和批准者；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：变更接受公开审查，不得秘密制定；
   - [宪法两大目标](core_00.000_preamble.md#two-constitutional-aims)均由本章服务：
     - [福祉繁荣](core_00.000_preamble.md#flourishing)：宪法可为有感知者改善，同时不失其信任；
     - [延续性](core_00.000_preamble.md#continuity)：公平的变更方式使文本延续而不受破坏；

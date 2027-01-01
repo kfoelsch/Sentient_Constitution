@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- En amont: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [Surveillance](definitions/apex_oversight_leg.md#oversight-constitutional); [Responsabilité](definitions/apex_accountability_leg.md#accountability).
+- En amont: [2 §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight-constitutional); [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability).
 - En aval: [§3](#3-four-seat-constitutional-requirement) – [§10](#10-relationship-to-later-processes).
 - Lire avec:
   - [S3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification);
@@ -21,17 +21,17 @@
 
 <br>
 
-*En termes simples : avant de pouvoir faire confiance à un processus constitutionnel – ou à une décision au niveau des parties prenantes au sein d’un système, d’une institution ou d’un domaine de décision limité –, les emplois qui s’y trouvent doivent être séparés. Ce plancher s'applique à la fois au [Couche de contrat constitutionnel](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) et à [Participation au système des parties prenantes](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight). Un bureau sensible, un système d’IA, un organisme de parties prenantes ou un représentant cherchant un résultat ne peut pas non plus fournir le contrôle prétendument indépendant, contrôler le dossier officiel de ce contrôle ou décider de sa contestation.*
+*En termes simples : avant de pouvoir faire confiance à un processus constitutionnel – ou à une décision au niveau des parties prenantes au sein d’un système, d’une institution ou d’un domaine de décision limité –, les emplois qui s’y trouvent doivent être séparés. Ce plancher s'applique à la fois au [Couche de contrat constitutionnel](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) et à [Participation au système des parties prenantes](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight). Un bureau sensible, un système d’IA, un organisme de parties prenantes ou un représentant cherchant un résultat ne peut pas non plus fournir le contrôle prétendument indépendant, contrôler le dossier officiel de ce contrôle ou décider de sa contestation.*
 
 **Objet:** Le chapitre Six sépare les tâches d’un acte matériellement contraignant entre quatre sièges : demander ou agir, vérifier, conserver le registre officiel et entendre la contestation.
 
 **Rôle:**
 
-- Il s’applique à la couche du contrat constitutionnel et à la participation des parties prenantes au système. [Couche de contrat constitutionnel](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [Participation au système des parties prenantes](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
+- Il s’applique à la couche du contrat constitutionnel et à la participation des parties prenantes au système. [Couche de contrat constitutionnel](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i4-constitutional-contract-layer) · [Participation au système des parties prenantes](definitions/subcore_03.participation_collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight)
 - Le chapitre Trois définit ses termes, dont Acte matériellement contraignant. [Chapitre Trois](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
 - Chaque processus constitutionnel ultérieur doit expliquer comment il attribue et utilise les quatre sièges. Un chapitre ultérieur peut imposer des exigences plus strictes de séparation, récusation, garde, composition du collège ou révision, sans restreindre ce chapitre selon §10.
 
-**Portée du chapitre:** Ce chapitre s’applique à chaque [Acte matériellement contraignant](definitions/governance_architecture.md#defa-s33-materially-binding-act) défini au chapitre Trois, notamment
+**Portée du chapitre:** Ce chapitre s’applique à chaque [Acte matériellement contraignant](definitions/subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) défini au chapitre Trois, notamment
 
 - une décision;
 - une autorisation ou une certification;
@@ -57,4 +57,4 @@ Les sièges du présent chapitre définissent qui peut faire quoi pour un acte d
 
 Les exigences générales d’indépendance d’un organisme nommé Organisme indépendant figurent au [Chapitre Sept](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
 
-**Hors portée:** Ce chapitre ne s’applique pas à une Partie opérante de classe P. Ses actes restent dans son [unité privée](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit), un seul être sensible, un ménage ou un cercle privé étroit dont tous les membres ont choisi de faire partie. Une Partie opérante dont les actes doivent être suivis ou peuvent être tenus pour acquis relève au moins de la classe L selon CS-8.305 et Subcore 8-A. Un être sensible seul avec un ordinateur n’a pas besoin d’un second titulaire. L’exigence s’applique dès le jour où la Partie accomplit un Acte matériellement contraignant.
+**Hors portée:** Ce chapitre ne s’applique pas à une Partie opérante de classe P. Ses actes restent dans son [unité privée](definitions/subcore_03.oversight_materiality_and_scrutiny.md#domain-specific-materiality-private-unit), un seul être sensible, un ménage ou un cercle privé étroit dont tous les membres ont choisi de faire partie. Une Partie opérante dont les actes doivent être suivis ou peuvent être tenus pour acquis relève au moins de la classe L selon CS-8.305 et Subcore 8-A. Un être sensible seul avec un ordinateur n’a pas besoin d’un second titulaire. L’exigence s’applique dès le jour où la Partie accomplit un Acte matériellement contraignant.

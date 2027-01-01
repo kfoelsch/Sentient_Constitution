@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Định nghĩa (O · M · A · C)</span></strong></summary>
 
-- [Không để rơi vào tình trạng vô quốc tịch](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Không để rơi vào tình trạng vô quốc tịch](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 <br>
@@ -36,10 +36,10 @@ Quyền chỉ có hiệu lực nếu có chính quyền hoặc cộng đồng c�
 - **Bảo đảm:** Không sentient nào được bị đặt vào tình trạng không có chế độ sẽ:
   - công nhận Mức sàn Quyền cơ bản của họ;
   - xét xử standing theo **Điều XXVIII** (*Standing và Tình trạng Tham gia*); và
-  - cung cấp các con đường [Khắc phục và Bồi hoàn](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
+  - cung cấp các con đường [Khắc phục và Bồi hoàn](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation).
 
-Mỗi chức năng phải có thật, không chỉ trên hình thức: sentient tiếp cận được thông qua một diễn đàn sẽ lắng nghe họ. Đây là **mức sàn công nhận không có khoảng trống chế độ**, áp dụng theo [Không loại trừ Sentient](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
-- **Công nhận không phải tiếp nhận hay quốc tịch:** Công nhận nghĩa là một chế độ chịu trách nhiệm cho ba chức năng trên. Bản thân việc công nhận không cho sentient quyền cư trú, được tiếp nhận hoặc có đầy đủ quyền chính trị lãnh thổ địa phương trong chế độ đó, phù hợp với khái niệm Chương Ba [công nhận so với tiếp nhận](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting). Điều mà việc công nhận bảo đảm về tham gia và đóng góp không phụ thuộc địa lý được nêu tại **Điều XXV-E** (*Sentient được Công nhận và Tham gia Phi Lãnh thổ*).
+Mỗi chức năng phải có thật, không chỉ trên hình thức: sentient tiếp cận được thông qua một diễn đàn sẽ lắng nghe họ. Đây là **mức sàn công nhận không có khoảng trống chế độ**, áp dụng theo [Không loại trừ Sentient](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- **Công nhận không phải tiếp nhận hay quốc tịch:** Công nhận nghĩa là một chế độ chịu trách nhiệm cho ba chức năng trên. Bản thân việc công nhận không cho sentient quyền cư trú, được tiếp nhận hoặc có đầy đủ quyền chính trị lãnh thổ địa phương trong chế độ đó, phù hợp với khái niệm Chương Ba [công nhận so với tiếp nhận](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting). Điều mà việc công nhận bảo đảm về tham gia và đóng góp không phụ thuộc địa lý được nêu tại **Điều XXV-E** (*Sentient được Công nhận và Tham gia Phi Lãnh thổ*).
 
 **Những điều không bao gồm:**
 

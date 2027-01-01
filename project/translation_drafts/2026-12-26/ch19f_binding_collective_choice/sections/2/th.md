@@ -25,9 +25,9 @@
 
 - อารัมภบท
   - [องค์ประกอบสี่ประการของรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) องค์ประกอบที่ไฟล์นี้รองรับ
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability) ทุกทางเลือกที่ผูกพันทิ้งบันทึกผลที่ตรวจได้
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight) ผลเปิดให้ตรวจสอบอย่างอิสระ
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation) ผู้ได้รับผลกระทบต้องได้รับการรับฟังก่อนการเลือกที่ผูกพัน
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability) ทุกทางเลือกที่ผูกพันทิ้งบันทึกผลที่ตรวจได้
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight) ผลเปิดให้ตรวจสอบอย่างอิสระ
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation) ผู้ได้รับผลกระทบต้องได้รับการรับฟังก่อนการเลือกที่ผูกพัน
   - [จุดมุ่งหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims) ทั้งสองจุดมุ่งหมายที่ไฟล์นี้รองรับ
     - [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing) ผู้มีความรู้สึกมีส่วนออกเสียงอย่างเป็นธรรมในการเลือกที่ผูกพันตน
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity) ข้อพิพาทยุติผ่านกระบวนการที่ทุกฝ่ายไว้วางใจได้

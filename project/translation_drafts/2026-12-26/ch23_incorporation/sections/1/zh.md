@@ -11,19 +11,19 @@
 <summary><strong><span style="color: #2563eb;">脉络</span></strong></summary>
 
 - 上游：
-  - [**文献集**](definitions/corpus_and_authority.md#defi13-corpus) (*实施文献集列举和保管框架*);
-  - [**实质性**](definitions/materiality_and_scrutiny.md#defo-s16-materiality) 与
-  - [**实质影响**](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) 在
+  - [**文献集**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) (*实施文献集列举和保管框架*);
+  - [**实质性**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) 与
+  - [**实质影响**](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact) 在
   - [第三章](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) (*第3节引用*);
   - [第二章](core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) (2.040) (
-  - [**安全（宪法约束）**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [**真相（宪法约束）**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), 比例性、必要性、系统评估).
+  - [**安全（宪法约束）**](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [**真相（宪法约束）**](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint), 比例性、必要性、系统评估).
 - 下游参照： [§3 保管、版本与操作效力](#3-custody-editions-and-operative-effect) (*实施内容、固定版本及保管者*); [§4 保障措施](#4-safeguards) (*防偏移和防规避规则*); [§5 采纳框架与权限范围](#5-adoption-framing-and-scope-of-authority) (*采纳与管辖权的描述方式*).
 - 参阅：
   - [第四章](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) (*权利底线解释边界*);
-  - [权力结构与内部层级](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)、
-  - [信任](definitions/stewardship_and_trust.md#defc41-trust), 与
-  - [可信度](definitions/stewardship_and_trust.md#defc43-trustworthiness) 在
+  - [权力结构与内部层级](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)、
+  - [信任](definitions/subcore_03.continuity_stewardship_and_trust.md#defc41-trust), 与
+  - [可信度](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) 在
   - [第三章](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000);
   - [第二章 §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*冲突程序，此处不再重述*);
   - [子核心10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) 与
@@ -42,11 +42,11 @@
 
 **作用：** 本章使实施文件产生效力。在采纳有效时：
 
-- 指定的**实施文本**文件中，[**文献集**](definitions/corpus_and_authority.md#defi13-corpus)条目（[第三章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)）列出的文件作为**权威实施文本**对其涵盖的义务具有约束力。
+- 指定的**实施文本**文件中，[**文献集**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus)条目（[第三章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)）列出的文件作为**权威实施文本**对其涵盖的义务具有约束力。
 - 这些文件提供实施本宪法的细节。应依**第二章**阅读，不得取代宪法。
 - 为便于编排将文件合并为一份文档，**不会**改变其地位，前提是仍列于该清单。
 - 在本卷册任何位置引用**第二十三章**或纳入文件，均只援引对应的**已采纳**义务，且仅限于**适用之处**和**明确的采纳范围内**。
-- [子核心](definitions/corpus_and_authority.md#subcore)**不是**实施文本。它是本宪法的一部分，无需单独纳入即约束每个采纳者，并与其所属章节固定于同一版本。
+- [子核心](definitions/subcore_03.integrative_corpus_and_authority.md#subcore)**不是**实施文本。它是本宪法的一部分，无需单独纳入即约束每个采纳者，并与其所属章节固定于同一版本。
 
 **本章范围：**包括以下事项。
 

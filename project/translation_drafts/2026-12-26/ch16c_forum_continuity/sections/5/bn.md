@@ -14,7 +14,7 @@
 
 - জরুরি বিষয়ের গ্রহণ
 - জরুরি অন্তর্বর্তী প্রতিকারের কর্তৃত্ব
-- অধিকার-ন্যূনতম, [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation) ও নিরাপত্তার জন্য গুরুত্বপূর্ণ মামলা চিহ্নিত করার মতো নির্দেশনা বা বাছাই
-- [প্রমাণ সংরক্ষণ](definitions/transparency_and_audit.md#defo13-evidence-preservation) অনুযায়ী রেকর্ড সংরক্ষণ ও হেফাজতের শৃঙ্খল
+- অধিকার-ন্যূনতম, [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ও নিরাপত্তার জন্য গুরুত্বপূর্ণ মামলা চিহ্নিত করার মতো নির্দেশনা বা বাছাই
+- [প্রমাণ সংরক্ষণ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) অনুযায়ী রেকর্ড সংরক্ষণ ও হেফাজতের শৃঙ্খল
 - জরুরি আদেশে আপত্তির উপায়
 - সম্ভব হলে সাধারণ ফোরাম পর্যালোচনা ফেরানোর পথ।

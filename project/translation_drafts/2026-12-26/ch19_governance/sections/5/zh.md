@@ -15,21 +15,21 @@
   - [5.1](#51-stewardship-direction)、
   - [5.2](#52-ecosystem-value-orientation)及
   - [5.3](#53-public-institutions-supporting-stewardship)；管护要求的权威定义见
-  - [战略管护义务](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)、
-  - [审查与纠正义务](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)、
-  - [减轻负担义务](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)及
-  - [管护失败](definitions/stewardship_and_trust.md#defc37-stewardship-failure)，通过以下复合定义组理解
-  - [**Def.C3** 管护、治理纪律与共享系统能力复合定义组](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)，包括交叉引用
+  - [战略管护义务](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)、
+  - [审查与纠正义务](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)、
+  - [减轻负担义务](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)及
+  - [管护失败](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)，通过以下复合定义组理解
+  - [**Def.C3** 管护、治理纪律与共享系统能力复合定义组](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)，包括交叉引用
   - [第二章第12.3节](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden)（2.020第12.3节）及（
-  - [可避免负担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)；
-  - [生产能力](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)；
-  - [宪法效率](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)）），在适用时参阅。
+  - [可避免负担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)；
+  - [生产能力](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity)；
+  - [宪法效率](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)）），在适用时参阅。
 - 参阅：
   - [第四章](core_04.000_rights_part_a.md#chapter-four-foundational-rights)（4.000）的权利底线；
   - [第三章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)（3.000）中的
-  - [生产能力](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)、
-  - [宪法效率](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)、
-  - [可避免负担](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)及正文列出的管护义务定义。
+  - [生产能力](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s24-productive-capacity)、
+  - [宪法效率](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)、
+  - [可避免负担](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)及正文列出的管护义务定义。
 </details>
 
 <br>
@@ -42,9 +42,9 @@
 
 这种一致性跨时间、分类层级和联邦边界适用，须处于本章第3节规定的**获授权规则制定范围内**。
 
-本节的管护要求载于**第三章**以下标题，对授权范围内的管护者具有约束力。**战略管护义务**与**管护失败**须通过[管护、治理纪律与共享系统能力](definitions/stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)复合定义组一并理解。
+本节的管护要求载于**第三章**以下标题，对授权范围内的管护者具有约束力。**战略管护义务**与**管护失败**须通过[管护、治理纪律与共享系统能力](definitions/subcore_03.continuity_stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity)复合定义组一并理解。
 
-- [**战略管护义务**](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
-- [**审查与纠正义务**](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
-- [**减轻负担义务**](definitions/efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
-- [**管护失败**](definitions/stewardship_and_trust.md#defc37-stewardship-failure)
+- [**战略管护义务**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc38-strategic-stewardship-obligation)
+- [**审查与纠正义务**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc34-review-and-correction-duty)
+- [**减轻负担义务**](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty)
+- [**管护失败**](definitions/subcore_03.continuity_stewardship_and_trust.md#defc37-stewardship-failure)

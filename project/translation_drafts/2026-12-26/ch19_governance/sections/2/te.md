@@ -16,10 +16,10 @@
 
 - ప్రస్తావన
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ అధ్యాయం మోసే భాగాలు
-    - [Participation](definitions/apex_participation_leg.md#participation): ఎవరిని పాలిస్తారో, ఎలా పాలిస్తారో నిర్ణయించడంలో పాలితులకు మాట ఉండాలి;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): పాలనా అధికారాన్ని సంపాదించాలి, నిలుపుకోవాలి, దానికి జవాబు చెప్పాలి;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): చట్టబద్ధత సమీక్షకు తెరిచి ఉండాలి;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): అధికారం సకాలంలో ముగియాలి లేదా పునరుద్ధరించాలి, శాశ్వతంగా పట్టుకోరాదు;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): ఎవరిని పాలిస్తారో, ఎలా పాలిస్తారో నిర్ణయించడంలో పాలితులకు మాట ఉండాలి;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): పాలనా అధికారాన్ని సంపాదించాలి, నిలుపుకోవాలి, దానికి జవాబు చెప్పాలి;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): చట్టబద్ధత సమీక్షకు తెరిచి ఉండాలి;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): అధికారం సకాలంలో ముగియాలి లేదా పునరుద్ధరించాలి, శాశ్వతంగా పట్టుకోరాదు;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ అధ్యాయం సేవ చేసే రెండు లక్ష్యాలు
     - [Flourishing](core_00.000_preamble.md#flourishing): పాలనా అధికారాన్ని చైతన్యజీవుల కోసం ఉపయోగించాలి;
     - [Continuity](core_00.000_preamble.md#continuity): చట్టబద్ధ పాలన తరతరాలుగా ఉమ్మడి వ్యవస్థలను స్థిరంగా ఉంచుతుంది;

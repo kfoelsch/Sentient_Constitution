@@ -14,17 +14,17 @@
 
 - Önceki dayanaklar:
   - [§3](#3-four-seat-constitutional-requirement) – [§8](#8-emergency-and-urgent-action);
-  - [Maddi Açıdan Bağlayıcı Eylem Kaydı](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - [Atfedilebilir Eylem](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [Atıf Bütünlüğü](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [Kayıt Bütünlüğü](definitions/accountability_and_redress.md#defa-s118-record-integrity).
+  - [Maddi Açıdan Bağlayıcı Eylem Kaydı](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record);
+  - [Atfedilebilir Eylem](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [Atıf Bütünlüğü](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [Kayıt Bütünlüğü](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 - Sonraki uygulamalar: [CS-19.305 §10 incelenebilir atfedilebilir eylem](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — ortak koltuk kuralları](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*makineyle denetlenebilir temel biçim, sürece destek, ikinci tanım değil*).
 - Birlikte okuyun: [§5 Yanlış Koltuğa Yönlendirme](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 
 *Sade bir ifadeyle: maddi açıdan bağlayıcı her eylemin; ne olduğunu, her koltuğu kimin tuttuğunu, hangi karara varıldığını ve itirazın nereye iletileceğini gösteren bir Eylem Kaydı vardır.*
 
-Maddi açıdan bağlayıcı her eylemin tanımlanabilir bir [Maddi Açıdan Bağlayıcı Eylem Kaydı](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) (**Eylem Kaydı**) olmalıdır. Eylem Kaydı, uygulanabilir sürece özgü tek bir resmî kayıtta veya atfedilebilir, bütünlüğü koruyan bağlantılı resmî kayıtlar dizisinde yer alabilir. Mevcut resmî kayıt ya da bağlantılı kayıtlar dizisi gerekli tüm unsurları açıkça belirtiyor, bağlantıları ve sürüm geçmişini koruyor ve yetkilendirilmiş resmî kayıt yolu üzerinden erişilebilir kalıyorsa ayrı bir kopya belge gerekmez.
+Maddi açıdan bağlayıcı her eylemin tanımlanabilir bir [Maddi Açıdan Bağlayıcı Eylem Kaydı](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) (**Eylem Kaydı**) olmalıdır. Eylem Kaydı, uygulanabilir sürece özgü tek bir resmî kayıtta veya atfedilebilir, bütünlüğü koruyan bağlantılı resmî kayıtlar dizisinde yer alabilir. Mevcut resmî kayıt ya da bağlantılı kayıtlar dizisi gerekli tüm unsurları açıkça belirtiyor, bağlantıları ve sürüm geçmişini koruyor ve yetkilendirilmiş resmî kayıt yolu üzerinden erişilebilir kalıyorsa ayrı bir kopya belge gerekmez.
 
 Eylem Kaydı en azından şunları belirtmelidir:
 

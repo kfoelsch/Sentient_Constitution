@@ -24,10 +24,10 @@
 
 - دیباچه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): هر چهار پایه به محل پیش‌فرض ثابت وابسته‌اند:
-    - [مشارکت](definitions/apex_participation_leg.md#participation): موجود دارای احساس می‌تواند بدون نقشه وکیل مرجع را بیابد؛
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): مرجع اصلی از پیش معلوم است؛
-    - [نظارت](definitions/apex_oversight_leg.md#oversight): میزی که پرونده را ارجاع می‌دهد نمی‌تواند درباره آن تصمیم بگیرد؛
-    - [به‌موقع بودن](definitions/apex_timeliness_leg.md#timeliness): پرونده هنگام اختلاف طرف‌ها بر سر محل رسیدگی معطل نمی‌ماند؛
+    - [مشارکت](definitions/subcore_03.apex_participation_leg.md#participation): موجود دارای احساس می‌تواند بدون نقشه وکیل مرجع را بیابد؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): مرجع اصلی از پیش معلوم است؛
+    - [نظارت](definitions/subcore_03.apex_oversight_leg.md#oversight): میزی که پرونده را ارجاع می‌دهد نمی‌تواند درباره آن تصمیم بگیرد؛
+    - [به‌موقع بودن](definitions/subcore_03.apex_timeliness_leg.md#timeliness): پرونده هنگام اختلاف طرف‌ها بر سر محل رسیدگی معطل نمی‌ماند؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): [تداوم](core_00.000_preamble.md#continuity)، زیرا اختلاف‌هایی که زود به مرجع درست می‌رسند آسیب پایدار کمتری دارند؛
 - اصول فصل دوم:
   - [§3.1 انصاف](core_02.000_values_principles.md#31-fairness): محل پیش‌فرض ثابت پیش از هر چیز مسئله انصاف است؛

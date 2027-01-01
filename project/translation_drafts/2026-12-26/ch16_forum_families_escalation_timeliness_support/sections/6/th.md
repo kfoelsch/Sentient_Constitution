@@ -24,4 +24,4 @@
 
 ส่วนนี้ใช้ขอบนอกชั้นและกฎ **คืนการคัดค้านหลังควบคุมฉุกเฉิน** ในส่วน 5 อีก ไม่เพิ่มตารางช่วงที่สองนอกเหนือขอบขั้นคุ้มครอง 3 วันในการตั้งฉุกเฉินของ [§5 การแก้ไขทันเวลา ระดับสาระสำคัญ และวินัยป้องกันความล่าช้า](#time-scale-settings)
 
-เมื่อการบ่อนทำลายประสานกันถึงหลายระบบหรือองค์กรปกครอง [แกนย่อย 6-A §6 ความต่อเนื่องเมื่อองค์กรปกครองถูกบ่อนทำลาย](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised) กำกับการตอบสนองวงกว้างและ [อำนาจความต่อเนื่องชั่วคราว](definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) ตามเวลา ภาระต่อ และฐานทบทวนเดียวกัน
+เมื่อการบ่อนทำลายประสานกันถึงหลายระบบหรือองค์กรปกครอง [แกนย่อย 6-A §6 ความต่อเนื่องเมื่อองค์กรปกครองถูกบ่อนทำลาย](subcore_06.010_constitutional_lanes.md#6-governance-continuity-when-governance-bodies-are-compromised) กำกับการตอบสนองวงกว้างและ [อำนาจความต่อเนื่องชั่วคราว](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) ตามเวลา ภาระต่อ และฐานทบทวนเดียวกัน

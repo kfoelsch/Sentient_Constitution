@@ -11,9 +11,9 @@ Tek bir duyarlı varlık ya da birkaç kişi tarafından yürütülen bir işlet
 
 **Grubun bağımsızlığı:**
 
-- **İşletmeden bağımsızlık:** Koltuk sahibi, başlatan işletmeden [bağımsız](definitions/governance_architecture.md#independence) olmalıdır. İşletmenin [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line) dışında bulunmalı ve eylemin kararı ona bir çıkar sağlamamalıdır. İşletmenin bağımlı olduğu tedarikçi, kredi veren, ev sahibi veya müşteri, bu bağımlılıkla ilgili bir eylemde—örneğin tedarikçinin kendi sözleşmesine ilişkin uyuşmazlıkta—bağımsız değildir; çünkü eylem onları da ilgilendiren bir konuda karar verir.
+- **İşletmeden bağımsızlık:** Koltuk sahibi, başlatan işletmeden [bağımsız](definitions/subcore_03.accountability_governance_architecture.md#independence) olmalıdır. İşletmenin [Maddi Kontrol Hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) dışında bulunmalı ve eylemin kararı ona bir çıkar sağlamamalıdır. İşletmenin bağımlı olduğu tedarikçi, kredi veren, ev sahibi veya müşteri, bu bağımlılıkla ilgili bir eylemde—örneğin tedarikçinin kendi sözleşmesine ilişkin uyuşmazlıkta—bağımsız değildir; çünkü eylem onları da ilgilendiren bir konuda karar verir.
 
-- **Grup için tek bir harita:** Grup, barındırdığı koltuklar için bir [Şart Rol Haritası](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) yayımlar ve her üye bunu atıf yoluyla benimseyebilir. Her üyenin kendi haritası yine de yedek kişisini ve bağımsız yolunu belirtir.
+- **Grup için tek bir harita:** Grup, barındırdığı koltuklar için bir [Şart Rol Haritası](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map) yayımlar ve her üye bunu atıf yoluyla benimseyebilir. Her üyenin kendi haritası yine de yedek kişisini ve bağımsız yolunu belirtir.
 
 - **Birbirine hizmet etme:** Üyeler farklı eylemlerde birbirlerinin koltuklarında görev alabilir. İki üye kapalı bir çift olarak birbirlerinin eylemlerini denetleyemez; rotasyon da bir eylemi başlatanın kontrol hattındaki bir koltuk sahibine yönlendiremez.
 
@@ -29,7 +29,7 @@ Tek bir duyarlı varlık ya da birkaç kişi tarafından yürütülen bir işlet
 - **Kabul sınırları:** Grup, üstlenebilecekleriyle bağlantılı bir nedenle başvuruyu reddedebilir veya erteleyebilir; böylece taşıyabileceğinden fazlasını üstlenmeye zorlanmaz. Bu nedenler şunları içerir:
   - **Kapasite:** Başvuranın beklenen esaslı biçimde bağlayıcı eylem hacmi, mevcut üyelerin güvendiği kapasiteyi tüketebilir. Grup, herhangi bir üyeden kabul ettiği hacmi sınırlayabilir veya bekleme listesi tutabilir;
   - **Uygunluk:** Başvuranın eylem türü veya sınıfı, grup koltuk sahiplerinin nitelik ve personel kapasitesinin dışındadır; örneğin grubun sahip olduğundan daha fazla yetkinlik yedekliliği gerektiren işler ([§7.6](#76-stake-class-and-what-does-not-justify-a-merger));
-  - **Bağımsızlık:** Başvuran, koltuk sahiplerinden birinin [Maddi Kontrol Hattı](definitions/governance_architecture.md#defa-s48-material-control-line) içinde olduğundan, grup sahipleri başvuranın eylemlerini bağımsız biçimde üstlenemez; ve
+  - **Bağımsızlık:** Başvuran, koltuk sahiplerinden birinin [Maddi Kontrol Hattı](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) içinde olduğundan, grup sahipleri başvuranın eylemlerini bağımsız biçimde üstlenemez; ve
   - **Davranış:** Başvuran daha önce grubun yayımlanmış koşullarını ihlal etmiştir veya bunları kabul etmeyecektir.
 
 - **Sınırlar nasıl uygulanır:** Her kabul sınırı:
@@ -41,7 +41,7 @@ Tek bir duyarlı varlık ya da birkaç kişi tarafından yürütülen bir işlet
 
 **Maliyet, ayrılma ve veri:**
 
-- **Tuzak yok:** Grubun koşulları, koltuğu işletmenin karşılayamayacağı bir maliyete dönüştüremez ([Önlenebilir Yük](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+- **Tuzak yok:** Grubun koşulları, koltuğu işletmenin karşılayamayacağı bir maliyete dönüştüremez ([Önlenebilir Yük](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
 
 - **Ayrılma:** Ayrılan üye kayıtlarını da yanında götürür. Grup bu kayıtları alıkoyamaz veya ayrılmayı kayıtları geride bırakma koşuluna bağlayamaz. Grup:
   - üyeye Act Record’larının ve içlerindeki verilerin tam dışa aktarımını, üyenin veya yeni bir barındırıcının kullanabileceği biçimde verir ([S4-B §7.2](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability)) ve dışa aktarıma ilişkin her türlü yasal sınırlamayı önceden açıklar;

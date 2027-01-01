@@ -19,13 +19,13 @@
   - **系统等级的后续要求:** [§7 各系统等级义务](#7-duties-for-each-system-class); [§8 重新分类](#8-reclassification).
 - **参照阅读:**
   - **定义:**
-    - [重大影响](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); [重大性](definitions/materiality_and_scrutiny.md#defo-s16-materiality); [按分类调整的治理](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - [重大影响](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); [重大性](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality); [按分类调整的治理](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
     - **实施术语:**
-      - [风险](definitions/safety_resilience_emergency.md#defc-s65-risk);
-      - [依赖](definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [级联故障](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-      - [生存性风险](definitions/safety_resilience_emergency.md#defc-s63-existential-risk).
-    - [系统性](definitions/capture_and_resistance.md#defc-s103-systemic); [系统性重大性](definitions/capture_and_resistance.md#defc-s104-systemic-materiality); [系统分类记录](definitions/system_certification.md#defc-s83-system-classification-record).
+      - [风险](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+      - [依赖](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [级联故障](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+      - [生存性风险](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk).
+    - [系统性](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s103-systemic); [系统性重大性](definitions/subcore_03.continuity_capture_and_resistance.md#defc-s104-systemic-materiality); [系统分类记录](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record).
   - **相关章节:**
     - [第十六章 §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*裁决机构重大性层级A/B/C/L/P，仅字母对应*).
     - [子核心9-A §6 作为管理者的分类](subcore_09.010_institution_class_evaluation_items.md#6-classification-as-steward) (CSS遵循影响等级和Dep-A / Dep-B；C类有条件).

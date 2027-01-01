@@ -25,9 +25,9 @@
 
 - 序言：
   - [宪法四原则](core_00.000_preamble.md#constitutional-tetrad)：本文件所承载的支柱。
-    - [问责](definitions/apex_accountability_leg.md#accountability)：各限制仅附于经核实的违规认定，并指明解除条件；
-    - [监督](definitions/apex_oversight_leg.md#oversight)：各限制在其所保护完整性的机构之外接受审查；
-    - [参与](definitions/apex_participation_leg.md#participation)：任何限制均不切断发言、获听取、质疑或补救路径；
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability)：各限制仅附于经核实的违规认定，并指明解除条件；
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight)：各限制在其所保护完整性的机构之外接受审查；
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation)：任何限制均不切断发言、获听取、质疑或补救路径；
   - [两项宪法目标](core_00.000_preamble.md#two-constitutional-aims)：本文件服务的两个目标。
     - [繁荣](core_00.000_preamble.md#flourishing)：保护依赖者、利益相关者及公众免受同一伤害复发；
     - [延续](core_00.000_preamble.md#continuity)：不得以改名或代理规避论坛、认证及解散令。

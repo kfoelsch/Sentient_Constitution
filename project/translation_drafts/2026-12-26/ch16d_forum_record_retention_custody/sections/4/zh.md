@@ -17,7 +17,7 @@
 **非例行。** 其余条目均为非例行，存疑时按非例行处理。无论等级，以下均为非例行：
 
  - 终结案件或影响其实质判断的决定、命令或附理由记录；
- - 启动或更正[资格记录](definitions/standing.md#defa312-standing-record)，或确认、更正、撤销系统或机构认证记录的案件；
+ - 启动或更正[资格记录](definitions/subcore_03.accountability_standing.md#defa312-standing-record)，或确认、更正、撤销系统或机构认证记录的案件；
  - 对当事方以外具有约束力或先例效力的场所案件记录条目，例如待裁决问题、宪法判定、协调裁决或全类别或结构性救济；
 - 紧急、临时、暂停或限制令，以及涉及自由、安全或不可逆损失的任何事项，包括生存风险和生态恢复能力；
 - 受限证据案件及涉及受保护感知主体的场所案件记录条目；
@@ -30,19 +30,19 @@
  - **时间：** 在无待审查事项的最终处置结案时，系统为每个非例行案件记录条目制作一份实体备份，无须另行申请。案件重开后新增的条目在下次结案时备份。
  - **提前备份：** 如场所数字系统受损，或在结案前依**CF-15.450**（*场所连续性*）启动连续性措施，须立即备份迄今所有非例行条目。
  - **关联数字副本：** 每份实体备份均带有将其与数字条目关联的哈希值，并在**CF-15.450 §10**（*演练与测试*）规定的演练中测试恢复。
- - **存放位置：** 公开部分送往[宪制图书馆](definitions/forums_and_routing.md#defa22-constitutional-library)，受限部分送往[宪制档案馆](definitions/forums_and_routing.md#defa21-constitutional-archive)，依[第5节宪制图书馆与宪制档案馆](#5-constitutional-library-and-constitutional-archive)规定执行。
+ - **存放位置：** 公开部分送往[宪制图书馆](definitions/subcore_03.accountability_forums_and_routing.md#defa22-constitutional-library)，受限部分送往[宪制档案馆](definitions/subcore_03.accountability_forums_and_routing.md#defa21-constitutional-archive)，依[第5节宪制图书馆与宪制档案馆](#5-constitutional-library-and-constitutional-archive)规定执行。
  - **移交时：** 依**CF-15.415 §12**（*移交程序*）移交时，保留类别随场所案件记录转移，案件仅在最后的主办场所结案一次。
 
-**必要记录。** 以下为[必要记录](definitions/forums_and_routing.md#defa24-essential-record)，缺少这些记录便无法重建宪制秩序。
+**必要记录。** 以下为[必要记录](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)，缺少这些记录便无法重建宪制秩序。
 
  - 宪法判定与一般法理，包括确立法理的协调裁决及**宪制**场所决定的待裁决问题；
  - 确认、更正或撤销系统或机构认证记录的场所决定；
  - 感知地位裁决记录及生存风险裁决；
  - 俘获、连续性启动、恢复与核对记录；
  - 宪法图书馆与宪法档案馆的登记簿和索引，包括将各实体备份关联至数字条目的哈希值；
- - 每份[宪制冲突记录](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record)及其必需元素与链接，并保留适用的访问限制；
+ - 每份[宪制冲突记录](definitions/subcore_03.integrative_interpretation_and_compliance.md#defi-i3-constitutional-collision-record)及其必需元素与链接，并保留适用的访问限制；
  - 采纳链中的采纳记录及[第二十三章第3.2节保管链](core_22.000_incorporation.md#32-custody-chain)要求的保管记录；
- - 贡献轴或违规轴上第5位及以上的每份[资格记录](definitions/standing.md#defa312-standing-record)，其实体备份依[子核心10-B第8.5节实体备份与认证副本](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)执行；以及
+ - 贡献轴或违规轴上第5位及以上的每份[资格记录](definitions/subcore_03.accountability_standing.md#defa312-standing-record)，其实体备份依[子核心10-B第8.5节实体备份与认证副本](subcore_10.020_standing_assessment.md#85-physical-backup-and-certified-copies)执行；以及
  - 公共披露办公室依[子核心7-I第7.2节主要影响者记录](subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record)保存的每份主要影响者记录；以及
  - 依[第二十六-D条](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers)（*特别权力行为记录*）要求的每份特别权力行为记录，并保留适用的保密与访问限制。
 

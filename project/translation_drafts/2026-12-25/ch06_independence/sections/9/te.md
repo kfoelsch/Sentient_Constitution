@@ -14,17 +14,17 @@
 
 - పూర్వ ఆధారాలు:
   - [§3](#3-four-seat-constitutional-requirement) – [§8](#8-emergency-and-urgent-action);
-  - [గణనీయంగా బద్ధత కలిగించే చర్య రికార్డు](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - [ఆపాదించగల చర్య](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [ఆపాదింపు సమగ్రత](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [రికార్డు సమగ్రత](definitions/accountability_and_redress.md#defa-s118-record-integrity).
+  - [గణనీయంగా బద్ధత కలిగించే చర్య రికార్డు](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record);
+  - [ఆపాదించగల చర్య](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [ఆపాదింపు సమగ్రత](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [రికార్డు సమగ్రత](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 - తరువాతి ఉపయోగాలు: [CS-19.305 §10 పరిశీలించగల ఆపాదిత చర్య](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — ఉమ్మడి స్థానాల నియమాలు](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*యంత్రంతో తనిఖీ చేయగల ప్రాథమిక రూపం, ప్రక్రియకు మద్దతు, రెండవ నిర్వచనం కాదు*).
 - దీనితో చదవండి: [§5 తప్పు స్థానానికి వచ్చిన అంశాల మార్గనిర్దేశం](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 
 *సరళంగా చెప్పాలంటే: గణనీయంగా బద్ధత కలిగించే ప్రతి చర్యకు ఒక చర్య రికార్డు ఉండాలి. ఏమి జరిగిందో, ప్రతి స్థానాన్ని ఎవరు చేపట్టారో, ఏమి నిర్ణయించారో, సవాలును ఎక్కడికి పంపాలో అది చూపాలి.*
 
-గణనీయంగా బద్ధత కలిగించే ప్రతి చర్యకు గుర్తించగలిగే [గణనీయంగా బద్ధత కలిగించే చర్య రికార్డు](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) (**చర్య రికార్డు**) తప్పనిసరిగా ఉండాలి. వర్తించే ఒక ప్రక్రియ-నిర్దిష్ట అధికారిక రికార్డులో లేదా బాధ్యతను ఆపాదించగలిగే, సమగ్రతను కాపాడే పరస్పరం అనుసంధానిత అధికారిక రికార్డుల సముదాయంలో చర్య రికార్డును భాగంగా ఉంచవచ్చు. ఇప్పటికే ఉన్న అధికారిక రికార్డు లేదా అనుసంధానిత రికార్డుల సముదాయం అవసరమైన అన్ని అంశాలను స్పష్టంగా గుర్తించి, వాటి మధ్య లింకులు, సంచిక చరిత్రను కాపాడి, అనుమతించిన అధికారిక రికార్డు మార్గం ద్వారా అందుబాటులో ఉంటే, అదనపు నకలు పత్రం అవసరం లేదు.
+గణనీయంగా బద్ధత కలిగించే ప్రతి చర్యకు గుర్తించగలిగే [గణనీయంగా బద్ధత కలిగించే చర్య రికార్డు](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) (**చర్య రికార్డు**) తప్పనిసరిగా ఉండాలి. వర్తించే ఒక ప్రక్రియ-నిర్దిష్ట అధికారిక రికార్డులో లేదా బాధ్యతను ఆపాదించగలిగే, సమగ్రతను కాపాడే పరస్పరం అనుసంధానిత అధికారిక రికార్డుల సముదాయంలో చర్య రికార్డును భాగంగా ఉంచవచ్చు. ఇప్పటికే ఉన్న అధికారిక రికార్డు లేదా అనుసంధానిత రికార్డుల సముదాయం అవసరమైన అన్ని అంశాలను స్పష్టంగా గుర్తించి, వాటి మధ్య లింకులు, సంచిక చరిత్రను కాపాడి, అనుమతించిన అధికారిక రికార్డు మార్గం ద్వారా అందుబాటులో ఉంటే, అదనపు నకలు పత్రం అవసరం లేదు.
 
 చర్య రికార్డులో కనీసం ఇవి గుర్తించాలి:
 

@@ -11,7 +11,7 @@
 
 Merci dört kayıt türüyle çalışır ve hiçbiri tek başına kimsenin ehliyetini değiştirmez:
 
-- **[merci dava kaydı](definitions/forums_and_routing.md#defa25-forum-case-record)** merciin uyuşmazlık dosyasıdır. Şunları izler:
+- **[merci dava kaydı](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)** merciin uyuşmazlık dosyasıdır. Şunları izler:
   - iddiaları;
   - kanıtları;
   - yönlendirme seçimlerini;
@@ -19,7 +19,7 @@ Merci dört kayıt türüyle çalışır ve hiçbiri tek başına kimsenin ehliy
   - karar sorularını; ve
   - nihai bulguları.
 - **Sistem veya Kurum Sertifikasyon Kaydı** sonucu ve ona güven sınırlarını belirtir. [Alt Çekirdek 8-F §3 Sistem Belgelendirme Kaydı](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) ve [Alt Çekirdek 9-F §3 Kurumsal Belgelendirme Kaydı](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record) kapsamında tutulur.
-- **Dava Ehliyeti Kaydı**, [Alt Çekirdek 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) uyarınca Onuncu Bölüm **katkı** veya **ihlal kaydıdır** (bkz. [Statü Kaydı](definitions/standing.md#defa312-standing-record)).
+- **Dava Ehliyeti Kaydı**, [Alt Çekirdek 10-B](subcore_10.020_standing_assessment.md#4-question-1--what-happened) uyarınca Onuncu Bölüm **katkı** veya **ihlal kaydıdır** (bkz. [Statü Kaydı](definitions/subcore_03.accountability_standing.md#defa312-standing-record)).
 - **Benimseme Geçiş Kaydı**, benimseyenin geçişine ilişkin yayımlanmış, süren kaydıdır. Eşikleri, Haklar Tabanı defterini ve geçici yetkiyi içerir. Benimseyen [Madde XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Aşamalı Benimseme ve Haklar Tabanının Sürekliliği*) uyarınca tutar. Merci yalnızca **5.6 kısmı** itirazında inceler, kaydı tutmaz.
 
 Bu iki kural kayıt türlerini ayrı tutar:

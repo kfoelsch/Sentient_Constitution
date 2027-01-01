@@ -14,7 +14,7 @@ Dalam setiap mode terganggu atau darurat, sistem harus mempertahankan setidaknya
 
 - penerimaan perkara mendesak;
 - kewenangan pemulihan sementara darurat;
-- penyaluran atau triase yang cukup untuk mengenali perkara Batas Minimum Hak, [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation), dan perkara kritis keselamatan;
-- pelestarian catatan dan rantai kustodi menurut [Pelestarian Bukti](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- penyaluran atau triase yang cukup untuk mengenali perkara Batas Minimum Hak, [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation), dan perkara kritis keselamatan;
+- pelestarian catatan dan rantai kustodi menurut [Pelestarian Bukti](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - cara menggugat perintah darurat;
 - jalur memulihkan peninjauan forum biasa bila memungkinkan.

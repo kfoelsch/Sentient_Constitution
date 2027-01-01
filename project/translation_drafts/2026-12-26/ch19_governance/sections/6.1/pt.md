@@ -14,7 +14,7 @@
 - Referências posteriores: participação na governança e posição jurídica em
   - [Article X-B: Governance Participation and Voting Entitlement](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement),
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status), mecanismos de escolha constitucional fundacional e das partes interessadas em
-  - [Chapter Three — Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) e entradas relacionadas
+  - [Chapter Three — Foundational Constitutional Choice](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice) e entradas relacionadas
   - de [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000) como vias do texto operativo.
   - **Capítulo Catorze** (*Má conduta anticonstitucional*) para a **designação final de má conduta anticonstitucional (ACMD)** em constatações qualificadas das **posições 7, 8 ou 9 do Eixo de Violação** e garantias processuais ligadas à cláusula de **má conduta anticonstitucional — restituição como condição prévia** desta subseção.
 - Ler com:

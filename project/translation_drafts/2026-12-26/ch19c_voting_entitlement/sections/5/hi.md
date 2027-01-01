@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">अनुरेखण</span></strong></summary>
 
 - पूर्ववर्ती: [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*शासन सहभागिता और मतदान अधिकार*)।
-- साथ पढ़ें: [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)।
+- साथ पढ़ें: [Sentience Non-Exclusion](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)।
 
 </details>
 
@@ -23,5 +23,5 @@
 
 - **आयु रोक नहीं:** **कैलेंडर आयु या जीवन अवस्था अकेले** अपात्र नहीं कर सकती।
 - **निवास आयु नियम नहीं:** [§6 Joining the Electorate](#6-joining-the-electorate) की निवास अवधि आयु नियम नहीं है और हर प्राणी पर समान लागू है।
-- **योग्यता आवश्यकताएँ:** योग्यता, क्षमता या भूमिका उपयुक्तता की शर्तें **उपखंड सहित अध्याय तीन** ([**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) और [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity)) पूरी करें और **छिपा आयु भेदभाव** न बनें।
+- **योग्यता आवश्यकताएँ:** योग्यता, क्षमता या भूमिका उपयुक्तता की शर्तें **उपखंड सहित अध्याय तीन** ([**Substantive Fairness**](definitions/subcore_03.participation_community_and_fairness.md#defp-s35-substantive-fairness), [**Proportionality**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) और [**Necessity**](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity)) पूरी करें और **छिपा आयु भेदभाव** न बनें।
 - **निलंबन और बहाली:** इस सहभागिता का निलंबन और बहाली समान संवैधानिक और सम्मिलित मानदंडों के तहत **लागू स्थिति-प्रतिबंध के जुड़ने और हटने** का अनुसरण करते हैं।

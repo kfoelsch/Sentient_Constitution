@@ -17,7 +17,7 @@
   - [Глава двадцать третья §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*модельная конституция, кто может принять, что означает непринятие для исполнения*).
 - Подразделы: [§7.1](#71-non-displacement-and-limited-binding-effect); [§7.2](#72-alignment-when-used-within-external-legal-frameworks).
 - Последующие ссылки: [§5.1](#51-internal-hierarchy-for-adopters)–[§5.2](#52-stricter-external-protections) действуют лишь в пределах указанной здесь ограниченной обязательной силы; [Глава двадцать первая §12](core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12) остаётся единственной процедурой принятия.
-- Читайте вместе с: [Структура полномочий и внутренняя иерархия](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*верховенство в пределах действительного источника, принятия и уровня управления*); [Глава двадцать третья §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*частичное принятие не должно уменьшать уже имеющиеся обязанности организации в отношении земли, консультаций или FPIC*).
+- Читайте вместе с: [Структура полномочий и внутренняя иерархия](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*верховенство в пределах действительного источника, принятия и уровня управления*); [Глава двадцать третья §5](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority) (23.000 §5) (*частичное принятие не должно уменьшать уже имеющиеся обязанности организации в отношении земли, консультаций или FPIC*).
 </details>
 
 <br>

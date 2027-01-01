@@ -16,8 +16,8 @@
 
 - บทนำ:
   - [หลักสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): องค์ประกอบที่บทนี้รับผิดชอบ
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability): ผลทุกอย่างมองเห็นได้และระบุทางกลับ
-    - [ความทันท่วงที](definitions/apex_timeliness_leg.md#timeliness): การฟื้นคืนมีเส้นทางชัดเจนโดยไม่มีตราถาวรที่ซ่อนอยู่
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): ผลทุกอย่างมองเห็นได้และระบุทางกลับ
+    - [ความทันท่วงที](definitions/subcore_03.apex_timeliness_leg.md#timeliness): การฟื้นคืนมีเส้นทางชัดเจนโดยไม่มีตราถาวรที่ซ่อนอยู่
   - [จุดมุ่งหมายตามรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims): เป้าหมายทั้งสองที่บทนี้สนับสนุน
     - [ความงอกงาม](core_00.000_preamble.md#flourishing): ผู้มีความรู้สึกเห็นได้เสมอว่าอะไรเปิดหรือปิดสำหรับตน
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): การคืนสถานะทำให้ผู้มีความรู้สึกกลับมีส่วนร่วมเต็มที่ในชีวิตร่วมกัน

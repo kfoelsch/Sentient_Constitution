@@ -14,7 +14,7 @@
 - 下流：統治参加と適格性については次を参照。
   - [第X-B条：統治参加と投票権](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)、
   - [第XXVIII条：適格性と参加の地位](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)。基礎的憲法選択と利害関係者の仕組みについては
-  - [第3章 基礎的憲法選択](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)と関連する
+  - [第3章 基礎的憲法選択](definitions/subcore_03.integrative_corpus_and_authority.md#defi-i7-foundational-constitutional-choice)と関連する
   - [第3章](core_03.000_definitions_home.md#chapter-three-foundational-definitions)（3.000）の項目を本文の参照先とする。
   - **第14章**（*反憲法的不正行為*）は、該当する**違反軸の枠7、8、9**の所見に基づく**反憲法的不正行為の最終指定（ACMD）**と、本小節の**反憲法的不正行為：原状回復の前提条件**条項に結び付く適正手続の保障を定める。
 - 併読：

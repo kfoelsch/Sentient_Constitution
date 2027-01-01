@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- بالادست: [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/corpus_and_authority.md#owner-non-relocation).
+- بالادست: [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation).
 - همراه با: [فصل اول — ثبت متولیان قانون اساسی](core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 </details>
@@ -19,7 +19,7 @@
 
 *به زبان ساده: فصل بیستم تخلفات را طبقه‌بندی نمی‌کند، جایگاه را امتیاز نمی‌دهد و مجازات تعیین نمی‌کند. سنجش عددی جایگاه با مقیاس یکپارچه زیربخش 10-D §8 است و فصل چهاردهم تنها عنوان سوءرفتار ضد قانون اساسی را به جایگاه‌های واجد شرایط 7–9 محور تخلف می‌افزاید.*
 
-طبق [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/corpus_and_authority.md#owner-non-relocation)، فصل بیستم و این فایل نباید تعهدات متولیان دیگر قانون اساسی را جذب، بازگو یا جابه‌جا کنند، از جمله:
+طبق [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation)، فصل بیستم و این فایل نباید تعهدات متولیان دیگر قانون اساسی را جذب، بازگو یا جابه‌جا کنند، از جمله:
 
 - **طبقه‌بندی و مجازات‌ها:**
   - **طبقه‌بندی نهایی تخلف:**
@@ -41,7 +41,7 @@
   - ارتقای راهنمای خواننده به اثر اجرایی؛ یا
   - استنباط از زبان محرک بررسی.
 
-افزوده‌های آینده درباره تخلف، مجازات یا طبقه‌بندی باید به‌صراحت به محل متولی اصلی بدون جابه‌جایی در [فصل اول — ثبت متولیان قانون اساسی](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) اشاره کنند و همراه [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/corpus_and_authority.md#owner-non-relocation) خوانده شوند.
+افزوده‌های آینده درباره تخلف، مجازات یا طبقه‌بندی باید به‌صراحت به محل متولی اصلی بدون جابه‌جایی در [فصل اول — ثبت متولیان قانون اساسی](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) اشاره کنند و همراه [سلسله مراتب اختیار و سلسله‌مراتب داخلی](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation) خوانده شوند.
 
 <details>
 <summary><strong><span style="color: #2563eb;">راهنمای خواننده (غیرعملیاتی): نمایه ارجاع لایه‌های فصل بیستم</span></strong></summary>

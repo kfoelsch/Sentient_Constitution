@@ -39,7 +39,7 @@
 
 **सामायिक संसाधन प्रणालींचे प्रमाणन:**
 
-- भौतिक-प्रभावी प्रणाली इतर प्रणाली किंवा संज्ञ प्राणी अवलंबून असलेल्या सामायिक पायाभूत सुविधा किंवा पायाभूत अवलंबित्वांचे वाटप, मार्गनिर्देशन, वित्त, किंवा काढणी करतील तेव्हा [प्रणाली-संरेखन प्रमाणन](definitions/system_certification.md#defc-s81-system-alignment-certification) [उपकेंद्र 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) खाली लागू होते.
+- भौतिक-प्रभावी प्रणाली इतर प्रणाली किंवा संज्ञ प्राणी अवलंबून असलेल्या सामायिक पायाभूत सुविधा किंवा पायाभूत अवलंबित्वांचे वाटप, मार्गनिर्देशन, वित्त, किंवा काढणी करतील तेव्हा [प्रणाली-संरेखन प्रमाणन](definitions/subcore_03.continuity_system_certification.md#defc-s81-system-alignment-certification) [उपकेंद्र 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) खाली लागू होते.
   - **वर्ग तपासणीची खोली ठरवतो:** तपासणीची खोली [उपकेंद्र 8-B — प्रणाली वर्ग](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) वर अवलंबून असते. वर्ग प्रत्यक्ष काम, इतरांचे अवलंबित्व आणि संभाव्य अपयशावर ठरतो, संचालकाच्या नावावर नाही.
   - **उच्च वर्ग, अधिक पुरावा:** उच्च वर्गात [उपकेंद्र 8-B — न्याय्य वाटा परत देणे](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) हे दाखवण्यास अधिक ठोस पुरावा आणि वारंवार पुनर्तपासणी हवी.
   - **वाढ म्हणजे पुनर्वर्गीकरण:** इतरांचे अवलंबित्व वाढल्यास उच्च वर्गात पुनर्वर्गीकरण व पुनर्प्रमाणन करावे.

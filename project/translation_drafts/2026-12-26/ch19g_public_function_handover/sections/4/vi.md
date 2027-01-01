@@ -24,7 +24,7 @@
 **Khi bắt đầu bàn giao:** bàn giao tự động bắt đầu theo quy tắc khi thể chế:
 
 - **Lỡ hạn:** thời hạn theo [Chương Hai §15.7 Chuyển cấp khi Lỡ Thời hạn](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) qua mà việc chưa xong;
-- **Quá năng lực:** vượt [ngưỡng năng lực](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) đã công bố và cả dự phòng riêng lẫn nhân sự được cho mượn theo *Hỗ trợ của Văn phòng Dự phòng trước* dưới đây đều không thể khôi phục năng lực kịp thời;
+- **Quá năng lực:** vượt [ngưỡng năng lực](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-i44-capacity-threshold) đã công bố và cả dự phòng riêng lẫn nhân sự được cho mượn theo *Hỗ trợ của Văn phòng Dự phòng trước* dưới đây đều không thể khôi phục năng lực kịp thời;
 - **Không thể hành động công bằng:** việc rút lui, xung đột hoặc cáo buộc bị chi phối có cơ sở khiến không ai trong thể chế được xử lý vụ việc; hoặc
 - **Dừng:** bị giải thể, đình chỉ hoặc mất bên thông qua do rút lui hay rời liên bang trước khi hoàn thành việc.
 

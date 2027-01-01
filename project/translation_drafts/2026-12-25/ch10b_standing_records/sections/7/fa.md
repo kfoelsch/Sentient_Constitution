@@ -23,12 +23,12 @@
     - [§4.7](#47-forum-boundary) (*مجمع‌ها می‌توانند بگشایند، روزآمد، اصلاح یا کنار بگذارند*)؛
   - **تعاریف و شواهد:**
     - [زیربخش‌های 3-A تا 3-C](subcore_03.010_definition_structure.md) (*سابقه، راستی‌آزمایی و ردیابی*)؛
-    - [حفظ شواهد](definitions/transparency_and_audit.md#defo13-evidence-preservation) (*زنجیرهٔ نگهداری شواهد*).
+    - [حفظ شواهد](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) (*زنجیرهٔ نگهداری شواهد*).
 - پایه(های) چهارگانه: **پاسخگویی** (عامل نام‌برده برای هر مدخل پاسخگوست)؛ **نظارت** (هیچ طرفی ادعای خودش را راستی‌آزمایی نمی‌کند). هدف(های) اصلی: **شکوفایی** و **پیوستگی**.
 - همراه با این موارد خوانده شود:
   - **منشورهای سامانه و نهاد:**
-    - [*منشور سامانه*](definitions/systems_institutions_charters.md#defc-s911-system-charter) و
-    - [*منشور نهاد*](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (*اسناد منتشرشدهٔ دامنه که نقشهٔ نقش منشور در آن‌ها مرجع گشایش و متولی را برای دامنهٔ منشورشده نام می‌برد*)؛
+    - [*منشور سامانه*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s911-system-charter) و
+    - [*منشور نهاد*](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s96-institutional-charter) (*اسناد منتشرشدهٔ دامنه که نقشهٔ نقش منشور در آن‌ها مرجع گشایش و متولی را برای دامنهٔ منشورشده نام می‌برد*)؛
     - [فصل پنجم §6 *نقشهٔ نقش منشور و نگهداری سابقهٔ جایگاه*](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody) (5.000 §6);
     - **CI-6.205 §6** (*محتوای منشور سامانه و نهاد، بازبینی و الگوی تشکیل*) — فیلد نگهداری سابقهٔ جایگاه؛
   - **جایگاه‌ها و نقشه‌های نقش:**

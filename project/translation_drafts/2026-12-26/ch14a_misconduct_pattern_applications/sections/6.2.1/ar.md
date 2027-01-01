@@ -50,8 +50,8 @@
 - **الإنفاذ والحماية:**
   - الإنفاذ المدني؛
   - الإجراء الوقائي؛
-  - [حفظ الأدلة](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [حفظ الأدلة](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **العلاج والقيود ونظائرهما:**
-  - السعي إلى علاج أو تقديمه أو إنفاذه ([نظام الجبر](definitions/accountability_and_redress.md#remedy-system))؛
-  - إلحاق [قيد المكانة](definitions/standing.md#defa311-standing-lock) أو إنفاذه؛ أو
+  - السعي إلى علاج أو تقديمه أو إنفاذه ([نظام الجبر](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system))؛
+  - إلحاق [قيد المكانة](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) أو إنفاذه؛ أو
   - إجراء مساءلة مماثل.

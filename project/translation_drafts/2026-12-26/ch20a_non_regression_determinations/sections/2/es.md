@@ -25,8 +25,8 @@ Las protecciones se pierden tanto por quién decide como por lo escrito. Si el o
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los pilares que sostiene este archivo:
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): se decide fuera del organismo que propone el cambio o perdería con él si debilita una protección;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): cada determinación se publica con razones y queda abierta a revisión;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): se decide fuera del organismo que propone el cambio o perdería con él si debilita una protección;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): cada determinación se publica con razones y queda abierta a revisión;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines:
     - [Florecimiento](core_00.000_preamble.md#flourishing): las protecciones de las que dependen los seres sintientes no se sacrifican en perjuicio de la clase más débil;
     - [Continuidad](core_00.000_preamble.md#continuity): el piso se mantiene a través de cambios de poder;

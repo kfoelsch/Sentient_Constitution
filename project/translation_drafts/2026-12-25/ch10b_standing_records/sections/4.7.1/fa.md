@@ -9,5 +9,5 @@
 
 ##### 4.7.1 سابقهٔ پروندهٔ مجمع
 
-پروندهٔ خود مجمع دربارهٔ اختلاف باز [[**سابقهٔ پروندهٔ مجمع**](definitions/forums_and_routing.md#defa25-forum-case-record)] است که در [فصل پانزدهم §5 پرونده‌های مجمع: پذیرش، جایگاه‌ها، سوابق و اعتراض‌ها](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) تعریف شده و **سابقهٔ جایگاه نیست**.
+پروندهٔ خود مجمع دربارهٔ اختلاف باز [[**سابقهٔ پروندهٔ مجمع**](definitions/subcore_03.accountability_forums_and_routing.md#defa25-forum-case-record)] است که در [فصل پانزدهم §5 پرونده‌های مجمع: پذیرش، جایگاه‌ها، سوابق و اعتراض‌ها](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests) تعریف شده و **سابقهٔ جایگاه نیست**.
 

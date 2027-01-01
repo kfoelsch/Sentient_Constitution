@@ -30,9 +30,9 @@ Konstitusi harus dinilai dari apa yang terjadi di dunia, bukan hanya dari janji 
 
 - Mukadimah:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad):
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): angka dihasilkan di luar kendali pihak yang pekerjaannya digambarkan oleh angka itu;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): metode dan koreksi dapat diperiksa;
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): makhluk berkesadaran mengakses bukti publik yang sama;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): angka dihasilkan di luar kendali pihak yang pekerjaannya digambarkan oleh angka itu;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): metode dan koreksi dapat diperiksa;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): makhluk berkesadaran mengakses bukti publik yang sama;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): bukti tentang kondisi dan perubahan membantu makhluk berkesadaran mengejar kemakmuran dan kesinambungan;
 - Pasal-pasal Bab Empat:
   - [Pasal II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Penanganan Data dan Ketergantungan Jaringan*);

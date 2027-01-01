@@ -14,7 +14,7 @@
 
 - прием срочных дел;
 - полномочие чрезвычайной временной защиты;
-- направление или отбор для выявления дел минимума прав, [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation) и критических для безопасности дел;
-- сохранение записей и цепочки хранения согласно [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+- направление или отбор для выявления дел минимума прав, [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) и критических для безопасности дел;
+- сохранение записей и цепочки хранения согласно [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - путь оспаривания чрезвычайных распоряжений;
 путь восстановления обычного пересмотра, когда это осуществимо.

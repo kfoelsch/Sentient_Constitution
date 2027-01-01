@@ -12,12 +12,12 @@
 
 - Referencias anteriores:
   - Fuentes del piso: restricciones de [Capítulo Dos](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) (2.000), [Subcentros 3-A a 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements), [Capítulo Cuatro](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) y [Capítulo Diecinueve](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000); definiciones integradas:
-  - [Seguridad (Restricción Constitucional)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
-  - [Verdad (Restricción Constitucional)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [Integridad epistémica](definitions/truth_and_publication.md#defo21-epistemic-integrity) (O/M/A/C canónico según
-  - [Verdad e integridad epistémica](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
-  - [Dignidad e igual posición moral](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [Agencia significativa](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) y otros pisos nombrados en el texto operativo (
+  - [Seguridad (Restricción Constitucional)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
+  - [Verdad (Restricción Constitucional)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint),
+  - [Integridad epistémica](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) (O/M/A/C canónico según
+  - [Verdad e integridad epistémica](definitions/subcore_03.oversight_truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
+  - [Dignidad e igual posición moral](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [Agencia significativa](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) y otros pisos nombrados en el texto operativo (
   - [Definiciones del Capítulo Tres](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - Referencias posteriores: [§4](#4-substantive-test-1--substantive-non-regression-validity) inventario de la Prueba Sustantiva 1; [§5](#5-anti-evasion-clause) contra la evasión.
 - Leer con: [Capítulo Cuatro](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) para detalles del Piso de Derechos; [Subcentros 3-A a 3-C](subcore_03.010_definition_structure.md) para verificación, filtros de legitimación y observabilidad como posibles vías indirectas de restricción.

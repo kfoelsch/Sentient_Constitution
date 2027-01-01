@@ -21,10 +21,10 @@
 
 **کار ثبت‌دار:**
 - منشور سامانه یا نهاد را با نقشهٔ نقش و بیانیهٔ بررسی تشکیل می‌گیرد و نسخه و تاریخ تسلیم را ثبت می‌کند. هرکس، از جمله طرف عملیاتی ردهٔ P که انتشار را برگزیند، می‌تواند تسلیم کند.
-- فقط کامل بودن را طبق حداقل [فصل پنجم §5 مطالب الزامی منشور سامانه و نهاد](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) بررسی می‌کند، یعنی هر مورد لازم حاضر، هر [ارجاع منشور](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) قابل پیگیری و تسلیم‌کننده مرجع اداره‌کننده یا نمایندهٔ آن است.
+- فقط کامل بودن را طبق حداقل [فصل پنجم §5 مطالب الزامی منشور سامانه و نهاد](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state) بررسی می‌کند، یعنی هر مورد لازم حاضر، هر [ارجاع منشور](definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s91-charter-pointer) قابل پیگیری و تسلیم‌کننده مرجع اداره‌کننده یا نمایندهٔ آن است.
 - رسید تاریخ‌دار می‌دهد که کامل بودن تسلیم را اعلام یا کمبودها را فهرست می‌کند.
 - دفتر عمومی تسلیم‌نامه‌ها، نسخه‌ها، اصلاحات و تاریخ‌های بازبینی را نگه می‌دارد و دو نوع ثبت‌دار قالب یکسان دارند.
-- درخواست طبق [فصل پنجم §3.6 نبود منشور سامانه یا نهاد](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) و گزارش فرد درون نهاد از عبور طبق [اهمیت مادی ویژهٔ حوزه](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) را دریافت و هر کدام را بدون داوری برای ارجاع طبق **CF-15.415 §4** (*نهاد غربال پذیرش*) می‌فرستد.
+- درخواست طبق [فصل پنجم §3.6 نبود منشور سامانه یا نهاد](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) و گزارش فرد درون نهاد از عبور طبق [اهمیت مادی ویژهٔ حوزه](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) را دریافت و هر کدام را بدون داوری برای ارجاع طبق **CF-15.415 §4** (*نهاد غربال پذیرش*) می‌فرستد.
 
 **کارهایی که ثبت‌دار نمی‌کند:**
 - مجوز تشکیل یا فعالیت را نمی‌دهد یا منع نمی‌کند.

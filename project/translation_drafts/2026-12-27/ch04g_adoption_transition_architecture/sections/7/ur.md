@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">باب سیزدہم §5.4</span></strong></summary>
 
 - سراغ: [آرٹیکل XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*موجودہ صورتیں، تحفظ اور غیر ہم آہنگ انعامات کا استثنا*) and [آرٹیکل XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*غیر مطابق ملکیت اور نظام اور رضاکارانہ حوالگی کی ترغیبات*).
-- بالائی ماخذ: [اثاثہ اصلاح](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+- بالائی ماخذ: [اثاثہ اصلاح](definitions/subcore_03.continuity_reopening_and_review.md#defc-i4-asset-remediation).
 
 </details>
 

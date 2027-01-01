@@ -12,7 +12,7 @@
 
 **Isi perintah:** perintah penyusutan:
 
-1. mendaftar setiap ranah [Materialitas Khusus Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) yang dilintasi Pihak Berpiagam, beserta kegiatan, aset, atau wewenang di balik tiap pelanggaran batas;
+1. mendaftar setiap ranah [Materialitas Khusus Ranah](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) yang dilintasi Pihak Berpiagam, beserta kegiatan, aset, atau wewenang di balik tiap pelanggaran batas;
 2. bagi tiap hal menyatakan **hentikan**, **serahkan** kepada penerima independen bernama, **kurangi** hingga batas tertentu, atau **ubah** ke bentuk yang tidak lagi menjangkau orang lain;
 3. menetapkan tenggat tiap hal sesuai tanggungan, dengan waktu terpanjang bagi kelangsungan hidup, kustodi, ketergantungan, dan jalan keluar;
 4. menamai penerima atau pengganti bagi setiap layanan yang diandalkan orang lain dan tidak mengizinkan penghentian sebelum penerima tersedia;
@@ -23,14 +23,14 @@
 
 **Penyelesaian dan verifikasi:**
 
-- Pihak Berpiagam mengajukan pernyataan tertulis singkat beserta alasan bahwa ia di bawah semua batas menurut penilaian utama [Materialitas Khusus Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Pernyataan itu merupakan pembuktian dan memikul beban pihak menurut entri itu.
+- Pihak Berpiagam mengajukan pernyataan tertulis singkat beserta alasan bahwa ia di bawah semua batas menurut penilaian utama [Materialitas Khusus Ranah](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). Pernyataan itu merupakan pembuktian dan memikul beban pihak menurut entri itu.
 - Otoritas verifikasi independen di luar garis kendali pihak memeriksa pernyataan terhadap apa yang benar-benar dilakukan, diputuskan, dipegang, dan dipengaruhi pihak, serta menjalankan pemeriksaan sekunder atas pemecahan, kendali bersama, dan beban sistem bersama. Forum utama menerima, menolak, atau mengembalikan hasil.
 - Pihak Operasional yang lolos dicatat sebagai Kelas P bagi kegiatan dalam perintah. Keselamatan, Kebenaran, dan Batas Hak Minimum tetap mengikat sepenuhnya.
 
 **Pencegahan pengelakan:**
 
-- Perintah mengikuti kegiatan, bukan bentuk hukum. Ia mengikat Pihak Berpiagam, penerus, dan Pihak Operasional yang merupakan satu operasi dengannya menurut uji kendali bersama dalam [Materialitas Khusus Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), dengan penelusuran menurut [Bab Tiga Belas §5.4 Anti-Pengelakan dan Wewenang Penelusuran](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). Pihak Operasional baru dari pusat kekuasaan sama yang mengambil kegiatan itu juga menerima perintah.
-- Pihak Operasional tidak di bawah batas hanya karena kegiatan dipecah antar pihak, dipindah ke badan cangkang atau nominee, atau diletakkan pada sistem bersama yang masih dikendalikannya. Itu permainan batas menurut [Batas Integritas Materialitas](definitions/materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) dan fakta baru menurut butir 1 [§3 Membuka Perkara Konsekuensi](#3-opening-a-consequence-matter).
+- Perintah mengikuti kegiatan, bukan bentuk hukum. Ia mengikat Pihak Berpiagam, penerus, dan Pihak Operasional yang merupakan satu operasi dengannya menurut uji kendali bersama dalam [Materialitas Khusus Ranah](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), dengan penelusuran menurut [Bab Tiga Belas §5.4 Anti-Pengelakan dan Wewenang Penelusuran](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). Pihak Operasional baru dari pusat kekuasaan sama yang mengambil kegiatan itu juga menerima perintah.
+- Pihak Operasional tidak di bawah batas hanya karena kegiatan dipecah antar pihak, dipindah ke badan cangkang atau nominee, atau diletakkan pada sistem bersama yang masih dikendalikannya. Itu permainan batas menurut [Batas Integritas Materialitas](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) dan fakta baru menurut butir 1 [§3 Membuka Perkara Konsekuensi](#3-opening-a-consequence-matter).
 - Pihak Operasional yang hanya berbagi pendanaan, tempat, vendor, atau anggota bukan satu operasi dan tidak dijangkau perintah.
 
 **Masa, peninjauan, dan perluasan kembali:**

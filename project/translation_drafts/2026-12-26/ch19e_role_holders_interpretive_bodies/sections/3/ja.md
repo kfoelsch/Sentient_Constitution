@@ -25,9 +25,9 @@
 
 **就任宣誓。**各公職の役割基準は**[第XV-D条](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship)**（*就任宣誓と受託管理*）に基づく宣誓を含む。権限行使前に憲法を守り義務を忠実に果たすと宣誓または確約する。宣誓前には職を持たず、それ以前の行為は在職中の行為でない。拒否した感覚主体は任命されず、他の罰はない。委任権限を含む執行役割は、同条が求める追加の約束と共に初の執行権行使前に宣誓する。小条項が名指す各管理者役割も同様に受託管理宣誓を基準に含める。
 
-**解任経路の暫定留保：**正当事由による解任の審理中、[第16章 第4節 指定感覚主体の経路の暫定留保](definitions/accountability_and_redress.md#defa-s113-interim-hold)に基づき、管轄フォーラムのみが[暫定留保](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)を課せると定める。機関自身の統治権限、任命権限、統制系統は独自判断で役割保持者を排除できず、事実をフォーラムに付託する。第一段階は一案件からの一時回避である。留保は固有の期限で終了し、適格性への効果を生まず、報告者や違法・違憲の指示を拒否した者への報復に使えない。
+**解任経路の暫定留保：**正当事由による解任の審理中、[第16章 第4節 指定感覚主体の経路の暫定留保](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold)に基づき、管轄フォーラムのみが[暫定留保](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)を課せると定める。機関自身の統治権限、任命権限、統制系統は独自判断で役割保持者を排除できず、事実をフォーラムに付託する。第一段階は一案件からの一時回避である。留保は固有の期限で終了し、適格性への効果を生まず、報告者や違法・違憲の指示を拒否した者への報復に使えない。
 
-**退任後と将来の役割の規則：**役割が、[利害関係者](definitions/governance_architecture.md#defa-s46-interested-party)に重大な利害がある案件を決定、審査、監査、調達、または決定支援する場合、機関は次を公表する。
+**退任後と将来の役割の規則：**役割が、[利害関係者](definitions/subcore_03.accountability_governance_architecture.md#defa-s46-interested-party)に重大な利害がある案件を決定、審査、監査、調達、または決定支援する場合、機関は次を公表する。
 
 - 案件が継続中に当該者と将来の役割、雇用、契約、利益を話し合うことを[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)（*利益相反の完全性、支配防止、腐敗防止*）の相反として開示する義務。独立した席の許可まで回避する。
 - 扱った案件に関連して当該者から役割や利益を受けるまでの冷却期間。既定は案件への最終関与終了から五年で、延長でき、短縮は重大な利害が低く機関が理由を公表する場合に限る。

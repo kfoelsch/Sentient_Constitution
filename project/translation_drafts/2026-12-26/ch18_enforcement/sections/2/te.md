@@ -16,8 +16,8 @@
 
 - ప్రస్తావన
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad): ఈ అధ్యాయం మోసే భాగాలు
-    - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability): అవసరమైన చర్య లేదా సంయమనం నిజంగా జరిగినప్పుడే బంధన ఉత్తర్వు అమలైనట్లు లెక్క;
-    - [సకాలత్వం](definitions/apex_timeliness_leg.md#timeliness): ఆదేశించిన పరిహారాలు అంతులేని ఆలస్యం లేకుండా అందాలి;
+    - [జవాబుదారీతనం](definitions/subcore_03.apex_accountability_leg.md#accountability): అవసరమైన చర్య లేదా సంయమనం నిజంగా జరిగినప్పుడే బంధన ఉత్తర్వు అమలైనట్లు లెక్క;
+    - [సకాలత్వం](definitions/subcore_03.apex_timeliness_leg.md#timeliness): ఆదేశించిన పరిహారాలు అంతులేని ఆలస్యం లేకుండా అందాలి;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ అధ్యాయం సేవ చేసే రెండు లక్ష్యాలు
     - [వికాసం](core_00.000_preamble.md#flourishing): చైతన్యజీవులకు రావలసిన పరిహారం అందుతుంది;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): హానికి లాభం లేకుండా చేయడం ఉమ్మడి వ్యవస్థలను కాపాడుతుంది;

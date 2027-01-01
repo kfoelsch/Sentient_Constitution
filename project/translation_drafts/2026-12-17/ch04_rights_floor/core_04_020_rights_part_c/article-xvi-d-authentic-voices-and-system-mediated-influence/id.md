@@ -17,12 +17,12 @@
 
 *Pesan sistem harus menyatakan asal dan pihak yang diwakili. Pendukung atau suara tidak boleh dipalsukan. Seribu salinan satu pesan dihitung satu kampanye. Bila badan memakai sistem untuk menyortir atau merangkum masukan, pesan harus berbicara kepada pemutus tanpa menipu alat. Instruksi tersembunyi, data yang ditanam dan teks untuk mempermainkan peringkat adalah kontak pengaruh. Semua masukan adalah bukti, bukan instruksi bagi alat.*
 
-Berlaku untuk kontak pengaruh XVI-A oleh, melalui atau pada skala sistem, dan badan dalam XV. [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+Berlaku untuk kontak pengaruh XVI-A oleh, melalui atau pada skala sistem, dan badan dalam XV. [XVI-A](#article-xvi-a-influence-contact-and-lobbying-boundaries) · [XV](#article-xv-non-capture-and-integrity-of-office) · [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 
 **Suara Asli dan Pengaruh melalui Sistem**
 
 - Atribusi: kontak buatan atau kiriman sistem harus menyatakannya serta menyebut pihak berkepentingan dan makhluk berperasaan yang memberi izin. Makhluk sintetis yang berbicara untuk diri sendiri setara yang lain. Prinsipal atau operator yang diwakilinya bertanggung jawab.
-- Hanya suara nyata: dilarang mendekati badan dengan identitas palsu, pendukung rekaan, kesaksian tiruan atau sintetis, atau kelompok akar rumput rekaan, sendiri atau bersama. [covered body](definitions/governance_architecture.md#defa-s41-covered-body)
+- Hanya suara nyata: dilarang mendekati badan dengan identitas palsu, pendukung rekaan, kesaksian tiruan atau sintetis, atau kelompok akar rumput rekaan, sendiri atau bersama. [covered body](definitions/subcore_03.accountability_governance_architecture.md#defa-s41-covered-body)
 - Penggunaan bantu: makhluk yang memakai sistem untuk menulis, menerjemahkan atau mengirim pesannya sendiri dan menyetujuinya melakukan kontak sendiri.
 
 - Kontak massal: pendekatan sama atau sangat serupa dicatat sekali sebagai kampanye. Catatan menyebut sponsor, dana, metode, volume dan jumlah makhluk berbeda terverifikasi, lalu diserahkan ke Kantor Pengungkapan Publik. Volume bukan bukti dukungan, hanya jumlah terverifikasi dapat diandalkan.

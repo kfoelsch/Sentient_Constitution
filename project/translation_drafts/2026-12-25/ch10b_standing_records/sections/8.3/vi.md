@@ -12,8 +12,8 @@
 Khiếu nại được xử lý theo các điều kiện này ngay khi đến:
 
 - **Trạng thái và chuyển tuyến:**
-  - [*Đang bị khiếu nại*](definitions/accountability_and_redress.md#defa-s124-under-challenge) là trạng thái, không phải đình chỉ. Hồ sơ vẫn kiểm tra được, các phiên bản trước được giữ và chỉ tạm dừng dựa vào phiên bản bị khiếu nại cho tác động Tiểu lõi 10-F khi vị trí khiếu nại hay diễn đàn ra lệnh.
-  - **Ghi, đặt trạng thái, báo, chuyển:** [Khả năng Phản đối](definitions/accountability_and_redress.md#defa-s17-contestability) không bắt đầu tại diễn đàn. Khi bên bị ảnh hưởng tranh chấp Hồ sơ, phiên bản hay tác động được nêu với người lưu, thẩm quyền mở hoặc cơ quan bất kỳ của tổ chức, người lưu ngay khi nhận:
+  - [*Đang bị khiếu nại*](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s124-under-challenge) là trạng thái, không phải đình chỉ. Hồ sơ vẫn kiểm tra được, các phiên bản trước được giữ và chỉ tạm dừng dựa vào phiên bản bị khiếu nại cho tác động Tiểu lõi 10-F khi vị trí khiếu nại hay diễn đàn ra lệnh.
+  - **Ghi, đặt trạng thái, báo, chuyển:** [Khả năng Phản đối](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) không bắt đầu tại diễn đàn. Khi bên bị ảnh hưởng tranh chấp Hồ sơ, phiên bản hay tác động được nêu với người lưu, thẩm quyền mở hoặc cơ quan bất kỳ của tổ chức, người lưu ngay khi nhận:
     - **Ghi:** ghi khiếu nại theo *Mục có quy thuộc*;
     - **Trạng thái:** đặt trạng thái xem xét theo **mục 6.1** là *đang bị khiếu nại*;
     - **Báo:** báo cho đối tượng và mọi người yêu cầu; và

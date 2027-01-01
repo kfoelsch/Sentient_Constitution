@@ -7,7 +7,7 @@
 
 ### ماده XXXII: تحول قانون اساسی و منع تثبیت
 
-<strong><span style="color: #2563eb;">تعریف:</span></strong> [حکمرانی](definitions/governance_architecture.md#defa-s43-governance) · [O](definitions/governance_architecture.md#defa-s43-governance) · [M](definitions/governance_architecture.md#governance-a) · [A](definitions/governance_architecture.md#governance-a) · [C](definitions/governance_architecture.md#governance-c)
+<strong><span style="color: #2563eb;">تعریف:</span></strong> [حکمرانی](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [O](definitions/subcore_03.accountability_governance_architecture.md#defa-s43-governance) · [M](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#governance-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#governance-c)
 
 *به زبان ساده: **ماده XXXII** (*تحول قانون اساسی و منع تثبیت*) حداقلِ جلوگیری از قفل‌شدن دائمی در شیوه حکمرانی ماست. قواعد مربوط به اینکه چه کسی تصمیم می‌گیرد، ذی‌شعوران چگونه مشارکت می‌کنند، رأی‌ها چگونه وزن می‌گیرند و منابع مالی چگونه جریان می‌یابند باید پیوسته ثابت کنند که همچنان در خدمت قانون اساسی‌اند—صرفاً به دلیل قدیمی، آشنا یا سودمندبودن برای صاحبان قدرت نباید منجمد شوند. اگر خود قانون اساسی تحول کند، این تغییر باید آشکار و با دلایل بیان‌شده انجام شود—نه از راه میان‌بر اضطراری یا ترفند اجرایی پنهان. با بروز نشانه‌های تسلط،حذف یا شکست، بازبینی باید سریع‌تر شود.*
 

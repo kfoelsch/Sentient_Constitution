@@ -23,7 +23,7 @@
 
 - سخت جانچ؛
 - مادی ضرورت پر عارضی معطلی؛
-- [شواہد کا تحفظ](definitions/transparency_and_audit.md#defo13-evidence-preservation)؛ اور
+- [شواہد کا تحفظ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)؛ اور
 - تدارک کی اشاعت۔
 
 <a id="8-work-chapter-twenty-one-leaves-to-other-chapters"></a>

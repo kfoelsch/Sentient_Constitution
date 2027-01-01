@@ -16,8 +16,8 @@
 
 - تمہید:
   - [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad): وہ بنیادیں جو یہ باب سنبھالتا ہے:
-    - [جواب دہی](definitions/apex_accountability_leg.md#accountability): آئین دوسرے قانون کے پیچھے نہیں چھپتا یا اسے خفیہ طور پر بے اثر نہیں کرتا؛
-    - [نگرانی](definitions/apex_oversight_leg.md#oversight): دوسرے قانون سے اس کا تعلق سب کے دیکھنے کے لیے بیان ہوتا ہے؛
+    - [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability): آئین دوسرے قانون کے پیچھے نہیں چھپتا یا اسے خفیہ طور پر بے اثر نہیں کرتا؛
+    - [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight): دوسرے قانون سے اس کا تعلق سب کے دیکھنے کے لیے بیان ہوتا ہے؛
   - [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims): دونوں مقاصد جن کی یہ باب خدمت کرتا ہے:
     - [خوش حالی](core_00.000_preamble.md#flourishing): جہاں آئین لاگو ہو وہاں صاحب احساس مخلوقات کا تحفظ برقرار رہتا ہے؛
     - [تسلسل](core_00.000_preamble.md#continuity): آئین اپنی سالمیت برقرار رکھتے ہوئے بڑھ سکتا ہے؛

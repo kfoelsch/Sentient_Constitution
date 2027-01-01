@@ -23,7 +23,7 @@
 - Within §4: [فورموں کے درمیان معاملہ منتقل ہونے کے طریقے](#ways-a-matter-moves-between-forums) (*فورموں کے درمیان پانچ طریقے*); [عبوری تحفظ](#interim-protection) (*اصل سماعت تک موجودہ حالت اور متعدد فورموں کے عبوری احکامات کے تصادم کی ہم آہنگی*); [نامزد صاحب شعور کے راستے پر عبوری روک](#interim-hold-on-a-named-sentients-pathway) (*مخصوص تصدیق شدہ حقائق، محدود، مدت بند، اہلیت پر کوئی اثر نہیں*).
 - ساتھ پڑھیں:
   - [دفعہ VI-B: شعوری حیثیت کے فیصلے کی کم از کم حد](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
-  - [باب سوم — شعوری حیثیت کا فیصلہ](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
+  - [باب سوم — شعوری حیثیت کا فیصلہ](definitions/subcore_03.participation_sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [دفعہ XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*فیصلے کے سوالات، ہم آہنگی کے فیصلے اور عمومی اصول*); and
   - [دفعہ XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*انصاف کا مقصد اور دائرہ*) تا [دفعہ XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*باب چہاردہم (آئین مخالف بدعملی کا تعین) کی تعیینات کے ساتھ مذکور جائزے کے تحفظات*).
 </details>

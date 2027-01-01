@@ -16,8 +16,8 @@
 
 전문:
   - [헌법의 네 기둥](core_00.000_preamble.md#constitutional-tetrad): 이 장이 맡는 요소는 다음과 같다.
-    - [참여](definitions/apex_participation_leg.md#participation): 기여하는 감응 존재는 자신의 좋은 일이 인정됨을 안다.
-    - [책임성](definitions/apex_accountability_leg.md#accountability): 기여는 검증된 경우에만 인정된다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 기여하는 감응 존재는 자신의 좋은 일이 인정됨을 안다.
+    - [책임성](definitions/subcore_03.apex_accountability_leg.md#accountability): 기여는 검증된 경우에만 인정된다.
   - [두 헌법적 목표](core_00.000_preamble.md#two-constitutional-aims): 이 장이 이바지하는 두 목표.
     - [번영](core_00.000_preamble.md#flourishing): 좋은 일을 장려하되 과거 피해를 없애는 대가로 삼지 않는다.
     - [연속성](core_00.000_preamble.md#continuity): 검증된 기여를 인정하면 모두가 의존하는 공동 체계가 발전한다.

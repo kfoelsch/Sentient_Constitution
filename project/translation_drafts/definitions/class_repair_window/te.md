@@ -6,13 +6,13 @@
 <summary><strong>ట్రేస్</strong></summary>
 
 - ప్రామాణిక యజమాని: [అధ్యాయం పదహారు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయిలు, ఆలస్య నిరోధక క్రమశిక్షణ](../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window) (16.000 §5) (*తరగతి మరమ్మత్తు గడువు*).
-- పైస్థాయి ఆధారం: [సకాలికత](../definitions/apex_timeliness_leg.md#timeliness-constitutional) (*రాజ్యాంగ ప్రక్రియల మరమ్మత్తుకు సకాలికత ప్రమాణాన్ని వర్తింపజేస్తుంది*); **ఆర్టికల్ XXX-C** (*సకాల పరిష్కారం మరియు ఆలస్య నిరోధక కనీస ప్రమాణం*).
+- పైస్థాయి ఆధారం: [సకాలికత](../definitions/subcore_03.apex_timeliness_leg.md#timeliness-constitutional) (*రాజ్యాంగ ప్రక్రియల మరమ్మత్తుకు సకాలికత ప్రమాణాన్ని వర్తింపజేస్తుంది*); **ఆర్టికల్ XXX-C** (*సకాల పరిష్కారం మరియు ఆలస్య నిరోధక కనీస ప్రమాణం*).
 - క్లస్టర్ భాగం: లేదు.
 - వీటితో చదవండి:
-  - [సకాల పరిష్కారం](../definitions/accountability_and_redress.md#defa-s121-timely-resolution),
-  - [ప్రాముఖ్యత స్థాయి](../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier),
-  - [స్వీకరణ లక్ష్యం](../definitions/timing_and_urgency.md#defc-i24-intake-target), మరియు
-  - [చార్టర్ పాత్రల పటం](../definitions/systems_institutions_charters.md#defc-s92-charter-role-map).
+  - [సకాల పరిష్కారం](../definitions/subcore_03.accountability_accountability_and_redress.md#defa-s121-timely-resolution),
+  - [ప్రాముఖ్యత స్థాయి](../definitions/subcore_03.oversight_materiality_and_scrutiny.md#defc-i27-materiality-tier),
+  - [స్వీకరణ లక్ష్యం](../definitions/subcore_03.continuity_timing_and_urgency.md#defc-i24-intake-target), మరియు
+  - [చార్టర్ పాత్రల పటం](../definitions/subcore_03.continuity_systems_institutions_charters.md#defc-s92-charter-role-map).
 
 </details>
 
@@ -30,12 +30,12 @@
     - మరింత నిర్దిష్టమైన నియమం తన స్వంత గడువును నిర్ణయించిన లోపం; లేదా
     - గడువుల సంఖ్యలు. వాటిని [సబ్‌కోర్ 16-B §3 దశల లక్ష్యాలు మరియు బాహ్య పరిమితులు](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) నిర్దేశిస్తుంది. అవి వాటి స్వంత నిర్వచనాల పరిధిలో ఉంటాయి.
   - **ఆధారపడేవి:**
-    - [సకాల పరిష్కారం](../definitions/accountability_and_redress.md#defa-s121-timely-resolution)
-    - [ప్రాముఖ్యత స్థాయి](../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier)
+    - [సకాల పరిష్కారం](../definitions/subcore_03.accountability_accountability_and_redress.md#defa-s121-timely-resolution)
+    - [ప్రాముఖ్యత స్థాయి](../definitions/subcore_03.oversight_materiality_and_scrutiny.md#defc-i27-materiality-tier)
   - ఈ నియమం [అధ్యాయం పదహారు §5 సకాల పరిష్కారం, ప్రాముఖ్యత స్థాయిలు, ఆలస్య నిరోధక క్రమశిక్షణ](../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window) లో ఉంది. ఈ నమోదు అధ్యాయం మూడులోని అర్థాన్ని మాత్రమే వివరిస్తుంది.
 <a id="class-repair-window-a"></a>
 - **ఎలా కొలవాలి, అంచనా వేయాలి**
-  - **ప్రధాన కొలమానం:** [సకాలికత కొలత కుటుంబం](../definitions/apex_timeliness_leg.md#measuring-timeliness) — ఒక విషయం పరిష్కారం వైపు కదులుతుందా, దాని ప్రాముఖ్యత మరియు అత్యవసరతకు తగిన సమయంలో నిర్ణయమవుతుందా అని పరిశీలిస్తుంది.
+  - **ప్రధాన కొలమానం:** [సకాలికత కొలత కుటుంబం](../definitions/subcore_03.apex_timeliness_leg.md#measuring-timeliness) — ఒక విషయం పరిష్కారం వైపు కదులుతుందా, దాని ప్రాముఖ్యత మరియు అత్యవసరతకు తగిన సమయంలో నిర్ణయమవుతుందా అని పరిశీలిస్తుంది.
 
     **ప్రధాన అంచనా:** ఇవి జరిగాయో లేదో పరిశీలించండి:
     1. ప్రతి లోపం నమోదు అయిందా, దానికి స్పందించారా, సరిచేసే వరకు బాధ్య పక్షం తరగతికి వర్తించే స్పందన గడువులో ప్రత్యామ్నాయ వ్యక్తిని నియమించారా; మరియు

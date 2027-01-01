@@ -11,7 +11,7 @@
 
 Hành vi chỉ thuộc phạm vi khi có liên hệ trọng yếu với một hoặc nhiều điều sau:
 - **Che giấu và ưu ái:**
-  - che giấu, đàn áp chứng cứ, thao túng hồ sơ, hoặc hủy hay không bảo toàn chứng cứ trọng yếu theo [Bảo toàn chứng cứ](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - che giấu, đàn áp chứng cứ, thao túng hồ sơ, hoặc hủy hay không bảo toàn chứng cứ trọng yếu theo [Bảo toàn chứng cứ](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
   - không thực thi có chọn lọc, đối xử ưu đãi, miễn trừ, dàn xếp, trì hoãn hoặc từ bỏ để bảo vệ hành vi phản hiến pháp hay bên hưởng lợi;
 - **Trả đũa và thao túng:**
   - trả đũa, đe dọa hoặc cản trở tiếp cận của bên bị ảnh hưởng, nhân chứng, người báo cáo được bảo vệ, điều tra viên, kiểm toán viên, luật sư hay người xem xét;

@@ -10,7 +10,7 @@
 
 *Yalın ifadeyle, her benimseyen her temyizi kimin dinleyeceğini yayımlar. Anayasal sorular Anayasal mercilere, Anayasal merci kararındaki açık anayasal hata ise yalnızca o hatayı düzelten ayrı heyete gider.*
 
-Bu bölüm merci kararını kimin inceleyeceğini belirler. İnceleme organının verebileceği [bağlayıcı emirler](definitions/accountability_and_redress.md#defa-s14-binding-order) ile temyiz ve ikincil inceleme kayıtları **CF-15.420 §4.5** (*Temyiz Sonuçları, Giderimler ve İncelenebilir Merci Dava Kayıtları*) içindedir.
+Bu bölüm merci kararını kimin inceleyeceğini belirler. İnceleme organının verebileceği [bağlayıcı emirler](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order) ile temyiz ve ikincil inceleme kayıtları **CF-15.420 §4.5** (*Temyiz Sonuçları, Giderimler ve İncelenebilir Merci Dava Kayıtları*) içindedir.
 
 **İnceleme organı ataması.** Benimseme belgeleri her temyizi, ikincil incelemeyi, acil incelemeyi ve açık anayasal hata incelemesini hangi organın dinlediğini yayımlamalıdır. Atama, inceleyeni merci ailesi, heyet türü, atama veya seçim yöntemi ve bağımsızlık güvenceleriyle belirtmelidir. Daha özel anayasal kural yoksa:
 

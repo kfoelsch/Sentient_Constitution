@@ -10,8 +10,8 @@
 </details>
 <details>
 <summary>정의 (O · M · A · C)</summary>
-- [존엄성과 동등한 도덕적 지위](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [O](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [M](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
-- [가역성](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/safety_resilience_emergency.md#reversibility-constitutional-c)
+- [존엄성과 동등한 도덕적 지위](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
+- [가역성](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [O](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s64-reversibility) · [M](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [A](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-a) · [C](definitions/subcore_03.continuity_safety_resilience_emergency.md#reversibility-constitutional-c)
 </details>
 <br>
 *쉽게 말해, 형벌·제재·공공 안전 조치로 감응 존재를 죽이거나 되돌릴 수 없게 종결하는 것은 절대 허용되지 않는다. 보호를 위한 구속이 허용되는 최외곽 한계다.*

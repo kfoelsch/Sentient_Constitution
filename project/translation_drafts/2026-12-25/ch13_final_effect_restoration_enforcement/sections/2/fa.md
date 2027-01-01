@@ -16,8 +16,8 @@
 
 - دیباچه:
   - [چهارگانه قانون اساسی](core_00.000_preamble.md#constitutional-tetrad): ارکان این فصل:
-    - [پاسخگویی](definitions/apex_accountability_leg.md#accountability): هر پیامد آشکار است و راه بازگشت بیان‌شده دارد؛
-    - [به‌موقع بودن](definitions/apex_timeliness_leg.md#timeliness): اعاده مسیر روشنی دارد و نشانی پنهان و دائمی ندارد؛
+    - [پاسخگویی](definitions/subcore_03.apex_accountability_leg.md#accountability): هر پیامد آشکار است و راه بازگشت بیان‌شده دارد؛
+    - [به‌موقع بودن](definitions/subcore_03.apex_timeliness_leg.md#timeliness): اعاده مسیر روشنی دارد و نشانی پنهان و دائمی ندارد؛
   - [دو هدف قانون اساسی](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف که این فصل به آنها خدمت می‌کند:
     - [شکوفایی](core_00.000_preamble.md#flourishing): موجود حس‌مند همواره می‌بیند چه چیزی برای او باز و بسته است؛
     - [تداوم](core_00.000_preamble.md#continuity): اعاده جایگاه موجودات حس‌مند را به مشارکت کامل در زندگی مشترک بازمی‌گرداند؛

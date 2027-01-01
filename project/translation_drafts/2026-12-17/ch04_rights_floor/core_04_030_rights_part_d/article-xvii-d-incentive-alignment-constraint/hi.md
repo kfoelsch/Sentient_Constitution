@@ -19,9 +19,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definitions (O · M · A · C)</span></strong></summary>
 
-- [प्रोत्साहन-संरेखण](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [प्रोत्साहन-संरेखण](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/markets_incentives_innovation.md#incentive-alignment-c)
-- [भरोसेमंदता](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [भरोसेमंदता](definitions/stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/stewardship_and_trust.md#trustworthiness-a) · [A](definitions/stewardship_and_trust.md#trustworthiness-a) · [C](definitions/stewardship_and_trust.md#trustworthiness-c)
-- [अर्थपूर्ण कार्यक्षमता](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [अर्थपूर्ण कार्यक्षमता](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [प्रोत्साहन-संरेखण](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [प्रोत्साहन-संरेखण](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#incentive-alignment-c)
+- [भरोसेमंदता](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [भरोसेमंदता](definitions/subcore_03.continuity_stewardship_and_trust.md#defc43-trustworthiness) · [M](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [A](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-a) · [C](definitions/subcore_03.continuity_stewardship_and_trust.md#trustworthiness-c)
+- [अर्थपूर्ण कार्यक्षमता](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [अर्थपूर्ण कार्यक्षमता](definitions/subcore_03.participation_agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -31,7 +31,7 @@
 
 यह अनुच्छेद भरोसे और सुरक्षा के प्रोत्साहनों पर अधिकार-स्तरीय सीमाएँ तय करता है।
 
-- **भरोसे का संरेखण:** जब प्रोत्साहन विश्वसनीयता की विफलता, जोखिम छिपाने, छल या स्वायत्तता घटाने का ठोस दबाव डालें, तब प्रणाली मुख्यतः प्रवर्तन, बाद के सुधार या उपयोगकर्ता की सतर्कता पर निर्भर नहीं होगी। यह न्यूनतम है। अध्याय तीन में प्रोत्साहन-संरेखण के अंतर्गत विवरण हैं। [प्रोत्साहन संरेखण](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment)
+- **भरोसे का संरेखण:** जब प्रोत्साहन विश्वसनीयता की विफलता, जोखिम छिपाने, छल या स्वायत्तता घटाने का ठोस दबाव डालें, तब प्रणाली मुख्यतः प्रवर्तन, बाद के सुधार या उपयोगकर्ता की सतर्कता पर निर्भर नहीं होगी। यह न्यूनतम है। अध्याय तीन में प्रोत्साहन-संरेखण के अंतर्गत विवरण हैं। [प्रोत्साहन संरेखण](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-s11-incentive-alignment)
 
 - **सुरक्षा का संरेखण:** चेतन सत्ताओं को ऐसे सिस्टम से बचने का अधिकार है जिनके प्रोत्साहन पूर्वानुमेय नुकसान पैदा करते हैं, जैसे विश्वसनीयता घटाना, जोखिम छिपाना, सूचना विकृत करना और सूचित स्वायत्तता कमजोर करना। प्रत्यक्ष, विलंबित, परोक्ष और समेकित प्रभाव शामिल हैं। भरोसा घटाने वाले दबाव प्रभाव के अनुपात में बताए जाएँ, डिजाइन, सीमा या प्रतिकार से घटाए जाएँ और XVII-A, XVII-B, XVIII, प्रासंगिक अध्याय तीन तथा निर्धारित कार्यान्वयन दायित्वों के अनुसार लेखापरीक्षा, चुनौती और सुधार के अधीन हों।
 

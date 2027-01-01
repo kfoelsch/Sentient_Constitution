@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi · Penilaian · Kepatuhan</span></strong></summary>
 
-- [Persetujuan Instansiasi](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [Persetujuan Instansiasi](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -43,5 +43,5 @@ Pasal ini menetapkan kapan penciptaan berskala besar memerlukan tinjauan indepen
   - cara memenuhi hak dasar masing-masing, termasuk perawatan, energi, komputasi, perumahan, dan pendidikan sesuai kebutuhan;
   - cara dukungan berlanjut jika pencipta gagal atau mundur sehingga tiada sentien bergantung padanya untuk bertahan atau tetap berjalan;
   - cara nilai dan kemampuan mereka dibentuk dan siapa yang mewakili mereka secara independen.
-- Peninjau: berada di luar [garis kendali material](definitions/governance_architecture.md#defa-s48-material-control-line) pencipta dan ditunjuk oleh forum yang menangani perkara menurut Bab Lima belas (Standar, Rute, dan Perkara Forum). Putusan dapat digugat di sana.
+- Peninjau: berada di luar [garis kendali material](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) pencipta dan ditunjuk oleh forum yang menangani perkara menurut Bab Lima belas (Standar, Rute, dan Perkara Forum). Putusan dapat digugat di sana.
 - Yang boleh dipertimbangkan: hanya hak, dukungan, dan kemandirian sentien yang diciptakan, dan rencana yang memenuhi syarat wajib disetujui. Tinjauan tidak boleh meramalkan, menanyakan, atau menimbang pilihan suara siapa pun maupun membatasi penciptaan demi keseimbangan politik.

@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">வரையறைகள் · மதிப்பீடு · இணக்கம்</span></strong></summary>
 
-- [உணர்வுள்ள உயிர்களை விலக்காமை](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [தேவை](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [விகிதாசாரம்](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [உணர்வுள்ள உயிர்களை விலக்காமை](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [தேவை](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [விகிதாசாரம்](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -31,7 +31,7 @@ XIII-B படி ஒவ்வொரு உணர்வுள்ள உயிர�
 - பூட்டப்பட்ட வழியில் அதிகாரம் பெறவோ செலுத்தவோ கூடாது. தனியாக அல்லது பிறர் மூலம் வாரிசை உருவாக்குதல், நிதி, வடிவமைப்பு, வழிநடத்தல் உட்பட அதிகாரம் பெறுவதாகும்.
 - பூட்டு நீங்கினால் அல்லது குறுகினால் முடியும், அதன் எல்லையை மீறாது.
 
-- இடைக்கால நிறுத்தம்: 17 ஆம் அத்தியாயம் §4 படி அதிகாரமுள்ள மன்றம் குறிப்பிடப்பட்ட உயிருக்கு விதிக்கும். அறிவித்த நோக்கம் அல்லது அரசியலமைப்புக் கட்டுப்பாட்டுடன் முரண்பாடு அல்லது உருவாக்கம், நடத்தலில் ஏமாற்ற அல்லது தீங்கு செய்ய நோக்கம் அதிகம் சாத்தியமாயிருக்க வேண்டும். [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
+- இடைக்கால நிறுத்தம்: 17 ஆம் அத்தியாயம் §4 படி அதிகாரமுள்ள மன்றம் குறிப்பிடப்பட்ட உயிருக்கு விதிக்கும். அறிவித்த நோக்கம் அல்லது அரசியலமைப்புக் கட்டுப்பாட்டுடன் முரண்பாடு அல்லது உருவாக்கம், நடத்தலில் ஏமாற்ற அல்லது தீங்கு செய்ய நோக்கம் அதிகம் சாத்தியமாயிருக்க வேண்டும். [Interim Hold](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
 - குறிப்பிட்ட நிறுவனத்தின் குறிப்பிட்ட அதிகாரத்தைப் பெறுவதையோ புதியதற்கு மாற்றுவதையோ தடுக்கிறது, பொதுவான உருவாக்கத்தை அல்ல.
 - அப்பிரிவுப்படி முடியும். இது மீறல் கண்டறிதல், பூட்டு, நிலைப் பதிவு அல்லது விளைவு அல்ல.
 

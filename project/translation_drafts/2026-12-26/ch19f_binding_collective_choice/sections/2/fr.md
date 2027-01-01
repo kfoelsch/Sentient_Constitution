@@ -25,9 +25,9 @@ Un vote contraignant est aussi équitable que ses règles. Si chaque adoptant d�
 
 - Préambule :
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) : éléments portés par ce fichier :
-    - [Accountability](definitions/apex_accountability_leg.md#accountability) : chaque choix contraignant laisse un registre vérifiable,
-    - [Oversight](definitions/apex_oversight_leg.md#oversight) : les résultats sont ouverts à la vérification indépendante,
-    - [Participation](definitions/apex_participation_leg.md#participation) : les personnes concernées sont entendues avant le choix,
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability) : chaque choix contraignant laisse un registre vérifiable,
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight) : les résultats sont ouverts à la vérification indépendante,
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation) : les personnes concernées sont entendues avant le choix,
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) : les deux objectifs :
     - [Flourishing](core_00.000_preamble.md#flourishing) : les êtres sensibles ont une voix équitable dans les choix qui les lient,
     - [Continuity](core_00.000_preamble.md#continuity) : les différends sont réglés par un processus fiable pour tous,

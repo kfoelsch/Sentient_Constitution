@@ -16,7 +16,7 @@
   - [উপকেন্দ্র ১০-বি](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) ও [অধ্যায় চৌদ্দ](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) প্রামাণ্য দায়িত্বপ্রাপ্ত।
 - ভাটিতে: পর্যালোচনা কার্যকর করার পদ্ধতির বাস্তবায়ন পাঠ।
 - পড়ুন:
-  - [কর্তৃত্বের স্তর ও অভ্যন্তরীণ ক্রম](definitions/corpus_and_authority.md#owner-non-relocation);
+  - [কর্তৃত্বের স্তর ও অভ্যন্তরীণ ক্রম](definitions/subcore_03.integrative_corpus_and_authority.md#owner-non-relocation);
   - [অধ্যায় এক — সাংবিধানিক দায়িত্বের নিবন্ধন](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000);
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) পরিবর্তনের পথ ও অন্তর্ভুক্তি সম্পর্কে;
   - [অধ্যায় একুশ](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) ঘর-শ্রেণিবিন্যাস পুনরাবৃত্তি না করা পদ্ধতিগত পরীক্ষার জন্য।

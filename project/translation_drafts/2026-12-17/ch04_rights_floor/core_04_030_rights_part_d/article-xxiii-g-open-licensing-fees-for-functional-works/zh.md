@@ -18,9 +18,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [创新奖励与反封闭](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
-- [等值寿命单位](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
-- [公平报酬](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/labor_and_economic_floor.md#fair-compensation-constitutional-c)
+- [创新奖励与反封闭](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [O](definitions/subcore_03.integrative_markets_incentives_innovation.md#defi-i9-innovation-reward-and-anti-enclosure) · [M](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [A](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-a) · [C](definitions/subcore_03.integrative_markets_incentives_innovation.md#innovation-reward-and-anti-enclosure-c)
+- [等值寿命单位](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#lifespan-equivalent-unit-lequ-c)
+- [公平报酬](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [O](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation) · [M](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [A](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-a) · [C](definitions/subcore_03.continuity_labor_and_economic_floor.md#fair-compensation-constitutional-c)
 
 </details>
 
@@ -28,12 +28,12 @@
 
 *在开放许可阶段，费用按发明节省的时间或带来的益处，以公平工资折算。提高生产力的发明获得更多报酬。费用最多占经核实收益的一半，使用越广，占比越低，但除非发明人自愿降低或免除费用，占比不得低于1%。费用不取决于市场愿意支付多少。采用方可设定低于一半的上限。收费时适用1%的下限，发明人可自行选择降低。*
 
-根据第二十三-F条，在开放许可阶段，费用必须与发明带来的经核实的宪法益处成比例。依照[统一比例LEQU尺度——贡献轴与违规轴](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)，以贡献轴上的[等值寿命单位](definitions/sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ)衡量该益处。
+根据第二十三-F条，在开放许可阶段，费用必须与发明带来的经核实的宪法益处成比例。依照[统一比例LEQU尺度——贡献轴与违规轴](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes)，以贡献轴上的[等值寿命单位](definitions/subcore_03.participation_sentience_and_personhood.md#defp-i6-lifespan-equivalent-unit-lequ)衡量该益处。
 
 - **时间的公平工资。将经核实的益处视为有感知者的时间，按公平工资折算为费用。**
   - 生产力收益按发明为使用者节省的工作时间或增加的生产性时间计算。
   - 其他益处按LEQU衡量的等值寿命时间计算。
-  - 该时间按符合[公平报酬](definitions/labor_and_economic_floor.md#defc13-fair-compensation)的工资标准计价。
+  - 该时间按符合[公平报酬](definitions/subcore_03.continuity_labor_and_economic_floor.md#defc13-fair-compensation)的工资标准计价。
 
   发明经核实提高生产力或福祉的程度越大，奖励越高。
 

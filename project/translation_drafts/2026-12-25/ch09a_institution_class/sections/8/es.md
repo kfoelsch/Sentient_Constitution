@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastreo</span></strong></summary>
 
-- Aguas arriba: [Materialidad específica del dominio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Capítulo Cinco §3 Cuándo se requieren cartas de sistemas e instituciones](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
+- Aguas arriba: [Materialidad específica del dominio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Capítulo Cinco §3 Cuándo se requieren cartas de sistemas e instituciones](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
 - Leer junto con: [Capítulo Seis §7 Escalado proporcional y alojamiento conjunto](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (6.000 §7).
 
 </details>
@@ -20,7 +20,7 @@
 
 *En términos sencillos: una pequeña empresa gestiona sus asuntos. Solo necesita puestos constitucionales para un acto que cruza una línea, y una política aplicada repetidamente cuenta una vez.*
 
-Una pequeña empresa, gestionada por uno o pocos seres sintientes, decide sus propios asuntos sin asignar puestos constitucionales salvo que un acto cruce una línea según [Materialidad específica del dominio](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality):
+Una pequeña empresa, gestionada por uno o pocos seres sintientes, decide sus propios asuntos sin asignar puestos constitucionales salvo que un acto cruce una línea según [Materialidad específica del dominio](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality):
 
 - **Sus propias decisiones:** no son actos materialmente vinculantes cuando la empresa no puede moldear las condiciones del mercado y quienes tratan con ella pueden retirarse:
   - lo que fabrica o vende;

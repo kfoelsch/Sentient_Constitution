@@ -19,7 +19,7 @@
 
 <br>
 
-금전, 자금 및 기타 자산의 동결, 압류, 취득과 회수는 [구제](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)를 위한 것이다. 위반으로 피해를 입은 감각 존재에게 지급할 것을 확보하고 자산의 이동이나 추가 피해를 위한 사용을 막는다. 전문은 [하위규범 18-B 제3절 금전, 자산 및 압류](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure)에 있다. 그 보장 사항은 다음과 같다.
+금전, 자금 및 기타 자산의 동결, 압류, 취득과 회수는 [구제](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation)를 위한 것이다. 위반으로 피해를 입은 감각 존재에게 지급할 것을 확보하고 자산의 이동이나 추가 피해를 위한 사용을 막는다. 전문은 [하위규범 18-B 제3절 금전, 자산 및 압류](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure)에 있다. 그 보장 사항은 다음과 같다.
 
 - **동결과 한도:**
   - **동결 우선 및 동결 종료:** 모든 압류에 앞서 동결하며 해당 사건 등급의 최장 한도를 넘기지 않는다 ([하위규범 18-B 제3.1절 동결](subcore_18.020_special_enforcement_procedure.md#31-freezes)).

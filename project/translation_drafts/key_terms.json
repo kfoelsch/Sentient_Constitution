@@ -1,0 +1,5644 @@
+{
+ "schema_version": 1,
+ "updated": "2026-12-31",
+ "status": "Working choices. No fluent reader has reviewed them.",
+ "terms": [
+  {
+   "term": "sentient (noun)",
+   "english": "\\bsentients?\\b",
+   "case_sensitive": false,
+   "meaning": "A being that can feel or experience, of any kind, AI included. Never \"living thing\", \"person\", or plain \"being\".",
+   "languages": {
+    "ar": {
+     "use": "كائن واعٍ",
+     "match": [
+      "واعي",
+      "واعٍ",
+      "واعية"
+     ],
+     "avoid": [
+      "حساس",
+      "حسّاس"
+     ],
+     "confirm_first": false,
+     "old_glossary": "كائن واعٍ",
+     "origin": "kept"
+    },
+    "bn": {
+     "use": "সচেতন সত্তা",
+     "match": [
+      "সচেতন সত্ত"
+     ],
+     "avoid": [
+      "সংজ্ঞ",
+      "সংবেদনশীল"
+     ],
+     "confirm_first": true,
+     "old_glossary": "সংজ্ঞ",
+     "origin": "changed"
+    },
+    "es": {
+     "use": "ser sintiente",
+     "match": [
+      "sintiente"
+     ],
+     "avoid": [
+      "senciente"
+     ],
+     "confirm_first": false,
+     "old_glossary": "senciente",
+     "origin": "changed"
+    },
+    "fa": {
+     "use": "موجود حس‌مند",
+     "match": [
+      "حس‌مند"
+     ],
+     "avoid": [
+      "ذی‌شعور",
+      "موجود آگاه",
+      "موجودات آگاه",
+      "حساس"
+     ],
+     "confirm_first": false,
+     "old_glossary": "حس‌مند",
+     "origin": "kept"
+    },
+    "fr": {
+     "use": "être sentient",
+     "match": [
+      "sentient"
+     ],
+     "avoid": [
+      "être sensible",
+      "êtres sensibles"
+     ],
+     "confirm_first": false,
+     "old_glossary": "sentient",
+     "origin": "kept"
+    },
+    "hi": {
+     "use": "चेतन अस्तित्व",
+     "match": [
+      "चेतन अस्तित्व"
+     ],
+     "avoid": [
+      "सजीव",
+      "संवेदनशील",
+      "संज्ञ",
+      "चेतन प्राणी"
+     ],
+     "confirm_first": true,
+     "old_glossary": "संज्ञ",
+     "origin": "changed"
+    },
+    "id": {
+     "use": "makhluk sadar",
+     "match": [
+      "makhluk sadar"
+     ],
+     "avoid": [
+      "makhluk hidup",
+      "makhluk berperasaan",
+      "makhluk berkesadaran",
+      "sentien"
+     ],
+     "confirm_first": false,
+     "old_glossary": "makhluk sadar",
+     "origin": "kept"
+    },
+    "ja": {
+     "use": "感覚を有する存在",
+     "match": [
+      "感覚を有する存在"
+     ],
+     "avoid": [
+      "感知者",
+      "感覚主体",
+      "感覚ある存在",
+      "sentient"
+     ],
+     "confirm_first": true,
+     "old_glossary": "感知者",
+     "origin": "changed"
+    },
+    "ko": {
+     "use": "지각 있는 존재",
+     "match": [
+      "지각 있는 존재"
+     ],
+     "avoid": [
+      "감지자",
+      "감각 존재",
+      "감각 있는 존재",
+      "sentient"
+     ],
+     "confirm_first": true,
+     "old_glossary": "감지자",
+     "origin": "changed"
+    },
+    "mr": {
+     "use": "चेतन अस्तित्व",
+     "match": [
+      "चेतन अस्तित्व"
+     ],
+     "avoid": [
+      "सजीव",
+      "संवेदनशील",
+      "संवेदनक्षम",
+      "संज्ञ",
+      "sentient"
+     ],
+     "confirm_first": true,
+     "old_glossary": "संज्ञ",
+     "origin": "changed"
+    },
+    "pt": {
+     "use": "ser senciente",
+     "match": [
+      "senciente"
+     ],
+     "avoid": [
+      "sentient"
+     ],
+     "confirm_first": false,
+     "old_glossary": "senciente",
+     "origin": "kept"
+    },
+    "ru": {
+     "use": "чувствующее существо",
+     "match": [
+      "чувствующ"
+     ],
+     "avoid": [
+      "сентент",
+      "живое существо",
+      "живые существа",
+      "sentient"
+     ],
+     "confirm_first": false,
+     "old_glossary": "сентент",
+     "origin": "changed"
+    },
+    "ta": {
+     "use": "உணர்வுள்ளோர்",
+     "match": [
+      "உணர்வுள்ளோ",
+      "உணர்வுள்ளவ"
+     ],
+     "avoid": [
+      "உணர்வுள்ள உயிர",
+      "sentient"
+     ],
+     "confirm_first": false,
+     "old_glossary": "உணர்வுள்ளோர்",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "చేతన అస్తిత్వం",
+     "match": [
+      "చేతన అస్తిత్వ"
+     ],
+     "avoid": [
+      "సజీవ",
+      "సంజ్ఞ",
+      "చైతన్య జీవ"
+     ],
+     "confirm_first": true,
+     "old_glossary": "సంజ్ఞ",
+     "origin": "changed"
+    },
+    "th": {
+     "use": "ผู้มีความรู้สึก",
+     "match": [
+      "ผู้มีความรู้สึก"
+     ],
+     "avoid": [
+      "สิ่งมีชีวิต",
+      "สิ่งมีความรู้สึก",
+      "ผู้มีสำนึกรู้"
+     ],
+     "confirm_first": false,
+     "old_glossary": "ผู้มีความรู้สึก",
+     "origin": "kept"
+    },
+    "tr": {
+     "use": "duyarlı varlık",
+     "match": [
+      "duyarlı varlı"
+     ],
+     "avoid": [
+      "algılayan"
+     ],
+     "confirm_first": false,
+     "old_glossary": "algılayan",
+     "origin": "changed"
+    },
+    "ur": {
+     "use": "باشعور ہستی",
+     "match": [
+      "باشعور ہست"
+     ],
+     "avoid": [
+      "حساس وجود",
+      "ذی شعور",
+      "شعوری وجود"
+     ],
+     "confirm_first": true,
+     "old_glossary": "شعوری وجود",
+     "origin": "changed"
+    },
+    "vi": {
+     "use": "thực thể có tri giác",
+     "match": [
+      "có tri giác"
+     ],
+     "avoid": [
+      "hữu tri",
+      "có cảm giác",
+      "có cảm nhận"
+     ],
+     "confirm_first": true,
+     "old_glossary": "hữu tri",
+     "origin": "changed"
+    },
+    "zh": {
+     "use": "有感知者",
+     "match": [
+      "有感知者"
+     ],
+     "avoid": [
+      "生命主体",
+      "感知主体"
+     ],
+     "confirm_first": false,
+     "old_glossary": "感知者",
+     "origin": "changed"
+    }
+   },
+   "avoid_ok_if_english_has": "living|sensitiv"
+  },
+  {
+   "term": "Rights Floor",
+   "english": "\\bRights Floor\\b",
+   "case_sensitive": true,
+   "meaning": "The minimum of rights that nothing may go below. \"Floor\" is a figure of speech.",
+   "languages": {
+    "ar": {
+     "use": "أرضية الحقوق",
+     "match": [
+      "أرضية الحقوق"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "أرضية الحقوق",
+     "origin": "kept"
+    },
+    "bn": {
+     "use": "অধিকার-তল",
+     "match": [
+      "অধিকার-তল"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "অধিকার-তল",
+     "origin": "kept"
+    },
+    "es": {
+     "use": "Piso de Derechos",
+     "match": [
+      "piso de derechos"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Piso de Derechos",
+     "origin": "kept"
+    },
+    "fa": {
+     "use": "کف حقوق",
+     "match": [
+      "کف حقوق"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "کف حقوق",
+     "origin": "kept"
+    },
+    "fr": {
+     "use": "Socle des droits",
+     "match": [
+      "socle des droits"
+     ],
+     "avoid": [
+      "plancher des droits"
+     ],
+     "confirm_first": false,
+     "old_glossary": "Plancher des droits",
+     "origin": "changed"
+    },
+    "hi": {
+     "use": "अधिकार-तल",
+     "match": [
+      "अधिकार-तल"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "अधिकार-तल",
+     "origin": "kept"
+    },
+    "id": {
+     "use": "Landasan Hak",
+     "match": [
+      "landasan hak"
+     ],
+     "avoid": [
+      "lantai hak"
+     ],
+     "confirm_first": false,
+     "old_glossary": "Lantai Hak",
+     "origin": "changed"
+    },
+    "ja": {
+     "use": "権利の床",
+     "match": [
+      "権利の床"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "権利の床",
+     "origin": "kept"
+    },
+    "ko": {
+     "use": "권리 최저선",
+     "match": [
+      "권리 최저선"
+     ],
+     "avoid": [
+      "권리 바닥"
+     ],
+     "confirm_first": true,
+     "old_glossary": "권리 바닥",
+     "origin": "changed"
+    },
+    "mr": {
+     "use": "अधिकार-तळ",
+     "match": [
+      "अधिकार-तळ"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "अधिकार-तळ",
+     "origin": "kept"
+    },
+    "pt": {
+     "use": "Piso de Direitos",
+     "match": [
+      "piso de direitos"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Piso de Direitos",
+     "origin": "kept"
+    },
+    "ru": {
+     "use": "минимальный уровень прав",
+     "match": [
+      "минимальн уров прав"
+     ],
+     "avoid": [
+      "пол прав"
+     ],
+     "confirm_first": false,
+     "old_glossary": "Пол прав",
+     "origin": "changed"
+    },
+    "ta": {
+     "use": "உரிமைத் தளம்",
+     "match": [
+      "உரிமைத் தள"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "உரிமைத் தளம்",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "హక్కుల కనీస స్థాయి",
+     "match": [
+      "హక్కుల కనీస స్థాయ"
+     ],
+     "avoid": [
+      "హక్కుల నేల"
+     ],
+     "confirm_first": true,
+     "old_glossary": "హక్కుల నేల",
+     "origin": "changed"
+    },
+    "th": {
+     "use": "ฐานสิทธิ",
+     "match": [
+      "ฐานสิทธิ"
+     ],
+     "avoid": [
+      "พื้นสิทธิ"
+     ],
+     "confirm_first": true,
+     "old_glossary": "พื้นสิทธิ",
+     "origin": "changed"
+    },
+    "tr": {
+     "use": "Hak Tabanı",
+     "match": [
+      "hak taban"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Hak Tabanı",
+     "origin": "kept"
+    },
+    "ur": {
+     "use": "حقوق کی کم از کم حد",
+     "match": [
+      "حقوق کی کم از کم حد"
+     ],
+     "avoid": [
+      "حقوق کی تہہ"
+     ],
+     "confirm_first": false,
+     "old_glossary": "حقوق کی تہہ",
+     "origin": "changed"
+    },
+    "vi": {
+     "use": "Sàn Quyền",
+     "match": [
+      "sàn quyền"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Sàn Quyền",
+     "origin": "kept"
+    },
+    "zh": {
+     "use": "权利底线",
+     "match": [
+      "权利底线"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "权利底线",
+     "origin": "kept"
+    }
+   },
+   "avoid_ok_if_english_has": ""
+  },
+  {
+   "term": "forum",
+   "english": "\\bforums?\\b",
+   "case_sensitive": false,
+   "meaning": "A body that hears and decides cases. Never a discussion board, and never \"court\" or \"tribunal\".",
+   "languages": {
+    "ar": {
+     "use": "منتدى",
+     "match": [
+      "منتدى",
+      "منتديات"
+     ],
+     "avoid": [
+      "محكمة"
+     ],
+     "confirm_first": false,
+     "old_glossary": "المنتدى",
+     "origin": "kept"
+    },
+    "bn": {
+     "use": "ফোরাম",
+     "match": [
+      "ফোরাম"
+     ],
+     "avoid": [
+      "মঞ্চ"
+     ],
+     "confirm_first": false,
+     "old_glossary": "মঞ্চ",
+     "origin": "changed"
+    },
+    "es": {
+     "use": "foro",
+     "match": [
+      "foro"
+     ],
+     "avoid": [
+      "tribunal"
+     ],
+     "confirm_first": false,
+     "old_glossary": "foro",
+     "origin": "kept"
+    },
+    "fa": {
+     "use": "مجمع",
+     "match": [
+      "مجمع"
+     ],
+     "avoid": [
+      "دادگاه"
+     ],
+     "confirm_first": false,
+     "old_glossary": "مجمع",
+     "origin": "kept"
+    },
+    "fr": {
+     "use": "forum",
+     "match": [
+      "forum"
+     ],
+     "avoid": [
+      "tribunal"
+     ],
+     "confirm_first": false,
+     "old_glossary": "forum",
+     "origin": "kept"
+    },
+    "hi": {
+     "use": "मंच",
+     "match": [
+      "मंच"
+     ],
+     "avoid": [
+      "न्यायालय"
+     ],
+     "confirm_first": false,
+     "old_glossary": "मंच",
+     "origin": "kept"
+    },
+    "id": {
+     "use": "forum",
+     "match": [
+      "forum"
+     ],
+     "avoid": [
+      "pengadilan"
+     ],
+     "confirm_first": false,
+     "old_glossary": "forum",
+     "origin": "kept"
+    },
+    "ja": {
+     "use": "フォーラム",
+     "match": [
+      "フォーラム"
+     ],
+     "avoid": [
+      "裁判所",
+      "審理機関"
+     ],
+     "confirm_first": false,
+     "old_glossary": "フォーラム",
+     "origin": "kept"
+    },
+    "ko": {
+     "use": "포럼",
+     "match": [
+      "포럼"
+     ],
+     "avoid": [
+      "법원"
+     ],
+     "confirm_first": false,
+     "old_glossary": "포럼",
+     "origin": "kept"
+    },
+    "mr": {
+     "use": "मंच",
+     "match": [
+      "मंच"
+     ],
+     "avoid": [
+      "न्यायालय"
+     ],
+     "confirm_first": false,
+     "old_glossary": "मंच",
+     "origin": "kept"
+    },
+    "pt": {
+     "use": "fórum",
+     "match": [
+      "fórum",
+      "fóruns"
+     ],
+     "avoid": [
+      "foro",
+      "tribunal"
+     ],
+     "confirm_first": false,
+     "old_glossary": "fórum",
+     "origin": "kept"
+    },
+    "ru": {
+     "use": "форум",
+     "match": [
+      "форум"
+     ],
+     "avoid": [
+      "трибунал"
+     ],
+     "confirm_first": false,
+     "old_glossary": "форум",
+     "origin": "kept"
+    },
+    "ta": {
+     "use": "மன்றம்",
+     "match": [
+      "மன்ற"
+     ],
+     "avoid": [
+      "நீதிமன்ற"
+     ],
+     "confirm_first": false,
+     "old_glossary": "மன்றம்",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "వేదిక",
+     "match": [
+      "వేదిక"
+     ],
+     "avoid": [
+      "ఫోరమ్",
+      "ఫోరం",
+      "న్యాయస్థాన"
+     ],
+     "confirm_first": false,
+     "old_glossary": "వేదిక",
+     "origin": "kept"
+    },
+    "th": {
+     "use": "เวที",
+     "match": [
+      "เวที"
+     ],
+     "avoid": [
+      "ฟอรัม",
+      "ศาล"
+     ],
+     "confirm_first": false,
+     "old_glossary": "เวที",
+     "origin": "kept"
+    },
+    "tr": {
+     "use": "forum",
+     "match": [
+      "forum"
+     ],
+     "avoid": [
+      "mahkeme"
+     ],
+     "confirm_first": false,
+     "old_glossary": "forum",
+     "origin": "kept"
+    },
+    "ur": {
+     "use": "فورم",
+     "match": [
+      "فورم"
+     ],
+     "avoid": [
+      "عدالت"
+     ],
+     "confirm_first": false,
+     "old_glossary": "فورم",
+     "origin": "kept"
+    },
+    "vi": {
+     "use": "diễn đàn",
+     "match": [
+      "diễn đàn"
+     ],
+     "avoid": [
+      "tòa án"
+     ],
+     "confirm_first": false,
+     "old_glossary": "diễn đàn",
+     "origin": "kept"
+    },
+    "zh": {
+     "use": "评议所",
+     "match": [
+      "评议所"
+     ],
+     "avoid": [
+      "论坛",
+      "法院"
+     ],
+     "confirm_first": false,
+     "old_glossary": "评议所",
+     "origin": "kept"
+    }
+   },
+   "avoid_ok_if_english_has": "court|tribunal|judg|judicial"
+  },
+  {
+   "term": "standing",
+   "english": "(?<!moral )(?<!long-)\\bstanding\\b",
+   "case_sensitive": false,
+   "meaning": "A sentient's or institution's recorded status. Not the right to sue.",
+   "languages": {
+    "ar": {
+     "use": "الوضعية",
+     "match": [
+      "وضعية"
+     ],
+     "avoid": [
+      "الصفة الإجرائية"
+     ],
+     "confirm_first": false,
+     "old_glossary": "سجلات / قياس / آثار / قفل الوضعية",
+     "origin": "kept"
+    },
+    "bn": {
+     "use": "অবস্থান",
+     "match": [
+      "অবস্থান"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "প্রস্থিতি নথি / পরিমাপ / প্রভাব / তালা",
+     "origin": "changed"
+    },
+    "es": {
+     "use": "estatus",
+     "match": [
+      "estatus"
+     ],
+     "avoid": [
+      "trayectoria",
+      "legitimación"
+     ],
+     "confirm_first": false,
+     "old_glossary": "registros / medición / efectos / bloqueo de trayectoria",
+     "origin": "changed"
+    },
+    "fa": {
+     "use": "وضعیت",
+     "match": [
+      "وضعیت"
+     ],
+     "avoid": [
+      "ردپا"
+     ],
+     "confirm_first": false,
+     "old_glossary": "سوابق / اندازه‌گیری / آثار / قفل ردپا",
+     "origin": "changed"
+    },
+    "fr": {
+     "use": "statut",
+     "match": [
+      "statut"
+     ],
+     "avoid": [
+      "trajectoire",
+      "qualité pour agir"
+     ],
+     "confirm_first": false,
+     "old_glossary": "registres / mesure / effets / verrou de trajectoire",
+     "origin": "changed"
+    },
+    "hi": {
+     "use": "प्रस्थिति",
+     "match": [
+      "प्रस्थिति"
+     ],
+     "avoid": [
+      "स्थिति-मंच"
+     ],
+     "confirm_first": false,
+     "old_glossary": "प्रस्थिति अभिलेख / मापन / प्रभाव / ताला",
+     "origin": "kept"
+    },
+    "id": {
+     "use": "status",
+     "match": [
+      "status"
+     ],
+     "avoid": [
+      "standing",
+      "jejak"
+     ],
+     "confirm_first": false,
+     "old_glossary": "catatan / pengukuran / akibat / kunci jejak",
+     "origin": "changed"
+    },
+    "ja": {
+     "use": "地位",
+     "match": [
+      "地位"
+     ],
+     "avoid": [
+      "軌跡",
+      "当事者適格"
+     ],
+     "confirm_first": false,
+     "old_glossary": "軌跡記録 / 測定 / 効果 / ロック",
+     "origin": "changed"
+    },
+    "ko": {
+     "use": "지위",
+     "match": [
+      "지위"
+     ],
+     "avoid": [
+      "궤적"
+     ],
+     "confirm_first": false,
+     "old_glossary": "궤적 기록 / 측정 / 효과 / 잠금",
+     "origin": "changed"
+    },
+    "mr": {
+     "use": "दर्जा",
+     "match": [
+      "दर्जा"
+     ],
+     "avoid": [
+      "प्रस्थिति"
+     ],
+     "confirm_first": false,
+     "old_glossary": "प्रस्थिति अभिलेख / मापन / परिणाम / कुलूप",
+     "origin": "changed"
+    },
+    "pt": {
+     "use": "status",
+     "match": [
+      "status"
+     ],
+     "avoid": [
+      "trajetória",
+      "legitimação"
+     ],
+     "confirm_first": false,
+     "old_glossary": "registros / medição / efeitos / trava de trajetória",
+     "origin": "changed"
+    },
+    "ru": {
+     "use": "статус",
+     "match": [
+      "статус"
+     ],
+     "avoid": [
+      "траектор"
+     ],
+     "confirm_first": false,
+     "old_glossary": "записи / измерение / эффекты / замок траектории",
+     "origin": "changed"
+    },
+    "ta": {
+     "use": "நிலை",
+     "match": [
+      "நிலை"
+     ],
+     "avoid": [
+      "standing",
+      "நிலைத்தட"
+     ],
+     "confirm_first": true,
+     "old_glossary": "நிலைத்தடப் பதிவுகள் / அளவீடு / விளைவுகள் / பூட்டு",
+     "origin": "changed"
+    },
+    "te": {
+     "use": "హోదా",
+     "match": [
+      "హోదా"
+     ],
+     "avoid": [
+      "ప్రస్థితి",
+      "standing"
+     ],
+     "confirm_first": true,
+     "old_glossary": "ప్రస్థితి రికార్డులు / కొలత / ప్రభావాలు / తాళం",
+     "origin": "changed"
+    },
+    "th": {
+     "use": "สถานะ",
+     "match": [
+      "สถานะ"
+     ],
+     "avoid": [
+      "ร่องรอย",
+      "standing"
+     ],
+     "confirm_first": false,
+     "old_glossary": "บันทึกร่องรอย / การวัดร่องรอย / ผลของร่องรอย / กุญแจร่องรอย",
+     "origin": "changed"
+    },
+    "tr": {
+     "use": "statü",
+     "match": [
+      "statü"
+     ],
+     "avoid": [
+      "güzergâh",
+      "standing"
+     ],
+     "confirm_first": false,
+     "old_glossary": "güzergâh kayıtları / ölçümü / etkileri / kilidi",
+     "origin": "changed"
+    },
+    "ur": {
+     "use": "حیثیت",
+     "match": [
+      "حیثیت"
+     ],
+     "avoid": [
+      "standing"
+     ],
+     "confirm_first": false,
+     "old_glossary": "کیفیت کے ریکارڈ / پیمائش / اثرات / تالا",
+     "origin": "changed"
+    },
+    "vi": {
+     "use": "địa vị",
+     "match": [
+      "địa vị"
+     ],
+     "avoid": [
+      "quỹ đạo",
+      "standing"
+     ],
+     "confirm_first": true,
+     "old_glossary": "hồ sơ / đo lường / hiệu ứng / khóa quỹ đạo",
+     "origin": "changed"
+    },
+    "zh": {
+     "use": "地位",
+     "match": [
+      "地位"
+     ],
+     "avoid": [
+      "轨迹",
+      "standing"
+     ],
+     "confirm_first": false,
+     "old_glossary": "轨迹记录 / 测量 / 效果 / 锁定",
+     "origin": "changed"
+    }
+   },
+   "avoid_ok_if_english_has": "trajector|legal standing"
+  },
+  {
+   "term": "lock",
+   "english": "\\block(s|ed)?\\b(?!-in| in\\b)",
+   "case_sensitive": false,
+   "meaning": "A formal bar on a pathway or role until conditions are met. Stronger than \"restriction\".",
+   "languages": {
+    "ar": {
+     "use": "قفل",
+     "match": [
+      "قفل"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "قفل الثقة المضاد للدستور",
+     "origin": "kept"
+    },
+    "bn": {
+     "use": "তালা",
+     "match": [
+      "তালা"
+     ],
+     "avoid": [
+      "বিধিনিষেধ"
+     ],
+     "confirm_first": false,
+     "old_glossary": "সংবিধান-বিরোধী আস্থা তালা",
+     "origin": "kept"
+    },
+    "es": {
+     "use": "bloqueo",
+     "match": [
+      "bloqueo"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Bloqueo de Confianza Anticonstitucional",
+     "origin": "kept"
+    },
+    "fa": {
+     "use": "قفل",
+     "match": [
+      "قفل"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "قفل اعتماد ضدقانون‌اساسی",
+     "origin": "kept"
+    },
+    "fr": {
+     "use": "verrou",
+     "match": [
+      "verrou"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Verrou de confiance anticonstitutionnel",
+     "origin": "kept"
+    },
+    "hi": {
+     "use": "ताला",
+     "match": [
+      "ताला",
+      "ताले"
+     ],
+     "avoid": [
+      "प्रतिबंध"
+     ],
+     "confirm_first": false,
+     "old_glossary": "संविधान-विरोधी विश्वास ताला",
+     "origin": "kept"
+    },
+    "id": {
+     "use": "kunci",
+     "match": [
+      "kunci"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Kunci Kepercayaan Anti-Konstitusi",
+     "origin": "kept"
+    },
+    "ja": {
+     "use": "ロック",
+     "match": [
+      "ロック"
+     ],
+     "avoid": [
+      "制限"
+     ],
+     "confirm_first": false,
+     "old_glossary": "反憲法的信頼ロック",
+     "origin": "kept"
+    },
+    "ko": {
+     "use": "잠금",
+     "match": [
+      "잠금"
+     ],
+     "avoid": [
+      "lock"
+     ],
+     "confirm_first": false,
+     "old_glossary": "반헌법 신뢰 잠금",
+     "origin": "kept"
+    },
+    "mr": {
+     "use": "कुलूप",
+     "match": [
+      "कुलूप",
+      "कुलपा"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "संविधान-विरोधी विश्वास कुलूप",
+     "origin": "kept"
+    },
+    "pt": {
+     "use": "trava",
+     "match": [
+      "trava"
+     ],
+     "avoid": [
+      "bloqueio"
+     ],
+     "confirm_first": false,
+     "old_glossary": "Trava de Confiança Anticonstitucional",
+     "origin": "kept"
+    },
+    "ru": {
+     "use": "блокировка",
+     "match": [
+      "блокировк"
+     ],
+     "avoid": [
+      "замок",
+      "ограничение"
+     ],
+     "confirm_first": false,
+     "old_glossary": "Антиконституционный замок доверия",
+     "origin": "changed"
+    },
+    "ta": {
+     "use": "பூட்டு",
+     "match": [
+      "பூட்டு",
+      "பூட்ட"
+     ],
+     "avoid": [
+      "தடை"
+     ],
+     "confirm_first": false,
+     "old_glossary": "அரசியலமைப்புக்கு எதிரான நம்பிக்கைப் பூட்டு",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "తాళం",
+     "match": [
+      "తాళం",
+      "తాళా"
+     ],
+     "avoid": [
+      "నిరోధం"
+     ],
+     "confirm_first": false,
+     "old_glossary": "రాజ్యాంగ-విరుద్ధ విశ్వాస తాళం",
+     "origin": "kept"
+    },
+    "th": {
+     "use": "การล็อก",
+     "match": [
+      "ล็อก"
+     ],
+     "avoid": [
+      "กุญแจ",
+      "ข้อจำกัด"
+     ],
+     "confirm_first": false,
+     "old_glossary": "กุญแจความไว้วางใจที่ต่อต้านรัฐธรรมนูญ",
+     "origin": "changed"
+    },
+    "tr": {
+     "use": "kilit",
+     "match": [
+      "kilit",
+      "kilid"
+     ],
+     "avoid": [
+      "kısıtlama"
+     ],
+     "confirm_first": false,
+     "old_glossary": "Anayasa Karşıtı Güven Kilidi",
+     "origin": "kept"
+    },
+    "ur": {
+     "use": "تالا",
+     "match": [
+      "تالا",
+      "تالے"
+     ],
+     "avoid": [
+      "پابندی"
+     ],
+     "confirm_first": false,
+     "old_glossary": "آئین مخالف اعتماد تالا",
+     "origin": "kept"
+    },
+    "vi": {
+     "use": "khóa",
+     "match": [
+      "khóa"
+     ],
+     "avoid": [
+      "hạn chế"
+     ],
+     "confirm_first": false,
+     "old_glossary": "Khóa Tin cậy Phản Hiến pháp",
+     "origin": "kept"
+    },
+    "zh": {
+     "use": "锁定",
+     "match": [
+      "锁定"
+     ],
+     "avoid": [
+      "限制"
+     ],
+     "confirm_first": false,
+     "old_glossary": "反宪法信任锁定",
+     "origin": "kept"
+    }
+   },
+   "avoid_ok_if_english_has": "restrict|limit"
+  },
+  {
+   "term": "Interim Hold",
+   "english": "\\bInterim Holds?\\b",
+   "case_sensitive": false,
+   "meaning": "A short pause while a case is decided. Never \"detention\".",
+   "languages": {
+    "ar": {
+     "use": "التعليق المؤقت",
+     "match": [
+      "تعليق مؤقت",
+      "تعليق المؤقت"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "bn": {
+     "use": "অন্তর্বর্তী স্থগিতাদেশ",
+     "match": [
+      "অন্তর্বর্তী স্থগিতাদেশ"
+     ],
+     "avoid": [
+      "অন্তর্বর্তী বিরতি"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "es": {
+     "use": "Suspensión Provisional",
+     "match": [
+      "suspensión provisional"
+     ],
+     "avoid": [
+      "suspensión provisoria"
+     ],
+     "confirm_first": false,
+     "old_glossary": "Suspensión provisional",
+     "origin": "kept"
+    },
+    "fa": {
+     "use": "توقف موقت",
+     "match": [
+      "توقف موقت"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fr": {
+     "use": "Suspension provisoire",
+     "match": [
+      "suspension provisoire",
+      "suspensions provisoires"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Suspension provisoire",
+     "origin": "kept"
+    },
+    "hi": {
+     "use": "अंतरिम रोक",
+     "match": [
+      "अंतरिम रोक"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "id": {
+     "use": "Penangguhan Sementara",
+     "match": [
+      "penangguhan sementara"
+     ],
+     "avoid": [
+      "penahanan sementara"
+     ],
+     "confirm_first": false,
+     "old_glossary": "Penahanan Sementara",
+     "origin": "changed"
+    },
+    "ja": {
+     "use": "暫定停止",
+     "match": [
+      "暫定停止"
+     ],
+     "avoid": [
+      "臨時留保"
+     ],
+     "confirm_first": false,
+     "old_glossary": "臨時留保",
+     "origin": "changed"
+    },
+    "ko": {
+     "use": "임시 보류",
+     "match": [
+      "임시 보류"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "임시 보류",
+     "origin": "kept"
+    },
+    "mr": {
+     "use": "अंतरिम स्थगिती",
+     "match": [
+      "अंतरिम स्थगिती"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "अंतरिम स्थगिती",
+     "origin": "kept"
+    },
+    "pt": {
+     "use": "Suspensão Provisória",
+     "match": [
+      "suspensão provisória"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Suspensão Provisória",
+     "origin": "kept"
+    },
+    "ru": {
+     "use": "временная приостановка",
+     "match": [
+      "временн приостановк"
+     ],
+     "avoid": [
+      "временное удержание",
+      "временного удержания"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ta": {
+     "use": "இடைக்கால இடைநிறுத்தம்",
+     "match": [
+      "இடைக்கால இடைநிறுத்த"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "இடைக்கால இடைநிறுத்தம்",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "మధ్యంతర నిలుపుదల",
+     "match": [
+      "మధ్యంతర నిలుపుదల"
+     ],
+     "avoid": [
+      "మధ్యంతర హోల్డ్"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "th": {
+     "use": "การระงับชั่วคราว",
+     "match": [
+      "ระงับชั่วคราว"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "tr": {
+     "use": "Geçici Durdurma",
+     "match": [
+      "geçici durdurma"
+     ],
+     "avoid": [
+      "geçici bekletme"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ur": {
+     "use": "عبوری روک",
+     "match": [
+      "عبوری روک"
+     ],
+     "avoid": [
+      "عبوری ہولڈ"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "vi": {
+     "use": "Tạm đình chỉ",
+     "match": [
+      "tạm đình chỉ"
+     ],
+     "avoid": [
+      "giữ tạm thời"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "zh": {
+     "use": "临时中止",
+     "match": [
+      "临时中止"
+     ],
+     "avoid": [
+      "临时限制"
+     ],
+     "confirm_first": false,
+     "old_glossary": "临时限制",
+     "origin": "changed"
+    }
+   },
+   "avoid_ok_if_english_has": ""
+  },
+  {
+   "term": "contest seat",
+   "english": "\\bcontest seats?\\b",
+   "case_sensitive": false,
+   "meaning": "The role that hears objections. \"Contest\" means object, not compete.",
+   "languages": {
+    "ar": {
+     "use": "مقعد الاعتراض",
+     "match": [
+      "مقعد الاعتراض"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "bn": {
+     "use": "আপত্তি-আসন",
+     "match": [
+      "আপত্তি-আসন"
+     ],
+     "avoid": [
+      "প্রতিযোগিতা"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "es": {
+     "use": "Puesto de Impugnación",
+     "match": [
+      "puesto de impugnación"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Puesto de Impugnación",
+     "origin": "kept"
+    },
+    "fa": {
+     "use": "جایگاه اعتراض",
+     "match": [
+      "جایگاه اعتراض"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fr": {
+     "use": "Siège de contestation",
+     "match": [
+      "siège de contestation",
+      "sièges de contestation"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "hi": {
+     "use": "चुनौती-आसन",
+     "match": [
+      "चुनौती-आसन"
+     ],
+     "avoid": [
+      "प्रतियोगिता"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "id": {
+     "use": "kursi keberatan",
+     "match": [
+      "kursi keberatan"
+     ],
+     "avoid": [
+      "kursi kontes"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ja": {
+     "use": "異議席",
+     "match": [
+      "異議席"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ko": {
+     "use": "이의 제기석",
+     "match": [
+      "이의 제기석"
+     ],
+     "avoid": [
+      "경연",
+      "이의 의석"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "mr": {
+     "use": "आव्हान आसन",
+     "match": [
+      "आव्हान आसन"
+     ],
+     "avoid": [
+      "स्पर्धा"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "pt": {
+     "use": "assento de contestação",
+     "match": [
+      "assento de contestação",
+      "assentos de contestação"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ru": {
+     "use": "место оспаривания",
+     "match": [
+      "мест оспаривания"
+     ],
+     "avoid": [
+      "конкурс"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ta": {
+     "use": "எதிர்ப்பு இருக்கை",
+     "match": [
+      "எதிர்ப்பு இருக்கை"
+     ],
+     "avoid": [
+      "போட்டி"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "te": {
+     "use": "సవాలు స్థానం",
+     "match": [
+      "సవాలు స్థాన"
+     ],
+     "avoid": [
+      "పోటీ సీటు"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "th": {
+     "use": "ที่นั่งโต้แย้ง",
+     "match": [
+      "ที่นั่งโต้แย้ง"
+     ],
+     "avoid": [
+      "แข่งขัน"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "tr": {
+     "use": "itiraz makamı",
+     "match": [
+      "itiraz makam"
+     ],
+     "avoid": [
+      "yarışma"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ur": {
+     "use": "اعتراض کی نشست",
+     "match": [
+      "اعتراض کی نشست"
+     ],
+     "avoid": [
+      "مقابلہ"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "vi": {
+     "use": "vị trí khiếu nại",
+     "match": [
+      "vị trí khiếu nại"
+     ],
+     "avoid": [
+      "ghế tranh cử",
+      "ghế tranh"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "zh": {
+     "use": "异议席",
+     "match": [
+      "异议席"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    }
+   },
+   "avoid_ok_if_english_has": "competi"
+  },
+  {
+   "term": "holder (of a seat or role)",
+   "english": "\\bholders?\\b",
+   "case_sensitive": false,
+   "meaning": "Whoever occupies a role. Not an owner. Only for a seat, office, or role: for someone who holds a license or clearance, say \"holder of the license or clearance\" instead.",
+   "languages": {
+    "ar": {
+     "use": "شاغل",
+     "match": [
+      "شاغل"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "bn": {
+     "use": "পদধারী",
+     "match": [
+      "পদধারী"
+     ],
+     "avoid": [
+      "মালিক",
+      "হোল্ডার"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "es": {
+     "use": "titular",
+     "match": [
+      "titular"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fa": {
+     "use": "دارنده",
+     "match": [
+      "دارنده"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fr": {
+     "use": "titulaire",
+     "match": [
+      "titulaire"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "hi": {
+     "use": "पदधारक",
+     "match": [
+      "पदधारक"
+     ],
+     "avoid": [
+      "होल्डर"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "id": {
+     "use": "pemegang jabatan",
+     "match": [
+      "pemegang jabatan"
+     ],
+     "avoid": [
+      "pemilik"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ja": {
+     "use": "保持者",
+     "match": [
+      "保持者"
+     ],
+     "avoid": [
+      "所有者"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ko": {
+     "use": "보유자",
+     "match": [
+      "보유자"
+     ],
+     "avoid": [
+      "소유자"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "mr": {
+     "use": "पदधारक",
+     "match": [
+      "पदधारक"
+     ],
+     "avoid": [
+      "होल्डर"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "pt": {
+     "use": "titular",
+     "match": [
+      "titular",
+      "titulares"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ru": {
+     "use": "держатель",
+     "match": [
+      "держател"
+     ],
+     "avoid": [
+      "владел"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ta": {
+     "use": "வகிப்பவர்",
+     "match": [
+      "வகிப்பவ"
+     ],
+     "avoid": [
+      "உரிமையாளர்"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "te": {
+     "use": "పదవిదారు",
+     "match": [
+      "పదవిదారు"
+     ],
+     "avoid": [
+      "హోల్డర్"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "th": {
+     "use": "ผู้ดำรงตำแหน่ง",
+     "match": [
+      "ผู้ดำรงตำแหน่ง"
+     ],
+     "avoid": [
+      "เจ้าของ"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "tr": {
+     "use": "makam sahibi",
+     "match": [
+      "makam sahib"
+     ],
+     "avoid": [
+      "tutucu",
+      "hak sahibi"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ur": {
+     "use": "عہدہ دار",
+     "match": [
+      "عہدہ دار",
+      "عہدے دار"
+     ],
+     "avoid": [
+      "ہولڈر"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "vi": {
+     "use": "người giữ vị trí",
+     "match": [
+      "người giữ vị trí"
+     ],
+     "avoid": [
+      "chủ sở hữu"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "zh": {
+     "use": "任职者",
+     "match": [
+      "任职者"
+     ],
+     "avoid": [
+      "所有者"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    }
+   },
+   "avoid_ok_if_english_has": "\\bown"
+  },
+  {
+   "term": "stay (of an action)",
+   "english": "\\b(a|the) stay\\b(?! at)|(is|are|be|was|been|may|can) stayed\\b|\\bstayed (action|order|until|while|pending)|\\bstays the effective",
+   "case_sensitive": false,
+   "meaning": "A forum order to suspend an action. Not \"remain\".",
+   "languages": {
+    "ar": {
+     "use": "وقف",
+     "match": [
+      "وقف",
+      "يوقف"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "bn": {
+     "use": "স্থগিত",
+     "match": [
+      "স্থগিত"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "es": {
+     "use": "suspender",
+     "match": [
+      "suspen"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fa": {
+     "use": "متوقف کردن",
+     "match": [
+      "متوقف",
+      "توقف"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fr": {
+     "use": "sursis",
+     "match": [
+      "sursis",
+      "surseoir"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "hi": {
+     "use": "स्थगन",
+     "match": [
+      "स्थगन",
+      "स्थगित"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "id": {
+     "use": "menangguhkan",
+     "match": [
+      "menangguhkan",
+      "ditangguhkan",
+      "penangguhan"
+     ],
+     "avoid": [
+      "Tetap"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ja": {
+     "use": "停止",
+     "match": [
+      "停止"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ko": {
+     "use": "정지",
+     "match": [
+      "정지"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "mr": {
+     "use": "स्थगित करणे",
+     "match": [
+      "स्थगित",
+      "स्थगिती"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "pt": {
+     "use": "suspender",
+     "match": [
+      "suspen"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ru": {
+     "use": "приостановить",
+     "match": [
+      "приостан"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ta": {
+     "use": "நிறுத்திவைத்தல்",
+     "match": [
+      "நிறுத்தி",
+      "இடைநிறுத்த"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "te": {
+     "use": "నిలిపివేత",
+     "match": [
+      "నిలిపివే"
+     ],
+     "avoid": [
+      "[ఉండు]"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "th": {
+     "use": "ระงับ",
+     "match": [
+      "ระงับ"
+     ],
+     "avoid": [
+      "[อยู่]"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "tr": {
+     "use": "durdurmak",
+     "match": [
+      "durdur"
+     ],
+     "avoid": [
+      "[Kalmak]"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ur": {
+     "use": "معطل کرنا",
+     "match": [
+      "معطل"
+     ],
+     "avoid": [
+      "[ٹھہرو]"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "vi": {
+     "use": "đình chỉ",
+     "match": [
+      "đình chỉ"
+     ],
+     "avoid": [
+      "[Ở lại]"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "zh": {
+     "use": "暂缓",
+     "match": [
+      "暂缓"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    }
+   },
+   "avoid_ok_if_english_has": ""
+  },
+  {
+   "term": "reporter (of wrongdoing)",
+   "english": "\\breporters?\\b",
+   "case_sensitive": false,
+   "meaning": "Someone who reports wrongdoing. Not a journalist.",
+   "languages": {
+    "ar": {
+     "use": "مبلِّغ",
+     "match": [
+      "مبلغ",
+      "مبلِّغ"
+     ],
+     "avoid": [
+      "صحفي",
+      "صحافي"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "bn": {
+     "use": "অনিয়ম-প্রতিবেদনকারী",
+     "match": [
+      "প্রতিবেদনকারী"
+     ],
+     "avoid": [
+      "সাংবাদিক"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "es": {
+     "use": "denunciante",
+     "match": [
+      "denunciante"
+     ],
+     "avoid": [
+      "periodista",
+      "reportero"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fa": {
+     "use": "گزارش‌دهنده",
+     "match": [
+      "گزارش‌دهند"
+     ],
+     "avoid": [
+      "خبرنگار"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fr": {
+     "use": "lanceur d’alerte",
+     "match": [
+      "lanceur",
+      "lanceuse"
+     ],
+     "avoid": [
+      "journaliste"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "hi": {
+     "use": "सूचनादाता",
+     "match": [
+      "सूचनादाता"
+     ],
+     "avoid": [
+      "रिपोर्टर",
+      "पत्रकार"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "id": {
+     "use": "pelapor",
+     "match": [
+      "pelapor"
+     ],
+     "avoid": [
+      "wartawan"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ja": {
+     "use": "通報者",
+     "match": [
+      "通報者"
+     ],
+     "avoid": [
+      "記者"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ko": {
+     "use": "신고자",
+     "match": [
+      "신고자"
+     ],
+     "avoid": [
+      "기자"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "mr": {
+     "use": "माहिती देणारा",
+     "match": [
+      "माहिती देणा"
+     ],
+     "avoid": [
+      "पत्रकार",
+      "अहवालदार"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "pt": {
+     "use": "denunciante",
+     "match": [
+      "denunciante"
+     ],
+     "avoid": [
+      "jornalista",
+      "repórter"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ru": {
+     "use": "заявитель о нарушении",
+     "match": [
+      "заявител"
+     ],
+     "avoid": [
+      "репортер",
+      "журналист"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ta": {
+     "use": "புகாரளிப்பவர்",
+     "match": [
+      "புகாரளிப்பவ"
+     ],
+     "avoid": [
+      "செய்தியாளர்",
+      "பத்திரிகையாளர்"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "te": {
+     "use": "ఫిర్యాదుదారు",
+     "match": [
+      "ఫిర్యాదుదారు"
+     ],
+     "avoid": [
+      "విలేకరి",
+      "రిపోర్టర్"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "th": {
+     "use": "ผู้แจ้งเบาะแส",
+     "match": [
+      "ผู้แจ้งเบาะแส"
+     ],
+     "avoid": [
+      "นักข่าว"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "tr": {
+     "use": "bildirimde bulunan",
+     "match": [
+      "bildirimde bulunan"
+     ],
+     "avoid": [
+      "muhabir"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ur": {
+     "use": "اطلاع دہندہ",
+     "match": [
+      "اطلاع دہند"
+     ],
+     "avoid": [
+      "رپورٹر",
+      "صحافی"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "vi": {
+     "use": "người tố giác",
+     "match": [
+      "người tố giác"
+     ],
+     "avoid": [
+      "phóng viên"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "zh": {
+     "use": "举报者",
+     "match": [
+      "举报者"
+     ],
+     "avoid": [
+      "记者"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    }
+   },
+   "avoid_ok_if_english_has": "journalis|press|news"
+  },
+  {
+   "term": "formation check",
+   "english": "\\bformation checks?\\b",
+   "case_sensitive": false,
+   "meaning": "The check made when a party is set up. Not training, and not a team line-up.",
+   "languages": {
+    "ar": {
+     "use": "فحص التأسيس",
+     "match": [
+      "فحص التأسيس"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "bn": {
+     "use": "গঠন-যাচাই",
+     "match": [
+      "গঠন-যাচাই"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "es": {
+     "use": "verificación de creación",
+     "match": [
+      "verificación de creación"
+     ],
+     "avoid": [
+      "comprobación de formación"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fa": {
+     "use": "کنترل تشکیل",
+     "match": [
+      "کنترل تشکیل"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "کنترل تشکیل",
+     "origin": "kept"
+    },
+    "fr": {
+     "use": "contrôle de création",
+     "match": [
+      "contrôle de création"
+     ],
+     "avoid": [
+      "contrôle de formation"
+     ],
+     "confirm_first": false,
+     "old_glossary": "contrôle de formation",
+     "origin": "changed"
+    },
+    "hi": {
+     "use": "गठन-जाँच",
+     "match": [
+      "गठन-जाँच"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "id": {
+     "use": "pemeriksaan pembentukan",
+     "match": [
+      "pemeriksaan pembentukan"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "pemeriksaan pembentukan",
+     "origin": "kept"
+    },
+    "ja": {
+     "use": "成立審査",
+     "match": [
+      "成立審査"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "成立審査",
+     "origin": "kept"
+    },
+    "ko": {
+     "use": "성립 심사",
+     "match": [
+      "성립 심사"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "성립 심사",
+     "origin": "kept"
+    },
+    "mr": {
+     "use": "गठन-तपासणी",
+     "match": [
+      "गठन-तपासणी"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "गठन-तपासणी",
+     "origin": "kept"
+    },
+    "pt": {
+     "use": "verificação de criação",
+     "match": [
+      "verificação de criação"
+     ],
+     "avoid": [
+      "verificação de formação"
+     ],
+     "confirm_first": false,
+     "old_glossary": "verificação de formação",
+     "origin": "changed"
+    },
+    "ru": {
+     "use": "проверка при создании",
+     "match": [
+      "проверк при создании"
+     ],
+     "avoid": [
+      "проверка формирования"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ta": {
+     "use": "உருவாக்கச் சோதனை",
+     "match": [
+      "உருவாக்கச் சோதனை"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "உருவாக்கச் சோதனை",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "ఏర్పాటు తనిఖీ",
+     "match": [
+      "ఏర్పాటు తనిఖీ"
+     ],
+     "avoid": [
+      "ఫార్మేషన్"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "th": {
+     "use": "การตรวจสอบการจัดตั้ง",
+     "match": [
+      "การตรวจสอบการจัดตั้ง"
+     ],
+     "avoid": [
+      "การจัดขบวน"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "tr": {
+     "use": "kuruluş denetimi",
+     "match": [
+      "kuruluş denetim"
+     ],
+     "avoid": [
+      "formasyon"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ur": {
+     "use": "تشکیل کی جانچ",
+     "match": [
+      "تشکیل کی جانچ"
+     ],
+     "avoid": [
+      "فارمیشن"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "vi": {
+     "use": "kiểm tra thành lập",
+     "match": [
+      "kiểm tra thành lập"
+     ],
+     "avoid": [
+      "đội hình"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "zh": {
+     "use": "成立审查",
+     "match": [
+      "成立审查"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "成立审查",
+     "origin": "kept"
+    }
+   },
+   "avoid_ok_if_english_has": ""
+  },
+  {
+   "term": "System Charter",
+   "english": "\\bSystem Charters?\\b",
+   "case_sensitive": true,
+   "meaning": "The published document that sets what a system is for and who runs it.",
+   "languages": {
+    "ar": {
+     "use": "ميثاق النظام",
+     "match": [
+      "ميثاق نظام",
+      "ميثاق النظام"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "bn": {
+     "use": "ব্যবস্থা সনদ",
+     "match": [
+      "ব্যবস্থা সনদ"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "es": {
+     "use": "Carta de Sistema",
+     "match": [
+      "carta de sistema",
+      "cartas de sistema",
+      "carta del sistema"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Carta de Sistema",
+     "origin": "kept"
+    },
+    "fa": {
+     "use": "منشور سیستم",
+     "match": [
+      "منشور سیستم"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "منشور سیستم",
+     "origin": "kept"
+    },
+    "fr": {
+     "use": "Charte de système",
+     "match": [
+      "charte de système",
+      "chartes de système",
+      "charte du système"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Charte de système",
+     "origin": "kept"
+    },
+    "hi": {
+     "use": "प्रणाली चार्टर",
+     "match": [
+      "प्रणाली चार्टर"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "id": {
+     "use": "Piagam Sistem",
+     "match": [
+      "piagam sistem"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Piagam Sistem",
+     "origin": "kept"
+    },
+    "ja": {
+     "use": "システム憲章",
+     "match": [
+      "システム憲章"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "システム憲章",
+     "origin": "kept"
+    },
+    "ko": {
+     "use": "시스템 헌장",
+     "match": [
+      "시스템 헌장"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "시스템 헌장",
+     "origin": "kept"
+    },
+    "mr": {
+     "use": "प्रणाली सनद",
+     "match": [
+      "प्रणाली सनद"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "प्रणाली सनद",
+     "origin": "kept"
+    },
+    "pt": {
+     "use": "Carta do Sistema",
+     "match": [
+      "carta do sistema",
+      "carta de sistema",
+      "cartas de sistema"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Carta do Sistema",
+     "origin": "kept"
+    },
+    "ru": {
+     "use": "Устав системы",
+     "match": [
+      "устав системы",
+      "устава системы",
+      "уставе системы",
+      "уставом системы",
+      "уставы систем"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ta": {
+     "use": "அமைப்பு சாசனம்",
+     "match": [
+      "அமைப்பு சாசன",
+      "அமைப்புச் சாசன"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "அமைப்பு சாசனம்",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "వ్యవస్థ చార్టర్",
+     "match": [
+      "వ్యవస్థ చార్టర్"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "th": {
+     "use": "กฎบัตรระบบ",
+     "match": [
+      "กฎบัตรระบบ"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "tr": {
+     "use": "Sistem Tüzüğü",
+     "match": [
+      "sistem tüzü"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ur": {
+     "use": "نظام کا چارٹر",
+     "match": [
+      "نظام کا چارٹر",
+      "نظام کے چارٹر",
+      "نظامی چارٹر"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "vi": {
+     "use": "Hiến chương Hệ thống",
+     "match": [
+      "hiến chương hệ thống"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "zh": {
+     "use": "系统章程",
+     "match": [
+      "系统章程"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "系统章程",
+     "origin": "kept"
+    }
+   },
+   "avoid_ok_if_english_has": ""
+  },
+  {
+   "term": "Institutional Charter",
+   "english": "\\bInstitutional Charters?\\b",
+   "case_sensitive": true,
+   "meaning": "The same kind of document for an institution.",
+   "languages": {
+    "ar": {
+     "use": "ميثاق المؤسسة",
+     "match": [
+      "ميثاق المؤسسة",
+      "ميثاق مؤسسة"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "bn": {
+     "use": "প্রতিষ্ঠান সনদ",
+     "match": [
+      "প্রতিষ্ঠান সনদ"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "es": {
+     "use": "Carta Institucional",
+     "match": [
+      "carta institucional",
+      "cartas institucionales"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Carta Institucional",
+     "origin": "kept"
+    },
+    "fa": {
+     "use": "منشور نهادی",
+     "match": [
+      "منشور نهادی"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "منشور نهادی",
+     "origin": "kept"
+    },
+    "fr": {
+     "use": "Charte institutionnelle",
+     "match": [
+      "charte institutionnelle",
+      "chartes institutionnelles"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Charte institutionnelle",
+     "origin": "kept"
+    },
+    "hi": {
+     "use": "संस्थागत चार्टर",
+     "match": [
+      "संस्थागत चार्टर"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "id": {
+     "use": "Piagam Institusi",
+     "match": [
+      "piagam institusi"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Piagam Institusi",
+     "origin": "kept"
+    },
+    "ja": {
+     "use": "機関憲章",
+     "match": [
+      "機関憲章"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "機関憲章",
+     "origin": "kept"
+    },
+    "ko": {
+     "use": "기관 헌장",
+     "match": [
+      "기관 헌장"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "기관 헌장",
+     "origin": "kept"
+    },
+    "mr": {
+     "use": "संस्थात्मक सनद",
+     "match": [
+      "संस्थात्मक सनद"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "संस्थात्मक सनद",
+     "origin": "kept"
+    },
+    "pt": {
+     "use": "Carta Institucional",
+     "match": [
+      "carta institucional",
+      "cartas institucionais"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Carta Institucional",
+     "origin": "kept"
+    },
+    "ru": {
+     "use": "Устав учреждения",
+     "match": [
+      "устав учреждения",
+      "устава учреждения",
+      "уставе учреждения",
+      "уставы учреждений"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ta": {
+     "use": "நிறுவன சாசனம்",
+     "match": [
+      "நிறுவன சாசன",
+      "நிறுவனச் சாசன"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "நிறுவன சாசனம்",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "సంస్థాగత చార్టర్",
+     "match": [
+      "సంస్థాగత చార్టర్"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "th": {
+     "use": "กฎบัตรสถาบัน",
+     "match": [
+      "กฎบัตรสถาบัน"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "tr": {
+     "use": "Kurum Tüzüğü",
+     "match": [
+      "kurum tüzü"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ur": {
+     "use": "ادارہ جاتی چارٹر",
+     "match": [
+      "ادارہ جاتی چارٹر"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "vi": {
+     "use": "Hiến chương Tổ chức",
+     "match": [
+      "hiến chương tổ chức"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "zh": {
+     "use": "机构章程",
+     "match": [
+      "机构章程"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "机构章程",
+     "origin": "kept"
+    }
+   },
+   "avoid_ok_if_english_has": ""
+  },
+  {
+   "term": "adopter",
+   "english": "\\badopters?\\b",
+   "case_sensitive": false,
+   "meaning": "A community or body that adopts this Constitution.",
+   "languages": {
+    "ar": {
+     "use": "الجهة المتبنية",
+     "match": [
+      "متبني",
+      "متبنّي"
+     ],
+     "avoid": [
+      "الطرف المعتمد"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "bn": {
+     "use": "গ্রহণকারী",
+     "match": [
+      "গ্রহণকারী"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "es": {
+     "use": "adoptante",
+     "match": [
+      "adoptante"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fa": {
+     "use": "پذیرنده",
+     "match": [
+      "پذیرنده"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fr": {
+     "use": "adoptant",
+     "match": [
+      "adoptant"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "hi": {
+     "use": "अपनाने वाला पक्ष",
+     "match": [
+      "अपनाने वाल"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "id": {
+     "use": "pengadopsi",
+     "match": [
+      "pengadopsi"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ja": {
+     "use": "採択者",
+     "match": [
+      "採択者"
+     ],
+     "avoid": [
+      "養親"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ko": {
+     "use": "채택자",
+     "match": [
+      "채택자"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "mr": {
+     "use": "स्वीकारणारा पक्ष",
+     "match": [
+      "स्वीकारणाऱ्या",
+      "स्वीकारणारा"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "pt": {
+     "use": "adotante",
+     "match": [
+      "adotante"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ru": {
+     "use": "принявшая сторона",
+     "match": [
+      "принявш"
+     ],
+     "avoid": [
+      "принимающ"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ta": {
+     "use": "ஏற்கும் தரப்பு",
+     "match": [
+      "ஏற்கும் தரப்ப"
+     ],
+     "avoid": [
+      "ஏற்றுக்கொள்ளும் தரப்பு"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "te": {
+     "use": "స్వీకర్త",
+     "match": [
+      "స్వీకర్త"
+     ],
+     "avoid": [
+      "స్వీకరించే సంస్థ"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "th": {
+     "use": "ผู้รับรอง",
+     "match": [
+      "ผู้รับรอง"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "tr": {
+     "use": "benimseyen",
+     "match": [
+      "benimseyen"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ur": {
+     "use": "اپنانے والا فریق",
+     "match": [
+      "اپنانے وال"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "vi": {
+     "use": "bên áp dụng",
+     "match": [
+      "bên áp dụng"
+     ],
+     "avoid": [
+      "bên tiếp nhận"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "zh": {
+     "use": "采纳方",
+     "match": [
+      "采纳方"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    }
+   },
+   "avoid_ok_if_english_has": "host|receiv"
+  },
+  {
+   "term": "stewardship",
+   "english": "\\bstewardship\\b",
+   "case_sensitive": false,
+   "meaning": "Looking after something on behalf of others, with duties attached.",
+   "languages": {
+    "ar": {
+     "use": "الإدارة المسؤولة",
+     "match": [
+      "إدارة المسؤولة",
+      "إدارة مسؤولة"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "الإدارة المسؤولة",
+     "origin": "kept"
+    },
+    "bn": {
+     "use": "দায়িত্বশীল ব্যবস্থাপনা",
+     "match": [
+      "দায়িত্বশীল ব্যবস্থাপনা"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "দায়িত্বশীল ব্যবস্থাপনা",
+     "origin": "kept"
+    },
+    "es": {
+     "use": "administración responsable",
+     "match": [
+      "administración responsable"
+     ],
+     "avoid": [
+      "custodia"
+     ],
+     "confirm_first": false,
+     "old_glossary": "administración responsable",
+     "origin": "kept"
+    },
+    "fa": {
+     "use": "مدیریت مسئولانه",
+     "match": [
+      "مدیریت مسئولانه"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "مدیریت مسئولانه",
+     "origin": "kept"
+    },
+    "fr": {
+     "use": "administration responsable",
+     "match": [
+      "administration responsable"
+     ],
+     "avoid": [
+      "garde"
+     ],
+     "confirm_first": false,
+     "old_glossary": "administration responsable",
+     "origin": "kept"
+    },
+    "hi": {
+     "use": "उत्तरदायी प्रबंधन",
+     "match": [
+      "उत्तरदायी प्रबंधन"
+     ],
+     "avoid": [
+      "संरक्षकता"
+     ],
+     "confirm_first": false,
+     "old_glossary": "उत्तरदायी प्रबंधन",
+     "origin": "kept"
+    },
+    "id": {
+     "use": "pengelolaan bertanggung jawab",
+     "match": [
+      "pengelolaan bertanggung jawab"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "pengelolaan bertanggung jawab",
+     "origin": "kept"
+    },
+    "ja": {
+     "use": "責務ある管理",
+     "match": [
+      "責務ある管理"
+     ],
+     "avoid": [
+      "スチュワードシップ"
+     ],
+     "confirm_first": false,
+     "old_glossary": "責務ある管理",
+     "origin": "kept"
+    },
+    "ko": {
+     "use": "책임 있는 관리",
+     "match": [
+      "책임 있는 관리"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "책임 있는 관리",
+     "origin": "kept"
+    },
+    "mr": {
+     "use": "उत्तरदायी व्यवस्थापन",
+     "match": [
+      "उत्तरदायी व्यवस्थापन"
+     ],
+     "avoid": [
+      "विश्वस्तपालन"
+     ],
+     "confirm_first": false,
+     "old_glossary": "उत्तरदायी व्यवस्थापन",
+     "origin": "kept"
+    },
+    "pt": {
+     "use": "administração responsável",
+     "match": [
+      "administração responsável"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "administração responsável",
+     "origin": "kept"
+    },
+    "ru": {
+     "use": "ответственное управление",
+     "match": [
+      "ответственн управлен"
+     ],
+     "avoid": [
+      "попечительств"
+     ],
+     "confirm_first": false,
+     "old_glossary": "ответственное управление",
+     "origin": "kept"
+    },
+    "ta": {
+     "use": "பொறுப்பான நிர்வாகம்",
+     "match": [
+      "பொறுப்பான நிர்வாக"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "பொறுப்பான நிர்வாகம்",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "బాధ్యతాయుత నిర్వహణ",
+     "match": [
+      "బాధ్యతాయుత నిర్వహణ"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "బాధ్యతాయుత నిర్వహణ",
+     "origin": "kept"
+    },
+    "th": {
+     "use": "การบริหารอย่างรับผิดชอบ",
+     "match": [
+      "การบริหารอย่างรับผิดชอบ"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "การบริหารอย่างรับผิดชอบ",
+     "origin": "kept"
+    },
+    "tr": {
+     "use": "sorumlu yönetim",
+     "match": [
+      "sorumlu yönetim"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "sorumlu yönetim",
+     "origin": "kept"
+    },
+    "ur": {
+     "use": "ذمہ دارانہ انتظام",
+     "match": [
+      "ذمہ دارانہ انتظام"
+     ],
+     "avoid": [
+      "نگہبانی"
+     ],
+     "confirm_first": false,
+     "old_glossary": "ذمہ دارانہ انتظام",
+     "origin": "kept"
+    },
+    "vi": {
+     "use": "quản trị có trách nhiệm",
+     "match": [
+      "quản trị có trách nhiệm"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "quản trị có trách nhiệm",
+     "origin": "kept"
+    },
+    "zh": {
+     "use": "尽责管理",
+     "match": [
+      "尽责管理"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "尽责管理",
+     "origin": "kept"
+    }
+   },
+   "avoid_ok_if_english_has": "custod|guardian|trustee"
+  },
+  {
+   "term": "oversight",
+   "english": "\\boversight\\b",
+   "case_sensitive": false,
+   "meaning": "Watching and checking power. Not a court.",
+   "languages": {
+    "ar": {
+     "use": "الرقابة",
+     "match": [
+      "رقابة"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "الرقابة",
+     "origin": "kept"
+    },
+    "bn": {
+     "use": "তদারকি",
+     "match": [
+      "তদারকি"
+     ],
+     "avoid": [
+      "তত্ত্বাবধান"
+     ],
+     "confirm_first": false,
+     "old_glossary": "তত্ত্বাবধান",
+     "origin": "changed"
+    },
+    "es": {
+     "use": "supervisión",
+     "match": [
+      "supervisión"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "supervisión",
+     "origin": "kept"
+    },
+    "fa": {
+     "use": "نظارت",
+     "match": [
+      "نظارت"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "نظارت",
+     "origin": "kept"
+    },
+    "fr": {
+     "use": "supervision",
+     "match": [
+      "supervision"
+     ],
+     "avoid": [
+      "surveillance"
+     ],
+     "confirm_first": false,
+     "old_glossary": "supervision",
+     "origin": "kept"
+    },
+    "hi": {
+     "use": "निगरानी",
+     "match": [
+      "निगरानी"
+     ],
+     "avoid": [
+      "निरीक्षण"
+     ],
+     "confirm_first": false,
+     "old_glossary": "निगरानी",
+     "origin": "kept"
+    },
+    "id": {
+     "use": "pengawasan",
+     "match": [
+      "pengawasan"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "pengawasan",
+     "origin": "kept"
+    },
+    "ja": {
+     "use": "監督",
+     "match": [
+      "監督"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "監督",
+     "origin": "kept"
+    },
+    "ko": {
+     "use": "감독",
+     "match": [
+      "감독"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "감독",
+     "origin": "kept"
+    },
+    "mr": {
+     "use": "देखरेख",
+     "match": [
+      "देखरेख"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "देखरेख",
+     "origin": "kept"
+    },
+    "pt": {
+     "use": "supervisão",
+     "match": [
+      "supervisão"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "supervisão",
+     "origin": "kept"
+    },
+    "ru": {
+     "use": "надзор",
+     "match": [
+      "надзор"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "надзор",
+     "origin": "kept"
+    },
+    "ta": {
+     "use": "மேற்பார்வை",
+     "match": [
+      "மேற்பார்வை"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "மேற்பார்வை",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "పర్యవేక్షణ",
+     "match": [
+      "పర్యవేక్షణ"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "పర్యవేక్షణ",
+     "origin": "kept"
+    },
+    "th": {
+     "use": "การกำกับดูแล",
+     "match": [
+      "กำกับดูแล"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "การกำกับดูแล",
+     "origin": "kept"
+    },
+    "tr": {
+     "use": "gözetim",
+     "match": [
+      "gözetim"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "gözetim",
+     "origin": "kept"
+    },
+    "ur": {
+     "use": "نگرانی",
+     "match": [
+      "نگرانی"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "نگرانی",
+     "origin": "kept"
+    },
+    "vi": {
+     "use": "giám sát",
+     "match": [
+      "giám sát"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "giám sát",
+     "origin": "kept"
+    },
+    "zh": {
+     "use": "监督",
+     "match": [
+      "监督"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "监督",
+     "origin": "kept"
+    }
+   },
+   "avoid_ok_if_english_has": "surveil|inspect|guardian"
+  },
+  {
+   "term": "accountability",
+   "english": "\\baccountability\\b",
+   "case_sensitive": false,
+   "meaning": "Having to answer for the use of power.",
+   "languages": {
+    "ar": {
+     "use": "المساءلة",
+     "match": [
+      "مساءلة"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "المساءلة",
+     "origin": "kept"
+    },
+    "bn": {
+     "use": "জবাবদিহি",
+     "match": [
+      "জবাবদিহি"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "জবাবদিহি",
+     "origin": "kept"
+    },
+    "es": {
+     "use": "rendición de cuentas",
+     "match": [
+      "rendición de cuentas"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "rendición de cuentas",
+     "origin": "kept"
+    },
+    "fa": {
+     "use": "پاسخگویی",
+     "match": [
+      "پاسخگویی",
+      "پاسخ‌گویی"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "پاسخگویی",
+     "origin": "kept"
+    },
+    "fr": {
+     "use": "reddition de comptes",
+     "match": [
+      "reddition de comptes"
+     ],
+     "avoid": [
+      "responsabilité"
+     ],
+     "confirm_first": false,
+     "old_glossary": "reddition de comptes",
+     "origin": "kept"
+    },
+    "hi": {
+     "use": "जवाबदेही",
+     "match": [
+      "जवाबदेही"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "जवाबदेही",
+     "origin": "kept"
+    },
+    "id": {
+     "use": "akuntabilitas",
+     "match": [
+      "akuntabilitas"
+     ],
+     "avoid": [
+      "pertanggungjawaban"
+     ],
+     "confirm_first": false,
+     "old_glossary": "pertanggungjawaban",
+     "origin": "changed"
+    },
+    "ja": {
+     "use": "説明責任",
+     "match": [
+      "説明責任"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "説明責任",
+     "origin": "kept"
+    },
+    "ko": {
+     "use": "책임성",
+     "match": [
+      "책임성"
+     ],
+     "avoid": [
+      "책무"
+     ],
+     "confirm_first": false,
+     "old_glossary": "책무",
+     "origin": "changed"
+    },
+    "mr": {
+     "use": "उत्तरदायित्व",
+     "match": [
+      "उत्तरदायित्व"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "उत्तरदायित्व",
+     "origin": "kept"
+    },
+    "pt": {
+     "use": "prestação de contas",
+     "match": [
+      "prestação de contas"
+     ],
+     "avoid": [
+      "responsabilização"
+     ],
+     "confirm_first": false,
+     "old_glossary": "prestação de contas",
+     "origin": "kept"
+    },
+    "ru": {
+     "use": "подотчетность",
+     "match": [
+      "подотчетност"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "подотчётность",
+     "origin": "kept"
+    },
+    "ta": {
+     "use": "பொறுப்புக்கூறல்",
+     "match": [
+      "பொறுப்புக்கூற"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "பொறுப்புக்கூறல்",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "జవాబుదారీతనం",
+     "match": [
+      "జవాబుదారీ"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "జవాబుదారీతనం",
+     "origin": "kept"
+    },
+    "th": {
+     "use": "ความรับผิดรับชอบ",
+     "match": [
+      "รับผิดรับชอบ"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "ความรับผิดชอบ",
+     "origin": "changed"
+    },
+    "tr": {
+     "use": "hesap verebilirlik",
+     "match": [
+      "hesap verebilirli"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "hesap verebilirlik",
+     "origin": "kept"
+    },
+    "ur": {
+     "use": "جوابدہی",
+     "match": [
+      "جوابدہی",
+      "جواب دہی"
+     ],
+     "avoid": [
+      "احتساب"
+     ],
+     "confirm_first": false,
+     "old_glossary": "جوابدہی",
+     "origin": "kept"
+    },
+    "vi": {
+     "use": "trách nhiệm giải trình",
+     "match": [
+      "trách nhiệm giải trình"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "trách nhiệm giải trình",
+     "origin": "kept"
+    },
+    "zh": {
+     "use": "问责",
+     "match": [
+      "问责"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "问责",
+     "origin": "kept"
+    }
+   },
+   "avoid_ok_if_english_has": "responsib"
+  },
+  {
+   "term": "timeliness",
+   "english": "\\btimeliness\\b",
+   "case_sensitive": false,
+   "meaning": "The duty to act in time. Not punctuality or opportunity.",
+   "languages": {
+    "ar": {
+     "use": "حسن التوقيت",
+     "match": [
+      "حسن التوقيت"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "حسن التوقيت",
+     "origin": "kept"
+    },
+    "bn": {
+     "use": "সময়োচিততা",
+     "match": [
+      "সময়োচিত"
+     ],
+     "avoid": [
+      "সময়ানুবর্তিতা"
+     ],
+     "confirm_first": false,
+     "old_glossary": "সময়ানুবর্তিতা",
+     "origin": "changed"
+    },
+    "es": {
+     "use": "actuación a tiempo",
+     "match": [
+      "actuación a tiempo"
+     ],
+     "avoid": [
+      "oportunidad"
+     ],
+     "confirm_first": false,
+     "old_glossary": "actuación a tiempo",
+     "origin": "kept"
+    },
+    "fa": {
+     "use": "به‌هنگامی",
+     "match": [
+      "به‌هنگامی"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "به‌هنگامی",
+     "origin": "kept"
+    },
+    "fr": {
+     "use": "action en temps utile",
+     "match": [
+      "temps utile"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "action en temps",
+     "origin": "changed"
+    },
+    "hi": {
+     "use": "समयबद्धता",
+     "match": [
+      "समयबद्धता"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "समयबद्धता",
+     "origin": "kept"
+    },
+    "id": {
+     "use": "ketepatan waktu",
+     "match": [
+      "ketepatan waktu"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "ketepatan waktu",
+     "origin": "kept"
+    },
+    "ja": {
+     "use": "適時性",
+     "match": [
+      "適時性"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "適時性",
+     "origin": "kept"
+    },
+    "ko": {
+     "use": "적시성",
+     "match": [
+      "적시성"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "적시성",
+     "origin": "kept"
+    },
+    "mr": {
+     "use": "समयबद्धता",
+     "match": [
+      "समयबद्धता"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "समयबद्धता",
+     "origin": "kept"
+    },
+    "pt": {
+     "use": "atuação em tempo",
+     "match": [
+      "atuação em tempo"
+     ],
+     "avoid": [
+      "oportunidade"
+     ],
+     "confirm_first": false,
+     "old_glossary": "atuação em tempo",
+     "origin": "kept"
+    },
+    "ru": {
+     "use": "своевременность",
+     "match": [
+      "своевременност"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "своевременность",
+     "origin": "kept"
+    },
+    "ta": {
+     "use": "காலந்தவறாமை",
+     "match": [
+      "காலந்தவறாமை"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "காலந்தவறாமை",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "సమయబద్ధత",
+     "match": [
+      "సమయబద్ధత"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "సమయబద్ధత",
+     "origin": "kept"
+    },
+    "th": {
+     "use": "ความทันเวลา",
+     "match": [
+      "ความทันเวลา"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "ความทันเวลา",
+     "origin": "kept"
+    },
+    "tr": {
+     "use": "zamanındalık",
+     "match": [
+      "zamanındalı"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "zamanındalık",
+     "origin": "kept"
+    },
+    "ur": {
+     "use": "بروقت کارروائی",
+     "match": [
+      "بروقت کارروائی"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "بروقت کارروائی",
+     "origin": "kept"
+    },
+    "vi": {
+     "use": "kịp thời",
+     "match": [
+      "kịp thời"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "kịp thời",
+     "origin": "kept"
+    },
+    "zh": {
+     "use": "及时性",
+     "match": [
+      "及时性"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "及时性",
+     "origin": "kept"
+    }
+   },
+   "avoid_ok_if_english_has": "opportunit"
+  },
+  {
+   "term": "Flourishing",
+   "english": "\\bFlourishing\\b",
+   "case_sensitive": true,
+   "meaning": "Living well and developing. Not wealth.",
+   "languages": {
+    "ar": {
+     "use": "الازدهار",
+     "match": [
+      "ازدهار"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "الازدهار",
+     "origin": "kept"
+    },
+    "bn": {
+     "use": "বিকাশ",
+     "match": [
+      "বিকাশ"
+     ],
+     "avoid": [
+      "সমৃদ্ধি",
+      "সমুন্নতি"
+     ],
+     "confirm_first": true,
+     "old_glossary": "সমুন্নতি",
+     "origin": "changed"
+    },
+    "es": {
+     "use": "Florecimiento",
+     "match": [
+      "florecimiento"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Florecimiento",
+     "origin": "kept"
+    },
+    "fa": {
+     "use": "شکوفایی",
+     "match": [
+      "شکوفایی"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "شکوفایی",
+     "origin": "kept"
+    },
+    "fr": {
+     "use": "Épanouissement",
+     "match": [
+      "épanouissement"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Épanouissement",
+     "origin": "kept"
+    },
+    "hi": {
+     "use": "समुन्नति",
+     "match": [
+      "समुन्नति"
+     ],
+     "avoid": [
+      "समृद्धि"
+     ],
+     "confirm_first": false,
+     "old_glossary": "समुन्नति",
+     "origin": "kept"
+    },
+    "id": {
+     "use": "Berkembang",
+     "match": [
+      "berkembang"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Berkembang",
+     "origin": "kept"
+    },
+    "ja": {
+     "use": "繁栄",
+     "match": [
+      "繁栄"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "繁栄",
+     "origin": "kept"
+    },
+    "ko": {
+     "use": "번영",
+     "match": [
+      "번영"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "번영",
+     "origin": "kept"
+    },
+    "mr": {
+     "use": "समुन्नती",
+     "match": [
+      "समुन्नती"
+     ],
+     "avoid": [
+      "समृद्धी"
+     ],
+     "confirm_first": false,
+     "old_glossary": "समुन्नती",
+     "origin": "kept"
+    },
+    "pt": {
+     "use": "Florescimento",
+     "match": [
+      "florescimento"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Florescimento",
+     "origin": "kept"
+    },
+    "ru": {
+     "use": "процветание",
+     "match": [
+      "процветани"
+     ],
+     "avoid": [
+      "расцвет"
+     ],
+     "confirm_first": false,
+     "old_glossary": "Расцвет",
+     "origin": "changed"
+    },
+    "ta": {
+     "use": "செழிப்பு",
+     "match": [
+      "செழிப்ப"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "செழிப்பு",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "సమున్నతి",
+     "match": [
+      "సమున్నతి"
+     ],
+     "avoid": [
+      "సమృద్ధి"
+     ],
+     "confirm_first": false,
+     "old_glossary": "సమున్నతి",
+     "origin": "kept"
+    },
+    "th": {
+     "use": "ความเจริญงอกงาม",
+     "match": [
+      "ความเจริญงอกงาม"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "ความเจริญงอกงาม",
+     "origin": "kept"
+    },
+    "tr": {
+     "use": "Gelişim",
+     "match": [
+      "gelişim"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Gelişim",
+     "origin": "kept"
+    },
+    "ur": {
+     "use": "شگفتگی",
+     "match": [
+      "شگفتگی"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "شگفتگی",
+     "origin": "kept"
+    },
+    "vi": {
+     "use": "Hưng thịnh",
+     "match": [
+      "hưng thịnh"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Hưng thịnh",
+     "origin": "kept"
+    },
+    "zh": {
+     "use": "繁盛",
+     "match": [
+      "繁盛"
+     ],
+     "avoid": [
+      "繁荣"
+     ],
+     "confirm_first": false,
+     "old_glossary": "繁盛",
+     "origin": "kept"
+    }
+   },
+   "avoid_ok_if_english_has": "prosper"
+  },
+  {
+   "term": "Continuity",
+   "english": "\\bContinuity\\b",
+   "case_sensitive": true,
+   "meaning": "Survival and unbroken going on. Not succession.",
+   "languages": {
+    "ar": {
+     "use": "الاستمرارية",
+     "match": [
+      "استمرارية"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "الاستمرارية",
+     "origin": "kept"
+    },
+    "bn": {
+     "use": "ধারাবাহিকতা",
+     "match": [
+      "ধারাবাহিকতা"
+     ],
+     "avoid": [
+      "সাতত্য"
+     ],
+     "confirm_first": false,
+     "old_glossary": "সাতত্য",
+     "origin": "changed"
+    },
+    "es": {
+     "use": "Continuidad",
+     "match": [
+      "continuidad"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Continuidad",
+     "origin": "kept"
+    },
+    "fa": {
+     "use": "تداوم",
+     "match": [
+      "تداوم"
+     ],
+     "avoid": [
+      "پیوستگی"
+     ],
+     "confirm_first": false,
+     "old_glossary": "پیوستگی",
+     "origin": "changed"
+    },
+    "fr": {
+     "use": "Continuité",
+     "match": [
+      "continuité"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Continuité",
+     "origin": "kept"
+    },
+    "hi": {
+     "use": "निरंतरता",
+     "match": [
+      "निरंतरता"
+     ],
+     "avoid": [
+      "सातत्य"
+     ],
+     "confirm_first": false,
+     "old_glossary": "सातत्य",
+     "origin": "changed"
+    },
+    "id": {
+     "use": "Kesinambungan",
+     "match": [
+      "kesinambungan"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Kesinambungan",
+     "origin": "kept"
+    },
+    "ja": {
+     "use": "継続",
+     "match": [
+      "継続"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "継続",
+     "origin": "kept"
+    },
+    "ko": {
+     "use": "연속",
+     "match": [
+      "연속"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "연속",
+     "origin": "kept"
+    },
+    "mr": {
+     "use": "सातत्य",
+     "match": [
+      "सातत्य"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "सातत्य",
+     "origin": "kept"
+    },
+    "pt": {
+     "use": "Continuidade",
+     "match": [
+      "continuidade"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Continuidade",
+     "origin": "kept"
+    },
+    "ru": {
+     "use": "непрерывность",
+     "match": [
+      "непрерывност"
+     ],
+     "avoid": [
+      "преемственност"
+     ],
+     "confirm_first": false,
+     "old_glossary": "Преемственность",
+     "origin": "changed"
+    },
+    "ta": {
+     "use": "தொடர்ச்சி",
+     "match": [
+      "தொடர்ச்சி"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "தொடர்ச்சி",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "కొనసాగింపు",
+     "match": [
+      "కొనసాగింపు"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "కొనసాగింపు",
+     "origin": "kept"
+    },
+    "th": {
+     "use": "ความต่อเนื่อง",
+     "match": [
+      "ความต่อเนื่อง"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "ความต่อเนื่อง",
+     "origin": "kept"
+    },
+    "tr": {
+     "use": "Süreklilik",
+     "match": [
+      "süreklilik",
+      "sürekliliğ"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Süreklilik",
+     "origin": "kept"
+    },
+    "ur": {
+     "use": "تسلسل",
+     "match": [
+      "تسلسل"
+     ],
+     "avoid": [
+      "استمرار"
+     ],
+     "confirm_first": false,
+     "old_glossary": "استمرار",
+     "origin": "changed"
+    },
+    "vi": {
+     "use": "Liên tục",
+     "match": [
+      "liên tục"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Liên tục",
+     "origin": "kept"
+    },
+    "zh": {
+     "use": "连续性",
+     "match": [
+      "连续性"
+     ],
+     "avoid": [
+      "延续"
+     ],
+     "confirm_first": false,
+     "old_glossary": "延续",
+     "origin": "changed"
+    }
+   },
+   "avoid_ok_if_english_has": ""
+  },
+  {
+   "term": "material stake",
+   "english": "\\bmaterial stakes?\\b",
+   "case_sensitive": false,
+   "meaning": "A real interest: how much someone is affected, depends, or is at risk. Not a bet, and not only money.",
+   "languages": {
+    "ar": {
+     "use": "مصلحة جوهرية",
+     "match": [
+      "مصلحة جوهرية",
+      "مصلحة الجوهرية",
+      "مصالح جوهرية"
+     ],
+     "avoid": [
+      "رهان"
+     ],
+     "confirm_first": false,
+     "old_glossary": "الرهان المادي",
+     "origin": "changed"
+    },
+    "bn": {
+     "use": "গুরুত্বপূর্ণ স্বার্থ",
+     "match": [
+      "গুরুত্বপূর্ণ স্বার্থ"
+     ],
+     "avoid": [
+      "বাজি"
+     ],
+     "confirm_first": false,
+     "old_glossary": "বস্তুগত বাজি",
+     "origin": "changed"
+    },
+    "es": {
+     "use": "interés sustancial",
+     "match": [
+      "interés sustancial",
+      "intereses sustanciales"
+     ],
+     "avoid": [
+      "enjuego"
+     ],
+     "confirm_first": false,
+     "old_glossary": "enjuego material",
+     "origin": "changed"
+    },
+    "fa": {
+     "use": "منفعت اساسی",
+     "match": [
+      "منفعت اساسی"
+     ],
+     "avoid": [
+      "منافع مادی"
+     ],
+     "confirm_first": false,
+     "old_glossary": "منافع مادی",
+     "origin": "changed"
+    },
+    "fr": {
+     "use": "intérêt substantiel",
+     "match": [
+      "intérêt substantiel",
+      "intérêts substantiels"
+     ],
+     "avoid": [
+      "enjeu matériel",
+      "enjeux matériels"
+     ],
+     "confirm_first": false,
+     "old_glossary": "enjeu matériel",
+     "origin": "changed"
+    },
+    "hi": {
+     "use": "महत्वपूर्ण हित",
+     "match": [
+      "महत्वपूर्ण हित"
+     ],
+     "avoid": [
+      "दाँव"
+     ],
+     "confirm_first": false,
+     "old_glossary": "भौतिक दाँव",
+     "origin": "changed"
+    },
+    "id": {
+     "use": "kepentingan substansial",
+     "match": [
+      "kepentingan substansial"
+     ],
+     "avoid": [
+      "taruhan"
+     ],
+     "confirm_first": false,
+     "old_glossary": "taruhan material",
+     "origin": "changed"
+    },
+    "ja": {
+     "use": "実質的利害",
+     "match": [
+      "実質的利害"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "実質的利害",
+     "origin": "kept"
+    },
+    "ko": {
+     "use": "실질 이해관계",
+     "match": [
+      "실질 이해관계",
+      "실질적 이해관계"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "실질 이해관계",
+     "origin": "kept"
+    },
+    "mr": {
+     "use": "महत्त्वाचे हितसंबंध",
+     "match": [
+      "महत्त्वाचे हित",
+      "महत्त्वाच्या हित"
+     ],
+     "avoid": [
+      "भौतिक दाव"
+     ],
+     "confirm_first": false,
+     "old_glossary": "भौतिक दाव",
+     "origin": "changed"
+    },
+    "pt": {
+     "use": "interesse substancial",
+     "match": [
+      "interesse substancial",
+      "interesses substanciais"
+     ],
+     "avoid": [
+      "aposta"
+     ],
+     "confirm_first": false,
+     "old_glossary": "aposta material",
+     "origin": "changed"
+    },
+    "ru": {
+     "use": "существенный интерес",
+     "match": [
+      "существенн интерес"
+     ],
+     "avoid": [
+      "ставка"
+     ],
+     "confirm_first": false,
+     "old_glossary": "материальная ставка",
+     "origin": "changed"
+    },
+    "ta": {
+     "use": "முக்கிய நலன்",
+     "match": [
+      "முக்கிய நல"
+     ],
+     "avoid": [
+      "பொருள் பங்கு"
+     ],
+     "confirm_first": false,
+     "old_glossary": "பொருள் பங்கு",
+     "origin": "changed"
+    },
+    "te": {
+     "use": "గణనీయ ప్రయోజనం",
+     "match": [
+      "గణనీయ ప్రయోజన"
+     ],
+     "avoid": [
+      "పందెం"
+     ],
+     "confirm_first": false,
+     "old_glossary": "భౌతిక పందెం",
+     "origin": "changed"
+    },
+    "th": {
+     "use": "ส่วนได้เสียที่เป็นสาระ",
+     "match": [
+      "ส่วนได้เสีย"
+     ],
+     "avoid": [
+      "เดิมพัน"
+     ],
+     "confirm_first": false,
+     "old_glossary": "ส่วนได้เสียที่เป็นสาระ",
+     "origin": "kept"
+    },
+    "tr": {
+     "use": "esaslı menfaat",
+     "match": [
+      "esaslı menfaat"
+     ],
+     "avoid": [
+      "maddi pay"
+     ],
+     "confirm_first": false,
+     "old_glossary": "maddi pay",
+     "origin": "changed"
+    },
+    "ur": {
+     "use": "اہم مفاد",
+     "match": [
+      "اہم مفاد"
+     ],
+     "avoid": [
+      "داؤ"
+     ],
+     "confirm_first": false,
+     "old_glossary": "مادی داؤ",
+     "origin": "changed"
+    },
+    "vi": {
+     "use": "lợi ích trọng yếu",
+     "match": [
+      "lợi ích trọng yếu"
+     ],
+     "avoid": [
+      "lợi hại vật chất"
+     ],
+     "confirm_first": false,
+     "old_glossary": "lợi hại vật chất",
+     "origin": "changed"
+    },
+    "zh": {
+     "use": "实质利害",
+     "match": [
+      "实质利害"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "实质利害",
+     "origin": "kept"
+    }
+   },
+   "avoid_ok_if_english_has": "\\bbet\\b|\\brate"
+  },
+  {
+   "term": "Due Process",
+   "english": "\\bDue Process\\b",
+   "case_sensitive": true,
+   "meaning": "Fair steps before a decision binds someone.",
+   "languages": {
+    "ar": {
+     "use": "الإجراءات الواجبة",
+     "match": [
+      "إجراءات الواجبة"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "الإجراءات الواجبة",
+     "origin": "kept"
+    },
+    "bn": {
+     "use": "যথাযথ প্রক্রিয়া",
+     "match": [
+      "যথাযথ প্রক্রিয়া"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "যথাযথ প্রক্রিয়া",
+     "origin": "kept"
+    },
+    "es": {
+     "use": "Debido Proceso",
+     "match": [
+      "debido proceso"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Debido Proceso",
+     "origin": "kept"
+    },
+    "fa": {
+     "use": "فرایند عادلانه",
+     "match": [
+      "فرایند عادلانه",
+      "فرآیند عادلانه"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "فرایند عادلانه",
+     "origin": "kept"
+    },
+    "fr": {
+     "use": "procédure régulière",
+     "match": [
+      "procédure régulière"
+     ],
+     "avoid": [
+      "procédure due"
+     ],
+     "confirm_first": false,
+     "old_glossary": "procédure due",
+     "origin": "changed"
+    },
+    "hi": {
+     "use": "उचित प्रक्रिया",
+     "match": [
+      "उचित प्रक्रिया"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "उचित प्रक्रिया",
+     "origin": "kept"
+    },
+    "id": {
+     "use": "proses hukum yang adil",
+     "match": [
+      "proses hukum yang adil"
+     ],
+     "avoid": [
+      "proses yang semestinya"
+     ],
+     "confirm_first": false,
+     "old_glossary": "proses yang semestinya",
+     "origin": "changed"
+    },
+    "ja": {
+     "use": "適正手続",
+     "match": [
+      "適正手続"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "適正手続",
+     "origin": "kept"
+    },
+    "ko": {
+     "use": "적법절차",
+     "match": [
+      "적법절차",
+      "적법 절차"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "적법절차",
+     "origin": "kept"
+    },
+    "mr": {
+     "use": "योग्य प्रक्रिया",
+     "match": [
+      "योग्य प्रक्रिया"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "योग्य प्रक्रिया",
+     "origin": "kept"
+    },
+    "pt": {
+     "use": "Devido Processo",
+     "match": [
+      "devido processo"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Devido Processo",
+     "origin": "kept"
+    },
+    "ru": {
+     "use": "надлежащая процедура",
+     "match": [
+      "надлежащ"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "Надлежащая процедура",
+     "origin": "kept"
+    },
+    "ta": {
+     "use": "முறையான நடைமுறை",
+     "match": [
+      "முறையான நடைமுறை"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "முறையான நடைமுறை",
+     "origin": "kept"
+    },
+    "te": {
+     "use": "సముచిత ప్రక్రియ",
+     "match": [
+      "సముచిత ప్రక్రియ"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "సముచిత ప్రక్రియ",
+     "origin": "kept"
+    },
+    "th": {
+     "use": "กระบวนการที่ชอบธรรม",
+     "match": [
+      "กระบวนการที่ชอบธรรม"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "กระบวนการที่ชอบธรรม",
+     "origin": "kept"
+    },
+    "tr": {
+     "use": "adil usul",
+     "match": [
+      "adil usul"
+     ],
+     "avoid": [
+      "usul güvencesi"
+     ],
+     "confirm_first": false,
+     "old_glossary": "usul güvencesi",
+     "origin": "changed"
+    },
+    "ur": {
+     "use": "منصفانہ کارروائی",
+     "match": [
+      "منصفانہ کارروائی"
+     ],
+     "avoid": [
+      "واجب العمل"
+     ],
+     "confirm_first": false,
+     "old_glossary": "واجب العمل کارروائی",
+     "origin": "changed"
+    },
+    "vi": {
+     "use": "thủ tục công bằng",
+     "match": [
+      "thủ tục công bằng"
+     ],
+     "avoid": [
+      "thủ tục đúng đắn"
+     ],
+     "confirm_first": false,
+     "old_glossary": "thủ tục đúng đắn",
+     "origin": "changed"
+    },
+    "zh": {
+     "use": "正当程序",
+     "match": [
+      "正当程序"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "正当程序",
+     "origin": "kept"
+    }
+   },
+   "avoid_ok_if_english_has": ""
+  },
+  {
+   "term": "Contribution Axis",
+   "english": "\\bContribution Axis\\b",
+   "case_sensitive": true,
+   "meaning": "The scale that measures benefit. Never left in English, and not \"participation\".",
+   "languages": {
+    "ar": {
+     "use": "محور المساهمة",
+     "match": [
+      "محور المساهمة"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "bn": {
+     "use": "অবদান অক্ষ",
+     "match": [
+      "অবদান অক্ষ"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "es": {
+     "use": "Eje de Contribución",
+     "match": [
+      "eje de contribución"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fa": {
+     "use": "محور سودرسانی",
+     "match": [
+      "محور سودرسانی"
+     ],
+     "avoid": [
+      "محور مشارکت",
+      "Contribution Axis"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fr": {
+     "use": "Axe de contribution",
+     "match": [
+      "axe de contribution"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "hi": {
+     "use": "योगदान अक्ष",
+     "match": [
+      "योगदान अक्ष"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "id": {
+     "use": "Sumbu Kontribusi",
+     "match": [
+      "sumbu kontribusi"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ja": {
+     "use": "貢献軸",
+     "match": [
+      "貢献軸"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ko": {
+     "use": "기여 축",
+     "match": [
+      "기여 축"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "mr": {
+     "use": "योगदान अक्ष",
+     "match": [
+      "योगदान अक्ष"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "pt": {
+     "use": "Eixo de Contribuição",
+     "match": [
+      "eixo de contribuição"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ru": {
+     "use": "Ось вклада",
+     "match": [
+      "ось вклада",
+      "оси вклада"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ta": {
+     "use": "பங்களிப்பு அச்சு",
+     "match": [
+      "பங்களிப்பு அச்ச"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "te": {
+     "use": "తోడ్పాటు అక్షం",
+     "match": [
+      "తోడ్పాటు అక్ష"
+     ],
+     "avoid": [
+      "సహకార అక్ష",
+      "Contribution Axis"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "th": {
+     "use": "แกนคุณูปการ",
+     "match": [
+      "แกนคุณูปการ"
+     ],
+     "avoid": [
+      "แกนการมีส่วนร่วม",
+      "Contribution Axis"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "tr": {
+     "use": "Katkı Ekseni",
+     "match": [
+      "katkı eksen"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ur": {
+     "use": "خدمات کا محور",
+     "match": [
+      "خدمات کا محور"
+     ],
+     "avoid": [
+      "محورِ تعاون",
+      "Contribution Axis"
+     ],
+     "confirm_first": true,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "vi": {
+     "use": "Trục Đóng góp",
+     "match": [
+      "trục đóng góp"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "zh": {
+     "use": "贡献轴",
+     "match": [
+      "贡献轴"
+     ],
+     "avoid": [
+      "Contribution Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    }
+   },
+   "avoid_ok_if_english_has": ""
+  },
+  {
+   "term": "Violation Axis",
+   "english": "\\bViolation Axis\\b",
+   "case_sensitive": true,
+   "meaning": "The scale that measures harm. Never left in English.",
+   "languages": {
+    "ar": {
+     "use": "محور الانتهاك",
+     "match": [
+      "محور الانتهاك"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "bn": {
+     "use": "লঙ্ঘন অক্ষ",
+     "match": [
+      "লঙ্ঘন অক্ষ"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "es": {
+     "use": "Eje de Infracción",
+     "match": [
+      "eje de infracción"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fa": {
+     "use": "محور نقض",
+     "match": [
+      "محور نقض"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fr": {
+     "use": "Axe de violation",
+     "match": [
+      "axe de violation"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "hi": {
+     "use": "उल्लंघन अक्ष",
+     "match": [
+      "उल्लंघन अक्ष"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "id": {
+     "use": "Sumbu Pelanggaran",
+     "match": [
+      "sumbu pelanggaran"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ja": {
+     "use": "違反軸",
+     "match": [
+      "違反軸"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ko": {
+     "use": "위반 축",
+     "match": [
+      "위반 축"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "mr": {
+     "use": "उल्लंघन अक्ष",
+     "match": [
+      "उल्लंघन अक्ष"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "pt": {
+     "use": "Eixo de Violação",
+     "match": [
+      "eixo de violação"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ru": {
+     "use": "Ось нарушений",
+     "match": [
+      "ось нарушений",
+      "оси нарушений"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ta": {
+     "use": "மீறல் அச்சு",
+     "match": [
+      "மீறல் அச்ச"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "te": {
+     "use": "ఉల్లంఘన అక్షం",
+     "match": [
+      "ఉల్లంఘన అక్ష"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "th": {
+     "use": "แกนการละเมิด",
+     "match": [
+      "แกนการละเมิด"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "tr": {
+     "use": "İhlal Ekseni",
+     "match": [
+      "ihlal eksen"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ur": {
+     "use": "خلاف ورزی کا محور",
+     "match": [
+      "خلاف ورزی کا محور",
+      "خلاف ورزی کے محور"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "vi": {
+     "use": "Trục Vi phạm",
+     "match": [
+      "trục vi phạm"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "zh": {
+     "use": "违规轴",
+     "match": [
+      "违规轴"
+     ],
+     "avoid": [
+      "Violation Axis"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    }
+   },
+   "avoid_ok_if_english_has": ""
+  },
+  {
+   "term": "Article (of this Constitution)",
+   "english": "\\bArticle [IVXL]+\\b",
+   "case_sensitive": true,
+   "meaning": "A numbered part of the rights chapter. Not an essay or a news article.",
+   "languages": {
+    "ar": {
+     "use": "المادة",
+     "match": [
+      "مادة"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "bn": {
+     "use": "অনুচ্ছেদ",
+     "match": [
+      "অনুচ্ছেদ"
+     ],
+     "avoid": [
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "es": {
+     "use": "Artículo",
+     "match": [
+      "artículo"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fa": {
+     "use": "ماده",
+     "match": [
+      "ماده",
+      "مادهٔ"
+     ],
+     "avoid": [
+      "اصل"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "fr": {
+     "use": "Article",
+     "match": [
+      "article"
+     ],
+     "avoid": [],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "hi": {
+     "use": "अनुच्छेद",
+     "match": [
+      "अनुच्छेद"
+     ],
+     "avoid": [
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "id": {
+     "use": "Pasal",
+     "match": [
+      "pasal"
+     ],
+     "avoid": [
+      "Artikel",
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ja": {
+     "use": "第…条",
+     "match": [
+      "re:第[^。]+?条"
+     ],
+     "avoid": [
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ko": {
+     "use": "제…조",
+     "match": [
+      "re:제[^.]+?조"
+     ],
+     "avoid": [
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "mr": {
+     "use": "अनुच्छेद",
+     "match": [
+      "अनुच्छेद"
+     ],
+     "avoid": [
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "pt": {
+     "use": "Artigo",
+     "match": [
+      "artigo"
+     ],
+     "avoid": [
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ru": {
+     "use": "Статья",
+     "match": [
+      "стать"
+     ],
+     "avoid": [
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ta": {
+     "use": "உறுப்பு",
+     "match": [
+      "உறுப்பு"
+     ],
+     "avoid": [
+      "கட்டுரை",
+      "சரத்து",
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "te": {
+     "use": "అధికరణం",
+     "match": [
+      "అధికరణ"
+     ],
+     "avoid": [
+      "ఆర్టికల్",
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "th": {
+     "use": "มาตรา",
+     "match": [
+      "มาตรา"
+     ],
+     "avoid": [
+      "บทบัญญัติ",
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "tr": {
+     "use": "Madde",
+     "match": [
+      "madde"
+     ],
+     "avoid": [
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "ur": {
+     "use": "آرٹیکل",
+     "match": [
+      "آرٹیکل"
+     ],
+     "avoid": [
+      "دفعہ",
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "vi": {
+     "use": "Điều",
+     "match": [
+      "điều"
+     ],
+     "avoid": [
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    },
+    "zh": {
+     "use": "第…条",
+     "match": [
+      "re:第[^。]+?条"
+     ],
+     "avoid": [
+      "Article"
+     ],
+     "confirm_first": false,
+     "old_glossary": "",
+     "origin": "new"
+    }
+   },
+   "avoid_ok_if_english_has": "clause|provision|essay"
+  }
+ ]
+}

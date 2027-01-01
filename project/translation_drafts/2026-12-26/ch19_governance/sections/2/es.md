@@ -16,10 +16,10 @@ Todo sistema de reglas descansa en la autoridad de alguien para crearlas. Si esa
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): los pilares que sostiene este capítulo:
-    - [Participación](definitions/apex_participation_leg.md#participation): quienes son gobernados tienen voz sobre quién los gobierna y cómo;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): el poder de gobierno debe ganarse, mantenerse y responder por sus actos;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): la legitimidad está abierta a revisión, no se limita a afirmarse;
-    - [Oportunidad](definitions/apex_timeliness_leg.md#timeliness): la autoridad caduca o se renueva a tiempo, no se conserva para siempre;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): quienes son gobernados tienen voz sobre quién los gobierna y cómo;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): el poder de gobierno debe ganarse, mantenerse y responder por sus actos;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): la legitimidad está abierta a revisión, no se limita a afirmarse;
+    - [Oportunidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness): la autoridad caduca o se renueva a tiempo, no se conserva para siempre;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines, a los que sirve este capítulo:
     - [Florecimiento](core_00.000_preamble.md#flourishing): el poder de gobierno se usa para los sintientes, no sobre ellos;
     - [Continuidad](core_00.000_preamble.md#continuity): la gobernanza legítima mantiene estables los sistemas compartidos entre generaciones;

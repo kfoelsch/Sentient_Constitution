@@ -16,8 +16,8 @@ Sau các bước trước, kết quả phải có tác động cụ thể. Nếu
 
 - Lời nói đầu:
   - [Bộ bốn hiến pháp](core_00.000_preamble.md#constitutional-tetrad): các phương diện chương này đảm trách:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mọi hệ quả đều rõ ràng và có đường trở lại được nêu;
-    - [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness): khôi phục theo đường rõ ràng, không có dấu ấn bí mật vĩnh viễn;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mọi hệ quả đều rõ ràng và có đường trở lại được nêu;
+    - [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): khôi phục theo đường rõ ràng, không có dấu ấn bí mật vĩnh viễn;
   - [Hai mục tiêu hiến pháp](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu chương này phục vụ:
     - [Phát triển hưng thịnh](core_00.000_preamble.md#flourishing): chủ thể luôn thấy điều gì mở và đóng với mình;
     - [Tính liên tục](core_00.000_preamble.md#continuity): khôi phục vị thế trả lại sự tham gia đầy đủ vào đời sống chung;

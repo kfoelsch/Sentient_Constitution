@@ -16,8 +16,8 @@
 
 - 전문:
   - [헌법 사중 요소](core_00.000_preamble.md#constitutional-tetrad): 이 장이 다루는 요소:
-    - [책임](definitions/apex_accountability_leg.md#accountability): 모두가 의존하는 보호를 공격한 자는 책임져야 한다;
-    - [감독](definitions/apex_oversight_leg.md#oversight): 반헌법적 위법행위 지정은 제한적이며 남용 방지 추가 보호를 갖는다;
+    - [책임](definitions/subcore_03.apex_accountability_leg.md#accountability): 모두가 의존하는 보호를 공격한 자는 책임져야 한다;
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 반헌법적 위법행위 지정은 제한적이며 남용 방지 추가 보호를 갖는다;
   - [두 헌법적 목적](core_00.000_preamble.md#two-constitutional-aims): 이 장이 기여하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 모든 감각 있는 존재가 의존하는 보호를 지킨다;
     - [연속성](core_00.000_preamble.md#continuity): 가장 중대한 피해를 명명하여 장기적으로 헌법 질서를 보호한다;

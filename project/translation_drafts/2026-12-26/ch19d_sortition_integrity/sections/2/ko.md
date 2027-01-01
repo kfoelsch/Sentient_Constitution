@@ -25,9 +25,9 @@
 
 - 전문:
   - [헌법의 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 담는 요소.
-    - [책무](definitions/apex_accountability_leg.md#accountability): 선출 실패, 조작 및 포획에 이의를 제기할 수 있다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 추첨과 규칙은 감사 가능하다.
-    - [참여](definitions/apex_participation_leg.md#participation): 적격 감각 주체는 누구나 추첨되고 업무 지원을 받을 수 있다.
+    - [책무](definitions/subcore_03.apex_accountability_leg.md#accountability): 선출 실패, 조작 및 포획에 이의를 제기할 수 있다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 추첨과 규칙은 감사 가능하다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 적격 감각 주체는 누구나 추첨되고 업무 지원을 받을 수 있다.
   - [두 헌법 목표](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목표.
     - [번영](core_00.000_preamble.md#flourishing): 추첨 기구는 후원자가 아닌 공동체를 위해 일한다.
     - [지속성](core_00.000_preamble.md#continuity): 순환과 교체 규칙이 기구의 고착을 막는다.

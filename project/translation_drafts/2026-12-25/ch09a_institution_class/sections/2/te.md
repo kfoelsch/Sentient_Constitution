@@ -25,9 +25,9 @@
 
 - పీఠిక
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైల్ అమలు చేసే అంశాలు
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): ప్రతి అధికారమూ జవాబుదారీ పదవికి అనుసంధానించబడుతుంది.
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): ప్రతి అంశాన్ని హామీ ఆధారంగా కాకుండా గమనించిన నిర్వహణతో పరీక్షిస్తారు.
-    - [Participation](definitions/apex_participation_leg.md#participation): సంస్థను సవాలు చేసే, అందులో పాల్గొనే మార్గాలు వాస్తవంగా పనిచేయాలి.
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): ప్రతి అధికారమూ జవాబుదారీ పదవికి అనుసంధానించబడుతుంది.
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): ప్రతి అంశాన్ని హామీ ఆధారంగా కాకుండా గమనించిన నిర్వహణతో పరీక్షిస్తారు.
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): సంస్థను సవాలు చేసే, అందులో పాల్గొనే మార్గాలు వాస్తవంగా పనిచేయాలి.
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైల్ సేవ చేసే రెండు లక్ష్యాలు
     - [Flourishing](core_00.000_preamble.md#flourishing): సంస్థపై ఆధారపడే సెంటియెంట్లు దాని ధ్రువీకరించిన స్థితిని నమ్మగలరు.
     - [Continuity](core_00.000_preamble.md#continuity): సంస్థ దేనిని ప్రోత్సహిస్తుందో స్వల్పకాలిక ఫలితాలతో పాటు దీర్ఘకాలిక హాని విషయంలోనూ పరీక్షిస్తారు.

@@ -64,11 +64,11 @@
 | 启动保障或救济 | 6 小时 |
 | **保护步骤期限**（硬性） | ≤ **3 个日历日** |
 
-紧急设置不得与设置2或3合用，紧急情况结束后事项返回A等级列。[纠正紧急程度](definitions/timing_and_urgency.md#defc-i13-correction-urgency)下的**CU-1**结构问题符合条件时采用本设置的时限。紧急设置事项中的临时暂停在A等级最长期限届满，3天的保护期限不适用。**受限信息主管**（**CF-15.415 §10**（*受限信息主管*））须在A等级紧急事项的6小时受理目标内回答准入问题。紧急事项依**CF-15.445 §5**（*指标登记与报告分类*）单独报告保护步骤时间、积压时长及其占全部事项的比例。无法满足保护步骤期限的场所须使用**CF-15.460**（*紧急裁判*）的备用场所与连续性路径，不能延长期限。
+紧急设置不得与设置2或3合用，紧急情况结束后事项返回A等级列。[纠正紧急程度](definitions/subcore_03.continuity_timing_and_urgency.md#defc-i13-correction-urgency)下的**CU-1**结构问题符合条件时采用本设置的时限。紧急设置事项中的临时暂停在A等级最长期限届满，3天的保护期限不适用。**受限信息主管**（**CF-15.415 §10**（*受限信息主管*））须在A等级紧急事项的6小时受理目标内回答准入问题。紧急事项依**CF-15.445 §5**（*指标登记与报告分类*）单独报告保护步骤时间、积压时长及其占全部事项的比例。无法满足保护步骤期限的场所须使用**CF-15.460**（*紧急裁判*）的备用场所与连续性路径，不能延长期限。
 
 **及时复核。****及时复核期限**为上表受理目标行，A等级为24小时，B、C、L、P等级为2、4、8、12个日历日。独立复核者须自生效日起在此期限内开始复核已生效的措施、命令、暂停、搁置或临时决定（[第十六章第5节及时解决、重大性分级与防拖延纪律](core_15.000_forum_families_escalation_timeliness_support.md#prompt-review)（*及时复核*））。这是合规界线，属于独立的复核期限。紧急设置仍为A等级的24小时。无法满足期限的场所须使用**CF-15.460**（*紧急裁判*）的备用场所与连续性路径，不得延长。
 
-**纠正与通知紧急程度。** 纠正紧急类别（[纠正紧急程度](definitions/timing_and_urgency.md#defc-i13-correction-urgency)）与通知紧急类别（[CJS-3.110 §6](corpus_joint_structure/cjs_03.110_oversight_operations.md#incident-and-assurance-notification-urgency-nu)（*监督：诚信保障与韧性运作*））借用本表数字。**CU-1**至**CU-4**采用A、B、C、L等级列，**NU-1**至**NU-3**采用A、B、C等级列。受理目标为遏制期（CU）或通知期（NU），最长期限为纠正期（CU）或公告期（**NU-1**）。CU或NU类别不属于等级分类，也不增加自身数字。
+**纠正与通知紧急程度。** 纠正紧急类别（[纠正紧急程度](definitions/subcore_03.continuity_timing_and_urgency.md#defc-i13-correction-urgency)）与通知紧急类别（[CJS-3.110 §6](corpus_joint_structure/cjs_03.110_oversight_operations.md#incident-and-assurance-notification-urgency-nu)（*监督：诚信保障与韧性运作*））借用本表数字。**CU-1**至**CU-4**采用A、B、C、L等级列，**NU-1**至**NU-3**采用A、B、C等级列。受理目标为遏制期（CU）或通知期（NU），最长期限为纠正期（CU）或公告期（**NU-1**）。CU或NU类别不属于等级分类，也不增加自身数字。
 
 **紧急情况后恢复质疑。** [**第十六章第6节紧急措施与继续负担**](core_15.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)遏制后，默认恢复质疑期采用相同最长期限。时钟自遏制或延期开始，而非自后续提交开始。**紧急设置**的默认恢复质疑期为3个日历日。上述阶段期限不得拖慢恢复。
 

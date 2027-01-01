@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
 
 - Предшествующие ссылки: [Глава двадцать вторая](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) рамки главы; [Глава двадцатая](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000) недопустимость регресса (расширение не должно нарушать материальный тест 1).
-- Последующие ссылки: [Глава двадцать первая §10.1 Непрерывность верховенства и прав на оспаривание при поправках](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) непрерывность при изменении; [Структура полномочий и внутренняя иерархия](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*включая проверки согласованности глав второй и третьей в нормативном тексте*).
+- Последующие ссылки: [Глава двадцать первая §10.1 Непрерывность верховенства и прав на оспаривание при поправках](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) непрерывность при изменении; [Структура полномочий и внутренняя иерархия](definitions/subcore_03.integrative_corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*включая проверки согласованности глав второй и третьей в нормативном тексте*).
 - Читайте вместе с: [Глава четвёртая](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), когда дополнения затрагивают новые права или классы.
 </details>
 

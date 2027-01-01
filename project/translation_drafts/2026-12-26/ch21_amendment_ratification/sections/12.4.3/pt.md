@@ -11,7 +11,7 @@
 As regras seguintes aplicam-se aos dois documentos:
 
 - **Mudanças:** a mudança de qualquer documento produz efeito como nova versão datada e publicada; versões anteriores permanecem disponíveis.
-- **Vacância imprevista:** se o custodiante ou contato não puder atuar ou ficar vago, há vacância de assento sob [Capítulo Seis §6.3 Assento Não Alocado pelo Mapa ou Titular Incapaz de Atuar](core_06.000_functional_independence_separation_of_duties.md#63-general-seat-vacancy-rule). O adotante publica versão datada nomeando substituto dentro de sua [Prazo de Correção de Classe](definitions/accountability_and_redress.md#defa-s15-class-repair-window); enquanto isso, o Custodiante de Reserva ([Subnúcleo 10-B §9.4 Custodiante de Reserva](subcore_10.020_standing_assessment.md#94-backup-record-custodian)) responde às verificações.
+- **Vacância imprevista:** se o custodiante ou contato não puder atuar ou ficar vago, há vacância de assento sob [Capítulo Seis §6.3 Assento Não Alocado pelo Mapa ou Titular Incapaz de Atuar](core_06.000_functional_independence_separation_of_duties.md#63-general-seat-vacancy-rule). O adotante publica versão datada nomeando substituto dentro de sua [Prazo de Correção de Classe](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s15-class-repair-window); enquanto isso, o Custodiante de Reserva ([Subnúcleo 10-B §9.4 Custodiante de Reserva](subcore_10.020_standing_assessment.md#94-backup-record-custodian)) responde às verificações.
 - **Revisão:** publicada a Carta, o adotante a confirma com seu custodiante e contato ao menos uma vez em cada **intervalo de revisão da Carta**, de doze meses, e publica a confirmação como nova versão datada.
 
 ---

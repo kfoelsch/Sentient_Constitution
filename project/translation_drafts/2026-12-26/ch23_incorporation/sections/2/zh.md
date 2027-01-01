@@ -16,9 +16,9 @@
 
 - 序言：
   - [宪法四要素](core_00.000_preamble.md#constitutional-tetrad)中本章承担的部分：
-    - [参与](definitions/apex_participation_leg.md#participation): 人人可确定何种文本约束采纳者;
-    - [问责](definitions/apex_accountability_leg.md#accountability): 采纳者对其确切采纳文本负责;
-    - [监督](definitions/apex_oversight_leg.md#oversight): 已采纳文本公开且可与本版比较;
+    - [参与](definitions/subcore_03.apex_participation_leg.md#participation): 人人可确定何种文本约束采纳者;
+    - [问责](definitions/subcore_03.apex_accountability_leg.md#accountability): 采纳者对其确切采纳文本负责;
+    - [监督](definitions/subcore_03.apex_oversight_leg.md#oversight): 已采纳文本公开且可与本版比较;
   - [宪法两大目标](core_00.000_preamble.md#two-constitutional-aims)均由本章服务：
     - [福祉繁荣](core_00.000_preamble.md#flourishing): 有感知能力者知道哪些保护适用于自己;
     - [延续性](core_00.000_preamble.md#continuity): 清晰的采纳记录使文本随时间保持稳定;

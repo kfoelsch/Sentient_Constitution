@@ -25,9 +25,9 @@
 
 - อารัมภบท
   - [องค์ประกอบสี่ประการตามรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad) ส่วนที่ไฟล์นี้รองรับ
-    - [ความรับผิดรับชอบ](definitions/apex_accountability_leg.md#accountability): สืบย้อนของให้ทุกชิ้นถึงแหล่งจริงได้
-    - [การกำกับตรวจสอบ](definitions/apex_oversight_leg.md#oversight): ตำแหน่งอิสระตัดสินคำขอคุ้มครองตัวตนและทบทวนเพดานสูงขึ้น
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): ชุมชนผู้ให้อำนาจตัดสินว่าใครปกครอง มิใช่เงินภายนอก
+    - [ความรับผิดรับชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): สืบย้อนของให้ทุกชิ้นถึงแหล่งจริงได้
+    - [การกำกับตรวจสอบ](definitions/subcore_03.apex_oversight_leg.md#oversight): ตำแหน่งอิสระตัดสินคำขอคุ้มครองตัวตนและทบทวนเพดานสูงขึ้น
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): ชุมชนผู้ให้อำนาจตัดสินว่าใครปกครอง มิใช่เงินภายนอก
   - [เป้าหมายรัฐธรรมนูญสองประการ](core_00.000_preamble.md#two-constitutional-aims) เป้าหมายทั้งสองที่ไฟล์นี้รับใช้
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing): ผู้ปกครองรับผิดต่อผู้มีความรู้สึกที่รับใช้ มิใช่ผู้ให้ทุน
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): การทบทวนผลจับช่องอิทธิพลใหม่ก่อนฝังราก

@@ -26,9 +26,9 @@
 
 - บทนำ:
   - [องค์ประกอบสี่ส่วนของรัฐธรรมนูญ](core_00.000_preamble.md#constitutional-tetrad): องค์ประกอบที่เอกสารนี้รับผิดชอบ:
-    - [การมีส่วนร่วม](definitions/apex_participation_leg.md#participation): ผู้สร้างตัดสินใจว่าจะเผยแพร่งานหรือไม่ อย่างไร และแก่ใคร;
-    - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability): บันทึกการให้สิทธิทางการค้าทุกครั้งและบังคับใช้เงื่อนไขได้;
-    - [การกำกับดูแล](definitions/apex_oversight_leg.md#oversight): ตรวจบันทึกการให้สิทธิได้;
+    - [การมีส่วนร่วม](definitions/subcore_03.apex_participation_leg.md#participation): ผู้สร้างตัดสินใจว่าจะเผยแพร่งานหรือไม่ อย่างไร และแก่ใคร;
+    - [ความรับผิดชอบ](definitions/subcore_03.apex_accountability_leg.md#accountability): บันทึกการให้สิทธิทางการค้าทุกครั้งและบังคับใช้เงื่อนไขได้;
+    - [การกำกับดูแล](definitions/subcore_03.apex_oversight_leg.md#oversight): ตรวจบันทึกการให้สิทธิได้;
   - [จุดมุ่งหมายสองประการของรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims): จุดมุ่งหมายทั้งสองที่เอกสารนี้สนับสนุน:
     - [ความเจริญงอกงาม](core_00.000_preamble.md#flourishing): บุคคลสร้างสรรค์ได้อย่างเสรีและมีส่วนในรายได้จากงาน;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): งานยังเข้าถึงได้และไม่หายไปเมื่อผู้ถือครองล้มเหลว;

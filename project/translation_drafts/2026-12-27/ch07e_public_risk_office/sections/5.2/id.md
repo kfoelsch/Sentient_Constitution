@@ -8,7 +8,7 @@
 <a id="52-warnings-and-naming"></a>
 #### 5.2 Peringatan dan Penyebutan Nama
 
-Kantor menerbitkan **peringatan** jika menemukan risiko yang kredibel dan material terhadap pihak lain yang belum ditangani. Kantor menerbitkan **peringatan mendesak** jika risiko itu secara kredibel merupakan [Kerugian yang Tidak Dapat Dipulihkan](definitions/harm_and_proportionality.md#defa16-irreversible-harm) atau [Risiko Eksistensial](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) dan dapat terjadi sebelum peninjauan biasa sempat bertindak. Setiap peringatan
+Kantor menerbitkan **peringatan** jika menemukan risiko yang kredibel dan material terhadap pihak lain yang belum ditangani. Kantor menerbitkan **peringatan mendesak** jika risiko itu secara kredibel merupakan [Kerugian yang Tidak Dapat Dipulihkan](definitions/subcore_03.accountability_harm_and_proportionality.md#defa16-irreversible-harm) atau [Risiko Eksistensial](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s63-existential-risk) dan dapat terjadi sebelum peninjauan biasa sempat bertindak. Setiap peringatan
 
 - **Menyatakan temuan:**
   - **Risiko dan faktor:** risiko, akar penyebab dan faktor yang saling bergantung, serta faktor yang diperiksa dan dinilai material atau tidak material beserta alasannya;

@@ -26,8 +26,8 @@ Không có thang chung, cùng tác hại có thể bị coi nhẹ ở nơi này 
 
 - Lời nói đầu:
   - [Bộ Tứ Hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành phần tệp này áp dụng:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): giúp đỡ và tác hại được đo như nhau cho mọi người;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): thang chung cho thấy phép đo có được áp dụng công bằng;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): giúp đỡ và tác hại được đo như nhau cho mọi người;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): thang chung cho thấy phép đo có được áp dụng công bằng;
   - [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu tệp này phục vụ:
     - [Phồn vinh](core_00.000_preamble.md#flourishing): trường hợp tương tự nhận phép đo tương tự, nền tảng đối xử công bằng;
     - [Tính liên tục](core_00.000_preamble.md#continuity): thang ổn định giúp so sánh các năm;

@@ -50,8 +50,8 @@
 - **Исполнение и защита:**
   - гражданское исполнение;
   - защитная мера;
-  - [Сохранение доказательств](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Сохранение доказательств](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **Возмещение, блокировки и аналоги:**
-  - получение, предоставление или исполнение возмещения ([Система возмещения](definitions/accountability_and_redress.md#remedy-system));
-  - наложение или исполнение [Ограничение процессуальной правоспособности](definitions/standing.md#defa311-standing-lock); или
+  - получение, предоставление или исполнение возмещения ([Система возмещения](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system));
+  - наложение или исполнение [Ограничение процессуальной правоспособности](definitions/subcore_03.accountability_standing.md#defa311-standing-lock); или
   - сопоставимое действие по привлечению к ответственности.

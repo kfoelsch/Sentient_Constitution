@@ -30,7 +30,7 @@ Tiểu mục quy định điều gì công khai, điều gì riêng tư và gi�
 
 - **Chủ thể bị hại và người được bảo vệ khác:** thông báo không nhận diện chủ thể bị hại, người báo cáo hoặc nhân chứng được bảo vệ, trừ khi chính họ chọn.
   - Lựa chọn phải có hiểu biết và không chịu áp lực từ chủ thể, diễn đàn hay bên nào, và có thể rút cho lần đăng sau.
-  - Nếu chủ thể bị hại không thể quyết định, đại diện độc lập quyết định vì lợi ích tốt nhất của họ theo [Chuẩn Lợi ích Tốt nhất](definitions/development_family_care.md#defp31-best-interest-standard).
+  - Nếu chủ thể bị hại không thể quyết định, đại diện độc lập quyết định vì lợi ích tốt nhất của họ theo [Chuẩn Lợi ích Tốt nhất](definitions/subcore_03.participation_development_family_care.md#defp31-best-interest-standard).
   - Chủ thể chọn được nhận diện được nêu tên là chủ thể bị hại.
 - **Chủ thể đang phát triển:** không đăng kết luận chống chủ thể đang phát triển. Thông báo về người lớn, thể chế hay hệ thống chịu trách nhiệm được đăng.
 

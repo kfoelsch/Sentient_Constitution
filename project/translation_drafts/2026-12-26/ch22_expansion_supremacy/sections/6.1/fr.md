@@ -12,7 +12,7 @@
 
 - Références en amont : [§6](#6-disputes-involving-external-legal-orders) cadre des différends externes.
 - Références en aval : [§6.2](#62-preserved-internal-review-pathways) lorsque la procédure externe est lente ou insuffisante.
-- À lire avec : obligations de Vérité et d’auditabilité de [Sous-cœurs 3-A à 3-C](subcore_03.010_definition_structure.md), [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) et [Chapitre Quatre](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), selon leur application à la conservation des dossiers.
+- À lire avec : obligations de Vérité et d’auditabilité de [Sous-cœurs 3-A à 3-C](subcore_03.010_definition_structure.md), [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) et [Chapitre Quatre](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), selon leur application à la conservation des dossiers.
 </details>
 
 <br>

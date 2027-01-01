@@ -25,9 +25,9 @@ Un bloqueo especial limita el acceso de un sintiente a una vía sujeta a control
 
 - Preámbulo:
   - [Tétrada Constitucional](core_00.000_preamble.md#constitutional-tetrad): los pilares que recoge este archivo:
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): cada bloqueo solo se vincula a un hallazgo verificado y nombra lo que lo levantaría;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): todo bloqueo se revisa fuera del órgano cuya integridad protege;
-    - [Participación](definitions/apex_participation_leg.md#participation): ningún bloqueo impide hablar, ser escuchado o usar las vías de impugnación y reparación;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): cada bloqueo solo se vincula a un hallazgo verificado y nombra lo que lo levantaría;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): todo bloqueo se revisa fuera del órgano cuya integridad protege;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): ningún bloqueo impide hablar, ser escuchado o usar las vías de impugnación y reparación;
   - [Dos Fines Constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este archivo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): dependientes, partes interesadas y público quedan protegidos de repetir el mismo daño;
     - [Continuidad](core_00.000_preamble.md#continuity): el cambio de nombre o representante no puede frustrar foros, certificaciones ni órdenes de disolución;

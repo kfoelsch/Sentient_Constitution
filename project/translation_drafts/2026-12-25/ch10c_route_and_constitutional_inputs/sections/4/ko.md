@@ -11,6 +11,6 @@
 
 | **해악 경로 설명자** | **질문 2에서 측정하는 내용** |
 | --- | --- |
-| **생태 위법행위** | LEQU 손실에 [생태계 회복 역량](definitions/ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity)(생태계가 해악 이후 재생하는 능력)에 따른 가중치를 둡니다. 폭력 경로(폭력적 위법행위)와 중첩될 수 있습니다. |
+| **생태 위법행위** | LEQU 손실에 [생태계 회복 역량](definitions/subcore_03.continuity_ecology_and_sustainability.md#defc-s43-ecological-recovery-capacity)(생태계가 해악 이후 재생하는 능력)에 따른 가중치를 둡니다. 폭력 경로(폭력적 위법행위)와 중첩될 수 있습니다. |
 | **과실 위법행위** | 의무, 예견 가능성, 예방 가능성은 영향 슬롯과 별도로 기록합니다. |
 

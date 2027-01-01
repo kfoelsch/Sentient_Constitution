@@ -9,7 +9,7 @@
 
 #### 5.6 स्वीकार संक्रमण नोंदींवरील आक्षेप
 
-[स्वीकार संक्रमण नोंद](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) वरील आक्षेप हे [पुनरावलोकन प्रकरण](definitions/forums_and_routing.md#defa215-review-case) आहे. पूर्ण नियम [उपमूल 15-B §7 स्वीकार संक्रमण नोंदींवरील आक्षेप](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests) मध्ये आहेत. हमी अशा:
+[स्वीकार संक्रमण नोंद](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i3-adoption-transition-record) वरील आक्षेप हे [पुनरावलोकन प्रकरण](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case) आहे. पूर्ण नियम [उपमूल 15-B §7 स्वीकार संक्रमण नोंदींवरील आक्षेप](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests) मध्ये आहेत. हमी अशा:
 
 - **आक्षेपाचे विषय:** प्रभावित जीव, संस्था, समुदाय किंवा देखरेख संस्था प्रवेश निर्णय, अंमलबजावणी तयारीची घोषणा, अपडताळता येणारी नोंद, मर्यादेबाहेरील अंतरिम अधिकार किंवा अंतिम म्हणून दाखवलेल्या तात्पुरत्या नोंदीला आक्षेप घेऊ शकते.
 - **स्वतंत्र सुनावणी:** स्वीकारकर्त्याच्या स्वतःच्या साखळीतील कार्यालय, नोंदवही मालक, स्वीकार संक्रमण प्राधिकरण किंवा आक्षेपित निर्णय करणारा पक्ष पुनरावलोकनात आसन घेत नाही.

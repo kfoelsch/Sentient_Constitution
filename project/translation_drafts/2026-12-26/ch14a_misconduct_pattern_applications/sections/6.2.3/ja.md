@@ -11,7 +11,7 @@
 
 行為は、次の一つ以上と実質的に関連する場合に限り対象となる。
 - **隠蔽と優遇：**
-  - [証拠保全](definitions/transparency_and_audit.md#defo13-evidence-preservation)に基づく隠蔽、証拠の抑圧、記録操作、重要証拠の破壊または不保存；
+  - [証拠保全](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)に基づく隠蔽、証拠の抑圧、記録操作、重要証拠の破壊または不保存；
   - 反憲法的行為やその受益者を守る選択的な不執行、有利な扱い、免責、和解、遅延、放棄；
 - **報復と取り込み：**
   - 影響を受けた当事者、証人、保護対象の報告者、調査官、監査人、弁護士、審査者への報復、威嚇、アクセス妨害；

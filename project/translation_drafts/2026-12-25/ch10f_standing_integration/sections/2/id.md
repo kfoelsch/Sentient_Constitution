@@ -26,8 +26,8 @@ Subkor 10-B dan 10-D menetapkan apa yang terjadi dan seberapa besar artinya. Mas
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang ditangani berkas ini:
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): konsekuensi pengukuran adil, teratur, dan dapat ditelusuri kepadanya;
-    - [Ketepatan Waktu](definitions/apex_timeliness_leg.md#timeliness): konsekuensi mengikuti urutan tertentu tanpa penundaan tak terbatas;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): konsekuensi pengukuran adil, teratur, dan dapat ditelusuri kepadanya;
+    - [Ketepatan Waktu](definitions/subcore_03.apex_timeliness_leg.md#timeliness): konsekuensi mengikuti urutan tertentu tanpa penundaan tak terbatas;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani berkas ini:
     - [Kemakmuran](core_00.000_preamble.md#flourishing): bantuan dan kerugian tetap terpisah sehingga kerugian tidak tersembunyi di balik penghargaan;
     - [Kesinambungan](core_00.000_preamble.md#continuity): urutan yang dapat diprediksi menjaga status agar tidak bergeser seiring waktu;

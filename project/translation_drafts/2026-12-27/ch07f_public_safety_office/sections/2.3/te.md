@@ -15,8 +15,8 @@
 - పీఠిక
   - [రెండు ప్రాథమిక ప్రశ్నలు](core_00.000_preamble.md#two-fundamental-questions): ఇతరులకు కలిగే ప్రమాదాన్ని వెలికి తీయడం లేదా తగ్గించడం వల్ల ప్రతిఫలం రాకపోతే, వారు అంగీకరించని ప్రమాదానికి వారిని గురిచేయడం లాభదాయకమైతే వ్యవస్థ విఫలమవుతుంది;
   - [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad)
-    - [పర్యవేక్షణ](definitions/apex_oversight_leg.md#oversight): హాని కలిగించే సంస్థలకు వెలుపల ఆ హానిని లెక్కిస్తారు;
-    - [భాగస్వామ్యం](definitions/apex_participation_leg.md#participation): ఏ జీవి అయినా ప్రమాదాన్ని నివేదించి సంఖ్యలు ఏమి చూపుతున్నాయో చూడవచ్చు;
+    - [పర్యవేక్షణ](definitions/subcore_03.apex_oversight_leg.md#oversight): హాని కలిగించే సంస్థలకు వెలుపల ఆ హానిని లెక్కిస్తారు;
+    - [భాగస్వామ్యం](definitions/subcore_03.apex_participation_leg.md#participation): ఏ జీవి అయినా ప్రమాదాన్ని నివేదించి సంఖ్యలు ఏమి చూపుతున్నాయో చూడవచ్చు;
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): హానిని ఇంకా నివారించగల సమయంలోనే గుర్తించడం వల్ల [కొనసాగింపు](core_00.000_preamble.md#continuity), ఎవరినైనా పరిమితం చేయడానికి ముందు పేర్కొన్న ప్రమాదాన్ని వాస్తవ పరిణామాలతో పరీక్షించడం వల్ల [వికాసం](core_00.000_preamble.md#flourishing);
 - రెండవ అధ్యాయం (*విలువలు, సూత్రాలు*) సూత్రాలు
   - [§4.1 ప్రమాదాన్ని పరిశీలించడం](core_02.000_values_principles.md#41-engaging-risk);

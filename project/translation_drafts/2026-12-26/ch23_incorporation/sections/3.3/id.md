@@ -14,6 +14,6 @@ Tanpa membatasi cakupannya, bagian ini mencakup:
 - [corpus_institutions.md](corpus_institutions.md) (*Institusi Konstitusional*)
 - [corpus_forum.md](corpus_forum.md) (*Sistem Peradilan Konstitusional*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*Struktur Bersama Konstitusional*)
-- setiap berkas **teks implementasi** tambahan yang tercantum dalam entri [**Korpus**](definitions/corpus_and_authority.md#defi13-corpus) di [Bab Tiga — Definisi Dasar](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
+- setiap berkas **teks implementasi** tambahan yang tercantum dalam entri [**Korpus**](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) di [Bab Tiga — Definisi Dasar](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
 
 Setiap berkas implementasi yang diinkorporasikan mengikat **hanya sebagaimana diadopsi** melalui rantai adopsi tercatat menurut **Bab Dua Puluh Satu** (*Perubahan dan Ratifikasi*) dan bab ini.

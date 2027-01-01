@@ -13,10 +13,10 @@
 
 - 上游: [子核心8-B 系统一致性认证评估](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - 参照阅读:
-  - [风险](definitions/safety_resilience_emergency.md#defc-s65-risk);
-  - [级联故障](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-  - [重大影响](definitions/materiality_and_scrutiny.md#defo-s14-material-impact); 以及
-  - [依赖](definitions/efficiency_capacity_dependency.md#defc-s32-dependency).
+  - [风险](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s65-risk);
+  - [级联故障](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s61-cascading-failure);
+  - [重大影响](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s14-material-impact); 以及
+  - [依赖](definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency).
 
 </details>
 

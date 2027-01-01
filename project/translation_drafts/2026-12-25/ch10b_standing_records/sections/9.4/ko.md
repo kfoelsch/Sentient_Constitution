@@ -16,7 +16,7 @@
 
 **작동 시점과 수령 범위.**
 - **헌장 결함.** 결함 기록일부터 영향 범위의 운영자 기록에 대해 개시 권한자가 승인한 각 버전을 기입하고 보유한다. 각 기록은 한 보관자에게 온전히 남는다.
-  - 포럼, 등록관 또는 백업 권한자에게 결함 통지가 도달한 날 당사자의 [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) 안 사무실이 가진 운영자 기록은 전체 감사 흔적과 함께 이 기구로 이동한다. 해당 사무실은 이미 모든 운영자 기록에서 배제된다.
+  - 포럼, 등록관 또는 백업 권한자에게 결함 통지가 도달한 날 당사자의 [Material Control Line](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) 안 사무실이 가진 운영자 기록은 전체 감사 흔적과 함께 이 기구로 이동한다. 해당 사무실은 이미 모든 운영자 기록에서 배제된다.
   - 이전 전까지 사무실은 읽기 전용으로 보유하며 버전을 기입하지 않고 전체 감사 흔적을 포함한 완전한 사본을 즉시 이 기구에 준다.
   - 통제선 밖 보관자는 기록을 보유하고 결함 중 백업 권한자나 포럼이 승인한 각 버전을 기입한다.
   - 포럼이 보관자가 통제선 안이라고 판단하면 안쪽 사무실의 경우처럼 전체 감사 흔적과 함께 이 기구로 이전한다.
@@ -27,7 +27,7 @@
 
 **업무.**
 - 요청을 받은 날 기록하고 전달한다.
-- 승인된 각 버전을 기입하고 [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)에 따라 전체 감사 흔적과 함께 보유하며 이의 경로를 공표한다.
+- 승인된 각 버전을 기입하고 [Evidence Preservation](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)에 따라 전체 감사 흔적과 함께 보유하며 이의 경로를 공표한다.
 - 기록 개시 권한자로 자신을 명시하고 행동 이유와 유효한 시스템 또는 기관 헌장 버전을 적는다.
 - 이의를 받으면 기록하고 상태를 *이의 제기 중*으로 설정하며 대상자와 청구인에게 알리고 분쟁 좌석으로 보낸다. 좌석이 지정되지 않았거나 결함 대상이면 [하위 편 10-B §4.7 포럼 경계](subcore_10.020_standing_assessment.md#47-forum-boundary)에 따라 감독 포럼으로 보낸다.
 - 충돌이나 결함이 끝나면 기록된 이전으로 보관을 돌려준다.

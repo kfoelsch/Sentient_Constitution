@@ -12,17 +12,17 @@
 
 - ارجاعات بالادست: [§1](#1-purpose-role-and-scope) *هدف*.
 - ارجاعات پایین‌دست: [§3.2](#32-proposal-hearing-and-comment-window) پیشنهاد، رسیدگی و مهلت اظهارنظر.
-- همراه با: [فصل سوم *پیکره*](definitions/corpus_and_authority.md#defi13-corpus) و [*زیربخش هسته*](definitions/corpus_and_authority.md#subcore).
+- همراه با: [فصل سوم *پیکره*](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) و [*زیربخش هسته*](definitions/subcore_03.integrative_corpus_and_authority.md#subcore).
 </details>
 
 <br>
 
 *به زبان ساده: یک آیین هسته، زیربخش و متن اجرا را اصلاح می‌کند و متن هسته را نمی‌توان با ویرایش متن اجرا تغییر داد.*
 
-این آیین هر لایه قانون اساسی و [پیکره](definitions/corpus_and_authority.md#defi13-corpus) آن را اصلاح می‌کند:
+این آیین هر لایه قانون اساسی و [پیکره](definitions/subcore_03.integrative_corpus_and_authority.md#defi13-corpus) آن را اصلاح می‌کند:
 
 - **فایل‌های هسته:** تغییر هسته اصلاح این قانون اساسی است.
-- **فایل‌های زیربخش:** تغییر فایل [زیربخش](definitions/corpus_and_authority.md#subcore) اصلاح این قانون اساسی است.
+- **فایل‌های زیربخش:** تغییر فایل [زیربخش](definitions/subcore_03.integrative_corpus_and_authority.md#subcore) اصلاح این قانون اساسی است.
 - **متن اجرا:** فایل اجرایی فهرست‌شده در پیکره با همان آیین اصلاح می‌شود.
 
 هر چنین تغییری از تمام این فصل، از جمله بررسی دقیق طبق **بخش ۴** در صورت تأثیر بر حقوق، پیروی می‌کند. متن هسته یا زیربخش را نمی‌توان با ویرایش متن اجرا تغییر داد.

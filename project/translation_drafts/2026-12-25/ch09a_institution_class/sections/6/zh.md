@@ -34,7 +34,7 @@
 
 谁属于管理者由[Critical system steward](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#critical-system-steward)的角色规定。本节补充使该角色具体化的系统层级测试。义务严格程度由[§7 Stewardship Criticality Levels](#7-stewardship-criticality-levels)规定。
 
-测试使用受影响系统[System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record)中的**影响类别**（[Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)）和**依赖类型**（[Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)）。这些测试不创建另一套系统类别尺度。所有权和链条规则见[CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)。
+测试使用受影响系统[System Classification Record](definitions/subcore_03.continuity_system_certification.md#defc-s83-system-classification-record)中的**影响类别**（[Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class)）和**依赖类型**（[Subcore 8-A §6 Dependency Types (Dep-A–P)](subcore_08.010_system_classification.md#6-dependency-types-dep-ap)）。这些测试不创建另一套系统类别尺度。所有权和链条规则见[CS-19.305 §13 Relationship to System Classes](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-13-relationship-to-system-classes)。
 
 组织符合以下任一项，即为**关键系统管理者**。
 

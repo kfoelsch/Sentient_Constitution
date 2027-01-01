@@ -27,9 +27,9 @@
 
 - الديباجة:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): الجوانب التي يحملها هذا الملف:
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): قد يحجب سوء السلوك الجسيم الصوت التأسيسي حتى جبر الضرر؛
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): كل قيد للصوت فردي وقابل للمراجعة؛
-    - [Participation](definitions/apex_participation_leg.md#participation): يصوت كل كائن مقيم واعٍ بوزن متساو في المسائل التأسيسية؛
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): قد يحجب سوء السلوك الجسيم الصوت التأسيسي حتى جبر الضرر؛
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): كل قيد للصوت فردي وقابل للمراجعة؛
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): يصوت كل كائن مقيم واعٍ بوزن متساو في المسائل التأسيسية؛
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): الهدفان اللذان يخدمهما هذا الملف:
     - [Flourishing](core_00.000_preamble.md#flourishing): للكائنين الواعيين رأي حقيقي في القواعد التي يعيشون وفقها؛
     - [Continuity](core_00.000_preamble.md#continuity): لا يمكن إعادة تشكيل الناخبين لترسيخ من في السلطة؛

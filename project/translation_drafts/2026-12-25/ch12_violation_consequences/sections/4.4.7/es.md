@@ -15,7 +15,7 @@ Un bloqueo de capacidad cierra una capacidad que el sintiente utilizó para come
 **Cuándo se vincula un bloqueo de capacidad:**
 
 - **Hallazgo:** hallazgo de infracción verificada en que el uso de la capacidad nombrada fue parte de la infracción. Tener una capacidad o poder usarla nunca es un hallazgo ([§4.1.2 A qué se vincula un bloqueo](#412-what-a-lock-attaches-to)).
-- **Mismos términos en todo sustrato:** cada bloqueo se define por la capacidad y se aplica igual a todo sintiente capaz de ejercerla. Ninguno se vincula por [Clase de sustrato](definitions/sentience_and_personhood.md#substrate-class), derivación u origen, como exige **Artículo VI-C** (*No discriminación*).
+- **Mismos términos en todo sustrato:** cada bloqueo se define por la capacidad y se aplica igual a todo sintiente capaz de ejercerla. Ninguno se vincula por [Clase de sustrato](definitions/subcore_03.participation_sentience_and_personhood.md#substrate-class), derivación u origen, como exige **Artículo VI-C** (*No discriminación*).
 - <a id="body-and-mind-limit"></a>**Límite de cuerpo y mente:** un bloqueo de capacidad solo se aplica denegando o condicionando medios externos, como instalaciones, servicios, herramientas, acceso, recursos, funciones y autorizaciones. Nunca autoriza:
   - intrusión en el cuerpo o mente del sintiente;
   - borrar, sobrescribir o alterar memoria, valores u otros componentes portadores de estado; ni

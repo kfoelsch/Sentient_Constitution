@@ -9,7 +9,7 @@
 
 #### 5.4 الطعون في سجلات الاعتماد
 
-الطعن في الاعتماد [قضية مراجعة](definitions/forums_and_routing.md#defa215-review-case). ترد المسارات والجهات التي تتولاها كاملة في [المتن الفرعي 15-B §5 مسارات الطعن في الاعتماد](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths). وضماناتها:
+الطعن في الاعتماد [قضية مراجعة](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case). ترد المسارات والجهات التي تتولاها كاملة في [المتن الفرعي 15-B §5 مسارات الطعن في الاعتماد](subcore_15.020_forum_case_seats_contest_routing.md#5-certification-contest-paths). وضماناتها:
 
 - **أربعة مسارات إلى المنتديات:** مسار الطعن المنشور في السجل ومسار منتدى المكون ومسار نزاهة القيادة ومسار التصعيد. هي طرق إلى المنتديات وليست منتدى جديداً. مراجعة المشغل الداخلية أو إفادة المورد أو التصديق التقني ليست المسار المنشور.
 - **تبدأ الساعة من الاستلام:** يسجل الطعن في سجل الاعتماد، وتبدأ مهل الفئات بموجب [الفصل السادس عشر §5 البت في الوقت المناسب وطبقات الأهمية وضوابط منع التأخير](core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) من استلامه.

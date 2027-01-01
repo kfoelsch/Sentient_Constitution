@@ -25,9 +25,9 @@
 
 - 전문:
   - [헌법의 사원칙](core_00.000_preamble.md#constitutional-tetrad): 이 파일이 담는 요소.
-    - [책무](definitions/apex_accountability_leg.md#accountability): 모든 기부를 실제 출처까지 추적할 수 있다.
-    - [감독](definitions/apex_oversight_leg.md#oversight): 독립 자리가 신원 보호 요청을 결정하고 더 높은 상한을 검토한다.
-    - [참여](definitions/apex_participation_leg.md#participation): 외부 자금이 아닌 권한 부여 공동체가 누가 통치할지 정한다.
+    - [책무](definitions/subcore_03.apex_accountability_leg.md#accountability): 모든 기부를 실제 출처까지 추적할 수 있다.
+    - [감독](definitions/subcore_03.apex_oversight_leg.md#oversight): 독립 자리가 신원 보호 요청을 결정하고 더 높은 상한을 검토한다.
+    - [참여](definitions/subcore_03.apex_participation_leg.md#participation): 외부 자금이 아닌 권한 부여 공동체가 누가 통치할지 정한다.
   - [두 헌법 목표](core_00.000_preamble.md#two-constitutional-aims): 이 파일이 기여하는 두 목표.
     - [번영](core_00.000_preamble.md#flourishing): 통치자는 자금 제공자가 아닌 섬기는 감각 주체에게 책임진다.
     - [지속성](core_00.000_preamble.md#continuity): 결과 검토는 새로운 영향 경로가 고착되기 전에 포착한다.

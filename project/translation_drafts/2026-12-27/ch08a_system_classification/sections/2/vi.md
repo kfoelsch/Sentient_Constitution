@@ -26,8 +26,8 @@ Nếu mọi hệ thống gánh toàn bộ mọi nghĩa vụ, các hệ thống n
 
 - Lời nói đầu:
   - [Bộ tứ hiến định](core_00.000_preamble.md#constitutional-tetrad): các yếu tố tệp này đảm nhiệm:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): nghĩa vụ nặng nhất thuộc về nơi hỏng hóc gây hại nhiều nhất;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): lớp hệ thống quyết định mức độ xem xét;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): nghĩa vụ nặng nhất thuộc về nơi hỏng hóc gây hại nhiều nhất;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): lớp hệ thống quyết định mức độ xem xét;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà tệp này phục vụ:
     - [Phồn vinh](core_00.000_preamble.md#flourishing): các thực thể được bảo vệ nhiều nhất nơi họ phụ thuộc nhất;
     - [Tính liên tục](core_00.000_preamble.md#continuity): hệ thống chung thiết yếu được chăm sóc chặt chẽ nhất;

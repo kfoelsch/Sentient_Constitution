@@ -23,7 +23,7 @@ Tiểu mục thực hiện và không thu hẹp [Chương Mười sáu §3.5 Di�
 - Chỉ kiểm tra đầy đủ và người nộp là kiểm toán viên, bên được kiểm toán hay diễn đàn hoặc nơi chứng nhận giữ kết quả.
 - Cấp biên nhận có ngày nêu đủ hay liệt kê mục thiếu.
 - Gắn lớp tiếp cận mỗi hồ sơ chính thức theo [Tiểu lõi 16-D §3 Lớp Tiếp cận](subcore_16.040_forum_record_retention_custody.md#3-access-classes) và giữ sổ. Kết quả mặc định công khai. Hạn chế phải có căn cứ theo mục và để đường xem xét sau.
-- Chuyển không phán xét phát hiện có thể vượt ranh giới theo [Tính Trọng yếu theo Lĩnh vực](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), chuyển hướng hay giấu quỹ hoặc nguồn lực, xung đột chưa công bố hay thưởng lệch hướng đến cơ quan phân tuyến theo **CF-15.415 §4** (*Cơ quan Phân tuyến Tiếp nhận*).
+- Chuyển không phán xét phát hiện có thể vượt ranh giới theo [Tính Trọng yếu theo Lĩnh vực](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), chuyển hướng hay giấu quỹ hoặc nguồn lực, xung đột chưa công bố hay thưởng lệch hướng đến cơ quan phân tuyến theo **CF-15.415 §4** (*Cơ quan Phân tuyến Tiếp nhận*).
 - Báo các diễn đàn **Liêm chính** đang chứng nhận, xác nhận hay chứng nhận lại bên được kiểm toán để Hồ sơ Chứng nhận có thể dẫn kết quả.
 
 **Không làm gì:**
@@ -39,7 +39,7 @@ Tiểu mục thực hiện và không thu hẹp [Chương Mười sáu §3.5 Di�
 
 **Bảo đảm:**
 - **Biên nhận không là xác nhận:** Kiểm tra có tính hành chính. Diễn đàn không bị ràng buộc.
-- **Không cất kín:** Cơ quan ghi kết quả vào sổ trong bảy ngày từ khi nhận. Không được giữ lại, chậm hay giấu. Báo cáo của kiểm toán viên về từ chối tiếp cận hay cản trở là [Báo cáo được Bảo vệ (Tố giác)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+- **Không cất kín:** Cơ quan ghi kết quả vào sổ trong bảy ngày từ khi nhận. Không được giữ lại, chậm hay giấu. Báo cáo của kiểm toán viên về từ chối tiếp cận hay cản trở là [Báo cáo được Bảo vệ (Tố giác)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 - **Không chặn:** Chậm, lỗi hay từ chối không dừng bên được kiểm toán. Thiếu hay muộn kiểm toán là lỗi cần ghi và sửa. Bên hay kiểm toán viên có thể khiếu nại theo **CF-15.415 §4** (*Cơ quan Phân tuyến Tiếp nhận*).
 - **Không lái hướng:** Không dùng tài trợ, phí hay phân loại để đẩy về kiểm toán viên hay diễn đàn ưu ái.
 - **Không tự xét:** Nhân viên nhận kết quả không ngồi hội đồng xét nội dung tranh chấp về tài chính hay nguồn lực của bên (**CF-15.425** (*Bảo đảm liêm chính, hoạt động chống chi phối và hỗ trợ chống tự xét*)).

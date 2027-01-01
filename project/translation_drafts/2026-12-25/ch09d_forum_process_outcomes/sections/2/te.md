@@ -26,10 +26,10 @@
 
 - పీఠిక:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): ఈ ఫైలుకు సంబంధించిన స్తంభాలు:
-    - [Participation](definitions/apex_participation_leg.md#participation): ప్రభావిత చైతన్య జీవులు ఆందోళనలు లేవనెత్తి ధ్రువీకరణను సవాలు చేయవచ్చు;
-    - [Accountability](definitions/apex_accountability_leg.md#accountability): సంస్థ నియంత్రించని ఫోరం నిర్ణయిస్తుంది, కారణాలు సంస్థ ధ్రువీకరణ రికార్డులో ప్రచురితమవుతాయి;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): సంస్థ తన సమీక్షకుడిని ఎంచుకోదు;
-    - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): సమీక్ష నిర్దేశిత గడువులో పూర్తవుతుంది;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): ప్రభావిత చైతన్య జీవులు ఆందోళనలు లేవనెత్తి ధ్రువీకరణను సవాలు చేయవచ్చు;
+    - [Accountability](definitions/subcore_03.apex_accountability_leg.md#accountability): సంస్థ నియంత్రించని ఫోరం నిర్ణయిస్తుంది, కారణాలు సంస్థ ధ్రువీకరణ రికార్డులో ప్రచురితమవుతాయి;
+    - [Oversight](definitions/subcore_03.apex_oversight_leg.md#oversight): సంస్థ తన సమీక్షకుడిని ఎంచుకోదు;
+    - [Timeliness](definitions/subcore_03.apex_timeliness_leg.md#timeliness): సమీక్ష నిర్దేశిత గడువులో పూర్తవుతుంది;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): ఈ ఫైలు సేవ చేసే రెండు లక్ష్యాలు:
     - [Flourishing](core_00.000_preamble.md#flourishing): చైతన్య జీవులు ధ్రువీకృత సంస్థను నమ్మవచ్చు;
     - [Continuity](core_00.000_preamble.md#continuity): స్వతంత్ర సమీక్ష ఆధిపత్యానికి లోనైన సంస్థలు ఉమ్మడి అధికారాన్ని కలిగి ఉండకుండా చూస్తుంది;

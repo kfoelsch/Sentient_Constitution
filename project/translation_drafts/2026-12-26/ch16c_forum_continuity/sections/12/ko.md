@@ -14,7 +14,7 @@
 
  - 재승인 없는 무기한 긴급 포럼 모드,
  - 지속 통제를 집중하는 긴급 정족수 사용,
- - [증거 보존](definitions/transparency_and_audit.md#defo13-evidence-preservation)에 따른 사건부 동일성 또는 보관 연계 상실,
+ - [증거 보존](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation)에 따른 사건부 동일성 또는 보관 연계 상실,
  - 후속 검토 경로 없는 긴급 명령,
  - 회피, 자기심판 방지 또는 공표 의무 우회에 쓰는 연속성 발동,
  - 대체되거나 침해된 계열이 통제하는 계열 장악 복원,

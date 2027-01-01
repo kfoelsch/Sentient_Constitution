@@ -13,12 +13,12 @@
 - 상위: [§6.1](#61-entitlement-and-eligibility)~[§6.2](#62-records-gates-and-method-neutrality)의 권리, 기록 및 정당성 관문 요건.
 - 하위 연계: [제 XXX-B조 권리 충돌 절차와 회복적 정합성](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment) 및 [제2장 §12.1.5](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)(2.020 §12.1.5)의 권리 충돌 규율. 제4장의 이의 및 재개 경로.
 - 함께 읽기:
-  - [Def.P2 구속력 있는 이해관계자 선택](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice), 다음 포함.
-  - [구속력 있는 이해관계자 선택 결정 해결 요건](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
-  - [이해관계자 대표와 가중 한계(구속력 있는 이해관계자 선택)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) 및
-  - [이해관계자 권리 충돌 기록(구속력 있는 이해관계자 선택)](definitions/collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice)과 함께 다음을 읽는다.
+  - [Def.P2 구속력 있는 이해관계자 선택](definitions/subcore_03.participation_collective_choice_and_association.md#defp2-binding-stakeholder-choice), 다음 포함.
+  - [구속력 있는 이해관계자 선택 결정 해결 요건](definitions/subcore_03.participation_collective_choice_and_association.md#binding-collective-choice-decision-resolution-process),
+  - [이해관계자 대표와 가중 한계(구속력 있는 이해관계자 선택)](definitions/subcore_03.participation_collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) 및
+  - [이해관계자 권리 충돌 기록(구속력 있는 이해관계자 선택)](definitions/subcore_03.participation_collective_choice_and_association.md#rights-collision-record-binding-stakeholder-choice)과 함께 다음을 읽는다.
   - [제4장 기초 권리](core_04.000_rights_part_a.md#chapter-four-foundational-rights)(4.000)의 권리에 중대한 영향을 주는 절차 설계와
-  - [긴급 숙의 전 행동(구속력 있는 집단 선택)](definitions/safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
+  - [긴급 숙의 전 행동(구속력 있는 집단 선택)](definitions/subcore_03.continuity_safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice).
 </details>
 
 <br>

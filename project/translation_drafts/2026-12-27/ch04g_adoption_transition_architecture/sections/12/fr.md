@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Source amont: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Adoption par étapes et continuité du socle de droits*), [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Obligations de retenue, obligations de prestation et préparation à l’application*), and [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Voies de sortie en cas d’échec, redéfinition de référence et traçabilité*).
-- Lire avec: [§11 Registre de réalisation du socle de droits](#11-rights-floor-attainment-ledger) and [Registre de retenue](definitions/adoption_and_transition.md#defc-i45-restraint-record).
+- Lire avec: [§11 Registre de réalisation du socle de droits](#11-rights-floor-attainment-ledger) and [Registre de retenue](definitions/subcore_03.continuity_adoption_and_transition.md#defc-i45-restraint-record).
 
 </details>
 

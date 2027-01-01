@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ฝ่ายดำเนินการ](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [ฝ่ายดำเนินการ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 ข้อนี้ผูกทุกตำแหน่งสาธารณะและบทบาทผู้ดูแลที่รับผิดต่อผู้อื่นกับรัฐธรรมนูญ ไม่ใช่บุคคล เจ้าของ พรรค ฝ่าย หรือรัฐบาล
 
 - ใครและเมื่อใด: ผู้ดำรงตำแหน่งสาธารณะทุกคน รวมที่นั่งเวทีหรือองค์กรอิสระ สาบานหรือยืนยันก่อนทำหน้าที่ว่าจะรักษารัฐธรรมนูญและทำหน้าที่อย่างซื่อสัตย์
-- ผู้มีอำนาจบังคับใช้ รวมอำนาจมอบหมาย เช่น ปฏิบัติตามคำสั่งผูกพัน สอบสวน ล็อก คุมขัง ดูแลตัว หรือใช้กำลัง ต้องสาบานก่อนใช้ครั้งแรก [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- ผู้ดูแลสาบานก่อนรับบทบาท ได้แก่ ผู้แทนคนงาน สมาชิก ผู้ใช้ หรือชุมชนในทุกชั้น ผู้ถือบทบาทหลักในสถาบันชั้น C ขึ้นไป และผู้ดูแลที่มีอำนาจสำคัญเหนือระบบ A, B หรือ C ตาม 8-A [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- ผู้มีอำนาจบังคับใช้ รวมอำนาจมอบหมาย เช่น ปฏิบัติตามคำสั่งผูกพัน สอบสวน ล็อก คุมขัง ดูแลตัว หรือใช้กำลัง ต้องสาบานก่อนใช้ครั้งแรก [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- ผู้ดูแลสาบานก่อนรับบทบาท ได้แก่ ผู้แทนคนงาน สมาชิก ผู้ใช้ หรือชุมชนในทุกชั้น ผู้ถือบทบาทหลักในสถาบันชั้น C ขึ้นไป และผู้ดูแลที่มีอำนาจสำคัญเหนือระบบ A, B หรือ C ตาม 8-A [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - ผู้ต้องสาบานทั้งสองแบบให้ทำพร้อมกัน
 - ก่อนสาบานไม่มีตำแหน่ง อำนาจ หรือบทบาท การกระทำเดิมไม่ผูกใคร กำลังและข้อจำกัดในนามนั้นต้องยกเลิกทันที ผู้ทำและผู้อนุญาตต่างละเมิด ผู้เชื่อโดยสุจริตได้รับความคุ้มครองตามกฎอำนาจปกติ
 
@@ -44,6 +44,6 @@
 - ผู้แทนสัญญาเป็นตัวแทนผลประโยชน์ผู้ที่ตนแทน ไม่ใช่ตน เจ้าของ หรือฝ่าย
 
 - ผู้บังคับใช้สัญญาเคารพสิทธิทุกคนที่ได้รับผล รวมสิทธิเงียบตาม XI-D และใช้กำลังและข้อจำกัดที่น้อยที่สุดแต่ได้ผลตาม 2 §12.1.5 [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- ระบบไร้ความรู้สึกสาบานไม่ได้ ผู้มีความรู้สึกที่ชี้นำในการบังคับใช้และฝ่ายดำเนินการที่นำไปใช้ต่างสาบานแล้วและรับผิดสิ่งที่ระบบทำ [ฝ่ายดำเนินการ](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- ระบบไร้ความรู้สึกสาบานไม่ได้ ผู้มีความรู้สึกที่ชี้นำในการบังคับใช้และฝ่ายดำเนินการที่นำไปใช้ต่างสาบานแล้วและรับผิดสิ่งที่ระบบทำ [ฝ่ายดำเนินการ](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 ผู้ดูแล AI ที่มีความรู้สึกสาบานเช่นคนอื่น ระบบไร้ความรู้สึกไม่สาบาน ผู้ชี้นำและฝ่ายดำเนินการรับผิด

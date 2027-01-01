@@ -26,7 +26,7 @@
 
 - تمہید:
   - [دو بنیادی سوالات](core_00.000_preamble.md#two-fundamental-questions): کیونکہ عوامی رقم کو دیانت دار فراہمی کو انعام دینا چاہیے، اضافی لاگت یا نقائص کو نہیں;
-  - [آئینی چار عناصر](core_00.000_preamble.md#constitutional-tetrad): [جواب دہی](definitions/apex_accountability_leg.md#accountability) اور [نگرانی](definitions/apex_oversight_leg.md#oversight), کیونکہ ہر بولی کا نمبر، تبدیلی کا حکم اور معیار کا نتیجہ عوامی رہتا ہے;
+  - [آئینی چار عناصر](core_00.000_preamble.md#constitutional-tetrad): [جواب دہی](definitions/subcore_03.apex_accountability_leg.md#accountability) اور [نگرانی](definitions/subcore_03.apex_oversight_leg.md#oversight), کیونکہ ہر بولی کا نمبر، تبدیلی کا حکم اور معیار کا نتیجہ عوامی رہتا ہے;
 - باب دوم کے اصول:
   - [بازار کی ساخت](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [باب دوم §19.1.1 ترغیبات کو کیا کرنا چاہیے](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);

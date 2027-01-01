@@ -26,9 +26,9 @@ Tác phẩm dễ sao chép và khó thu hồi. Nếu không có loại rõ ràng
 
 - Lời mở đầu:
   - [Bốn yếu tố hiến định](core_00.000_preamble.md#constitutional-tetrad): các yếu tố mà văn bản này đảm nhiệm:
-    - [Tham gia](definitions/apex_participation_leg.md#participation): người sáng tạo quyết định có công bố tác phẩm hay không, bằng cách nào và cho ai;
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mọi cấp quyền thương mại được ghi lại và điều khoản có thể thi hành;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): hồ sơ cấp quyền có thể được kiểm tra;
+    - [Tham gia](definitions/subcore_03.apex_participation_leg.md#participation): người sáng tạo quyết định có công bố tác phẩm hay không, bằng cách nào và cho ai;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mọi cấp quyền thương mại được ghi lại và điều khoản có thể thi hành;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): hồ sơ cấp quyền có thể được kiểm tra;
   - [Hai mục tiêu hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu mà văn bản này phục vụ:
     - [Phát triển thịnh vượng](core_00.000_preamble.md#flourishing): cá nhân tự do sáng tạo và hưởng phần thu nhập từ tác phẩm;
     - [Tính liên tục](core_00.000_preamble.md#continuity): tác phẩm vẫn sẵn có và không biến mất khi bên giữ gặp thất bại;

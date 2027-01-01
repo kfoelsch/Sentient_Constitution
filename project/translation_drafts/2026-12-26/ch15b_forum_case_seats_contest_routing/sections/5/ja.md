@@ -19,7 +19,7 @@
 
 *平たく言えば、認証への四つの異議経路とその担当である。*
 
-認証異議は[審査事件](definitions/forums_and_routing.md#defa215-review-case)である。システムまたは機関認証記録は四経路を示す（[サブコア8-F第5.2節 異議経路](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths)、[サブコア9-F第5.2節 異議経路](subcore_09.060_institutional_alignment_certification_records_recertification.md#52-contestability-paths)）。**第15章第4節**の[紛争の順序付け](core_15.000_forum.md#dispute-sequencing)を適用する。新たな場ではなく場への経路であり、第15章が各担当を定める。
+認証異議は[審査事件](definitions/subcore_03.accountability_forums_and_routing.md#defa215-review-case)である。システムまたは機関認証記録は四経路を示す（[サブコア8-F第5.2節 異議経路](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths)、[サブコア9-F第5.2節 異議経路](subcore_09.060_institutional_alignment_certification_records_recertification.md#52-contestability-paths)）。**第15章第4節**の[紛争の順序付け](core_15.000_forum.md#dispute-sequencing)を適用する。新たな場ではなく場への経路であり、第15章が各担当を定める。
 
 - **公表された記録異議経路**は認証記録の通常の争いの第一段階である。異議を認証記録に記し、**第16章第5節**（*適時の解決、重要性階層、遅延防止規律*）の階層別期間は受領から起算する。内部運営者審査、業者証明、技術承認はこの経路ではない。
 - **構成要素の場の経路**は、認証認定一件への異議を[副中核15-A — §5 原則的審理場所の表](subcore_15.010_forum_intake_default_venue.md#5-default-venue-table)の原則表により管轄する類型に送る。

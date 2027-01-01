@@ -50,8 +50,8 @@ l’une des actions suivantes concernant une faute anticonstitutionnelle substan
 - **Application et protection :**
   - application civile ;
   - mesure de protection ;
-  - [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation);
 - **Réparation, verrous et analogues :**
-  - poursuite, fourniture ou exécution d’une réparation ([Système de réparation](definitions/accountability_and_redress.md#remedy-system)) ;
-  - activation ou exécution d’un [Verrou de qualité pour agir](definitions/standing.md#defa311-standing-lock) ; ou
+  - poursuite, fourniture ou exécution d’une réparation ([Système de réparation](definitions/subcore_03.accountability_accountability_and_redress.md#remedy-system)) ;
+  - activation ou exécution d’un [Verrou de qualité pour agir](definitions/subcore_03.accountability_standing.md#defa311-standing-lock) ; ou
   - une action comparable de mise en cause.

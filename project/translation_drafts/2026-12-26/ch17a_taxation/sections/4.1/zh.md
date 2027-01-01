@@ -24,7 +24,7 @@
     - **共享系统风险：**使共享系统面临风险的活动，如大型金融机构过度借贷。
     - **有害产品：**产品危害中由买方以外感知者承受的部分。
     - **不鼓励的活动：**成年人可合法选择但议会决定不予鼓励的活动，依[§4.3 对危害征税](#43-taxes-on-harm)的不鼓励规则征税：
-      - **赌博：**[第二章 §19.5 或有请求权、机会游戏和事件合约市场](definitions/markets_incentives_innovation.md#defa-s63-game-of-chance)规定的[机会游戏](definitions/markets_incentives_innovation.md#defa-s62-event-contract-market)、投注及[事件合约市场](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets)，按经营者收取的赌注减去支付的奖金征税。
+      - **赌博：**[第二章 §19.5 或有请求权、机会游戏和事件合约市场](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s63-game-of-chance)规定的[机会游戏](definitions/subcore_03.integrative_markets_incentives_innovation.md#defa-s62-event-contract-market)、投注及[事件合约市场](core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets)，按经营者收取的赌注减去支付的奖金征税。
       - **致醉物质：**酒精、烟草与尼古丁、大麻及其他可合法销售的致醉物质，按酒精或尼古丁等活性成分数量而非价格征税。
 - **共享收益与收入：**
   - **第三：共享或稀缺事物带来的非劳动收益**（[第二章 §11 市场结构](core_02.010_values_principles_continuity_aim.md#11-market-structure)和[§3.1 公平](core_02.000_values_principles.md#31-fairness)）：

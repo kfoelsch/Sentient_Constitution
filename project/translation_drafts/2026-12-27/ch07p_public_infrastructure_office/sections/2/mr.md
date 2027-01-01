@@ -25,7 +25,7 @@
 **आधार:**
 
 - प्रस्तावना:
-  - [संवैधानिक चौकडी](core_00.000_preamble.md#constitutional-tetrad): [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability) and [देखरेख](definitions/apex_oversight_leg.md#oversight), कारण मालमत्तेची स्थिती, खर्च आणि निधीतील पैसे प्रकाशित व तपासले जातात;
+  - [संवैधानिक चौकडी](core_00.000_preamble.md#constitutional-tetrad): [उत्तरदायित्व](definitions/subcore_03.apex_accountability_leg.md#accountability) and [देखरेख](definitions/subcore_03.apex_oversight_leg.md#oversight), कारण मालमत्तेची स्थिती, खर्च आणि निधीतील पैसे प्रकाशित व तपासले जातात;
   - [दोन संवैधानिक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): [सातत्य](core_00.000_preamble.md#continuity) and [समृद्धी](core_00.000_preamble.md#flourishing), कारण सामायिक सुविधा टिकतात आणि मंदीत दीर्घकालीन उत्पादन क्षमता तयार होते;
 - प्रकरण दोन:
   - [प्रकरण दोन §9.1 उत्पादन क्षमता](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);

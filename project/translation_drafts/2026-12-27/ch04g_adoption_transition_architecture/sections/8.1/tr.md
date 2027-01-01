@@ -8,4 +8,4 @@
 <a id="81-born-compliant-design"></a>
 #### 8.1 Başlangıçtan uyumlu tasarım
 
-Benimseme belgesi yürürlüğe girdikten sonra başlatılan her yeni kurum, sistem veya önemli genişleme [İşletime alma](definitions/system_certification.md#defc-i18-go-live) öncesinde ilgili Sistem veya Kurum Tüzüğü, hak tabanı ve belgelendirme koşullarını karşılamalıdır.
+Benimseme belgesi yürürlüğe girdikten sonra başlatılan her yeni kurum, sistem veya önemli genişleme [İşletime alma](definitions/subcore_03.continuity_system_certification.md#defc-i18-go-live) öncesinde ilgili Sistem veya Kurum Tüzüğü, hak tabanı ve belgelendirme koşullarını karşılamalıdır.

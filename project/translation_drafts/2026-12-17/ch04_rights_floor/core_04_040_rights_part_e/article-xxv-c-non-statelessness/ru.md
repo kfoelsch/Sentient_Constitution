@@ -17,7 +17,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Определения (O · M · A · C)</span></strong></summary>
 
-- [Запрет безгражданства](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/living_conditions_and_belonging.md#non-statelessness-constitutional-c)
+- [Запрет безгражданства](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [O](definitions/subcore_03.continuity_living_conditions_and_belonging.md#defp-s52-non-statelessness) · [M](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [A](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-a) · [C](definitions/subcore_03.continuity_living_conditions_and_belonging.md#non-statelessness-constitutional-c)
 
 </details>
 
@@ -38,10 +38,10 @@
 - **Содержание гарантии:** Ни один sentient не может остаться без режима, который:
   - признает его базовый минимум прав;
   - определяет его статус по **Статье XXVIII** (*Статус участия и положения*); и
-  - предоставляет пути [Возмещения и исправления](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation).
+  - предоставляет пути [Возмещения и исправления](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s119-redress-and-remediation).
 
-  Каждая функция должна действовать на практике, а не только формально: sentient должен иметь к ней доступ через форум, который выслушает его. Это **минимум признания без нулевого режима**, применяемый согласно [Недопущению исключения Sentience](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
-- **Признание — не прием и не гражданство:** Признание означает, что режим отвечает за три функции выше. Само по себе оно не дает sentient права проживать или быть принятым на территории этого режима либо иметь полный территориальный статус местного гражданина согласно [различию признания и приема](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) Главы третьей. Гарантии признания для независимого от географии участия и вклада изложены в **Статье XXV-E** (*Признанные sentient и нетерриториальное участие*).
+  Каждая функция должна действовать на практике, а не только формально: sentient должен иметь к ней доступ через форум, который выслушает его. Это **минимум признания без нулевого режима**, применяемый согласно [Недопущению исключения Sentience](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion).
+- **Признание — не прием и не гражданство:** Признание означает, что режим отвечает за три функции выше. Само по себе оно не дает sentient права проживать или быть принятым на территории этого режима либо иметь полный территориальный статус местного гражданина согласно [различию признания и приема](definitions/subcore_03.continuity_living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting) Главы третьей. Гарантии признания для независимого от географии участия и вклада изложены в **Статье XXV-E** (*Признанные sentient и нетерриториальное участие*).
 
 **Что не входит в гарантию:**
 

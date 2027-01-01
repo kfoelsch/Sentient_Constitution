@@ -19,4 +19,4 @@
 
 *简言之，涉及权利、论坛路径或诚信规则的变更须经独立审查，并在被视为已采纳前形成可公开质疑的正式记录。*
 
-凡对第四章权利底线、裁决路径或诚信与监督条件有重大影响的修正提案，均须接受[严格审查](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny)。采纳前须经独立审查并进行可质疑的公开发布。
+凡对第四章权利底线、裁决路径或诚信与监督条件有重大影响的修正提案，均须接受[严格审查](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i6-high-scrutiny)。采纳前须经独立审查并进行可质疑的公开发布。

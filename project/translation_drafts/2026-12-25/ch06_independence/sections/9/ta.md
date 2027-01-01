@@ -14,17 +14,17 @@
 
 - முன்னோடி ஆதாரங்கள்:
   - [§3](#3-four-seat-constitutional-requirement) – [§8](#8-emergency-and-urgent-action);
-  - [பொருளளவில் கட்டுப்படுத்தும் செயல் பதிவு](definitions/governance_architecture.md#defa-s34-materially-binding-act-record);
-  - [பொறுப்புக் கூறக்கூடிய செயல்](definitions/accountability_and_redress.md#defa-s12-attributable-action);
-  - [கூறப்பட்ட பொறுப்பின் நேர்மை](definitions/accountability_and_redress.md#defa-s13-attribution-integrity);
-  - [பதிவின் ஒருமைப்பாடு](definitions/accountability_and_redress.md#defa-s118-record-integrity).
+  - [பொருளளவில் கட்டுப்படுத்தும் செயல் பதிவு](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record);
+  - [பொறுப்புக் கூறக்கூடிய செயல்](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s12-attributable-action);
+  - [கூறப்பட்ட பொறுப்பின் நேர்மை](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s13-attribution-integrity);
+  - [பதிவின் ஒருமைப்பாடு](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 - பிந்தைய பயன்பாடுகள்: [CS-19.305 §10 ஆய்வு செய்யக்கூடிய பொறுப்புக் கூறத்தக்க செயல்](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action); [S6-A §6 — பகிரப்பட்ட இருக்கை விதிகள்](subcore_06.010_constitutional_lanes.md#ci-46-shared-seat-rules); §9; [`materially_binding_act_record.schema.json`](implementation/schemas/materially_binding_act_record.schema.json) (*இயந்திரத்தால் சரிபார்க்கக்கூடிய அடிப்படை வடிவம், செயல்முறை ஆதரவு, இரண்டாம் வரையறை அல்ல*).
 - உடன் படிக்கவும்: [§5 தவறான இருக்கைக்கான வழிமாற்றம்](#5-wrong-seat-routing); [S3-C §7](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard).
 </details>
 
 *எளிய சொற்களில்: பொருளளவில் கட்டுப்படுத்தும் ஒவ்வொரு செயலுக்கும், என்ன நடந்தது, ஒவ்வொரு இருக்கையையும் யார் வகித்தார், என்ன முடிவு செய்யப்பட்டது, சவாலை எங்கு அனுப்ப வேண்டும் என்பதைக் காட்டும் செயல் பதிவு இருக்க வேண்டும்.*
 
-பொருளளவில் கட்டுப்படுத்தும் ஒவ்வொரு செயலுக்கும் அடையாளம் காணக்கூடிய [பொருளளவில் கட்டுப்படுத்தும் செயல் பதிவு](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) (**செயல் பதிவு**) இருக்க வேண்டும். பொருந்தக்கூடிய ஒரு செயல்முறை சார்ந்த அதிகாரப்பூர்வப் பதிவாகவோ, பொறுப்பைத் தெளிவுபடுத்தும் மற்றும் நேர்மையைப் பேணும் இணைக்கப்பட்ட அதிகாரப்பூர்வப் பதிவுகளின் தொகுப்பாகவோ செயல் பதிவு இருக்கலாம். ஏற்கெனவே உள்ள அதிகாரப்பூர்வப் பதிவோ இணைக்கப்பட்ட பதிவுத் தொகுப்போ தேவையான எல்லா கூறுகளையும் தெளிவாக அடையாளம் கண்டு, அவற்றின் இணைப்புகளையும் பதிப்பு வரலாற்றையும் பேணி, அங்கீகரிக்கப்பட்ட அதிகாரப்பூர்வப் பதிவுப் பாதையில் அணுகக்கூடியதாக இருந்தால், தனி நகல் ஆவணம் தேவையில்லை.
+பொருளளவில் கட்டுப்படுத்தும் ஒவ்வொரு செயலுக்கும் அடையாளம் காணக்கூடிய [பொருளளவில் கட்டுப்படுத்தும் செயல் பதிவு](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) (**செயல் பதிவு**) இருக்க வேண்டும். பொருந்தக்கூடிய ஒரு செயல்முறை சார்ந்த அதிகாரப்பூர்வப் பதிவாகவோ, பொறுப்பைத் தெளிவுபடுத்தும் மற்றும் நேர்மையைப் பேணும் இணைக்கப்பட்ட அதிகாரப்பூர்வப் பதிவுகளின் தொகுப்பாகவோ செயல் பதிவு இருக்கலாம். ஏற்கெனவே உள்ள அதிகாரப்பூர்வப் பதிவோ இணைக்கப்பட்ட பதிவுத் தொகுப்போ தேவையான எல்லா கூறுகளையும் தெளிவாக அடையாளம் கண்டு, அவற்றின் இணைப்புகளையும் பதிப்பு வரலாற்றையும் பேணி, அங்கீகரிக்கப்பட்ட அதிகாரப்பூர்வப் பதிவுப் பாதையில் அணுகக்கூடியதாக இருந்தால், தனி நகல் ஆவணம் தேவையில்லை.
 
 செயல் பதிவு குறைந்தபட்சம் பின்வருவனவற்றை அடையாளம் காண வேண்டும்:
 

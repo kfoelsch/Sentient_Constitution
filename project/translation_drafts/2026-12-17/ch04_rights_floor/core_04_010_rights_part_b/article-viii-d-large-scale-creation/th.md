@@ -19,7 +19,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">คำนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [ความยินยอมในการก่อรูป](definitions/development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/development_family_care.md#instantiation-consent-constitutional-c)
+- [ความยินยอมในการก่อรูป](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [O](definitions/subcore_03.participation_development_family_care.md#defp-s43-instantiation-consent) · [M](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [A](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-a) · [C](definitions/subcore_03.participation_development_family_care.md#instantiation-consent-constitutional-c)
 
 </details>
 
@@ -45,5 +45,5 @@
   - วิธีรองรับสิทธิแต่ละราย รวมการดูแล พลังงาน การคำนวณ ที่อยู่อาศัย และการศึกษาตามความจำเป็น
   - วิธีให้ความช่วยเหลือต่อเนื่องหากผู้สร้างล้มเหลวหรือถอนตัว เพื่อไม่ให้ใครต้องพึ่งผู้สร้างเพื่ออยู่รอดหรือทำงานต่อ
   - ค่านิยมและความสามารถจะก่อตัวอย่างไร และใครจะเป็นตัวแทนอิสระ
-- ผู้ทบทวน: ต้องอยู่นอก [แนวควบคุมที่มีนัยสำคัญ](definitions/governance_architecture.md#defa-s48-material-control-line) ของผู้สร้าง และได้รับแต่งตั้งจากเวทีที่พิจารณาเรื่องตามบทที่สิบห้า (มาตรฐาน การส่งต่อ และคดีของเวที) สามารถคัดค้านคำตัดสินที่นั่นได้
+- ผู้ทบทวน: ต้องอยู่นอก [แนวควบคุมที่มีนัยสำคัญ](definitions/subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) ของผู้สร้าง และได้รับแต่งตั้งจากเวทีที่พิจารณาเรื่องตามบทที่สิบห้า (มาตรฐาน การส่งต่อ และคดีของเวที) สามารถคัดค้านคำตัดสินที่นั่นได้
 - ขอบเขตการทบทวน: พิจารณาเฉพาะสิทธิ การสนับสนุน และความเป็นอิสระของผู้ที่สร้าง และต้องอนุมัติแผนที่ผ่านข้อกำหนด ห้ามทำนาย ถาม หรือชั่งน้ำหนักว่าใครจะลงคะแนนอย่างไร หรือจำกัดการสร้างเพื่อรักษาดุลทางการเมือง

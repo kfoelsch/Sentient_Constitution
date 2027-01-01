@@ -16,7 +16,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [運営主体](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/materiality_and_scrutiny.md#operating-party-a) · [A](definitions/materiality_and_scrutiny.md#operating-party-a) · [C](definitions/materiality_and_scrutiny.md#operating-party-c)
+- [運営主体](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [O](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party) · [M](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [A](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-a) · [C](definitions/subcore_03.oversight_materiality_and_scrutiny.md#operating-party-c)
 </details>
 
 <br>
@@ -26,8 +26,8 @@
 本項は公職と他者に責任を負う受託役割を憲法に結び付け、個人、所有者、党派、政府に結び付けない。
 
 - 誰がいつ：フォーラムや独立機関の席を含む公職者は行動前に憲法擁護と忠実な職務遂行を宣誓または確約する。
-- 執行権者は委任された権限でも、拘束命令の実行、調査、ロック、拘束、監護、力の行使に先立ち宣誓する。 [§](definitions/accountability_and_redress.md#defa-s14-binding-order)
-- 受託者は行動前に宣誓する。全分類の機関で労働者、会員、利用者、地域の代表に選ばれた者、C級以上の機関の主要役割保持者、8-AのA、B、C級システムに重大な権限を持つ受託者を含む。 [§](definitions/governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
+- 執行権者は委任された権限でも、拘束命令の実行、調査、ロック、拘束、監護、力の行使に先立ち宣誓する。 [§](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s14-binding-order)
+- 受託者は行動前に宣誓する。全分類の機関で労働者、会員、利用者、地域の代表に選ばれた者、C級以上の機関の主要役割保持者、8-AのA、B、C級システムに重大な権限を持つ受託者を含む。 [§](definitions/subcore_03.accountability_governance_architecture.md#defa-s35-primary-role) · [8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification)
 - 両方の宣誓が必要なら同時に行う。
 - 宣誓前に職、権限、役割はない。先行行為は誰も拘束せず、その名による力や制限は直ちに解除する。行為者と許した者は違反し、善意で依拠した者は通常の権限規則で守られる。
 
@@ -44,6 +44,6 @@
 - 代表者は自分、所有者、派閥でなく、選出者の利益を代表する。
 
 - 執行者の約束：対象となる各存在の権利、XI-Dの沈黙を尊重し、2 §12.1.5により最小限の力と制限を使う。 [XI-D](#article-xi-d-right-of-silence) · [2 §12.1.5](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle)
-- 非感受性システムは宣誓できない。執行を指揮する存在と導入する運用主体は宣誓済みで、その行為に責任を負う。 [運営主体](definitions/materiality_and_scrutiny.md#defo-i7-operating-party)
+- 非感受性システムは宣誓できない。執行を指揮する存在と導入する運用主体は宣誓済みで、その行為に責任を負う。 [運営主体](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-i7-operating-party)
 
 感受性あるAI受託者は他と同様に宣誓する。そうでないシステムは宣誓せず、指揮者と運用主体が責任を負う。

@@ -25,9 +25,9 @@ Le type indique ce que sont les données, la gouvernance ce qu’un système peu
 
 - Préambule:
   - [Tétrade constitutionnelle](core_00.000_preamble.md#constitutional-tetrad): volets concernés par ce fichier:
-    - [Participation](definitions/apex_participation_leg.md#participation): les êtres sensibles voient, exportent et suppriment leurs données;
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability): chaque usage des données est attribuable à un acteur nommé;
-    - [Surveillance](definitions/apex_oversight_leg.md#oversight): les systèmes à fort impact publient une référence de **type O** que chacun peut vérifier;
+    - [Participation](definitions/subcore_03.apex_participation_leg.md#participation): les êtres sensibles voient, exportent et suppriment leurs données;
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability): chaque usage des données est attribuable à un acteur nommé;
+    - [Surveillance](definitions/subcore_03.apex_oversight_leg.md#oversight): les systèmes à fort impact publient une référence de **type O** que chacun peut vérifier;
   - [Deux objectifs constitutionnels](core_00.000_preamble.md#two-constitutional-aims): les deux objectifs servis par ce fichier:
     - [Épanouissement](core_00.000_preamble.md#flourishing): les êtres sensibles gardent le contrôle de leur identité et de leurs données;
     - [Continuité](core_00.000_preamble.md#continuity): les données essentielles à la continuité survivent à la fin ou au changement d’un service;

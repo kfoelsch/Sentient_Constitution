@@ -25,9 +25,9 @@ Các bảo đảm của Tiểu lõi 10-F phụ thuộc thứ tự các bước v
 
 - Lời mở đầu:
   - [Bộ Tứ Hiến định](core_00.000_preamble.md#constitutional-tetrad): các thành tố tệp bao quát:
-    - [Trách nhiệm giải trình](definitions/apex_accountability_leg.md#accountability): mỗi kết quả nêu Hồ sơ và quy tắc làm cơ sở;
-    - [Giám sát](definitions/apex_oversight_leg.md#oversight): người rà soát có thể kiểm tra từng bước, kể cả bước thủ công khi gián đoạn;
-    - [Tính kịp thời](definitions/apex_timeliness_leg.md#timeliness): các bước đã định chạy tự động và gián đoạn không dừng thời hạn;
+    - [Trách nhiệm giải trình](definitions/subcore_03.apex_accountability_leg.md#accountability): mỗi kết quả nêu Hồ sơ và quy tắc làm cơ sở;
+    - [Giám sát](definitions/subcore_03.apex_oversight_leg.md#oversight): người rà soát có thể kiểm tra từng bước, kể cả bước thủ công khi gián đoạn;
+    - [Tính kịp thời](definitions/subcore_03.apex_timeliness_leg.md#timeliness): các bước đã định chạy tự động và gián đoạn không dừng thời hạn;
   - [Hai Mục tiêu Hiến định](core_00.000_preamble.md#two-constitutional-aims): cả hai mục tiêu tệp phục vụ:
     - [Phồn vinh](core_00.000_preamble.md#flourishing): sinh thể có ý thức thấy chính xác vì sao tuyến có khóa mở hay đóng;
     - [Tính liên tục](core_00.000_preamble.md#continuity): quyết định tiếp tục theo cùng cách khi công nghệ hỏng;

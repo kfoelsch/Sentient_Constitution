@@ -16,10 +16,10 @@ Se fundamenta en:
 
 - Preámbulo:
   - [Tétrada constitucional](core_00.000_preamble.md#constitutional-tetrad): las cuatro patas se reúnen en un foro:
-    - [Participación](definitions/apex_participation_leg.md#participation): el ser sintiente afectado debe ser oído;
-    - [Rendición de cuentas](definitions/apex_accountability_leg.md#accountability): alguien debe responder por la decisión;
-    - [Supervisión](definitions/apex_oversight_leg.md#oversight): un órgano independiente comprueba lo realizado;
-    - [Oportunidad](definitions/apex_timeliness_leg.md#timeliness): una reparación que llega demasiado tarde no es reparación;
+    - [Participación](definitions/subcore_03.apex_participation_leg.md#participation): el ser sintiente afectado debe ser oído;
+    - [Rendición de cuentas](definitions/subcore_03.apex_accountability_leg.md#accountability): alguien debe responder por la decisión;
+    - [Supervisión](definitions/subcore_03.apex_oversight_leg.md#oversight): un órgano independiente comprueba lo realizado;
+    - [Oportunidad](definitions/subcore_03.apex_timeliness_leg.md#timeliness): una reparación que llega demasiado tarde no es reparación;
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): [Continuidad](core_00.000_preamble.md#continuity), pues las controversias abiertas desgastan los sistemas compartidos de los que dependen los seres sintientes;
 - Principios del Capítulo Dos:
   - [§3.1 Equidad](core_02.000_values_principles.md#31-fairness): ante todo, el foro debe ser justo o nada de esto se sostiene;

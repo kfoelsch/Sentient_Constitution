@@ -22,26 +22,26 @@
 - Contexte d’intégrité et de gouvernance : [Chapitre Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) pour l’orientation vers la famille Intégrité si la qualification définitive du chapitre quatorze est l’enjeu principal ; [Chapitre Dix-Neuf](core_18.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) si l’autorité, la gestion ou la légitimité du rôle sont substantiellement déformées ; [Chapitre Quatre](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Plancher des droits si les ordres illicites ou inconstitutionnels touchent les droits protégés, la contestation, l’examen ou la réparation.
 - Lire avec :
   - **Responsabilité:**
-    - [Responsabilité](definitions/apex_accountability_leg.md#accountability),
-    - [Défaillance de responsabilité collective](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure),
+    - [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability),
+    - [Défaillance de responsabilité collective](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure),
   - **Coercion et contest:**
-    - [Coercition et manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-    - [Possibilité de contestation](definitions/accountability_and_redress.md#defa-s17-contestability),
+    - [Coercition et manipulation](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+    - [Possibilité de contestation](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability),
   - **Fairness et reporting:**
-    - [Équité procédurale](definitions/community_and_fairness.md#defp-s31-procedural-fairness), and
-    - [Signalement protégé](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
+    - [Équité procédurale](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness), and
+    - [Signalement protégé](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Définitions (O · M · A · C)</span></strong></summary>
 
-- [Responsabilité](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Défaillance de responsabilité collective](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/accountability_and_redress.md#collective-accountability-failure-c)
-- [Coercition et manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
-- [Possibilité de contestation](definitions/accountability_and_redress.md#defa-s17-contestability) · [O](definitions/accountability_and_redress.md#defa-s17-contestability) · [M](definitions/accountability_and_redress.md#contestability-a) · [A](definitions/accountability_and_redress.md#contestability-a) · [C](definitions/accountability_and_redress.md#contestability-c)
-- [Équité procédurale](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
-- [Signalement protégé](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/accountability_and_redress.md#protected-reporting-whistleblowing-c)
+- [Responsabilité](definitions/subcore_03.apex_accountability_leg.md#accountability) · [O](definitions/subcore_03.apex_accountability_leg.md#accountability) · [M](definitions/subcore_03.apex_accountability_leg.md#accountability-m) · [A](definitions/subcore_03.apex_accountability_leg.md#accountability-a) · [C](definitions/subcore_03.apex_accountability_leg.md#accountability-c)
+- [Défaillance de responsabilité collective](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s16-collective-accountability-failure) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#collective-accountability-failure-c)
+- [Coercition et manipulation](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/subcore_03.participation_agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/subcore_03.participation_agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [Possibilité de contestation](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#contestability-c)
+- [Équité procédurale](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/subcore_03.participation_community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/subcore_03.participation_community_and_fairness.md#procedural-fairness-constitutional-c)
+- [Signalement protégé](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [O](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) · [M](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [A](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-a) · [C](definitions/subcore_03.accountability_accountability_and_redress.md#protected-reporting-whistleblowing-c)
 
 </details>
 
@@ -111,8 +111,8 @@ Les éléments suivants n’excluent pas la conduite du champ si l’acteur a su
 La conduite n’entre dans le champ que si elle a l’un des effets substantiels suivants :
 
 - **Droits et garde :**
-  - Diriger ou induire la violation du Plancher des droits du **chapitre quatre**, des [Contraintes constitutionnelles](definitions/corpus_and_authority.md#defi12-constitutional-constraint), des recours contraignants ou des voies protégées de signalement et de contestation.
-  - Déformer, contourner ou supprimer la garde, la vérification, la publication, l’audit, la divulgation constitutionnels, la [Préservation des preuves](definitions/transparency_and_audit.md#defo13-evidence-preservation) ou l’intégrité des dossiers.
+  - Diriger ou induire la violation du Plancher des droits du **chapitre quatre**, des [Contraintes constitutionnelles](definitions/subcore_03.integrative_corpus_and_authority.md#defi12-constitutional-constraint), des recours contraignants ou des voies protégées de signalement et de contestation.
+  - Déformer, contourner ou supprimer la garde, la vérification, la publication, l’audit, la divulgation constitutionnels, la [Préservation des preuves](definitions/subcore_03.oversight_transparency_and_audit.md#defo13-evidence-preservation) ou l’intégrité des dossiers.
 - **Contestation et recul :**
   - Bloquer, décourager, retarder ou affaiblir sélectivement les voies de contestation, de surveillance, d’examen, d’exécution ou de réparation.
   - Produire la dégradation du Plancher des droits, un recul substantiel, la capture du système ou un contournement structurel équivalent.

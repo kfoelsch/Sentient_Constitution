@@ -25,9 +25,9 @@
 
 - 前文：
   - [憲法の四要素](core_00.000_preamble.md#constitutional-tetrad)：本書が担う要素。
-    - [説明責任](definitions/apex_accountability_leg.md#accountability)：公表された解任経路と適正手続により役割保持者を解任できる。
-    - [監督](definitions/apex_oversight_leg.md#oversight)：単一の任命陣営は複数周期にわたり解釈機関を支配しない。
-    - [参加](definitions/apex_participation_leg.md#participation)：誰も役割要件と自らの資格を確認できる。
+    - [説明責任](definitions/subcore_03.apex_accountability_leg.md#accountability)：公表された解任経路と適正手続により役割保持者を解任できる。
+    - [監督](definitions/subcore_03.apex_oversight_leg.md#oversight)：単一の任命陣営は複数周期にわたり解釈機関を支配しない。
+    - [参加](definitions/subcore_03.apex_participation_leg.md#participation)：誰も役割要件と自らの資格を確認できる。
   - [二つの憲法目標](core_00.000_preamble.md#two-constitutional-aims)：本書が資する両目標。
     - [繁栄](core_00.000_preamble.md#flourishing)：役割は後援でなく公表された実績基準で充足する。
     - [継続性](core_00.000_preamble.md#continuity)：継承体制と交代が機関の機能を保ち、支配を防ぐ。

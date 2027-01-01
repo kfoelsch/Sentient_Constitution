@@ -53,7 +53,7 @@
       - [Artigo XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*restrições de justiça*);
       - [Artigo XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*resolução oportuna*).
 - **Auxílios de leitura:**
-  - Ler com: [*Estado de status, contribuição e violação*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*encaminhamento à definição canônica*).
+  - Ler com: [*Estado de status, contribuição e violação*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*encaminhamento à definição canônica*).
   - Ler com: [README.md](README.md) (*ordem de leitura*); [doc_architecture.md](doc_architecture.md) (*mapas editoriais não vinculantes salvo adoção*).
   - Exemplos resolvidos (não acrescentam regra): cada vinheta completa de [CJS-14.105 Vinhetas de aplicação](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) começa na Questão 1, por exemplo:
     - [CJS-14.105 §1 Negligência infantil / Falha no dever de cuidado (Nível A)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-1-child-neglect--care-duty-failure-tier-a);

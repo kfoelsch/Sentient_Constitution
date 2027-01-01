@@ -23,7 +23,7 @@
 - 모든 항목이 있고 제출자가 감사인, 피감사자 또는 결과를 보유한 포럼이나 인증자인지만 확인한다.
 - 완전한지 또는 무엇이 빠졌는지 적은 날짜 있는 접수증을 준다.
 - [Subcore 15-D §3 Access Classes](subcore_16.040_forum_record_retention_custody.md#3-access-classes)에 따라 각 공식 기록에 접근 등급을 표시하고 대장을 유지한다. 결과는 기본적으로 공개한다. 제한은 해당 절에 따라 정당화하며 이후 검토 경로를 남긴다.
-- [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 선을 넘을 가능성, 자금이나 자원의 전용 또는 은닉, 미공개 이해 충돌, 부적절한 보상을 보이는 발견 사항을 판단 없이 **CF-15.415 §4**(*접수 분류 기구*)로 보낸다.
+- [Domain-Specific Materiality](definitions/subcore_03.oversight_materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)의 선을 넘을 가능성, 자금이나 자원의 전용 또는 은닉, 미공개 이해 충돌, 부적절한 보상을 보이는 발견 사항을 판단 없이 **CF-15.415 §4**(*접수 분류 기구*)로 보낸다.
 - 피감사자의 인증, 검증, 재인증을 처리하는 **청렴** 포럼에 결과 제출을 알려 시스템 또는 기관 인증 기록이 인용할 수 있게 한다.
 
 **청렴 등록관이 하지 않는 일.**
@@ -39,7 +39,7 @@
 
 **보호장치.**
 - **접수증은 승인 아님.** 등록관 점검은 행정 업무이며 포럼을 구속하지 않는다.
-- **묻어두기 금지.** 받은 결과를 7일 내 대장에 기입한다. 보류, 지연, 은폐할 수 없다. 접근 거부나 감사 방해에 관한 감사인 보고는 [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)다.
+- **묻어두기 금지.** 받은 결과를 7일 내 대장에 기입한다. 보류, 지연, 은폐할 수 없다. 접근 거부나 감사 방해에 관한 감사인 보고는 [Protected Reporting (Whistleblowing)](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing)다.
 - **허가 관문 아님.** 지연, 오류, 거부는 피감사자의 운영을 막지 않는다. 없거나 늦은 감사는 기록하고 고칠 결함이다. 당사자나 감사인은 **CF-15.415 §4**(*접수 분류 기구*) 경로로 다툴 수 있다.
 - **유도 금지.** 자금, 수수료, 분류로 피감사자를 선호 감사인이나 포럼으로 유도할 수 없다.
 - **자기 판정 금지.** 결과를 받은 등록관 직원은 당사자 재무나 자원 분쟁 본안 패널에 앉지 않는다(**CF-15.425**(*청렴 보호, 포획 방지 및 자기 판정 방지 지원*)).

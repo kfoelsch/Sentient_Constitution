@@ -16,9 +16,9 @@
 <details>
 <summary><strong>ความเชื่อมโยง</strong></summary>
 
-- [บันทึกการกระทำ](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [บันทึกการกระทำ](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/governance_architecture.md#materially-binding-act-record-a) · [A](definitions/governance_architecture.md#materially-binding-act-record-a) · [C](definitions/governance_architecture.md#materially-binding-act-record-c)
-- [Essential Record](definitions/forums_and_routing.md#defa24-essential-record) · [O](definitions/forums_and_routing.md#defa24-essential-record) · [M](definitions/forums_and_routing.md#essential-record-a) · [A](definitions/forums_and_routing.md#essential-record-a) · [C](definitions/forums_and_routing.md#essential-record-c)
-- [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#defo11-auditability) · [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#defo11-auditability) · [ม](definitions/transparency_and_audit.md#auditability-a) · [ม](definitions/transparency_and_audit.md#auditability-a) · [ค](definitions/transparency_and_audit.md#auditability-c)
+- [บันทึกการกระทำ](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [บันทึกการกระทำ](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [M](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [A](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-a) · [C](definitions/subcore_03.accountability_governance_architecture.md#materially-binding-act-record-c)
+- [Essential Record](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [O](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record) · [M](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [A](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-a) · [C](definitions/subcore_03.accountability_forums_and_routing.md#essential-record-c)
+- [ความสามารถในการตรวจสอบ](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [ความสามารถในการตรวจสอบ](definitions/subcore_03.oversight_transparency_and_audit.md#defo11-auditability) · [ม](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [ม](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-a) · [ค](definitions/subcore_03.oversight_transparency_and_audit.md#auditability-c)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 *การใช้ความมั่นคง ข่าวกรอง ตอบโต้ข่าวกรอง กำลัง หรืออำนาจบีบบังคับอิสระทุกครั้งต้องมีบันทึกทางการ ระบุสิ่งที่ทำ ผู้อนุมัติ วิธีคัดค้าน และวันสิ้นสุด บันทึกจำเป็นมีสำเนาหลายภูมิภาคเพื่อกันภัยพิบัติ การยึด หรือการครอบงำ เหตุฉุกเฉินเปลี่ยนลำดับ ความลับจำกัดการเข้าถึง และบันทึกของผู้กระทำแทนบันทึกทางการไม่ได้*
 
-ทุกการตัดสินใจอนุมัติ ดำเนินการ ต่ออายุ หรือยุติการใช้อำนาจพิเศษตาม XXVI และ XXVII เป็นการกระทำที่ผูกพันอย่างมีนัยสำคัญ รวมคำสั่งเฝ้าระวังหรือรวบรวมลับ การเปิดหรือต่อการสอบสวนตอบโต้ข่าวกรอง การส่งกำลังหรือใช้กำลัง และการใช้ระบบสังหารอิสระหรือเครื่องมือบีบบังคับ แต่ละบันทึกต้องผ่านขั้นต่ำบทหก §9 และแสดง [บันทึกการกระทำ](definitions/governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
+ทุกการตัดสินใจอนุมัติ ดำเนินการ ต่ออายุ หรือยุติการใช้อำนาจพิเศษตาม XXVI และ XXVII เป็นการกระทำที่ผูกพันอย่างมีนัยสำคัญ รวมคำสั่งเฝ้าระวังหรือรวบรวมลับ การเปิดหรือต่อการสอบสวนตอบโต้ข่าวกรอง การส่งกำลังหรือใช้กำลัง และการใช้ระบบสังหารอิสระหรือเครื่องมือบีบบังคับ แต่ละบันทึกต้องผ่านขั้นต่ำบทหก §9 และแสดง [บันทึกการกระทำ](definitions/subcore_03.accountability_governance_architecture.md#defa-s34-materially-binding-act-record) · [6 §9](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)
 
 - ทำอะไร ขอบเขตเท่าใด และอำนาจใดอนุญาต
 - ใครร้องขอ ใครอนุมัติอย่างอิสระบนฐานใด และใครเก็บบันทึก
@@ -35,7 +35,7 @@
 
 บันทึกทางการเดิมใช้ได้หากมีครบ ไม่ต้องทำสำเนาแยก
 
-บันทึกจำเป็นต้องมีสำเนาทางกายภาพในภูมิภาคแยกโดยผู้เก็บอิสระ เพื่อไม่ให้ภัยพิบัติ การยึด คำสั่งกฎหมาย หรือการครอบงำครั้งเดียวลบได้ โดยคงขอบเขตความลับและการเข้าถึง [บันทึกจำเป็น](definitions/forums_and_routing.md#defa24-essential-record)
+บันทึกจำเป็นต้องมีสำเนาทางกายภาพในภูมิภาคแยกโดยผู้เก็บอิสระ เพื่อไม่ให้ภัยพิบัติ การยึด คำสั่งกฎหมาย หรือการครอบงำครั้งเดียวลบได้ โดยคงขอบเขตความลับและการเข้าถึง [บันทึกจำเป็น](definitions/subcore_03.accountability_forums_and_routing.md#defa24-essential-record)
 
 เมื่อทำก่อนอนุมัติตามบทหก §8 และบทสิบเจ็ด §5.1 ให้บันทึกเหตุผล ขอบเขต จุดเริ่มและสิ้นสุดทันทีหรือทันทีที่เป็นไปได้ทางกายภาพ การดำเนินต่อจำเป็นต้องมีอนุมัติอิสระและบันทึกไว้ด้วย [6 §8](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action)
 

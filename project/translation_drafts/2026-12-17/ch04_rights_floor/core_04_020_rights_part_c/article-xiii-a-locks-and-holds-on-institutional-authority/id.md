@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Definisi · Penilaian · Kepatuhan</span></strong></summary>
 
-- [Non-eksklusi Makhluk Berperasaan](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion)
-- [Keniscayaan](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
-- [Proporsionalitas](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
+- [Non-eksklusi Makhluk Berperasaan](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [O](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion) · [M](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [A](definitions/subcore_03.participation_sentience_and_personhood.md#sentience-non-exclusion-a) · [C](definitions/subcore_03.participation_sentience_and_personhood.md#defp14-sentience-non-exclusion)
+- [Keniscayaan](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#necessity-c)
+- [Proporsionalitas](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [O](definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) · [M](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [A](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-a) · [C](definitions/subcore_03.accountability_harm_and_proportionality.md#proportionality-c)
 </details>
 
 <br>
@@ -31,7 +31,7 @@ Setiap makhluk berperasaan berhak membentuk dan menjalankan lembaga dan usaha me
 - Dilarang mengambil atau menjalankan kewenangan pada jalur terkunci. Membentuk penerus sendiri atau melalui orang lain, termasuk mendanai, merancang atau mengarahkan, dihitung sebagai mengambil kewenangan.
 - Berakhir saat penguncian dicabut atau dipersempit dan tidak melampaui batasnya.
 
-- Penahanan sementara: forum berwenang menetapkannya menurut Bab 16 §4 bagi makhluk bernama jika ketidakselarasan dengan tujuan yang dinyatakan atau batas konstitusional, atau niat menipu atau merugikan saat membentuk atau menjalankan entitas lebih mungkin benar. [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
+- Penahanan sementara: forum berwenang menetapkannya menurut Bab 16 §4 bagi makhluk bernama jika ketidakselarasan dengan tujuan yang dinyatakan atau batas konstitusional, atau niat menipu atau merugikan saat membentuk atau menjalankan entitas lebih mungkin benar. [Interim Hold](definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) · [17 §4](core_15.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway)
 - Melarang pengambilan kewenangan yang disebut pada entitas terkait atau pemindahannya ke entitas baru, bukan pembentukan pada umumnya.
 - Berakhir sesuai bagian itu. Ini bukan temuan pelanggaran, penguncian, catatan status atau dampak status.
 

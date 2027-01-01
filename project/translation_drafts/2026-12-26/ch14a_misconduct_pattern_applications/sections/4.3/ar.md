@@ -22,11 +22,11 @@
   - توجيه الموضوع (القراءة المشتركة الإلزامية): [الفصل الثاني عشر §4.5 القيود الخاصة](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*توجيه قيود المسار المشروط للسؤال 3 لإغراق مسار الطعن أو فضاء المعلومات — القيود العامة فقط*).
   - اقرأ مع:
     - **فضاء المعلومات والنزاهة:**
-      - [فضاء المعلومات](definitions/privacy_and_information.md#defp-i5-info-sphere),
-      - [النزاهة المعرفية](definitions/truth_and_publication.md#defo21-epistemic-integrity),
+      - [فضاء المعلومات](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere),
+      - [النزاهة المعرفية](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity),
     - **الحقيقة والشفافية والتعريفات:**
-      - [الحقيقة (قيد دستوري)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)، و
-      - [الشفافية](definitions/transparency_and_audit.md#defo17-transparency) في
+      - [الحقيقة (قيد دستوري)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)، و
+      - [الشفافية](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) في
       - **الفصل الثالث**.
 - **سياق الحقوق والتنفيذ:**
   - الحقوق والتحقق: [المادة XI-B: التعبير العادي](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) و[المادة XVIII: التدقيق والشفافية والتحقق المستقل](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) في **الفصل الرابع**. يوفران الحدود الدنيا للحقوق وانضباط التحقق دون نقل مراجعة التوصيف.
@@ -37,10 +37,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات (O · M · A · C)</span></strong></summary>
 
-- [النزاهة المعرفية](definitions/truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
-- [فضاء المعلومات](definitions/privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/privacy_and_information.md#info-sphere-a) · [A](definitions/privacy_and_information.md#info-sphere-a) · [C](definitions/privacy_and_information.md#info-sphere-c)
-- [الحقيقة (قيد دستوري)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [الشفافية](definitions/transparency_and_audit.md#defo17-transparency) · [O](definitions/transparency_and_audit.md#defo17-transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
+- [النزاهة المعرفية](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity) · [O](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#epistemic-integrity-c)
+- [فضاء المعلومات](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [O](definitions/subcore_03.continuity_privacy_and_information.md#defp-i5-info-sphere) · [M](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [A](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-a) · [C](definitions/subcore_03.continuity_privacy_and_information.md#info-sphere-c)
+- [الحقيقة (قيد دستوري)](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint) · [O](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/subcore_03.oversight_truth_and_publication.md#truth-constitutional-constraint-c)
+- [الشفافية](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [O](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency) · [M](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [A](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-a) · [C](definitions/subcore_03.oversight_transparency_and_audit.md#transparency-c)
 
 </details>
 
@@ -66,7 +66,7 @@
 يدخل السلوك في النطاق فقط عندما يكون له أحد الآثار الجوهرية التالية:
 
 - **النزاهة والوضوح:**
-  - إضعاف شروط **[النزاهة المعرفية](definitions/truth_and_publication.md#defo21-epistemic-integrity)** أو **[الحقيقة](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)**.
+  - إضعاف شروط **[النزاهة المعرفية](definitions/subcore_03.oversight_truth_and_publication.md#defo21-epistemic-integrity)** أو **[الحقيقة](definitions/subcore_03.oversight_truth_and_publication.md#defo28-truth-constitutional-constraint)**.
   - طمر الوضوح المتعلق بالقرار تحت كثرة المواد أو الغموض.
 - **الطعن والتصحيح:**
   - إحباط إمكانية الطعن العملي في الادعاءات الجوهرية على نطاق السكان.
@@ -83,7 +83,7 @@
 - **الرسائل المزعجة والإغراق والاستبدال:**
   - خطاب اصطناعي أو رسائل مزعجة مصممة لاستنزاف قدرة المشرفين البشر أو مدققي الحقائق أو التدقيق.
   - إغراق القنوات المستخدمة لإشعارات الحوكمة أو النشر الدستوري أو مراسلات الحد الأدنى للحقوق.
-  - إحلال الكثرة أو التنسيق أو استحواذ الانتباه محل الوضوح المتعلق بالقرار بطرق تُفشل التزامات **[الشفافية](definitions/transparency_and_audit.md#defo17-transparency)** حيث تكون جوهرية.
+  - إحلال الكثرة أو التنسيق أو استحواذ الانتباه محل الوضوح المتعلق بالقرار بطرق تُفشل التزامات **[الشفافية](definitions/subcore_03.oversight_transparency_and_audit.md#defo17-transparency)** حيث تكون جوهرية.
 
 **الاستثناءات.** **لا** يعامل هذا القسم الفرعي ما يلي على أنه إغراق لنطاق فضاء المعلومات:
 

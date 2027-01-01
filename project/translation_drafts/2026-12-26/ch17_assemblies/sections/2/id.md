@@ -16,9 +16,9 @@ Aturan umum dan anggaran mengikat semua orang, sehingga harus dibuat secara terb
 
 - Pembukaan:
   - [Tetrad Konstitusional](core_00.000_preamble.md#constitutional-tetrad): unsur yang dibawa bab ini:
-    - [Partisipasi](definitions/apex_participation_leg.md#participation): makhluk berindra memilih majelisnya, dapat memasukkan pertanyaan ke surat suara, dan melihat setiap suara;
-    - [Akuntabilitas](definitions/apex_accountability_leg.md#accountability): anggota dan eksekutif mempertanggungjawabkan tindakan mereka dalam setiap Catatan Tindakan dan dapat diganti;
-    - [Pengawasan](definitions/apex_oversight_leg.md#oversight): majelis mempertanyakan dan memberhentikan eksekutif, dan forum meninjau setiap tindakan majelis;
+    - [Partisipasi](definitions/subcore_03.apex_participation_leg.md#participation): makhluk berindra memilih majelisnya, dapat memasukkan pertanyaan ke surat suara, dan melihat setiap suara;
+    - [Akuntabilitas](definitions/subcore_03.apex_accountability_leg.md#accountability): anggota dan eksekutif mempertanggungjawabkan tindakan mereka dalam setiap Catatan Tindakan dan dapat diganti;
+    - [Pengawasan](definitions/subcore_03.apex_oversight_leg.md#oversight): majelis mempertanyakan dan memberhentikan eksekutif, dan forum meninjau setiap tindakan majelis;
   - [Dua Tujuan Konstitusional](core_00.000_preamble.md#two-constitutional-aims): kedua tujuan yang dilayani bab ini:
     - [Berkembang](core_00.000_preamble.md#flourishing): aturan umum dan anggaran dibuat dekat dengan komunitas yang hidup di bawahnya;
     - [Kesinambungan](core_00.000_preamble.md#continuity): keadaan darurat menurut jenisnya berakhir tepat waktu dan pemilihan dilanjutkan, sehingga pemerintahan sendiri bertahan melalui krisis;

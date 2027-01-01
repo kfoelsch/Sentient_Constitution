@@ -8,7 +8,7 @@
 <a id="34-process-layer-alignment"></a>
 #### 3.4 手続層の整合
 
-**感知能力の地位に関する裁定記録：** 本版は[`corpus_forum/cf_15.475_sentience_status_record.md`](corpus_forum/cf_15.475_sentience_status_record.md)と[`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json)を専用の[感知能力の地位に関する裁定記録](definitions/sentience_and_personhood.md#defp16-sentience-status-adjudication-record)形式として列挙する。これらは[第VI-B条](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor)（*感知能力の地位に関する裁定の最低基準*）と[第16章 §4 上申と裁定のための質問](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)（*感知能力の地位の裁定*）を実施し、狭めることは**ない**。スキーマは機械検証可能な形式であり、誰を数えるかを決めるもの**ではない**。
+**感知能力の地位に関する裁定記録：** 本版は[`corpus_forum/cf_15.475_sentience_status_record.md`](corpus_forum/cf_15.475_sentience_status_record.md)と[`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json)を専用の[感知能力の地位に関する裁定記録](definitions/subcore_03.participation_sentience_and_personhood.md#defp16-sentience-status-adjudication-record)形式として列挙する。これらは[第VI-B条](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor)（*感知能力の地位に関する裁定の最低基準*）と[第16章 §4 上申と裁定のための質問](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling)（*感知能力の地位の裁定*）を実施し、狭めることは**ない**。スキーマは機械検証可能な形式であり、誰を数えるかを決めるもの**ではない**。
 
 以下は保管と採択の枠組みの検証を**支援する**。
 

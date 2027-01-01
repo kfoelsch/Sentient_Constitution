@@ -38,7 +38,7 @@
   - Subseções deste arquivo:
     - [Subnúcleo 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*efeitos e integração da Questão 3*);
     - [Capítulo Quatorze](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*apenas designação: não reabre a medição da Questão 2*).
-  - Ler com: [*Estado de status, contribuição e violação*](definitions/standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*encaminhamento à definição canônica*).
+  - Ler com: [*Estado de status, contribuição e violação*](definitions/subcore_03.accountability_standing.md#defa3-standing-state-contribution-and-violation) (S3-J) (*encaminhamento à definição canônica*).
   - Exemplos resolvidos (não acrescentam regra), em [CJS-14.105 Vinhetas de aplicação](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (ver [§10 Exemplos de medição](#10-measurement-illustrations)):
     - [CJS-14.105 §8 Restauração cooperativa ripária (medição de contribuição)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) mede uma contribuição verificada; e
     - [CJS-14.105 §9 Negligência do custodiante de bacia com testes ocultos (medição de violação)](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement) mede uma violação verificada.
