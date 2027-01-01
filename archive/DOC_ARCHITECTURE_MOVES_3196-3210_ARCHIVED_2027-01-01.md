@@ -1,0 +1,15 @@
+# Archived doc_architecture move history: moves 3196–3210
+
+Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
+
+---
+
+**Three thousand one hundred and ninety-sixth move (Charge rent by the workday in Subcore 4-I §4.2, Claude Code, asked in session, 2026-12-30; changes meaning).** `subcore_04.090_civil_calendar.md` §4.2 (*Civil Months*) now charges rent for a home as a daily rate on standard workdays only, `1/192` of the yearly rent for each, so rent falls with an hourly worker's pay in the third civil month of a quarter, which has `12` workdays instead of `18` (custodian's choice of three methods). Rest days, holidays, and Leap Weeks add no rent, and a stay agreed for less than one civil quarter may be charged by the calendar day. Added a pointer in the Public Housing Office file (`z_subcore_offices/subcore_07.living_housing.md`, wiring only) and refreshed the AI indexes. Subcore 4-I stays unsigned until the custodian renews it.
+
+**Three thousand two hundred and tenth move (Add Large and Huge tiers for public contracts, sized in LEQU, custodian, asked in session, 2026-12-31; changes meaning).** [Public Contracting Office §4.2 Materiality Tiers](../z_subcore_offices/subcore_07.finance_contracting.md#42-materiality-tiers) had one threshold, set by the office, and three tiers. It now has four size tiers:
+
+- **Sizing:** a purchase is sized by its cost or its yearly risk to others, whichever is higher, both in LEQU (custodian decision). The lines are 1/125, 1, and 25 LEQU, on the bands of Subcore 10-D §8. Related purchases are added together.
+- **New duties:** every material contract needs an independent review before award. Large and Huge contracts add a second review, public comment, and payment in stages (custodian decision: each level of review applies one tier lower than first drafted). Past performance counts for more at each tier.
+- **New firms:** §5 lets verified private work or an experienced partner stand in for a public score in the top two tiers, so the heavier weight does not shut them out.
+- **Emergencies:** these stay a separate route, now §4.2.3.
+- **Matching edits:** Subcore 10-D §3.2 and Subcore 2-A §3.4 limit what LEQU may be used for, and each now allows this use. The Public Audit Office's audits (§7.2) and the yearly report (§8) cover the tiers.
