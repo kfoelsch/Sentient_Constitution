@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3229:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3229_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3229_ARCHIVED_2027-01-01.md) (base commit `a5175b2a74`). Entries retain their original wording.
-
-**Three thousand two hundred and thirtieth move (Complete the charters chapter in all 19 languages, custodian, asked in session, 2026-12-31; process record only).** Claude Sonnet drafted the 9 sections of Chapter Five that Russian, Telugu, Thai, Turkish, Urdu, and Vietnamese still needed, so all 68 sections now have [current drafts](project/translation_drafts/2026-12-31/ch05_charters_redraft/README.md) in all 19 languages. The Thai chapter had its first separate check. The December 25 drafts of this chapter are removed. In the English, Chapter Five section 7 now says "The formation check applies to a Chartered Party of Class L or higher", where "It" could be read as Article XIII-B. The drafts are unreviewed and unpublished. No published translation or constitutional meaning changed.
+**Historical moves 3196–3230:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3230_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3230_ARCHIVED_2027-01-01.md) (base commit `9a7af61ade`). Entries retain their original wording.
 
 **Three thousand two hundred and thirty-first move (List the bid comparison criteria, custodian, asked in session, 2026-12-31; layout only).** Public Contracting Office §4 gives the comparison criteria separate subbullets and keeps the new-entrant rule beside past performance. No scoring rule or weight changes.
 
@@ -1880,5 +1878,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Three thousand two hundred and seventy-eighth move (Challenging enforcement, custodian, asked in session, 2027-01-01).** The plain-language summary of Def.A-S1.9 Enforcement Record explains that someone who agrees with the finding can still challenge enforcement that causes unjustified harm or goes beyond what was authorized. Wording only.
 
 **Three thousand two hundred and seventy-ninth move (Enforcement Record timing, custodian, asked in session, 2027-01-01).** Def.A-S1.9 names the action the enforcement body takes and explains when the forum must issue the Enforcement Record, including when a life is in immediate danger. Wording only.
+
+**Three thousand two hundred and eightieth move (Asset transfers that fulfill an order, custodian, asked in session, 2027-01-01).** Def.A-S1.9 lists the conditions for pausing or ending enforcement and names a required payment or transfer of assets as an example of fulfilling the order. Wording only.
 
 **Next file:** [README.md](README.md)

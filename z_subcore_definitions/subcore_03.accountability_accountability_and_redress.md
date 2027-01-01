@@ -651,7 +651,10 @@ This file is the constitutional owner of definitions on **accountability and red
       - **Action and stopping conditions** under [Subcore 18-A §3.1.2 Acting on the Enforcement Record and Pausing a Step](../subcore_18.010_special_enforcement.md#312-acting-on-the-enforcement-record-and-pausing-a-step):
         - While the named facts hold, the enforcement body acts and negotiates within normal limits without returning to the forum.
         - If a fact changes enough that the forum would have issued a different Enforcement Record or none, the enforcement body pauses the step and returns the matter to the forum for confirmation, amendment, or withdrawal.
-        - Even without such a change, the enforcement body pauses or ends the step as applicable when the order is fulfilled, the sentient surrenders, or the forum hearing a contest pauses or ends reliance on the underlying Standing Record.
+        - Even without such a change, the enforcement body must pause or end the relevant enforcement action, as appropriate, when:
+          - the order has been fulfilled, including through the required payment or transfer of assets,
+          - the sentient surrenders, or
+          - the forum hearing a challenge suspends or ends reliance on the underlying Standing Record.
     - **Rule:** Enter the forum’s written authorization for a special-enforcement step on the Forum Case Record, and classify its contents under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications):
       - **Type O by default once open or completed** ([Subcore 4-C §5 Type O](../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)): the Enforcement Record's existence, issuing authority, authorized scope, and outcome are **Type O**;
       - **Type S while operational secrecy is needed:** parts whose advance or immediate disclosure would defeat the step or put a sentient, witness, or responder in danger are held as **Type S** ([Subcore 4-D §8 Type S](../subcore_04.040_data_types_restricted_and_non_accessible.md#8-type-s-safety-security-and-restricted-investigation-data)) for a limited period subject to review and independent audit, moving to **Type O** (or a **Type O** summary) as soon as that risk ends.
