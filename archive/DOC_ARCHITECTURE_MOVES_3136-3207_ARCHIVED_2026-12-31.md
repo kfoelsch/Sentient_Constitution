@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3136–3206
+# Archived doc_architecture move history: moves 3136–3207
 
 Archived on 2026-12-31 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -163,3 +163,5 @@ One detail changes: the random start is read one digit at a time instead of two,
 CF-15.475, its schema, and its validator follow with an optional field for change and inspection. No signed file changed.
 
 **Three thousand two hundred and sixth move (State that a subclass rule never narrows who counts as a sentient, Claude Code, asked in session, 2026-12-31; changes meaning).** [Def.P1.7](../z_subcore_definitions/subcore_03.participation_sentience_and_personhood.md#defp17-sentient) (*Sentient*) let a subclass rule narrow who counts "unless" it "expressly" said so, while the Def.P1 introduction barred it. The custodian chose never. The exception is gone from the entry and its plain-terms line. Rules for a Developing Sentient or a Derived Sentient may only add to the base entry. No signed file changed.
+
+**Three thousand two hundred and seventh move (Spell out which conflict rules bind contracting evaluators, custodian, asked in session, 2026-12-31; clarification).** [Public Contracting Office](../z_subcore_offices/subcore_07.finance_contracting.md#public-contracting-office) §3 said only that "*No stake* and *After leaving* also bind every evaluator". It now separates the named parties (every firm that bids on a public contract, and its affiliates) from the evaluators, links the two rules in Subcore 7-A §7.6, and says what each means for an evaluator. Who is bound and what they must do are unchanged.

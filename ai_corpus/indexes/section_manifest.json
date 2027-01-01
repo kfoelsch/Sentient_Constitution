@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2027-01-01T01:53:51+00:00",
+  "generated_at": "2027-01-01T02:04:42+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3325,9 +3325,9 @@
       ]
     },
     "z_subcore_offices/subcore_07.finance_compensation.md": {
-      "total_lines": 447,
+      "total_lines": 475,
       "sections": [
-        {"header":"Public Compensation Office","level":1,"line_start":2,"line_end":447,"anchor":"#public-compensation-office"},
+        {"header":"Public Compensation Office","level":1,"line_start":2,"line_end":475,"anchor":"#public-compensation-office"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":76,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why the Public Compensation Office Exists","level":3,"line_start":77,"line_end":105,"anchor":"#2-why-the-public-compensation-office-exists"},
         {"header":"3. Independence and Placement","level":3,"line_start":106,"line_end":126,"anchor":"#3-independence-and-placement"},
@@ -3347,14 +3347,18 @@
         {"header":"5.1.4 Forecast Scoring and Evidence","level":5,"line_start":270,"line_end":277,"anchor":"#514-forecast-scoring-and-evidence"},
         {"header":"5.1.5 What the Office Must Never Reward","level":5,"line_start":278,"line_end":287,"anchor":"#515-what-the-office-must-never-reward"},
         {"header":"5.2 Keeping Measures Honest","level":4,"line_start":288,"line_end":301,"anchor":"#52-keeping-measures-honest"},
-        {"header":"6. Deferred Rewards","level":3,"line_start":302,"line_end":330,"anchor":"#6-deferred-rewards"},
-        {"header":"7. Working with Other Institutions","level":3,"line_start":331,"line_end":352,"anchor":"#7-working-with-other-institutions"},
-        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":353,"line_end":387,"anchor":"#8-records-audit-and-challenge"},
-        {"header":"9. Statistical Process Control","level":3,"line_start":388,"line_end":447,"anchor":"#9-statistical-process-control"},
-        {"header":"9.1 Processes It Watches","level":4,"line_start":404,"line_end":422,"anchor":"#91-processes-it-watches"},
-        {"header":"9.2 Capacity","level":4,"line_start":423,"line_end":427,"anchor":"#92-capacity"},
-        {"header":"9.3 Security Incidents","level":4,"line_start":428,"line_end":438,"anchor":"#93-security-incidents"},
-        {"header":"9.4 Learning from Patterns","level":4,"line_start":439,"line_end":447,"anchor":"#94-learning-from-patterns"}
+        {"header":"6. Deferred Rewards","level":3,"line_start":302,"line_end":358,"anchor":"#6-deferred-rewards"},
+        {"header":"6.1 Protected Accounts and Payment","level":4,"line_start":319,"line_end":328,"anchor":"#61-protected-accounts-and-payment"},
+        {"header":"6.2 Adjustments and Forum Orders","level":4,"line_start":329,"line_end":338,"anchor":"#62-adjustments-and-forum-orders"},
+        {"header":"6.3 Delays and Missing Evidence","level":4,"line_start":339,"line_end":348,"anchor":"#63-delays-and-missing-evidence"},
+        {"header":"6.4 Continuity and Unclaimed Rewards","level":4,"line_start":349,"line_end":358,"anchor":"#64-continuity-and-unclaimed-rewards"},
+        {"header":"7. Working with Other Institutions","level":3,"line_start":359,"line_end":380,"anchor":"#7-working-with-other-institutions"},
+        {"header":"8. Records, Audit, and Challenge","level":3,"line_start":381,"line_end":415,"anchor":"#8-records-audit-and-challenge"},
+        {"header":"9. Statistical Process Control","level":3,"line_start":416,"line_end":475,"anchor":"#9-statistical-process-control"},
+        {"header":"9.1 Processes It Watches","level":4,"line_start":432,"line_end":450,"anchor":"#91-processes-it-watches"},
+        {"header":"9.2 Capacity","level":4,"line_start":451,"line_end":455,"anchor":"#92-capacity"},
+        {"header":"9.3 Security Incidents","level":4,"line_start":456,"line_end":466,"anchor":"#93-security-incidents"},
+        {"header":"9.4 Learning from Patterns","level":4,"line_start":467,"line_end":475,"anchor":"#94-learning-from-patterns"}
       ]
     },
     "z_subcore_offices/subcore_07.finance_contracting.md": {

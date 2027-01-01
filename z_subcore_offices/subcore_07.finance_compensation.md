@@ -313,17 +313,45 @@ Suspension and retirement leave base pay and rewards already earned intact, subj
 
 *In plain terms: a protected account holds each worker's reward, even after they leave. The rules say in advance what happens if the result can never be established.*
 
-Outcome rewards are deferred and held as follows:
+The office defers outcome rewards. Before rewards begin to accrue, it publishes how it will protect and settle each account.
+
+<a id="61-protected-accounts-and-payment"></a>
+#### 6.1 Protected Accounts and Payment
+
+*In plain terms: the reward stays with the worker even if the institution cuts its budget or the worker leaves.*
+
+The office holds each reward separately until the outcome is known:
 
 - **Own account:** each role holder's deferred rewards are held in an account in their name, apart from the budget of the public institution they serve, so that no budget cut can reach them.
 - **Paid as outcomes resolve:** a reward is paid when the outcome it rests on is known, including after the role holder's term or service ends. On death it passes to their heirs on the same terms.
+
+<a id="62-adjustments-and-forum-orders"></a>
+#### 6.2 Adjustments and Forum Orders
+
+*In plain terms: the office corrects underpayments. Only a forum can order money taken back for misconduct.*
+
+Different rules apply to changes in the evidence and to misconduct:
+
 - **Adjusted by rule:** the same published formula adjusts unpaid rewards up or down when outcomes change or data are corrected. The office pays any shortfall discovered after payment. It cannot take back money already paid.
 - **Misconduct stays with forums:** forfeiture or clawback for misconduct is ordered only by a forum under [Chapter Twelve §4.4.2 Misaligned Rewards](../core_12.000_violation_consequences.md#442-misaligned-rewards), and the office carries out that order.
 
-Before rewards begin to accrue, the office publishes how it will protect and settle each account:
+<a id="63-delays-and-missing-evidence"></a>
+#### 6.3 Delays and Missing Evidence
+
+*In plain terms: waiting a long time for a result does not mean it can never be established.*
+
+The published settlement rules must cover both situations:
 
 - **Long delays:** set review dates and settlement steps for each measure. At each review tell the holder what remains unresolved and when the next review falls. Preserve purchasing power from accrual through payment using a published price index.
 - **Missing evidence:** publish a fair fallback formula and the evidence it requires. Use it only after independent verification that the outcome can no longer be established, including where too few forecasts can ever resolve. Delay alone is insufficient. Missing evidence must never reward concealment or count as failure by itself.
+
+<a id="64-continuity-and-unclaimed-rewards"></a>
+#### 6.4 Continuity and Unclaimed Rewards
+
+*In plain terms: the money stays protected if the employer closes or the office cannot find the worker or an heir.*
+
+The office must preserve claims in both situations:
+
 - **Continuity:** if the employing institution closes, the office retains custody. If custody must move, the successor reconciles balances and preserves claims and records through the transfer.
 - **Unclaimed rewards:** if a holder or heir cannot be located, keep the balance protected, document privacy-preserving efforts to reach them and provide a way to verify and claim it. The balance never returns to the employer.
 
