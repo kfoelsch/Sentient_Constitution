@@ -451,7 +451,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - **What it is**
   - **In scope:**
     - **Covers:** A group, an institution, or a system with several decision-makers can cause a constitutional violation, make it possible, or let it continue in three ways:
-      - **Coordinated action:** Several parties work together to carry out the actions that lead to the violation.
+      - **Coordinated action or inaction:** Several parties contribute to a violation by acting together or deciding together not to act. For example, two teams agree to ignore a complaint they have both a duty and the ability to review.
       - **Divided responsibility:** Several parties contribute to a constitutional violation through what they do or fail to do, even when no single party’s conduct alone would have caused the violation.
       - **Knowing acceptance:** Those involved know what is happening and go along with it. This includes doing nothing to stop it when they have both a duty and the ability to act.
     - **Rule:** Examine how the group’s actions and decisions fit together. Then assess each participant’s role. [Accountability](subcore_03.apex_accountability_leg.md#accountability) still applies even when no single participant’s actions explain all the harm.

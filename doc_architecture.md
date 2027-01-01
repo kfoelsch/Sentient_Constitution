@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3223:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3223_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3223_ARCHIVED_2027-01-01.md) (base commit `ab717576c8`). Entries retain their original wording.
-
-**Three thousand two hundred and twenty-fourth move (Redraft the charters chapter in 13 languages, custodian, asked in session, 2026-12-31; process record only).** All 68 sections of Chapter Five are [redrafted](project/translation_drafts/2026-12-31/ch05_charters_redraft/README.md) by Claude Sonnet in the 13 languages that still had the December 25 drafts, using the key-term list. A separate pass compared every section with the English and fixed 14 serious and 197 minor errors. The six earlier languages are updated to match the English corrected in move 3222. The [quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) has the results. The drafts are unreviewed and unpublished. In the English, one stray parenthesis in Chapter Five section 4.6 is removed. No published translation or constitutional meaning changed.
+**Historical moves 3196–3224:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3224_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3224_ARCHIVED_2027-01-01.md) (base commit `d3a76eb305`). Entries retain their original wording.
 
 **Three thousand two hundred and twenty-fifth move (Say which contracts the Public Contracting Office covers, custodian, asked in session, 2026-12-31; changes meaning).** The custodian asked for an early list of what is in and out of scope for the office's contracts, and chose to include leases, sales, and concessions. [Public Contracting Office §1](z_subcore_offices/subcore_07.finance_contracting.md#1-purpose-role-and-scope) now lists both:
 
@@ -1891,5 +1889,7 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and seventy-second move (Collective accountability in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.6 Collective Accountability Failure separates how a group contributes to a violation from what each participant knew, had a duty to do, and could do in practice. Added a complaint handoff example, questions for each role, and examples of proportionate responses. Wording only.
 
 **Three thousand two hundred and seventy-third move (Divided responsibility and knowing acceptance, custodian, asked in session, 2027-01-01).** Def.A-S1.6 Collective Accountability Failure now explains how several parties can contribute to a violation through what they do or fail to do, even when no one party’s conduct would have caused it alone. Knowing acceptance includes doing nothing to stop a violation despite a duty and the ability to act. Wording only.
+
+**Three thousand two hundred and seventy-fourth move (Coordinated action or inaction, custodian, asked in session, 2027-01-01).** Def.A-S1.6 Collective Accountability Failure now describes how parties can contribute to a violation by acting together or jointly omitting a required step they could take. A missed complaint review illustrates the distinction.
 
 **Next file:** [README.md](README.md)
