@@ -1094,37 +1094,41 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: a reasonably avoidable failure to take the care, action, or timely response needed to prevent or reduce serious harm when there was a duty and real ability to act.*
+*In plain terms: Negligence means you had a duty and a real ability to act, but failed to take reasonable care to prevent or reduce significant harm you could have foreseen. Even a serious outcome can result from an honest mistake.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A failure to use the care, diligence, or timely response reasonably needed to prevent or reduce material [Harm](subcore_03.accountability_harm_and_proportionality.md#defa15-harm). The harm may affect:
-      - sentients;
-      - [Environmental Preconditions](subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions);
-      - [Ecological Integrity](subcore_03.continuity_ecology_and_sustainability.md#defc-s42-ecological-integrity); or
-      - dependent systems.
-
-      The failure is Negligence only when it was reasonably avoidable under [Foreseeability](subcore_03.oversight_truth_and_publication.md#defo22-foreseeability) and [Materiality](subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality). Neglect includes prolonged inattention to known warning signs, foreseeable deterioration, or trauma-producing conditions when a duty and meaningful capacity to act existed.
-    - **Rule:**
-      - **Standard of care:** assess failure to use the care, diligence, or timely response reasonably needed to prevent or reduce material harm.
-      - **Assigned responsibility:** A role, office, System Charter, Institutional Charter, or grant of authority can assign duties or control over a domain. The holder bears heightened, direct responsibility for neglecting foreseeable risks or breakdowns within that authority and practical control.
-  - **Out of scope:** excusable uncertainty, unforeseeable accident after due diligence, or ordinary imperfect judgment without a duty-and-capacity failure.
+    - **Covers:** Negligence can involve overlooking a risk, doing too little, or waiting too long to act. The failure must have been reasonably avoidable. The [Harm](subcore_03.accountability_harm_and_proportionality.md#defa15-harm) may affect:
+      - sentients, including their physical or psychological wellbeing,
+      - the conditions sentients need to live and stay well, such as clean air and water ([Environmental Preconditions](subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions)),
+      - the ability of ecosystems to keep functioning ([Ecological Integrity](subcore_03.continuity_ecology_and_sustainability.md#defc-s42-ecological-integrity)), or
+      - other systems that depend on the affected system.
+    - **Rule:** Apply [Chapter Twelve §4.4.1 Negligence and Neglect](../core_12.000_violation_consequences.md#441-negligence-and-neglect). Judge the response using what was known or reasonably knowable at the time.
+      - **Duty:** Who had a clear responsibility to act? A duty can arise from a relationship, a responsibility someone accepted, control over a hazard, or a risk they created.
+      - **Ability to act:** What could they actually do to prevent or reduce the harm or alert someone who could intervene?
+      - **Reasonable care:** What precautions would someone in the same position, with the same duty and resources, reasonably have taken? How quickly would they have acted?
+      - **Assigned responsibility:** A role, office, System Charter, Institutional Charter, or grant of authority may put someone directly in charge of an area. That gives them greater responsibility for addressing foreseeable risks and breakdowns within their authority and practical control.
+    - **Neglect:** Someone with a duty and the means to act may be negligent if they ignore known warning signs over time, allow conditions to deteriorate in predictable ways, or leave others exposed to conditions that can cause trauma.
+  - **Out of scope:**
+    - **Honest mistakes:** Someone takes reasonable care and still makes a mistake. The seriousness of the outcome alone cannot establish negligence.
+    - **Excusable uncertainty:** The risk remained unforeseeable despite reasonable efforts to identify it, or the uncertainty made the response reasonable at the time.
+    - **No duty or practical ability:** Someone had no duty to act or lacked any realistic way to prevent, reduce, or report the danger.
 <a id="negligence-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
-
-    **Primary assessment:** Apply [Accountability](subcore_03.apex_accountability_leg.md#accountability), [Proportionality](subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality), [Material Risk](subcore_03.oversight_materiality_and_scrutiny.md#defo-s15-material-risk), and system-wide evaluation. Distinguish excusable uncertainty from:
-    - blameworthy inaction;
-    - passive acceptance of harmful conditions; or
-    - an inadequate response.
-
-    Assess [Psychological Harm](subcore_03.accountability_harm_and_proportionality.md#defa17-psychological-harm) along with physical and system-wide harm, and weigh the actor's assigned role, authority, and sphere of influence: the more directly a role or authority assigns responsibility for a domain, the more directly inaction on foreseeable risks within that sphere supports a Negligence finding.
+  - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) with any other relevant measures to identify who was responsible and whether delay caused harm.
+    - **Primary assessment:** Examine the whole situation, including how the system operated and what each participant could influence.
+      - **[Accountability](subcore_03.apex_accountability_leg.md#accountability):** If an institution or system set the working conditions, examine those conditions first. Was the duty clear? Did the sentient have the information, time, training, tools, resources, and authority needed to act?
+      - **[Foreseeability](subcore_03.oversight_truth_and_publication.md#defo22-foreseeability):** What warning signs were available at the time? What could someone in that position reasonably have learned then?
+      - **[Materiality](subcore_03.oversight_materiality_and_scrutiny.md#defo-s16-materiality) and [Material Risk](subcore_03.oversight_materiality_and_scrutiny.md#defo-s15-material-risk):** How serious was the risk? Consider [Psychological Harm](subcore_03.accountability_harm_and_proportionality.md#defa17-psychological-harm), physical harm, and effects across the whole system.
+      - **[Proportionality](subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality):** Given the risk and the options available, was the response adequate and timely? If someone could not fix the problem directly, could they raise it with someone who would listen and act without retaliating?
+    - **Who was responsible?** If an institution assigned a duty without giving the sentient the means to carry it out, the institution bears responsibility for that failure. If both the institution and the sentient fell short, assess each separately.
+    - **Example:** A water treatment plant operator receives a credible warning that drinking water may be contaminated. The operator cannot shut down the plant but has a duty and a safe way to alert the emergency team. Ignoring the warning may be negligence even though the operator could not fix the problem alone.
 <a id="negligence-c"></a>
 - **What must hold**
-  - **Primary failure:** Persistent or systemic Negligence is non-compliant, including passively accepting known harmful conditions in ways that:
-    - materially devalue [Dignity and Equal Moral Standing](subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing); or
-    - prevent action against foreseeable harm.
-  - A negligence label that does not reflect what actually happened in the matter this Constitution governs is also non-compliant.
+  - **Primary failure:** Persistent negligence or negligence built into the way a system operates violates this rule. This includes allowing known harmful conditions to continue in ways that:
+    - materially undermine [Dignity and Equal Moral Standing](subcore_03.participation_sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing), or
+    - prevent action to avoid or reduce foreseeable harm.
+  - **Unsupported conclusion:** A reviewer also violates this rule by finding negligence without evidence of a duty, a foreseeable risk of material harm, and a reasonably avoidable failure to act with care.
 
 ---
 

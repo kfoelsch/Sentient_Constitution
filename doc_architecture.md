@@ -1781,9 +1781,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3196–3242:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md) (base commit `a656830209`). Entries retain their original wording.
 
-**Historical moves 3243–3244:** Archived 2027-01-02 in [archive/DOC_ARCHITECTURE_MOVES_3243-3244_ARCHIVED_2027-01-02.md](archive/DOC_ARCHITECTURE_MOVES_3243-3244_ARCHIVED_2027-01-02.md) (base commit `6d648a00`). Entries retain their original wording.
-
-**Three thousand two hundred and forty-fifth move (Record the custodian's sign-off on Subcore Seven finance and contracting, custodian, asked in session, 2026-12-31).** Recorded the exact text of `z_subcore_offices/subcore_07.finance_contracting.md` in the custodian sign-off ledger. The file itself is unchanged.
+**Historical moves 3243–3245:** Archived 2027-01-02 in [archive/DOC_ARCHITECTURE_MOVES_3243-3245_ARCHIVED_2027-01-02.md](archive/DOC_ARCHITECTURE_MOVES_3243-3245_ARCHIVED_2027-01-02.md) (base commit `dedc5ba741`). Entries retain their original wording.
 
 **Three thousand two hundred and forty-sixth move (Draft the Preamble in all 19 languages, custodian, asked in session, 2027-01-01; process record only).** Claude Sonnet drafted all 12 sections of the Preamble in all 19 languages, and a separate pass checked every line against the English. The [drafts](project/translation_drafts/2026-12-31/ch00_preamble_redraft/README.md) replace the December 27 batch, which covered section 2 only. The [quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) records the tool and the errors found. In the Arabic charters draft, the link to the Two Constitutional Aims now uses the definite form, to match. The drafts are unreviewed and unpublished. No English text, published translation, or constitutional meaning changed.
 
@@ -1895,5 +1893,7 @@ Drafting choices open to the custodian's change: the exception for purchases on 
 - **Effects elsewhere:** only Everyday purchases on the spot need no agreement record. Subcore 10-D section 3.2 now permits this use of LEQU, and the Public Contracting Office publishes the matching prices.
 
 Drafting choices open to the custodian's change: where the two lines fall, the *time-to-think period*, and who pays for the independent check.
+
+**Three thousand two hundred and ninety-fifth move (Negligence in plain language, custodian, asked in session, 2027-01-02).** Def.A-S1.15 explains how duty, foreseeable harm, and practical ability distinguish negligence from an honest mistake. It asks reviewers to examine working conditions first and uses a drinking water warning to illustrate the duty to raise a risk. Wording only.
 
 **Next file:** [README.md](README.md)
