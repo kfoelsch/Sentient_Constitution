@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **228** of **364** registry terms carry a source gloss.
+Coverage: **229** of **364** registry terms carry a source gloss.
 
 ## Start here
 
@@ -284,7 +284,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Promptly | where this Constitution says to do something "promptly" and names no time limit, it means act with care and without needless delay. It is not a length of time, and it never excuses delay. | [Source](../../z_subcore_definitions/subcore_03.continuity_timing_and_urgency.md#defc-i34-promptly) |
 | Proportionality | restrictions and governance must match the seriousness and likelihood of the harm. Too much control and too little control can both fail this test, and greater power requires stronger accountability and oversight. | [Source](../../z_subcore_definitions/subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality) |
 | Proportionate Cross-System Support | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.continuity_efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support) |
-| Proposal Publication Integrity | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity) |
+| Proposal Publication Integrity | If you have a chance to comment on a proposal before a binding decision, you must be able to see the exact wording the decision-makers will consider. You need to know what would change, who would be affected, and how to object. You must have enough time to respond before they decide. | [Source](../../z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s117-proposal-publication-integrity) |
 | Protected Characteristic Proxying and Unequal Impact | you cannot dodge nondiscrimination by using a "neutral" rule, a stand-in fact, or a model input that still keeps putting protected groups at a disadvantage. | [Source](../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) |
 | Protected Characteristics | *(no plain-terms gloss in source)* | [Source](../../z_subcore_definitions/subcore_03.participation_community_and_fairness.md#defp-s33-protected-characteristics) |
 | Protected Data and Internal-State Publication Constraint | do not publish restricted data or expose another sentient's protected inner cognitive or emotional states. | [Source](../../z_subcore_definitions/subcore_03.oversight_truth_and_publication.md#defo24-protected-data-and-internal-state-publication-constraint) |

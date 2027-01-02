@@ -1200,16 +1200,16 @@ This file is the constitutional owner of definitions on **accountability and red
 ---
 
 
-<a id="proposal-publication-integrity"></a>
 <a id="proposal-publication-integrity-constitutional"></a>
 
 #### Def.A-S1.17 Proposal Publication Integrity
+<a id="proposal-publication-integrity"></a>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Downstream:
-  - [Chapter Twenty-One §6 Procedural Test 2](../core_21.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) (21.000 §6) (*a proposed amendment*) and [§3.2 Proposal, Hearing, and Comment Window](../core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (29.000 §3.2);
+  - [Chapter Twenty-One §6 Procedural Test 2](../core_21.000_amendment_ratification.md#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) (21.000 §6) (*a proposed amendment*) and [§3.2 Proposal, Hearing, and Comment Window](../core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window) (21.000 §3.2);
   - [Public Policy Office §7 Timing, Response, and No Veto](../z_subcore_offices/subcore_07.planning_policy.md#7-timing-response-and-no-veto) (*an evaluation published before the decision*); and
   - any other process that decides a proposed [materially binding act](subcore_03.accountability_governance_architecture.md#defa-s33-materially-binding-act) after a public response.
 - Read with:
@@ -1226,43 +1226,49 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: before a binding decision that the public may respond to, the real proposal has to be out in the open: the exact text, what it changes and for whom, what it is expected to do, and how to object, early enough that those affected can actually answer. Shadow drafts and last-minute rewrites do not count. Record Integrity covers official records afterward; this covers the proposal beforehand.*
+*In plain terms: If you have a chance to comment on a proposal before a binding decision, you must be able to see the exact wording the decision-makers will consider. You need to know what would change, who would be affected, and how to object. You must have enough time to respond before they decide.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Whenever a proposed binding decision is open to public or affected-party input, publishing the proposal clearly enough — and early enough — that the sentients it affects can understand it and respond before it is decided. It has five parts:
-      - *Content and clarity:*
-        - **Completeness:** the publication states:
-          - **Proposal and changes:** the exact text or terms proposed, the scope of the proposal, and the provisions or rules it changes;
-          - **Impact and response:** who is likely to be affected and how, its expected effects, and the route to respond and to contest it; and
-          - **Process-specific additions:** any extra elements the owning process requires (for an amendment, the justification in [Chapter Twenty-One §5 Burden of Justification and Public Traceability](../core_21.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability)).
-        - **Specificity:** it is detailed enough that an affected reader can tell what would change for them and can raise a concrete objection.
-      - *Timing, custody, and updates:*
-        - **Timing:** it is published at least the named response window before the decision. The owning process names the window and scales it with materiality. The window may not be shorter than any floor the owning process or [CJS-0.105 §4 Time-Window Names](../z_corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names) sets.
-        - **Publication and custody:** it is published on the [official record path](subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) the decision will rest on, and kept under [Record Integrity](subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity), so that what was proposed, when, and in what wording can be rebuilt later.
-        - **Updates:** every later change to the proposal is published as a dated, recorded change. A material change restarts the response window from its date, unless the owning process sets a shorter window for the change that still allows a real answer.
-    - **Rule:** Where the deciding process is open to public or affected-party response, publish materially binding proposals so those parties can understand and respond before decision.
-    - **Not a defense:** A short notice cannot omit the exact text, recorded changes, or response route.
-  - **Care scales** with the materiality of the act. A low-materiality matter may use a short notice and a short window. No scale removes the exact text, the recorded changes, or the route to respond for an act that is materially binding.
+    - **Covers:** This rule applies whenever the process for making a binding decision allows the public or those affected to respond. It covers the proposal before the decision. [Record Integrity](subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) also protects the official record of what was decided.
+    - **Rule:** Publish the proposal early enough and clearly enough for an affected reader to understand what would change for them and raise a specific objection.
+      - **What is proposed?** Publish the exact text or terms. State what the proposal covers and which existing rules or provisions it would change.
+      - **Who would be affected?** Explain the expected effects, including how the proposal is likely to affect each group involved.
+      - **How can someone respond?** Explain how to comment on the proposal and how to challenge it.
+      - **What else is required?** Include anything else the decision process requires. For a constitutional amendment, include the justification required by [Chapter Twenty-One §5 Burden of Justification and Public Traceability](../core_21.000_amendment_ratification.md#5-burden-of-justification-and-public-traceability).
+    - **Not a defense:** A proposal with limited effects may need only a short notice and a short response period. A short notice for a materially binding proposal must still include the exact text, the recorded changes, and how to respond.
+  - **Publication and timing:**
+    - **Where to publish:** Use the same [official record path](subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) that the decision will rely on. Preserve each version under [Record Integrity](subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) so a reviewer can later tell exactly what was published and when.
+    - **Time to respond:** The rules for the decision set the response period according to how much is at stake. Allow the full period before deciding. Observe any minimum set by those rules or by [CJS-0.105 §4 Time-Window Names](../z_corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-4-time-window-names).
+    - **Changes:** Publish and date every change. If a change materially affects the proposal, restart the response period from the date of that change. A shorter period for the change is allowed only if the rules for that process provide for it and still give those affected a real chance to respond.
+    - **Constitutional amendments:** Under [Chapter Twenty-One §3.2.5 Amendment Comment Window](../core_21.000_amendment_ratification.md#325-amendment-comment-window), every change to the wording restarts the full comment period. The forum may extend that period but cannot shorten it.
   - **Out of scope:**
-    - **Merits and deciding authority:** whether the proposal is right on the merits, who may decide it, and how responses are weighed — those stay with the owning process;
-    - **Initial emergency measures:** emergency measures follow their own rules ([Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)), though Proposal Publication Integrity applies in full to any decision to continue them or make them permanent; and
-    - **Protected withheld material:** material withheld under privacy, safety, or security rules is described rather than shown, as [Record Integrity](subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity) provides for the view of an official record.
+    - **Deciding the proposal:** The rules for the decision determine who may decide, how to weigh responses, and whether the proposal should be adopted.
+    - **Initial emergency measures:** [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) governs the initial action. The full publication requirements apply to any proposal to continue the measure or make it permanent.
+    - **Protected information:** If privacy, safety, or security rules require withholding material, describe what was withheld without revealing the protected information. Follow the rules for viewing an official record under [Record Integrity](subcore_03.accountability_accountability_and_redress.md#defa-s118-record-integrity).
 <a id="proposal-publication-integrity-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Participation measurement family](subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family) — used together to test whether those affected could know and answer the proposal before it was decided.
-
-    **Primary assessment:** Compare what was decided with what was published, and when. Check that every element was published, that the text decided matches a published version, that each change was recorded with its date, and that the response window ran in full from the last material change. Ask whether an affected reader could have told from the publication alone what would change for them.
-  - **Secondary measure:** [Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability), [Transparency](subcore_03.oversight_transparency_and_audit.md#defo17-transparency), and [Timely Resolution](subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution) — co-measures that expose notice that exists on paper only.
-
-    **Secondary assessment:** Tell real notice from paper notice: a publication buried where those affected cannot find it, a summary that hides the operative text, a window that runs over a period when response is impractical, or a stream of small changes that together change the proposal without restarting the window.
+  - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Participation measurement family](subcore_03.apex_participation_leg.md#measuring-participation-preamble-measurement-family) together to check whether those affected could understand and answer the proposal before the decision.
+    - **Primary assessment:** Compare the published versions, their dates, and the final decision.
+      - **Content:** Did the publication include everything required? Could affected readers tell from the notice alone what would change for them?
+      - **Version:** Did the decision-makers use the exact text of a published version? Was every change recorded, dated, and published?
+      - **Timing:** Did the full applicable response period run after the last change that required a restart?
+  - **Secondary measure:** Check whether those affected could use the notice in practice.
+    - **Secondary assessment:** Look for barriers that could keep someone from responding.
+      - **[Transparency](subcore_03.oversight_transparency_and_audit.md#defo17-transparency):** Could readers find the actual proposal, or did a summary hide the wording that would bind them?
+      - **[Contestability](subcore_03.accountability_accountability_and_redress.md#defa-s17-contestability):** Could those affected raise an objection through the published process?
+      - **[Timely Resolution](subcore_03.accountability_accountability_and_redress.md#defa-s123-timely-resolution):** Was it practical to respond during the time allowed? Did several small edits together change the proposal enough to require a new response period?
+    - **Example:** A proposal would close one bus stop. Later edits add one stop at a time until the proposal would close the entire route. Together, the edits amount to a material change. The response period must restart.
 <a id="proposal-publication-integrity-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** Any of these practices violates the rule:
-    - deciding on an unpublished proposal or on wording materially different from every published version,
-    - deciding before the response window closes, or
-    - keeping the real proposal in a shadow draft.
-  - **Secondary failure:** A publication exists, but it is incomplete, too vague to answer, hard for those affected to reach, or changed without a recorded, dated version.
+  - **Primary failure:** Decision-makers violate this rule if they:
+    - decide on a proposal they never published or on wording that differs materially from every published version,
+    - decide before the required response period ends, or
+    - publish one draft while privately using another as the real proposal.
+  - **Secondary failure:** The proposal was published, but:
+    - required information is missing or too vague for readers to raise a specific objection,
+    - those affected cannot readily find or access the proposal, or
+    - a change was made without publishing a dated version and recording what changed.
 
 ---
 

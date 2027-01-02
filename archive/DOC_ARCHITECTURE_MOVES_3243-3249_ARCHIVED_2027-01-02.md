@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3243–3248
+# Archived doc_architecture move history: moves 3243–3249
 
 Archived on 2027-01-02 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -15,3 +15,5 @@ Archived on 2027-01-02 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Three thousand two hundred and forty-seventh move (Clarify the limits on the Public Compensation Office, custodian, asked in session, 2027-01-01, wording and layout only).** In §1 of the Public Compensation Office, moved permission to publish model incentive designs out of the list of prohibited acts. The models bind no one, and private bodies remain free to adopt or ignore them. The prohibition now names private pay and funding floors directly. No authority or duty changed.
 
 **Three thousand two hundred and forty-eighth move (Separate private pay and funding floors, custodian, asked in session, 2027-01-01, layout only).** In §1 of the Public Compensation Office, gave private pay and funding floors separate bullets because they are distinct limits. Grouped the five limits under pay and funding and under judgment and direction. No authority or duty changed.
+
+**Three thousand two hundred and forty-ninth move (Number the parts of the Public Pay Schedule, custodian, asked in session, 2027-01-01, layout and wording only).** Split §4 of the Public Compensation Office into §§4.1–4.4 so readers can find pay categories and base pay, public comment and worker participation, who can change pay and when, and protection against pressure and retaliation. Added plain-language summaries and kept the §4 link and all pay rules intact.

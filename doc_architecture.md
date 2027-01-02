@@ -1781,9 +1781,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3196–3242:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md) (base commit `a656830209`). Entries retain their original wording.
 
-**Historical moves 3243–3248:** Archived 2027-01-02 in [archive/DOC_ARCHITECTURE_MOVES_3243-3248_ARCHIVED_2027-01-02.md](archive/DOC_ARCHITECTURE_MOVES_3243-3248_ARCHIVED_2027-01-02.md) (base commit `01bf209254`). Entries retain their original wording.
-
-**Three thousand two hundred and forty-ninth move (Number the parts of the Public Pay Schedule, custodian, asked in session, 2027-01-01, layout and wording only).** Split §4 of the Public Compensation Office into §§4.1–4.4 so readers can find pay categories and base pay, public comment and worker participation, who can change pay and when, and protection against pressure and retaliation. Added plain-language summaries and kept the §4 link and all pay rules intact.
+**Historical moves 3243–3249:** Archived 2027-01-02 in [archive/DOC_ARCHITECTURE_MOVES_3243-3249_ARCHIVED_2027-01-02.md](archive/DOC_ARCHITECTURE_MOVES_3243-3249_ARCHIVED_2027-01-02.md) (base commit `e1d2db8b09`). Entries retain their original wording.
 
 **Three thousand two hundred and fiftieth move (Benchmark public pay and buy compensation bonds on the open market, custodian, asked in session, 2027-01-01).** Public Compensation Office §4 sets cash base pay at the 66th percentile of comparable private wages, subject to Fair Compensation, with equal-value placement when comparisons fail. It adds 50% of cash base pay in bonds at market value, a five-year hold per purchase and cash for any shortfall. Registered the worker bond holding period in `tools/time_reference_registry.json` separately from the assembly lock. It permits evidence-based recruitment and retention supplements. §§5, 8 and 9 align rewards, equity review and staffing evidence. Both §4 and Chapter Seventeen §10 require purchases of existing bonds on the open secondary market from current revenues to avoid new borrowing. Assembly face value and lock terms stay unchanged. Also grouped long lists in Chapter Seventeen without changing their rules.
 
@@ -1895,5 +1893,7 @@ Drafting choices open to the custodian's change: where the two lines fall, the *
 **Three thousand two hundred and ninety-seventh move (Dependent systems in the Negligence definition, custodian, asked in session, 2027-01-02).** Def.A-S1.15 links to Dependency and illustrates how contaminated water from a treatment plant can disrupt care at a hospital. Wording only.
 
 **Three thousand two hundred and ninety-eighth move (Obstruction in plain language, custodian, asked in session, 2027-01-02).** Def.A-S1.16 explains how to identify knowing interference and distinguish it from negligence, honest mistakes, and the lawful exercise of rights. A safety inspection example illustrates the difference between remaining silent and hiding test results. Wording only.
+
+**Three thousand two hundred and ninety-ninth move (Proposal Publication Integrity in plain language, custodian, asked in session, 2027-01-02).** Def.A-S1.17 explains what readers need to see, how to verify published versions, and when the response period restarts. A bus route example illustrates the combined effect of small edits. The entry distinguishes the stricter amendment rule and corrects the Chapter Twenty-One reference. Wording and citations only.
 
 **Next file:** [README.md](README.md)
