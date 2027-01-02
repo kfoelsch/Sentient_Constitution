@@ -1781,9 +1781,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3196–3242:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md) (base commit `a656830209`). Entries retain their original wording.
 
-**Historical moves 3243–3247:** Archived 2027-01-02 in [archive/DOC_ARCHITECTURE_MOVES_3243-3247_ARCHIVED_2027-01-02.md](archive/DOC_ARCHITECTURE_MOVES_3243-3247_ARCHIVED_2027-01-02.md) (base commit `845371dd1d`). Entries retain their original wording.
-
-**Three thousand two hundred and forty-eighth move (Separate private pay and funding floors, custodian, asked in session, 2027-01-01, layout only).** In §1 of the Public Compensation Office, gave private pay and funding floors separate bullets because they are distinct limits. Grouped the five limits under pay and funding and under judgment and direction. No authority or duty changed.
+**Historical moves 3243–3248:** Archived 2027-01-02 in [archive/DOC_ARCHITECTURE_MOVES_3243-3248_ARCHIVED_2027-01-02.md](archive/DOC_ARCHITECTURE_MOVES_3243-3248_ARCHIVED_2027-01-02.md) (base commit `01bf209254`). Entries retain their original wording.
 
 **Three thousand two hundred and forty-ninth move (Number the parts of the Public Pay Schedule, custodian, asked in session, 2027-01-01, layout and wording only).** Split §4 of the Public Compensation Office into §§4.1–4.4 so readers can find pay categories and base pay, public comment and worker participation, who can change pay and when, and protection against pressure and retaliation. Added plain-language summaries and kept the §4 link and all pay rules intact.
 
@@ -1895,5 +1893,7 @@ Drafting choices open to the custodian's change: where the two lines fall, the *
 **Three thousand two hundred and ninety-sixth move (Honest mistakes and reasonable care, custodian, asked in session, 2027-01-02).** The opening of Def.A-S1.15 clarifies that a mistake made despite reasonable care does not amount to negligence, even if it causes serious harm. Wording only.
 
 **Three thousand two hundred and ninety-seventh move (Dependent systems in the Negligence definition, custodian, asked in session, 2027-01-02).** Def.A-S1.15 links to Dependency and illustrates how contaminated water from a treatment plant can disrupt care at a hospital. Wording only.
+
+**Three thousand two hundred and ninety-eighth move (Obstruction in plain language, custodian, asked in session, 2027-01-02).** Def.A-S1.16 explains how to identify knowing interference and distinguish it from negligence, honest mistakes, and the lawful exercise of rights. A safety inspection example illustrates the difference between remaining silent and hiding test results. Wording only.
 
 **Next file:** [README.md](README.md)

@@ -1160,35 +1160,42 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: deliberately blocking, sabotaging, or hiding from due diligence, safety checks, evidence, audit, review, or enforcement — as opposed to merely failing to take enough care. Unlike Negligence, Obstruction is active interference shown by verifiable conduct.*
+*In plain terms: Obstruction means deliberately getting in the way of a required safeguard or an effort to hold someone accountable. Examples include disabling an alarm to hide a safety hazard, hiding evidence from an auditor, or threatening a witness. Reviewers must show that the interference was deliberate. They do not need to know the private motive behind it.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Verifiable, knowing conduct that sabotages, interferes with, conceals from, or defeats constitutional safeguards or accountability processes, including:
-      - **Sabotage of due diligence and safeguards:** deliberately disabling, bypassing, falsifying, or interfering with required safety checks, monitoring, testing, disclosures, or preventive controls so foreseeable harm can occur or go undetected; and
-      - **Obstruction of accountability and review:** concealing, altering, or destroying evidence or official records, blocking audits or investigations, intimidating or interfering with reviewers or participants, or frustrating lawful forum orders or remedies.
-    - **Rule:**
-      - **Evidence-based finding:** establish Obstruction from verifiable conduct (such as tampering, concealment, fabrication, interference, or deliberate disabling of safeguards), never from speculation about unexpressed motives.
-      - **Role and authority connection:** where a role-holder, office, or operator uses assigned authority or practical control to sabotage due diligence or block oversight inside their sphere of influence, that conduct carries direct, heightened answerability.
-      - **Standing:** Record verified Obstruction under [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded). Use it to guide consequences and locks while measuring impact separately on the Violation Axis.
-      - **Misconduct review:** Obstruction can trigger review under [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction).
-    - **Not a defense:** Calling active interference a process disagreement, routing sabotage through subordinates or automated tools, or claiming that no harm has surfaced yet does not excuse Obstruction.
+    - **Covers:** Someone knowingly interferes with a constitutional safeguard or a process for finding out what happened, deciding responsibility, or putting things right. For example, someone may:
+      - **Defeat a safeguard:** Bypass a required safety test or disable monitoring so a foreseeable danger can go undetected.
+      - **Hide or falsify evidence:** Conceal a required disclosure, change an official record, invent test results, or destroy evidence.
+      - **Block a review:** Deny an investigator authorized access, intimidate a witness, or interfere with someone’s ability to challenge a decision.
+      - **Prevent enforcement:** Deliberately block a lawful forum order or keep someone from receiving a remedy they are owed.
+    - **Rule:** Base the decision on conduct that others can verify.
+      - **Evidence:** Identify what someone did and what shows they knew they were interfering. A guess about their motives cannot establish Obstruction.
+      - **Responsibility:** Those who use the powers of their role or office, or their control over a system, to defeat required checks or block oversight bear direct and heightened responsibility.
+      - **Consequences:** Record verified Obstruction under [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded). Use that information when deciding consequences and locks. Measure the impact separately on the Violation Axis.
+      - **Misconduct review:** Obstruction can lead to review under [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction). It does not by itself establish anti-constitutional misconduct.
+    - **Not a defense:** Someone who deliberately interferes cannot excuse it by calling it a disagreement about procedure, acting through a subordinate or an automated tool, or pointing out that no harm has come to light yet.
   - **Out of scope:**
-    - good-faith error, ordinary disagreement, or lawful assertion of privacy, security, or procedural rights;
-    - passive or reasonably avoidable failures of care without active interference, which sit under [Negligence](subcore_03.accountability_accountability_and_redress.md#defa-s115-negligence); and
-    - structural bias in resolution pathways without active interference conduct, which sits under [Capture of Resolution Pathways](subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways).
+    - **Honest mistakes and disagreement:** Making a good-faith error, disagreeing with a decision, or expressing dissent in good faith.
+    - **Exercising rights:** Lawfully asserting privacy, security, or procedural rights. Exercising the right to remain silent under [**Article XI-D**](../core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) is never Obstruction.
+    - **Failure to take care:** Someone who overlooks a risk or fails to act without deliberately interfering may have been negligent. Apply the rules for [Negligence](subcore_03.accountability_accountability_and_redress.md#defa-s115-negligence).
+    - **Bias in the process:** A dispute process may favor one side even without anyone actively interfering. Assess that bias under [Capture of Resolution Pathways](subcore_03.continuity_capture_and_resistance.md#capture-of-resolution-pathways).
 <a id="obstruction-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — checks whether actors actively interfered with due diligence, safeguards, evidence, review, or enforcement.
-
-    **Primary assessment:** Examine verifiable audit logs, tampered or withheld official records, disabled controls, blocked access, or documented interference; separate active sabotage or concealment from [Negligence](subcore_03.accountability_accountability_and_redress.md#defa-s115-negligence) or good-faith error; and evaluate whether the actor used an assigned role or authority to defeat oversight.
+  - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](subcore_03.apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) together to check whether someone knowingly interfered and how they did it.
+    - **Primary assessment:** Follow the evidence from the safeguard or process at issue to the conduct that affected it.
+      - **What was affected?** Which required check, disclosure, audit, investigation, challenge, enforcement action, or remedy did someone interfere with?
+      - **What can be verified?** Do audit logs, changes to official records, or other evidence show who disabled a safeguard, withheld evidence, or blocked access?
+      - **What did the actor know?** What evidence distinguishes deliberate interference from [Negligence](subcore_03.accountability_accountability_and_redress.md#defa-s115-negligence), an honest mistake, or the lawful exercise of a right?
+      - **How was authority used?** Did the actor use their position, control over a system, or instructions to others to interfere with oversight?
+    - **Example:** A safety inspector asks a supervisor about a failed test. The supervisor has the right to remain silent. If the supervisor deletes the results to hide the failed test from the inspector, that act is Obstruction.
 <a id="obstruction-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to:
-    - disable, bypass, falsify, or sabotage required due-diligence checks, monitoring, testing, or safety controls;
-    - conceal, alter, fabricate, or destroy material evidence or official records;
-    - block, delay through bad-faith tactics, or interfere with audits, investigations, challenges, or lawful enforcement; or
-    - label good-faith dissent, lawful rights assertion, or ordinary error as Obstruction without verifiable conduct.
+  - **Primary failure:** Any of the following breaks the rule:
+    - **Defeating safeguards:** Someone deliberately disables, bypasses, falsifies, or sabotages required checks, monitoring, tests, or safety controls.
+    - **Tampering with evidence:** Someone knowingly interferes with accountability by hiding, altering, fabricating, or destroying material evidence or official records.
+    - **Interfering with review or enforcement:** Someone deliberately blocks or disrupts an audit, investigation, challenge, or lawful enforcement action, including by using delay tactics in bad faith.
+    - **Unsupported accusation:** Someone treats good-faith dissent, the lawful exercise of a right, or an ordinary mistake as Obstruction without verifiable evidence of knowing interference.
 
 ---
 
