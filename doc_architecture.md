@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3237:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3237_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3237_ARCHIVED_2027-01-01.md) (base commit `3863a4a9c6`). Entries retain their original wording.
-
-**Three thousand two hundred and thirty-eighth move (Give public contract duties their own sections, custodian, asked in session, 2026-12-31; layout only).** Public Contracting Office §§6–9 now cover incentives and changes, management, payment and contractor failure. Change Orders has three numbering levels at most. Former §§7–9 become §§10–12. Updated the scope, internal links, Chapter Sixteen's chamber citation and the payment period owner in the time reference registry. No duties or deadlines change.
+**Historical moves 3196–3238:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3238_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3238_ARCHIVED_2027-01-01.md) (base commit `920ad0827d`). Entries retain their original wording.
 
 **Three thousand two hundred and thirty-ninth move (Protect essential services when a contractor blocks handover or fails, custodian, asked in session, 2026-12-31; changes meaning).** Public Contracting Office §9 requires cooperation with lawful handovers. Outside declared emergencies an independent forum may authorize temporary use of named essential contractor assets in advance when no adequate alternative will keep or restore an essential service in time. The order protects ownership, compensation, challenge and return. Invitations and contracts must state the handover duties and limits on temporary use and seizure for services that must not stop or where switching suppliers could materially disrupt a public function. Direct awards are included. The required terms cover fair payment for public service use and compensation for any material loss an uninvolved owner suffers from an enforcement seizure even without public use. Material seizures or losses require independent valuation. The buyer gains no unilateral seizure power. Existing emergency, search and enforcement limits still apply.
 
@@ -1880,5 +1878,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Three thousand two hundred and eighty-sixth move (Freeze in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.12 explains what a Freeze pauses, what ends it, and how it differs from an Interim Hold or a final decision. A disputed safety finding illustrates how work on unrelated questions can continue during review. Wording only.
 
 **Three thousand two hundred and eighty-seventh move (What ends a Freeze, custodian, asked in session, 2027-01-01).** The opening of Def.A-S1.12 makes the distinction from move 1903 explicit. A Freeze ends when its stated condition is met. An Interim Hold has a fixed lapse date. Constitutional review deadlines still apply. Wording only.
+
+**Three thousand two hundred and eighty-eighth move (Interim Hold in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.13 explains who may issue a hold, how to choose the lightest safeguard, and when the hold ends. It distinguishes a Freeze from a hold, explains independent review and redress, and preserves conversion after a verified violation finding with credit for time served. Wording only.
 
 **Next file:** [README.md](README.md)

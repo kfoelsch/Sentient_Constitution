@@ -943,56 +943,62 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: a forum may briefly limit one named sentient’s use of one role, authority, gated pathway, or matter while it checks the facts. The hold has a firm end date, may be extended only once, and can end earlier.*
+*In plain terms: While a forum checks the facts, it can temporarily limit what one named sentient may do in a specific role or matter. The forum must explain why the risk cannot wait, set a firm end date, and give the sentient a way to challenge the hold. The hold can end early and may be extended only once. The hold itself proves no wrongdoing.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** An interim order by a forum with jurisdiction that limits one named sentient's exercise of one named role, authority, gated pathway, or matter under the Interim Hold grounds in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](../core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), while the facts are verified. The forum uses the lightest measure that works. It may:
-      - *Oversight and shared control:* require disclosure and monitoring, require an independent co-holder or second key, or require step-aside from one matter; or
-      - *Custody and restraint:* require escrow or separate holding of the contested weight, funds, or keys, or restrain the exercise of the named role or authority.
-
-    - **Duration:** Unlike a [Freeze](subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze), which ends on a stated condition, a hold has a fixed lapse date. It never decides the merits.
-      - **Lapse:** Count the merits matter’s tier outer bound from issuance. At the Emergency setting use the Tier A outer bound (7 days). If no merits matter opens within the bound, the hold lapses without a violation finding.
-      - **Extension:** The forum may extend the hold once. On fresh review it must document continuing necessity, proportionality, and the absence of a feasible, less restrictive alternative under [Chapter Sixteen §6.2 Review, Continuation, and Ending](../core_16.000_forum_families_escalation_timeliness_support.md#62-review-continuation-and-ending).
-      - **Early end:** End the hold when the facts are cleared, a narrower safeguard is in place, or the merits matter is decided.
-      - **Time credit:** A later lock requires its own justification on a verified violation finding. For the same facts and gated pathway, credit time under the hold toward the lock’s time bound. Corrective conditions still require performance under [Chapter Twelve §4.6 Interim Holds and Locks](../core_12.000_violation_consequences.md#46-interim-holds-and-locks).
-    - **Rule:** Only a forum with jurisdiction may impose the hold on the Interim Hold grounds. It must record the specific Interim Hold ground, scope, lapse date, and review route.
-    - **Not a defense:** A general restriction does not establish a properly bounded Interim Hold.
+    - **Covers:** An Interim Hold protects others from serious harm or protects an independent review that could otherwise be undermined. Only a forum with authority over the case may issue one, and only in circumstances expressly covered by the Constitution or an incorporated text.
+      - **Evidence:** Under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](../core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), the forum must show the sentient specific facts supported by documents or independent confirmation. The more restrictive the hold, the stronger the evidence must be.
+      - **Risk:** The evidence must show that the risk is more likely than not to be real. The forum must explain why the risk cannot wait for a decision on the underlying case.
+      - **Scope:** The order must name one sentient and limit only one role, authority, gated pathway, or matter. It must explain why the hold is needed, what interests it protects, when it expires, what ends it early, and how to seek review.
+    - **Rule:** The forum must use the least restrictive measure that works. It must explain why each lighter option would be insufficient before moving to a stronger one.
+      - **Disclosure and monitoring:** Require the sentient to disclose relevant information and have their actions monitored.
+      - **Shared control:** Require an independent joint holder or a second key.
+      - **Stepping aside:** Require the sentient to step aside from one matter.
+      - **Stronger limits:** If those measures would fail, place the disputed weight, funds, or keys in escrow or hold them separately. Only if that would also fail may the forum prevent the sentient from exercising the named authority.
+    - **Duration:** An Interim Hold has a fixed end date.
+      - **Deadline:** Count from the day the forum issues the hold. Use the maximum time allowed for the underlying case's tier. At the Emergency setting, use the Tier A outer bound (7 days). If no underlying case opens within that time, the hold expires without a violation finding.
+      - **One extension:** After a fresh review, the forum must document why the hold is still necessary and proportionate and why no practical, less restrictive option would work. See [Chapter Sixteen §6.2 Review, Continuation, and Ending](../core_16.000_forum_families_escalation_timeliness_support.md#62-review-continuation-and-ending).
+      - **Early end:** End the hold as soon as the facts are cleared, a narrower safeguard is in place, or the forum decides the underlying case.
+      - **No restart:** Once the hold ends, the forum cannot issue another on the same or substantially the same facts unless it has new verified facts.
+    - **Not a defense:** Calling a broad restriction an Interim Hold does not make it lawful.
   - **Out of scope:**
-    - A [Standing Lock](subcore_03.accountability_standing.md#defa311-standing-lock), which attaches only to a verified violation finding.
-    - A [Freeze](subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze), which is condition-bound and pauses a process, action, reliance, or outcome until a named review or finding finishes rather than limiting a sentient's role or authority on a hard clock.
-    - An emergency measure taken by a containment seat under [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
-    - Liberty restriction, including a suspension under [Article XXIX-E](../core_04.050_rights_part_f.md#article-xxix-e-suspension) (*Suspension*), separation of a protected care relationship, a limit on governance voting, speech, assembly, dissent, protected reporting, survival access, or the Rights Floor, suspension of a whole institution, and seizure of general property.
+    - **A [Standing Lock](subcore_03.accountability_standing.md#defa311-standing-lock):** A hold may become a lock only after a verified violation finding. Opening a case or extending the hold is insufficient. The lock must have its own justification under [Chapter Twelve §4.6 Interim Holds and Locks](../core_12.000_violation_consequences.md#46-interim-holds-and-locks).
+      - **Credit for time served:** If the lock covers the same facts and the same gated pathway, all time spent under the hold counts toward the lock's time limit. This applies whether the forum converts the hold or imposes the lock later.
+      - **Corrective action:** The sentient must still carry out any required corrective actions.
+    - **A [Freeze](subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze):** A Freeze pauses a process, action, reliance on a disputed result, or outcome until a stated condition is met. An Interim Hold limits what a named sentient may do and has a fixed deadline.
+    - **Emergency action:** A containment seat acts under separate rules in [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
+    - **Limits on what a hold can do:** An Interim Hold cannot:
+      - restrict liberty or impose physical separation, including detention, separation of a protected care relationship, or suspension under [Article XXIX-E](../core_04.050_rights_part_f.md#article-xxix-e-suspension) (*Suspension*),
+      - limit governance voting, Foundational Constitutional Choice, speech, assembly, dissent, petition, protected reporting, or defense,
+      - remove Stakeholder status, restrict access to what a sentient needs to survive or reduce any protection in the Rights Floor, or
+      - suspend an entire institution or restrict property beyond the specific funds, keys, or weight in dispute.
 <a id="interim-hold-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
-
-    **Primary assessment:** Identify:
-    - *Subject, forum, and Interim Hold basis:*
-      - the named sentient and the one role, authority, gated pathway, or matter limited;
-      - the issuing forum, and whether it is independent of the subject (outside the subject's [Material Control Line](subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line), so the subject's own institution, appointing authority, or leadership cannot issue or control the hold); and
-      - the showing for the Interim Hold and the evidence level relied on;
-    - *Risk, proportionality, and limits:*
-      - the risk, and why it could not wait for verification;
-      - the lightest measure used and why a lighter one would not do; and
-      - the lapse date and the review route.
-
-    Test the hold under [Necessity](subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality). Separate it from a violation finding, a lock, and a penalty.
+  - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) to check who made the decision, whether incentives or market power influenced it, and whether review and repair came in time to help.
+    - **Primary assessment:** Compare the order with the evidence and what happened in practice.
+      - **Independence:** Was the issuing forum outside the sentient's [Material Control Line](subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line)? The sentient's own institution, leadership, appointing authority, or family cannot issue or control the hold.
+      - **Evidence and scope:** What facts did the forum verify, and how strong was the evidence? Did the hold affect only the named sentient and the specific authority or matter listed in the order?
+      - **[Necessity](subcore_03.accountability_harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](subcore_03.accountability_harm_and_proportionality.md#defa-i7-proportionality):** What harm or interference could occur before the case was decided? Why would a lighter safeguard have failed?
+      - **Challenge and timing:** Could the sentient see the reasons and facts, respond, and challenge the hold? Did a forum outside the issuing panel and the sentient's control begin review within the [prompt-review window](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) and decide before the hold expired?
+    - **Example:** Verified documents show that a panel member is likely to obstruct an independent review of one case unless the forum acts immediately. If stepping aside from that case is enough and a lighter measure would fail, the forum can require that member to step aside. The member can still hear unrelated cases.
 <a id="interim-hold-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to:
-    - **Grounds and authority:**
-      - issue a hold without meeting the Interim Hold grounds in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](../core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway), or on mere belief, identity, membership of a group, dissent that does not call for harm or discriminatory treatment of others, or protected reporting (see [Chapter Two §7.5 Expression and the Harm Line](../core_02.000_values_principles.md#75-expression-and-the-harm-line));
-      - issue a hold in a situation that no provision of this Constitution or an incorporated text names; or
-      - have the subject's own institution, appointing authority, or [Material Control Line](subcore_03.accountability_governance_architecture.md#defa-s48-material-control-line) issue it.
-    - **Scope, clock, and misuse:**
-      - reach beyond the one named role, authority, gated pathway, or matter, or into an excluded pathway;
-      - continue it after an early end or the applicable lapse date, extend it more than once, or extend it without meeting the continuation burden,
-      - treat the hold, or its lapse, as evidence of the allegation, as a Standing Record, or as a standing effect; or
-      - convert it into a lock without a verified violation finding.
-    - **Notice, review, and redress:**
-      - deny the sentient the reasons for the hold, the facts, or a working route to contest and review; or
-      - leave a wrongful hold without redress.
+  - **Primary failure:** Any of the following breaks the rule:
+    - **Improper grounds or authority:**
+      - Someone issues a hold without independent authority or without meeting the requirements in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](../core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+      - The forum relies on rumor, an unsupported accusation, reputation, belief, identity, group membership, or protected reporting.
+      - The forum relies on dissent that does not call for harm or discriminatory treatment. A statement alone can never justify a hold. See [Chapter Two §7.5 Expression and the Harm Line](../core_02.000_values_principles.md#75-expression-and-the-harm-line).
+    - **Excessive scope or duration:**
+      - The hold reaches beyond the named role, authority, gated pathway, or matter, or restricts something a hold cannot cover.
+      - The hold continues past its deadline or after an early end is required.
+      - The forum extends the hold more than once, skips the required justification, or restarts it without new verified facts.
+    - **Treating the hold as proof or punishment:**
+      - Someone treats the hold or its expiration as evidence of wrongdoing, a penalty, a Standing Record, or a reason to change the sentient's standing.
+      - Someone converts the hold into a lock without a verified violation finding.
+    - **Denial of review or redress:**
+      - The sentient cannot see the reasons or facts, respond, or obtain an independent review.
+      - A wrongful hold goes without redress. This includes denying the sentient a remedy for losses suffered during a hold that expires without a violation finding or is set aside.
 
 ---
 

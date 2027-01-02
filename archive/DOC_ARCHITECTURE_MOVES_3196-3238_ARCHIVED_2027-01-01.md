@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3237
+# Archived doc_architecture move history: moves 3196–3238
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -110,3 +110,5 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and thirty-sixth move (Explain the signing pause and how ratings affect bids, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §4.6 separates notice, counting the pause and the effect of a challenge. Section 5.5.1 illustrates the published scoring weight and distinguishes it from the independent review of capacity for one job. No deadline, scoring weight or power changes.
 
 **Three thousand two hundred and thirty-seventh move (Explain public contract change orders, custodian, asked in session, 2026-12-31; wording and layout only).** Public Contracting Office §6.1.3 separates the review of all changes together, rebidding, publication and verification, urgent safety work, and the effects of price increases and overruns. No threshold, exception or duty changes.
+
+**Three thousand two hundred and thirty-eighth move (Give public contract duties their own sections, custodian, asked in session, 2026-12-31; layout only).** Public Contracting Office §§6–9 now cover incentives and changes, management, payment and contractor failure. Change Orders has three numbering levels at most. Former §§7–9 become §§10–12. Updated the scope, internal links, Chapter Sixteen's chamber citation and the payment period owner in the time reference registry. No duties or deadlines change.

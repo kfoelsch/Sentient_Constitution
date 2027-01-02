@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2027-01-01T23:22:12+00:00",
+  "generated_at": "2027-01-02T02:25:09+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -4684,11 +4684,11 @@
       ]
     },
     "z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md": {
-      "total_lines": 1847,
+      "total_lines": 1853,
       "sections": [
-        {"header":"DEFINITIONS: ACCOUNTABILITY AND REDRESS","level":1,"line_start":2,"line_end":1847,"anchor":"#definitions-accountability-and-redress"},
+        {"header":"DEFINITIONS: ACCOUNTABILITY AND REDRESS","level":1,"line_start":2,"line_end":1853,"anchor":"#definitions-accountability-and-redress"},
         {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
-        {"header":"Def.A-S1 Accountability, Contestability, and Redress Pathways","level":3,"line_start":27,"line_end":1714,"anchor":"#accountability-contestability-semi-independent"},
+        {"header":"Def.A-S1 Accountability, Contestability, and Redress Pathways","level":3,"line_start":27,"line_end":1720,"anchor":"#accountability-contestability-semi-independent"},
         {"header":"Def.A-S1.1 Adjudication and Dispute Resolution","level":4,"line_start":83,"line_end":154,"anchor":"#adjudication-and-dispute-resolution-constitutional"},
         {"header":"Def.A-S1.2 Attributable Action","level":4,"line_start":155,"line_end":215,"anchor":"#attributable-action-constitutional"},
         {"header":"Def.A-S1.3 Attribution Integrity","level":4,"line_start":216,"line_end":283,"anchor":"#attribution-integrity-constitutional"},
@@ -4701,21 +4701,21 @@
         {"header":"Def.A-S1.10 Force Majeure","level":4,"line_start":717,"line_end":775,"anchor":"#force-majeure-constitutional"},
         {"header":"Def.A-S1.11 Formation Check","level":4,"line_start":776,"line_end":840,"anchor":"#formation-check"},
         {"header":"Def.A-S1.12 Freeze","level":4,"line_start":841,"line_end":909,"anchor":"#freeze"},
-        {"header":"Def.A-S1.13 Interim Hold","level":4,"line_start":910,"line_end":1001,"anchor":"#interim-hold"},
-        {"header":"Def.A-S1.14 Merits Determination","level":4,"line_start":1002,"line_end":1066,"anchor":"#merits-determination"},
-        {"header":"Def.A-S1.15 Negligence","level":4,"line_start":1067,"line_end":1123,"anchor":"#negligence"},
-        {"header":"Def.A-S1.16 Obstruction","level":4,"line_start":1124,"line_end":1184,"anchor":"#obstruction"},
-        {"header":"Def.A-S1.17 Proposal Publication Integrity","level":4,"line_start":1185,"line_end":1251,"anchor":"#proposal-publication-integrity-constitutional"},
-        {"header":"Def.A-S1.18 Record Integrity","level":4,"line_start":1252,"line_end":1362,"anchor":"#record-integrity-constitutional"},
-        {"header":"Def.A-S1.19 Redress and Remediation","level":4,"line_start":1363,"line_end":1406,"anchor":"#redress-and-remediation-constitutional"},
-        {"header":"Def.A-S1.20 Remediation Readiness","level":4,"line_start":1407,"line_end":1451,"anchor":"#remediation-readiness"},
-        {"header":"Def.A-S1.21 Remedy System","level":4,"line_start":1452,"line_end":1520,"anchor":"#remedy-system-constitutional"},
-        {"header":"Def.A-S1.22 Restorative Justice","level":4,"line_start":1521,"line_end":1576,"anchor":"#restorative-justice"},
-        {"header":"Def.A-S1.23 Timely Resolution","level":4,"line_start":1577,"line_end":1646,"anchor":"#timely-resolution-constitutional"},
-        {"header":"Def.A-S1.24 Under Challenge","level":4,"line_start":1647,"line_end":1714,"anchor":"#under-challenge"},
-        {"header":"Def.A-S2 Protected Reporting and Anti-Retaliation","level":3,"line_start":1715,"line_end":1847,"anchor":"#protected-reporting-semi-independent"},
-        {"header":"Def.A-S2.1 Protected Reporting (Whistleblowing)","level":4,"line_start":1735,"line_end":1793,"anchor":"#protected-reporting-whistleblowing"},
-        {"header":"Def.A-S2.2 Protected Reporting Retaliation and Access Interference","level":4,"line_start":1794,"line_end":1847,"anchor":"#protected-reporting-retaliation-and-access-interference"}
+        {"header":"Def.A-S1.13 Interim Hold","level":4,"line_start":910,"line_end":1007,"anchor":"#interim-hold"},
+        {"header":"Def.A-S1.14 Merits Determination","level":4,"line_start":1008,"line_end":1072,"anchor":"#merits-determination"},
+        {"header":"Def.A-S1.15 Negligence","level":4,"line_start":1073,"line_end":1129,"anchor":"#negligence"},
+        {"header":"Def.A-S1.16 Obstruction","level":4,"line_start":1130,"line_end":1190,"anchor":"#obstruction"},
+        {"header":"Def.A-S1.17 Proposal Publication Integrity","level":4,"line_start":1191,"line_end":1257,"anchor":"#proposal-publication-integrity-constitutional"},
+        {"header":"Def.A-S1.18 Record Integrity","level":4,"line_start":1258,"line_end":1368,"anchor":"#record-integrity-constitutional"},
+        {"header":"Def.A-S1.19 Redress and Remediation","level":4,"line_start":1369,"line_end":1412,"anchor":"#redress-and-remediation-constitutional"},
+        {"header":"Def.A-S1.20 Remediation Readiness","level":4,"line_start":1413,"line_end":1457,"anchor":"#remediation-readiness"},
+        {"header":"Def.A-S1.21 Remedy System","level":4,"line_start":1458,"line_end":1526,"anchor":"#remedy-system-constitutional"},
+        {"header":"Def.A-S1.22 Restorative Justice","level":4,"line_start":1527,"line_end":1582,"anchor":"#restorative-justice"},
+        {"header":"Def.A-S1.23 Timely Resolution","level":4,"line_start":1583,"line_end":1652,"anchor":"#timely-resolution-constitutional"},
+        {"header":"Def.A-S1.24 Under Challenge","level":4,"line_start":1653,"line_end":1720,"anchor":"#under-challenge"},
+        {"header":"Def.A-S2 Protected Reporting and Anti-Retaliation","level":3,"line_start":1721,"line_end":1853,"anchor":"#protected-reporting-semi-independent"},
+        {"header":"Def.A-S2.1 Protected Reporting (Whistleblowing)","level":4,"line_start":1741,"line_end":1799,"anchor":"#protected-reporting-whistleblowing"},
+        {"header":"Def.A-S2.2 Protected Reporting Retaliation and Access Interference","level":4,"line_start":1800,"line_end":1853,"anchor":"#protected-reporting-retaliation-and-access-interference"}
       ]
     },
     "z_subcore_definitions/subcore_03.accountability_force_and_coercion.md": {
