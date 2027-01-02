@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3240:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3240_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3240_ARCHIVED_2027-01-01.md) (base commit `d0a6d153cc`). Entries retain their original wording.
-
-**Three thousand two hundred and forty-first move (Allow immediate offers of work during a contractor handover, custodian, asked in session, 2026-12-31; changes meaning).** Public Contracting Office §9.6 requires covered contracts to let the buying body or authorized operator offer immediate paid work for the transition to the contractor's employees in good standing. Section 9.4.3 points to the same voluntary offers. The role-specific good-standing test follows Chapter Two §15.8.1. Ordinary hiring and labor protections remain in force.
+**Historical moves 3196–3241:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3241_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3241_ARCHIVED_2027-01-01.md) (base commit `743f542f6a`). Entries retain their original wording.
 
 **Three thousand two hundred and forty-second move (Divide the public contract trail into four parts, custodian, asked in session, 2026-12-31; layout only).** Public Contracting Office §11.1 separates data classifications, disclosure during bidding, lifting restrictions and publishing the award, and the shared contract file. Disclosure and privacy duties stay the same.
 
@@ -1880,5 +1878,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Three thousand two hundred and eighty-ninth move (Interim Hold scope follows the risk, custodian, asked in session, 2027-01-01, changes meaning).** Chapter Sixteen §4 and Def.A-S1.13 keep one named sentient per order. A hold must contain the specific risk and go no further. The forum names and justifies each restriction even when the same risk spans several roles or matters. Unrelated work continues, and each restriction ends when no longer needed. The rights, formation, removal, panel, and staff procedures follow that rule. Time credit for a later lock follows each affected gated pathway on the same facts.
 
 **Three thousand two hundred and ninetieth move (One Interim Hold for a shared danger, custodian, asked in session, 2027-01-01, changes meaning).** Chapter Sixteen §4, Def.A-S1.13, and related provisions replace move 3289’s one-sentient limit. One order may contain the same clear and present danger across several named sentients. The forum must show the risk is more likely than not to be real, justify each restriction individually, and allow each sentient to challenge independently. The rules for ending restrictions, redress, verified violation findings, and time credit apply individually.
+
+**Three thousand two hundred and ninety-first move (Interim Hold principle reference, custodian, asked in session, 2027-01-01).** Def.A-S1.13 links the rule for choosing the least restrictive effective measure directly to Chapter Two §12.1.5. Citation only.
 
 **Next file:** [README.md](README.md)

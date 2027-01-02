@@ -955,7 +955,7 @@ This file is the constitutional owner of definitions on **accountability and red
         - For each sentient, identify every role, authority, gated pathway, or matter affected. Explain exactly what each restriction limits and why it is necessary.
         - Leave all unrelated activities and authorities unaffected.
       - **Safeguards:** The order must state what interests it protects, when it expires, what ends each restriction early, and how each sentient can challenge the hold independently.
-    - **Rule:** For each restriction, the forum must use the least restrictive measure that works. It must explain why each lighter option would be insufficient before moving to a stronger one.
+    - **Rule:** For each restriction, the forum must use the least restrictive measure that works. It must explain why each lighter option would be insufficient before moving to a stronger one. See [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](../core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
       - **Disclosure and monitoring:** Require the sentient to disclose relevant information and have their actions monitored.
       - **Shared control:** Require an independent joint holder or a second key.
       - **Stepping aside:** Require the sentient to step aside only from the matters where their participation poses the risk.
