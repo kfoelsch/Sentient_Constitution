@@ -81,6 +81,8 @@ These are public contracts, and the rules of this subcore apply to them:
   - a purchase by a private body, where public money pays more than half of its cost; and
   - all subcontracts down the public contracting chain for ownership, payment and safety. The disclosure, qualification and replacement rules in §5.2 (*Real Owners and Renamed Firms*) also apply to material subcontractors.
 
+The general rules of [Subcore 4-J Contracts](../subcore_04.100_contracts.md#subcore-4-j-contracts) also apply to these contracts. Where this subcore is stricter, it governs.
+
 In this subcore, the *buying body* is whoever makes the purchase, sale, lease, or concession.
 
 <a id="12-contracts-not-covered"></a>
@@ -95,7 +97,7 @@ The rules of this subcore do not apply to:
   - benefits and grants that buy nothing in return, and what a sentient buys with them; and
   - a home, a lease of growing land, or another essential that a public institution gives by a published rule to those who will use it;
 - **Work between public institutions:** work that one does for another, unless private firms compete for it; and
-- **Private contracts:** any other contract between private parties.
+- **Private contracts:** any other contract between private parties, which follows [Subcore 4-J Contracts](../subcore_04.100_contracts.md#subcore-4-j-contracts).
 
 <a id="13-what-the-office-does-not-do"></a>
 #### 1.3 What the Office Does Not Do

@@ -1781,7 +1781,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3196–3242:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md) (base commit `a656830209`). Entries retain their original wording.
 
-**Three thousand two hundred and forty-third move (List bidding and award disclosure rules, custodian, asked in session, 2026-12-31; layout only).** Public Contracting Office §§11.1.2 and 11.1.3 now use labeled bullets. The requirements are unchanged.
+**Historical moves 3243–3243:** Archived 2027-01-02 in [archive/DOC_ARCHITECTURE_MOVES_3243-3243_ARCHIVED_2027-01-02.md](archive/DOC_ARCHITECTURE_MOVES_3243-3243_ARCHIVED_2027-01-02.md) (base commit `7b556935`). Entries retain their original wording.
 
 **Three thousand two hundred and forty-fourth move (Name and define Contract Record and Contractor Record, custodian, asked in session, 2026-12-31).** Chapter Three Def.A-S3.13 names the history of one procurement and Def.A-S3.14 the entry for one bidder or contractor across procurements. The Public Contracting Office uses both names. Contents, access and rating rules stay the same. Updated the directory, expected definition order and measurement tiers. The reader lookup now reads the Chapter Three definition files so the plain-language explanations appear with their terms.
 
@@ -1880,5 +1880,14 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Three thousand two hundred and ninety-first move (Interim Hold principle reference, custodian, asked in session, 2027-01-01).** Def.A-S1.13 links the rule for choosing the least restrictive effective measure directly to Chapter Two §12.1.5. Citation only.
 
 **Three thousand two hundred and ninety-second move (Merits Determination in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.14 explains who may decide a dispute and how to tell what a binding order settles. A pay dispute illustrates the difference between preserving payroll records and deciding whether back pay is owed. Wording only.
+
+**Three thousand two hundred and ninety-third move (Create Subcore 4-J Contracts, custodian, asked in session, 2027-01-01; changes meaning).** The custodian asked for one home for contract rules, decided that a spoken agreement does not bind unless it is recorded, and asked for supplier responsibility in place of "buyer beware", with risky purchases still allowed and deceptive sellers fully accountable. New [Subcore 4-J](subcore_04.100_contracts.md#subcore-4-j-contracts), attached to Chapter Four, says:
+
+- **Binding (section 3):** a contract needs free acceptance and a record. Without one, what was received is returned or paid for. Purchases completed on the spot, work, and homes need no record.
+- **Terms (section 4):** unclear terms are read against the writer, and "as is" has no effect.
+- **Suppliers (sections 5 to 7):** they answer for products, software, services, and information, whoever in the chain was at fault. A named risk passes to the buyer only by separate choice. Deception costs the seller every loss and its gains, and those who directed it answer personally.
+- **Trouble (sections 8 to 10):** payment, a chance to fix, what is owed, debts that honestly cannot be paid, and free access to a forum.
+
+Drafting choices open to the custodian's change: the exception for purchases on the spot, lighter duties for sentients who do not sell as a business, the exemption for free gifts such as open-source software, platforms answering as the seller in some cases, and a forum's power to reduce or end a debt. Private payment rules are defaults that the parties may change unless one depends on the other. The Public Contracting Office keeps its stricter rules and now says that the general ones also apply. Article XII-B, the Public Market Integrity Office, the chapter's opening list, and the README link to the subcore. A contract disputes chamber is not part of this move.
 
 **Next file:** [README.md](README.md)

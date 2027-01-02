@@ -665,6 +665,7 @@ This Article sets out the floors for non-imposition and consent in association:
   - It does not excuse avoiding lawful notice, safety response, proportionate operational contact, or caregiving duties.
   - It scales to **Materiality**, dependency, and role.
 - **Informed consent in association:** All cooperative ventures — economic, social, or creative — must be entered into through informed and voluntary consent for the specific association.
+  - When a contract binds, and what each side then owes, is set in [Subcore 4-J Contracts](subcore_04.100_contracts.md#subcore-4-j-contracts).
   - The terms of conjoined efforts must be transparent and auditable.
 - **Freedom to leave:** A sentient may leave any association, group, or cooperative venture they belong to, formal or informal, whether or not it has written terms. No association may be formed or run so that its members cannot leave.
   - Leaving may not be met with retaliation, loss of rights, or penalties beyond settling obligations fairly incurred before leaving.

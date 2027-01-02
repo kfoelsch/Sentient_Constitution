@@ -538,4 +538,4 @@ Any sentient, worker association, or candidate affected by a violation of this S
 
 **Previous file:** [subcore_04.080_securing_essentials.md](subcore_04.080_securing_essentials.md)
 
-**Next file:** [core_05.000_charters.md](core_05.000_charters.md)
+**Next file:** [subcore_04.100_contracts.md](subcore_04.100_contracts.md)

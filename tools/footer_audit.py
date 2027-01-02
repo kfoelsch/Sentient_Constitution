@@ -89,6 +89,7 @@ CORE_CHAIN = (
     "subcore_04.070_adoption_transition_architecture.md",
     "subcore_04.080_securing_essentials.md",
     "subcore_04.090_civil_calendar.md",
+    "subcore_04.100_contracts.md",
     "core_05.000_charters.md",
     "core_06.000_functional_independence_separation_of_duties.md",
     "subcore_06.010_constitutional_lanes.md",

@@ -732,6 +732,20 @@
       "ordinal_name": "S4-I"
     },
     {
+      "old_id": "Subcore 4-J (new)",
+      "original_file": "subcore_04.100_contracts.md",
+      "machine_id": "SUB-04100",
+      "display_id": "S4-J",
+      "layer": "SUBCORE",
+      "core_home": "04",
+      "title": "S4-J",
+      "destination_file": "subcore_04.100_contracts.md",
+      "status": "active",
+      "machine_number": "04100",
+      "layer_digit": "0",
+      "ordinal_name": "S4-J"
+    },
+    {
       "old_id": "Chapter 7",
       "original_file": "core_07_charters.md",
       "machine_id": "05000",
@@ -4968,6 +4982,6 @@
   ],
   "filename_number_format": "CC.LSS",
   "expected_core_count": 35,
-  "expected_subcore_count": 117,
+  "expected_subcore_count": 118,
   "expected_corpus_count": 77
 }
