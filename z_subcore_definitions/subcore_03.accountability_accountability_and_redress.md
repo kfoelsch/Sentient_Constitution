@@ -1032,41 +1032,41 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: a binding decision on the actual substance of a dispute — such as liability, rights, validity, or remedy. Routing, scheduling, monitoring, evidence preservation, and a Freeze are procedural steps, not decisions on the merits.*
+*In plain terms: A Merits Determination is a binding decision that settles all or part of the underlying dispute. For example, did someone violate a right? If so, what must they do to repair the harm? An order to preserve evidence or pause enforcement leaves those questions open.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A binding decision that settles the actual question at stake in a dispute — not an order about where the case goes, what happens first, or routine case management.
-    - **Rule:** Only a forum with jurisdiction — or another adjudicator expressly granted merits authority by a separate lawful instrument (never a procedural, routing, monitoring, or support role) — may make a binding decision on the merits.
-    - **Not a defense:** Routing, scheduling, or monitoring does not confer merits authority.
-  - *Scope examples and boundaries:*
-    - A merits determination may finally resolve, for example:
-      - **Rights and obligations:** liability, entitlement, or rights restriction;
-      - **Authority and status:** validity, mandate, or classification outcome; and
-      - **Relief and comparable outcomes:** remedy or another comparable rights-affecting disposition.
-    - It does not include decisions that govern only:
-      - **Intake and forum setup:** dispute-resolution pathway integrity, panel formation, or routing;
-      - **Oversight and evidence:** monitoring or evidence preservation; and
-      - **Case management:** coordination, sequencing, or other procedural housekeeping — including [Freezes](subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze).
-  - **How a Merits Determination relates to Violation Axis slots and anti-constitutional-misconduct designations:**
-    - **Violation Axis slot (impact measurement):** assigning a numeric Violation Axis slot (1–9) under [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) measures verified impact. It does not replace the forum's authority to decide the merits.
-    - **Anti-constitutional-misconduct designation (slots 7–9):** [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) decides only whether a qualifying slot 7, 8, or 9 Standing Record carries that anti-constitutional-misconduct designation.
-    - **Boundary:** neither step replaces ordinary forum authority to decide the merits, and neither is merely a procedural or routing order.
-  - **Out of scope:** procedural housekeeping, routing, scheduling, monitoring, evidence preservation, or a [Freeze](subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) — none of which settle liability, entitlement, validity, mandate, remedy, or a comparable rights-affecting disposition.
+    - **Covers:** A Merits Determination settles one or more of the questions at the heart of the dispute:
+      - **Responsibility and rights:** Who is responsible for the harm? What is someone entitled to? May a particular right be restricted?
+      - **Validity and authority:** Is a decision valid? Did the decision-maker have the power to make it? Which classification applies?
+      - **Remedy:** What must be corrected, restored, or paid? What other action affecting someone’s rights is required?
+    - **Rule:** Only a forum with authority over the dispute or another decision-maker expressly authorized by a separate lawful document may decide the merits.
+      - **Forum:** Use [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) to identify which forum should hear the case based on what is most at stake. The rules for each forum family identify the questions reserved for it.
+      - **Limited authority:** A monitor’s report is normally part of the review process. A monitor or anyone else in a support role may decide only the specific issues that a separate lawful document expressly authorizes them to decide.
+    - **Not a defense:** Choosing where a case goes, scheduling it, or monitoring it gives no one authority to decide who is right.
+  - **Out of scope:** An order can bind the parties and still deal only with how the case is handled. Examples include:
+    - **Opening the case:** Accepting a complaint, choosing the forum, or forming a panel.
+    - **Managing the case:** Scheduling hearings, deciding what happens first, or coordinating reviews.
+    - **Protecting the process:** Preserving evidence, monitoring the case, or checking whether those affected can challenge a decision fairly.
+    - **Preserving the current situation:** [Freezes](subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) pause or limit action until the conditions stated in the orders are met. A separate ruling is required to decide the underlying issue.
+  - **Impact and misconduct:** These are separate decisions with specific purposes. Neither replaces the forum’s decision on the merits, and both go beyond routine case management.
+    - **Impact:** A number from 1 to 9 on the Violation Axis measures the verified impact of a violation. See [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
+    - **Anti-constitutional misconduct:** For a qualifying Standing Record in slot 7, 8, or 9, [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) governs a separate decision about whether the violation qualifies as anti-constitutional misconduct.
 <a id="merits-determination-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) — used alongside any other relevant measures to assess responsibility and whether action happens without harmful delay.
-
-    **Primary assessment:** Ask whether the decision settles the main issue in dispute or only manages the review process. A decision is procedural, even when binding, if it forms a panel, routes or schedules a case, monitors it, preserves the current position, or coordinates review.
-
-    A [Freeze](subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze) only pauses or limits action; it never settles the merits. Settling the main issue requires a separate [Merits Determination](subcore_03.accountability_accountability_and_redress.md#defa-s114-merits-determination) from a sentient or institution with lawful authority to make it. Monitoring findings are also procedural unless a governing document expressly gives the monitor limited authority to decide the merits. [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) explains how to route primary stakes and questions reserved for a merits decision; owner layers identify the questions reserved for each forum family.
+  - **Primary measure:** Use the [Accountability measurement family](subcore_03.apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](subcore_03.apex_timeliness_leg.md#measuring-timeliness) with any other relevant measures to check who was responsible for the decision and whether delay caused harm.
+    - **Primary assessment:** Read the decision and ask:
+      - **Effect:** What issue did the decision settle? Does it bind the parties on that issue, or does it only direct how the case will proceed?
+      - **Authority:** Who made the decision? What gave that sentient or institution the power to decide this particular question?
+      - **Separate ruling:** If the forum ordered a [Freeze](subcore_03.accountability_accountability_and_redress.md#defa-s112-freeze), did it keep the pause separate from any [Merits Determination](subcore_03.accountability_accountability_and_redress.md#defa-s114-merits-determination)?
+    - **Example:** A worker says an employer withheld pay. The forum orders the employer to preserve payroll records. That order is binding, but the pay dispute remains open. The forum later rules that the employer owes the worker back pay. That ruling decides the merits.
 <a id="merits-determination-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to:
-    - **Exceed support-role authority:** let support, oversight, forensic, investigative, or monitoring roles issue binding merits outcomes without separate lawful authority;
-    - **Pre-decide reserved merits:** let those roles pre-decide substantive issues assigned to a lawfully constituted merits forum;
-    - **Treat procedural steps as merits:** treat routing, intake, or contest-integrity findings as final merits decisions; or
-    - **Use hollow merits labels:** apply a merits label that does not actually resolve a substantive issue in the matter this Constitution governs.
+  - **Primary failure:** Any of the following breaks the rule:
+    - **Acting without authority:** Someone who provides support, oversight, forensic analysis, investigation, or monitoring makes a binding decision on the dispute without separate lawful authority.
+    - **Deciding the outcome in advance:** Someone in one of those roles settles an issue that only the properly formed forum may decide.
+    - **Confusing procedure with outcome:** Someone treats accepting a case, routing it, or confirming that the challenge process worked fairly as a final answer to the dispute.
+    - **Misleading label:** Someone calls an order a Merits Determination even though it settles no substantive issue.
 
 ---
 

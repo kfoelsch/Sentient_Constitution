@@ -1779,9 +1779,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3136–3209:** Archived 2026-12-31 in [archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md](archive/DOC_ARCHITECTURE_MOVES_3136-3209_ARCHIVED_2026-12-31.md) (base commit `a444188422`). Entries retain their original wording.
 
-**Historical moves 3196–3241:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3241_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3241_ARCHIVED_2027-01-01.md) (base commit `743f542f6a`). Entries retain their original wording.
-
-**Three thousand two hundred and forty-second move (Divide the public contract trail into four parts, custodian, asked in session, 2026-12-31; layout only).** Public Contracting Office §11.1 separates data classifications, disclosure during bidding, lifting restrictions and publishing the award, and the shared contract file. Disclosure and privacy duties stay the same.
+**Historical moves 3196–3242:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md) (base commit `a656830209`). Entries retain their original wording.
 
 **Three thousand two hundred and forty-third move (List bidding and award disclosure rules, custodian, asked in session, 2026-12-31; layout only).** Public Contracting Office §§11.1.2 and 11.1.3 now use labeled bullets. The requirements are unchanged.
 
@@ -1880,5 +1878,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Three thousand two hundred and ninetieth move (One Interim Hold for a shared danger, custodian, asked in session, 2027-01-01, changes meaning).** Chapter Sixteen §4, Def.A-S1.13, and related provisions replace move 3289’s one-sentient limit. One order may contain the same clear and present danger across several named sentients. The forum must show the risk is more likely than not to be real, justify each restriction individually, and allow each sentient to challenge independently. The rules for ending restrictions, redress, verified violation findings, and time credit apply individually.
 
 **Three thousand two hundred and ninety-first move (Interim Hold principle reference, custodian, asked in session, 2027-01-01).** Def.A-S1.13 links the rule for choosing the least restrictive effective measure directly to Chapter Two §12.1.5. Citation only.
+
+**Three thousand two hundred and ninety-second move (Merits Determination in plain language, custodian, asked in session, 2027-01-01).** Def.A-S1.14 explains who may decide a dispute and how to tell what a binding order settles. A pay dispute illustrates the difference between preserving payroll records and deciding whether back pay is owed. Wording only.
 
 **Next file:** [README.md](README.md)

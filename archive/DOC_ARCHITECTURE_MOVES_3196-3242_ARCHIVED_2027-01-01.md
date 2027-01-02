@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 3196–3241
+# Archived doc_architecture move history: moves 3196–3242
 
 Archived on 2027-01-01 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -118,3 +118,5 @@ The grounds, the ban on cutoffs, and the fading of old results were set in draft
 **Three thousand two hundred and fortieth move (Arrange temporary use of essential assets before a contractor fails, custodian, asked in session, 2026-12-31; changes meaning).** Public Contracting Office §§9.4 and 9.6 require advance permission for each essential asset in both categories of contract, including direct awards. The named operator can act as soon as the agreed conditions hold. Prior forum approval remains necessary for compulsory use outside a declared emergency, subject to the existing immediate danger rule. Compensation, return, challenge and seizure protections remain in force.
 
 **Three thousand two hundred and forty-first move (Allow immediate offers of work during a contractor handover, custodian, asked in session, 2026-12-31; changes meaning).** Public Contracting Office §9.6 requires covered contracts to let the buying body or authorized operator offer immediate paid work for the transition to the contractor's employees in good standing. Section 9.4.3 points to the same voluntary offers. The role-specific good-standing test follows Chapter Two §15.8.1. Ordinary hiring and labor protections remain in force.
+
+**Three thousand two hundred and forty-second move (Divide the public contract trail into four parts, custodian, asked in session, 2026-12-31; layout only).** Public Contracting Office §11.1 separates data classifications, disclosure during bidding, lifting restrictions and publishing the award, and the shared contract file. Disclosure and privacy duties stay the same.
