@@ -457,7 +457,7 @@ Each step below states what the chapter owns and what it produces, filling in th
 - **What it owns:** Who the forums are and how a matter keeps moving once a forum has it.
   - the forum families and their shared standards;
   - escalation and questions for ruling;
-  - how interim protection, including an [Interim Hold](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) limited to what is needed to contain a specific risk from one named sentient, is routed, reviewed, and kept distinct from findings and standing locks;
+  - how interim protection, including an [Interim Hold](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) limited to what is needed to contain a clear and present danger involving one or more named sentients, is routed, reviewed, and kept distinct from findings and standing locks;
   - how windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) prevent matters from remaining unresolved until remedy no longer matters; and
   - how evidence and the sentients taking part are supported before, during, and after review.
 - **What it produces:** Forum families able to hear each class of matter, and resolution within the time that keeps remedy meaningful.
