@@ -1133,11 +1133,11 @@ An [Interim Hold](z_subcore_definitions/subcore_03.accountability_accountability
 - **Scope and limits of an Interim Hold:**
   - **Different trigger:** A hold rests on the Interim Hold grounds in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). A lock attaches only to a verified violation finding ([§4.1 Definition and Attachment](#41-definition-and-attachment)).
   - **No standing effect:** A hold is not a verified input, a [Standing Record](z_subcore_definitions/subcore_03.accountability_standing.md#defa312-standing-record), or a standing effect. It supplies nothing to Chapter Ten (*Standing Assessment*), and its lapse or its being set aside supplies nothing either.
-  - **No substitute for a lock:** Once the hold's bound and its single extension have passed ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)), the gated pathway reopens unless a verified violation finding supports a lock.
+  - **No substitute for a lock:** Once the hold's bound and its single extension have passed ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)), each affected gated pathway reopens unless a verified violation finding supports a lock on that gated pathway.
   - **Excluded gated pathways:** A hold may not reach a gated pathway that a lock itself may not restrict under [§4.1 Definition and Attachment](#41-definition-and-attachment) (*What a Lock Does Not Itself Restrict*), and it may not reach **governance-voting** at all.
 - **Conversion and time credit:**
   - **Conversion:** An Interim Hold may be converted into a standing lock only after a verified violation finding. The lock’s own integration record must justify its design on that basis. Time passing, an extension, or opening the merits matter does not authorize conversion.
-  - **Credit for time served:** For the same facts and the same gated pathway, all time already spent under a hold counts toward the lock’s time bound, whether the hold is converted or a lock is imposed later. Corrective conditions still require the specified actions.
+  - **Credit for time served:** Apply the credit separately to each gated pathway. For the same facts, all time the hold restricted that gated pathway counts toward the lock’s time bound, whether the hold is converted or a lock is imposed later. Corrective conditions still require the specified actions.
 
 ---
 

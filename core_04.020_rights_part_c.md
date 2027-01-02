@@ -847,7 +847,7 @@ Every sentient has the right to form and run institutions and enterprises, which
   - is misaligned with the Operating Party's stated purpose;
   - is misaligned with the Constitutional Constraints; or
   - is forming or running the Operating Party with intent to mislead or harm others.
-- **What is barred:** taking or exercising the named authority in the named institution or enterprise, and moving it into a new one. A hold does not otherwise bar forming one.
+- **What is barred:** The forum must identify and justify each restriction on authority in the named institution or enterprise. The sentient may not take or exercise the restricted powers there or move them into a new institution or enterprise. Unrelated powers and the right to form a new institution or enterprise otherwise remain intact.
 - **When it ends:** as that section states. A hold is not a violation finding, a lock, a Standing Record, or a standing effect.
 
 **Lock on the Operating Party itself:**
@@ -1507,7 +1507,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
   - persistent procedural unfairness.
 
   The members of an appointing authority are removable for the same causes and through the same due process by whoever seats them.
-- **Interim hold:** While a removal for cause or a Forum-Service Standing Lock finding is pending, a member or panelist may be placed under an [Interim Hold](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) only under **CF-15.410 §17** (*Interim Hold on a Panel Member or Seat Holder*) and [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold is issued from outside the member's appointing authority and own forum family. It starts with step-aside from one matter and does not drop or end the review the member was part of.
+- **Interim hold:** While a removal for cause or a Forum-Service Standing Lock finding is pending, a member or panelist may be placed under an [Interim Hold](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold) only under **CF-15.410 §17** (*Interim Hold on a Panel Member or Seat Holder*) and [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold is issued from outside the member's appointing authority and own forum family. The forum must use the lightest effective safeguards. If the member must step aside, the forum must name each affected matter and explain why stepping aside is necessary in each. Unrelated work continues. The hold cannot end the review.
 - **Periodic revalidation:** The institutional design of covered bodies, including how they are composed, operate, and are challenged, must be periodically revalidated under [**Article XXXII-A**](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*). **Adopting institutions** must revise that design where capture risk or challenge-rights failure is materially evidenced.
 
 #### Article XV-D: Oath of Office and Stewardship

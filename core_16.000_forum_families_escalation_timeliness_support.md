@@ -557,11 +557,11 @@ This subsection sets out interim protection while a matter is pending:
   - preserve **status quo** pending **merits**.
   Such relief must be reasoned, proportionate, and subject to prompt review inside the **prompt-review window** of [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#prompt-review) (*Prompt review*).
 - Where **multiple** forums share jurisdiction, **one** coordinating forum or rule must resolve conflicts among simultaneous interim orders.
-- Interim relief directed at one named sentient's exercise of one gated pathway, on less than a verified violation finding, is an [Interim Hold](#interim-hold-on-a-named-sentients-pathway) and follows the next subsection.
+- Interim relief directed at one named sentient's exercise of one or more gated pathways, on less than a verified violation finding, is an [Interim Hold](#interim-hold-on-a-named-sentients-pathway) and follows the next subsection.
 
 #### Interim Hold on a Named Sentient's Pathway
 
-This subsection sets out the [Interim Hold](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold), a measure between an allegation and a verified violation finding. It is interim protection directed at one named sentient's exercise of one named role, authority, gated pathway, or matter. It is not a violation finding, a lock, or a penalty.
+This subsection sets out the [Interim Hold](z_subcore_definitions/subcore_03.accountability_accountability_and_redress.md#defa-s113-interim-hold), a measure between an allegation and a verified violation finding. A hold applies to one named sentient. It must be broad enough to contain the specific risk and no broader. It is not a violation finding, a lock, or a penalty.
 
 **When and how a hold issues:**
 
@@ -578,31 +578,36 @@ This subsection sets out the [Interim Hold](z_subcore_definitions/subcore_03.acc
   - dissent that does not itself call for harm or discriminatory treatment of others.
 - **Issuer:** The forum with jurisdiction under this chapter issues the hold. The subject's own institution, appointing authority, family, or control line may not issue it, and an institution never holds its own member out on its own view. An institution that holds the facts refers them to the forum. Where the only forum is the subject's own, the cross-forum anti-self-judging rule in [Chapter Fifteen section 6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and backup routing apply.
   - **Worker unions:** The same rule covers a [Worker Union](z_subcore_definitions/subcore_03.participation_collective_choice_and_association.md#defp-s27-worker-union) and its members, as [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*) states.
+- **Scope:** The forum must identify every role, authority, gated pathway, or matter it needs to restrict to contain that risk. It may cover more than one in the same order only if the verified facts show why each restriction is necessary. It must leave unrelated activities and authorities unaffected and lift each restriction as soon as it is no longer necessary. All exclusions below still apply.
 - **Record:** Each hold states, in operative form:
   - the named sentient;
-  - the named role, authority, gated pathway, or matter, and nothing wider;
+  - each role, authority, gated pathway, or matter affected, the precise limit on each, and why each limit is needed to contain the risk;
   - the risk, and why it cannot wait for verification;
   - the protected interests;
   - the conditions that end the hold;
   - the review route; and
   - the lapse date.
-- **Ladder:** The forum uses the lightest measure that works, in this order, and a heavier rung needs a showing that the lighter ones would not do:
+- **Ladder:** For each restriction, the forum uses the lightest measure that works, in this order. It must explain why a lighter measure would fail and check that the restrictions together contain the risk without going further than necessary:
   - disclosure and monitoring;
   - an independent co-holder or second key;
-  - step-aside from one matter;
+  - stepping aside from the specific matter or matters affected;
   - escrow or separate holding of the contested weight, funds, or keys; and
-  - restraint on exercising the named authority.
+  - restraint on exercising the powers specified in the order.
 
 **How long it lasts, and how it is contested:**
 
-- **Duration:** A hold lapses at the outer bound of the tier window in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) for the merits matter it supports, counted from the day the hold issues. This subsection adds no second clock table. For a matter at the Emergency setting the bound is the Tier A outer bound (7 days), not the 3-day protective bound. The hold may be extended once, only on the continuation burden in [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden). It ends earlier when the facts are cleared, when a narrower safeguard is in place, or when the merits matter is decided. If no merits matter is opened inside the bound, the hold lapses with no violation finding.
-- **Contest and review:** The sentient sees the Interim Hold grounds and the facts, may answer them, and may contest the hold. A forum outside the subject's control line and outside the issuing panel begins review inside the **prompt-review window** of [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#prompt-review) (*Prompt review*) and decides it before the hold lapses.
+- **Duration:** The same deadline applies to all restrictions in the order.
+  - **Deadline:** A hold lapses at the outer bound of the tier window in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) for the merits matter it supports, counted from the day the hold issues.
+  - **Emergency:** For a matter at the Emergency setting the bound is the Tier A outer bound (7 days), not the 3-day protective bound.
+  - **Extension:** The hold may be extended once, only on the continuation burden in [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden).
+  - **Ending the hold:** It ends earlier when the facts are cleared, when a narrower safeguard is in place, or when the merits matter is decided. If no merits matter is opened inside the bound, the hold lapses with no violation finding.
+- **Contest and review:** The sentient sees the Interim Hold grounds and the facts supporting each restriction, may answer them, and may contest any restriction or the hold as a whole. A forum outside the subject's control line and outside the issuing panel begins review inside the **prompt-review window** of [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#prompt-review) (*Prompt review*) and decides it before the hold lapses.
 
 **Standing, re-issue, and conversion to a lock:**
 
 - **No violation finding, no standing effect:** A hold is not evidence that the allegation is true and supports no adverse inference. It is not a [Standing Record](z_subcore_definitions/subcore_03.accountability_standing.md#defa312-standing-record), a Chapter Ten (*Standing Assessment*) input, or a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation, and only the merits process verifies the facts ([Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **No re-issue:** After a hold lapses or ends, no new hold issues on the same or substantially the same facts without new verified facts.
-- **Conversion and time credit:** After a verified violation finding, a hold may be converted into a standing lock under [Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks). The lock rules apply from the verified violation finding. For the same facts and the same gated pathway, time already spent under the hold counts toward the lock’s time bound.
+- **Conversion and time credit:** After a verified violation finding, a hold may be converted into a standing lock under [Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks). The lock rules apply from the verified violation finding. For each gated pathway covered by a later lock on the same facts, credit all time that the hold restricted that gated pathway toward the lock’s time bound.
 
 **Mistakes and publication:**
 
@@ -624,12 +629,12 @@ This subsection sets out the [Interim Hold](z_subcore_definitions/subcore_03.acc
   - [**Article XIII-A** (*Locks and Holds on Institutional Authority*)](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority), for authority in an Operating Party, where these further rules apply:
     - **What must be shown:** besides the Interim Hold grounds above, the facts show that it is more likely than not that the sentient is misaligned with the Operating Party's stated purpose or with the Constitutional Constraints, or is forming or running it with intent to mislead others about its purpose, control, interests, or whom it serves, or with intent to harm others.
     - **How it is judged:** misalignment and intent are judged on verified conduct, control, and rewards as in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity). Whether a verified statement or act counts is decided as under *Authentic formation* in [**Article XIII-B** (*Institutional Formation and Business Creation*)](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation).
-    - **Moving the authority:** while the hold lasts, the sentient may not move the held authority into a new institution or enterprise.
+    - **Moving the authority:** while the hold lasts, the sentient may not move any authority restricted by the hold into a new institution or enterprise.
     - **The Operating Party goes on:** it goes on under another lawful holder. Where it would be left without one and others depend on it, the forum names an interim steward and does not stop it.
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) and [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), for a holder of a covered office at any time; and
   - **CF-15.410 §17** (*Interim Hold on a Panel Member or Seat Holder*), with [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation), for a forum, certifier, record, or verify-or-authorize seat.
 
-  Other interim relief under this chapter stays available for what it already covers. Relief directed at a named sentient's exercise of a gated pathway on less than a verified finding follows this subsection.
+  Other interim relief under this chapter stays available for what it already covers. Relief directed at a named sentient's exercise of one or more gated pathways on less than a verified finding follows this subsection.
 
 #### Backup Routing under the Anti-Self-Judging Rule
 
