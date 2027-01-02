@@ -1102,7 +1102,7 @@ This file is the constitutional owner of definitions on **accountability and red
       - sentients, including their physical or psychological wellbeing,
       - the conditions sentients need to live and stay well, such as clean air and water ([Environmental Preconditions](subcore_03.continuity_safety_resilience_emergency.md#defc-s62-environmental-preconditions)),
       - the ability of ecosystems to keep functioning ([Ecological Integrity](subcore_03.continuity_ecology_and_sustainability.md#defc-s42-ecological-integrity)), or
-      - other systems that depend on the affected system.
+      - other systems that [rely on what the affected system provides](subcore_03.continuity_efficiency_capacity_dependency.md#defc-s32-dependency). For example, if a water treatment plant supplies contaminated water, a hospital it serves may have to postpone surgeries.
     - **Rule:** Apply [Chapter Twelve §4.4.1 Negligence and Neglect](../core_12.000_violation_consequences.md#441-negligence-and-neglect). Judge the response using what was known or reasonably knowable at the time.
       - **Duty:** Who had a clear responsibility to act? A duty can arise from a relationship, a responsibility someone accepted, control over a hazard, or a risk they created.
       - **Ability to act:** What could they actually do to prevent or reduce the harm or alert someone who could intervene?

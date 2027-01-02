@@ -1781,9 +1781,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3196–3242:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md) (base commit `a656830209`). Entries retain their original wording.
 
-**Historical moves 3243–3246:** Archived 2027-01-02 in [archive/DOC_ARCHITECTURE_MOVES_3243-3246_ARCHIVED_2027-01-02.md](archive/DOC_ARCHITECTURE_MOVES_3243-3246_ARCHIVED_2027-01-02.md) (base commit `8ef387bd9d`). Entries retain their original wording.
-
-**Three thousand two hundred and forty-seventh move (Clarify the limits on the Public Compensation Office, custodian, asked in session, 2027-01-01, wording and layout only).** In §1 of the Public Compensation Office, moved permission to publish model incentive designs out of the list of prohibited acts. The models bind no one, and private bodies remain free to adopt or ignore them. The prohibition now names private pay and funding floors directly. No authority or duty changed.
+**Historical moves 3243–3247:** Archived 2027-01-02 in [archive/DOC_ARCHITECTURE_MOVES_3243-3247_ARCHIVED_2027-01-02.md](archive/DOC_ARCHITECTURE_MOVES_3243-3247_ARCHIVED_2027-01-02.md) (base commit `845371dd1d`). Entries retain their original wording.
 
 **Three thousand two hundred and forty-eighth move (Separate private pay and funding floors, custodian, asked in session, 2027-01-01, layout only).** In §1 of the Public Compensation Office, gave private pay and funding floors separate bullets because they are distinct limits. Grouped the five limits under pay and funding and under judgment and direction. No authority or duty changed.
 
@@ -1895,5 +1893,7 @@ Drafting choices open to the custodian's change: where the two lines fall, the *
 **Three thousand two hundred and ninety-fifth move (Negligence in plain language, custodian, asked in session, 2027-01-02).** Def.A-S1.15 explains how duty, foreseeable harm, and practical ability distinguish negligence from an honest mistake. It asks reviewers to examine working conditions first and uses a drinking water warning to illustrate the duty to raise a risk. Wording only.
 
 **Three thousand two hundred and ninety-sixth move (Honest mistakes and reasonable care, custodian, asked in session, 2027-01-02).** The opening of Def.A-S1.15 clarifies that a mistake made despite reasonable care does not amount to negligence, even if it causes serious harm. Wording only.
+
+**Three thousand two hundred and ninety-seventh move (Dependent systems in the Negligence definition, custodian, asked in session, 2027-01-02).** Def.A-S1.15 links to Dependency and illustrates how contaminated water from a treatment plant can disrupt care at a hospital. Wording only.
 
 **Next file:** [README.md](README.md)
