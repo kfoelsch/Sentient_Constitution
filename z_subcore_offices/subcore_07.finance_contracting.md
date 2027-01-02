@@ -253,7 +253,7 @@ Size is measured in [Lifespan Equivalent Units (LEQU)](../z_subcore_definitions/
   - **Material:** slots 4 to 6 (at least 1/125 LEQU, and less than 1 LEQU, or one full life);
   - **Large:** slots 7 and 8 (at least 1 LEQU, and less than 25 LEQU); and
   - **Huge:** slot 9 (at least 25 LEQU, or 25 full lives).
-- **Published in money:** the office publishes the wage it uses and the price that matches each line, and updates them each year.
+- **Published in money:** the office publishes the wage it uses and the price that matches each line, and updates them each year. It does the same for the lines between the tiers of private purchases in [Subcore 4-J §3.2 How Much Is at Stake](../subcore_04.100_contracts.md#32-how-much-is-at-stake).
 - **No splitting:** related purchases are added together, so that no one can divide a job to reach a lower tier.
 
 The figures only decide how a purchase is made and reviewed. They put no price on any sentient's life.

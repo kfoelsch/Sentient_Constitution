@@ -170,6 +170,8 @@ The following limits apply whenever LEQU is used.
     Those are duties of care, review, and disclosure on the Operating Party. They restrain no sentient and are not a coercive use.
 
     LEQU may also be used to sort a public purchase into a tier, by its cost or its risk, under [Public Contracting Office §4.2 Materiality Tiers](z_subcore_offices/subcore_07.finance_contracting.md#42-materiality-tiers). The tier decides only how the purchase is made and reviewed. It sets no price and no slot, and it is not a coercive use.
+
+    In the same way, LEQU may sort any other purchase into a purchase tier under [Subcore 4-J §3.2 How Much Is at Stake](subcore_04.100_contracts.md#32-how-much-is-at-stake). That tier decides only how much disclosure, checking, and recording the purchase needs.
 - **Not a trade, with three exceptions:**
   - **Not a license to trade rights:** Claims framed as efficiency, productive capacity, innovation, burden reduction, security, retaliation, emergency response, or institutional necessity must be discounted or rejected where they depend on:
     - **Coercion and burden:**

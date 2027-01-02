@@ -1781,9 +1781,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3196–3242:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md) (base commit `a656830209`). Entries retain their original wording.
 
-**Historical moves 3243–3243:** Archived 2027-01-02 in [archive/DOC_ARCHITECTURE_MOVES_3243-3243_ARCHIVED_2027-01-02.md](archive/DOC_ARCHITECTURE_MOVES_3243-3243_ARCHIVED_2027-01-02.md) (base commit `7b556935`). Entries retain their original wording.
-
-**Three thousand two hundred and forty-fourth move (Name and define Contract Record and Contractor Record, custodian, asked in session, 2026-12-31).** Chapter Three Def.A-S3.13 names the history of one procurement and Def.A-S3.14 the entry for one bidder or contractor across procurements. The Public Contracting Office uses both names. Contents, access and rating rules stay the same. Updated the directory, expected definition order and measurement tiers. The reader lookup now reads the Chapter Three definition files so the plain-language explanations appear with their terms.
+**Historical moves 3243–3244:** Archived 2027-01-02 in [archive/DOC_ARCHITECTURE_MOVES_3243-3244_ARCHIVED_2027-01-02.md](archive/DOC_ARCHITECTURE_MOVES_3243-3244_ARCHIVED_2027-01-02.md) (base commit `6d648a00`). Entries retain their original wording.
 
 **Three thousand two hundred and forty-fifth move (Record the custodian's sign-off on Subcore Seven finance and contracting, custodian, asked in session, 2026-12-31).** Recorded the exact text of `z_subcore_offices/subcore_07.finance_contracting.md` in the custodian sign-off ledger. The file itself is unchanged.
 
@@ -1889,5 +1887,13 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 - **Trouble (sections 8 to 10):** payment, a chance to fix, what is owed, debts that honestly cannot be paid, and free access to a forum.
 
 Drafting choices open to the custodian's change: the exception for purchases on the spot, lighter duties for sentients who do not sell as a business, the exemption for free gifts such as open-source software, platforms answering as the seller in some cases, and a forum's power to reduce or end a debt. Private payment rules are defaults that the parties may change unless one depends on the other. The Public Contracting Office keeps its stricter rules and now says that the general ones also apply. Article XII-B, the Public Market Integrity Office, the chapter's opening list, and the README link to the subcore. A contract disputes chamber is not part of this move.
+
+**Three thousand two hundred and ninety-fourth move (Scale contract duties by stakes and by who knows more, custodian, asked in session, 2027-01-01; changes meaning).** The custodian asked that contract rules cover information asymmetry and LEQU-based proportionality, so that selling a used chair takes far less than selling a plane. [Subcore 4-J](subcore_04.100_contracts.md#3-how-much-is-required) gains a new section 3, and its later sections move up by one:
+
+- **What is at stake:** the higher of cost and LEQU at risk puts a purchase in one of three purchase tiers, Everyday, Major, or High-stakes, on the Subcore 10-D section 8 bands. Honesty, safety, and rights never scale.
+- **Who knows more:** the side that knows more must close the gap, including an expert buyer who deals with a seller who is not one.
+- **Effects elsewhere:** only Everyday purchases on the spot need no agreement record. Subcore 10-D section 3.2 now permits this use of LEQU, and the Public Contracting Office publishes the matching prices.
+
+Drafting choices open to the custodian's change: where the two lines fall, the *time-to-think period*, and who pays for the independent check.
 
 **Next file:** [README.md](README.md)

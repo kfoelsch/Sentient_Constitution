@@ -211,7 +211,7 @@ The office investigates lock-in across digital platforms, hosted services, and e
 
 The office maintains an open public complaint intake and investigates market misconduct across three priorities:
 
-- **Deception and false trust:** hidden fees, dark-pattern cancellation traps, fake reviews, and misleading reliance claims barred by [Article XVII-C](../core_04.030_rights_part_d.md#article-xvii-c-prohibition-of-false-trust-and-misleading-reliance) (*Prohibition of False Trust and Misleading Reliance*). What a deceptive seller owes is set in [Subcore 4-J §7 Deceptive Selling](../subcore_04.100_contracts.md#7-deceptive-selling).
+- **Deception and false trust:** hidden fees, dark-pattern cancellation traps, fake reviews, and misleading reliance claims barred by [Article XVII-C](../core_04.030_rights_part_d.md#article-xvii-c-prohibition-of-false-trust-and-misleading-reliance) (*Prohibition of False Trust and Misleading Reliance*). What a deceptive seller owes is set in [Subcore 4-J §8 Deceptive Selling](../subcore_04.100_contracts.md#8-deceptive-selling).
 - **Cartels and bid rigging:** horizontal price-fixing, market allocation, wage-suppression collusion, and bid rigging across private and public-adjacent markets.
 - **Vulnerable personal-services markets:** exploitative platform fees, coercive exclusivity, and deceptive intermediation in personal-services and care markets, referring coercion or abuse findings immediately to the appropriate forums and protection services.
 
