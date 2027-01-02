@@ -1094,7 +1094,7 @@ This file is the constitutional owner of definitions on **accountability and red
 
 <br>
 
-*In plain terms: Negligence means you had a duty and a real ability to act, but failed to take reasonable care to prevent or reduce significant harm you could have foreseen. Even a serious outcome can result from an honest mistake.*
+*In plain terms: Negligence means you had a duty and a real ability to act, but failed to take reasonable care to prevent or reduce significant harm you could have foreseen. If you took reasonable care and still made a mistake, you were not negligent, even if the mistake caused serious harm.*
 
 - **What it is**
   - **In scope:**

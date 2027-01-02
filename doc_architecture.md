@@ -1781,9 +1781,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 3196–3242:** Archived 2027-01-01 in [archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md](archive/DOC_ARCHITECTURE_MOVES_3196-3242_ARCHIVED_2027-01-01.md) (base commit `a656830209`). Entries retain their original wording.
 
-**Historical moves 3243–3245:** Archived 2027-01-02 in [archive/DOC_ARCHITECTURE_MOVES_3243-3245_ARCHIVED_2027-01-02.md](archive/DOC_ARCHITECTURE_MOVES_3243-3245_ARCHIVED_2027-01-02.md) (base commit `dedc5ba741`). Entries retain their original wording.
-
-**Three thousand two hundred and forty-sixth move (Draft the Preamble in all 19 languages, custodian, asked in session, 2027-01-01; process record only).** Claude Sonnet drafted all 12 sections of the Preamble in all 19 languages, and a separate pass checked every line against the English. The [drafts](project/translation_drafts/2026-12-31/ch00_preamble_redraft/README.md) replace the December 27 batch, which covered section 2 only. The [quality scorecard](project/translation_drafts/TRANSLATION_QUALITY.md) records the tool and the errors found. In the Arabic charters draft, the link to the Two Constitutional Aims now uses the definite form, to match. The drafts are unreviewed and unpublished. No English text, published translation, or constitutional meaning changed.
+**Historical moves 3243–3246:** Archived 2027-01-02 in [archive/DOC_ARCHITECTURE_MOVES_3243-3246_ARCHIVED_2027-01-02.md](archive/DOC_ARCHITECTURE_MOVES_3243-3246_ARCHIVED_2027-01-02.md) (base commit `8ef387bd9d`). Entries retain their original wording.
 
 **Three thousand two hundred and forty-seventh move (Clarify the limits on the Public Compensation Office, custodian, asked in session, 2027-01-01, wording and layout only).** In §1 of the Public Compensation Office, moved permission to publish model incentive designs out of the list of prohibited acts. The models bind no one, and private bodies remain free to adopt or ignore them. The prohibition now names private pay and funding floors directly. No authority or duty changed.
 
@@ -1895,5 +1893,7 @@ Drafting choices open to the custodian's change: the exception for purchases on 
 Drafting choices open to the custodian's change: where the two lines fall, the *time-to-think period*, and who pays for the independent check.
 
 **Three thousand two hundred and ninety-fifth move (Negligence in plain language, custodian, asked in session, 2027-01-02).** Def.A-S1.15 explains how duty, foreseeable harm, and practical ability distinguish negligence from an honest mistake. It asks reviewers to examine working conditions first and uses a drinking water warning to illustrate the duty to raise a risk. Wording only.
+
+**Three thousand two hundred and ninety-sixth move (Honest mistakes and reasonable care, custodian, asked in session, 2027-01-02).** The opening of Def.A-S1.15 clarifies that a mistake made despite reasonable care does not amount to negligence, even if it causes serious harm. Wording only.
 
 **Next file:** [README.md](README.md)
